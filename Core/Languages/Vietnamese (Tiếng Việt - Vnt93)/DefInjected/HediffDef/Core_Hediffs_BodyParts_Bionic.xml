@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+<!-- EN: bionic arm -->
+  <BionicArm.label>cánh tay cơ sinh học</BionicArm.label>
+  <!-- EN: An installed bionic arm. Silenced mini-servos give great strength, while the biogel nerve-link gives exquisite control. A lattice-dust healing system allows it to recover from damage. It is better than a biological arm in almost every way. -->
+  <BionicArm.description>Một cánh tay cơ sinh học đã được cấy ghép. Các động cơ servo siêu nhỏ hoạt động êm ái mang lại sức mạnh vượt trội, trong khi liên kết thần kinh bằng gel sinh học cho khả năng điều khiển tinh tế. Hệ thống phục hồi bằng bụi mạng tinh thể cho phép cánh tay tự hồi phục sau tổn thương. Nó vượt trội hơn hẳn cánh tay sinh học ở hầu hết mọi khía cạnh.</BionicArm.description>
+  <!-- EN: fist -->
+  <BionicArm.comps.HediffComp_VerbGiver.tools.fist.label>nắm đấm</BionicArm.comps.HediffComp_VerbGiver.tools.fist.label>
+  <!-- EN: a bionic arm -->
+  <BionicArm.labelNoun>một cánh tay cơ sinh học</BionicArm.labelNoun>
+  
+  <!-- EN: bionic ear -->
+  <BionicEar.label>tai cơ sinh học</BionicEar.label>
+  <!-- EN: An installed bionic ear. A collection of invisible subdermal microphones capture sound and transmit it to a biogel nerve interface that links directly with the auditory nerve. It's sensitive enough to hear a cat before you see it, can't be damaged by loud noise, and automatically tunes itself to pick out meaningful sounds in noisy environments. -->
+  <BionicEar.description>Một chiếc tai cơ sinh học đã được cấy ghép. Tập hợp các micro ẩn dưới da thu nhận âm thanh và truyền tới giao diện thần kinh bằng gel sinh học liên kết trực tiếp với dây thần kinh thính giác. Nó đủ nhạy để nghe thấy tiếng một con mèo trước khi bạn kịp nhìn thấy nó, không thể bị hư hại bởi tiếng ồn lớn, và tự động tinh chỉnh để lọc ra những âm thanh có ý nghĩa trong môi trường ồn ào.</BionicEar.description>
+  <!-- EN: a bionic ear -->
+  <BionicEar.labelNoun>một chiếc tai cơ sinh học</BionicEar.labelNoun>
+  
+  <!-- EN: bionic eye -->
+  <BionicEye.label>mắt cơ sinh học</BionicEye.label>
+  <!-- EN: An installed bionic eye. With its biogel nerve-link, internal signal pre-processor, and wide-spectrum sensors, it is better than a biological eye in almost every way. A lattice-dust healing system allows it to recover from damage. -->
+  <BionicEye.description>Một con mắt cơ sinh học đã được cấy ghép. Nhờ liên kết thần kinh bằng gel sinh học, bộ tiền xử lý tín hiệu bên trong và các cảm biến quang phổ rộng, nó vượt trội hơn hẳn mắt sinh học ở hầu hết mọi khía cạnh. Hệ thống phục hồi bằng bụi mạng tinh thể cho phép nó tự hồi phục sau tổn thương.</BionicEye.description>
+  <!-- EN: a bionic eye -->
+  <BionicEye.labelNoun>một con mắt cơ sinh học</BionicEye.labelNoun>
+  
+  <!-- EN: bionic heart -->
+  <BionicHeart.label>tim cơ sinh học</BionicHeart.label>
+  <!-- EN: An installed bionic heart. It has synthetic muscle fibers for a realistic heartbeat, plus a high-flow pump for rapid circulation during high stress. It is better than a biological heart in almost every way. -->
+  <BionicHeart.description>Một trái tim cơ sinh học đã được cấy ghép. Nó sở hữu các sợi cơ tổng hợp tạo nên nhịp đập chân thực, cùng một máy bơm lưu lượng cao giúp tuần hoàn máu nhanh chóng khi cơ thể chịu áp lực lớn. Nó vượt trội hơn hẳn trái tim sinh học ở hầu hết mọi khía cạnh.</BionicHeart.description>
+  <!-- EN: a bionic heart -->
+  <BionicHeart.labelNoun>một trái tim cơ sinh học</BionicHeart.labelNoun>
+  
+  <!-- EN: bionic jaw -->
+  <BionicJaw.label>hàm cơ sinh học</BionicJaw.label>
+  <!-- EN: An installed bionic jaw. Made out of biosynthetic bone, with plasteel tooth replacements and a set of micro servomotors for the full range of motion. -->
+  <BionicJaw.description>Một bộ hàm cơ sinh học đã được cấy ghép. Được chế tạo từ xương sinh tổng hợp, trang bị răng thay thế bằng thép nhựa cùng hệ thống động cơ vi servo cho biên độ cử động toàn diện.</BionicJaw.description>
+  <!-- EN: a bionic jaw -->
+  <BionicJaw.labelNoun>một bộ hàm cơ sinh học</BionicJaw.labelNoun>
+  
+  <!-- EN: bionic leg -->
+  <BionicLeg.label>chân cơ sinh học</BionicLeg.label>
+  <!-- EN: An installed bionic leg. With its biogel nerve-link, powerful mini-servos, and lattice-dust healing system, it is better than a biological leg in almost every way. -->
+  <BionicLeg.description>Một chiếc chân cơ sinh học đã được cấy ghép. Với liên kết thần kinh bằng gel sinh học, các động cơ servo siêu nhỏ mạnh mẽ và hệ thống phục hồi bằng bụi mạng tinh thể, nó vượt trội hơn hẳn chân sinh học ở hầu hết mọi khía cạnh.</BionicLeg.description>
+  <!-- EN: a bionic leg -->
+  <BionicLeg.labelNoun>một chiếc chân cơ sinh học</BionicLeg.labelNoun>
+  
+  <!-- EN: bionic spine -->
+  <BionicSpine.label>cột sống cơ sinh học</BionicSpine.label>
+  <!-- EN: An installed bionic spine. A biogel nerve bundle runs down an articulated plasteel core, surrounded by a lattice-dust healing system. It matches the performance of a biological spine. -->
+  <BionicSpine.description>Một cột sống cơ sinh học đã được cấy ghép. Một bó dây thần kinh gel sinh học chạy dọc theo lõi thép nhựa có khớp nối, được bao bọc bởi hệ thống phục hồi bằng bụi mạng tinh thể. Nó đạt hiệu năng tương đương cột sống sinh học.</BionicSpine.description>
+  <!-- EN: a bionic spine -->
+  <BionicSpine.labelNoun>một cột sống cơ sinh học</BionicSpine.labelNoun>
+  
+  <!-- EN: bionic stomach -->
+  <BionicStomach.label>dạ dày cơ sinh học</BionicStomach.label>
+  <!-- EN: An installed bionic stomach. A person with this has a much lower chance of getting food poisoning, and is immune to some stomach diseases. An integrated lattice-dust healing system automatically repairs any damage to the artificial organ. It is better than a biological stomach in almost every way. -->
+  <BionicStomach.description>Một chiếc dạ dày cơ sinh học đã được cấy ghép. Người lắp thiết bị này có nguy cơ ngộ độc thực phẩm thấp hơn rất nhiều và miễn nhiễm với một số bệnh về dạ dày. Hệ thống phục hồi bằng bụi mạng tinh thể tích hợp sẽ tự động sửa chữa mọi hư tổn trên cơ quan nhân tạo này. Nó vượt trội hơn hẳn dạ dày sinh học ở hầu hết mọi khía cạnh.</BionicStomach.description>
+  <!-- EN: a bionic stomach -->
+  <BionicStomach.labelNoun>một chiếc dạ dày cơ sinh học</BionicStomach.labelNoun>
+  
+  <!-- EN: bionic tongue -->
+  <BionicTongue.label>lưỡi cơ sinh học</BionicTongue.label>
+  <!-- EN: An installed bionic tongue. Made of synthetic smooth-fibers and connected through a neurogel interface, it can match the performance of a natural tongue in speaking, eating, and tasting. -->
+  <BionicTongue.description>Một chiếc lưỡi cơ sinh học đã được cấy ghép. Được làm từ các sợi tổng hợp trơn mịn và kết nối qua giao diện gel thần kinh, nó có thể đạt hiệu năng ngang với lưỡi tự nhiên trong việc nói, ăn và nếm.</BionicTongue.description>
+  <!-- EN: a bionic tongue -->
+  <BionicTongue.labelNoun>một chiếc lưỡi cơ sinh học</BionicTongue.labelNoun>
+  
+  <!-- EN: death acidifier -->
+  <DeathAcidifier.label>bộ tiết axit khi chết</DeathAcidifier.label>
+  <!-- EN: An installed death acidifier. Upon the user's death, it releases powerful chemicals that dissolve gear in contact with the user's body. It doesn't damage others. -->
+  <DeathAcidifier.description>Một bộ tiết axit khi chết đã được cấy ghép. Ngay khi người dùng chết, nó sẽ giải phóng các hóa chất cực mạnh làm hòa tan trang bị tiếp xúc với cơ thể người đó. Nó không gây hại cho những người xung quanh.</DeathAcidifier.description>
+  <!-- EN: a death acidifier -->
+  <DeathAcidifier.labelNoun>một bộ tiết axit khi chết</DeathAcidifier.labelNoun>
+  
+</LanguageData>

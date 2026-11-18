@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+<!-- EN: bloodfeeder died -->
+  <BloodfeederDied.label>kẻ hút máu đã chết</BloodfeederDied.label>
+  
+  <!-- EN: propagate bloodfeeder gene -->
+  <PropagateBloodfeederGene.label>lan truyền gen kẻ hút máu</PropagateBloodfeederGene.label>
+  
+</LanguageData>

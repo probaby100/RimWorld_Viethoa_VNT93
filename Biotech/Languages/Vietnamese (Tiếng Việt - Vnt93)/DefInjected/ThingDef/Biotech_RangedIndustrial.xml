@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+<!-- EN: toxbomb launcher shell -->
+  <Bullet_ToxbombLauncher.label>đạn súng phóng bom độc</Bullet_ToxbombLauncher.label>
+
+  <!-- EN: flamebow -->
+  <Flamebow.label>cung lửa</Flamebow.label>
+  <!-- EN: A simple short selfbow with a load of incendiary arrows. The arrows carry fuel and an igniter. Upon impact, they spray fuel around and ignite it. -->
+  <Flamebow.description>Một cây cung ngắn đơn giản đi kèm một loạt mũi tên gây cháy. Các mũi tên mang theo nhiên liệu và bộ phận đánh lửa. Khi va chạm, chúng sẽ phun nhiên liệu ra xung quanh rồi kích cháy.</Flamebow.description>
+  <!-- EN: limb -->
+  <Flamebow.tools.limb.label>cánh cung</Flamebow.tools.limb.label>
+  <!-- EN: flamebow -->
+  <Flamebow.verbs.Verb_Shoot.label>cung lửa</Flamebow.verbs.Verb_Shoot.label>
+
+  <!-- EN: toxbomb launcher -->
+  <Gun_ToxbombLauncher.label>súng phóng bom độc</Gun_ToxbombLauncher.label>
+  <!-- EN: A self-loading low-pressure canister launcher loaded with tox bombs. Upon impact, the tox bombs will stick to the ground and release tox gas for several seconds.\n\nTox gas burns the lungs and eyes, causing a temporary shortness of breath and reduction in sight. Continued exposure to tox gas results in toxic buildup which can be lethal. -->
+  <Gun_ToxbombLauncher.description>Một khẩu súng phóng hộp chứa áp suất thấp tự nạp đạn, sử dụng các quả bom độc. Khi va chạm, bom độc sẽ găm xuống đất và tỏa ra khí độc trong vài giây.\n\nKhí độc làm bỏng rát phổi và mắt, gây khó thở tạm thời và suy giảm thị lực. Tiếp xúc liên tục với khí độc sẽ dẫn đến tích tụ độc tố có thể gây chết người.</Gun_ToxbombLauncher.description>
+  <!-- EN: stock -->
+  <Gun_ToxbombLauncher.tools.stock.label>báng súng</Gun_ToxbombLauncher.tools.stock.label>
+  <!-- EN: barrel -->
+  <Gun_ToxbombLauncher.tools.barrel.label>nòng súng</Gun_ToxbombLauncher.tools.barrel.label>
+  <!-- EN: toxbomb launcher -->
+  <Gun_ToxbombLauncher.verbs.Verb_Shoot.label>súng phóng bom độc</Gun_ToxbombLauncher.verbs.Verb_Shoot.label>
+
+  <!-- EN: fire arrow -->
+  <Proj_FireArrow.label>mũi tên lửa</Proj_FireArrow.label>
+
+  <!-- EN: tox grenade -->
+  <Proj_GrenadeTox.label>lựu đạn khí độc</Proj_GrenadeTox.label>
+
+  <!-- EN: tox grenades -->
+  <Weapon_GrenadeTox.label>lựu đạn khí độc</Weapon_GrenadeTox.label>
+  <!-- EN: Grenades loaded with liquified tox gas. Upon landing, they stick to the ground and release tox gas for several seconds.\n\nTox gas burns the lungs and eyes, causing a temporary shortness of breath and reduction in sight. Continued exposure to tox gas results in toxic buildup which can be lethal. -->
+  <Weapon_GrenadeTox.description>Lựu đạn nạp khí độc hóa lỏng. Khi tiếp đất, chúng sẽ găm xuống mặt đất và tỏa ra khí độc trong vài giây.\n\nKhí độc làm bỏng rát phổi và mắt, gây khó thở tạm thời và suy giảm thị lực. Tiếp xúc liên tục với khí độc sẽ dẫn đến tích tụ độc tố có thể gây chết người.</Weapon_GrenadeTox.description>
+  <!-- EN: throw tox grenade -->
+  <Weapon_GrenadeTox.verbs.throw_tox_grenade.label>ném lựu đạn khí độc</Weapon_GrenadeTox.verbs.throw_tox_grenade.label>
+  
+</LanguageData>

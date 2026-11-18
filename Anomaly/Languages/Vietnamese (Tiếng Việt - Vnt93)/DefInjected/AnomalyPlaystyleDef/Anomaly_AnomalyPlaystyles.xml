@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+<!-- EN: ambient horror -->
+  <AmbientHorror.label>nỗi kinh hoàng tiềm ẩn</AmbientHorror.label>
+  <!-- EN: The monolith does not appear. Any Anomaly threat can occur, but Anomaly threats will be rare by default. Good if you want to interact with Anomaly expansion content without it being the focus. Note: The monolith endgame cannot occur in this mode. -->
+  <AmbientHorror.description>Cột đá sẽ không xuất hiện. Bất kỳ mối đe dọa Anomaly nào cũng có thể xảy ra, nhưng mặc định chúng sẽ rất hiếm gặp. Rất phù hợp nếu bạn muốn tương tác với nội dung của bản mở rộng Anomaly mà không biến nó thành trọng tâm chính. Lưu ý: Kết cục cột đá sẽ không thể xảy ra trong chế độ này.</AmbientHorror.description>
+
+  <!-- EN: anomaly incidents disabled -->
+  <Disabled.label>tắt các sự kiện dị thường</Disabled.label>
+  <!-- EN: Anomaly threats do not occur. Good if you don't want to interact with most Anomaly expansion content. -->
+  <Disabled.description>Các mối đe dọa Anomaly sẽ không xảy ra. Phù hợp nếu bạn không muốn tương tác với phần lớn nội dung của bản mở rộng Anomaly.</Disabled.description>
+
+  <!-- EN: standard with monolith -->
+  <Standard.label>tiêu chuẩn kèm cột đá</Standard.label>
+  <!-- EN: The standard Anomaly experience. Anomaly threats are linked to the activation of the void monolith. -->
+  <Standard.description>Trải nghiệm Anomaly tiêu chuẩn. Các mối đe dọa Anomaly gắn liền với quá trình kích hoạt cột đá Hư Không.</Standard.description>
+  
+</LanguageData>

@@ -1,0 +1,105 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+<!-- EN: black -->
+  <Black.label>đen</Black.label>
+  
+  <!-- EN: blue -->
+  <Blue.label>xanh lam</Blue.label>
+  
+  <!-- EN: dark blue -->
+  <DarkBlue.label>xanh lam đậm</DarkBlue.label>
+  
+  <!-- EN: dark green -->
+  <DarkGreen.label>xanh lục đậm</DarkGreen.label>
+  
+  <!-- EN: dark grey -->
+  <DarkGrey.label>xám đậm</DarkGrey.label>
+  
+  <!-- EN: dark mauve -->
+  <DarkMauve.label>tím hoa cà đậm</DarkMauve.label>
+  
+  <!-- EN: dark olive -->
+  <DarkOlive.label>xanh ô liu đậm</DarkOlive.label>
+  
+  <!-- EN: dark orange -->
+  <DarkOrange.label>cam đậm</DarkOrange.label>
+  
+  <!-- EN: dark pink -->
+  <DarkPink.label>hồng đậm</DarkPink.label>
+  
+  <!-- EN: dark purple -->
+  <DarkPurple.label>tím đậm</DarkPurple.label>
+  
+  <!-- EN: dark red -->
+  <DarkRed.label>đỏ đậm</DarkRed.label>
+  
+  <!-- EN: dark sapphire -->
+  <DarkSapphire.label>xanh lam ngọc đậm</DarkSapphire.label>
+  
+  <!-- EN: dark teal -->
+  <DarkTeal.label>xanh ngọc lam đậm</DarkTeal.label>
+  
+  <!-- EN: green -->
+  <Green.label>xanh lục</Green.label>
+  
+  <!-- EN: grey -->
+  <Grey.label>xám</Grey.label>
+  
+  <!-- EN: light blue -->
+  <LightBlue.label>xanh lam nhạt</LightBlue.label>
+  
+  <!-- EN: light green -->
+  <LightGreen.label>xanh lục nhạt</LightGreen.label>
+  
+  <!-- EN: light grey -->
+  <LightGrey.label>xám nhạt</LightGrey.label>
+  
+  <!-- EN: light mauve -->
+  <LightMauve.label>tím hoa cà nhạt</LightMauve.label>
+  
+  <!-- EN: light olive -->
+  <LightOlive.label>xanh ô liu nhạt</LightOlive.label>
+  
+  <!-- EN: light orange -->
+  <LightOrange.label>cam nhạt</LightOrange.label>
+  
+  <!-- EN: light pink -->
+  <LightPink.label>hồng nhạt</LightPink.label>
+  
+  <!-- EN: light purple -->
+  <LightPurple.label>tím nhạt</LightPurple.label>
+  
+  <!-- EN: light red -->
+  <LightRed.label>đỏ nhạt</LightRed.label>
+  
+  <!-- EN: light sapphire -->
+  <LightSapphire.label>xanh lam ngọc nhạt</LightSapphire.label>
+  
+  <!-- EN: light teal -->
+  <LightTeal.label>xanh ngọc lam nhạt</LightTeal.label>
+  
+  <!-- EN: mauve -->
+  <Mauve.label>tím hoa cà</Mauve.label>
+  
+  <!-- EN: olive -->
+  <Olive.label>xanh ô liu</Olive.label>
+  
+  <!-- EN: orange -->
+  <Orange.label>cam</Orange.label>
+  
+  <!-- EN: pink -->
+  <Pink.label>hồng</Pink.label>
+  
+  <!-- EN: purple -->
+  <Purple.label>tím</Purple.label>
+  
+  <!-- EN: red -->
+  <Red.label>đỏ</Red.label>
+  
+  <!-- EN: sapphire -->
+  <Sapphire.label>xanh lam ngọc</Sapphire.label>
+  
+  <!-- EN: teal -->
+  <Teal.label>xanh ngọc lam</Teal.label>
+  
+</LanguageData>

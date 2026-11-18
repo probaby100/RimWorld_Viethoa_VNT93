@@ -1,0 +1,412 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+<!-- EN: beer brewing -->
+  <Brewing.label>ủ bia</Brewing.label>
+  <!-- EN: Build a brewery and fermenting vats to transform hops into tasty, tasty beer. -->
+  <Brewing.description>Xây dựng bàn ủ bia và thùng lên men để chế biến hoa bia thành thứ bia thơm ngon hảo hạng.</Brewing.description>
+  <!-- EN:
+    <li>subject->brewing</li>
+    <li>subject_story->brewed a unique stout that became famous across the system</li>
+    <li>subject_story->retired to run a public house on an animal world</li>
+    <li>subject_story->specialized in climate-controlled fermentation techniques</li>
+    <li>subject_gerund->constructing breweries</li>
+    <li>subject_gerund->brewing beer</li>
+  -->
+  <Brewing.generalRules.rulesStrings>
+    <li>subject->việc ủ bia</li>
+    <li>subject_story->đã ủ ra một loại bia đen độc nhất vô nhị nổi danh khắp hệ sao</li>
+    <li>subject_story->đã nghỉ hưu để mở một quán rượu trên một thế giới động vật</li>
+    <li>subject_story->đã chuyên tâm nghiên cứu các kỹ thuật lên men kiểm soát khí hậu</li>
+    <li>subject_gerund->xây dựng bàn ủ bia</li>
+    <li>subject_gerund->ủ bia</li>
+  </Brewing.generalRules.rulesStrings>
+  
+  <!-- EN: carpet-making -->
+  <CarpetMaking.label>dệt thảm</CarpetMaking.label>
+  <!-- EN: Weave beautiful carpets from cloth. -->
+  <CarpetMaking.description>Dệt những tấm thảm tuyệt đẹp từ vải.</CarpetMaking.description>
+  <!-- EN:
+    <li>subject->carpet-making</li>
+    <li>subject_story->learned to weave carpets from hair, for a distant Emperor</li>
+    <li>subject_story->left behind an unparalleled collection of carpets and tapestries</li>
+    <li>subject_story->settled on a medieval moon, where the carpetweaving craft was truly appreciated</li>
+    <li>subject_gerund->weaving carpets</li>
+  -->
+  <CarpetMaking.generalRules.rulesStrings>
+    <li>subject->nghề dệt thảm</li>
+    <li>subject_story->đã học cách dệt thảm từ lông tóc cho một vị Hoàng Đế phương xa</li>
+    <li>subject_story->đã để lại một bộ sưu tập thảm trải sàn và thảm treo tường vô song</li>
+    <li>subject_story->đã định cư trên một mặt trăng thời trung cổ, nơi nghề thủ công dệt thảm thực sự được trân trọng</li>
+    <li>subject_gerund->dệt thảm</li>
+  </CarpetMaking.generalRules.rulesStrings>
+  
+  <!-- EN: cocoa -->
+  <Cocoa.label>ca cao</Cocoa.label>
+  <!-- EN: Sow cocoa trees to create your own delicious chocolate. Eating chocolate fulfills the need for recreation and it's a valuable trade good too. -->
+  <Cocoa.description>Gieo trồng cây ca cao để tự làm ra sô cô la thơm ngon. Ăn sô cô la giúp thỏa mãn nhu cầu giải trí và cũng là một mặt hàng giao thương giá trị.</Cocoa.description>
+  <!-- EN:
+    <li>subject->cocoa</li>
+    <li>subject->chocolate</li>
+    <li>subject_story->became obsessed with chocolate and had to be restrained</li>
+    <li>subject_story->studied the fermentation process of cocoa for a thesis</li>
+    <li>subject_story->set up the best chocolate shop in the sector</li>
+    <li>subject_gerund->producing chocolate</li>
+    <li>subject_gerund->cultivating cocoa</li>
+  -->
+  <Cocoa.generalRules.rulesStrings>
+    <li>subject->ca cao</li>
+    <li>subject->sô cô la</li>
+    <li>subject_story->đã trở nên nghiện sô cô la đến mức phải bị kiềm chế</li>
+    <li>subject_story->đã nghiên cứu quá trình lên men của ca cao cho một bài luận văn</li>
+    <li>subject_story->đã mở tiệm sô cô la ngon nhất trong khu vực không gian</li>
+    <li>subject_gerund->sản xuất sô cô la</li>
+    <li>subject_gerund->trồng ca cao</li>
+  </Cocoa.generalRules.rulesStrings>
+  
+  <!-- EN: complex clothing -->
+  <ComplexClothing.label>trang phục phức tạp</ComplexClothing.label>
+  <!-- EN: Tailor complicated garments like pants, dusters, and cowboy hats. -->
+  <ComplexClothing.description>May đo những bộ trang phục phức tạp như quần dài, áo choàng dài viễn tây và mũ cao bồi.</ComplexClothing.description>
+  <!-- EN:
+    <li>subject->complex tailoring</li>
+    <li>subject_story->tailored hard-wearing clothes for urbworld cityfolk</li>
+    <li>subject_story->would relax by sewing and telling stories to the village children</li>
+    <li>subject_story->learned to craft clothing to be worn at [ANYPAWN_possessive] troupe's grand performances</li>
+    <li>subject_gerund->tailoring complex clothes</li>
+  -->
+  <ComplexClothing.generalRules.rulesStrings>
+    <li>subject->nghề may phức tạp</li>
+    <li>subject_story->đã may đo những bộ quần áo bền chắc cho cư dân ở các thế giới đô thị đặc</li>
+    <li>subject_story->thường thư giãn bằng cách khâu vá và kể chuyện cho lũ trẻ trong làng</li>
+    <li>subject_story->đã học cách chế tác trang phục để mặc trong những buổi diễn lớn của đoàn kịch [ANYPAWN_possessive]</li>
+    <li>subject_gerund->may đo trang phục phức tạp</li>
+  </ComplexClothing.generalRules.rulesStrings>
+<!-- EN: complex furniture -->
+  <ComplexFurniture.label>nội thất phức tạp</ComplexFurniture.label>
+  <!-- EN: Build complex furniture like beds, end tables, dining chairs, armchairs, dressers, tool cabinets, billiards tables, and poker tables, vents, sarcophagi, and more. -->
+  <ComplexFurniture.description>Xây dựng các món nội thất phức tạp như giường, tủ đầu giường, ghế ăn, ghế bành, tủ ngăn kéo, tủ dụng cụ, bàn bi-a, bàn bài poker, lỗ thông hơi, quan tài đá và nhiều thứ khác.</ComplexFurniture.description>
+  <!-- EN:
+    <li>subject->carpentry</li>
+    <li>subject_story->studied woodcarving under a master carpenter</li>
+    <li>subject_story->built a town of log-cabins singlehandedly</li>
+    <li>subject_story->established a factory, selling high-quality furniture to passing traders</li>
+    <li>subject_gerund->building complex furniture</li>
+  -->
+  <ComplexFurniture.generalRules.rulesStrings>
+    <li>subject->nghề mộc</li>
+    <li>subject_story->đã theo học điêu khắc gỗ dưới sự chỉ dạy của một bậc thầy thợ mộc</li>
+    <li>subject_story->đã một mình dựng nên cả một thị trấn toàn nhà gỗ</li>
+    <li>subject_story->đã thành lập một xưởng sản xuất, bán đồ nội thất chất lượng cao cho các thương nhân đi ngang qua</li>
+    <li>subject_gerund->xây dựng nội thất phức tạp</li>
+  </ComplexFurniture.generalRules.rulesStrings>
+  
+  <!-- EN: devilstrand -->
+  <Devilstrand.label>nấm sợi quỷ</Devilstrand.label>
+  <!-- EN: Plant devilstrand, a slow-growing mushroom that yields an exceptionally tough, heat-resistant plant fiber. -->
+  <Devilstrand.description>Trồng nấm sợi quỷ, một loài nấm phát triển chậm nhưng cho ra loại sợi thực vật cực kỳ bền dai và chịu nhiệt.</Devilstrand.description>
+  <!-- EN:
+    <li>subject->devilstrand cultivation</li>
+    <li>subject_story->used devilstrand as a natural firebreak</li>
+    <li>subject_story->established the techniques for cultivating devilstrand easily</li>
+    <li>subject_story->became obsessed with mushrooms and became the self-declared Princess of [ANYPAWN_possessive] kingdom</li>
+    <li>subject_gerund->cultivating devilstrand</li>
+  -->
+  <Devilstrand.generalRules.rulesStrings>
+    <li>subject->việc trồng nấm sợi quỷ</li>
+    <li>subject_story->đã sử dụng nấm sợi quỷ làm vành đai chống cháy tự nhiên</li>
+    <li>subject_story->đã thiết lập các kỹ thuật giúp việc trồng nấm sợi quỷ trở nên dễ dàng</li>
+    <li>subject_story->đã trở nên ám ảnh với các loài nấm và tự xưng là Công chúa của vương quốc [ANYPAWN_possessive]</li>
+    <li>subject_gerund->trồng nấm sợi quỷ</li>
+  </Devilstrand.generalRules.rulesStrings>
+  
+  <!-- EN: drug production -->
+  <DrugProduction.label>sản xuất chất kích thích</DrugProduction.label>
+  <!-- EN: Build a drug lab for basic drug synthesis. Further research is required to make specific drugs. -->
+  <DrugProduction.description>Xây dựng bàn bào chế chất kích thích để tổng hợp chất kích thích cơ bản. Cần nghiên cứu thêm để chế tạo các loại chất kích thích chuyên biệt.</DrugProduction.description>
+  <!-- EN:
+    <li>subject->drug production</li>
+    <li>subject->drug synthesis</li>
+    <li>subject_story->worked in an asteroid lab on the edge of populated space</li>
+    <li>subject_story->learned how to craft drugs from recycled chemicals, leading to many years spent in prison</li>
+    <li>subject_story->worked as a chemist, but slipped into peddling illegal drugs on the side</li>
+    <li>subject_gerund->building drug labs</li>
+    <li>subject_gerund->producing drugs</li>
+  -->
+  <DrugProduction.generalRules.rulesStrings>
+    <li>subject->sản xuất chất kích thích</li>
+    <li>subject->tổng hợp chất kích thích</li>
+    <li>subject_story->đã làm việc trong một phòng thí nghiệm trên tiểu hành tinh ở rìa không gian có người sinh sống</li>
+    <li>subject_story->đã học cách bào chế chất kích thích từ hóa chất tái chế, dẫn đến nhiều năm phải ngồi tù</li>
+    <li>subject_story->từng làm nhà hóa học, nhưng sau đó lén lút buôn bán thêm chất kích thích trái phép</li>
+    <li>subject_gerund->xây dựng bàn bào chế chất kích thích</li>
+    <li>subject_gerund->sản xuất chất kích thích</li>
+  </DrugProduction.generalRules.rulesStrings>
+  
+  <!-- EN: go-juice production -->
+  <GoJuiceProduction.label>sản xuất Go-juice</GoJuiceProduction.label>
+  <!-- EN: Produce go-juice, a synthetic combat-performance-enhancing drug which improves shooting, melee, and movement ability, and dulls pain. -->
+  <GoJuiceProduction.description>Sản xuất Go-juice, một loại chất kích thích tổng hợp giúp tăng cường hiệu năng chiến đấu, cải thiện khả năng bắn súng, cận chiến, di chuyển và làm tê liệt cảm giác đau.</GoJuiceProduction.description>
+  <!-- EN:
+    <li>subject->go-juice production</li>
+    <li>subject_story->was expelled for taking go-juice during team sports matches</li>
+    <li>subject_story->found go-juice massively increased productivity in mines and lumberyards</li>
+    <li>subject_story->never went on a mission without go-juice or juggernaut in a pocket</li>
+    <li>subject_gerund->synthesizing go-juice</li>
+  -->
+  <GoJuiceProduction.generalRules.rulesStrings>
+    <li>subject->sản xuất Go-juice</li>
+    <li>subject_story->đã bị đuổi học vì sử dụng Go-juice trong các trận thi đấu thể thao đồng đội</li>
+    <li>subject_story->đã nhận ra rằng Go-juice giúp tăng vượt bậc năng suất trong các hầm mỏ và bãi khai thác gỗ</li>
+    <li>subject_story->chưa bao giờ lên đường làm nhiệm vụ mà thiếu Go-juice hoặc huyết thanh cường lực Juggernaut trong túi</li>
+    <li>subject_gerund->tổng hợp Go-juice</li>
+  </GoJuiceProduction.generalRules.rulesStrings>
+  
+  <!-- EN: greatbow -->
+  <Greatbow.label>cung lớn</Greatbow.label>
+  <!-- EN: Craft greatbows for killing enemies at great range. -->
+  <Greatbow.description>Chế tác những cây cung lớn để tiêu diệt kẻ địch ở khoảng cách rất xa.</Greatbow.description>
+  <!-- EN:
+    <li>subject->greatbows</li>
+    <li>subject_story->fired an arrow right through the iron helmet of a feudal king</li>
+    <li>subject_story->hunted muffalos for their fur on a feral world</li>
+    <li>subject_story->lived alone in the greenwood, a hail of arrows greeting anyone who approached within a mile of its edge</li>
+    <li>subject_gerund->crafting greatbows</li>
+  -->
+  <Greatbow.generalRules.rulesStrings>
+    <li>subject->cung lớn</li>
+    <li>subject_story->đã bắn một mũi tên xuyên thẳng qua chiếc mũ sắt của một vị vua phong kiến</li>
+    <li>subject_story->đã săn bắt bò Muffalo để lấy lông trên một thế giới hoang dã</li>
+    <li>subject_story->đã sống đơn độc trong khu rừng xanh, chào đón bất kỳ ai bén mảng tới rìa rừng trong phạm vi một dặm bằng một cơn mưa tên</li>
+    <li>subject_gerund->chế tác cung lớn</li>
+  </Greatbow.generalRules.rulesStrings>
+<!-- EN: long blades -->
+  <LongBlades.label>vũ khí lưỡi dài</LongBlades.label>
+  <!-- EN: Craft longswords and spears. -->
+  <LongBlades.description>Rèn kiếm dài và giáo dài.</LongBlades.description>
+  <!-- EN:
+    <li>subject->medieval weaponry</li>
+    <li>subject_story->rode with the Betaduke's Fifth Light Cavalry as they conquered the sector</li>
+    <li>subject_story->was enslaved as a weaponsmith beneath the arena on an iron age planet</li>
+    <li>subject_story->trained the hoplites on a warworld to use their weapons' reach</li>
+    <li>subject_gerund->smithing medieval weapons</li>
+  -->
+  <LongBlades.generalRules.rulesStrings>
+    <li>subject->vũ khí thời trung cổ</li>
+    <li>subject_story->đã cùng Kỵ Binh Nhẹ Thứ Năm của Công tước Beta chinh phạt khu vực không gian này</li>
+    <li>subject_story->từng bị bắt làm nô lệ rèn vũ khí bên dưới đấu trường trên một hành tinh thời kỳ đồ sắt</li>
+    <li>subject_story->đã huấn luyện các bộ binh hạng nặng trên một thế giới chiến tranh cách tận dụng tầm với của vũ khí</li>
+    <li>subject_gerund->rèn vũ khí thời trung cổ</li>
+  </LongBlades.generalRules.rulesStrings>
+  
+  <!-- EN: passive cooler -->
+  <PassiveCooler.label>máy làm mát thụ động</PassiveCooler.label>
+  <!-- EN: Make passive coolers, to cool indoor spaces without using electricity. -->
+  <PassiveCooler.description>Chế tạo máy làm mát thụ động để làm mát không gian trong nhà mà không cần dùng đến điện.</PassiveCooler.description>
+  <!-- EN:
+    <li>subject->evaporation</li>
+    <li>subject->passive coolers</li>
+    <li>subject_story->moved to a sweltering tropical world and developed unique techniques for staying cool</li>
+    <li>subject_story->researched primitive techniques for cooling areas in the comfort of a coreworld's libraries</li>
+    <li>subject_story->noticed, on the shores of an oceanic planet, that it was cooler where the sea spray settled</li>
+    <li>subject_gerund->building passive coolers</li>
+  -->
+  <PassiveCooler.generalRules.rulesStrings>
+    <li>subject->sự bay hơi</li>
+    <li>subject->máy làm mát thụ động</li>
+    <li>subject_story->đã chuyển đến một thế giới nhiệt đới oi bức và phát triển những kỹ thuật giữ mát độc đáo</li>
+    <li>subject_story->đã nghiên cứu các kỹ thuật làm mát sơ khai trong sự tiện nghi của các thư viện trên một thế giới cốt lõi</li>
+    <li>subject_story->đã nhận thấy trên bờ biển của một hành tinh đại dương rằng những nơi hơi nước biển đọng lại luôn mát mẻ hơn</li>
+    <li>subject_gerund->chế tạo máy làm mát thụ động</li>
+  </PassiveCooler.generalRules.rulesStrings>
+  
+  <!-- EN: pemmican -->
+  <Pemmican.label>thịt khô Pemmican</Pemmican.label>
+  <!-- EN: Make pemmican, a preserved mixture of meat and plant matter that doesn't go bad for a long time. Great for traveling. -->
+  <Pemmican.description>Làm thịt khô Pemmican, một hỗn hợp bảo quản gồm thịt và thực vật để được rất lâu mà không bị hỏng. Rất tuyệt vời cho những chuyến đi xa.</Pemmican.description>
+  <!-- EN:
+    <li>subject->pemmican production</li>
+    <li>subject_story->mastered pemmican production during a long pilgrimage to the planet's Spire</li>
+    <li>subject_story->survived solely on pemmican when a passenger liner crashed on a glassworld</li>
+    <li>subject_story->taught pemmican production to feral tribes</li>
+    <li>subject_gerund->making pemmican</li>
+  -->
+  <Pemmican.generalRules.rulesStrings>
+    <li>subject->việc làm thịt khô Pemmican</li>
+    <li>subject_story->đã thành thạo việc làm thịt khô Pemmican trong một chuyến hành hương dài tới Ngọn Tháp của hành tinh</li>
+    <li>subject_story->đã sống sót chỉ nhờ thịt khô Pemmican khi một tàu chở khách bị rơi xuống một thế giới thủy tinh</li>
+    <li>subject_story->đã dạy cách làm thịt khô Pemmican cho các bộ lạc hoang dã</li>
+    <li>subject_gerund->làm thịt khô Pemmican</li>
+  </Pemmican.generalRules.rulesStrings>
+  
+  <!-- EN: penoxycyline production -->
+  <PenoxycylineProduction.label>sản xuất Penoxycyline</PenoxycylineProduction.label>
+  <!-- EN: Produce penoxycyline, a disease prevention drug which blocks plague, malaria, and more before they start. -->
+  <PenoxycylineProduction.description>Sản xuất Penoxycyline, một loại thuốc phòng bệnh giúp ngăn chặn dịch hạch, sốt rét và nhiều bệnh khác ngay từ trước khi chúng khởi phát.</PenoxycylineProduction.description>
+  <!-- EN:
+    <li>subject->penoxycyline production</li>
+    <li>subject_story->lectured to the United Planets about preventative medicine</li>
+    <li>subject_story->was driven out of Dawn Falls as a quack, for selling a medicine that "doesn't do anything"</li>
+    <li>subject_story->prevented an outbreak of malaria from spreading through careful penoxycyline dosage</li>
+    <li>subject_gerund->synthesizing penoxycyline</li>
+  -->
+  <PenoxycylineProduction.generalRules.rulesStrings>
+    <li>subject->sản xuất Penoxycyline</li>
+    <li>subject_story->đã diễn thuyết trước Liên Minh Các Hành Tinh về y học dự phòng</li>
+    <li>subject_story->đã bị đuổi khỏi Dawn Falls như một lang băm chỉ vì bán thứ thuốc "chẳng có tác dụng gì"</li>
+    <li>subject_story->đã ngăn chặn một đợt bùng phát dịch sốt rét lây lan nhờ chia liều Penoxycyline cẩn trọng</li>
+    <li>subject_gerund->tổng hợp Penoxycyline</li>
+  </PenoxycylineProduction.generalRules.rulesStrings>
+  
+  <!-- EN: plate armor -->
+  <PlateArmor.label>giáp tấm</PlateArmor.label>
+  <!-- EN: Smith suits of plate armor from metal or wood. This heavy armor noticeably slows movement, but protects very effectively. -->
+  <PlateArmor.description>Rèn những bộ giáp tấm từ kim loại hoặc gỗ. Loại giáp nặng này làm chậm tốc độ di chuyển rõ rệt, nhưng bảo vệ cực kỳ hiệu quả.</PlateArmor.description>
+  <!-- EN:
+    <li>subject->plate armor</li>
+    <li>subject_story->crafted armor from scrap, when the authorities surrounded [ANYPAWN_possessive] family's shack</li>
+    <li>subject_story->became known as the Green Smith, when moss grew on the wooden armor</li>
+    <li>subject_story->started the first armorworker's collective on an urbworld</li>
+    <li>subject_gerund->smithing plate armor</li>
+  -->
+  <PlateArmor.generalRules.rulesStrings>
+    <li>subject->giáp tấm</li>
+    <li>subject_story->đã chế tác giáp từ phế liệu khi chính quyền bao vây căn chòi của gia đình [ANYPAWN_possessive]</li>
+    <li>subject_story->được biết đến với biệt danh Thợ Rèn Xanh khi rêu mọc phủ lên bộ giáp bằng gỗ</li>
+    <li>subject_story->đã sáng lập nghiệp đoàn thợ rèn giáp đầu tiên trên một thế giới đô thị đặc</li>
+    <li>subject_gerund->rèn giáp tấm</li>
+  </PlateArmor.generalRules.rulesStrings>
+<!-- EN: psychite refining -->
+  <PsychiteRefining.label>tinh chế Psychite</PsychiteRefining.label>
+  <!-- EN: Refine psychoid leaves into flake and yayo, different forms of the euphoric psychite drug. -->
+  <PsychiteRefining.description>Tinh chế lá Psychoid thành Flake và Yayo, những dạng khác nhau của chất kích thích gây hưng phấn Psychite.</PsychiteRefining.description>
+  <!-- EN:
+    <li>subject->psychite production</li>
+    <li>subject_story->used [ANYPAWN_possessive] university job as cover for [ANYPAWN_possessive] drug-dealing</li>
+    <li>subject_story->started a commune where low-dose flake was mixed into the food</li>
+    <li>subject_story->campaigned for the legalisation of yayo on a nearby urbworld</li>
+    <li>subject_gerund->refining psychite</li>
+  -->
+  <PsychiteRefining.generalRules.rulesStrings>
+    <li>subject->sản xuất chất kích thích Psychite</li>
+    <li>subject_story->đã dùng công việc giảng dạy tại trường đại học [ANYPAWN_possessive] làm vỏ bọc cho hoạt động buôn bán chất kích thích [ANYPAWN_possessive]</li>
+    <li>subject_story->đã lập nên một cộng đồng nơi người ta trộn liều nhẹ Flake vào thức ăn</li>
+    <li>subject_story->đã vận động hành lang để hợp pháp hóa Yayo trên một thế giới đô thị đặc lân cận</li>
+    <li>subject_gerund->tinh chế Psychite</li>
+  </PsychiteRefining.generalRules.rulesStrings>
+  
+  <!-- EN: psychoid brewing -->
+  <PsychoidBrewing.label>pha chế lá psychoid</PsychoidBrewing.label>
+  <!-- EN: Prepare psychoid leaves into a mildly euphoria-inducing and addictive tea at the campfire or cooking stove. -->
+  <PsychoidBrewing.description>Chế biến lá Psychoid thành một loại trà gây nghiện và mang lại cảm giác hưng phấn nhẹ tại lửa trại hoặc bếp nấu.</PsychoidBrewing.description>
+  <!-- EN:
+    <li>subject->psychoid</li>
+    <li>subject_story->joined a short-lived psychoid commune on a cult world</li>
+    <li>subject_story->experimented with psychoid to help traumatized soldiers</li>
+    <li>subject_story->legalized psychoid for mass production across several coreworlds, when [ANYPAWN_pronoun] had the power to do so</li>
+    <li>subject_gerund->brewing psychoid</li>
+  -->
+  <PsychoidBrewing.generalRules.rulesStrings>
+    <li>subject->cây Psychoid</li>
+    <li>subject_story->đã gia nhập một công xã Psychoid tồn tại ngắn ngủi trên một thế giới cuồng giáo</li>
+    <li>subject_story->đã thử nghiệm Psychoid để giúp đỡ những người lính bị sang chấn tâm lý</li>
+    <li>subject_story->đã hợp pháp hóa việc sản xuất hàng loạt Psychoid trên nhiều thế giới cốt lõi khi [ANYPAWN_pronoun] nắm giữ quyền lực trong tay</li>
+    <li>subject_gerund->pha chế lá Psychoid</li>
+  </PsychoidBrewing.generalRules.rulesStrings>
+  
+  <!-- EN: recurve bow -->
+  <RecurveBow.label>cung cong</RecurveBow.label>
+  <!-- EN: Build the recurve bow, an effective and inexpensive ranged weapon. -->
+  <RecurveBow.description>Chế tạo cung cong, một loại vũ khí tầm xa hiệu quả và ít tốn kém.</RecurveBow.description>
+  <!-- EN:
+    <li>subject->bowyery</li>
+    <li>subject->bow-making</li>
+    <li>subject_story->tracked a rabid boomalope for four days before killing it with a single arrow</li>
+    <li>subject_story->settled near a yew forest to secure the perfect materials for bows</li>
+    <li>subject_story->raised the colony children as hunter-gatherers, with every one a master archer</li>
+    <li>subject_gerund->crafting bows</li>
+  -->
+  <RecurveBow.generalRules.rulesStrings>
+    <li>subject->nghề làm cung</li>
+    <li>subject->chế tạo cung tên</li>
+    <li>subject_story->đã lần theo dấu vết của một con Boomalope nổi điên suốt bốn ngày trước khi hạ gục nó chỉ bằng một mũi tên duy nhất</li>
+    <li>subject_story->đã định cư gần một khu rừng thủy tùng để đảm bảo nguồn nguyên liệu hoàn hảo cho việc làm cung</li>
+    <li>subject_story->đã nuôi dạy lũ trẻ trong khu thuộc địa thành những thợ săn hái lượm, đứa nào cũng là một cung thủ bậc thầy</li>
+    <li>subject_gerund->chế tác cung tên</li>
+  </RecurveBow.generalRules.rulesStrings>
+  
+  <!-- EN: smithing -->
+  <Smithing.label>rèn đúc</Smithing.label>
+  <!-- EN: Build smithies for crafting metal weapons like knives, gladii, and maces. Work metal into clean, beautiful floor tiles. -->
+  <Smithing.description>Xây dựng lò rèn để chế tác vũ khí kim loại như dao, kiếm ngắn Gladius và chùy gai. Gia công kim loại thành những viên gạch lát sàn sạch sẽ và đẹp mắt.</Smithing.description>
+  <!-- EN:
+    <li>subject->blacksmithing</li>
+    <li>subject_story->settled in a medieval hamlet and mastered simple metal crafting</li>
+    <li>subject_story->built glitterworld smithies for the Renaissance reenactment guilds</li>
+    <li>subject_gerund->smithing</li>
+  -->
+  <Smithing.generalRules.rulesStrings>
+    <li>subject->nghề rèn sắt</li>
+    <li>subject_story->đã định cư tại một ngôi làng thời trung cổ và tinh thông nghệ thuật rèn kim loại đơn giản</li>
+    <li>subject_story->đã xây dựng những lò rèn trên thế giới hào nhoáng cho các hội tái hiện thời Phục Hưng</li>
+    <li>subject_gerund->rèn đúc</li>
+  </Smithing.generalRules.rulesStrings>
+  
+  <!-- EN: stonecutting -->
+  <Stonecutting.label>cắt đá</Stonecutting.label>
+  <!-- EN: Cut rock chunks into stone blocks for use in construction. Build beautiful stone tile floors or ugly concrete walkways. -->
+  <Stonecutting.description>Cắt đá tảng thành gạch đá để sử dụng trong xây dựng. Lát những sàn gạch đá tuyệt đẹp hoặc làm các lối đi bê tông thô kệch.</Stonecutting.description>
+  <!-- EN:
+    <li>subject->masonry</li>
+    <li>subject_story->was the first in a line of temple designers, all sharing the same name</li>
+    <li>subject_story->developed unique techniques for cutting the hardest rock with basic tools</li>
+    <li>subject_story->tiled the entirety of the viceroy's palace on a medieval world</li>
+    <li>subject_gerund->stonecutting</li>
+    <li>subject_gerund->cutting stones</li>
+  -->
+  <Stonecutting.generalRules.rulesStrings>
+    <li>subject->nghề nề đá</li>
+    <li>subject_story->là người đầu tiên trong dòng tộc các kiến trúc sư đền đài, tất cả đều mang cùng một tên gọi</li>
+    <li>subject_story->đã phát triển các kỹ thuật độc đáo để cắt loại đá cứng nhất chỉ với những dụng cụ thô sơ</li>
+    <li>subject_story->đã lát gạch toàn bộ cung điện của phó vương trên một thế giới thời trung cổ</li>
+    <li>subject_gerund->cắt đá</li>
+    <li>subject_gerund->đẽo đá</li>
+  </Stonecutting.generalRules.rulesStrings>
+<!-- EN: tree sowing -->
+  <TreeSowing.label>gieo trồng cây</TreeSowing.label>
+  <!-- EN: Sow the local biome's natural trees in your fields. -->
+  <TreeSowing.description>Gieo trồng các loài cây tự nhiên của quần xã sinh vật địa phương trên ruộng của bạn.</TreeSowing.description>
+  <!-- EN:
+    <li>subject->tree sowing</li>
+    <li>subject_story->propagated trees across a long-dead planetoid, trying to bring life back</li>
+    <li>subject_story->published a paper about maintaining natural ecosystems</li>
+    <li>subject_story->worked in a tree nursery on an animal world</li>
+    <li>subject_gerund->sowing trees</li>
+  -->
+  <TreeSowing.generalRules.rulesStrings>
+    <li>subject->việc gieo trồng cây</li>
+    <li>subject_story->đã nhân giống cây cối khắp một tiểu hành tinh hoang vắng từ lâu để cố gắng mang sự sống trở lại</li>
+    <li>subject_story->đã công bố một bài báo về việc duy trì các hệ sinh thái tự nhiên</li>
+    <li>subject_story->đã làm việc trong một vườn ươm cây trên một thế giới động vật</li>
+    <li>subject_gerund->gieo trồng cây</li>
+  </TreeSowing.generalRules.rulesStrings>
+  
+  <!-- EN: wake-up production -->
+  <WakeUpProduction.label>sản xuất Wake-up</WakeUpProduction.label>
+  <!-- EN: Synthesize wake-up, a work performance-enhancing drug which replaces the need for sleep. -->
+  <WakeUpProduction.description>Tổng hợp Wake-up, một loại chất kích thích tăng cường hiệu suất làm việc giúp thay thế nhu cầu ngủ.</WakeUpProduction.description>
+  <!-- EN:
+    <li>subject->wake-up production</li>
+    <li>subject_story->tried to overcome caffeine addiction by taking wake-up</li>
+    <li>subject_story->treated narcoleptics and sleepwalkers with carefully timed wake-up doses</li>
+    <li>subject_story->moved everyone to the dark side of an asteroid and used wake-up to maintain their biorhythms</li>
+    <li>subject_gerund->synthesizing wake-up</li>
+  -->
+  <WakeUpProduction.generalRules.rulesStrings>
+    <li>subject->sản xuất Wake-up</li>
+    <li>subject_story->đã cố gắng vượt qua cơn nghiện caffeine bằng cách dùng Wake-up</li>
+    <li>subject_story->đã điều trị cho những người mắc chứng ngủ rũ và mộng du bằng các liều Wake-up được căn giờ cẩn thận</li>
+    <li>subject_story->đã chuyển mọi người đến vùng tối của một tiểu hành tinh và dùng Wake-up để duy trì nhịp sinh học của họ</li>
+    <li>subject_gerund->tổng hợp Wake-up</li>
+  </WakeUpProduction.generalRules.rulesStrings>
+  
+</LanguageData>

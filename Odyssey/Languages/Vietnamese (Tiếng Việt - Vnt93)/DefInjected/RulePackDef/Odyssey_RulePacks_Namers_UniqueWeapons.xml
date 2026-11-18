@@ -1,0 +1,122 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+<!-- EN:
+    <li>r_weapon_name(p=2)->[weapon_adjective] [weapon_noun]</li>
+    <li>r_weapon_name(p=0.5)->The [weapon_type] of [badass_concept]</li>
+    <li>r_weapon_name(p=0.5)->The [weapon_adjective] [weapon_type]</li>
+    <li>r_weapon_name(p=0.5)->[badass_concept]'s [weapon_type]</li>
+    <li>r_weapon_name(p=0.3)->[ANYPAWN_nameIndef]'s [weapon_noun]</li>
+    <li>r_weapon_name(p=0.3)->[ANYPAWN_nameIndef]'s [weapon_adjective] [weapon_noun]</li>
+    <li>r_weapon_name(p=0.3)->The [badass_concept] of [ANYPAWN_nameIndef]</li>
+    <li>weapon_noun(p=2)->[weapon_type]</li>
+    <li>weapon_noun->[badass_noun]</li>
+    <li>weapon_noun->[badass_concept]</li>
+    <li>weapon_adjective(p=2)->[trait_adjective]</li>
+    <li>weapon_adjective->[badass_adjective]</li>
+    <li>badass_adjective->grim</li>
+    <li>badass_adjective->eternal</li>
+    <li>badass_adjective->night</li>
+    <li>badass_adjective->grave</li>
+    <li>badass_adjective->exceptional</li>
+    <li>badass_adjective->deadly</li>
+    <li>badass_adjective->infamous</li>
+    <li>badass_adjective->custom</li>
+    <li>badass_adjective->deadly</li>
+    <li>badass_adjective->thunderous</li>
+    <li>badass_adjective->cursed</li>
+    <li>badass_adjective->great</li>
+    <li>badass_noun->reaper</li>
+    <li>badass_noun->end</li>
+    <li>badass_noun->howl</li>
+    <li>badass_noun->tempest</li>
+    <li>badass_noun->phantom</li>
+    <li>badass_noun->widow</li>
+    <li>badass_noun->titan</li>
+    <li>badass_noun->juggernaut</li>
+    <li>badass_noun->serpent</li>
+    <li>badass_noun->anvil</li>
+    <li>badass_noun->killer</li>
+    <li>badass_noun->lover</li>
+    <li>badass_noun->beast</li>
+    <li>badass_noun->fang</li>
+    <li>badass_noun->arm</li>
+    <li>badass_noun->horn</li>
+    <li>badass_concept->justice</li>
+    <li>badass_concept->revenge</li>
+    <li>badass_concept->vengeance</li>
+    <li>badass_concept->pain</li>
+    <li>badass_concept->agony</li>
+    <li>badass_concept->torment</li>
+    <li>badass_concept->legend</li>
+    <li>badass_concept->delight</li>
+    <li>badass_concept->regret</li>
+    <li>badass_concept->pride</li>
+    <li>badass_concept->conceit</li>
+    <li>badass_concept->honor</li>
+    <li>badass_concept->fury</li>
+    <li>badass_concept->reckoning</li>
+    <li>badass_concept->serenity</li>
+    <li>badass_concept->love</li>
+    <li>badass_concept->laughter</li>
+  -->
+  <NamerUniqueWeapon.rulePack.rulesStrings>
+    <li>r_weapon_name(p=2)->[weapon_noun] [weapon_adjective]</li>
+    <li>r_weapon_name(p=0.5)->[weapon_type] của [badass_concept]</li>
+    <li>r_weapon_name(p=0.5)->[weapon_type] [weapon_adjective]</li>
+    <li>r_weapon_name(p=0.5)->[weapon_type] [badass_concept]</li>
+    <li>r_weapon_name(p=0.3)->[weapon_noun] của [ANYPAWN_nameIndef]</li>
+    <li>r_weapon_name(p=0.3)->[weapon_noun] [weapon_adjective] của [ANYPAWN_nameIndef]</li>
+    <li>r_weapon_name(p=0.3)->[badass_concept] của [ANYPAWN_nameIndef]</li>
+    <li>weapon_noun(p=2)->[weapon_type]</li>
+    <li>weapon_noun->[badass_noun]</li>
+    <li>weapon_noun->[badass_concept]</li>
+    <li>weapon_adjective(p=2)->[trait_adjective]</li>
+    <li>weapon_adjective->[badass_adjective]</li>
+    <li>badass_adjective->U Ám</li>
+    <li>badass_adjective->Vĩnh Cửu</li>
+    <li>badass_adjective->Bóng Đêm</li>
+    <li>badass_adjective->Nấm Mồ</li>
+    <li>badass_adjective->Kiệt Xuất</li>
+    <li>badass_adjective->Chết Người</li>
+    <li>badass_adjective->Khét Tiếng</li>
+    <li>badass_adjective->Chế Tác Riêng</li>
+    <li>badass_adjective->Đoạt Mạng</li>
+    <li>badass_adjective->Sấm Sét</li>
+    <li>badass_adjective->Bị Nguyền Rủa</li>
+    <li>badass_adjective->Vĩ Đại</li>
+    <li>badass_noun->Lưỡi Hái Tử Thần</li>
+    <li>badass_noun->Dấu Chấm Hết</li>
+    <li>badass_noun->Tiếng Hú</li>
+    <li>badass_noun->Bão Tố</li>
+    <li>badass_noun->Bóng Ma</li>
+    <li>badass_noun->Góa Phụ</li>
+    <li>badass_noun->Người Khổng Lồ</li>
+    <li>badass_noun->Cỗ Máy Hủy Diệt</li>
+    <li>badass_noun->Mãng Xà</li>
+    <li>badass_noun->Cái Đe</li>
+    <li>badass_noun->Kẻ Sát Nhân</li>
+    <li>badass_noun->Người Tình</li>
+    <li>badass_noun->Mãnh Thú</li>
+    <li>badass_noun->Răng Nanh</li>
+    <li>badass_noun->Cánh Tay</li>
+    <li>badass_noun->Chiếc Sừng</li>
+    <li>badass_concept->Công Lý</li>
+    <li>badass_concept->Báo Thù</li>
+    <li>badass_concept->Trả Thù</li>
+    <li>badass_concept->Đau Đớn</li>
+    <li>badass_concept->Thống Khổ</li>
+    <li>badass_concept->Dày Vò</li>
+    <li>badass_concept->Huyền Thoại</li>
+    <li>badass_concept->Hoan Hỉ</li>
+    <li>badass_concept->Hối Tiếc</li>
+    <li>badass_concept->Kiêu Hãnh</li>
+    <li>badass_concept->Ngạo Mạn</li>
+    <li>badass_concept->Danh Dự</li>
+    <li>badass_concept->Cuồng Nộ</li>
+    <li>badass_concept->Ngày Phán Xét</li>
+    <li>badass_concept->Thanh Thản</li>
+    <li>badass_concept->Tình Yêu</li>
+    <li>badass_concept->Tiếng Cười</li>
+  </NamerUniqueWeapon.rulePack.rulesStrings>
+  
+</LanguageData>

@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+<!-- EN:
+    <li>questDescription->[asker_nameFull], [asker_faction_leaderTitle] of [asker_faction_name], has sent us a message. Apparently, [siteFaction_pawnsPlural] based in a nearby camp have been raiding their caravans. The camp is controlled by [siteFaction_name].\n\n[asker_nameDef] is asking us to destroy the camp, which means eliminating all enemies and turrets. [asker_label] says that [sitePart0_description].</li>
+  -->
+  <OpportunitySite_BanditCamp.questDescriptionRules.rulesStrings>
+    <li>questDescription->[asker_nameFull], [asker_faction_leaderTitle] của [asker_faction_name], vừa gửi cho chúng ta một thông điệp. Theo lời kể, đám [siteFaction_pawnsPlural] đóng quân tại một trại gần đây liên tục tập kích các đoàn lữ hành của họ. Trại này do [siteFaction_name] kiểm soát.\n\n[asker_nameDef] đề nghị chúng ta tiêu diệt trại này, tức là loại bỏ toàn bộ kẻ địch và tháp pháo tại đó. [asker_label] cho biết rằng [sitePart0_description].</li>
+  </OpportunitySite_BanditCamp.questDescriptionRules.rulesStrings>
+  <!-- EN:
+    <li>questName->The [bandit] [camp]</li>
+    <li>questName->[bandit] [camp]</li>
+    <li>questName->[asker_nameDef] and the [camp]</li>
+    <li>camp->Camp</li>
+    <li>camp->Outpost</li>
+    <li>camp->Lair</li>
+    <li>camp->Encampment</li>
+    <li>bandit->Bandit</li>
+    <li>bandit->Raider</li>
+    <li>bandit->Outlaw</li>
+    <li>bandit->Desperado</li>
+    <li>bandit->Fugitive</li>
+    <li>bandit->Marauder</li>
+    <li>bandit->Robber</li>
+    <li>bandit->Brigand</li>
+  -->
+  <OpportunitySite_BanditCamp.questNameRules.rulesStrings>
+    <li>questName->[camp] [bandit]</li>
+    <li>questName->[camp] của [bandit]</li>
+    <li>questName->[asker_nameDef] và [camp]</li>
+    <li>camp->Trại</li>
+    <li>camp->Tiền đồn</li>
+    <li>camp->Sào huyệt</li>
+    <li>camp->Doanh trại</li>
+    <li>bandit->thổ phỉ</li>
+    <li>bandit->quân tập kích</li>
+    <li>bandit->kẻ ngoài vòng pháp luật</li>
+    <li>bandit->tay liều mạng</li>
+    <li>bandit->kẻ đào tẩu</li>
+    <li>bandit->quân cướp bóc</li>
+    <li>bandit->bọn cướp</li>
+    <li>bandit->lũ thảo khấu</li>
+  </OpportunitySite_BanditCamp.questNameRules.rulesStrings>
+  <!-- EN: Quest expired: [resolvedQuestName] -->
+  <OpportunitySite_BanditCamp.LetterLabelQuestExpired.slateRef>Nhiệm vụ hết hạn: [resolvedQuestName]</OpportunitySite_BanditCamp.LetterLabelQuestExpired.slateRef>
+  <!-- EN: The bandit camp has packed up and moved on. The quest [resolvedQuestName] has expired. -->
+  <OpportunitySite_BanditCamp.LetterTextQuestExpired.slateRef>Trại thổ phỉ đã thu dọn đồ đạc và rời đi. Nhiệm vụ [resolvedQuestName] đã hết hạn.</OpportunitySite_BanditCamp.LetterTextQuestExpired.slateRef>
+  <!-- EN: Quest failed: [resolvedQuestName] -->
+  <OpportunitySite_BanditCamp.LetterLabelQuestFailed.slateRef>Nhiệm vụ thất bại: [resolvedQuestName]</OpportunitySite_BanditCamp.LetterLabelQuestFailed.slateRef>
+  <!-- EN: After being discovered, the bandit camp has dispersed. The quest [resolvedQuestName] has ended. -->
+  <OpportunitySite_BanditCamp.LetterTextQuestFailed.slateRef>Sau khi bị phát hiện, trại thổ phỉ đã giải tán. Nhiệm vụ [resolvedQuestName] đã kết thúc.</OpportunitySite_BanditCamp.LetterTextQuestFailed.slateRef>
+  <!-- EN: Payment arrived -->
+  <OpportunitySite_BanditCamp.LetterLabelPaymentArrived.slateRef>Thù lao đã đến</OpportunitySite_BanditCamp.LetterLabelPaymentArrived.slateRef>
+  <!-- EN: You have defeated the bandit camp!\n\nThe payment from [asker_faction_name] has arrived. -->
+  <OpportunitySite_BanditCamp.LetterTextPaymentArrived.slateRef>Bạn đã đánh bại trại thổ phỉ!\n\nKhoản thù lao từ [asker_faction_name] đã được chuyển đến.</OpportunitySite_BanditCamp.LetterTextPaymentArrived.slateRef>
+  <!-- EN: [asker_faction_royalFavorLabel] -->
+  <OpportunitySite_BanditCamp.LetterLabelFavorReceiver.slateRef>[asker_faction_royalFavorLabel]</OpportunitySite_BanditCamp.LetterLabelFavorReceiver.slateRef>
+  <!-- EN: These colonists participated in the victory for the quest [resolvedQuestName]. [asker_definite] wants to know who should receive the [royalFavorReward_amount] [asker_faction_royalFavorLabel] for this service. -->
+  <OpportunitySite_BanditCamp.LetterTextFavorReceiver.slateRef>Những người định cư sau đây đã góp công vào thắng lợi của nhiệm vụ [resolvedQuestName]. [asker_definite] muốn biết ai sẽ là người nhận [royalFavorReward_amount] [asker_faction_royalFavorLabel] cho chiến công này.</OpportunitySite_BanditCamp.LetterTextFavorReceiver.slateRef>
+  
+</LanguageData>

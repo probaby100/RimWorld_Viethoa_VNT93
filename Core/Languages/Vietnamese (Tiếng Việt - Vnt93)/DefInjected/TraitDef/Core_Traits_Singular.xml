@@ -1,0 +1,169 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+<!-- EN: abrasive -->
+  <Abrasive.degreeDatas.abrasive.label>gắt gỏng khó ưa</Abrasive.degreeDatas.abrasive.label>
+  <!-- EN: {PAWN_nameDef} always says exactly what's on {PAWN_possessive} mind, especially if it's bugging {PAWN_objective}. That tends to rub people the wrong way. -->
+  <Abrasive.degreeDatas.abrasive.description>{PAWN_nameDef} luôn nói thẳng mọi điều đang nghĩ trong đầu {PAWN_possessive}, đặc biệt là nếu điều đó đang làm phiền {PAWN_objective}. Điều này thường khiến người khác phật ý.</Abrasive.degreeDatas.abrasive.description>
+  
+  <!-- EN: annoying voice -->
+  <AnnoyingVoice.degreeDatas.annoying_voice.label>giọng nói khó chịu</AnnoyingVoice.degreeDatas.annoying_voice.label>
+  <!-- EN: {PAWN_nameDef}'s voice has a particularly grating, nasal quality to it, and {PAWN_pronoun} tends to talk in barked, garbled phrases. This predisposes others to dislike {PAWN_objective}. -->
+  <AnnoyingVoice.degreeDatas.annoying_voice.description>Giọng của {PAWN_nameDef} mang âm mũi chói tai đặc biệt khó nghe, và {PAWN_pronoun} thường nói năng cụt lủn, lúng búng khó hiểu. Điều này khiến người khác dễ sinh ác cảm với {PAWN_objective}.</AnnoyingVoice.degreeDatas.annoying_voice.description>
+  
+  <!-- EN: ascetic -->
+  <Ascetic.degreeDatas.ascetic.label>khổ hạnh</Ascetic.degreeDatas.ascetic.label>
+  <!-- EN: {PAWN_nameDef} has forsaken physical comforts and enjoyments in favor of a simple, pure lifestyle. {PAWN_pronoun} will become unhappy if {PAWN_pronoun} has a bedroom that's too impressive. {PAWN_pronoun} also dislikes fancy food and prefers to eat raw. {PAWN_pronoun} never judges others by their appearance. -->
+  <Ascetic.degreeDatas.ascetic.description>{PAWN_nameDef} đã từ bỏ những tiện nghi và thú vui vật chất để theo đuổi lối sống giản dị, thanh tịnh. {PAWN_pronoun} sẽ cảm thấy khó chịu nếu {PAWN_pronoun} có một phòng ngủ quá sang trọng. {PAWN_pronoun} cũng không thích đồ ăn cầu kỳ mà chuộng ăn đồ sống hơn. {PAWN_pronoun} không bao giờ đánh giá người khác qua vẻ bề ngoài.</Ascetic.degreeDatas.ascetic.description>
+  
+  <!-- EN: asexual -->
+  <Asexual.degreeDatas.asexual.label>vô tính</Asexual.degreeDatas.asexual.label>
+  <!-- EN: {PAWN_nameDef} has no sexual attraction to anyone at all. -->
+  <Asexual.degreeDatas.asexual.description>{PAWN_nameDef} hoàn toàn không có sự hấp dẫn tình dục với bất kỳ ai.</Asexual.degreeDatas.asexual.description>
+  
+  <!-- EN: bisexual -->
+  <Bisexual.degreeDatas.bisexual.label>song tính</Bisexual.degreeDatas.bisexual.label>
+  <!-- EN: {PAWN_nameDef} is romantically attracted to both men and women. -->
+  <Bisexual.degreeDatas.bisexual.description>{PAWN_nameDef} bị thu hút về mặt tình cảm bởi cả nam lẫn nữ.</Bisexual.degreeDatas.bisexual.description>
+  
+  <!-- EN: bloodlust -->
+  <Bloodlust.degreeDatas.bloodlust.label>khát máu</Bloodlust.degreeDatas.bloodlust.label>
+  <!-- EN: {PAWN_nameDef} gets a rush from hurting people, and never minds the sight of blood or death. {PAWN_pronoun} is four times as likely to start a social fight as others. -->
+  <Bloodlust.degreeDatas.bloodlust.description>{PAWN_nameDef} thấy phấn khích khi làm người khác bị thương, và chẳng bao giờ bận tâm khi nhìn thấy máu me hay cái chết. Khả năng {PAWN_pronoun} khơi mào một vụ ẩu đả nội bộ cao gấp bốn lần người khác.</Bloodlust.degreeDatas.bloodlust.description>
+  
+  <!-- EN: body purist -->
+  <BodyPurist.degreeDatas.body_purist.label>thuần khiết cơ thể</BodyPurist.degreeDatas.body_purist.label>
+  <!-- EN: {PAWN_nameDef} believes the human body is limited for a reason. To {PAWN_objective}, artificial body parts and xenogenes are unethical and disgusting. -->
+  <BodyPurist.degreeDatas.body_purist.description>{PAWN_nameDef} tin rằng cơ thể con người có giới hạn đều có lý do của nó. Đối với {PAWN_objective}, các bộ phận cơ thể nhân tạo và gen ngoại lai thật vô đạo đức và kinh tởm.</BodyPurist.degreeDatas.body_purist.description>
+  
+  <!-- EN: brawler -->
+  <Brawler.degreeDatas.brawler.label>đấu sĩ cận chiến</Brawler.degreeDatas.brawler.label>
+  <!-- EN: {PAWN_nameDef} likes to fight up close and personal. {PAWN_possessive} accuracy is greatly increased in melee combat, but {PAWN_pronoun}'ll be very unhappy if asked to carry a ranged weapon. -->
+  <Brawler.degreeDatas.brawler.description>{PAWN_nameDef} thích đánh giáp lá cà trực diện. Độ chính xác {PAWN_possessive} tăng vọt trong cận chiến, nhưng {PAWN_pronoun} sẽ rất khó chịu nếu bị bắt mang vũ khí tầm xa.</Brawler.degreeDatas.brawler.description>
+  
+  <!-- EN: cannibal -->
+  <Cannibal.degreeDatas.cannibal.label>thích ăn thịt người</Cannibal.degreeDatas.cannibal.label>
+  <!-- EN: {PAWN_nameDef} was taught that eating human meat is wrong and horrible. But one time, long ago, {PAWN_pronoun} tried it... and {PAWN_pronoun} liked it. -->
+  <Cannibal.degreeDatas.cannibal.description>{PAWN_nameDef} từng được dạy rằng ăn thịt người là sai trái và kinh tởm. Nhưng có một lần, từ rất lâu trước đây, {PAWN_pronoun} đã thử... và {PAWN_pronoun} lại thích hương vị đó.</Cannibal.degreeDatas.cannibal.description>
+  
+  <!-- EN: creepy breathing -->
+  <CreepyBreathing.degreeDatas.creepy_breathing.label>thở khò khè rợn người</CreepyBreathing.degreeDatas.creepy_breathing.label>
+  <!-- EN: {PAWN_nameDef} breathes heavily all the time, and sweats constantly. People find it creepy. -->
+  <CreepyBreathing.degreeDatas.creepy_breathing.description>{PAWN_nameDef} lúc nào cũng thở hổn hển nặng nề và vã mồ hôi liên tục. Mọi người thấy điều đó thật rợn người.</CreepyBreathing.degreeDatas.creepy_breathing.description>
+  
+  <!-- EN: misandrist -->
+  <DislikesMen.degreeDatas.misandrist.label>ghét đàn ông</DislikesMen.degreeDatas.misandrist.label>
+  <!-- EN: {PAWN_nameDef} really dislikes and distrusts men. -->
+  <DislikesMen.degreeDatas.misandrist.description>{PAWN_nameDef} thực sự ghét bỏ và không tin tưởng đàn ông.</DislikesMen.degreeDatas.misandrist.description>
+  
+  <!-- EN: misogynist -->
+  <DislikesWomen.degreeDatas.misogynist.label>ghét phụ nữ</DislikesWomen.degreeDatas.misogynist.label>
+  <!-- EN: {PAWN_nameDef} really dislikes and distrusts women. -->
+  <DislikesWomen.degreeDatas.misogynist.description>{PAWN_nameDef} thực sự ghét bỏ và không tin tưởng phụ nữ.</DislikesWomen.degreeDatas.misogynist.description>
+  
+  <!-- EN: fast learner -->
+  <FastLearner.degreeDatas.fast_learner.label>học nhanh</FastLearner.degreeDatas.fast_learner.label>
+  <!-- EN: {PAWN_nameDef} has a knack for learning. {PAWN_pronoun} picks things up much faster than others. -->
+  <FastLearner.degreeDatas.fast_learner.description>{PAWN_nameDef} có năng khiếu học hỏi. {PAWN_pronoun} tiếp thu mọi thứ nhanh hơn hẳn người khác.</FastLearner.degreeDatas.fast_learner.description>
+  
+  <!-- EN: gay -->
+  <Gay.degreeDatas.gay.label>đồng tính</Gay.degreeDatas.gay.label>
+  <!-- EN: {PAWN_nameDef} is romantically attracted to people of {PAWN_possessive} own gender. -->
+  <Gay.degreeDatas.gay.description>{PAWN_nameDef} bị thu hút về mặt tình cảm bởi những người cùng giới {PAWN_possessive}.</Gay.degreeDatas.gay.description>
+  
+  <!-- EN: gourmand -->
+  <Gourmand.degreeDatas.gourmand.label>tâm hồn ăn uống</Gourmand.degreeDatas.gourmand.label>
+  <!-- EN: {PAWN_nameDef}'s life revolves around food. {PAWN_pronoun} gets hungry quickly, and will occasionally be overcome with the urge to eat ravenously, even when not hungry. -->
+  <Gourmand.degreeDatas.gourmand.description>Cuộc sống của {PAWN_nameDef} xoay quanh đồ ăn. {PAWN_pronoun} rất nhanh đói, và thỉnh thoảng sẽ bị thôi thúc bởi cơn thèm ăn ngấu nghiến, ngay cả khi không hề đói.</Gourmand.degreeDatas.gourmand.description>
+  
+  <!-- EN: great memory -->
+  <GreatMemory.degreeDatas.great_memory.label>trí nhớ tuyệt vời</GreatMemory.degreeDatas.great_memory.label>
+  <!-- EN: {PAWN_nameDef} has a fantastic memory for detail. {PAWN_pronoun} will lose unused skills at half the rate of other people. -->
+  <GreatMemory.degreeDatas.great_memory.description>{PAWN_nameDef} có trí nhớ phi thường đối với từng chi tiết. {PAWN_pronoun} sẽ quên các kỹ năng ít dùng với tốc độ chỉ bằng một nửa người bình thường.</GreatMemory.degreeDatas.great_memory.description>
+  
+  <!-- EN: greedy -->
+  <Greedy.degreeDatas.greedy.label>tham lam</Greedy.degreeDatas.greedy.label>
+  <!-- EN: {PAWN_nameDef} needs a really impressive bedroom. {PAWN_pronoun} gets a mood loss if {PAWN_pronoun} doesn't get what {PAWN_pronoun} wants. -->
+  <Greedy.degreeDatas.greedy.description>{PAWN_nameDef} cần có một phòng ngủ thực sự ấn tượng. {PAWN_pronoun} sẽ bị tụt tâm trạng nếu {PAWN_pronoun} không có được thứ {PAWN_pronoun} muốn.</Greedy.degreeDatas.greedy.description>
+  
+  <!-- EN: jealous -->
+  <Jealous.degreeDatas.jealous.label>ganh tị</Jealous.degreeDatas.jealous.label>
+  <!-- EN: For {PAWN_nameDef}, it's degrading to have a less impressive bedroom than someone else. {PAWN_pronoun} gets a mood loss if any colonist has a more impressive bedroom. -->
+  <Jealous.degreeDatas.jealous.description>Đối với {PAWN_nameDef}, việc có một phòng ngủ kém ấn tượng hơn người khác là một sự hạ thấp. {PAWN_pronoun} sẽ bị tụt tâm trạng nếu bất kỳ dân thuộc địa nào có phòng ngủ ấn tượng hơn.</Jealous.degreeDatas.jealous.description>
+  
+  <!-- EN: kind -->
+  <Kind.degreeDatas.kind.label>tử tế nhân hậu</Kind.degreeDatas.kind.label>
+  <!-- EN: {PAWN_nameDef} is an exceptionally agreeable and giving person. {PAWN_pronoun} rarely insults others and will sometimes offer kind words to brighten the moods of those around {PAWN_objective}. {PAWN_pronoun} also never judges people by their appearance. {PAWN_possessive} agreeableness also makes {PAWN_objective} more likely to conform to prevailing opinions. -->
+  <Kind.degreeDatas.kind.description>{PAWN_nameDef} là một người đặc biệt hòa nhã và rộng lượng. {PAWN_pronoun} hiếm khi xúc phạm người khác và đôi khi sẽ nói những lời tử tế để làm bừng sáng tâm trạng của những người xung quanh {PAWN_objective}. {PAWN_pronoun} cũng không bao giờ đánh giá con người qua vẻ bề ngoài. Tính cách dễ mến {PAWN_possessive} cũng khiến {PAWN_objective} dễ đồng thuận theo ý kiến số đông hơn.</Kind.degreeDatas.kind.description>
+  
+  <!-- EN: masochist -->
+  <Masochist.degreeDatas.masochist.label>thích chịu đau</Masochist.degreeDatas.masochist.label>
+  <!-- EN: For {PAWN_nameDef}, there's something exciting about getting hurt. {PAWN_pronoun} doesn't know why, {PAWN_pronoun}'s just wired differently. -->
+  <Masochist.degreeDatas.masochist.description>Đối với {PAWN_nameDef}, việc bị đau mang lại một cảm giác phấn khích kỳ lạ. {PAWN_pronoun} không hiểu tại sao, chỉ là đầu óc {PAWN_pronoun} được cấu tạo khác biệt như vậy.</Masochist.degreeDatas.masochist.description>
+<!-- EN: night owl -->
+  <NightOwl.degreeDatas.night_owl.label>cú đêm</NightOwl.degreeDatas.night_owl.label>
+  <!-- EN: {PAWN_nameDef} likes to be up during the night, and sleep during the day.\n\n{PAWN_pronoun} gets a mood bonus if awake at night (23h-6h) and mood loss if awake during the day (11h-18h).\n\n{PAWN_pronoun} doesn't get a mood penalty for being in the dark. -->
+  <NightOwl.degreeDatas.night_owl.description>{PAWN_nameDef} thích thức vào ban đêm và ngủ vào ban ngày.\n\n{PAWN_pronoun} được tăng tâm trạng nếu thức vào ban đêm (23h-6h) và bị giảm tâm trạng nếu thức vào ban ngày (11h-18h).\n\n{PAWN_pronoun} không bị phạt tâm trạng khi ở trong bóng tối.</NightOwl.degreeDatas.night_owl.description>
+  
+  <!-- EN: nimble -->
+  <Nimble.degreeDatas.nimble.label>né đòn nhanh nhẹn</Nimble.degreeDatas.nimble.label>
+  <!-- EN: {PAWN_nameDef} has remarkable kinesthetic intelligence. {PAWN_pronoun} seems to dance around danger with preternatural grace. -->
+  <Nimble.degreeDatas.nimble.description>{PAWN_nameDef} sở hữu khả năng cảm nhận vận động cơ thể phi thường. {PAWN_pronoun} dường như nhảy múa né tránh hiểm nguy với sự uyển chuyển siêu phàm.</Nimble.degreeDatas.nimble.description>
+  
+  <!-- EN: nudist -->
+  <Nudist.degreeDatas.nudist.label>thích khỏa thân</Nudist.degreeDatas.nudist.label>
+  <!-- EN: {PAWN_nameDef} enjoys the feeling of freedom that comes from being nude. {PAWN_pronoun} can handle clothing, but will be happier without it. -->
+  <Nudist.degreeDatas.nudist.description>{PAWN_nameDef} tận hưởng cảm giác tự do khi được khỏa thân. {PAWN_pronoun} có thể chịu được việc mặc quần áo, nhưng sẽ vui vẻ hơn nếu không mặc gì.</Nudist.degreeDatas.nudist.description>
+  
+  <!-- EN: psychopath -->
+  <Psychopath.degreeDatas.psychopath.label>máu lạnh vô cảm</Psychopath.degreeDatas.psychopath.label>
+  <!-- EN: {PAWN_nameDef} has no empathy. The suffering of others doesn't bother {PAWN_objective} at all. {PAWN_pronoun} doesn't mind if others are butchered, left unburied, imprisoned, or sold to slavery - unless it affects {PAWN_objective}. {PAWN_pronoun} also feels no mood boost from socializing. -->
+  <Psychopath.degreeDatas.psychopath.description>{PAWN_nameDef} không hề có lòng đồng cảm. Nỗi đau khổ của người khác chẳng khiến {PAWN_objective} mảy may bận tâm. {PAWN_pronoun} chẳng để ý nếu người khác bị giết mổ, bỏ xác không chôn, giam cầm hay bán làm nô lệ - trừ khi việc đó ảnh hưởng đến {PAWN_objective}. {PAWN_pronoun} cũng không thấy tâm trạng khá hơn khi giao tiếp xã hội.</Psychopath.degreeDatas.psychopath.description>
+  
+  <!-- EN: pyromaniac -->
+  <Pyromaniac.degreeDatas.pyromaniac.label>cuồng phóng hỏa</Pyromaniac.degreeDatas.pyromaniac.label>
+  <!-- EN: {PAWN_nameDef} loves fire. {PAWN_pronoun} will never extinguish fires, and will occasionally go on random fire starting sprees. {PAWN_pronoun} will be happy around flames, and happier when wielding an incendiary weapon. -->
+  <Pyromaniac.degreeDatas.pyromaniac.description>{PAWN_nameDef} say mê lửa. {PAWN_pronoun} sẽ không bao giờ dập lửa, và thỉnh thoảng sẽ bất chợt nổi cơn điên cuồng đi phóng hỏa. {PAWN_pronoun} sẽ thấy vui khi ở gần ngọn lửa, và càng vui hơn khi cầm một món vũ khí gây cháy.</Pyromaniac.degreeDatas.pyromaniac.description>
+  
+  <!-- EN: quick sleeper -->
+  <QuickSleeper.degreeDatas.quick_sleeper.label>ngủ nhanh hồi sức</QuickSleeper.degreeDatas.quick_sleeper.label>
+  <!-- EN: {PAWN_nameDef} doesn't need as much sleep as the average person. Whether {PAWN_pronoun}'s sleeping on a bed or on the ground, {PAWN_pronoun} will be fully rested in about two thirds the usual time. -->
+  <QuickSleeper.degreeDatas.quick_sleeper.description>{PAWN_nameDef} không cần ngủ nhiều như người bình thường. Dù {PAWN_pronoun} ngủ trên giường hay trên mặt đất, {PAWN_pronoun} vẫn sẽ nghỉ ngơi đầy đủ chỉ trong khoảng hai phần ba thời gian thông thường.</QuickSleeper.degreeDatas.quick_sleeper.description>
+  
+  <!-- EN: slow learner -->
+  <SlowLearner.degreeDatas.slow_learner.label>học chậm</SlowLearner.degreeDatas.slow_learner.label>
+  <!-- EN: {PAWN_nameDef} is slow on the uptake. {PAWN_pronoun} learns much slower than others. -->
+  <SlowLearner.degreeDatas.slow_learner.description>{PAWN_nameDef} tiếp thu khá chậm chạp. {PAWN_pronoun} học hỏi mọi thứ chậm hơn hẳn người khác.</SlowLearner.degreeDatas.slow_learner.description>
+  
+  <!-- EN: too smart -->
+  <TooSmart.degreeDatas.too_smart.label>quá thông minh</TooSmart.degreeDatas.too_smart.label>
+  <!-- EN: {PAWN_nameDef} is too smart for {PAWN_possessive} own good. {PAWN_pronoun} learns everything much faster than everyone, but can be quite eccentric. -->
+  <TooSmart.degreeDatas.too_smart.description>{PAWN_nameDef} sở hữu trí thông minh {PAWN_possessive} vượt quá mức có lợi cho bản thân. {PAWN_pronoun} học mọi thứ nhanh hơn hẳn mọi người, nhưng có thể khá lập dị.</TooSmart.degreeDatas.too_smart.description>
+  
+  <!-- EN: tortured artist -->
+  <TorturedArtist.degreeDatas.tortured_artist.label>nghệ sĩ đau khổ</TorturedArtist.degreeDatas.tortured_artist.label>
+  <!-- EN: {PAWN_nameDef} feels alienated and misunderstood by other human beings. {PAWN_pronoun} will have a constant mood debuff, but gain a chance (50%) to get a creativity inspiration after a mental break. -->
+  <TorturedArtist.degreeDatas.tortured_artist.description>{PAWN_nameDef} cảm thấy bị xa lánh và hiểu lầm bởi những người khác. {PAWN_pronoun} sẽ bị giảm tâm trạng liên tục, nhưng có cơ hội (50%) nhận được cảm hứng sáng tạo sau một cơn suy sụp tinh thần.</TorturedArtist.degreeDatas.tortured_artist.description>
+  <!-- EN: As a suffering tortured artist, [PAWN_nameIndef] has experienced an inspiration. -->
+  <TorturedArtist.degreeDatas.tortured_artist.mentalBreakInspirationGainReasonText>Là một nghệ sĩ đau khổ đang chịu nhiều dằn vặt, [PAWN_nameIndef] đã nhận được một cảm hứng.</TorturedArtist.degreeDatas.tortured_artist.mentalBreakInspirationGainReasonText>
+  
+  <!-- EN: tough -->
+  <Tough.degreeDatas.tough.label>mình đồng da sắt</Tough.degreeDatas.tough.label>
+  <!-- EN: {PAWN_nameDef} has thick skin, dense flesh, and durable bones. {PAWN_pronoun} takes much less damage than other people from the same blows. {PAWN_pronoun} is extremely hard to kill. -->
+  <Tough.degreeDatas.tough.description>{PAWN_nameDef} có lớp da dày, cơ thịt săn chắc và xương cốt bền bỉ. {PAWN_pronoun} chịu ít sát thương hơn nhiều so với người khác trước cùng một đòn đánh. {PAWN_pronoun} cực kỳ khó bị giết chết.</Tough.degreeDatas.tough.description>
+  
+  <!-- EN: body modder -->
+  <Transhumanist.degreeDatas.body_modder.label>mê cải tạo cơ thể</Transhumanist.degreeDatas.body_modder.label>
+  <!-- EN: {PAWN_nameDef} feels limited in {PAWN_possessive} feeble human body. {PAWN_pronoun} often dreams of being enhanced with artificial body parts or xenogenetics. -->
+  <Transhumanist.degreeDatas.body_modder.description>{PAWN_nameDef} cảm thấy bị gò bó trong cơ thể con người yếu ớt {PAWN_possessive}. {PAWN_pronoun} thường mơ ước được cường hóa bằng các bộ phận cơ thể nhân tạo hoặc gen ngoại lai.</Transhumanist.degreeDatas.body_modder.description>
+  
+  <!-- EN: undergrounder -->
+  <Undergrounder.degreeDatas.undergrounder.label>thích sống ngầm</Undergrounder.degreeDatas.undergrounder.label>
+  <!-- EN: {PAWN_nameDef} has no need to experience the outdoors or light. {PAWN_pronoun} will never feel cooped up or get cabin fever and is not bothered by darkness. However, {PAWN_nameDef} will be unhappy while outdoors. -->
+  <Undergrounder.degreeDatas.undergrounder.description>{PAWN_nameDef} không có nhu cầu ra ngoài trời hay tiếp xúc ánh sáng. {PAWN_pronoun} sẽ không bao giờ cảm thấy tù túng hay mắc chứng ngột ngạt trong nhà và không bị bóng tối làm phiền. Tuy nhiên, {PAWN_nameDef} sẽ cảm thấy khó chịu khi ở ngoài trời.</Undergrounder.degreeDatas.undergrounder.description>
+  
+  <!-- EN: wimp -->
+  <Wimp.degreeDatas.wimp.label>nhát đòn</Wimp.degreeDatas.wimp.label>
+  <!-- EN: {PAWN_nameDef} is weak and cowardly. Even a little pain will immobilize {PAWN_objective}. -->
+  <Wimp.degreeDatas.wimp.description>{PAWN_nameDef} yếu ớt và hèn nhát. Chỉ một chút đau đớn nhỏ cũng sẽ khiến {PAWN_objective} gục ngã bất động.</Wimp.degreeDatas.wimp.description>
+  
+</LanguageData>

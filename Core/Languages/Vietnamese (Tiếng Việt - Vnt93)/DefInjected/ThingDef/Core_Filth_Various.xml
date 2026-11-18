@@ -1,0 +1,89 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+<!-- EN: amniotic fluid -->
+  <Filth_AmnioticFluid.label>nước ối</Filth_AmnioticFluid.label>
+  
+  <!-- EN: animal filth -->
+  <Filth_AnimalFilth.label>chất bẩn động vật</Filth_AnimalFilth.label>
+  
+  <!-- EN: ash -->
+  <Filth_Ash.label>tro tàn</Filth_Ash.label>
+  
+  <!-- EN: blast mark -->
+  <Filth_BlastMark.label>vết cháy nổ</Filth_BlastMark.label>
+  
+  <!-- EN: blood -->
+  <Filth_Blood.label>máu</Filth_Blood.label>
+  
+  <!-- EN: bugblood -->
+  <Filth_BloodInsect.label>máu côn trùng</Filth_BloodInsect.label>
+  
+  <!-- EN: blood smear -->
+  <Filth_BloodSmear.label>vết máu</Filth_BloodSmear.label>
+  
+  <!-- EN: corpse bile -->
+  <Filth_CorpseBile.label>dịch tử thi</Filth_CorpseBile.label>
+  
+  <!-- EN: dirt -->
+  <Filth_Dirt.label>bụi đất</Filth_Dirt.label>
+  
+  <!-- EN: firefoam -->
+  <Filth_FireFoam.label>bọt chữa cháy</Filth_FireFoam.label>
+  
+  <!-- EN: chemfuel puddle -->
+  <Filth_Fuel.label>vũng nhiên liệu hóa học</Filth_Fuel.label>
+  <!-- EN: A puddle of flammable chemfuel. -->
+  <Filth_Fuel.description>Một vũng nhiên liệu hóa học dễ cháy.</Filth_Fuel.description>
+  
+  <!-- EN: gestation fluid -->
+  <Filth_GestationFluid.label>dịch nuôi cấy</Filth_GestationFluid.label>
+  
+  <!-- EN: hair -->
+  <Filth_Hair.label>tóc rụng</Filth_Hair.label>
+  
+  <!-- EN: loose ground -->
+  <Filth_LooseGround.label>đất tơi xốp</Filth_LooseGround.label>
+  
+  <!-- EN: machine bits -->
+  <Filth_MachineBits.label>mảnh vụn máy móc</Filth_MachineBits.label>
+  
+  <!-- EN: ragged uniform -->
+  <Filth_MoldyUniform.label>đồng phục rách nát</Filth_MoldyUniform.label>
+  
+  <!-- EN: oil smear -->
+  <Filth_OilSmear.label>vết dầu loang</Filth_OilSmear.label>
+  
+  <!-- EN: building rubble -->
+  <Filth_RubbleBuilding.label>vụn công trình đổ nát</Filth_RubbleBuilding.label>
+  
+  <!-- EN: rock rubble -->
+  <Filth_RubbleRock.label>đá vụn</Filth_RubbleRock.label>
+  
+  <!-- EN: sand -->
+  <Filth_Sand.label>cát</Filth_Sand.label>
+  
+  <!-- EN: scattered documents -->
+  <Filth_ScatteredDocuments.label>tài liệu vương vãi</Filth_ScatteredDocuments.label>
+  
+  <!-- EN: slime -->
+  <Filth_Slime.label>chất nhầy</Filth_Slime.label>
+  
+  <!-- EN: spent acid -->
+  <Filth_SpentAcid.label>cặn axit</Filth_SpentAcid.label>
+  
+  <!-- EN: trash -->
+  <Filth_Trash.label>rác</Filth_Trash.label>
+  
+  <!-- EN: vomit -->
+  <Filth_Vomit.label>chất nôn</Filth_Vomit.label>
+  
+  <!-- EN: water puddle -->
+  <Filth_Water.label>vũng nước</Filth_Water.label>
+  
+  <!-- EN: scattered sandbags -->
+  <SandbagRubble.label>bao cát vương vãi</SandbagRubble.label>
+  
+  <!-- EN: scattered slag -->
+  <SlagRubble.label>mảnh xỉ vương vãi</SlagRubble.label>
+  
+</LanguageData>

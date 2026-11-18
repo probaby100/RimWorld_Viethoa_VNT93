@@ -1,0 +1,158 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+<!-- EN: {TITLE} title lost: {PAWN_labelShort} -->
+  <LetterLabelLostRoyalTitle>Mất tước vị {TITLE}: {PAWN_labelShort}</LetterLabelLostRoyalTitle>
+  <!-- EN: {TITLE} title gained: {PAWN_labelShort} -->
+  <LetterLabelGainedRoyalTitle>Nhận tước vị {TITLE}: {PAWN_labelShort}</LetterLabelGainedRoyalTitle>
+
+  <!-- EN: Permit points awarded: {0}. -->
+  <PermitPointsAwarded>Điểm đặc quyền được trao: {0}.</PermitPointsAwarded>
+
+  <!-- EN: This title requires apparel of {1} quality or better. -->
+  <LetterRoyalTitleApparelQualityRequirement>Tước vị này yêu cầu trang phục có chất lượng {1} trở lên.</LetterRoyalTitleApparelQualityRequirement>
+  <!-- EN: This title requires apparel appropriate to {PAWN_possessive} title: -->
+  <LetterRoyalTitleApparelRequirement>Tước vị này yêu cầu mặc trang phục xứng với tước vị {PAWN_possessive}:</LetterRoyalTitleApparelRequirement>
+  <!-- EN: {PAWN_possessive} expectations will never be less than {1}. -->
+  <LetterRoyalTitleExpectation>Mức kỳ vọng {PAWN_possessive} sẽ không bao giờ thấp hơn {1}.</LetterRoyalTitleExpectation>
+
+  <!-- EN: Because {PAWN_labelShort} is {1}, {PAWN_pronoun} will demand that this title's privileges be fully respected. {PAWN_pronoun} may refuse to do certain work types, eat low-class food and will issue decrees. -->
+  <LetterRoyalTitleConceitedTrait>Vì {PAWN_labelShort} mang tính cách {1}, {PAWN_pronoun} sẽ đòi hỏi các đặc quyền của tước vị này phải được tôn trọng đầy đủ. Có thể {PAWN_pronoun} sẽ từ chối làm một số loại công việc, không ăn thức ăn hạng thấp và sẽ ban hành các sắc lệnh.</LetterRoyalTitleConceitedTrait>
+
+  <!-- EN: {PAWN_labelShort} received the title of {TITLE} from {FACTION_name}! -->
+  <LetterGainedRoyalTitle>{PAWN_labelShort} đã nhận tước vị {TITLE} từ {FACTION_name}!</LetterGainedRoyalTitle>
+  <!-- EN: {PAWN_labelShort} no longer holds the title of {TITLE} with {FACTION_name}. -->
+  <LetterLostRoyalTitle>{PAWN_labelShort} không còn giữ tước vị {TITLE} của {FACTION_name} nữa.</LetterLostRoyalTitle>
+  <!-- EN: Title rewards -->
+  <LetterLabelRewardsForNewTitle>Phần thưởng tước vị</LetterLabelRewardsForNewTitle>
+  <!-- EN: To honor {PAWN_labelShort} advancing to the title of {TITLE}, {FACTION_name} has sent {PAWN_objective} the following reward(s): -->
+  <LetterRewardsForNewTitle>Để vinh danh việc {PAWN_labelShort} thăng tiến lên tước vị {TITLE}, {FACTION_name} đã gửi cho {PAWN_objective} những phần thưởng sau:</LetterRewardsForNewTitle>
+  <!-- EN: Rewards have arrived to your colony via transport pods. -->
+  <LetterRewardsForNewTitleDeliveryBase>Phần thưởng đã được gửi tới khu thuộc địa của bạn bằng kén vận tải phóng đi.</LetterRewardsForNewTitleDeliveryBase>
+  <!-- EN: Rewards were delivered directly to {PAWN_labelShort}'s inventory. -->
+  <LetterRewardsForNewTitleDeliveryDirect>Phần thưởng đã được chuyển thẳng vào hành trang của {PAWN_labelShort}.</LetterRewardsForNewTitleDeliveryDirect>
+
+  <!-- EN: {PAWN_pronoun} has these permissions: -->
+  <LetterRoyalTitlePermits>Hiện tại, {PAWN_pronoun} có các đặc quyền sau:</LetterRoyalTitlePermits>
+  <!-- EN: {PAWN_pronoun} lost these permissions: -->
+  <LetterRoyalTitleLostPermits>Hiện tại, {PAWN_pronoun} đã mất các đặc quyền sau:</LetterRoyalTitleLostPermits>
+
+  <!-- EN: {PAWN_pronoun} is not willing to do these work types:\n{1} -->
+  <LetterRoyalTitleDisabledWorkTag>Từ giờ, {PAWN_pronoun} không sẵn lòng làm các loại công việc sau:\n{1}</LetterRoyalTitleDisabledWorkTag>
+
+  <!-- EN: {PAWN_pronoun} can now use this recreation: -->
+  <LetterRoyalTitleEnabledJoyKind>Hiện tại, {PAWN_pronoun} có thể dùng loại hình giải trí sau:</LetterRoyalTitleEnabledJoyKind>
+  <!-- EN: This title forbids using this recreation: -->
+  <LetterRoyalTitleDisabledJoyKind>Tước vị này cấm sử dụng loại hình giải trí sau:</LetterRoyalTitleDisabledJoyKind>
+
+  <!-- EN: {PAWN_pronoun} is allowed to use these implants:{1} -->
+  <LetterRoyalTitleAllowedImplants>Hiện tại, {PAWN_pronoun} được phép dùng các thiết bị cấy ghép sau:{1}</LetterRoyalTitleAllowedImplants>
+  <!-- EN: {PAWN_pronoun} is no longer allowed to use these implants:{1} -->
+  <LetterRoyalTitleImplantsMustBeRemoved>Hiện tại, {PAWN_pronoun} không còn được phép dùng các thiết bị cấy ghép sau:{1}</LetterRoyalTitleImplantsMustBeRemoved>
+  <!-- EN: The implants must be extracted within a five-day grace period to avoid diplomatic consequences. -->
+  <LetterRoyalTitleImplantGracePeriod>Các thiết bị cấy ghép phải được tháo bỏ trong thời hạn ân hạn năm ngày để tránh hậu quả ngoại giao.</LetterRoyalTitleImplantGracePeriod>
+  <!-- EN: {PAWN_pronoun} can now give speeches from the throne. If it goes well, listeners will feel inspired. If it goes poorly, the speech will do social damage. The outcome depends on {PAWN_labelShort}'s social abilities. -->
+  <LetterRoyalTitleSpeechAbilityGained>Từ giờ, {PAWN_pronoun} có thể phát biểu từ ngai vàng. Nếu diễn ra suôn sẻ, người nghe sẽ cảm thấy được truyền cảm hứng. Nếu thất bại, bài phát biểu sẽ gây tổn hại giao tiếp. Kết quả phụ thuộc vào khả năng giao tiếp của {PAWN_labelShort}.</LetterRoyalTitleSpeechAbilityGained>
+  <!-- EN: This title requires a throneroom that meets these requirements:{1} -->
+  <LetterRoyalTitleThroneroomRequirements>Tước vị này đòi hỏi một phòng ngai vàng đáp ứng các yêu cầu sau:{1}</LetterRoyalTitleThroneroomRequirements>
+  <!-- EN: This title requires a bedroom that meets these requirements:{1} -->
+  <LetterRoyalTitleBedroomRequirements>Tước vị này đòi hỏi một phòng ngủ đáp ứng các yêu cầu sau:{1}</LetterRoyalTitleBedroomRequirements>
+  <!-- EN: This title says that {PAWN_pronoun} should only eat these foods:{1} -->
+  <LetterRoyalTitleFoodRequirements>Tước vị này quy định {PAWN_pronoun} chỉ nên ăn những thức ăn sau:{1}</LetterRoyalTitleFoodRequirements>
+
+  <!-- EN: {PAWN_pronoun} will receive the following items via transport pod:{1} -->
+  <LetterRoyalTitleRewardGranted>Qua đó, {PAWN_pronoun} sẽ nhận được những vật phẩm sau qua kén vận tải phóng đi:{1}</LetterRoyalTitleRewardGranted>
+  <!-- EN: {PAWN_labelShort} has gained {1} {FACTION_royalFavorLabel} from {FACTION_name}. -->
+  <PeaceTalksRoyalFavorGain>{PAWN_labelShort} đã nhận được {1} {FACTION_royalFavorLabel} từ {FACTION_name}.</PeaceTalksRoyalFavorGain>
+
+  <!-- EN: If {PAWN_pronoun} dies, this title will be inherited by {HEIR_nameFull}. -->
+  <LetterRoyalTitleHeir>Nếu {PAWN_pronoun} chết, tước vị này sẽ được {HEIR_nameFull} kế thừa.</LetterRoyalTitleHeir>
+  <!-- EN: If {PAWN_pronoun} dies, no one will inherit this title. -->
+  <LetterRoyalTitleNoHeir>Nếu {PAWN_pronoun} chết, sẽ không có ai kế thừa tước vị này.</LetterRoyalTitleNoHeir>
+  <!-- EN: {PAWN_nameFull} is a member of {FACTION_name}. -->
+  <LetterRoyalTitleHeirFactionWarning>{PAWN_nameFull} là thành viên của {FACTION_name}.</LetterRoyalTitleHeirFactionWarning>
+  <!-- EN: A new heir can be chosen by contacting {FACTION_name} through a comms console. -->
+  <LetterRoyalTitleChangingHeir>Có thể chọn người thừa kế mới bằng cách liên hệ với {FACTION_name} qua bàn liên lạc.</LetterRoyalTitleChangingHeir>
+  <!-- EN: Heir lost -->
+  <LetterTitleHeirLostLabel>Mất người thừa kế</LetterTitleHeirLostLabel>
+  <!-- EN: {HEIR_nameFull} has died, leaving {HOLDER_labelShort} with no heir for the title received from {FACTION_name}. You can contact {FACTION_name} through a comms console to designate a new heir. -->
+  <LetterTitleHeirLost>{HEIR_nameFull} đã chết, khiến {HOLDER_labelShort} không còn người thừa kế cho tước vị đã nhận từ {FACTION_name}. Bạn có thể liên hệ với {FACTION_name} qua bàn liên lạc để chỉ định một người thừa kế mới.</LetterTitleHeirLost>
+  <!-- EN: The title of {TITLE} cannot be inherited. -->
+  <LetterRoyalTitleCantBeInherited>Tước vị {TITLE} không thể được kế thừa.</LetterRoyalTitleCantBeInherited>
+
+  <!-- EN: Title inheritance -->
+  <LetterTitleInheritance>Kế thừa tước vị</LetterTitleInheritance>
+  <!-- EN: Since {PAWN_nameFull} died, {PAWN_possessive} titles will be transferred to {PAWN_possessive} heirs. -->
+  <LetterTitleInheritance_Base>Vì {PAWN_nameFull} đã chết, các tước vị {PAWN_possessive} sẽ được chuyển giao cho những người thừa kế {PAWN_possessive}.</LetterTitleInheritance_Base>
+  <!-- EN: {PAWN_possessive} {TITLE} title was inherited by {HEIR_nameFull}, according to the succession laws of {FACTION_name}. It will replace {HEIR_possessive} {REPLACEDTITLE} title upon completion of a bestowing ceremony. -->
+  <LetterTitleInheritance_AsReplacement>Tước vị {TITLE} {PAWN_possessive} đã được {HEIR_nameFull} kế thừa, theo luật kế vị của {FACTION_name}. Nó sẽ thay thế cho tước vị {REPLACEDTITLE} {HEIR_possessive} sau khi hoàn thành lễ phong tước.</LetterTitleInheritance_AsReplacement>
+  <!-- EN: {PAWN_possessive} {TITLE} title would have been inherited by {HEIR_nameFull} according to the succession laws of {FACTION_name}, but {HEIR_pronoun} already had a {HIGHERTITLE} title. -->
+  <LetterTitleInheritance_NoEffectHigherTitle>Tước vị {TITLE} {PAWN_possessive} lẽ ra đã được {HEIR_nameFull} kế thừa theo luật kế vị của {FACTION_name}, nhưng {HEIR_pronoun} đã nắm giữ tước vị {HIGHERTITLE} rồi.</LetterTitleInheritance_NoEffectHigherTitle>
+  <!-- EN: {PAWN_possessive} {TITLE} title will be inherited by {HEIR_nameFull} upon completion of a bestowing ceremony, according to the succession laws of {FACTION_name}. -->
+  <LetterTitleInheritance_WasInherited>Tước vị {TITLE} {PAWN_possessive} sẽ được {HEIR_nameFull} kế thừa sau khi hoàn thành lễ phong tước, theo luật kế vị của {FACTION_name}.</LetterTitleInheritance_WasInherited>
+  <!-- EN: {PAWN_possessive} {TITLE} title was not inherited by anyone, since {PAWN_pronoun} had no designated heir for this title. -->
+  <LetterTitleInheritance_NoHeirFound>Tước vị {TITLE} {PAWN_possessive} đã không được ai kế thừa, vì {PAWN_pronoun} chưa chỉ định người thừa kế nào cho tước vị này.</LetterTitleInheritance_NoHeirFound>
+
+  <!-- EN: Lawbreaker: {PAWN_labelShort} -->
+  <LetterLawViolationDetectedLabel>Người vi phạm pháp luật: {PAWN_labelShort}</LetterLawViolationDetectedLabel>
+<!-- EN: {FACTION_name} has detected {PAWN_labelShort}'s illegal use of: {CULPRIT} (detection chance {CHANCE}).\n\nAccording to the laws of {FACTION_name}, only those who hold the title of {TITLE} are allowed to use {CULPRIT}.\n\nAs a penalty, your faction relations have fallen by {GOODWILL}. -->
+  <LetterLawViolationDetectedForbiddenThingUse>{FACTION_name} đã phát hiện hành vi sử dụng trái phép của {PAWN_labelShort} đối với: {CULPRIT} (xác suất bị phát hiện {CHANCE}).\n\nTheo luật lệ của {FACTION_name}, chỉ những người giữ tước vị {TITLE} mới được phép dùng {CULPRIT}.\n\nNhư một hình phạt, quan hệ phe của bạn đã giảm {GOODWILL}.</LetterLawViolationDetectedForbiddenThingUse>
+
+  <!-- EN: Wild decree -->
+  <WildDecree>Sắc lệnh ngông cuồng</WildDecree>
+  <!-- EN: {0_nameIndef} issues decree -->
+  <LetterLabelRandomDecree>{0_nameIndef} ban hành sắc lệnh</LetterLabelRandomDecree>
+  <!-- EN: {0_nameIndef}, in an attempt to release {0_possessive} stress, has issued a wild royal decree and is now demanding that it be carried out.
+    \nIf it isn't carried out in good time, {0_nameIndef} will become very unhappy. -->
+  <LetterDecreeMentalBreak>{0_nameIndef}, nhằm giải tỏa căng thẳng {0_possessive}, đã ban hành một sắc lệnh hoàng gia ngông cuồng và hiện đang đòi hỏi nó phải được thi hành.\n\nNếu sắc lệnh không được thực hiện kịp thời, {0_nameIndef} sẽ trở nên rất bất mãn.</LetterDecreeMentalBreak>
+  <!-- EN: {0_nameIndef}, in order to affirm {0_possessive} title of {0_bestRoyalTitleIndef}, has issued a decree and is now demanding that it be carried out.
+    \nIf it isn't carried out in good time, {0_nameIndef} will become very unhappy. -->
+  <LetterRandomDecree>{0_nameIndef}, để khẳng định tước vị {0_bestRoyalTitleIndef} {0_possessive}, đã ban hành một sắc lệnh và hiện đang đòi hỏi nó phải được thi hành.\n\nNếu sắc lệnh không được thực hiện kịp thời, {0_nameIndef} sẽ trở nên rất bất mãn.</LetterRandomDecree>
+  <!-- EN: The decree is titled "{0}". -->
+  <LetterDecree_Quest>Sắc lệnh mang tên "{0}".</LetterDecree_Quest>
+
+  <!-- EN: {PAWN_nameDef} was lent to {FACTION}. They will return the body of {PAWN_nameDef} shortly. -->
+  <LentColonistDied>{PAWN_nameDef} từng được cho {FACTION} mượn. Họ sẽ sớm trao trả thi thể của {PAWN_nameDef}.</LentColonistDied>
+
+  <!-- EN: Psylink gained -->
+  <LetterLabelPsylinkLevelGained>Đạt liên kết tâm linh</LetterLabelPsylinkLevelGained>
+  <!-- EN: {USER_labelShort} has gained {USER_possessive} first level of psylink! {USER_pronoun} is now a psycaster.\n\nTo use psychic powers, {USER_labelShort} must build up psyfocus through meditation. The effectiveness of this meditation is increased if the person can focus on a specific object while meditating.\n\nDifferent people are able to focus on different objects. This depend on the person's backstories, traits, and titles. For example:\n\n- Psycasters with royal titles meditate on their thrones.\n- Psycasters with tribal childhoods meditate to anima trees and nature shrines.\n- Ascetic psycasters meditate to blank walls.\n- Psychopathic psycasters meditate to graves, ideally with a loved one inside.\n\nYou can see someone's meditation focus types by looking at their info card with the 'i' button. -->
+  <LetterPsylinkLevelGained_First>{USER_labelShort} đã đạt được cấp độ liên kết tâm linh đầu tiên {USER_possessive}! Hiện tại, {USER_pronoun} đã trở thành một nhà tâm linh.\n\nĐể sử dụng năng lực tâm linh, {USER_labelShort} phải tích lũy độ tập trung tâm linh thông qua thiền tập trung. Hiệu quả của việc thiền sẽ tăng lên nếu người đó có thể tập trung vào một vật thể cụ thể trong lúc thiền.\n\nNhững người khác nhau có thể tập trung vào các vật thể khác nhau. Điều này phụ thuộc vào tiểu sử, tính cách và tước vị của người đó. Ví dụ:\n\n- Nhà tâm linh có tước vị hoàng gia thiền trên ngai vàng của họ.\n- Nhà tâm linh lớn lên ở bộ lạc thiền hướng về cây tâm linh Anima và điện thờ thiên nhiên.\n- Nhà tâm linh khổ hạnh thiền trước những bức tường trống.\n- Nhà tâm linh máu lạnh vô cảm thiền trước những ngôi mộ, lý tưởng nhất là mộ của người thân yêu.\n\nBạn có thể xem các loại tiêu điểm thiền của một người bằng cách mở thẻ thông tin của họ qua nút 'i'.</LetterPsylinkLevelGained_First>
+  <!-- EN: {USER_labelShort} has gained a new level of psylink! {USER_pronoun} can now use psychic powers of that higher level, but {USER_pronoun} needs to learn them first. -->
+  <LetterPsylinkLevelGained_NotFirst>{USER_labelShort} đã đạt được một cấp độ liên kết tâm linh mới! Từ giờ, {USER_pronoun} có thể sử dụng các năng lực tâm linh ở cấp độ cao hơn đó, nhưng {USER_pronoun} cần phải học chúng trước đã.</LetterPsylinkLevelGained_NotFirst>
+  <!-- EN: Upon gaining the new psylink level, {USER_labelShort} automatically learned these psychic powers: {2} -->
+  <LetterPsylinkLevelGained_PsycastLearned>Khi đạt được cấp độ liên kết tâm linh mới, {USER_labelShort} đã tự động lĩnh hội những năng lực tâm linh sau: {2}</LetterPsylinkLevelGained_PsycastLearned>
+
+  <!-- EN: Thanks to {CASTER_nameIndef}'s psychic suggestion, {PAWN_nameIndef} has experienced an inspiration! -->
+  <LetterPsychicInspiration>Nhờ ám thị tâm linh của {CASTER_nameIndef}, {PAWN_nameIndef} đã có được một cảm hứng thăng hoa!</LetterPsychicInspiration>
+
+  <!-- EN: Bestowing ceremony expired -->
+  <LetterLabelBestowingCeremonyExpired>Lễ phong tước đã hết hạn</LetterLabelBestowingCeremonyExpired>
+  <!-- EN: {TARGET_definite} did not show up to the bestowing ceremony. The ceremony has been cancelled. -->
+  <LetterTextBestowingCeremonyExpired>{TARGET_definite} đã không xuất hiện tại lễ phong tước. Buổi lễ đã bị hủy bỏ.</LetterTextBestowingCeremonyExpired>
+
+  <!-- EN: {TARGET_definite}'s title changed -->
+  <LetterLabelBestowingCeremonyTitleUpdated>Tước vị của {TARGET_definite} đã thay đổi</LetterLabelBestowingCeremonyTitleUpdated>
+  <!-- EN: {TARGET_definite} has gained new title since the bestowing ceremony was scheduled. In order for bestowing to match the new title, another ceremony will be scheduled soon.\n\nThe new bestowing ceremony will include the psylink rewards for all titles which were not yet awarded. -->
+  <LetterTextBestowingCeremonyTitleUpdated>{TARGET_definite} đã nhận được tước vị mới kể từ khi lễ phong tước được lên lịch. Để việc phong tước khớp với tước vị mới, một buổi lễ khác sẽ sớm được sắp xếp.\n\nLễ phong tước mới sẽ bao gồm phần thưởng liên kết tâm linh cho tất cả các tước vị chưa được trao trước đó.</LetterTextBestowingCeremonyTitleUpdated>
+
+  <!-- EN: {PAWN_labelShort} received {1} honor as a sign of respect from {FACTION_name}, for gathering {3} spectators. -->
+  <LetterPartBestowingExtraHonor>{PAWN_labelShort} đã nhận được {1} Danh Dự Hoàng Gia như một dấu hiệu kính trọng từ {FACTION_name}, vì đã quy tụ được {3} khán giả.</LetterPartBestowingExtraHonor>
+  <!-- EN: {PAWN_labelShort} received no extra honor since there weren't many spectators. -->
+  <LetterPartNoExtraHonor>{PAWN_labelShort} không nhận được thêm Danh Dự Hoàng Gia vì không có nhiều khán giả.</LetterPartNoExtraHonor>
+  <!-- EN: All viewers of the ceremony received a mood bonus. -->
+  <LetterPartMoodBonus>Tất cả khán giả dự lễ đều nhận được điểm cộng tâm trạng.</LetterPartMoodBonus>
+
+  <!-- EN: Who should be credited with {0} for defeating the bandit camp? -->
+  <LetterTextHonorAward_BanditCamp>Ai sẽ là người được ghi nhận {0} cho chiến công đánh bại trại cướp?</LetterTextHonorAward_BanditCamp>
+
+  <!-- EN: Shuttle crashed -->
+  <LetterLabelShuttleCrashed>Tàu con thoi rơi</LetterLabelShuttleCrashed>
+  <!-- EN: A shuttle has crashed nearby -->
+  <LetterTextShuttleCrashed>Một chiếc tàu con thoi vừa rơi xuống gần đây</LetterTextShuttleCrashed>
+
+  <!-- EN: Transport pod crash: {0_nameDef} -->
+  <LetterLabelWandererJoinsAbasia>Kén vận tải phóng đi gặp nạn: {0_nameDef}</LetterLabelWandererJoinsAbasia>
+  <!-- EN: A {0_title} named {0_nameDef} is crashing in a transport pod nearby.\n\n{0_nameDef} is suffering from {1_label} and will be unable to walk.\n\n{0_pronoun} will recover naturally after many days. There is also a chance of a lucky quick recovery. {1_label} can also be cured by a special operation which requires a large amount of glitterworld medicine.\n\n{0_pronoun} is willing to contribute once {0_pronoun} has recovered, but will not leave voluntarily. If you don't want {0_nameDef}, you can banish {0_objective}, sell {0_objective} into slavery or leave {0_objective} to die. However, your other colonists may find this disturbing. -->
+  <LetterTextWandererJoinsAbasia>Một {0_title} tên {0_nameDef} đang lao xuống gần đây trong một kén vận tải phóng đi.\n\n{0_nameDef} đang mắc chứng {1_label} và sẽ không thể đi lại được.\n\nSau nhiều ngày, {0_pronoun} sẽ tự hồi phục một cách tự nhiên. Cũng có cơ may gặp vận may để bình phục nhanh chóng. Chứng {1_label} cũng có thể được chữa khỏi bằng một ca phẫu thuật đặc biệt đòi hỏi một lượng lớn thuốc y tế tối tân.\n\nSau khi {0_pronoun} bình phục, {0_pronoun} sẵn lòng đóng góp công sức và sẽ không tự ý rời đi. Nếu không muốn giữ {0_nameDef}, bạn có thể trục xuất {0_objective}, bán {0_objective} làm nô lệ hoặc bỏ mặc {0_objective} cho tới chết. Tuy nhiên, các dân thuộc địa khác có thể thấy điều này rất đáng bất an.</LetterTextWandererJoinsAbasia>
+
+</LanguageData>

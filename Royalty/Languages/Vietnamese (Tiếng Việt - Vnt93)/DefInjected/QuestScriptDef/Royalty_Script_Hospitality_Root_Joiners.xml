@@ -1,0 +1,188 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+<!-- EN:
+    <li>lodgersLabel->guest</li>
+    <li>lodgersLabelPlural->[asker_faction_pawnsPlural]</li>
+  -->
+  <Hospitality_Joiners.questDescriptionAndNameRules.rulesStrings>
+    <li>lodgersLabel->khách</li>
+    <li>lodgersLabelPlural->[asker_faction_pawnsPlural]</li>
+  </Hospitality_Joiners.questDescriptionAndNameRules.rulesStrings>
+  <!-- EN:
+    <li>lodgersDef(lodgersCount==1)->[lodgers0_nameDef]</li>
+    <li>lodgersDef(lodgersCount>=2)->the [lodgersLabelPlural]</li>
+    <li>joinerEnding(priority=1)-></li>
+    <li>joinerEnding->You'll be able to direct [lodgersDef] the same way you direct your own colonists.[specialNeedsExplanation]</li>
+    <li>specialNeedsExplanation(asker_royalInCurrentFaction==True,priority=1)-> You'll need to satisfy any special royal needs the [lodgersLabelPlural] may have.</li>
+    <li>specialNeedsExplanation-></li>
+    <li>theirHisHer(lodgersCount==1)->[lodgers0_possessive]</li>
+    <li>theirHisHer(lodgersCount>=2)->their</li>
+    <li>lodgersPronoun(lodgersCount==1)->[lodgers0_pronoun]</li>
+    <li>lodgersPronoun(lodgersCount>=2)->they</li>
+    <li>lodgersWasWere(lodgersCount==1)->was</li>
+    <li>lodgersWasWere(lodgersCount>=2)->were</li>
+    <li>appreciateAppreciates(lodgersCount==1)->appreciates</li>
+    <li>appreciateAppreciates(lodgersCount>=2)->appreciate</li>
+    <li>goodwillForMood(goodwillRewardForMood==true,priority=1)->\n\n[lodgersLabelSingOrPluralDef] [appreciateAppreciates] quality accommodation. You will gain goodwill with [asker_faction_name] if you keep [theirHisHer] average mood above 50%.</li>
+    <li>goodwillForMood-></li>
+    <li>questDescription(askerIsNull==true,lodgersCount==1)->A [lodgers0_title] named [lodgers0_nameFull] wants you to protect [lodgers0_objective] at [map_definite] for [shuttleDelayTicks_duration]. [allLodgerInfo][threatsInfo1][commonDescEnding]\n\n[joinerEnding]</li>
+    <li>threatsInfo1(generateThreats==true,threatType==Raids,enemyFaction!=Mechanoid)->\n\n[lodgers0_nameDef] was recently caught [wrongAct]. Seeking revenge, [enemyFaction_pawnsPlural] will come for [lodgers0_objective] as long as [lodgers0_pronoun] is with you. [enemyGroupsParagraph]</li>
+    <li>threatsInfo1(generateThreats==true,threatType==Raids,enemyFaction==Mechanoid)->\n\n[threatsInfoMechRaidsSingleHuman] [enemyGroupsParagraph]</li>
+    <li>threatsInfo1(generateThreats==true,threatType==MechClusters)->\n\n[threatsInfoMechClustersSingleHuman] [enemyGroupsParagraph]</li>
+    <li>threatsInfo1(generateThreats==false)-></li>
+    <li>wrongAct->insulting the [PersonalCharacteristic] of [enemyFaction_leader_nameDef], [enemyFaction_leaderTitle] of [enemyFaction_name]</li>
+    <li>wrongAct->stealing livestock from [enemyFaction_name]</li>
+    <li>wrongAct->stealing food from [enemyFaction_name]</li>
+    <li>wrongAct->stealing spiritual artifacts from [enemyFaction_name]</li>
+    <li>wrongAct->sabotaging the cryptosleep caskets of [enemyFaction_name]</li>
+    <li>questDescription(askerIsNull==true,lodgersCount>=2)->A group of [lodgersCount] travelers want you to host them at [map_definite] for [shuttleDelayTicks_duration]. [allLodgerInfo][threatsInfo2][commonDescEnding]\n\n[joinerEnding]</li>
+    <li>threatsInfo2(generateThreats==true,threatType==Raids,enemyFaction!=Mechanoid)->\n\nThese travelers were recently invited to an important ceremony with [enemyFaction_name], but showed up drunk and profaned the ritual. [enemyFaction_name] is now sending raids after them. [enemyGroupsParagraph]</li>
+    <li>threatsInfo2(generateThreats==true,threatType==Raids,enemyFaction==Mechanoid)->\n\n[threatsInfoMechRaidsMultiHuman] [enemyGroupsParagraph]</li>
+    <li>threatsInfo2(generateThreats==true,threatType==MechClusters)->\n\nThe travelers recently [mechViolation], and have been targeted by an orbiting mechanoid swarm. [enemyGroupsParagraph]</li>
+    <li>threatsInfo2(generateThreats==false)-></li>
+    <li>questDescription(asker_factionLeader==True,lodgersCount==1,generateThreats==false,priority=1)->[asker_nameFull], [asker_faction_leaderTitle] of [asker_faction_name] is requesting a favor. [asker_possessive] friend [lodgers0_nameFull] is interested in learning about other cultures, and [asker_pronoun] wants you to host [lodgers0_objective] at [map_definite] for [shuttleDelayTicks_duration]. [allLodgerInfo][goodwillForMood][commonDescEnding]\n\n[joinerEnding]</li>
+    <li>questDescription(asker_factionLeader==True,lodgersCount==1,generateThreats==true,threatType==Raids,enemyFaction!=Mechanoid,priority=1)->[asker_nameFull], [asker_faction_leaderTitle] of [asker_faction_name] is requesting a favor. [asker_possessive] friend, a [lodgers0_age]-year-old [lodgers0_title] named [lodgers0_nameDef], was caught writing vicious insults about [enemyFaction_leader_nameFull]'s [PersonalCharacteristic]. [asker_nameDef] is asking for you to guard [lodgers0_nameDef] for [shuttleDelayTicks_duration], until [asker_pronoun] can smooth over relations with [enemyFaction_name]. Since [enemyFaction_leader_nameDef] is the [enemyFaction_leaderTitle] of [enemyFaction_name], [enemyFaction_leader_pronoun] has sent groups of [enemyFaction_pawnsPlural] to hunt the insulter [lodgers0_nameDef].\n\n[threatDescriptionParagraph][allLodgerInfo][goodwillForMood][commonDescEnding]\n\n[joinerEnding]</li>
+    <li>questDescription(asker_factionLeader==True,lodgersCount==1,generateThreats==true,threatType==Raids,enemyFaction==Mechanoid,priority=1)->[asker_nameFull], [asker_faction_leaderTitle] of [asker_faction_name] is requesting a favor. [asker_possessive] friend, a [lodgers0_age]-year-old [lodgers0_title] named [lodgers0_nameDef], recently [mechViolation]. [asker_nameDef] is asking for you to guard [lodgers0_nameDef] for [shuttleDelayTicks_duration], until [asker_pronoun] can sooth the mechanoid hive.\n\n[threatDescriptionParagraph][allLodgerInfo][goodwillForMood][commonDescEnding]\n\n[joinerEnding]</li>
+    <li>questDescription(asker_factionLeader==True,lodgersCount==1,generateThreats==true,threatType==MechClusters,priority=1)->[asker_nameFull], [asker_faction_leaderTitle] of [asker_faction_name] is requesting a favor. [asker_possessive] friend, a [lodgers0_age]-year-old [lodgers0_title] named [lodgers0_nameDef], recently [mechViolation]. [asker_nameDef] is asking for you to guard [lodgers0_nameDef] for [shuttleDelayTicks_duration].\n\n[threatDescriptionParagraph][allLodgerInfo][goodwillForMood][commonDescEnding]\n\n[joinerEnding]</li>
+    <li>questDescription(asker_factionLeader==True,lodgersCount>=2,generateThreats==false,priority=1)->[asker_nameFull], [asker_faction_leaderTitle] of [asker_faction_name], recently rescued [lodgersCount] [asker_faction_pawnsPlural] from an enemy jail. [asker_pronoun] wants you to guard them at [map_definite] until [asker_pronoun] can send a shuttle to collect them in [shuttleDelayTicks_duration]. [allLodgerInfo][goodwillForMood][commonDescEnding]\n\n[joinerEnding]</li>
+    <li>questDescription(asker_factionLeader==True,lodgersCount>=2,generateThreats==true,threatType==Raids,enemyFaction!=Mechanoid,priority=1)->[asker_nameFull], [asker_faction_leaderTitle] of [asker_faction_name], recently rescued [lodgersCount] [asker_faction_pawnsPlural] from the prisons of [enemyFaction_name]. [asker_nameDef] wants you to guard them at [map_definite] for [shuttleDelayTicks_duration] until [asker_pronoun] can send a shuttle to collect them. The [asker_faction_pawnsPlural] know secrets about the [secretInfo] of [enemyFaction_name], so they will be hunted.\n\n[threatDescriptionParagraph][allLodgerInfo][goodwillForMood][commonDescEnding]\n\n[joinerEnding]</li>
+    <li>questDescription(asker_factionLeader==True,lodgersCount>=2,generateThreats==true,threatType==Raids,enemyFaction==Mechanoid,priority=1)->[asker_nameFull], [asker_faction_leaderTitle] of [asker_faction_name], recently rescued [lodgersCount] [asker_faction_pawnsPlural] from a cryptosleep vault. [asker_nameDef] wants you to guard them at [map_definite] for [shuttleDelayTicks_duration] until [asker_pronoun] can send a shuttle to collect them. The [asker_faction_pawnsPlural] will be hunted by mechanoids.\n\n[threatDescriptionParagraph][allLodgerInfo][goodwillForMood][commonDescEnding]\n\n[joinerEnding]</li>
+    <li>questDescription(asker_factionLeader==True,lodgersCount>=2,generateThreats==true,threatType==MechClusters,priority=1)->[asker_nameFull], [asker_faction_leaderTitle] of [asker_faction_name], recently rescued [lodgersCount] [asker_faction_pawnsPlural] from a mechanoid hive's holding pen. [asker_nameDef] wants you to guard them at [map_definite] for [shuttleDelayTicks_duration] until [asker_pronoun] can send a shuttle to collect them. The mechs are tracking their former prisoners.\n\n[threatDescriptionParagraph][allLodgerInfo][goodwillForMood][commonDescEnding]\n\n[joinerEnding]</li>
+    <li>secretInfo->military capabilities</li>
+    <li>secretInfo->moral transgressions</li>
+    <li>secretInfo->weapons research</li>
+    <li>secretInfo->prison camps</li>
+    <li>secretInfo->[enemyFaction_leaderTitle]</li>
+    <li>questDescription(asker_royalInCurrentFaction==True,lodgersCount==1)->[asker_nameFull], a [asker_royalTitleInCurrentFaction] of [asker_faction_name], is fleeing a troubling political situation and wants to hide out at [map_definite] for [shuttleDelayTicks_duration]. [threatsInfo5][allLodgerInfo][goodwillForMood][commonDescEnding]\n\n[joinerEnding]</li>
+    <li>threatsInfo5(generateThreats==true,threatType==Raids,enemyFaction!=Mechanoid)->\n\n[asker_nameDef]'s enemies have hired [enemyFaction_name] to hunt [asker_objective]. [enemyGroupsParagraph]</li>
+    <li>threatsInfo5(generateThreats==true,threatType==Raids,enemyFaction==Mechanoid)->\n\n[asker_nameDef]'s enemies provoked mechanoids into hunting [asker_objective]. [enemyGroupsParagraph]</li>
+    <li>threatsInfo5(generateThreats==true,threatType==MechClusters)->\n\n[asker_nameDef]'s enemies have somehow provoked mechanoids into hunting [asker_objective]. [enemyGroupsParagraph]</li>
+    <li>threatsInfo5(generateThreats==false)-></li>
+    <li>questDescription(asker_royalInCurrentFaction==True,lodgersCount>=2)->[asker_nameFull], a [asker_royalTitleInCurrentFaction] of [asker_faction_name], wants to stay at [map_definite] for [shuttleDelayTicks_duration] with [lodgersCountMinusOne] court [allyAllies]. [threatsInfo6][allLodgerInfo][goodwillForMood][commonDescEnding]\n\n[joinerEnding]</li>
+    <li>threatsInfo6(generateThreats==true,threatType==Raids,enemyFaction!=Mechanoid)->[asker_nameDef] and [asker_possessive] [allyAllies] have been targeted for death and need a safe place to stay until they can purge their court. However, [asker_nameDef]'s enemies have hired [enemyFaction_name] to hunt [asker_objective].\n\n[enemyGroupsParagraph]</li>
+    <li>threatsInfo6(generateThreats==true,threatType==Raids,enemyFaction==Mechanoid)->[asker_nameDef] and [asker_possessive] [allyAllies] have been targeted for death and need a safe place to stay until they can purge their court. However, [asker_nameDef]'s enemies have provoked [enemyFaction_name] into hunting [asker_objective].\n\n[enemyGroupsParagraph]</li>
+    <li>threatsInfo6(generateThreats==true,threatType==MechClusters)->[asker_nameDef] and [asker_possessive] [allyAllies] have been targeted for death and need a safe place to stay until they can purge their court. However, [asker_nameDef]'s enemies have somehow provoked mechanoids into hunting [asker_objective].\n\n[enemyGroupsParagraph]</li>
+    <li>threatsInfo6(generateThreats==false)-></li>
+    <li>allyAllies(lodgersCountMinusOne==1)->ally</li>
+    <li>allyAllies(lodgersCountMinusOne>=2)->allies</li>
+  -->
+  <Hospitality_Joiners.questDescriptionRules.rulesStrings>
+    <li>lodgersDef(lodgersCount==1)->[lodgers0_nameDef]</li>
+    <li>lodgersDef(lodgersCount>=2)->những [lodgersLabelPlural]</li>
+    <li>joinerEnding(priority=1)-></li>
+    <li>joinerEnding->Bạn sẽ có thể điều khiển [lodgersDef] giống như cách bạn điều khiển các dân thuộc địa của mình.[specialNeedsExplanation]</li>
+    <li>specialNeedsExplanation(asker_royalInCurrentFaction==True,priority=1)-> Bạn sẽ cần đáp ứng mọi nhu cầu hoàng gia đặc biệt mà những [lodgersLabelPlural] có thể yêu cầu.</li>
+    <li>specialNeedsExplanation-></li>
+    <li>theirHisHer(lodgersCount==1)->[lodgers0_possessive]</li>
+    <li>theirHisHer(lodgersCount>=2)->của họ</li>
+    <li>lodgersPronoun(lodgersCount==1)->[lodgers0_pronoun]</li>
+    <li>lodgersPronoun(lodgersCount>=2)->họ</li>
+    <li>lodgersWasWere(lodgersCount==1)->đã</li>
+    <li>lodgersWasWere(lodgersCount>=2)->đã</li>
+    <li>appreciateAppreciates(lodgersCount==1)->đánh giá cao</li>
+    <li>appreciateAppreciates(lodgersCount>=2)->đánh giá cao</li>
+    <li>goodwillForMood(goodwillRewardForMood==true,priority=1)->\n\n[lodgersLabelSingOrPluralDef] rất [appreciateAppreciates] chỗ ở chất lượng. Bạn sẽ nhận được điểm hảo cảm với [asker_faction_name] nếu giữ cho tâm trạng trung bình [theirHisHer] ở mức trên 50%.</li>
+    <li>goodwillForMood-></li>
+    <li>questDescription(askerIsNull==true,lodgersCount==1)->Một [lodgers0_title] tên [lodgers0_nameFull] muốn bạn bảo vệ [lodgers0_objective] tại [map_definite] trong [shuttleDelayTicks_duration]. [allLodgerInfo][threatsInfo1][commonDescEnding]\n\n[joinerEnding]</li>
+    <li>threatsInfo1(generateThreats==true,threatType==Raids,enemyFaction!=Mechanoid)->\n\n[lodgers0_nameDef] gần đây bị bắt gặp khi [wrongAct]. Để trả thù, đám [enemyFaction_pawnsPlural] sẽ kéo đến truy tìm [lodgers0_objective] chừng nào [lodgers0_pronoun] vẫn còn ở chỗ bạn. [enemyGroupsParagraph]</li>
+    <li>threatsInfo1(generateThreats==true,threatType==Raids,enemyFaction==Mechanoid)->\n\n[threatsInfoMechRaidsSingleHuman] [enemyGroupsParagraph]</li>
+    <li>threatsInfo1(generateThreats==true,threatType==MechClusters)->\n\n[threatsInfoMechClustersSingleHuman] [enemyGroupsParagraph]</li>
+    <li>threatsInfo1(generateThreats==false)-></li>
+    <li>wrongAct->xúc phạm [PersonalCharacteristic] của [enemyFaction_leader_nameDef], [enemyFaction_leaderTitle] phe [enemyFaction_name]</li>
+    <li>wrongAct->trộm cắp gia súc của [enemyFaction_name]</li>
+    <li>wrongAct->trộm cắp lương thực của [enemyFaction_name]</li>
+    <li>wrongAct->trộm cắp thánh vật tinh thần của [enemyFaction_name]</li>
+    <li>wrongAct->phá hoại các kén ngủ đông của [enemyFaction_name]</li>
+    <li>questDescription(askerIsNull==true,lodgersCount>=2)->Một nhóm [lodgersCount] lữ khách muốn bạn tiếp đón họ tại [map_definite] trong [shuttleDelayTicks_duration]. [allLodgerInfo][threatsInfo2][commonDescEnding]\n\n[joinerEnding]</li>
+    <li>threatsInfo2(generateThreats==true,threatType==Raids,enemyFaction!=Mechanoid)->\n\nNhững lữ khách này gần đây được mời tham dự một buổi lễ quan trọng cùng [enemyFaction_name], nhưng lại xuất hiện trong bộ dạng say xỉn và làm ô uế nghi lễ. Giờ đây [enemyFaction_name] đang cử các đợt tập kích truy đuổi họ. [enemyGroupsParagraph]</li>
+    <li>threatsInfo2(generateThreats==true,threatType==Raids,enemyFaction==Mechanoid)->\n\n[threatsInfoMechRaidsMultiHuman] [enemyGroupsParagraph]</li>
+    <li>threatsInfo2(generateThreats==true,threatType==MechClusters)->\n\nNhững lữ khách này gần đây [mechViolation], và đã bị một bầy cơ giới trên quỹ đạo nhắm mục tiêu. [enemyGroupsParagraph]</li>
+    <li>threatsInfo2(generateThreats==false)-></li>
+    <li>questDescription(asker_factionLeader==True,lodgersCount==1,generateThreats==false,priority=1)->[asker_nameFull], [asker_faction_leaderTitle] của [asker_faction_name], đang nhờ cậy một ân huệ. Người bạn [asker_possessive] là [lodgers0_nameFull] rất muốn tìm hiểu về các nền văn hóa khác, và [asker_pronoun] muốn bạn tiếp đón [lodgers0_objective] tại [map_definite] trong [shuttleDelayTicks_duration]. [allLodgerInfo][goodwillForMood][commonDescEnding]\n\n[joinerEnding]</li>
+    <li>questDescription(asker_factionLeader==True,lodgersCount==1,generateThreats==true,threatType==Raids,enemyFaction!=Mechanoid,priority=1)->[asker_nameFull], [asker_faction_leaderTitle] của [asker_faction_name], đang nhờ cậy một ân huệ. Người bạn [asker_possessive], một [lodgers0_title] [lodgers0_age] tuổi tên [lodgers0_nameDef], đã bị bắt quả tang viết những lời lăng mạ cay độc về [PersonalCharacteristic] của [enemyFaction_leader_nameFull]. [asker_nameDef] đang nhờ bạn bảo vệ [lodgers0_nameDef] trong [shuttleDelayTicks_duration], cho tới khi [asker_pronoun] có thể xoa dịu quan hệ với [enemyFaction_name]. Vì [enemyFaction_leader_nameDef] là [enemyFaction_leaderTitle] của [enemyFaction_name], [enemyFaction_leader_pronoun] đã cử nhiều toán [enemyFaction_pawnsPlural] đi săn lùng kẻ xúc phạm [lodgers0_nameDef].\n\n[threatDescriptionParagraph][allLodgerInfo][goodwillForMood][commonDescEnding]\n\n[joinerEnding]</li>
+    <li>questDescription(asker_factionLeader==True,lodgersCount==1,generateThreats==true,threatType==Raids,enemyFaction==Mechanoid,priority=1)->[asker_nameFull], [asker_faction_leaderTitle] của [asker_faction_name], đang nhờ cậy một ân huệ. Người bạn [asker_possessive], một [lodgers0_title] [lodgers0_age] tuổi tên [lodgers0_nameDef], gần đây [mechViolation]. [asker_nameDef] đang nhờ bạn bảo vệ [lodgers0_nameDef] trong [shuttleDelayTicks_duration], cho tới khi [asker_pronoun] có thể xoa dịu Tổ Chúa Cơ Giới.\n\n[threatDescriptionParagraph][allLodgerInfo][goodwillForMood][commonDescEnding]\n\n[joinerEnding]</li>
+    <li>questDescription(asker_factionLeader==True,lodgersCount==1,generateThreats==true,threatType==MechClusters,priority=1)->[asker_nameFull], [asker_faction_leaderTitle] của [asker_faction_name], đang nhờ cậy một ân huệ. Người bạn [asker_possessive], một [lodgers0_title] [lodgers0_age] tuổi tên [lodgers0_nameDef], gần đây [mechViolation]. [asker_nameDef] đang nhờ bạn bảo vệ [lodgers0_nameDef] trong [shuttleDelayTicks_duration].\n\n[threatDescriptionParagraph][allLodgerInfo][goodwillForMood][commonDescEnding]\n\n[joinerEnding]</li>
+    <li>questDescription(asker_factionLeader==True,lodgersCount>=2,generateThreats==false,priority=1)->[asker_nameFull], [asker_faction_leaderTitle] của [asker_faction_name], gần đây đã giải cứu [lodgersCount] [asker_faction_pawnsPlural] khỏi một nhà tù của kẻ thù. [asker_pronoun] muốn bạn bảo vệ họ tại [map_definite] cho tới khi [asker_pronoun] có thể cử tàu con thoi tới đón họ sau [shuttleDelayTicks_duration]. [allLodgerInfo][goodwillForMood][commonDescEnding]\n\n[joinerEnding]</li>
+    <li>questDescription(asker_factionLeader==True,lodgersCount>=2,generateThreats==true,threatType==Raids,enemyFaction!=Mechanoid,priority=1)->[asker_nameFull], [asker_faction_leaderTitle] của [asker_faction_name], gần đây đã giải cứu [lodgersCount] [asker_faction_pawnsPlural] khỏi các nhà tù của [enemyFaction_name]. [asker_nameDef] muốn bạn bảo vệ họ tại [map_definite] trong [shuttleDelayTicks_duration] cho tới khi [asker_pronoun] có thể cử tàu con thoi tới đón họ. Những [asker_faction_pawnsPlural] này nắm giữ các bí mật về [secretInfo] của [enemyFaction_name], vì thế họ sẽ bị truy sát.\n\n[threatDescriptionParagraph][allLodgerInfo][goodwillForMood][commonDescEnding]\n\n[joinerEnding]</li>
+    <li>questDescription(asker_factionLeader==True,lodgersCount>=2,generateThreats==true,threatType==Raids,enemyFaction==Mechanoid,priority=1)->[asker_nameFull], [asker_faction_leaderTitle] của [asker_faction_name], gần đây đã giải cứu [lodgersCount] [asker_faction_pawnsPlural] khỏi một hầm kén ngủ đông. [asker_nameDef] muốn bạn bảo vệ họ tại [map_definite] trong [shuttleDelayTicks_duration] cho tới khi [asker_pronoun] có thể cử tàu con thoi tới đón họ. Bọn cơ giới sẽ săn đuổi những [asker_faction_pawnsPlural] này.\n\n[threatDescriptionParagraph][allLodgerInfo][goodwillForMood][commonDescEnding]\n\n[joinerEnding]</li>
+    <li>questDescription(asker_factionLeader==True,lodgersCount>=2,generateThreats==true,threatType==MechClusters,priority=1)->[asker_nameFull], [asker_faction_leaderTitle] của [asker_faction_name], gần đây đã giải cứu [lodgersCount] [asker_faction_pawnsPlural] khỏi khu giam giữ của một Tổ Chúa Cơ Giới. [asker_nameDef] muốn bạn bảo vệ họ tại [map_definite] trong [shuttleDelayTicks_duration] cho tới khi [asker_pronoun] có thể cử tàu con thoi tới đón họ. Bọn cơ giới đang lần theo dấu vết các tù nhân cũ của chúng.\n\n[threatDescriptionParagraph][allLodgerInfo][goodwillForMood][commonDescEnding]\n\n[joinerEnding]</li>
+    <li>secretInfo->năng lực quân sự</li>
+    <li>secretInfo->những hành vi vi phạm đạo đức</li>
+    <li>secretInfo->nghiên cứu vũ khí</li>
+    <li>secretInfo->các trại giam giữ</li>
+    <li>secretInfo->[enemyFaction_leaderTitle]</li>
+    <li>questDescription(asker_royalInCurrentFaction==True,lodgersCount==1)->[asker_nameFull], một [asker_royalTitleInCurrentFaction] của [asker_faction_name], đang lánh nạn khỏi một tình hình chính trị rối ren và muốn ẩn náu tại [map_definite] trong [shuttleDelayTicks_duration]. [threatsInfo5][allLodgerInfo][goodwillForMood][commonDescEnding]\n\n[joinerEnding]</li>
+    <li>threatsInfo5(generateThreats==true,threatType==Raids,enemyFaction!=Mechanoid)->\n\nKẻ thù của [asker_nameDef] đã thuê [enemyFaction_name] truy lùng [asker_objective]. [enemyGroupsParagraph]</li>
+    <li>threatsInfo5(generateThreats==true,threatType==Raids,enemyFaction==Mechanoid)->\n\nKẻ thù của [asker_nameDef] đã khiêu khích bọn cơ giới nhằm khiến chúng truy lùng [asker_objective]. [enemyGroupsParagraph]</li>
+    <li>threatsInfo5(generateThreats==true,threatType==MechClusters)->\n\nKẻ thù của [asker_nameDef] bằng cách nào đó đã khiến bọn cơ giới nổi giận truy lùng [asker_objective]. [enemyGroupsParagraph]</li>
+    <li>threatsInfo5(generateThreats==false)-></li>
+    <li>questDescription(asker_royalInCurrentFaction==True,lodgersCount>=2)->[asker_nameFull], một [asker_royalTitleInCurrentFaction] của [asker_faction_name], muốn lưu lại [map_definite] trong [shuttleDelayTicks_duration] cùng [lodgersCountMinusOne] [allyAllies] trong triều. [threatsInfo6][allLodgerInfo][goodwillForMood][commonDescEnding]\n\n[joinerEnding]</li>
+    <li>threatsInfo6(generateThreats==true,threatType==Raids,enemyFaction!=Mechanoid)->[asker_nameDef] cùng [allyAllies] [asker_possessive] đã bị nhắm làm mục tiêu ám sát và cần một nơi an toàn để nương náu cho tới khi có thể thanh trừng triều đình của họ. Tuy nhiên, kẻ thù của [asker_nameDef] đã thuê [enemyFaction_name] truy sát [asker_objective].\n\n[enemyGroupsParagraph]</li>
+    <li>threatsInfo6(generateThreats==true,threatType==Raids,enemyFaction==Mechanoid)->[asker_nameDef] cùng [allyAllies] [asker_possessive] đã bị nhắm làm mục tiêu ám sát và cần một nơi an toàn để nương náu cho tới khi có thể thanh trừng triều đình của họ. Tuy nhiên, kẻ thù của [asker_nameDef] đã khiêu khích [enemyFaction_name] truy sát [asker_objective].\n\n[enemyGroupsParagraph]</li>
+    <li>threatsInfo6(generateThreats==true,threatType==MechClusters)->[asker_nameDef] cùng [allyAllies] [asker_possessive] đã bị nhắm làm mục tiêu ám sát và cần một nơi an toàn để nương náu cho tới khi có thể thanh trừng triều đình của họ. Tuy nhiên, kẻ thù của [asker_nameDef] bằng cách nào đó đã khiến bọn cơ giới nổi giận truy sát [asker_objective].\n\n[enemyGroupsParagraph]</li>
+    <li>threatsInfo6(generateThreats==false)-></li>
+    <li>allyAllies(lodgersCountMinusOne==1)->đồng minh</li>
+    <li>allyAllies(lodgersCountMinusOne>=2)->các đồng minh</li>
+  </Hospitality_Joiners.questDescriptionRules.rulesStrings>
+<!-- EN:
+    <li>questName->shelter for [lodgerIndef]</li>
+    <li>questName->hospitality for [lodgerIndef]</li>
+    <li>questName->hosting [lodgerIndef]</li>
+    <li>questName->[lodgerIndef] needing help</li>
+    <li>questName(generateThreats==true,priority=1)->protecting [lodgerIndef]</li>
+    <li>questName(generateThreats==true,priority=1)->safeguarding [lodgerIndef]</li>
+    <li>questName(generateThreats==true,priority=1)->security for [lodgerIndef]</li>
+    <li>questName(generateThreats==true,priority=1)->[lodgerIndef] under threat</li>
+    <li>questName(generateThreats==true,priority=1)->[lodgerIndef] in danger</li>
+    <li>questName(generateThreats==true,priority=1)->[lodgerIndef] with enemies</li>
+    <li>questName(generateThreats==true,priority=1)->[lodgerIndef] in the crosshairs</li>
+    <li>lodgerIndef(askerIsNull==true,lodgersCount==1)->[lodgers0_label]</li>
+    <li>lodgerIndef(askerIsNull==true,lodgersCount==1)->a [lodgers0_title]</li>
+    <li>lodgerIndef(askerIsNull==true,lodgersCount>=2)->travelers</li>
+    <li>lodgerIndef(asker_factionLeader==True,lodgersCount==1)->[lodgers0_label]</li>
+    <li>lodgerIndef(asker_factionLeader==True,lodgersCount==1)->a [lodgers0_title]</li>
+    <li>lodgerIndef(asker_factionLeader==True,lodgersCount==1)->a friend</li>
+    <li>lodgerIndef(asker_factionLeader==True,lodgersCount==1)->an ally</li>
+    <li>lodgerIndef(asker_factionLeader==True,lodgersCount>=2)->friends</li>
+    <li>lodgerIndef(asker_factionLeader==True,lodgersCount>=2)->allies</li>
+    <li>lodgerIndef(asker_royalInCurrentFaction==True,lodgersCount==1,p=3)->a [asker_royalTitleInCurrentFaction]</li>
+    <li>lodgerIndef(asker_royalInCurrentFaction==True,lodgersCount==1)->[asker_label]</li>
+    <li>lodgerIndef(asker_royalInCurrentFaction==True,lodgersCount==1)->a royal</li>
+    <li>lodgerIndef(asker_royalInCurrentFaction==True,lodgersCount==1)->a noble</li>
+    <li>lodgerIndef(asker_royalInCurrentFaction==True,lodgersCount==1)->an aristocrat</li>
+    <li>lodgerIndef(asker_royalInCurrentFaction==True,lodgersCount>=2)->royals</li>
+    <li>lodgerIndef(asker_royalInCurrentFaction==True,lodgersCount>=2)->nobles</li>
+    <li>lodgerIndef(asker_royalInCurrentFaction==True,lodgersCount>=2)->aristocrats</li>
+  -->
+  <Hospitality_Joiners.questNameRules.rulesStrings>
+    <li>questName->Nơi trú ẩn cho [lodgerIndef]</li>
+    <li>questName->Tiếp đón [lodgerIndef]</li>
+    <li>questName->Lưu trú cho [lodgerIndef]</li>
+    <li>questName->[lodgerIndef] cần giúp đỡ</li>
+    <li>questName(generateThreats==true,priority=1)->Bảo vệ [lodgerIndef]</li>
+    <li>questName(generateThreats==true,priority=1)->Che chở [lodgerIndef]</li>
+    <li>questName(generateThreats==true,priority=1)->An toàn cho [lodgerIndef]</li>
+    <li>questName(generateThreats==true,priority=1)->[lodgerIndef] gặp hiểm họa</li>
+    <li>questName(generateThreats==true,priority=1)->[lodgerIndef] lâm nguy</li>
+    <li>questName(generateThreats==true,priority=1)->[lodgerIndef] bị kẻ thù bám đuôi</li>
+    <li>questName(generateThreats==true,priority=1)->[lodgerIndef] trong tầm ngắm</li>
+    <li>lodgerIndef(askerIsNull==true,lodgersCount==1)->[lodgers0_label]</li>
+    <li>lodgerIndef(askerIsNull==true,lodgersCount==1)->một [lodgers0_title]</li>
+    <li>lodgerIndef(askerIsNull==true,lodgersCount>=2)->những lữ khách</li>
+    <li>lodgerIndef(asker_factionLeader==True,lodgersCount==1)->[lodgers0_label]</li>
+    <li>lodgerIndef(asker_factionLeader==True,lodgersCount==1)->một [lodgers0_title]</li>
+    <li>lodgerIndef(asker_factionLeader==True,lodgersCount==1)->một người bạn</li>
+    <li>lodgerIndef(asker_factionLeader==True,lodgersCount==1)->một đồng minh</li>
+    <li>lodgerIndef(asker_factionLeader==True,lodgersCount>=2)->những người bạn</li>
+    <li>lodgerIndef(asker_factionLeader==True,lodgersCount>=2)->các đồng minh</li>
+    <li>lodgerIndef(asker_royalInCurrentFaction==True,lodgersCount==1,p=3)->một [asker_royalTitleInCurrentFaction]</li>
+    <li>lodgerIndef(asker_royalInCurrentFaction==True,lodgersCount==1)->[asker_label]</li>
+    <li>lodgerIndef(asker_royalInCurrentFaction==True,lodgersCount==1)->một nhân vật hoàng gia</li>
+    <li>lodgerIndef(asker_royalInCurrentFaction==True,lodgersCount==1)->một quý tộc</li>
+    <li>lodgerIndef(asker_royalInCurrentFaction==True,lodgersCount==1)->một bậc vương tôn</li>
+    <li>lodgerIndef(asker_royalInCurrentFaction==True,lodgersCount>=2)->những nhân vật hoàng gia</li>
+    <li>lodgerIndef(asker_royalInCurrentFaction==True,lodgersCount>=2)->những quý tộc</li>
+    <li>lodgerIndef(asker_royalInCurrentFaction==True,lodgersCount>=2)->các bậc vương tôn</li>
+  </Hospitality_Joiners.questNameRules.rulesStrings>
+  
+</LanguageData>

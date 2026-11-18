@@ -1,0 +1,151 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+<!-- EN: [PAWN_nameDef] loaded shells and aimed artillery to pound [PAWN_possessive] army's enemies from afar. -->
+  <Artilleryman28.description>[PAWN_nameDef] nạp đạn và chỉnh pháo để nã hỏa lực dồn dập xuống kẻ thù của đội quân [PAWN_possessive] từ tầm xa.</Artilleryman28.description>
+  <!-- EN: artilleryman -->
+  <Artilleryman28.title>pháo thủ</Artilleryman28.title>
+  <!-- EN: artillerywoman -->
+  <Artilleryman28.titleFemale>nữ pháo thủ</Artilleryman28.titleFemale>
+  <!-- EN: artilleer -->
+  <Artilleryman28.titleShort>pháo thủ</Artilleryman28.titleShort>
+  
+  <!-- EN: [PAWN_pronoun] was a strong soldier in a long war of succession. In [PAWN_possessive] final battle, [PAWN_possessive] unit was sacrificed to cover a retreat. [PAWN_nameDef] watched [PAWN_possessive] comrades die and was the only survivor.\n\nThe experience broke [PAWN_objective] inside, leaving [PAWN_objective] without the coping strategies to moderate [PAWN_possessive] emotions.\n\n[PAWN_nameDef] learned to draw in the hospital. -->
+  <BrokenSoldier29.description>[PAWN_pronoun] từng là một người lính kiên cường trong cuộc chiến tranh kế vị kéo dài. Trong trận đánh cuối [PAWN_possessive], đơn vị [PAWN_possessive] bị đem ra làm vật hy sinh để yểm trợ cuộc rút lui. [PAWN_nameDef] đã tận mắt chứng kiến đồng đội [PAWN_possessive] ngã xuống và trở thành người sống sót duy nhất.\n\nTrải nghiệm ấy đã đánh gục tâm lý bên trong [PAWN_objective], khiến [PAWN_objective] chẳng còn bất kỳ cách thức nào để điều tiết cảm xúc [PAWN_possessive].\n\n[PAWN_nameDef] đã học vẽ trong thời gian nằm viện.</BrokenSoldier29.description>
+  <!-- EN: broken soldier -->
+  <BrokenSoldier29.title>người lính suy sụp</BrokenSoldier29.title>
+  <!-- EN: soldier -->
+  <BrokenSoldier29.titleShort>binh sĩ</BrokenSoldier29.titleShort>
+  
+  <!-- EN: [PAWN_nameDef] manufactured and planted explosives used to breach enemy defenses. Dealing with explosives every day taught [PAWN_objective] to keep a level head and steady hand. -->
+  <Demolitionist39.description>[PAWN_nameDef] chế tạo và đặt chất nổ để phá vỡ tuyến phòng thủ của kẻ thù. Việc tiếp xúc với thuốc nổ mỗi ngày đã rèn cho [PAWN_objective] cái đầu lạnh và đôi tay vững vàng.</Demolitionist39.description>
+  <!-- EN: demolitionist -->
+  <Demolitionist39.title>chuyên gia chất nổ</Demolitionist39.title>
+  <!-- EN: demolitionist -->
+  <Demolitionist39.titleShort>chất nổ</Demolitionist39.titleShort>
+  
+  <!-- EN: After countless battles for a cause [PAWN_pronoun] did not believe in, [PAWN_nameDef] threw down [PAWN_possessive] arms and deserted. [PAWN_nameDef] lived in isolation, hunted by those [PAWN_pronoun] had deserted. -->
+  <Deserter65.description>Sau vô số trận đánh vì một lý tưởng mà [PAWN_pronoun] chẳng hề tin tưởng, [PAWN_nameDef] đã buông vũ khí [PAWN_possessive] và đào ngũ. [PAWN_nameDef] sống ẩn dật biệt lập, bị săn lùng bởi chính những kẻ mà [PAWN_pronoun] từng bỏ rơi.</Deserter65.description>
+  <!-- EN: deserter -->
+  <Deserter65.title>kẻ đào ngũ</Deserter65.title>
+  <!-- EN: deserter -->
+  <Deserter65.titleShort>đào ngũ</Deserter65.titleShort>
+  
+  <!-- EN: [PAWN_nameDef] was an officer in an imperial battalion. [PAWN_pronoun] developed the social and combat skills to do [PAWN_possessive] job well and was respected by the men.\n\nWhen [PAWN_possessive] unit came under direct fire for the first time, [PAWN_nameDef] fled to a bunker and hid. [PAWN_pronoun] was demoted and never escaped the disgrace. -->
+  <DisgracedOfficer19.description>[PAWN_nameDef] từng là một sĩ quan trong một tiểu đoàn đế chế. [PAWN_pronoun] rèn luyện kỹ năng giao tiếp và chiến đấu để hoàn thành tốt nhiệm vụ [PAWN_possessive] và được binh lính dưới quyền kính trọng.\n\nKhi đơn vị [PAWN_possessive] lần đầu tiên hứng chịu hỏa lực trực diện, [PAWN_nameDef] đã tháo chạy vào hầm trú ẩn để trốn. [PAWN_pronoun] bị giáng cấp và không bao giờ gột rửa được nỗi ô nhục ấy.</DisgracedOfficer19.description>
+  <!-- EN: disgraced officer -->
+  <DisgracedOfficer19.title>sĩ quan ô nhục</DisgracedOfficer19.title>
+  <!-- EN: officer -->
+  <DisgracedOfficer19.titleShort>sĩ quan</DisgracedOfficer19.titleShort>
+  
+  <!-- EN: [PAWN_nameDef] piloted a small fighter-bomber design specialized in spreading incendiary gel on flammable targets.\n\nConditioned to love the sight of a target lighting up, [PAWN_pronoun] grew to love fire in all its forms - war, cooking, and even for cauterizing wounds in the hospital. -->
+  <Firebomber51.description>[PAWN_nameDef] từng điều khiển một mẫu tiêm kích ném bom cỡ nhỏ chuyên rải keo gây cháy lên các mục tiêu dễ bắt lửa.\n\nDo được huấn luyện để say mê cảnh tượng mục tiêu bùng cháy, [PAWN_pronoun] dần yêu thích ngọn lửa dưới mọi hình thức — từ chiến tranh, nấu nướng, cho tới cả việc đốt cầm máu vết thương trong bệnh viện.</Firebomber51.description>
+  <!-- EN: firebomber -->
+  <Firebomber51.title>phi công bom cháy</Firebomber51.title>
+  <!-- EN: firebomber -->
+  <Firebomber51.titleShort>phi công</Firebomber51.titleShort>
+  
+  <!-- EN: Despite being in an infantry battalion, [PAWN_nameDef] rarely fired a gun. [PAWN_possessive] specialty was the rapid construction of defenses, traps, defensive installations, and sapping tunnels. -->
+  <InfantryEngineer46.description>Dù phục vụ trong một tiểu đoàn bộ binh, [PAWN_nameDef] hiếm khi nổ súng. Sở trường [PAWN_possessive] là nhanh chóng dựng lên công sự phòng thủ, bẫy rập, hệ thống phòng vệ và đào hầm công binh.</InfantryEngineer46.description>
+  <!-- EN: infantry engineer -->
+  <InfantryEngineer46.title>công binh bộ binh</InfantryEngineer46.title>
+  <!-- EN: engineer -->
+  <InfantryEngineer46.titleShort>công binh</InfantryEngineer46.titleShort>
+  
+  <!-- EN: [PAWN_nameDef] treated the combat wounds of [PAWN_possessive] fallen comrades. -->
+  <InfantryMedic6.description>[PAWN_nameDef] từng chữa trị vết thương chiến trường cho những đồng đội ngã xuống [PAWN_possessive].</InfantryMedic6.description>
+  <!-- EN: infantry medic -->
+  <InfantryMedic6.title>quân y bộ binh</InfantryMedic6.title>
+  <!-- EN: medic -->
+  <InfantryMedic6.titleShort>quân y</InfantryMedic6.titleShort>
+  
+  <!-- EN: [PAWN_nameDef] was an officer in an imperial battalion. [PAWN_pronoun] developed the social and combat skills to do [PAWN_possessive] job well and was respected by the men. -->
+  <InfantryOfficer49.description>[PAWN_nameDef] từng là một sĩ quan trong một tiểu đoàn đế chế. [PAWN_pronoun] rèn luyện kỹ năng giao tiếp và chiến đấu để làm tròn nhiệm vụ [PAWN_possessive] và được binh lính dưới quyền kính trọng.</InfantryOfficer49.description>
+  <!-- EN: infantry officer -->
+  <InfantryOfficer49.title>sĩ quan bộ binh</InfantryOfficer49.title>
+  <!-- EN: officer -->
+  <InfantryOfficer49.titleShort>sĩ quan</InfantryOfficer49.titleShort>
+  
+  <!-- EN: [PAWN_nameDef] was a high-ranking counterintelligence agent tasked with thwarting enemy spies. -->
+  <IntelligenceAgent21.description>[PAWN_nameDef] từng là một đặc vụ phản gián cấp cao được giao nhiệm vụ triệt phá gián điệp đối phương.</IntelligenceAgent21.description>
+  <!-- EN: intelligence agent -->
+  <IntelligenceAgent21.title>đặc vụ tình báo</IntelligenceAgent21.title>
+  <!-- EN: intel -->
+  <IntelligenceAgent21.titleShort>tình báo</IntelligenceAgent21.titleShort>
+  
+  <!-- EN: [PAWN_nameDef] was an ordinary infanteer in an imperial battalion.\n\nConscripted at a young age to add bodies the army, [PAWN_nameDef] learned the methods of fighting well enough to satisfy [PAWN_possessive] officers. However, [PAWN_pronoun] never quite understood what was going on around [PAWN_objective] enough to really believe in it. -->
+  <LineInfanteer20.description>[PAWN_nameDef] từng là một lính bộ binh bình thường trong một tiểu đoàn đế chế.\n\nBị trưng binh từ thuở thiếu thời để bổ sung quân số cho quân đội, [PAWN_nameDef] học đủ mọi ngón nghề chiến đấu để làm hài lòng các sĩ quan [PAWN_possessive]. Tuy nhiên, [PAWN_pronoun] chưa bao giờ thực sự hiểu rõ những gì đang diễn ra quanh [PAWN_objective] để có thể tin tưởng vào cuộc chiến ấy.</LineInfanteer20.description>
+  <!-- EN: line infanteer -->
+  <LineInfanteer20.title>bộ binh tiền tuyến</LineInfanteer20.title>
+  <!-- EN: infanteer -->
+  <LineInfanteer20.titleShort>bộ binh</LineInfanteer20.titleShort>
+  
+  <!-- EN: [PAWN_nameDef] was a janissary in a great lord's army. Even more than the other troops, [PAWN_pronoun] felt a sense of duty, and [PAWN_pronoun] drew [PAWN_possessive] life's meaning from the effort [PAWN_pronoun] put to fulfilling [PAWN_possessive] duty. -->
+  <LoyalJanissary59.description>[PAWN_nameDef] từng là một lính cận vệ trong đội quân của một đại lãnh chúa. Hơn hẳn các binh sĩ khác, [PAWN_pronoun] mang nặng ý thức bổn phận, và [PAWN_pronoun] tìm thấy lẽ sống [PAWN_possessive] từ chính những nỗ lực mà [PAWN_pronoun] dồn vào việc hoàn thành bổn phận [PAWN_possessive].</LoyalJanissary59.description>
+  <!-- EN: loyal janissary -->
+  <LoyalJanissary59.title>cận vệ trung thành</LoyalJanissary59.title>
+  <!-- EN: janissary -->
+  <LoyalJanissary59.titleShort>cận vệ đế chế</LoyalJanissary59.titleShort>
+<!-- EN: [PAWN_nameDef] stayed with the troops in training and in combat, administering to the dying and reinforcing the faith of the living.\n\nLike all imperial chaplains, [PAWN_pronoun] vowed never to fight [PAWN_objective]self. However, [PAWN_pronoun] acted as a medic and treated the wounded. -->
+  <MilitaryChaplain10.description>[PAWN_nameDef] luôn theo sát binh sĩ cả trong lúc huấn luyện lẫn khi ra trận, chăm lo cho những người hấp hối và củng cố đức tin cho những người còn sống.\n\nGiống như mọi tuyên úy quân đội đế chế khác, [PAWN_pronoun] đã tuyên thệ không bao giờ để chính [PAWN_objective] trực tiếp tham chiến. Tuy nhiên, [PAWN_pronoun] đảm nhiệm vai trò quân y và chữa trị cho thương binh.</MilitaryChaplain10.description>
+  <!-- EN: military chaplain -->
+  <MilitaryChaplain10.title>tuyên úy quân đội</MilitaryChaplain10.title>
+  <!-- EN: chaplain -->
+  <MilitaryChaplain10.titleShort>tuyên úy</MilitaryChaplain10.titleShort>
+  
+  <!-- EN: [PAWN_nameDef] was an internal spymaster in an imperial army battalion. [PAWN_pronoun] made sure that the men were loyal, and did not fall back unless ordered. This made [PAWN_objective] unpopular, but [PAWN_pronoun] gained great skill at detecting the slightest dishonesty. -->
+  <MilitaryCommissar71.description>[PAWN_nameDef] từng là trùm gián điệp nội bộ trong một tiểu đoàn quân đội đế chế. [PAWN_pronoun] đảm bảo binh lính luôn trung thành và không bao giờ rút lui khi chưa có lệnh. Điều này khiến [PAWN_objective] chẳng được lòng mọi người, nhưng bù lại [PAWN_pronoun] rèn được kỹ năng tuyệt đỉnh trong việc phát hiện dù chỉ một chút gian dối nhỏ nhất.</MilitaryCommissar71.description>
+  <!-- EN: military commissar -->
+  <MilitaryCommissar71.title>chính ủy quân đội</MilitaryCommissar71.title>
+  <!-- EN: commissar -->
+  <MilitaryCommissar71.titleShort>chính ủy</MilitaryCommissar71.titleShort>
+  
+  <!-- EN: They say an army marches on its stomach. [PAWN_nameDef]'s job was to prepared chow to keep [PAWN_possessive] unit marching, no matter the conditions.\n\nThe job required [PAWN_objective] to pay attention to both the nutritional and psychological needs of the troops. -->
+  <MilitaryCook18.description>Người ta vẫn nói thực túc binh cường. Nhiệm vụ của [PAWN_nameDef] là chuẩn bị khẩu phần ăn để giữ cho đơn vị [PAWN_possessive] tiếp tục hành quân, bất kể điều kiện khắc nghiệt thế nào.\n\nCông việc này đòi hỏi [PAWN_objective] phải chú trọng cả nhu cầu dinh dưỡng lẫn tâm lý của binh sĩ.</MilitaryCook18.description>
+  <!-- EN: military cook -->
+  <MilitaryCook18.title>đầu bếp quân đội</MilitaryCook18.title>
+  <!-- EN: army cook -->
+  <MilitaryCook18.titleShort>đầu bếp quân ngũ</MilitaryCook18.titleShort>
+  
+  <!-- EN: When not training or combat, [PAWN_nameDef] was often at the chaplain's side. [PAWN_pronoun] dedicated [PAWN_possessive] life to serving both [PAWN_possessive] lord and [PAWN_possessive] religion. -->
+  <PiousSoldier67.description>Mỗi khi không huấn luyện hay ra trận, [PAWN_nameDef] thường túc trực bên cạnh tuyên úy. [PAWN_pronoun] hiến dâng cả cuộc đời [PAWN_possessive] để phụng sự cả vị lãnh chúa [PAWN_possessive] lẫn tôn giáo [PAWN_possessive].</PiousSoldier67.description>
+  <!-- EN: pious soldier -->
+  <PiousSoldier67.title>chiến sĩ ngoan đạo</PiousSoldier67.title>
+  <!-- EN: pious soldier -->
+  <PiousSoldier67.titleShort>lính ngoan đạo</PiousSoldier67.titleShort>
+  
+  <!-- EN: [PAWN_nameDef] was a skilled artist and military propagandist. [PAWN_pronoun] created works of art depicting [PAWN_possessive] lords and armies favorably. -->
+  <Propagandist86.description>[PAWN_nameDef] là một nghệ sĩ tài hoa kiêm tuyên truyền viên quân sự. [PAWN_pronoun] sáng tác những tác phẩm nghệ thuật khắc họa hình ảnh đầy tôn vinh về các vị lãnh chúa và đội quân [PAWN_possessive].</Propagandist86.description>
+  <!-- EN: propagandist -->
+  <Propagandist86.title>tuyên truyền viên</Propagandist86.title>
+  <!-- EN: propagandist -->
+  <Propagandist86.titleShort>tuyên truyền viên</Propagandist86.titleShort>
+  
+  <!-- EN: [PAWN_nameDef] was a professional military sniper. [PAWN_pronoun] was trained to rapidly reach into unexpected firing positions, snipe key targets, and escape before enemies could pinpoint [PAWN_possessive] location. -->
+  <ReconSniper89.description>[PAWN_nameDef] là một xạ thủ bắn tỉa quân sự chuyên nghiệp. [PAWN_pronoun] được đào tạo để nhanh chóng tiếp cận những vị trí bắn bất ngờ, hạ gục các mục tiêu trọng yếu rồi rút lui trước khi quân địch kịp định vị tọa độ [PAWN_possessive].</ReconSniper89.description>
+  <!-- EN: recon sniper -->
+  <ReconSniper89.title>xạ thủ trinh sát</ReconSniper89.title>
+  <!-- EN: sniper -->
+  <ReconSniper89.titleShort>bắn tỉa</ReconSniper89.titleShort>
+  
+  <!-- EN: [PAWN_nameDef] guarded the personal palace of a powerful lord.\n\nWhile violence was rare, palace intrigue was constant. [PAWN_nameDef]'s work taught [PAWN_pronoun] to handle both words and guns. -->
+  <RoyalGuard51.description>[PAWN_nameDef] từng canh gác cung điện riêng của một vị lãnh chúa quyền thế.\n\nDù bạo lực hiếm khi nổ ra, những âm mưu chốn cung đình lại diễn ra triền miên. Công việc của [PAWN_nameDef] đã rèn cho [PAWN_pronoun] khả năng ứng biến thuần thục cả lời nói lẫn súng đạn.</RoyalGuard51.description>
+  <!-- EN: royal guard -->
+  <RoyalGuard51.title>cận vệ hoàng gia</RoyalGuard51.title>
+  <!-- EN: guard -->
+  <RoyalGuard51.titleShort>cận vệ</RoyalGuard51.titleShort>
+  
+  <!-- EN: [PAWN_nameDef]'s role was to launch through the vacuum of space, land on the enemy ship's hull, punch holes to the interior, and conquer it in room-to-room combat. [PAWN_pronoun] became very good at wielding heavy cataphract weapons to cut both steel and flesh.\n\n[PAWN_pronoun] also developed a taste for the drugs [PAWN_pronoun] used to cope with the overwhelming stress. -->
+  <Shipcracker37.description>Vai trò của [PAWN_nameDef] là phóng xuyên qua khoảng không vũ trụ, đáp xuống lớp vỏ tàu địch, đục thủng lối vào khoang trong rồi đánh chiếm con tàu qua những trận cận chiến từng khoang một. [PAWN_pronoun] trở nên cực kỳ điêu luyện trong việc sử dụng vũ khí kỵ binh thiết giáp hạng nặng để chém phăng cả thép lẫn da thịt.\n\n[PAWN_pronoun] cũng dần nghiện các loại chất kích thích mà [PAWN_pronoun] từng dùng để vượt qua áp lực quá tải.</Shipcracker37.description>
+  <!-- EN: shipcracker -->
+  <Shipcracker37.title>lính phá tàu vũ trụ</Shipcracker37.title>
+  <!-- EN: shipcracker -->
+  <Shipcracker37.titleShort>lính phá tàu</Shipcracker37.titleShort>
+  
+  <!-- EN: [PAWN_nameDef] revelled in bloodshed. Soldiers who served with [PAWN_objective] were terrified of [PAWN_possessive] ferocity. They rarely socialized with [PAWN_nameDef], and [PAWN_pronoun] did not mind the isolation. -->
+  <Warmonger35.description>[PAWN_nameDef] say sưa trong cảnh máu đổ. Những binh sĩ từng phục vụ cùng [PAWN_objective] đều khiếp sợ sự hung tàn [PAWN_possessive]. Họ hiếm khi trò chuyện giao lưu với [PAWN_nameDef], và [PAWN_pronoun] cũng chẳng bận tâm đến sự cô lập ấy.</Warmonger35.description>
+  <!-- EN: warmonger -->
+  <Warmonger35.title>kẻ hiếu chiến</Warmonger35.title>
+  <!-- EN: warmonger -->
+  <Warmonger35.titleShort>hiếu chiến</Warmonger35.titleShort>
+  
+</LanguageData>

@@ -1,0 +1,608 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+<!-- Misc -->
+  <!-- EN: Jump to location -->
+  <JumpToLocation>Đi tới vị trí</JumpToLocation>
+  <!-- EN: Postpone -->
+  <PostponeLetter>Hoãn lại</PostponeLetter>
+  <!-- EN: Reject -->
+  <RejectLetter>Từ chối</RejectLetter>
+  <!-- EN: Read more -->
+  <ReadMore>Đọc thêm</ReadMore>
+  <!-- EN: You have {0} more letters -->
+  <MoreLetters>Bạn còn {0} bức thư nữa</MoreLetters>
+
+  <!-- EN: Summer -->
+  <LetterLabelFirstSummerWarning>Mùa hè</LetterLabelFirstSummerWarning>
+  <!-- EN: Summer has begun! But winter is coming.\n\nYour food crops won't grow in the winter cold. Be sure to store enough food to survive. You can build a walk-in refrigerator to prevent food from spoiling.\n\nTo prepare for winter, buy, steal, or make some parkas, or you'll freeze when you step outside. -->
+  <FirstSummerWarning>Mùa hè đã bắt đầu! Nhưng mùa đông đang tới gần.\n\nCây lương thực của bạn sẽ không thể mọc trong giá lạnh mùa đông. Hãy nhớ dự trữ đủ thức ăn để sống sót. Bạn có thể xây một kho lạnh khép kín để ngăn thực phẩm bị hỏng.\n\nĐể chuẩn bị cho mùa đông, hãy mua, ăn trộm hoặc tự may vài chiếc áo khoác lông giữ ấm, nếu không bạn sẽ bị đóng băng khi bước ra ngoài.</FirstSummerWarning>
+
+  <!-- EN: Relations with {0} have broken down completely. They are now hostile to you. -->
+  <LetterRelationsChange_Hostile>Quan hệ với {0} đã hoàn toàn đổ vỡ. Giờ đây họ coi bạn là kẻ thù.</LetterRelationsChange_Hostile>  
+  <!-- EN: They will conduct periodic raids on your colony and caravans, and refuse to trade with you. If you want to improve relations, you can still offer them gifts using caravans or transport pods.\n\nThis happened because goodwill ({0}) has fallen below {1}. In order to restore neutral relations, goodwill must reach {2} again. -->
+  <LetterRelationsChange_HostileGoodwillDescription>Họ sẽ định kỳ tổ chức tập kích thuộc địa và các đoàn lữ hành của bạn, đồng thời từ chối giao thương với bạn. Nếu muốn cải thiện quan hệ, bạn vẫn có thể tặng quà cho họ thông qua đoàn lữ hành hoặc kén vận tải phóng đi.\n\nĐiều này xảy ra vì điểm hảo cảm ({0}) đã tụt xuống dưới {1}. Để khôi phục quan hệ trung lập, điểm hảo cảm phải đạt lại mức {2}.</LetterRelationsChange_HostileGoodwillDescription>
+  <!-- EN: They will conduct periodic raids on your colony and caravans, and refuse to trade with you.\n\nThis happened because goodwill ({0}) has fallen below {1}. In order to restore neutral relations, goodwill must reach {2} again. -->
+  <LetterRelationsChange_HostileGoodwillDescription_NoGifting>Họ sẽ định kỳ tổ chức tập kích thuộc địa và các đoàn lữ hành của bạn, đồng thời từ chối giao thương với bạn.\n\nĐiều này xảy ra vì điểm hảo cảm ({0}) đã tụt xuống dưới {1}. Để khôi phục quan hệ trung lập, điểm hảo cảm phải đạt lại mức {2}.</LetterRelationsChange_HostileGoodwillDescription_NoGifting>
+
+  <!-- EN: Relations with {0} have warmed. They now consider you neutral and will no longer attack you. -->
+  <LetterRelationsChange_NeutralFromHostile>Quan hệ với {0} đã ấm lên trở lại. Giờ đây họ coi bạn là trung lập và sẽ không còn tấn công bạn nữa.</LetterRelationsChange_NeutralFromHostile>
+  <!-- EN: This happened because goodwill ({1}) has risen past {2}. If goodwill falls below {3}, {0} will become hostile again. If goodwill rises above {4}, they will become your ally and fight for you. -->
+  <LetterRelationsChange_NeutralFromHostileGoodwillDescription>Điều này xảy ra vì điểm hảo cảm ({1}) đã tăng vượt quá {2}. Nếu điểm hảo cảm tụt xuống dưới {3}, {0} sẽ lại trở nên thù địch. Nếu điểm hảo cảm tăng lên trên {4}, họ sẽ trở thành đồng minh và chiến đấu giúp bạn.</LetterRelationsChange_NeutralFromHostileGoodwillDescription>
+  
+  <!-- EN: Relations with {0} have cooled. They now consider you neutral instead of allied. -->
+  <LetterRelationsChange_NeutralFromAlly>Quan hệ với {0} đã nguội lạnh đi. Giờ đây họ coi bạn là trung lập thay vì đồng minh.</LetterRelationsChange_NeutralFromAlly>
+  <!-- EN: While they will still interact peacefully with you, they will no longer send fighters to help you when you are under threat.\n\nThis happened because goodwill ({1}) has fallen below {2}. If goodwill falls below {3}, {0} will become hostile. If goodwill rises above {4}, they will become allied once again. -->
+  <LetterRelationsChange_NeutralFromAllyGoodwillDescription>Dù vẫn giữ tương tác hòa bình với bạn, họ sẽ không còn cử chiến binh tới hỗ trợ khi bạn gặp nguy hiểm nữa.\n\nĐiều này xảy ra vì điểm hảo cảm ({1}) đã tụt xuống dưới {2}. Nếu điểm hảo cảm tụt xuống dưới {3}, {0} sẽ trở thành kẻ thù. Nếu điểm hảo cảm vượt lên trên {4}, họ sẽ trở lại làm đồng minh một lần nữa.</LetterRelationsChange_NeutralFromAllyGoodwillDescription>
+  
+  <!-- EN: Relations with {0} have become very close. They now consider you an ally. -->
+  <LetterRelationsChange_Ally>Quan hệ với {0} đã trở nên vô cùng thân thiết. Giờ đây họ coi bạn là đồng minh.</LetterRelationsChange_Ally>
+  <!-- EN: Allies will sometimes arrive to help fight your enemies when you are under attack. You can also call them for help at any time, at a cost of goodwill.\n\nYou've become allies because your goodwill ({0}) has risen past {1}. If goodwill falls below {2}, relations will return to neutral. -->
+  <LetterRelationsChange_AllyGoodwillDescription>Đồng minh đôi khi sẽ tự tìm tới giúp bạn đánh đuổi kẻ thù khi bị tấn công. Bạn cũng có thể gọi họ chi viện bất cứ lúc nào, với cái giá là điểm hảo cảm.\n\nHai bên đã trở thành đồng minh vì điểm hảo cảm ({0}) vượt quá {1}. Nếu điểm hảo cảm tụt xuống dưới {2}, quan hệ sẽ quay về mức trung lập.</LetterRelationsChange_AllyGoodwillDescription>
+
+  <!-- EN: goodwill -->
+  <goodwill>điểm hảo cảm</goodwill>
+  <!-- EN: Neutral -->
+  <Neutral>Trung lập</Neutral>
+  <!-- EN: neutral -->
+  <NeutralLower>trung lập</NeutralLower>
+  <!-- EN: Death -->
+  <Death>Cái chết</Death>
+
+  <!-- EN: A {1_label} has short-circuited due to precipitation and started a fire. -->
+  <ShortCircuitRain>{1_label} đã bị chập điện do mưa gió và làm bùng phát hỏa hoạn.</ShortCircuitRain>
+
+  <!-- EN: Area revealed -->
+  <LetterLabelAreaRevealed>Phát hiện khu vực</LetterLabelAreaRevealed>
+  <!-- EN: A new area has been revealed. -->
+  <AreaRevealed>Một khu vực mới vừa được khai mở.</AreaRevealed>
+  <!-- EN: A new area has been revealed. It contains ancient, hostile mechanoids. -->
+  <AreaRevealedWithMechanoids>Một khu vực mới vừa được khai mở. Bên trong ẩn chứa các cơ giới cổ đại thù địch.</AreaRevealedWithMechanoids>
+
+  <!-- EN: A roof has collapsed because it was too far from any support. -->
+  <RoofCollapsed>Một phần mái nhà đã đổ sập vì nằm quá xa điểm chống đỡ.</RoofCollapsed>
+  <!-- EN: These things were crushed: -->
+  <TheseThingsCrushed>Những thứ sau đã bị đè trúng:</TheseThingsCrushed>
+  <!-- EN: Nothing was crushed. -->
+  <NothingCrushed>Không có gì bị đè trúng.</NothingCrushed>
+  <!-- EN: Roof collapse -->
+  <LetterLabelRoofCollapsed>Sập mái nhà</LetterLabelRoofCollapsed>
+
+  <!-- EN: {0} successfully recruited {1} ({2} chance). -->
+  <RecruitSuccess>{0} đã chiêu mộ thành công {1} (tỉ lệ {2}).</RecruitSuccess>
+  <!-- EN: {0} failed to recruit {1} ({2} chance). -->
+  <RecruitFail>{0} đã thất bại khi chiêu mộ {1} (tỉ lệ {2}).</RecruitFail>
+
+  <!-- EN: {PAWN_nameDef} is {RELATIVE_labelShort}'s {1}. If {PAWN_nameDef} dies, {RELATIVE_labelShort} will suffer from long-lasting grief. However, if you manage to rescue {PAWN_nameDef}, {RELATIVE_labelShort} will be very happy for a long time. -->
+  <RelatedPawnInvolvedInQuest>{PAWN_nameDef} là {1} của {RELATIVE_labelShort}. Nếu {PAWN_nameDef} chết, {RELATIVE_labelShort} sẽ chìm trong nỗi đau buồn dai dẳng. Ngược lại, nếu bạn giải cứu được {PAWN_nameDef}, {RELATIVE_labelShort} sẽ vô cùng vui sướng trong một thời gian dài.</RelatedPawnInvolvedInQuest>
+
+  <!-- EN: Birthday -->
+  <LetterLabelBirthday>Sinh nhật</LetterLabelBirthday>
+  <!-- EN: It's {0}'s chronological birthday today! Biologically, {1} is {3} years old.\n\nChronologically, {1} just turned {2}.\n\nNote that since people don't age while in cryptosleep, chronological birthday is separate from biological birthday. -->
+  <BirthdayChronological>Hôm nay là sinh nhật theo thời gian thực của {0}! Về mặt sinh học, {1} mới {3} tuổi.\n\nTính theo lịch thời gian, {1} vừa bước sang tuổi {2}.\n\nLưu ý rằng vì con người không già đi khi nằm ngủ đông, sinh nhật theo lịch tách biệt với sinh nhật sinh học.</BirthdayChronological>
+  <!-- EN: {0_nameFull} has reached the biological age of {1}. -->
+  <LetterBirthdayBiological>{0_nameFull} đã đạt tới độ tuổi sinh học là {1}.</LetterBirthdayBiological>
+  <!-- EN: Unfortunately, {0_nameFull} has gained the following diseases due to aging -->
+  <BirthdayBiologicalAgeInjuries>Thật không may, {0_nameFull} đã mắc phải các chứng bệnh sau do tuổi cao</BirthdayBiologicalAgeInjuries>
+
+  <!-- EN: Disease -->
+  <LetterLabelNewDisease>Bệnh tật</LetterLabelNewDisease>
+  <!-- EN: {PAWN} has gotten sick from {1}.\n\nEnsure you have a medical bed and a doctor. Make sure that {PAWN_definite} gets proper treatment and spends as much time in bed as possible. -->
+  <NewDisease>{PAWN} đã mắc phải {1}.\n\nHãy đảm bảo bạn có giường y tế và một bác sĩ. Hãy chắc chắn rằng {PAWN_definite} được điều trị đúng cách và nghỉ ngơi trên giường càng nhiều càng tốt.</NewDisease>
+  <!-- EN: {PAWN} has gotten sick from {3}. The infection is in {PAWN_possessive} {1}.\n\nEnsure you have a medical bed and a doctor. Make sure that {PAWN_definite} gets proper treatment and spends as much time in bed as possible. -->
+  <NewPartDisease>{PAWN} đã mắc phải {3}. Ổ bệnh nằm ở {1} {PAWN_possessive}.\n\nHãy đảm bảo bạn có giường y tế và một bác sĩ. Hãy chắc chắn rằng {PAWN_definite} được điều trị đúng cách và nghỉ ngơi trên giường càng nhiều càng tốt.</NewPartDisease>
+  <!-- EN: {PAWN_labelShort} has developed an illness: {1} -->
+  <NewDiseaseAnimal>{PAWN_labelShort} đã phát bệnh: {1}</NewDiseaseAnimal>
+  <!-- EN: {PAWN_labelShort} has developed an illness: {3} in {PAWN_possessive} {1} -->
+  <NewPartDiseaseAnimal>{PAWN_labelShort} đã phát bệnh: {3} ở {1} {PAWN_possessive}</NewPartDiseaseAnimal>
+
+  <!-- EN: {0} was formerly part of your faction. -->
+  <PawnWasFormerlyColonist>{0} từng là thành viên thuộc phe của bạn.</PawnWasFormerlyColonist>
+  <!-- EN: You previously hosted {0}. -->
+  <PawnWasFormerlyLodger>Bạn từng cho {0} tá túc trước đây.</PawnWasFormerlyLodger>
+<!-- EN: {1_labelShort} has these relationships with your colonists: -->
+  <PawnHasTheseRelationshipsWithColonists>{1_labelShort} có các mối quan hệ sau với dân thuộc địa của bạn:</PawnHasTheseRelationshipsWithColonists>
+
+  <!-- EN: Ancient danger -->
+  <LetterLabelAncientShrineWarning>Hiểm họa cổ đại</LetterLabelAncientShrineWarning>
+  <!-- EN: As {PAWN_nameDef} draws near the ancient wall, a sense of foreboding overcomes {PAWN_objective}. {PAWN_pronoun} isn't sure why, but {PAWN_pronoun} feels that this dusty structure may contain great danger. -->
+  <AncientShrineWarning>Khi {PAWN_nameDef} tiến lại gần bức tường cổ xưa, một cảm giác bất an ập đến với {PAWN_objective}. {PAWN_pronoun} không rõ vì sao, nhưng {PAWN_pronoun} linh cảm rằng công trình phủ đầy bụi này có thể ẩn chứa mối nguy hiểm lớn.</AncientShrineWarning>
+
+  <!-- EN: We have struck {0}! -->
+  <StruckMineable>Chúng ta đã đào trúng {0}!</StruckMineable>
+
+  <!-- EN: {0} revenge -->
+  <LetterLabelAnimalManhunterRevenge>{0} trả thù</LetterLabelAnimalManhunterRevenge>
+  <!-- EN: {1_indefinite} is attacking after being harmed!\n\nIt will hunt any humanoid it can reach. It will calm down when it goes to sleep. -->
+  <AnimalManhunterFromDamage>{1_indefinite} đang tấn công sau khi bị tổn thương!\n\nNó sẽ săn lùng bất kỳ sinh vật dạng người nào mà nó có thể tiếp cận. Nó sẽ bình tĩnh lại khi đi ngủ.</AnimalManhunterFromDamage>
+  <!-- EN: {1_indefinite} is attacking due to a botched taming attempt! -->
+  <AnimalManhunterFromTaming>{1_indefinite} đang tấn công vì nỗ lực thuần hóa thất bại!</AnimalManhunterFromTaming>
+  <!-- EN: Other {1_kindBasePlural} nearby have also become enraged! -->
+  <AnimalManhunterOthers>Những con {1_kindBasePlural} khác gần đó cũng đã nổi cơn thịnh nộ!</AnimalManhunterOthers>
+
+  <!-- EN: {1_labelShort} hit trap -->
+  <LetterFriendlyTrapSprungLabel>{1_labelShort} dẫm trúng bẫy</LetterFriendlyTrapSprungLabel>
+  <!-- EN: {1_labelShort} has accidentally sprung a trap and taken damage from it. -->
+  <LetterFriendlyTrapSprung>{1_labelShort} đã vô tình kích hoạt một cái bẫy và chịu sát thương từ nó.</LetterFriendlyTrapSprung>
+
+  <!-- EN: {PAWN_labelShort} has developed a health condition:\n\n  {1}\n\nThis was caused by:\n\n  {2} -->
+  <LetterHealthComplications>{PAWN_labelShort} đã phát sinh một tình trạng sức khỏe:\n\n  {1}\n\nNguyên nhân do:\n\n  {2}</LetterHealthComplications>
+  <!-- EN: {PAWN_labelShort}: {1} -->
+  <LetterHealthComplicationsLabel>{PAWN_labelShort}: {1}</LetterHealthComplicationsLabel>
+  
+  <!-- EN: {PAWN_labelShort} has developed a health condition: {1}. -->
+  <LetterHediffFromRandomHediffGiver>{PAWN_labelShort} đã phát sinh một tình trạng sức khỏe: {1}.</LetterHediffFromRandomHediffGiver>
+  <!-- EN: {PAWN_labelShort}: {1} -->
+  <LetterHediffFromRandomHediffGiverLabel>{PAWN_labelShort}: {1}</LetterHediffFromRandomHediffGiverLabel>
+
+  <!-- EN: {1} died: {0} -->
+  <LetterLeadersDeathLabel>{1} đã chết: {0}</LetterLeadersDeathLabel>
+  <!-- EN: {OLDLEADER_nameFull}, {1} of {0}, has died. -->
+  <LetterLeadersDeath>{OLDLEADER_nameFull}, {1} của {0}, đã chết.</LetterLeadersDeath>
+
+  <!-- EN: New {1}: {0} -->
+  <LetterLeaderChangedLabel>{1} mới: {0}</LetterLeaderChangedLabel>
+  <!-- EN: {OLDLEADER_nameFull} is no longer {1} of {0}. -->
+  <LetterLeaderChanged>{OLDLEADER_nameFull} không còn là {1} của {0} nữa.</LetterLeaderChanged>
+
+  <!-- EN: The new {0} is {NEWLEADER_nameFull}. -->
+  <LetterNewLeader>Vị trí {0} mới thuộc về {NEWLEADER_nameFull}.</LetterNewLeader>
+
+  <!-- EN: The final straw was: {0} -->
+  <FinalStraw>Giọt nước tràn ly là: {0}</FinalStraw>
+  <!-- EN: This happened because of poor mood. -->
+  <MentalStateReason_Mood>Điều này xảy ra vì tâm trạng tồi tệ.</MentalStateReason_Mood>
+  <!-- EN: This happened because of the trait: {0}. -->
+  <MentalStateReason_Trait>Điều này xảy ra do tính cách: {0}.</MentalStateReason_Trait>
+  <!-- EN: This happened because of: {0}. -->
+  <MentalStateReason_Hediff>Điều này xảy ra vì: {0}.</MentalStateReason_Hediff>
+  <!-- EN: This happened because of {0_definite}'s death. -->
+  <MentalStateReason_BondedHumanDeath>Điều này xảy ra vì cái chết của {0_definite}.</MentalStateReason_BondedHumanDeath>
+  <!-- EN: The last event was -->
+  <LastFactionRelationsEvent>Sự kiện gần nhất là</LastFactionRelationsEvent>
+
+  <!-- EN: View related quest -->
+  <ViewRelatedQuest>Xem nhiệm vụ liên quan</ViewRelatedQuest>
+  <!-- EN: View quest -->
+  <ViewQuest>Xem nhiệm vụ</ViewQuest>
+  <!-- EN: The last events in {PAWN_definite}'s life -->
+  <LastEventsInLife>Những sự kiện cuối cùng trong đời của {PAWN_definite}</LastEventsInLife>
+
+  <!-- EN: Thanks to high mood, [PAWN_nameIndef] has experienced an inspiration! -->
+  <LetterInspirationBeginThanksToHighMoodPart>Nhờ tâm trạng vui vẻ, [PAWN_nameIndef] đã nảy ra một nguồn cảm hứng!</LetterInspirationBeginThanksToHighMoodPart>
+
+  <!-- Related pawns -->
+  <!-- EN: Relationship -->
+  <LetterLabelNoticedRelatedPawns>Mối quan hệ</LetterLabelNoticedRelatedPawns>
+  <!-- EN: There are people who have relationships with your {0} or prisoners in the arriving group of {1}.\n\nKeep in mind that even though they are related, they will still attack each other because of their bad factions relations.\n\nThese people are: -->
+  <LetterRelatedPawnsRaidEnemy>Trong nhóm {1} đang kéo tới có những người có mối quan hệ với {0} hoặc tù nhân của bạn.\n\nHãy nhớ rằng dù có quan hệ với nhau, họ vẫn sẽ tấn công lẫn nhau vì mối quan hệ tồi tệ giữa các phe phái.\n\nNhững người đó gồm:</LetterRelatedPawnsRaidEnemy>
+  <!-- EN: There are people who have relationships with your {0} or prisoners in the arriving group of friendly {1}: -->
+  <LetterRelatedPawnsRaidFriendly>Trong nhóm {1} thân thiện đang tới có những người có mối quan hệ với {0} hoặc tù nhân của bạn:</LetterRelatedPawnsRaidFriendly>
+  <!-- EN: There are people who have relationships with your {0} or prisoners in the arriving group: -->
+  <LetterRelatedPawnsNeutralGroup>Trong nhóm người đang tới có những người có mối quan hệ với {0} hoặc tù nhân của bạn:</LetterRelatedPawnsNeutralGroup>
+  <!-- EN: The orbital trader is selling people who have relationships with your {0} or prisoners: -->
+  <LetterRelatedPawnsTradeShip>Thương nhân quỹ đạo đang rao bán những người có mối quan hệ với {0} hoặc tù nhân của bạn:</LetterRelatedPawnsTradeShip>
+  <!-- EN: The settlement is selling people who have relationships with your {0} or prisoners: -->
+  <LetterRelatedPawnsTradingWithSettlement>Khu định cư này đang rao bán những người có mối quan hệ với {0} hoặc tù nhân của bạn:</LetterRelatedPawnsTradingWithSettlement>
+  <!-- EN: The caravan is selling people who have relationships with your {0} or prisoners: -->
+  <LetterRelatedPawnsTradingWithOtherCaravan>Đoàn lữ hành này đang rao bán những người có mối quan hệ với {0} hoặc tù nhân của bạn:</LetterRelatedPawnsTradingWithOtherCaravan>
+  <!-- EN: There are people who have relationships with your {0} or prisoners in the group: -->
+  <LetterRelatedPawnsGroupGeneric>Trong nhóm có những người có mối quan hệ với {0} hoặc tù nhân của bạn:</LetterRelatedPawnsGroupGeneric>
+  <!-- EN: There are people who have relationships with your {0} or prisoners in the area where your {0} have landed. -->
+  <LetterRelatedPawnsInMapWherePlayerLanded>Có những người có mối quan hệ với {0} hoặc tù nhân của bạn tại khu vực nơi {0} của bạn vừa đáp xuống.</LetterRelatedPawnsInMapWherePlayerLanded>
+  <!-- EN: There are people who have relationships with your {0} or prisoners in this settlement: -->
+  <LetterRelatedPawnsSettlement>Tại khu định cư này có những người có mối quan hệ với {0} hoặc tù nhân của bạn:</LetterRelatedPawnsSettlement>
+  <!-- EN: There are people who have relationships with your {0} or prisoners in this area: -->
+  <LetterRelatedPawnsSite>Tại khu vực này có những người có mối quan hệ với {0} hoặc tù nhân của bạn:</LetterRelatedPawnsSite>
+
+  <!-- EN: relationship -->
+  <RelationshipAppendedLetterSuffix>mối quan hệ</RelationshipAppendedLetterSuffix>
+  <!-- EN: {PAWN_nameDef} has a relationship with a colonist. {PAWN_pronoun} is {RELATIVE_labelShort}'s {1}. -->
+  <RelationshipAppendedLetterTextColonist>{PAWN_nameDef} có mối quan hệ với một dân thuộc địa. Cụ thể, {PAWN_pronoun} là {1} của {RELATIVE_labelShort}.</RelationshipAppendedLetterTextColonist>
+<!-- EN: {PAWN_nameDef} has a relationship with one of your prisoners. {PAWN_pronoun} is {RELATIVE_labelShort}'s {1}. -->
+  <RelationshipAppendedLetterTextPrisoner>{PAWN_nameDef} có mối quan hệ với một trong số tù nhân của bạn. Cụ thể, {PAWN_pronoun} là {1} của {RELATIVE_labelShort}.</RelationshipAppendedLetterTextPrisoner>
+
+  <!-- Attempt romance / propose interaction -->
+  <!-- EN: Affair -->
+  <LetterLabelAffair>Ngoại tình</LetterLabelAffair>
+  <!-- EN: {PAWN1_labelShort}, married to {SPOUSE_labelShort}, has begun an affair with {PAWN2_labelShort}. -->
+  <LetterAffair>{PAWN1_labelShort}, dù đã kết hôn với {SPOUSE_labelShort}, đã bắt đầu vụng trộm với {PAWN2_labelShort}.</LetterAffair>
+  <!-- EN: New lovers -->
+  <LetterLabelNewLovers>Cặp đôi mới</LetterLabelNewLovers>
+  <!-- EN: {PAWN1_labelShort} and {PAWN2_labelShort} now want to sleep together. Consider assigning them a double bed. -->
+  <LetterNewLovers>{PAWN1_labelShort} và {PAWN2_labelShort} giờ đây muốn ngủ chung với nhau. Hãy cân nhắc sắp xếp cho họ một chiếc giường đôi.</LetterNewLovers>
+  <!-- EN: {PAWN1_labelShort} and {PAWN2_labelShort} are no longer in a relationship. -->
+  <LetterNoLongerLovers>{PAWN1_labelShort} và {PAWN2_labelShort} không còn trong mối quan hệ yêu đương nữa.</LetterNoLongerLovers>
+  <!-- EN: {PAWN_labelShort} will change {PAWN_possessive} last name back to {PAWN_possessive} birth name. -->
+  <LetterNoLongerLovers_BackToBirthName>{PAWN_labelShort} sẽ đổi họ {PAWN_possessive} trở lại thành họ khai sinh {PAWN_possessive}.</LetterNoLongerLovers_BackToBirthName>
+  <!-- EN: Breakup -->
+  <LetterLabelBreakup>Chia tay</LetterLabelBreakup>
+  <!-- EN: Marriage is on! -->
+  <LetterLabelAcceptedProposal>Sắp có đám cưới!</LetterLabelAcceptedProposal>
+  <!-- EN: Rejected proposal -->
+  <LetterLabelRejectedProposal>Từ chối cầu hôn</LetterLabelRejectedProposal>
+  <!-- EN: At some point in the coming days or quadrums, they will have their marriage ceremony and invite all the colonists. Consider placing a marriage spot if you want to control where the ceremony occurs. -->
+  <LetterAcceptedProposal>Vào một lúc nào đó trong vài ngày hoặc vài quý tới, họ sẽ tổ chức lễ cưới và mời toàn bộ dân thuộc địa. Hãy cân nhắc đặt một điểm tổ chức lễ cưới nếu bạn muốn chủ động chọn nơi diễn ra buổi lễ.</LetterAcceptedProposal>
+  <!-- EN: {PAWN_label} will change {PAWN_possessive} last name to {1}. -->
+  <LetterAcceptedProposal_NameChange>{PAWN_label} sẽ đổi họ {PAWN_possessive} thành {1}.</LetterAcceptedProposal_NameChange>
+  <!-- EN: {INITIATOR_nameFull} is going to be unhappy about this. -->
+  <LetterRejectedProposal>{INITIATOR_nameFull} sẽ cảm thấy không vui về chuyện này.</LetterRejectedProposal>
+
+  <!-- Generalized letter labels -->
+  <!-- EN: Hostile: {0} -->
+  <LetterLabelRelationsChange_Hostile>Thù địch: {0}</LetterLabelRelationsChange_Hostile>
+  <!-- EN: Allied: {0} -->
+  <LetterLabelRelationsChange_Ally>Đồng minh: {0}</LetterLabelRelationsChange_Ally>
+  <!-- EN: Enemy now neutral: {0} -->
+  <LetterLabelRelationsChange_NeutralFromHostile>Kẻ thù thành trung lập: {0}</LetterLabelRelationsChange_NeutralFromHostile>
+  <!-- EN: Ally now neutral: {0} -->
+  <LetterLabelRelationsChange_NeutralFromAlly>Đồng minh thành trung lập: {0}</LetterLabelRelationsChange_NeutralFromAlly>
+  <!-- EN: Zzztt... -->
+  <LetterLabelShortCircuit>Xẹt điện...</LetterLabelShortCircuit>
+
+  <!-- Bonded animals -->
+  <!-- EN: bonded -->
+  <LetterLabelSuffixBondedAnimalDied>gắn bó</LetterLabelSuffixBondedAnimalDied>
+  <!-- EN: {ANIMAL_definite} was bonded to {HUMAN_labelShort}. It will affect {HUMAN_labelShort}'s mood. -->
+  <LetterPartBondedAnimalDied>{ANIMAL_definite} vốn gắn bó với {HUMAN_labelShort}. Việc này sẽ ảnh hưởng tới tâm trạng của {HUMAN_labelShort}.</LetterPartBondedAnimalDied>
+  <!-- EN: It will affect mood of the following people:\n\n{0} -->
+  <LetterPartBondedAnimalDiedMulti>Việc này sẽ ảnh hưởng tới tâm trạng của những người sau:\n\n{0}</LetterPartBondedAnimalDiedMulti>
+
+  <!-- Prison break -->
+  <!-- EN: Prison break -->
+  <LetterLabelPrisonBreak>Vượt ngục</LetterLabelPrisonBreak>
+  <!-- EN: Prisoners have staged a breakout! They've somehow defeated the door locks and are making their way out. They may seek weapons, fight, or try to escape. These prisoners are involved:\n\n{0}\n\nPrisoners are more likely to attempt breakout when they are numerous and healthy. -->
+  <LetterPrisonBreak>Các tù nhân đã tổ chức vượt ngục! Bằng cách nào đó họ đã phá được khóa cửa và đang tìm đường thoát thân. Họ có thể tìm vũ khí, giao chiến hoặc cố chạy trốn. Những tù nhân sau có tham gia:\n\n{0}\n\nTù nhân sẽ dễ tìm cách vượt ngục hơn khi đông người và khỏe mạnh.</LetterPrisonBreak>
+
+  <!-- Newly addicted -->
+  <!-- EN: {0} addiction -->
+  <LetterLabelNewlyAddicted>Nghiện {0}</LetterLabelNewlyAddicted>
+  <!-- EN: {PAWN_labelShort} has developed an addiction to {1}.\n\n{PAWN_pronoun} now has a need for {1}, visible on {PAWN_possessive} Needs tab. {PAWN_pronoun} will automatically consume the drug to fulfil {PAWN_possessive} need. If {PAWN_pronoun} cannot get any {1}, {PAWN_pronoun} will go into withdrawal. -->
+  <LetterNewlyAddicted>{PAWN_labelShort} đã bị nghiện {1}.\n\nHiện tại {PAWN_pronoun} có nhu cầu sử dụng {1}, hiển thị trên thẻ Nhu cầu {PAWN_possessive}. Về sau {PAWN_pronoun} sẽ tự động dùng chất đó để đáp ứng nhu cầu {PAWN_possessive}. Nếu {PAWN_pronoun} không thể kiếm được bất kỳ {1} nào, {PAWN_pronoun} sẽ rơi vào trạng thái cai thuốc.</LetterNewlyAddicted>
+
+  <!-- Drug binge -->
+  <!-- EN: {0} binge -->
+  <LetterLabelDrugBinge>Cơn nghiện ngập {0}</LetterLabelDrugBinge>
+  <!-- EN: {2_label} is binging on {1}. -->
+  <LetterDrugBinge>{2_label} đang sa đà dùng liên tục {1}.</LetterDrugBinge>
+
+  <!-- Caravan destroyed -->
+  <!-- EN: Caravan destroyed -->
+  <LetterLabelAllCaravanColonistsDied>Đoàn lữ hành bị xóa sổ</LetterLabelAllCaravanColonistsDied>
+  <!-- EN: All members of {0} have died. -->
+  <LetterAllCaravanColonistsDied>Toàn bộ thành viên của {0} đều đã chết.</LetterAllCaravanColonistsDied>
+
+  <!-- Caravan entered map -->
+  <!-- EN: Caravan arrived at {0_label} -->
+  <LetterLabelCaravanEnteredMap>Đoàn lữ hành đã tới {0_label}</LetterLabelCaravanEnteredMap>
+  <!-- EN: {0} has arrived at {1_definite}. -->
+  <LetterCaravanEnteredMap>{0} đã tới {1_definite}.</LetterCaravanEnteredMap>
+
+  <!-- Caravan entered enemy base -->
+  <!-- EN: Attack begun -->
+  <LetterLabelCaravanEnteredEnemyBase>Bắt đầu tấn công</LetterLabelCaravanEnteredEnemyBase>
+  <!-- EN: {0} has arrived at {1} and is ready to begin the attack. -->
+  <LetterCaravanEnteredEnemyBase>{0} đã tới {1} và sẵn sàng bắt đầu cuộc tấn công.</LetterCaravanEnteredEnemyBase>
+
+  <!-- Transport pods landed in enemy base -->
+  <!-- EN: Attack begun -->
+  <LetterLabelTransportPodsLandedInEnemyBase>Bắt đầu tấn công</LetterLabelTransportPodsLandedInEnemyBase>
+  <!-- EN: Your transport pods have arrived at {0}. -->
+  <LetterTransportPodsLandedInEnemyBase>Các kén vận tải phóng đi của bạn đã tới {0}.</LetterTransportPodsLandedInEnemyBase>
+  <!-- EN: The shuttle has arrived at {0}. -->
+  <LetterShuttleLandedInEnemyBase>Tàu con thoi đã tới {0}.</LetterShuttleLandedInEnemyBase>
+
+  <!-- Faction base defeated -->
+  <!-- EN: Base destroyed -->
+  <LetterLabelFactionBaseDefeated>Căn cứ bị phá hủy</LetterLabelFactionBaseDefeated>
+  <!-- EN: The enemy settlement {0} has been destroyed.\n\nIn {1}, your caravan will be attacked by enemies. They will begin sending forces to attack the caravan, unless it reforms and leaves. -->
+  <LetterFactionBaseDefeated>Khu định cư của kẻ thù tại {0} đã bị phá hủy.\n\nSau {1} nữa, đoàn lữ hành của bạn sẽ bị kẻ thù tấn công. Chúng sẽ bắt đầu cử lực lượng tới tập kích đoàn lữ hành, trừ phi đoàn tập hợp lại và rời đi.</LetterFactionBaseDefeated>
+  <!-- EN: The enemy settlement {0} has been destroyed. -->
+  <LetterFactionBaseDefeatedNoRaids>Khu định cư của kẻ thù tại {0} đã bị phá hủy.</LetterFactionBaseDefeatedNoRaids>
+<!-- EN: Since this was their last settlement, {0} has been defeated. -->
+  <LetterFactionBaseDefeated_FactionDestroyed>Vì đây là khu định cư cuối cùng của họ, {0} đã bị đánh bại.</LetterFactionBaseDefeated_FactionDestroyed>
+
+  <!-- Quest completed -->
+  <!-- EN: Quest completed -->
+  <LetterLabelDefeatAllEnemiesQuestCompleted>Hoàn thành nhiệm vụ</LetterLabelDefeatAllEnemiesQuestCompleted>
+  <!-- EN: You have defeated the enemy outpost!\n\nThe payment from {0} has arrived, and faction relations have improved by {1}. -->
+  <LetterDefeatAllEnemiesQuestCompleted>Bạn đã đánh bại tiền đồn của kẻ thù!\n\nKhoản thù lao từ {0} đã được chuyển tới, và quan hệ giữa hai phe đã cải thiện thêm {1}.</LetterDefeatAllEnemiesQuestCompleted>
+
+  <!-- Long-range mineral scanner -->
+  <!-- EN: Distant resource scanned -->
+  <LetterLabelFoundPreciousLump>Quét được khoáng sản ở xa</LetterLabelFoundPreciousLump>
+  <!-- EN: Using your long-range mineral scanner, {WORKER_labelShort} has found a lump of {0} some distance away.\n\nUnfortunately, it won't last - others will mine it first in {1} days if we don't.\n\n{2}. -->
+  <LetterFoundPreciousLump>Bằng máy quét khoáng sản tầm xa, {WORKER_labelShort} đã phát hiện một mạch {0} ở cách đây một quãng.\n\nThật không may, nguồn tài nguyên này sẽ không tồn tại lâu - những phe khác sẽ khai thác trước trong vòng {1} ngày nữa nếu chúng ta không tới kịp.\n\n{2}.</LetterFoundPreciousLump>
+
+  <!-- Ground penetrating scanner -->
+  <!-- EN: Scanned underground -->
+  <LetterLabelDeepScannerFoundLump>Quét được mỏ ngầm</LetterLabelDeepScannerFoundLump>
+  <!-- EN: {FINDER_nameDef} has found a lump of buried {0} using the ground-penetrating scanner! -->
+  <LetterDeepScannerFoundLump>{FINDER_nameDef} đã tìm thấy một khối {0} bị chôn vùi bằng máy quét xuyên đất!</LetterDeepScannerFoundLump>
+
+  <!-- Ambush -->
+  <!-- EN: Ambush -->
+  <LetterLabelAmbushInExistingMap>Phục kích</LetterLabelAmbushInExistingMap>
+  <!-- EN: Your {0} have been ambushed! -->
+  <LetterAmbushInExistingMap>{0} của bạn đã bị phục kích!</LetterAmbushInExistingMap>
+
+  <!-- Peace talks -->
+  <!-- EN: Peace talks disaster -->
+  <LetterLabelPeaceTalks_Disaster>Đàm phán hòa bình thảm họa</LetterLabelPeaceTalks_Disaster>
+  <!-- EN: The talks were a disaster. The delegates barely got past their initial greetings before the discussion broke down into insults and recriminations.\n\nAfter your caravan departed early, {0} from {1} caught up with it and attacked!\n\nRelations with {1}: {2}. -->
+  <LetterPeaceTalks_Disaster>Cuộc đàm phán đã trở thành một thảm họa. Các đại biểu vừa mới chào hỏi xã giao thì cuộc thảo luận đã vỡ trận thành những lời lăng mạ và công kích lẫn nhau.\n\nSau khi đoàn lữ hành của bạn rút đi sớm, {0} từ {1} đã đuổi kịp và tấn công!\n\nQuan hệ với {1}: {2}.</LetterPeaceTalks_Disaster>
+  <!-- EN: Peace talks backfire -->
+  <LetterLabelPeaceTalks_Backfire>Đàm phán hòa bình phản tác dụng</LetterLabelPeaceTalks_Backfire>
+  <!-- EN: The talks have backfired. Despite trading some pleasantries, the delegates made no progress on substantive issues, and multiple statements were interpreted as insults.\n\nRelations with {0}: {1}. -->
+  <LetterPeaceTalks_Backfire>Cuộc đàm phán đã phản tác dụng. Dù có đôi lời xã giao lịch sự, các đại biểu vẫn không đạt được tiến triển nào về những vấn đề cốt lõi, và nhiều phát ngôn đã bị hiểu thành lời sỉ nhục.\n\nQuan hệ với {0}: {1}.</LetterPeaceTalks_Backfire>
+  <!-- EN: Peace talks flounder -->
+  <LetterLabelPeaceTalks_TalksFlounder>Đàm phán hòa bình bế tắc</LetterLabelPeaceTalks_TalksFlounder>
+  <!-- EN: The talks floundered. Delegates managed to communicate clearly and with basic respect, but were not able to make progress on any genuine issues.\n\nRelations with {0} remain unchanged. -->
+  <LetterPeaceTalks_TalksFlounder>Cuộc đàm phán rơi vào bế tắc. Các đại biểu đã giao tiếp rõ ràng và giữ được sự tôn trọng tối thiểu, nhưng không thể đạt tiến triển ở bất kỳ vấn đề thực chất nào.\n\nQuan hệ với {0} vẫn không đổi.</LetterPeaceTalks_TalksFlounder>
+  <!-- EN: Peace talks success -->
+  <LetterLabelPeaceTalks_Success>Đàm phán hòa bình thành công</LetterLabelPeaceTalks_Success>
+  <!-- EN: The talks were a success. The delegates reached new mutual understanding on several substantial issues.\n\nRelations with {0} have improved by {1}. -->
+  <LetterPeaceTalks_Success>Cuộc đàm phán đã thành công. Các đại biểu đã đạt được sự thấu hiểu chung mới về nhiều vấn đề quan trọng.\n\nQuan hệ với {0} đã cải thiện thêm {1}.</LetterPeaceTalks_Success>
+  <!-- EN: Peace talks triumph -->
+  <LetterLabelPeaceTalks_Triumph>Đàm phán hòa bình thắng lợi lớn</LetterLabelPeaceTalks_Triumph>
+  <!-- EN: The talks were a great triumph! Delegates connected quickly on a personal level and came to truly see each others' perspective on the most difficult issues of the day.\n\nRelations with {0} have improved by {1}.\n\nAs your caravan departed, {0} offered you a gift:\n\n{2} -->
+  <LetterPeaceTalks_Triumph>Cuộc đàm phán đã gặt hái thắng lợi rực rỡ! Các đại biểu nhanh chóng kết nối với nhau trên phương diện cá nhân và thực sự thấu hiểu quan điểm của đối phương về những vấn đề gai góc nhất hiện nay.\n\nQuan hệ với {0} đã cải thiện thêm {1}.\n\nKhi đoàn lữ hành của bạn khởi hành, {0} đã gửi tặng bạn một món quà:\n\n{2}</LetterPeaceTalks_Triumph>
+  <!-- EN: {PAWN_labelShort}, your negotiator, has gained {1} social experience. -->
+  <PeaceTalksSocialXPGain>{PAWN_labelShort}, người đàm phán của bạn, đã nhận được {1} kinh nghiệm kỹ năng Giao Tiếp.</PeaceTalksSocialXPGain>
+
+  <!-- Run wild mental break -->
+  <!-- EN: {0} is fed up with civilization.\n\n{PAWN_pronoun} realized that wild creatures are always free. So, {PAWN_pronoun} has decided to leave your faction and live with the animals.\n\nYou can attempt to tame or arrest {PAWN_objective} to get {PAWN_objective} back. -->
+  <LetterRunWildMentalBreak>{0} đã chán ngấy cuộc sống văn minh.\n\nChợt {PAWN_pronoun} nhận ra rằng các sinh vật hoang dã luôn được tự do. Vì vậy, {PAWN_pronoun} đã quyết định rời khỏi phe của bạn để sống cùng bầy thú.\n\nBạn có thể tìm cách thuần hóa hoặc bắt giữ {PAWN_objective} để đưa {PAWN_objective} quay trở lại.</LetterRunWildMentalBreak>
+
+  <!-- Catatonic mental break -->
+  <!-- EN: {0} has suffered a total mental breakdown and entered a catatonic state. {PAWN_pronoun} will recover in several days. -->
+  <LetterCatatonicMentalBreak>{0} đã chịu một cú suy sụp tinh thần hoàn toàn và rơi vào trạng thái bất động vô thức. Dự kiến {PAWN_pronoun} sẽ hồi phục sau vài ngày nữa.</LetterCatatonicMentalBreak>
+
+  <!-- EN: Persona Core Offer -->
+  <LetterLabelAICoreOffer>Đề nghị tin tức lõi nhân cách AI</LetterLabelAICoreOffer>
+  <!-- EN: {PAWN_definite} of {1} contacts you with an offer of information: the location of a persona core, which you'll need in order to build a spaceship. They inform you that this item is quite rare and usually its owners have it under heavy guard.\n\nCall them with your comms console if you're interested. -->
+  <LetterAICoreOffer>{PAWN_definite} thuộc {1} liên lạc với bạn để đề nghị cung cấp thông tin: vị trí của một lõi nhân cách AI mà bạn sẽ cần để đóng tàu vũ trụ. Họ cho biết vật phẩm này vô cùng quý hiếm và chủ nhân của nó thường canh phòng rất nghiêm ngặt.\n\nHãy gọi cho họ qua bàn liên lạc viễn thông nếu bạn quan tâm.</LetterAICoreOffer>
+
+  <!-- Crafting letters -->
+  <!-- EN: Legendary Work -->
+  <LetterCraftedLegendaryLabel>Tác phẩm huyền thoại</LetterCraftedLegendaryLabel>
+  <!-- EN: {WORKER_labelShort} has created a {CRAFTED_labelShort}.\n\nNews of this valuable artifact will spread across the world. -->
+  <LetterCraftedLegendaryMessage>{WORKER_labelShort} đã chế tác ra {CRAFTED_labelShort}.\n\nTiếng tăm về món tạo vật quý giá này sẽ lan truyền khắp thế giới.</LetterCraftedLegendaryMessage>
+  <!-- EN: {WORKER_labelShort} has created a {CRAFTED_labelShort}.\n\n{0}\n\nNews of this valuable artifact will spread across the world. -->
+  <LetterCraftedLegendaryMessageArt>{WORKER_labelShort} đã chế tác ra {CRAFTED_labelShort}.\n\n{0}\n\nTiếng tăm về món tạo vật quý giá này sẽ lan truyền khắp thế giới.</LetterCraftedLegendaryMessageArt>
+
+  <!-- EN: Masterwork -->
+  <LetterCraftedMasterworkLabel>Tuyệt tác</LetterCraftedMasterworkLabel>
+  <!-- EN: {WORKER_labelShort} has created a {CRAFTED_labelShort}. -->
+  <LetterCraftedMasterworkMessage>{WORKER_labelShort} đã chế tác ra {CRAFTED_labelShort}.</LetterCraftedMasterworkMessage>
+  <!-- EN: {WORKER_labelShort} has created a {CRAFTED_labelShort}.\n\n{0} -->
+  <LetterCraftedMasterworkMessageArt>{WORKER_labelShort} đã chế tác ra {CRAFTED_labelShort}.\n\n{0}</LetterCraftedMasterworkMessageArt>
+
+  <!-- Pawns lost because map closed -->
+  <!-- EN: Caravan lost -->
+  <LetterLabelPawnsLostBecauseMapClosed_Caravan>Thất lạc đoàn lữ hành</LetterLabelPawnsLostBecauseMapClosed_Caravan>
+  <!-- EN: Your caravan has been lost. The following people and animals have been lost with it -->
+  <LetterPawnsLostBecauseMapClosed_Caravan>Đoàn lữ hành của bạn đã bị mất dấu. Những người và vật nuôi sau cũng đã thất lạc theo đoàn</LetterPawnsLostBecauseMapClosed_Caravan>
+  <!-- EN: Inhabitants abandoned -->
+  <LetterLabelPawnsLostBecauseMapClosed_Home>Bỏ lại cư dân</LetterLabelPawnsLostBecauseMapClosed_Home>
+  <!-- EN: The following people and animals have been abandoned -->
+  <LetterPawnsLostBecauseMapClosed_Home>Những người và vật nuôi sau đã bị bỏ lại</LetterPawnsLostBecauseMapClosed_Home>
+
+  <!-- Hibernate complete -->
+  <!-- EN: Reactor ready -->
+  <LetterLabelHibernateComplete>Lò phản ứng đã sẵn sàng</LetterLabelHibernateComplete>
+  <!-- EN: (*Name)Charlon Whitestone(/Name) has finished the reactor's hibernation recovery sequence. The reactor is now ready to power a liftoff. -->
+  <LetterHibernateComplete>(*Name)Charlon Whitestone(/Name) đã hoàn tất quy trình phục hồi từ trạng thái ngủ đông của lò phản ứng. Lò phản ứng giờ đã sẵn sàng cấp năng lượng để cất cánh.</LetterHibernateComplete>
+  <!-- EN: The reactor's power up sequence is complete. It is now ready to power a liftoff. -->
+  <LetterHibernateCompleteStandalone>Quy trình khởi động lò phản ứng đã hoàn tất. Lò phản ứng giờ đã sẵn sàng cấp năng lượng để cất cánh.</LetterHibernateCompleteStandalone>
+
+  <!-- Visitors gave gift -->
+  <!-- EN: Gift from {0} -->
+  <LetterLabelVisitorsGaveGift>Quà tặng từ {0}</LetterLabelVisitorsGaveGift>
+<!-- EN: {0} from {PAWN_factionName} have left a gift:\n\n{1} -->
+  <LetterVisitorsGaveGift>{0} đến từ {PAWN_factionName} đã để lại một món quà:\n\n{1}</LetterVisitorsGaveGift>
+
+  <!-- Faction base proximity -->
+  <!-- EN: Faction base proximity -->
+  <LetterLabelFactionBaseProximity>Quá gần căn cứ phe khác</LetterLabelFactionBaseProximity>
+  <!-- EN: Because you are so close to other factions, they feel you're encroaching on their territory.\n\nFor the last quadrum, faction relations have been reduced by: -->
+  <LetterFactionBaseProximity>Vì bạn đóng quân quá gần các phe phái khác, họ cảm thấy bạn đang xâm phạm lãnh thổ của họ.\n\nTrong quý vừa qua, quan hệ với các phe đã bị giảm đi:</LetterFactionBaseProximity>
+
+  <!-- Caravans battlefield victory -->
+  <!-- EN: Caravan battle won -->
+  <LetterLabelCaravansBattlefieldVictory>Đoàn lữ hành thắng trận</LetterLabelCaravansBattlefieldVictory>
+  <!-- EN: Your caravan has won the battle.\n\nYou can reform the caravan now in the World screen by selecting the battlefield and choosing the "Reform caravan" option.\n\nThere's no need to collect items manually, the reform caravan tool can do it instantly.\n\nIn {0}, your caravan will be attacked by enemies. They will begin sending forces to attack the caravan, unless it reforms and leaves. -->
+  <LetterCaravansBattlefieldVictory>Đoàn lữ hành của bạn đã giành chiến thắng trong trận đánh.\n\nBạn có thể tập hợp lại đoàn ngay lúc này tại màn hình Thế giới bằng cách chọn chiến trường rồi nhấn vào tùy chọn "Tập hợp lại đoàn lữ hành".\n\nKhông cần phải thu lượm vật phẩm thủ công, công cụ tập hợp lại đoàn sẽ lo việc đó ngay lập tức.\n\nSau {0} nữa, đoàn lữ hành của bạn sẽ bị kẻ thù tấn công. Chúng sẽ bắt đầu cử lực lượng tới tập kích đoàn, trừ phi đoàn tập hợp lại và rời đi.</LetterCaravansBattlefieldVictory>
+
+  <!-- Rescue quest -->
+  <!-- EN: Rescuee joins -->
+  <LetterLabelRescueQuestFinished>Người được cứu gia nhập</LetterLabelRescueQuestFinished>
+  <!-- EN: You have rescued {PAWN_nameDef} and {PAWN_pronoun} has joined your group. -->
+  <LetterRescueQuestFinished>Bạn đã giải cứu {PAWN_nameDef} và {PAWN_pronoun} đã gia nhập nhóm của bạn.</LetterRescueQuestFinished>
+  <!-- EN: \n\nYou can now take {PAWN_objective} with you. To do so, open the World screen, select this site and choose the "Reform caravan" command. -->
+  <LetterRescueQuestFinishedCaravanExtra>\n\nGiờ bạn có thể đưa {PAWN_objective} đi cùng. Để làm vậy, hãy mở màn hình Thế giới, chọn địa điểm này và chọn lệnh "Tập hợp lại đoàn lữ hành".</LetterRescueQuestFinishedCaravanExtra>
+
+  <!-- Predator hunting colonist -->
+  <!-- EN: {PREDATOR_labelShort} hunting {PREY_definite} -->
+  <LetterLabelPredatorHuntingColonist>{PREDATOR_labelShort} đang săn {PREY_definite}</LetterLabelPredatorHuntingColonist>
+  <!-- EN: {PREDATOR} is hunting {PREY_definite} for food! -->
+  <LetterPredatorHuntingColonist>{PREDATOR} đang săn đuổi {PREY_definite} để ăn thịt!</LetterPredatorHuntingColonist>
+
+  <!-- Disease -->
+  <!-- EN: {0} blocked {1} on -->
+  <LetterDisease_Blocked>{0} đã ngăn chặn {1} trên</LetterDisease_Blocked>
+  <!-- EN: Disease: {0} -->
+  <LetterLabelTraitDisease>Bệnh tật: {0}</LetterLabelTraitDisease>
+  <!-- EN: {PAWN_label} has gotten sick from {1}.\n\nEnsure you have a medical bed and a doctor. Make sure that {PAWN_pronoun} gets proper treatment and spends as much time in bed as possible. -->
+  <LetterTraitDisease>{PAWN_label} đã mắc phải {1}.\n\nHãy đảm bảo bạn có giường y tế và một bác sĩ. Hãy chắc chắn rằng {PAWN_pronoun} được điều trị đúng cách và nghỉ ngơi trên giường càng nhiều càng tốt.</LetterTraitDisease>
+
+  <!-- Quests -->
+  <!-- EN: Quest available: {0} -->
+  <LetterLabelQuestAvailableTitle>Có nhiệm vụ: {0}</LetterLabelQuestAvailableTitle>
+  <!-- EN: Quest active: {0} -->
+  <LetterLabelQuestAutomaticallyAcceptedTitle>Nhiệm vụ đang diễn ra: {0}</LetterLabelQuestAutomaticallyAcceptedTitle>
+  <!-- EN: {DISCOVEREDFROM} a new quest. -->
+  <LetterNewQuest>{DISCOVEREDFROM} một nhiệm vụ mới.</LetterNewQuest>
+  <!-- EN: A new quest is available. -->
+  <LetterNewQuestFromUnknown>Hiện có một nhiệm vụ mới khả dụng.</LetterNewQuestFromUnknown>
+  <!-- EN: The quest is called '{0}'. -->
+  <LetterQuestIsNamed>Nhiệm vụ có tên '{0}'.</LetterQuestIsNamed>
+  <!-- EN: It will expire in {0}. -->
+  <LetterQuestActiveNowTime>Nhiệm vụ này sẽ hết hạn sau {0}.</LetterQuestActiveNowTime>
+  <!-- EN: If you don't accept the quest within {0}, it will expire. -->
+  <LetterQuestRequiresAcceptance>Nếu bạn không nhận nhiệm vụ trong vòng {0}, nó sẽ hết hạn.</LetterQuestRequiresAcceptance>
+  <!-- EN: While reading {BOOK_labelNoParenthesis}, {READER_nameDef} discovered -->
+  <QuestDiscoveredFromBook>Trong lúc đọc {BOOK_labelNoParenthesis}, {READER_nameDef} đã phát hiện ra</QuestDiscoveredFromBook>
+  <!-- EN: While talking with the trader {TRADER_nameDef}, {NEGOTIATOR_nameDef} learned of -->
+  <QuestDiscoveredFromTrader>Trong lúc trò chuyện với thương nhân {TRADER_nameDef}, {NEGOTIATOR_nameDef} đã nghe tin về</QuestDiscoveredFromTrader>
+  <!-- EN: To show {RECEIVER_possessive} gratitude for your charity, the beggar {RECEIVER_nameDef} shared a secret with {GIVER_nameDef}.\n\nYou have learned of -->
+  <QuestDiscoveredFromBeggar>Để bày tỏ lòng biết ơn {RECEIVER_possessive} trước sự giúp đỡ của bạn, người ăn xin {RECEIVER_nameDef} đã tiết lộ một bí mật với {GIVER_nameDef}.\n\nBạn vừa biết được thông tin về</QuestDiscoveredFromBeggar>
+  <!-- EN: You have discovered -->
+  <QuestDiscoveredFromDebug>Bạn đã phát hiện ra</QuestDiscoveredFromDebug>
+
+  <!-- Quest drop pods arrived -->
+  <!-- EN: Pods arrived -->
+  <LetterLabelQuestDropPodsArrived>Kén hàng đã tới</LetterLabelQuestDropPodsArrived>
+  <!-- EN: Transport pods with the following contents have arrived:\n\n{0} -->
+  <LetterQuestDropPodsArrived>Các kén vận tải phóng đi chở theo những thứ sau đã tới:\n\n{0}</LetterQuestDropPodsArrived>
+
+  <!-- Quest items added to caravan inventory -->
+  <!-- EN: {CARAVAN_label} received items -->
+  <LetterLabelQuestItemsAddedToCaravanInventory>{CARAVAN_label} đã nhận được vật phẩm</LetterLabelQuestItemsAddedToCaravanInventory>
+  <!-- EN: {CARAVAN_label} has received the following items:\n\n{THINGS} -->
+  <LetterQuestItemsAddedToCaravanInventory>{CARAVAN_label} đã nhận được các vật phẩm sau:\n\n{THINGS}</LetterQuestItemsAddedToCaravanInventory>
+
+  <!-- Refugee joins -->
+  <!-- EN: {PAWN_nameDef} joins -->
+  <LetterLabelRefugeeJoins>{PAWN_nameDef} gia nhập</LetterLabelRefugeeJoins>
+  <!-- EN: A {PAWN_title} named {PAWN_nameDef} has arrived and is joining the colony. -->
+  <LetterRefugeeJoins>{PAWN_title} tên {PAWN_nameDef} đã tới và sẽ gia nhập thuộc địa.</LetterRefugeeJoins>
+  
+  <!-- Rescuee joins -->
+  <!-- EN: {PAWN_nameDef} joins -->
+  <LetterLabelRescueeJoins>{PAWN_nameDef} gia nhập</LetterLabelRescueeJoins>
+  <!-- EN: {PAWN_nameDef} is thankful that you rescued {PAWN_objective}. {PAWN_pronoun} has decided that {PAWN_pronoun} would rather stay than leave, and is joining your colony. -->
+  <LetterRescueeJoins>{PAWN_nameDef} rất cảm kích vì bạn đã giải cứu {PAWN_objective}. Do đó, {PAWN_pronoun} quyết định rằng {PAWN_pronoun} thà ở lại còn hơn rời đi, và sẽ gia nhập thuộc địa của bạn.</LetterRescueeJoins>
+
+  <!-- Pawns arrive and join -->
+  <!-- EN: People join -->
+  <LetterLabelPawnsArriveAndJoin>Người mới gia nhập</LetterLabelPawnsArriveAndJoin>
+  <!-- EN: The following people have arrived and joined the colony:\n\n{0} -->
+  <LetterPawnsArriveAndJoin>Những người sau đã tới nơi và gia nhập thuộc địa:\n\n{0}</LetterPawnsArriveAndJoin>
+
+  <!-- Pawns arrive -->
+  <!-- EN: People arrived -->
+  <LetterLabelPawnsArrive>Có người tới nơi</LetterLabelPawnsArrive>
+  <!-- EN: The following people have arrived:\n\n{0} -->
+  <LetterPawnsArrive>Những người sau đã tới nơi:\n\n{0}</LetterPawnsArrive>
+
+  <!-- Pawn leaving -->
+  <!-- EN: {0} leaving -->
+  <LetterLabelPawnLeaving>{0} rời đi</LetterLabelPawnLeaving>
+<!-- EN: {0} is leaving. -->
+  <LetterPawnLeaving>{0} đang rời đi.</LetterPawnLeaving>
+
+  <!-- Pawns leaving -->
+  <!-- EN: {0} leaving -->
+  <LetterLabelPawnsLeaving>{0} rời đi</LetterLabelPawnsLeaving>
+  <!-- EN: {0} are leaving. -->
+  <LetterPawnsLeaving>{0} đang rời đi.</LetterPawnsLeaving>
+  
+  <!-- Colonist kidnapped -->
+  <!-- EN: {PAWN_nameDef} kidnapped -->
+  <LetterLabelPawnsKidnapped>{PAWN_nameDef} bị bắt cóc</LetterLabelPawnsKidnapped>
+  <!-- EN: {PAWN_nameDef} has been kidnapped by {FACTION_name}!
+\nHowever, {PAWN_pronoun} is not lost forever. An opportunity to rescue {PAWN_objective} may present itself in the coming days or years. -->
+  <LetterPawnsKidnapped>{PAWN_nameDef} đã bị {FACTION_name} bắt cóc!\nTuy nhiên, {PAWN_pronoun} chưa hẳn đã mất tích vĩnh viễn. Cơ hội để giải cứu {PAWN_objective} có thể sẽ xuất hiện trong những ngày hoặc năm tới.</LetterPawnsKidnapped>
+  
+  <!-- Techprints -->
+  <!-- EN: Techprint applied: {PROJECT_label} -->
+  <LetterTechprintAppliedLabel>Đã áp dụng bản thiết kế công nghệ: {PROJECT_label}</LetterTechprintAppliedLabel>
+  <!-- EN: A techprint has been applied to the research project: {PROJECT_label}. -->
+  <LetterTechprintAppliedPartIntro>Một bản thiết kế công nghệ đã được áp dụng cho dự án nghiên cứu: {PROJECT_label}.</LetterTechprintAppliedPartIntro>
+  <!-- EN: You've completed the project's techprint requirements! Your researchers can now begin researching how to actually use the technology at your research benches. -->
+  <LetterTechprintAppliedPartJustUnlocked>Bạn đã hoàn tất toàn bộ yêu cầu bản thiết kế công nghệ của dự án! Các nhà nghiên cứu giờ đây có thể bắt đầu nghiên cứu cách ứng dụng thực tế công nghệ này tại bàn nghiên cứu.</LetterTechprintAppliedPartJustUnlocked>
+  <!-- EN: This project's techprint requirements are not yet satisfied. {0} techprints have been applied so far. The project requires {1} in total. -->
+  <LetterTechprintAppliedPartNotUnlockedYet>Yêu cầu bản thiết kế công nghệ của dự án này vẫn chưa đủ. Đến nay đã áp dụng được {0} bản. Dự án cần tổng cộng {1} bản.</LetterTechprintAppliedPartNotUnlockedYet>
+  <!-- EN: This project's techprint requirements were already satisfied. The extra techprint advanced your research efforts on {PROJECT_label}. Half the remaining research work, {0} points, has been completed. -->
+  <LetterTechprintAppliedPartAlreadyUnlocked>Yêu cầu bản thiết kế công nghệ của dự án này vốn đã đủ từ trước. Bản thiết kế công nghệ bổ sung vừa rồi đã đẩy nhanh tiến độ nghiên cứu của bạn cho dự án {PROJECT_label}. Một nửa khối lượng nghiên cứu còn lại, tương đương {0} điểm, đã được hoàn thành.</LetterTechprintAppliedPartAlreadyUnlocked>
+  <!-- EN: This project is already fully researched, so the techprint didn't advance your knowledge at all. -->
+  <LetterTechprintAppliedPartAlreadyResearched>Dự án này đã được nghiên cứu hoàn chỉnh rồi, nên bản thiết kế công nghệ không giúp ích thêm được gì cho hiểu biết của bạn.</LetterTechprintAppliedPartAlreadyResearched>
+  <!-- EN: By applying the techprint, {PAWN_labelShort} gained {0} experience in the {1} skill. -->
+  <LetterTechprintAppliedPartExpAwarded>Khi áp dụng bản thiết kế công nghệ, {PAWN_labelShort} đã nhận được {0} kinh nghiệm ở kỹ năng {1}.</LetterTechprintAppliedPartExpAwarded>
+  
+  <!-- Quest Completed -->
+  <!-- EN: Quest completed -->
+  <LetterQuestCompletedLabel>Hoàn thành nhiệm vụ</LetterQuestCompletedLabel>
+  <!-- EN: Quest failed -->
+  <LetterQuestFailedLabel>Nhiệm vụ thất bại</LetterQuestFailedLabel>
+  <!-- EN: Quest concluded -->
+  <LetterQuestConcludedLabel>Kết thúc nhiệm vụ</LetterQuestConcludedLabel>
+  <!-- EN: You have successfully completed the quest '{0}'! -->
+  <LetterQuestCompletedSuccess>Bạn đã hoàn thành xuất sắc nhiệm vụ '{0}'!</LetterQuestCompletedSuccess>
+  <!-- EN: You have failed the quest '{0}'. -->
+  <LetterQuestCompletedFail>Bạn đã thất bại trong nhiệm vụ '{0}'.</LetterQuestCompletedFail>
+  <!-- EN: You have concluded the quest '{0}'. -->
+  <LetterQuestCompletedConcluded>Bạn đã khép lại nhiệm vụ '{0}'.</LetterQuestCompletedConcluded>
+
+  <!-- Bladelink -->
+  <!-- EN: Persona bond: {PAWN_labelShort} -->
+  <LetterBladelinkWeaponBondedLabel>Liên kết ý thức: {PAWN_labelShort}</LetterBladelinkWeaponBondedLabel>
+  <!-- EN: {PAWN_labelShort} has established a bond with the persona of {WEAPON_labelShort}.
+\nFrom now on, {WEAPON_labelShort} will refuse to be wielded by anyone except {PAWN_labelShort}. -->
+  <LetterBladelinkWeaponBonded>{PAWN_labelShort} đã thiết lập liên kết với ý thức của {WEAPON_labelShort}.\nTừ giờ trở đi, {WEAPON_labelShort} sẽ từ chối nằm trong tay bất kỳ ai ngoại trừ {PAWN_labelShort}.</LetterBladelinkWeaponBonded>
+  
+  <!-- Mech cluster -->
+  <!-- EN: Mechanoids arrived -->
+  <LetterLabelMechClusterArrived>Cơ giới xuất hiện</LetterLabelMechClusterArrived>
+  <!-- EN: Mechanoids have arrived. -->
+  <LetterMechClusterArrived>Các cơ giới đã kéo tới.</LetterMechClusterArrived>
+
+  <!-- EN: Caravan detected -->
+  <LetterLabelSiteCountdownStarted>Đoàn lữ hành bị phát hiện</LetterLabelSiteCountdownStarted>
+  <!-- EN: Your caravan has been detected. In {0}, reinforcing {1} from {2} will begin arriving in the area.\n\nReform your caravan and begin moving to avoid the {1}. A timer counting down to their arrival is now visible. -->
+  <LetterTextSiteCountdownStarted>Đoàn lữ hành của bạn đã bị phát hiện. Sau {0} nữa, lực lượng {1} tiếp viện từ {2} sẽ bắt đầu tiến vào khu vực.\n\nHãy tập hợp lại đoàn lữ hành và bắt đầu di chuyển để né tránh {1}. Đồng hồ đếm ngược thời gian họ tới nơi hiện đã hiển thị.</LetterTextSiteCountdownStarted>
+
+  <!-- EN: Unwavering prisoner -->
+  <LetterLabelUnrecruitablePawnCaptured>Tù nhân trung thành tuyệt đối</LetterLabelUnrecruitablePawnCaptured>
+  <!-- EN: {PAWN_nameDef} is unwaveringly loyal to their home and will refuse to be recruited entirely.\n\nYou can see whether someone is unwaveringly loyal by selecting them. -->
+  <LetterTextUnrecruitablePawnCaptured>{PAWN_nameDef} một lòng trung thành tuyệt đối với quê hương và sẽ hoàn toàn từ chối việc chiêu mộ.\n\nBạn có thể kiểm tra xem ai đó có lòng trung thành tuyệt đối hay không bằng cách chọn vào họ.</LetterTextUnrecruitablePawnCaptured>
+  <!-- EN: enslave {PAWN_objective} -->
+  <OptionalEnslaveDesc>bắt {PAWN_objective} làm nô lệ</OptionalEnslaveDesc>
+
+  <!-- Lung rot -->
+  <!-- EN: {PAWN} has gotten sick from {1} due to long-term exposure to rot stink gas (which is given off by rotting corpses).\n\nEnsure you have a medical bed and a doctor. Make sure that {PAWN_definite} gets proper treatment. -->
+  <LetterTextLungRot>{PAWN} đã mắc bệnh {1} do tiếp xúc lâu dài với khí xác thối (loại khí bốc ra từ những xác chết đang phân hủy).\n\nHãy đảm bảo bạn có giường y tế và một bác sĩ. Hãy chắc chắn rằng {PAWN_definite} được điều trị đúng cách.</LetterTextLungRot>
+
+  <!-- Join Offer -->
+  <!-- EN: Join offer: {PAWN_nameDef} -->
+  <LetterJoinOfferLabel>Đề nghị gia nhập: {PAWN_nameDef}</LetterJoinOfferLabel>
+  <!-- EN: {PAWN_nameDef} wishes to join your faction. -->
+  <LetterJoinOfferTitle>{PAWN_nameDef} mong muốn gia nhập phe của bạn.</LetterJoinOfferTitle>
+  <!-- EN: {PAWN_nameDef} believes that {PAWN_pronoun} is happy at {MAP_definite}. {PAWN_pronoun} wishes to join you permanently. -->
+  <LetterJoinOfferText>{PAWN_nameDef} tin rằng {PAWN_pronoun} cảm thấy hạnh phúc tại {MAP_definite}. Hiện tại, {PAWN_pronoun} mong muốn được gia nhập cùng bạn vĩnh viễn.</LetterJoinOfferText>
+  <!-- EN: Accept -->
+  <LetterJoinOfferAccept>Chấp nhận</LetterJoinOfferAccept>
+
+  <!-- Speeches -->
+  <!-- EN: {ORGANIZER_labelShort} has finished {ORGANIZER_possessive} speech. -->
+  <LetterFinishedSpeech>{ORGANIZER_labelShort} đã kết thúc bài diễn thuyết {ORGANIZER_possessive}.</LetterFinishedSpeech>
+  <!-- EN: It was truly atrocious - halting, full of awkward jokes and depressing stories. -->
+  <LetterTerribleSpeech>Bài diễn thuyết thật sự thảm hại - ngập ngừng ngắt quãng, đầy những câu đùa gượng gạo và những câu chuyện ảm đạm u sầu.</LetterTerribleSpeech>
+  <!-- EN: It was uninspiring - unoriginal, droning and lacking any sense of passion. -->
+  <LetterUninspiringSpeech>Bài diễn thuyết thật tẻ nhạt - thiếu sáng tạo, đều đều buồn ngủ và hoàn toàn vắng bóng nhiệt huyết.</LetterUninspiringSpeech>
+  <!-- EN: It was encouraging and well-delivered. -->
+  <LetterEncouragingSpeech>Bài diễn thuyết đầy khích lệ và được truyền tải trôi chảy.</LetterEncouragingSpeech>
+  <!-- EN: It was remarkably inspiring, full of intensity and purpose. -->
+  <LetterInspirationalSpeech>Bài diễn thuyết truyền cảm hứng mạnh mẽ, tràn đầy khí thế và mục tiêu rõ ràng.</LetterInspirationalSpeech>
+  <!-- EN: The following people were particularly moved by the speech and are now inspired: -->
+  <LetterSpeechInspiredListeners>Những người sau đây đặc biệt xúc động trước bài diễn thuyết và hiện đã tràn đầy cảm hứng:</LetterSpeechInspiredListeners>
+  <!-- EN: Thanks to {SPEAKER_nameIndef}'s remarkable speech, {PAWN_nameIndef} has experienced an inspiration! -->
+  <LetterSpeechInspiration>Nhờ bài diễn thuyết ấn tượng của {SPEAKER_nameIndef}, {PAWN_nameIndef} đã nảy ra một nguồn cảm hứng!</LetterSpeechInspiration>
+  <!-- EN: Because the speech was interrupted after only {0} completed, it wasn't as effective. -->
+  <LetterSpeechInterrupted>Vì bài diễn thuyết bị gián đoạn khi mới hoàn thành {0}, hiệu quả mang lại không được như mong đợi.</LetterSpeechInterrupted>
+  <!-- EN: {0}'s speech was cancelled before reaching 50% completion. It had no effect. -->
+  <LetterSpeechCancelled>Bài diễn thuyết của {0} đã bị hủy trước khi đạt 50% tiến độ. Nó không mang lại hiệu ứng nào.</LetterSpeechCancelled>
+  <!-- EN: Speech cancelled -->
+  <LetterLabelSpeechCancelled>Hủy diễn thuyết</LetterLabelSpeechCancelled>
+
+</LanguageData>

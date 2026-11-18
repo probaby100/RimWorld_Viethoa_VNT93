@@ -1,0 +1,111 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+<!-- EN: grand altar -->
+  <Altar_Grand.label>bàn thờ vĩ đại</Altar_Grand.label>
+  <!-- EN: A grand platform that plays a role in ideoligious rituals. -->
+  <Altar_Grand.description>Một bục lễ nghi vĩ đại giữ vai trò trong các nghi lễ của hệ tư tưởng tín ngưỡng.</Altar_Grand.description>
+  
+  <!-- EN: large altar -->
+  <Altar_Large.label>bàn thờ lớn</Altar_Large.label>
+  <!-- EN: A large platform that plays a role in ideoligious rituals. -->
+  <Altar_Large.description>Một bục lễ nghi lớn giữ vai trò trong các nghi lễ của hệ tư tưởng tín ngưỡng.</Altar_Large.description>
+  
+  <!-- EN: medium altar -->
+  <Altar_Medium.label>bàn thờ vừa</Altar_Medium.label>
+  <!-- EN: A medium platform that plays a role in ideoligious rituals. -->
+  <Altar_Medium.description>Một bục lễ nghi cỡ vừa giữ vai trò trong các nghi lễ của hệ tư tưởng tín ngưỡng.</Altar_Medium.description>
+  
+  <!-- EN: small altar -->
+  <Altar_Small.label>bàn thờ nhỏ</Altar_Small.label>
+  <!-- EN: A small platform that plays a role in ideoligious rituals. -->
+  <Altar_Small.description>Một bục lễ nghi nhỏ giữ vai trò trong các nghi lễ của hệ tư tưởng tín ngưỡng.</Altar_Small.description>
+  
+  <!-- EN: biosculpter pod -->
+  <BiosculpterPod.label>buồng tái tạo sinh học</BiosculpterPod.label>
+  <!-- EN: An immersion pod full of bioactive gel. It can perform a variety of biological alterations including age reversal and pleasure-giving.\n\nThe pod biotunes to its user at the end of a cycle. While biotuned, it cannot be used by anyone else, but cycles will complete 25% more quickly. Biotuning resets if the pod is unused for 80 days.\n\nThe pod consumes 200W of power while working, but only 50W on standby. -->
+  <BiosculpterPod.description>Một khoang ngâm chứa đầy gel hoạt tính sinh học. Nó có thể thực hiện nhiều biến đổi sinh học đa dạng, bao gồm đảo ngược tuổi già và mang lại cảm giác thư giãn.\n\nKhoang sẽ đồng điệu sinh học với người dùng khi kết thúc một chu trình. Khi đã đồng điệu sinh học, người khác không thể sử dụng nó, nhưng các chu trình sẽ hoàn tất nhanh hơn 25%. Trạng thái đồng điệu sinh học sẽ đặt lại nếu khoang không được sử dụng trong 80 ngày.\n\nKhoang tiêu thụ 200W điện khi hoạt động, nhưng chỉ tiêu thụ 50W ở chế độ chờ.</BiosculpterPod.description>
+  <!-- EN: medic -->
+  <BiosculpterPod.comps.CompBiosculpterPod_MedicCycle.label>trị thương</BiosculpterPod.comps.CompBiosculpterPod_MedicCycle.label>
+  <!-- EN: Heal all fresh wounds, blood loss, and one random infectious disease. -->
+  <BiosculpterPod.comps.CompBiosculpterPod_MedicCycle.description>Chữa lành tất cả các vết thương mới, tình trạng mất máu và một bệnh truyền nhiễm ngẫu nhiên.</BiosculpterPod.comps.CompBiosculpterPod_MedicCycle.description>
+  <!-- EN: bioregeneration -->
+  <BiosculpterPod.comps.CompBiosculpterPod_RegenerationCycle.label>tái tạo sinh học</BiosculpterPod.comps.CompBiosculpterPod_RegenerationCycle.label>
+  <!-- EN: Heal all fresh wounds, heal one random permanent injury, and restore small missing body parts like fingers and toes. -->
+  <BiosculpterPod.comps.CompBiosculpterPod_RegenerationCycle.description>Chữa lành tất cả các vết thương mới, chữa lành một thương tật vĩnh viễn ngẫu nhiên và khôi phục các bộ phận cơ thể nhỏ bị mất như ngón tay và ngón chân.</BiosculpterPod.comps.CompBiosculpterPod_RegenerationCycle.description>
+  <!-- EN: age reversal -->
+  <BiosculpterPod.comps.CompBiosculpterPod_AgeReversalCycle.label>đảo ngược tuổi già</BiosculpterPod.comps.CompBiosculpterPod_AgeReversalCycle.label>
+  <!-- EN: Reverse {DURATION} of aging. -->
+  <BiosculpterPod.comps.CompBiosculpterPod_AgeReversalCycle.description>Đảo ngược {DURATION} lão hóa.</BiosculpterPod.comps.CompBiosculpterPod_AgeReversalCycle.description>
+  <!-- EN: pleasure -->
+  <BiosculpterPod.comps.CompBiosculpterPod_PleasureCycle.label>thư giãn</BiosculpterPod.comps.CompBiosculpterPod_PleasureCycle.label>
+  <!-- EN: Temporarily reshape the nervous system to deliver elevated levels of happiness for a time. -->
+  <BiosculpterPod.comps.CompBiosculpterPod_PleasureCycle.description>Tạm thời tái cấu trúc hệ thần kinh để mang lại mức độ hạnh phúc tăng cao trong một khoảng thời gian.</BiosculpterPod.comps.CompBiosculpterPod_PleasureCycle.description>
+  
+  <!-- EN: burnbong -->
+  <Burnbong.label>bồn đốt lá khói</Burnbong.label>
+  <!-- EN: A wood structure packed with smokeleaf. It can be ignited during a ritual and produce a huge amount of smokeleaf smoke for a few hours, after which it is destroyed. -->
+  <Burnbong.description>Một cấu trúc bằng gỗ nhồi đầy lá khói. Nó có thể được châm lửa trong một nghi lễ và tạo ra lượng lớn khói lá khói suốt vài giờ, sau đó sẽ bị phá hủy.</Burnbong.description>
+  
+  <!-- EN: cannibal platter -->
+  <CannibalPlatter.label>mâm tiệc ăn thịt người</CannibalPlatter.label>
+  <!-- EN: An area of floor covered with pre-chopped and arranged human meat ready for a cannibal feast. -->
+  <CannibalPlatter.description>Một khoảng sàn được phủ đầy thịt người đã cắt sẵn và bày biện gọn gàng, sẵn sàng cho một bữa tiệc ăn thịt người.</CannibalPlatter.description>
+  
+  <!-- EN: christmas tree -->
+  <ChristmasTree.label>cây thông giáng sinh</ChristmasTree.label>
+  <!-- EN: A celebratory tree decorated with ornaments and lights traditionally made as part of Christmas celebrations. -->
+  <ChristmasTree.description>Một cây mừng lễ được trang trí bằng đồ trang trí và đèn theo truyền thống của lễ hội Giáng Sinh.</ChristmasTree.description>
+  
+  <!-- EN: darktorch -->
+  <Darktorch.label>ngọn đuốc ánh sáng u tối</Darktorch.label>
+  <!-- EN: A specially-treated wooden torch that produces a dim light over a large area. People who prefer darklight work best with this light source. Can be automatically refueled with wood. Produces a small amount of heat. -->
+  <Darktorch.description>Một ngọn đuốc gỗ được xử lý đặc biệt, tỏa ra ánh sáng mờ trên một khu vực rộng lớn. Những người ưa thích ánh sáng u tối làm việc hiệu quả nhất với nguồn sáng này. Có thể tự động tiếp nhiên liệu bằng gỗ. Tạo ra một lượng nhiệt nhỏ.</Darktorch.description>
+  
+  <!-- EN: fungus darktorch -->
+  <DarktorchFungus.label>ngọn đuốc nấm ánh sáng u tối</DarktorchFungus.label>
+  <!-- EN: A specially-treated fungus torch that produces a dim light over a large area. People who prefer darklight work best with this light source. Can be automatically refueled with raw fungus. Produces a small amount of heat. -->
+  <DarktorchFungus.description>Một ngọn đuốc nấm được xử lý đặc biệt, tỏa ra ánh sáng mờ trên một khu vực rộng lớn. Những người ưa thích ánh sáng u tối làm việc hiệu quả nhất với nguồn sáng này. Có thể tự động tiếp nhiên liệu bằng nấm sống. Tạo ra một lượng nhiệt nhỏ.</DarktorchFungus.description>
+  
+  <!-- EN: effigy -->
+  <Effigy.label>hình nộm</Effigy.label>
+  <!-- EN: A rough wooden frame in the shape of a human, ready to be burned as part of a ritual. -->
+  <Effigy.description>Một khung gỗ thô sơ mang hình dáng con người, sẵn sàng để bị thiêu rụi như một phần của nghi lễ.</Effigy.description>
+  
+  <!-- EN: ideogram -->
+  <Ideogram.label>biểu tượng tư tưởng</Ideogram.label>
+  <!-- EN: A large image drawn on the ground and reinforced with metal edges. It is used as a focus for rituals. -->
+  <Ideogram.description>Một hình ảnh lớn được vẽ trên mặt đất và gia cố bằng viền kim loại. Nó được dùng làm tâm điểm cho các nghi lễ.</Ideogram.description>
+  
+  <!-- EN: incense shrine -->
+  <IncenseShrine.label>bệ thờ đốt hương</IncenseShrine.label>
+  <!-- EN: A collection of packed incense containers. It can be ignited and produce a powerful incense effect as a focus for rituals. It is destroyed after it burns down. -->
+  <IncenseShrine.description>Một cụm các hộp chứa hương nén. Nó có thể được châm lửa và tạo ra hiệu ứng hương thơm mạnh mẽ làm tâm điểm cho các nghi lễ. Nó sẽ bị phá hủy sau khi cháy hết.</IncenseShrine.description>
+  
+  <!-- EN: neural supercharger -->
+  <NeuralSupercharger.label>máy siêu nạp thần kinh</NeuralSupercharger.label>
+  <!-- EN: A neuron-sensitizing device that can deliver one neural supercharge each day. A person with a neural supercharge will think and learn faster, but will also consume more food. The effect wears off in one day. Neural superchargers consume a lot of electricity. -->
+  <NeuralSupercharger.description>Một thiết bị kích thích tế bào thần kinh có thể cung cấp một lần siêu nạp thần kinh mỗi ngày. Người được siêu nạp thần kinh sẽ suy nghĩ và học tập nhanh hơn, nhưng cũng tiêu thụ nhiều thức ăn hơn. Hiệu ứng sẽ hết sau một ngày. Máy siêu nạp thần kinh tiêu thụ rất nhiều điện năng.</NeuralSupercharger.description>
+  <!-- EN: Get neural supercharge -->
+  <NeuralSupercharger.comps.CompNeuralSupercharger.jobString>Tiếp nhận siêu nạp thần kinh</NeuralSupercharger.comps.CompNeuralSupercharger.jobString>
+  
+  <!-- EN: pyre -->
+  <Pyre.label>giàn thiêu</Pyre.label>
+  <!-- EN: A wooden tower for ritual burning. -->
+  <Pyre.description>Một tháp gỗ dùng để đốt lửa trong nghi lễ.</Pyre.description>
+  
+  <!-- EN: ritual spot -->
+  <RitualSpot.label>điểm hành lễ</RitualSpot.label>
+  <!-- EN: A spot for carrying out certain kinds of rituals. -->
+  <RitualSpot.description>Một vị trí dùng để tiến hành một số loại nghi lễ nhất định.</RitualSpot.description>
+  
+  <!-- EN: sacrificial flag -->
+  <SacrificialFlag.label>cờ hiến tế</SacrificialFlag.label>
+  <!-- EN: A flag representing enemies, ready to be burned as part of a ritual. -->
+  <SacrificialFlag.description>Một lá cờ đại diện cho kẻ địch, sẵn sàng để bị thiêu rụi như một phần của nghi lễ.</SacrificialFlag.description>
+  
+  <!-- EN: sleep accelerator -->
+  <SleepAccelerator.label>máy tăng tốc giấc ngủ</SleepAccelerator.label>
+  <!-- EN: A bedside device that accelerates the sleeper's circadian rhythm. This speeds up sleep, but consumes a lot of electricity and also causes increased hunger. It must be placed directly adjacent to and facing the head of the bed. Placing more than one sleep accelerator near the same bed has no effect. -->
+  <SleepAccelerator.description>Một thiết bị đặt đầu giường giúp đẩy nhanh nhịp sinh học của người đang ngủ. Điều này giúp ngủ nhanh hơn, nhưng tiêu thụ rất nhiều điện năng và cũng khiến người dùng nhanh đói hơn. Thiết bị phải được đặt ngay sát bên và hướng về phía đầu giường. Đặt nhiều hơn một máy tăng tốc giấc ngủ cạnh cùng một chiếc giường sẽ không có thêm tác dụng.</SleepAccelerator.description>
+  
+</LanguageData>

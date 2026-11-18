@@ -1,0 +1,292 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+<!-- Inhumanization -->
+  <!-- EN: Rehumanized -->
+  <ReHumanizedLabel>Phục hồi nhân tính</ReHumanizedLabel>
+  <!-- EN: {0_nameDef} has regained {0_possessive} connection to humanity. {0_nameDef}'s 'inhumanized' health condition has been removed. -->
+  <ReHumanizedText>{0_nameDef} đã lấy lại được mối liên kết với nhân tính {0_possessive}. Tình trạng sức khỏe 'phi nhân tính' của {0_nameDef} đã được xóa bỏ.</ReHumanizedText>
+  <!-- EN: Warning from {0_nameDef} -->
+  <WarningFromLabel>Cảnh báo từ {0_nameDef}</WarningFromLabel>
+
+  <!-- Hate chanters -->
+  <!-- EN: Cultist hate chanters -->
+  <HateChantersLabel>Tín đồ tà giáo tụng kinh oán hận</HateChantersLabel>
+  <!-- EN: Cultist hate chanters have arrived. They intend to perform a hate chant ritual to force psychic rage into your colonists and drive them mad. The chant will grow louder and louder until the cultists are stopped. -->
+  <HateChantersText>Các tín đồ tà giáo tụng kinh oán hận đã kéo đến. Chúng dự định thực hiện một nghi lễ tụng kinh oán hận để dồn cơn cuồng nộ tâm linh vào người định cư của bạn và khiến họ phát điên. Tiếng tụng kinh sẽ ngày càng vang lớn cho đến khi đám tín đồ bị ngăn chặn.</HateChantersText>
+  <!-- EN: Cultists attacking -->
+  <HateChantersAttackingLabel>Tín đồ tà giáo đang tấn công</HateChantersAttackingLabel>
+  <!-- EN: The cultists have ended their hate chant and have begun to come out of their ritual trance.\n\nPrepare to defend. -->
+  <HateChantersAttackingText>Đám tín đồ tà giáo đã ngừng tụng kinh oán hận và bắt đầu thoát khỏi trạng thái xuất thần của nghi lễ.\n\nHãy chuẩn bị phòng thủ.</HateChantersAttackingText>
+
+  <!-- Psychic rituals -->
+  <!-- EN: {0} complete -->
+  <PsychicRitualCompleteLabel>Hoàn tất {0}</PsychicRitualCompleteLabel>
+
+  <!-- EN: {INVOKER_nameDef} has finished performing {RITUAL_definite} ritual, sending out a psychic pulse that will attract entities. -->
+  <VoidProvocationCompletedText>{INVOKER_nameDef} đã thực hiện xong nghi lễ {RITUAL_definite}, phát ra một xung tâm linh thu hút các thực thể.</VoidProvocationCompletedText>
+  <!-- EN: Prepare for what comes next. -->
+  <VoidProvocationSucceeded>Hãy chuẩn bị đón nhận những gì sắp tới.</VoidProvocationSucceeded>
+  <!-- EN: Unfortunately, your call has been left unanswered. -->
+  <VoidProvocationFailed>Đáng tiếc thay, lời kêu gọi của bạn đã không nhận được hồi đáp.</VoidProvocationFailed>
+  <!-- EN: In the process, {INVOKER_nameDef} glimpsed something horrifying beyond human understanding. The psychic darkness shocked {INVOKER_objective} into a short-term coma. -->
+  <VoidProvocationDarkPsychicShock>Trong quá trình đó, {INVOKER_nameDef} đã thoáng thấy một thứ kinh hoàng vượt quá tầm hiểu biết của con người. Bóng tối tâm linh đã giáng một cú sốc khiến {INVOKER_objective} rơi vào hôn mê ngắn hạn.</VoidProvocationDarkPsychicShock>
+  <!-- EN: {INVOKER_nameDef} has completed {RITUAL_definite} ritual, absorbing skills and memories of {TARGET_nameDef}. -->
+  <PhilophagyCompleteText>{INVOKER_nameDef} đã hoàn tất nghi lễ {RITUAL_definite}, hấp thụ kỹ năng và ký ức của {TARGET_nameDef}.</PhilophagyCompleteText>
+  <!-- EN: {0_nameDef} gained {1} XP in {2_label} -->
+  <PawnGainedXPInSkill>{0_nameDef} nhận được {1} điểm kinh nghiệm ở kỹ năng {2_label}</PawnGainedXPInSkill>
+  <!-- EN: {0_nameDef} lost {1} XP in {2_label} -->
+  <PawnLostXPInSkill>{0_nameDef} mất {1} điểm kinh nghiệm ở kỹ năng {2_label}</PawnLostXPInSkill>
+  <!-- EN: rising from skill level {0} to {1}. -->
+  <PhilophagySkillLevelGained>tăng cấp kỹ năng từ {0} lên {1}.</PhilophagySkillLevelGained>
+  <!-- EN: falling from skill level {0} to {1}. -->
+  <PhilophagySkillLevelLost>giảm cấp kỹ năng từ {0} xuống {1}.</PhilophagySkillLevelLost>
+  <!-- EN: remaining at skill level {0}. -->
+  <PhilophagySkillLevelRemains>giữ nguyên cấp độ kỹ năng {0}.</PhilophagySkillLevelRemains>
+  <!-- EN: The process damaged {TARGET_nameDef}'s brain, putting {TARGET_objective} into a coma. -->
+  <PhilophagyDamagedTarget>Quá trình này đã làm tổn thương não của {TARGET_nameDef}, khiến {TARGET_objective} rơi vào trạng thái hôn mê.</PhilophagyDamagedTarget>
+
+  <!-- EN: {0_nameDef} has been imbued with death refusal. {0_pronoun} can now self-resurrect after dying.\n\nThe process has atrophied {0_nameDef}'s brain, causing {0_objective} to lose a total of {1} XP in {0_possessive} skills. -->
+  <ImbueDeathRefuralCompleteText>{0_nameDef} đã được truyền năng lực chống chết. Giờ đây, {0_pronoun} có thể tự hồi sinh sau khi chết.\n\nQuá trình này đã làm teo não của {0_nameDef}, khiến {0_objective} mất tổng cộng {1} điểm kinh nghiệm ở các kỹ năng {0_possessive}.</ImbueDeathRefuralCompleteText>
+
+  <!-- EN: {0_nameDef} has completed {RITUAL_definite} ritual. Expect a herd of animals shortly. -->
+  <SummonAnimalsSuccessText>{0_nameDef} đã hoàn tất nghi lễ {RITUAL_definite}. Hãy đón chờ một đàn động vật sắp kéo đến.</SummonAnimalsSuccessText>
+  <!-- EN: {0_nameDef} has completed {RITUAL_definite} ritual but something has gone terribly wrong! The ritual has attracted scaria-infected manhunting animals. Prepare for their arrival! -->
+  <SummonAnimalsFailureText>{0_nameDef} đã hoàn tất nghi lễ {RITUAL_definite} nhưng có sự cố nghiêm trọng đã xảy ra! Nghi lễ đã thu hút một bầy thú hóa điên nhiễm bệnh dại Scaria săn lùng con người. Hãy chuẩn bị nghênh chiến!</SummonAnimalsFailureText>
+
+  <!-- EN: {0_nameDef} has successfully completed {RITUAL_definite} ritual. Prepare for their arrival. -->
+  <SummonShamblersCompleteText>{0_nameDef} đã thực hiện thành công nghi lễ {RITUAL_definite}. Hãy chuẩn bị đón chờ sự xuất hiện của chúng.</SummonShamblersCompleteText>
+
+  <!-- EN: They are attacking from multiple directions. -->
+  <AttackingFromMultipleDirections>Chúng đang tấn công từ nhiều hướng.</AttackingFromMultipleDirections>
+
+  <!-- EN: {0_nameDef} has successfully completed {RITUAL_definite} ritual. The ritual had the following effects: -->
+  <ChronophagyCompleteText>{0_nameDef} đã thực hiện thành công nghi lễ {RITUAL_definite}. Nghi lễ đã mang lại những tác động sau:</ChronophagyCompleteText>
+  <!-- EN: {0_nameDef} aged {1} years -->
+  <ChronophagyTargetAged>{0_nameDef} già thêm {1} tuổi</ChronophagyTargetAged>
+  <!-- EN: {0_nameDef} became {1} years younger -->
+  <ChronophagyInvokerRejuvenated>{0_nameDef} trẻ ra {1} tuổi</ChronophagyInvokerRejuvenated>
+  <!-- EN: {0_nameDef} could not take the strain of the aging from the chronophagy ritual and died due to old age. -->
+  <ChronophagyTargetDiedOfOldAge>{0_nameDef} không thể chịu đựng nổi áp lực lão hóa từ nghi lễ hút tuổi trẻ và đã chết vì tuổi già.</ChronophagyTargetDiedOfOldAge>
+  <!-- EN: While {0_nameDef} survived the chronophagy ritual, {0_pronoun} developed the following conditions -->
+  <ChronophagyTargetOldAgeDiseases>Mặc dù {0_nameDef} sống sót sau nghi lễ hút tuổi trẻ, {0_pronoun} đã mắc phải những chứng bệnh sau</ChronophagyTargetOldAgeDiseases>
+  <!-- EN: Additionally, the process has cured {0_nameDef} of the following ailments: -->
+  <ChronophagyInvokerCuredDiseases>Ngoài ra, quá trình này còn chữa khỏi cho {0_nameDef} những chứng bệnh sau:</ChronophagyInvokerCuredDiseases>
+  <!-- EN: and is now {0} years old -->
+  <ChronophagyCurrentAge>và hiện đang {0} tuổi</ChronophagyCurrentAge>
+
+  <!-- EN: {0_nameDef} has finished performing {RITUAL_definite} ritual. For the next {1}, everyone impacted by {RITUAL_definite} will be happier but work slower. -->
+  <PleasurePulseCompleteText>{0_nameDef} đã thực hiện xong nghi lễ {RITUAL_definite}. Trong {1} tới, tất cả những người chịu tác động từ {RITUAL_definite} sẽ vui vẻ hơn nhưng làm việc chậm hơn.</PleasurePulseCompleteText>
+
+  <!-- EN: {0_nameDef} has finished performing {RITUAL_definite} ritual. For the next {1}, everyone who heard the pulse will work faster but be more irritable. -->
+  <NeurosisPulseCompleteText>{0_nameDef} đã thực hiện xong nghi lễ {RITUAL_definite}. Trong {1} tới, tất cả những ai nghe thấy xung chấn sẽ làm việc nhanh hơn nhưng dễ cáu gắt hơn.</NeurosisPulseCompleteText>
+
+  <!-- EN: {0_nameDef} has finished performing {RITUAL_definite} ritual. Thick red droplets have begun to fall from the sky. Keep everyone indoors to prevent them from being driven berserk. -->
+  <BloodRainCompleteText>{0_nameDef} đã thực hiện xong nghi lễ {RITUAL_definite}. Những giọt mưa đỏ đặc đã bắt đầu rơi xuống từ bầu trời. Hãy giữ mọi người ở trong nhà để tránh việc họ bị kích động hóa điên.</BloodRainCompleteText>
+
+  <!-- EN: {INVOKER_nameDef} has finished performing {RITUAL_definite} ritual, chaotically erasing {TARGET_nameDef}'s memories. -->
+  <BrainwipeCompleteText>{INVOKER_nameDef} đã thực hiện xong nghi lễ {RITUAL_definite}, xóa sạch ký ức của {TARGET_nameDef} một cách hỗn loạn.</BrainwipeCompleteText>
+  <!-- EN: {TARGET_pronoun} will remain in a coma for {1}. -->
+  <BrainwipeTargetComa>Sau đó, {TARGET_pronoun} sẽ nằm hôn mê trong {1}.</BrainwipeTargetComa>
+  <!-- EN: {TARGET_nameDef} is no longer unwaveringly loyal. -->
+  <BrainwipeUnwaveringlyLoyal>{TARGET_nameDef} không còn trung thành tuyệt đối nữa.</BrainwipeUnwaveringlyLoyal>
+  <!-- EN: {TARGET_nameDef} has been re-humanized. -->
+  <BrainwipeRehumanized>{TARGET_nameDef} đã được phục hồi nhân tính.</BrainwipeRehumanized>
+
+  <!-- EN: {INVOKER_nameDef} has finished performing {RITUAL_definite} ritual and has consumed {TARGET_nameDef}'s psychic presence. -->
+  <PsychophagyCompleteText>{INVOKER_nameDef} đã thực hiện xong nghi lễ {RITUAL_definite} và hấp thụ hoàn toàn hiện diện tâm linh của {TARGET_nameDef}.</PsychophagyCompleteText>
+  <!-- EN: {TARGET_nameDef} is now psychically deaf. The process has damaged {TARGET_nameDef}'s brain, putting {TARGET_objective} into a coma. -->
+  <PsychophagyTargetSurvived>{TARGET_nameDef} hiện đã bị điếc tâm linh. Quá trình này đã làm tổn thương não của {TARGET_nameDef}, khiến {TARGET_objective} rơi vào trạng thái hôn mê.</PsychophagyTargetSurvived>
+
+  <!-- EN: The process has liquified {TARGET_nameDef}'s brain, killing {TARGET_objective}. -->
+  <PsychicRitualTargetBrainLiquified>Quá trình này đã hóa lỏng não của {TARGET_nameDef}, khiến {TARGET_objective} thiệt mạng.</PsychicRitualTargetBrainLiquified>
+<!-- EN: {0_nameDef} has finished performing {RITUAL_definite} ritual. Fleshbeasts are emerging from the ground! -->
+  <SummonFleshbeastsPlayerCompleteText>{0_nameDef} đã thực hiện xong nghi lễ {RITUAL_definite}. Quái thú thịt đang trồi lên từ mặt đất!</SummonFleshbeastsPlayerCompleteText>
+
+  <!-- EN: {INVOKER_nameDef} has finished infusing {TARGET_nameDef} with bioferrite. The ritual has twisted {TARGET_nameDef}'s mind and mutated {TARGET_possessive} body, creating a terrifying creature known as a ghoul. {INVOKER_nameDef} shares a psychic link with {TARGET_nameDef}, allowing {INVOKER_objective} to control {TARGET_nameDef}.\n\nGhouls eat raw meat to survive. If they go hungry, they can turn hostile. -->
+  <GhoulInfusionCompleteText>{INVOKER_nameDef} đã truyền xong sắt sinh học vào cơ thể {TARGET_nameDef}. Nghi lễ đã làm vặn vẹo tâm trí của {TARGET_nameDef} và biến dị cơ thể {TARGET_possessive}, tạo ra một sinh vật kinh hoàng được gọi là quái nhân Ghoul. {INVOKER_nameDef} chia sẻ một liên kết tâm linh với {TARGET_nameDef}, cho phép {INVOKER_objective} điều khiển {TARGET_nameDef}.\n\nQuái nhân Ghoul ăn thịt sống để sinh tồn. Nếu bị đói, chúng có thể trở nên thù địch.</GhoulInfusionCompleteText>
+
+  <!-- EN: They might perform the ritual multiple times. You need to go stop them. -->
+  <AttackersMayCastRitualMultipleTimes>Chúng có thể sẽ thực hiện nghi lễ nhiều lần. Bạn cần đi ngăn chặn chúng.</AttackersMayCastRitualMultipleTimes>
+
+  <!-- EN: {INVOKER_nameDef} has finished performing {RITUAL_definite} ritual. By manipulating space and time, {INVOKER_nameDef} has abducted {TARGET_nameDef} of the {FACTION_name} faction. The terrifying nature of the ritual has put {TARGET_nameDef} into a short-term coma. -->
+  <SkipAbductionPlayerCompleteText>{INVOKER_nameDef} đã thực hiện xong nghi lễ {RITUAL_definite}. Bằng cách thao túng không gian và thời gian, {INVOKER_nameDef} đã bắt cóc {TARGET_nameDef} thuộc phe {FACTION_name}. Bản chất kinh hoàng của nghi lễ đã khiến {TARGET_nameDef} rơi vào tình trạng hôn mê ngắn hạn.</SkipAbductionPlayerCompleteText>
+
+  <!-- EN: Fleshmass response -->
+  <FleshmassResponseLabel>Phản ứng của khối thịt</FleshmassResponseLabel>
+  <!-- EN: The death of fleshmass has triggered a violent response! The fleshmass shudders as it births new fleshbeasts to defend itself. -->
+  <FleshmassResponseText>Cái chết của khối thịt đã kích hoạt một phản ứng dữ dội! Khối thịt rung chuyển dữ dội khi sản sinh ra những quái thú thịt mới để tự vệ.</FleshmassResponseText>
+
+  <!-- Void awakening -->
+  <!-- EN: Dimming sky -->
+  <VoidAwakeningStageOneStructuresActivatedLabel>Bầu trời tối sầm</VoidAwakeningStageOneStructuresActivatedLabel>
+  <!-- EN: Structures activated -->
+  <VoidAwakeningStageTwoStructuresActivatedLabel>Các cấu trúc đã được kích hoạt</VoidAwakeningStageTwoStructuresActivatedLabel>
+  <!-- EN: As the second structure is activated, the darkness begins to intensify. An unnatural darkness will soon descend. Make sure your colony is prepared. Stockpile resources, build lights, craft disruptor flares, and reinforce defenses. Only those in the light will be safe.\n\nMore twisted structures will appear soon. -->
+  <VoidAwakeningStageOneStructuresActivatedText>Khi cấu trúc thứ hai được kích hoạt, bóng tối bắt đầu đặc quánh lại. Một bóng tối dị thường sẽ sớm giáng xuống. Hãy đảm bảo khu thuộc địa của bạn đã sẵn sàng. Tích trữ tài nguyên, xây dựng nguồn sáng, chế tạo pháo sáng gây nhiễu và củng cố hệ thống phòng thủ. Chỉ những ai đứng trong vùng sáng mới được an toàn.\n\nNhiều cấu trúc vặn vẹo khác sẽ sớm xuất hiện.</VoidAwakeningStageOneStructuresActivatedText>
+  <!-- EN: All void structures have been activated. The space around the void monolith has begun to shimmer. Get ready. -->
+  <VoidAwakeningStageTwoStructuresActivatedText>Tất cả cấu trúc Hư Không đã được kích hoạt. Không gian xung quanh cột đá Hư Không đã bắt đầu rung rinh mờ ảo. Hãy chuẩn bị sẵn sàng.</VoidAwakeningStageTwoStructuresActivatedText>
+  <!-- EN: {STUDIER_nameDef} teleported -->
+  <VoidAwakeningFinalStructuresActivatedLabel>{STUDIER_nameDef} đã bị dịch chuyển</VoidAwakeningFinalStructuresActivatedLabel>
+  <!-- EN: {STUDIER_nameDef} has activated the monolith and been ripped from our spacetime into another place.\n\n{STUDIER_pronoun} finds {STUDIER_objective}self in a room of jagged metallic spikes. Every surface is slick with dark fluid and the air vibrates with power.\n\nThis metal hell is a connecting channel to an inhuman hyperintelligence. -->
+  <VoidAwakeningFinalStructuresActivatedText>{STUDIER_nameDef} đã kích hoạt cột đá và bị xé toạc khỏi không-thời gian của chúng ta để đưa đến một nơi khác.\n\n{STUDIER_pronoun} nhận thấy bản thân {STUDIER_objective} đang ở trong một căn phòng đầy những chiếc gai kim loại lởm chởm. Mọi bề mặt đều trơn nhẫy thứ chất lỏng đen ngòm và không khí rung chuyển vì nguồn năng lượng cuồng bạo.\n\nĐịa ngục kim loại này là kênh kết nối dẫn tới một siêu trí tuệ phi nhân tính.</VoidAwakeningFinalStructuresActivatedText>
+  <!-- EN: Shambler assault -->
+  <VoidAwakeningShamblerArrivalLabel>Đợt tấn công của thây ma vật vờ</VoidAwakeningShamblerArrivalLabel>
+  <!-- EN: A horde of shamblers have been attracted by the void structures. Get ready! -->
+  <VoidAwakeningShamblerArrivalText>Một bầy thây ma vật vờ đã bị các cấu trúc Hư Không thu hút kéo đến. Hãy chuẩn bị sẵn sàng!</VoidAwakeningShamblerArrivalText>
+  <!-- EN: Fleshbeast tunneling -->
+  <VoidAwakeningFleshbeastBurrowLabel>Quái thú thịt đào hầm</VoidAwakeningFleshbeastBurrowLabel>
+  <!-- EN: The monolith has generated a powerful psychic pulse, attracting nearby entities.\n\nBeneath the ground, you can hear meaty shrieks and scratching claws. Fleshbeasts are tunneling towards you. Get ready! -->
+  <VoidAwakeningFleshbeastBurrowText>Cột đá đã phát ra một xung tâm linh cực mạnh, thu hút các thực thể gần đó.\n\nTừ bên dưới lòng đất, bạn có thể nghe thấy những tiếng rít nhớp nháp cùng tiếng móng vuốt cào xới. Quái thú thịt đang đào hầm tiến về phía bạn. Hãy chuẩn bị sẵn sàng!</VoidAwakeningFleshbeastBurrowText>
+  <!-- EN: Metalhorror attack -->
+  <VoidAwakeningMetalhorrorArrivalLabel>Đợt tấn công của quái vật kim loại ký sinh</VoidAwakeningMetalhorrorArrivalLabel>
+  <!-- EN: Metalhorrors are appearing near the void monolith. Get ready! -->
+  <VoidAwakeningMetalhorrorArrivalText>Quái vật kim loại ký sinh đang xuất hiện gần cột đá Hư Không. Hãy chuẩn bị sẵn sàng!</VoidAwakeningMetalhorrorArrivalText>
+  <!-- EN: Entity attack -->
+  <VoidAwakeningEntityArrivalLabel>Thực thể tấn công</VoidAwakeningEntityArrivalLabel>
+  <!-- EN: The activated void structure has generated a twisted psychic pulse, attracting nearby entities. Get ready! -->
+  <VoidAwakeningEntityArrivalText>Cấu trúc Hư Không vừa được kích hoạt đã phát ra một xung tâm linh vặn vẹo, thu hút các thực thể gần đó. Hãy chuẩn bị sẵn sàng!</VoidAwakeningEntityArrivalText>
+  <!-- EN: Embrace the void -->
+  <VoidAwakeningBreadcrumbLetterLabel>Đón nhận Hư Không</VoidAwakeningBreadcrumbLetterLabel>
+  <!-- EN: While interacting with the void structure, {PAWN_nameDef} saw a vision of the void. For a moment {PAWN_pronoun} swam the black ocean of infinite depth and felt its endless inhuman power.\n\n{PAWN_nameDef} thinks there may be a way to control that power by embracing the void. If you were to permanently open the conduit to the void, rather than shutting it down, it could offer untold possibilities. -->
+  <VoidAwakeningBreadcrumbLetterText>Trong lúc tương tác với cấu trúc Hư Không, {PAWN_nameDef} đã nhìn thấy một ảo ảnh về cõi Hư Không. Trong khoảnh khắc, {PAWN_pronoun} như bơi giữa đại dương đen thẳm vô tận và cảm nhận được nguồn sức mạnh phi nhân tính bất tận của nó.\n\n{PAWN_nameDef} cho rằng có thể kiểm soát được nguồn sức mạnh đó bằng cách đón nhận Hư Không. Nếu bạn mở vĩnh viễn đường dẫn nối tới Hư Không thay vì đóng nó lại, điều đó có thể mang đến vô vàn khả năng khôn lường.</VoidAwakeningBreadcrumbLetterText>
+
+  <!-- Void node -->
+  <!-- EN: {PAWN_nameDef} returns -->
+  <VoidNodeReturnedLabel>{PAWN_nameDef} quay trở về</VoidNodeReturnedLabel>
+  <!-- EN: {PAWN_nameDef} has reappeared. -->
+  <VoidNodeReturnedMessage>{PAWN_nameDef} đã xuất hiện trở lại.</VoidNodeReturnedMessage>
+  <!-- EN: {PAWN_nameDef} has reappeared.\n\n{PAWN_pronoun} looks withered by the inhuman thought-patterns of the void. All traces of humanity have left {PAWN_possessive} eyes.\n\n{PAWN_nameDef}'s mind and body are now permanently linked to the dark void of inhuman rage. Powered by this new connection, {PAWN_nameDef} no longer feels tethered to mortal needs like comfort or sleep. {PAWN_pronoun} has gained the ability to induce terror in others using the power of the void.\n\nThe monolith is awakened. It hums louder with {PAWN_nameDef}'s reappearance, a reminder that its connection to the void has been opened and made permanent. -->
+  <EmbracedVoidText>{PAWN_nameDef} đã xuất hiện trở lại.\n\n{PAWN_pronoun} trông tiều tụy đi vì những luồng tư duy phi nhân tính của Hư Không. Mọi dấu vết nhân tính đều đã biến mất khỏi đôi mắt {PAWN_possessive}.\n\nTâm trí và cơ thể của {PAWN_nameDef} giờ đây đã gắn kết vĩnh viễn với cõi Hư Không tăm tối tràn đầy cuồng nộ phi nhân tính. Được tiếp sức bởi mối liên kết mới này, {PAWN_nameDef} không còn cảm thấy bị trói buộc vào các nhu cầu phàm trần như sự thoải mái hay giấc ngủ nữa. {PAWN_pronoun} đã nhận được khả năng gieo rắc kinh hoàng lên kẻ khác bằng sức mạnh của Hư Không.\n\nCột đá đã thức tỉnh. Nó ngân vang lớn hơn cùng với sự tái xuất của {PAWN_nameDef}, như một lời nhắc nhở rằng kết nối của nó với Hư Không đã được mở ra và trở thành vĩnh viễn.</EmbracedVoidText>
+  <!-- EN: {PAWN_nameDef} has reappeared. {PAWN_pronoun} is weary from {PAWN_possessive} efforts, but otherwise healthy.\n\nBy closing the channel to the void, {PAWN_nameDef} has stopped any more unnatural phenomena from entering our world. Hostile entities in the area have all fallen to the ground, lifeless.\n\nTales of {PAWN_possessive} heroism are sure to spread far and wide. -->
+  <DisruptedLinkText>{PAWN_nameDef} đã xuất hiện trở lại. {PAWN_pronoun} kiệt sức vì những nỗ lực {PAWN_possessive}, nhưng nhìn chung vẫn khỏe mạnh.\n\nBằng việc đóng kín kênh kết nối tới Hư Không, {PAWN_nameDef} đã ngăn chặn không cho thêm bất kỳ hiện tượng dị thường nào xâm nhập vào thế giới của chúng ta nữa. Tất cả thực thể thù địch trong khu vực đều đã gục ngã xuống đất, bất động không còn sự sống.\n\nNhững câu chuyện về chiến công anh hùng {PAWN_possessive} chắc chắn sẽ lan truyền đi khắp mọi nơi.</DisruptedLinkText>
+  <!-- EN: fleshcrafting -->
+  <RewardFleshcraftingAbility>tạo hình thịt</RewardFleshcraftingAbility>
+  <!-- EN: slaughter -->
+  <RewardSlaughterAbility>tàn sát</RewardSlaughterAbility>
+  <!-- EN: shambler control -->
+  <RewardShamblerControlAbility>điều khiển thây ma vật vờ</RewardShamblerControlAbility>
+
+  <!-- Duplicate sickness -->
+  <!-- EN: Duplicate sickness -->
+  <DuplicateSicknessLabel>Hội chứng nhân bản</DuplicateSicknessLabel>
+  <!-- EN: Both {0_nameDef} and {0_possessive} duplicate are feeling unwell. Their condition seems to be related to the duplication process and is worsening. The psychic connection that binds them is causing them to slowly lose consciousness. The condition won't get better until one of them dies. -->
+  <DuplicateSicknessText>Cả {0_nameDef} và bản sao {0_possessive} đều đang cảm thấy không khỏe. Tình trạng của họ dường như có liên quan đến quá trình nhân bản và đang ngày một chuyển biến xấu đi. Liên kết tâm linh ràng buộc hai người đang khiến họ dần mất đi ý thức. Tình trạng này sẽ không thuyên giảm cho đến khi một trong hai người chết.</DuplicateSicknessText>
+
+  <!-- Frenzied animals -->
+  <!-- EN: Frenzied animals -->
+  <FrenziedAnimalsLabel>Động vật điên loạn</FrenziedAnimalsLabel>
+  <!-- EN: A pack of man-hunting {0} have entered the area! They've been attracted by your ritual. They will roam the region hunting for humanoid flesh.\n\nThey won't attack doors unless they see someone go through the door. Hide inside and you'll be safe. They also won't attack powered-off turrets, so turn your turrets off to save them.\n\nThe {0} will leave the area in one or two days. You can hide and wait them out or fight them. -->
+  <FrenziedAnimalsText>Một bầy {0} săn người đã tiến vào khu vực! Chúng bị thu hút bởi nghi lễ của bạn. Chúng sẽ lang thang khắp vùng để săn lùng thịt người.\n\nChúng sẽ không tấn công cửa trừ phi nhìn thấy ai đó đi qua cánh cửa ấy. Hãy trốn ở trong nhà và bạn sẽ an toàn. Chúng cũng sẽ không tấn công các tháp pháo đã tắt điện, nên hãy ngắt nguồn điện tháp pháo để bảo toàn chúng.\n\nĐàn {0} sẽ rời khỏi khu vực sau một hoặc hai ngày. Bạn có thể ẩn nấp chờ chúng bỏ đi hoặc ra ngoài chiến đấu với chúng.</FrenziedAnimalsText>
+
+  <!-- Ghouls -->
+  <!-- EN: Ghoul betrayal -->
+  <GhoulBetrayalLabel>Quái nhân Ghoul phản bội</GhoulBetrayalLabel>
+  <!-- EN: {PAWN_nameDef} has been driven mad by {PAWN_possessive} ravenous hunger for raw meat! -->
+  <GhoulBetrayalText>{PAWN_nameDef} đã phát điên vì cơn đói khát thịt sống điên cuồng {PAWN_possessive}!</GhoulBetrayalText>
+
+  <!-- Distress signal -->
+  <!-- EN: Distress signal -->
+  <DistressSignalLabel>Tín hiệu cầu cứu</DistressSignalLabel>
+  <!-- EN: You've intercepted a distress signal from a nearby camp of {FACTION_name}.\n\nThe frantic voice begs for immediate assistance defending against a threat. They offer everything at their camp in return for help, including shards of powerful archotechnology.\n\nAs the voice tries to explain the nature of the threat, the signal goes dead. -->
+  <DistressSignalText>Bạn vừa thu được một tín hiệu cầu cứu từ một khu trại gần đây của {FACTION_name}.\n\nGiọng nói hoảng loạn khẩn cầu được chi viện khẩn cấp để chống lại một mối đe dọa. Họ hứa sẽ giao nộp mọi thứ trong trại để đổi lấy sự giúp đỡ, bao gồm cả những mảnh công nghệ Archotech uy lực.\n\nNgay khi giọng nói đó cố gắng giải thích bản chất của mối đe dọa, tín hiệu bỗng ngắt hẳn.</DistressSignalText>
+  <!-- EN: Ambush -->
+  <DistressSignalAmbushLabel>Phục kích</DistressSignalAmbushLabel>
+  <!-- EN: Fleshbeasts are emerging from a nearby pit burrow! -->
+  <DistressSignalAmbushText>Quái thú thịt đang trồi lên từ một hố hang gần đó!</DistressSignalAmbushText>
+
+  <!-- Chimeras -->
+  <!-- EN: Chimeras approach -->
+  <ChimeraAssaultLabel>Quái thú chắp vá tiếp cận</ChimeraAssaultLabel>
+<!-- EN: A group of twisted animal-like chimera monsters have appeared nearby.\n\nThe misshapen beasts will watch your colony, waiting for an opportunity to attack. They are skittish and may retaliate if provoked. -->
+  <ChimeraAssaultText>Một nhóm quái thú chắp vá dị dạng giống thú vật đã xuất hiện ở gần đây.\n\nNhững con quái vật biến dạng này sẽ quan sát khu thuộc địa của bạn, chờ đợi thời cơ tấn công. Chúng rất dễ giật mình và có thể trả đũa nếu bị khiêu khích.</ChimeraAssaultText>
+
+  <!-- Unnatural darkness -->
+  <!-- EN: Darkness lifting -->
+  <DarknessLiftingEarlyLetterLabel>Bóng tối tan dần</DarknessLiftingEarlyLetterLabel>
+  <!-- EN: The last of the nightmarish pillars has collapsed. The unnatural darkness has begun to dissipate. Colonists breathe a sigh of relief in the clear air. -->
+  <DarknessLiftingEarlyLetterText>Cột trụ ác mộng cuối cùng đã sụp đổ. Bóng tối dị thường đã bắt đầu tan đi. Dân thuộc địa thở phào nhẹ nhõm trong bầu không khí quang đãng trở lại.</DarknessLiftingEarlyLetterText>
+  <!-- EN: {0_nameDef} attacked -->
+  <PawnAttackedInDarknessLabel>{0_nameDef} bị tấn công</PawnAttackedInDarknessLabel>
+  <!-- EN: Something in the darkness has attacked {0_nameDef}!\n\nThese attacks will continue until {0_pronoun} is safely in the light. -->
+  <PawnAttackedInDarknessText>Thứ gì đó trong bóng tối đã tấn công {0_nameDef}!\n\nNhững đợt tấn công này sẽ tiếp diễn cho đến khi {0_pronoun} ở an toàn trong vùng ánh sáng.</PawnAttackedInDarknessText>
+  <!-- EN: Noctol attack -->
+  <NoctolAttackLetterLabel>Quái bóng đêm Noctol tấn công</NoctolAttackLetterLabel>
+  <!-- EN: The darkness has begun to stir. Inhuman chittering sounds emerge from somewhere within the inky black.\n\nBlack, insect-like noctols will attack from the darkness soon. -->
+  <NoctolAttackLetterText>Bóng tối đã bắt đầu khuấy động. Những âm thanh lách cách phi nhân tính vọng ra từ đâu đó trong màn đêm đen kịt như mực.\n\nNhững con quái bóng đêm Noctol đen kịt giống côn trùng sẽ sớm lao ra tấn công từ trong bóng tối.</NoctolAttackLetterText>
+  <!-- EN: Darkness soon -->
+  <DarknessWarningLetterLabel>Bóng tối sắp ập đến</DarknessWarningLetterLabel>
+  <!-- EN: The darkness is almost here. Only those in direct light from lamps, torches, or flares will be safe.\n\nTo keep colonists in the light, you can restrict their movement in the SCHEDULE tab by assigning allowed areas. -->
+  <DarknessWarningLetterText>Bóng tối sắp ập tới nơi rồi. Chỉ những ai đứng dưới ánh sáng trực tiếp từ đèn, đuốc hoặc pháo sáng mới được an toàn.\n\nĐể giữ dân thuộc địa luôn ở trong vùng sáng, bạn có thể giới hạn phạm vi di chuyển của họ trong thẻ LỊCH TRÌNH bằng cách gán các khu vực cho phép.</DarknessWarningLetterText>
+  <!-- EN: Darkness wavering -->
+  <DarknessWaveringLetterLabel>Bóng tối lung lay</DarknessWaveringLetterLabel>
+  <!-- EN: With the destruction of the noctolith, a faint crack appears in the darkness, before being filled with more of the sooty black.\n\nDestroy the remaining noctoliths to end the unnatural darkness. -->
+  <DarknessWaveringLetterText>Khi trụ đá bóng đêm bị phá hủy, một vết nứt mờ nhạt xuất hiện trong màn đêm trước khi nhanh chóng bị lớp bóng đen kịt như muội than lấp đầy trở lại.\n\nHãy phá hủy các trụ đá bóng đêm còn lại để chấm dứt bóng tối dị thường.</DarknessWaveringLetterText>
+
+  <!-- Shambler Swarms -->
+  <!-- EN: Shamblers approach -->
+  <LetterLabelShamblerSwarmArrived>Thây ma vật vờ tiếp cận</LetterLabelShamblerSwarmArrived>
+  <!-- EN: Shambler approaches -->
+  <LetterLabelShamblerArrived>Thây ma vật vờ tiếp cận</LetterLabelShamblerArrived>
+  <!-- EN: A group of {0} shambling, rotting corpses is approaching. Some inhuman force has reanimated these lifeless bodies and set them to murder.\n\nThey will now wander through the area. If they see a human, they will attack. If not, they will leave in a few days.\n\nIf you can capture one, you can study it for anomaly knowledge. -->
+  <LetterShamblerSwarmArrived>Một nhóm gồm {0} thây ma vật vờ đang thối rữa đang tiến đến. Một thế lực phi nhân tính nào đó đã hồi sinh những cái xác vô hồn này và sai khiến chúng đi giết chóc.\n\nGiờ chúng sẽ lang thang khắp khu vực. Nếu nhìn thấy con người, chúng sẽ lao vào tấn công. Nếu không, chúng sẽ bỏ đi sau vài ngày.\n\nNếu bắt giữ được một con, bạn có thể nghiên cứu nó để thu thập tri thức dị thường.</LetterShamblerSwarmArrived>
+  <!-- EN: A shambling, rotting corpse is approaching. Some inhuman force has reanimated this lifeless body and set it to murder.\n\nIt will now wander through the area. If it sees a human, it will attack. If not, it will leave in a few days.\n\nIf you can capture it, you can study it for anomaly knowledge. -->
+  <LetterShamblerArrived>Một thây ma vật vờ đang thối rữa đang tiến đến. Một thế lực phi nhân tính nào đó đã hồi sinh cái xác vô hồn này và sai khiến nó đi giết chóc.\n\nGiờ nó sẽ lang thang khắp khu vực. Nếu nhìn thấy con người, nó sẽ lao vào tấn công. Nếu không, nó sẽ bỏ đi sau vài ngày.\n\nNếu bắt giữ được nó, bạn có thể nghiên cứu nó để thu thập tri thức dị thường.</LetterShamblerArrived>
+  <!-- EN: {ANIMALKIND_label} shamblers -->
+  <LetterLabelShamblerAnimalsArrived>Thây ma vật vờ {ANIMALKIND_label}</LetterLabelShamblerAnimalsArrived>
+  <!-- EN: A group of shambling, rotting {ANIMALKIND_label} corpses is approaching. Some inhuman force has reanimated these lifeless bodies and set them to murder.\n\nThey will now wander through the area. If they see a human, they will attack. If not, they will leave in a few days.\n\nIf you can capture one, you can study it for anomaly knowledge. -->
+  <LetterShamblerAnimalsArrived>Một nhóm thây ma vật vờ {ANIMALKIND_label} đang thối rữa đang tiến đến. Một thế lực phi nhân tính nào đó đã hồi sinh những cái xác vô hồn này và sai khiến chúng đi giết chóc.\n\nGiờ chúng sẽ lang thang khắp khu vực. Nếu nhìn thấy con người, chúng sẽ lao vào tấn công. Nếu không, chúng sẽ bỏ đi sau vài ngày.\n\nNếu bắt giữ được một con, bạn có thể nghiên cứu nó để thu thập tri thức dị thường.</LetterShamblerAnimalsArrived>
+
+  <!-- Ghoul pod crash -->
+  <!-- EN: Transport pod crash -->
+  <GhoulPodCrashLabel>Khoang vận tải rơi</GhoulPodCrashLabel>
+  <!-- EN: A transport pod carrying a ravenous hostile ghoul has landed nearby.\n\nThe ghoul is currently in shock, but it will soon recover and attack anyone it sees. It can be captured to a holding platform for further study.\n\nCapture or kill it before it wakes. -->
+  <GhoulPodCrashText>Một khoang vận tải chở theo một quái nhân Ghoul thù địch đang đói khát đã hạ cánh gần đây.\n\nCon quái nhân Ghoul hiện đang bị sốc, nhưng nó sẽ sớm hồi phục và tấn công bất kỳ ai nó nhìn thấy. Có thể bắt giữ nó đưa lên bệ giam giữ thực thể để tiếp tục nghiên cứu.\n\nHãy bắt giữ hoặc tiêu diệt nó trước khi nó tỉnh lại.</GhoulPodCrashText>
+  <!-- EN: A transport pod carrying a ravenous hostile ghoul has landed nearby. On closer inspection, it appears to be {PAWN_nameDef}, a previous member of your crew.\n\nThe ghoul is currently in shock, but it will soon recover and attack anyone it sees. It can be captured to a holding platform for further study.\n\nCapture or kill it before it wakes. -->
+  <GhoulPodCrashStartingPawnText>Một khoang vận tải chở theo một quái nhân Ghoul thù địch đang đói khát đã hạ cánh gần đây. Khi kiểm tra kỹ hơn, hóa ra đó chính là {PAWN_nameDef}, một thành viên cũ trong nhóm của bạn.\n\nCon quái nhân Ghoul hiện đang bị sốc, nhưng nó sẽ sớm hồi phục và tấn công bất kỳ ai nó nhìn thấy. Có thể bắt giữ nó đưa lên bệ giam giữ thực thể để tiếp tục nghiên cứu.\n\nHãy bắt giữ hoặc tiêu diệt nó trước khi nó tỉnh lại.</GhoulPodCrashStartingPawnText>
+
+  <!-- Entity codex -->
+  <!-- EN: New research available -->
+  <LetterLabelEntityDiscovery>Có nghiên cứu mới</LetterLabelEntityDiscovery>
+  <!-- EN: Your discovery of {ENTITY_definite} has yielded new insights. You can now research the following Anomaly projects -->
+  <LetterTextEntityDiscoveryResearch>Việc phát hiện ra {ENTITY_definite} đã mang lại những hiểu biết mới. Giờ đây bạn có thể nghiên cứu các dự án Anomaly sau</LetterTextEntityDiscoveryResearch>
+
+  <!-- Nociosphere -->
+  <!-- EN: Nociosphere defeated -->
+  <NociosphereDefeatedLabel>Đã đánh bại khối cầu đau đớn</NociosphereDefeatedLabel>
+  <!-- EN: The nociosphere has been destroyed, leaving behind a number of valuable resources. -->
+  <NociosphereDefeatedText>Khối cầu đau đớn đã bị phá hủy, để lại một số tài nguyên giá trị.</NociosphereDefeatedText>
+  <!-- EN: Nociosphere destabilising -->
+  <NociosphereBecomingUnstableLabel>Khối cầu đau đớn mất ổn định</NociosphereBecomingUnstableLabel>
+  <!-- EN: The nociosphere's energy pattern has begun to shift and adapt. Within 10 days, it will no longer respond to suppression.\n\nThe nociosphere will activate if not suppressed. -->
+  <NociosphereBecomingUnstableText>Cấu trúc năng lượng của khối cầu đau đớn đã bắt đầu biến đổi và thích nghi. Trong vòng 10 ngày nữa, nó sẽ không còn phản ứng với việc kiềm chế nữa.\n\nKhối cầu đau đớn sẽ kích hoạt nếu không được kiềm chế.</NociosphereBecomingUnstableText>
+  <!-- EN: Dispose of the nociosphere by sending it to attack a large hostile force. Once its onslaught is complete, it will permanently depart. -->
+  <NociosphereBecomingUnstableTextExtraSendable>Hãy tống khứ khối cầu đau đớn bằng cách điều nó đi tấn công một lực lượng thù địch lớn. Sau khi cuộc tàn sát của nó kết thúc, nó sẽ rời đi vĩnh viễn.</NociosphereBecomingUnstableTextExtraSendable>
+  <!-- EN: Study the nociosphere to find a way to dispose of it. -->
+  <NociosphereBecomingUnstableTextExtraNotSendable>Hãy nghiên cứu khối cầu đau đớn để tìm cách tống khứ nó.</NociosphereBecomingUnstableTextExtraNotSendable>
+  <!-- EN: Nociosphere unstable -->
+  <NociosphereUnstableLabel>Khối cầu đau đớn bất ổn</NociosphereUnstableLabel>
+  <!-- EN: The nociosphere has become unstable and is no longer responding to suppression. When its activity reaches 100%, it will awaken. -->
+  <NociosphereUnstableText>Khối cầu đau đớn đã trở nên bất ổn và không còn phản ứng với việc kiềm chế nữa. Khi mức độ hoạt động của nó đạt 100%, nó sẽ thức tỉnh.</NociosphereUnstableText>
+  <!-- EN: Dispose of the nociosphere by sending it to attack a large hostile force. Once its onslaught is complete, it will permanently depart. -->
+  <NociosphereUnstableTextExtraSendable>Hãy tống khứ khối cầu đau đớn bằng cách điều nó đi tấn công một lực lượng thù địch lớn. Sau khi cuộc tàn sát của nó kết thúc, nó sẽ rời đi vĩnh viễn.</NociosphereUnstableTextExtraSendable>
+  <!-- EN: Prepare for the nociosphere's onslaught. -->
+  <NociosphereUnstableTextExtraNotSendable>Hãy chuẩn bị đón nhận cuộc tàn sát của khối cầu đau đớn.</NociosphereUnstableTextExtraNotSendable>
+
+  <!-- EN: Strange corpse -->
+  <UnnaturalCorpseArrivalLabel>Thi thể kỳ lạ</UnnaturalCorpseArrivalLabel>
+  <!-- EN: An unnatural human corpse has appeared, as if out of thin air.\n\nOn further inspection, the corpse looks identical to {PAWN_nameDef}. Its skin feels waxy and warm to the touch.\n\nStudy the corpse to learn more about it. -->
+  <UnnaturalCorpseArrivalText>Một thi thể người dị thường đã xuất hiện, như thể từ hư vô hiện ra.\n\nKhi kiểm tra kỹ hơn, thi thể này trông giống hệt {PAWN_nameDef}. Làn da của nó khi chạm vào có cảm giác sáp mịn và ấm nóng.\n\nHãy nghiên cứu thi thể này để tìm hiểu thêm về nó.</UnnaturalCorpseArrivalText>
+
+  <!-- EN: Golden cube -->
+  <GoldenCubeArrivalLabel>Khối lập phương vàng</GoldenCubeArrivalLabel>
+  <!-- EN: A strange cube has landed nearby. It shines like gold but is impossible to scratch. It's light and warm to the touch. The way light plays across its surface is captivating.\n\n{PAWN_nameDef} feels inexplicably drawn to the cube.\n\nStudy the cube to learn more about it. -->
+  <GoldenCubeArrivalText>Một khối lập phương kỳ lạ đã đáp xuống gần đây. Nó sáng bóng như vàng nhưng không thể nào làm trầy xước được. Khi chạm vào nó có cảm giác nhẹ và ấm áp. Cách ánh sáng nhảy múa trên bề mặt nó thật mê hoặc.\n\n{PAWN_nameDef} cảm thấy bị khối lập phương này thu hút một cách khó hiểu.\n\nHãy nghiên cứu khối lập phương này để tìm hiểu thêm về nó.</GoldenCubeArrivalText>
+
+  <!-- EN: Void curiosity -->
+  <VoidCuriosityLabel>Hiếu kỳ về Hư Không</VoidCuriosityLabel>
+  <!-- EN: {PAWN_nameDef} has begun to fixate on the void, and wishes to investigate it using the void provocation ritual.\n\nUse the void provocation ritual to discover and capture entities. Captured entities can be studied to complete Anomaly research projects, or connected to a bioferrite harvester to generate bioferrite.\n\nPlace a psychic ritual spot to perform the void provocation ritual. -->
+  <VoidCuriosityText_Researched>{PAWN_nameDef} đã bắt đầu bị ám ảnh bởi Hư Không và muốn điều tra nó bằng nghi lễ khiêu khích Hư Không.\n\nHãy sử dụng nghi lễ khiêu khích Hư Không để khám phá và bắt giữ các thực thể. Các thực thể bị bắt giữ có thể được nghiên cứu để hoàn thành các dự án nghiên cứu Anomaly, hoặc kết nối với máy thu hoạch sắt sinh học để tạo ra sắt sinh học.\n\nHãy đặt một điểm nghi lễ tâm linh hắc ám để thực hiện nghi lễ khiêu khích Hư Không.</VoidCuriosityText_Researched>
+  <!-- EN: {PAWN_nameDef} has begun to fixate on the void, and wishes to investigate it using the void provocation ritual.\n\nUse the void provocation ritual to discover and capture entities. Captured entities can be studied to complete Anomaly research projects, or connected to a bioferrite harvester to generate bioferrite.\n\nResearch void provocation, then place a psychic ritual spot to perform the ritual. -->
+  <VoidCuriosityText_NotResearched>{PAWN_nameDef} đã bắt đầu bị ám ảnh bởi Hư Không và muốn điều tra nó bằng nghi lễ khiêu khích Hư Không.\n\nHãy sử dụng nghi lễ khiêu khích Hư Không để khám phá và bắt giữ các thực thể. Các thực thể bị bắt giữ có thể được nghiên cứu để hoàn thành các dự án nghiên cứu Anomaly, hoặc kết nối với máy thu hoạch sắt sinh học để tạo ra sắt sinh học.\n\nHãy nghiên cứu khiêu khích Hư Không, sau đó đặt một điểm nghi lễ tâm linh hắc ám để thực hiện nghi lễ.</VoidCuriosityText_NotResearched>
+
+</LanguageData>

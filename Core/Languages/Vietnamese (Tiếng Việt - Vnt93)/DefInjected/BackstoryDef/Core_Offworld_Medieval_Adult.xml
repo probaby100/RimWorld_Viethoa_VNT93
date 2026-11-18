@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+<!-- EN: As a smith on a medieval world, [PAWN_nameDef] gained a reputation for the high quality of [PAWN_possessive] work. [PAWN_pronoun] wasn't bad at using the swords [PAWN_pronoun] forged either. -->
+  <Blacksmith72.description>Là một thợ rèn trên thế giới trung cổ, [PAWN_nameDef] nổi danh nhờ chất lượng tuyệt hảo từ thành phẩm [PAWN_possessive]. [PAWN_pronoun] cũng sử dụng khá thuần thục những thanh kiếm do chính [PAWN_pronoun] rèn nên.</Blacksmith72.description>
+  <!-- EN: blacksmith -->
+  <Blacksmith72.title>thợ rèn</Blacksmith72.title>
+  <!-- EN: blacksmith -->
+  <Blacksmith72.titleShort>thợ rèn</Blacksmith72.titleShort>
+  
+  <!-- EN: [PAWN_nameDef] lived in the forest near a village. Though many of the villagers feared [PAWN_objective], sick villagers would come to [PAWN_objective] to purchase salves and poultices made from the herbs [PAWN_pronoun] grew in [PAWN_possessive] garden. [PAWN_pronoun] was happy to help them — for a price. -->
+  <Herbalist54.description>[PAWN_nameDef] sống trong khu rừng gần một ngôi làng. Dù nhiều dân làng rất sợ [PAWN_objective], nhưng hễ đổ bệnh là họ lại tìm đến [PAWN_objective] để mua thuốc mỡ và thuốc đắp bào chế từ thảo dược do [PAWN_pronoun] trồng trong khu vườn [PAWN_possessive]. [PAWN_pronoun] cũng sẵn lòng giúp họ — tất nhiên là phải trả tiền.</Herbalist54.description>
+  <!-- EN: herbalist -->
+  <Herbalist54.title>thầy thuốc thảo dược</Herbalist54.title>
+  <!-- EN: herbalist -->
+  <Herbalist54.titleShort>thầy thảo dược</Herbalist54.titleShort>
+  
+  <!-- EN: [PAWN_nameDef] worked as a doctor on a medieval planet. [PAWN_pronoun] firmly believes that most ailments can be cured with a little bloodletting.\n\n[PAWN_pronoun] was also a master anaesthetist, developing a specialty technique that involved a heavy blow to the head. -->
+  <MedievalDoctor40.description>[PAWN_nameDef] từng hành nghề thầy thuốc trên một hành tinh thời trung cổ. [PAWN_pronoun] tin chắc rằng hầu hết mọi bệnh tật đều có thể chữa khỏi bằng cách trích máu đôi chút.\n\n[PAWN_pronoun] còn là bậc thầy gây mê, từng phát triển một tuyệt chiêu đặc biệt: giáng một cú thật mạnh vào đầu.</MedievalDoctor40.description>
+  <!-- EN: medieval doctor -->
+  <MedievalDoctor40.title>thầy thuốc trung cổ</MedievalDoctor40.title>
+  <!-- EN: quack -->
+  <MedievalDoctor40.titleShort>lang băm</MedievalDoctor40.titleShort>
+  
+  <!-- EN: Tilling, hoeing, guiding ox carts, pushing wheelbarrows. Digging ditches, planting seeds, predicting the harvest.\n\nMedieval-level farmers aren't educated in the usual sense, but they know a lot about growing plants without technology. That said, such a life can leave one  incapable of participating in technology-driven activities. -->
+  <MedievalFarmOaf58.description>Cày ải, cuốc đất, đánh xe bò, đẩy xe cút kít. Đào mương, gieo hạt, dự đoán mùa màng.\n\nNông dân thời trung cổ không được học hành theo nghĩa thông thường, nhưng họ am hiểu rất nhiều về việc trồng trọt không cần công nghệ. Dẫu vậy, cuộc sống như thế có thể khiến con người ta hoàn toàn không thể tham gia vào những hoạt động dựa trên công nghệ.</MedievalFarmOaf58.description>
+  <!-- EN: medieval farm oaf -->
+  <MedievalFarmOaf58.title>nông phu khờ trung cổ</MedievalFarmOaf58.title>
+  <!-- EN: oaf -->
+  <MedievalFarmOaf58.titleShort>gã khờ</MedievalFarmOaf58.titleShort>
+  
+  <!-- EN: [PAWN_nameDef] was a lord on a pre-industrial planet. [PAWN_pronoun] went to parties, managed the underlings, and even learned some swordplay.\n\n[PAWN_possessive] soft hands did not hold a tool once during that entire time. Now, [PAWN_pronoun] considers manual labor to be beneath [PAWN_objective]. -->
+  <MedievalLord57.description>[PAWN_nameDef] từng là lãnh chúa trên một hành tinh tiền công nghiệp. [PAWN_pronoun] tham dự tiệc tùng, quản lý thuộc hạ và thậm chí còn học đôi chút kiếm thuật.\n\nĐôi bàn tay mềm mại [PAWN_possessive] chưa từng cầm qua lấy một món dụng cụ nào suốt quãng thời gian đó. Giờ đây, [PAWN_pronoun] coi lao động chân tay là thứ việc hạ đẳng không xứng với [PAWN_objective].</MedievalLord57.description>
+  <!-- EN: medieval lord -->
+  <MedievalLord57.title>lãnh chúa trung cổ</MedievalLord57.title>
+  <!-- EN: noble -->
+  <MedievalLord57.titleShort>quý tộc</MedievalLord57.titleShort>
+  
+  <!-- EN: [PAWN_nameDef] was a traveling entertainer on a medieval world and [PAWN_pronoun] could always be found telling stories or singing songs.\n\nThe roads were dangerous, so [PAWN_pronoun] is capable of protecting [PAWN_objective]self. However, [PAWN_pronoun] would always move on when there was hard labour to be done. -->
+  <MedievalMinstrel95.description>[PAWN_nameDef] là một nghệ sĩ lang thang trên một thế giới trung cổ, và người ta lúc nào cũng thấy [PAWN_pronoun] đang kể chuyện hoặc ngân nga câu hát.\n\nĐường sá đầy rẫy hiểm nguy nên [PAWN_pronoun] đủ sức tự bảo vệ chính [PAWN_objective]. Thế nhưng, hễ có việc nặng nhọc cần làm là [PAWN_pronoun] lại khăn gói lên đường.</MedievalMinstrel95.description>
+  <!-- EN: medieval minstrel -->
+  <MedievalMinstrel95.title>nghệ sĩ hát rong trung cổ</MedievalMinstrel95.title>
+  <!-- EN: minstrel -->
+  <MedievalMinstrel95.titleShort>nghệ sĩ hát rong</MedievalMinstrel95.titleShort>
+  
+  <!-- EN: [PAWN_nameDef] explored the oceans on a wooden ship, seeking out plant and animal specimens from exotic places, and occasionally fending off pirates. [PAWN_pronoun] loved the sea so much [PAWN_pronoun] refused to do all but the barest minimum of work on land, except to sell the treasures [PAWN_pronoun] had collected. -->
+  <MedievalSailor97.description>[PAWN_nameDef] từng rong buồm trên con tàu gỗ khám phá đại dương, săn tìm các mẫu động thực vật từ những vùng đất xa lạ và thỉnh thoảng đánh trả bọn hải tặc. [PAWN_pronoun] yêu biển đến mức [PAWN_pronoun] từ chối làm hầu hết mọi việc trên đất liền ngoài những công việc tối thiểu nhất, trừ phi là để bán những báu vật mà [PAWN_pronoun] đã thu thập được.</MedievalSailor97.description>
+  <!-- EN: medieval sailor -->
+  <MedievalSailor97.title>thủy thủ trung cổ</MedievalSailor97.title>
+  <!-- EN: sailor -->
+  <MedievalSailor97.titleShort>thủy thủ</MedievalSailor97.titleShort>
+  
+  <!-- EN: On a medieval world, the fastest way to send a message is to give it to somebody on a horse and hope they survive the journey. [PAWN_nameDef] was that somebody. -->
+  <MessageCarrier77.description>Trên một thế giới trung cổ, cách nhanh nhất để gửi tin tức là giao nó cho một người cưỡi ngựa rồi hy vọng họ sống sót qua chuyến đi. [PAWN_nameDef] chính là người đó.</MessageCarrier77.description>
+  <!-- EN: message carrier -->
+  <MessageCarrier77.title>người đưa tin</MessageCarrier77.title>
+  <!-- EN: messenger -->
+  <MessageCarrier77.titleShort>sứ giả</MessageCarrier77.titleShort>
+  
+  <!-- EN: As the food taster for a medieval king, [PAWN_nameDef] sampled any dish served at the royal table. [PAWN_pronoun] lived a decadent lifestyle at court, growing fat and doing very little real work. -->
+  <Taster16.description>Là người nếm thức ăn cho một vị vua thời trung cổ, [PAWN_nameDef] phải nếm thử mọi món ăn được dọn lên bàn tiệc hoàng gia. [PAWN_pronoun] sống một cuộc đời hưởng lạc nơi triều đình, ngày càng phát phì và hầu như chẳng làm công việc thực sự nào.</Taster16.description>
+  <!-- EN: taster -->
+  <Taster16.title>người nếm thức ăn</Taster16.title>
+  <!-- EN: taster -->
+  <Taster16.titleShort>người thử món</Taster16.titleShort>
+  
+</LanguageData>

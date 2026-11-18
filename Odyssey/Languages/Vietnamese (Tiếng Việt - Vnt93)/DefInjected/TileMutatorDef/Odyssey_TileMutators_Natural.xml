@@ -1,0 +1,222 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+<!-- EN: archipelago -->
+  <Archipelago.label>quần đảo</Archipelago.label>
+  <!-- EN: A network of several small islands dotting the coast. -->
+  <Archipelago.description>Một mạng lưới gồm nhiều hòn đảo nhỏ nằm rải rác dọc bờ biển.</Archipelago.description>
+
+  <!-- EN: basin -->
+  <Basin.label>vùng lòng chảo</Basin.label>
+  <!-- EN: A natural depression in a mountain range, in which groundwater feeds a small lake. -->
+  <Basin.description>Một vùng trũng tự nhiên giữa dãy núi, nơi nước ngầm tích tụ lại tạo thành một hồ nước nhỏ.</Basin.description>
+
+  <!-- EN: bay -->
+  <Bay.label>vịnh biển</Bay.label>
+  <!-- EN: A large indentation in the coastline that provides shelter from strong coastal winds. -->
+  <Bay.description>Một vùng lõm lớn ăn sâu vào đường bờ biển giúp che chắn khỏi những cơn gió biển mạnh.</Bay.description>
+
+  <!-- EN: cave pools -->
+  <CaveLakes.label>hồ nước trong hang</CaveLakes.label>
+  <!-- EN: Small bodies of water can be found within caves in this area. -->
+  <CaveLakes.description>Có thể tìm thấy các vùng nước nhỏ bên trong những hang động tại khu vực này.</CaveLakes.description>
+
+  <!-- EN: cavern -->
+  <Cavern.label>hang động</Cavern.label>
+  <!-- EN: A network of caves formed by various geological processes. -->
+  <Cavern.description>Một mạng lưới hang động được hình thành từ nhiều quá trình địa chất khác nhau.</Cavern.description>
+
+  <!-- EN: chasm -->
+  <Chasm.label>hẻm vực</Chasm.label>
+  <!-- EN: Geological movement has caused deep fissures in this mountain. -->
+  <Chasm.description>Các vận động địa chất đã tạo nên những khe nứt sâu hoắm trên ngọn núi này.</Chasm.description>
+
+  <!-- EN: cliffs -->
+  <Cliffs.label>vách đá</Cliffs.label>
+  <!-- EN: Steep cliffs surround three sides of this area. -->
+  <Cliffs.description>Những vách đá dựng đứng bao bọc ba mặt của khu vực này.</Cliffs.description>
+
+  <!-- EN: coastal atoll -->
+  <CoastalAtoll.label>đảo san hô vòng ven biển</CoastalAtoll.label>
+  <!-- EN: An island surrounding a large lagoon. There's very little land to build on here. -->
+  <CoastalAtoll.description>Một hòn đảo bao bọc quanh một đầm phá rộng lớn. Nơi đây có rất ít đất liền để xây dựng.</CoastalAtoll.description>
+
+  <!-- EN: coastal island -->
+  <CoastalIsland.label>đảo ven biển</CoastalIsland.label>
+  <!-- EN: A large island near the shore. -->
+  <CoastalIsland.description>Một hòn đảo lớn nằm gần bờ.</CoastalIsland.description>
+
+  <!-- EN: bay -->
+  <Cove.label>vịnh biển</Cove.label>
+  <!-- EN: A large indentation in the coastline that provides shelter from strong coastal winds. -->
+  <Cove.description>Một vùng lõm lớn ăn sâu vào đường bờ biển giúp che chắn khỏi những cơn gió biển mạnh.</Cove.description>
+
+  <!-- EN: crevasse -->
+  <Crevasse.label>khe nứt</Crevasse.label>
+  <!-- EN: A massive rift created by glacial movement. -->
+  <Crevasse.description>Một đường nứt khổng lồ được tạo ra bởi sự dịch chuyển của sông băng.</Crevasse.description>
+
+  <!-- EN: dry lake -->
+  <DryLake.label>hồ cạn</DryLake.label>
+  <!-- EN: The remains of a former lake. -->
+  <DryLake.description>Dấu tích còn lại của một hồ nước trước đây.</DryLake.description>
+
+  <!-- EN: dunes -->
+  <Dunes.label>cồn cát</Dunes.label>
+  <!-- EN: A barren expanse of sand. This area is extremely inhospitable. -->
+  <Dunes.description>Một dải cát mênh mông cằn cỗi. Khu vực này cực kỳ khắc nghiệt cho sự sống.</Dunes.description>
+
+  <!-- EN: fertile -->
+  <Fertile.label>đất màu mỡ</Fertile.label>
+  <!-- EN: This area contains more fertile soil than normal. -->
+  <Fertile.description>Khu vực này có nhiều đất màu mỡ hơn bình thường.</Fertile.description>
+
+  <!-- EN: fjord -->
+  <Fjord.label>vịnh hẹp</Fjord.label>
+  <!-- EN: A long, narrow sea inlet surrounded by steep terrain. -->
+  <Fjord.description>Một nhánh biển dài và hẹp được bao bọc bởi địa hình dốc đứng.</Fjord.description>
+
+  <!-- EN: headwater -->
+  <Headwater.label>đầu nguồn</Headwater.label>
+  <!-- EN: A river's origin point. -->
+  <Headwater.description>Điểm khởi nguồn của một dòng sông.</Headwater.description>
+
+  <!-- EN: hollow -->
+  <Hollow.label>vùng trũng</Hollow.label>
+  <!-- EN: A small open area surrounded by cliffs. -->
+  <Hollow.description>Một khoảng đất trống nhỏ được bao quanh bởi các vách đá.</Hollow.description>
+
+  <!-- EN: hot springs -->
+  <HotSprings.label>suối nước nóng</HotSprings.label>
+  <!-- EN: A hot water spring, heated by geothermal activity. -->
+  <HotSprings.description>Một dòng suối nước nóng được sưởi ấm bởi hoạt động địa nhiệt.</HotSprings.description>
+
+  <!-- EN: iceberg -->
+  <Iceberg.label>tảng băng trôi</Iceberg.label>
+  <!-- EN: A floating mass of ice, detached from the larger ice sheet. -->
+  <Iceberg.description>Một khối băng trôi nổi trên mặt nước, tách rời khỏi thềm băng lớn.</Iceberg.description>
+
+  <!-- EN: ice caves -->
+  <IceCaves.label>hang băng</IceCaves.label>
+  <!-- EN: Small cave networks can be found within the ice. -->
+  <IceCaves.description>Có thể tìm thấy các mạng lưới hang động nhỏ bên trong lớp băng.</IceCaves.description>
+<!-- EN: ice dunes -->
+  <IceDunes.label>cồn băng</IceDunes.label>
+  <!-- EN: Massive rolling hills made from compacted windswept snow. -->
+  <IceDunes.description>Những ngọn đồi trập trùng khổng lồ tạo thành từ tuyết bị gió quét nén chặt.</IceDunes.description>
+
+  <!-- EN: lake -->
+  <Lake.label>hồ nước</Lake.label>
+  <!-- EN: A large body of fresh water. -->
+  <Lake.description>Một vùng nước ngọt rộng lớn.</Lake.description>
+
+  <!-- EN: lakeshore -->
+  <Lakeshore.label>bờ hồ</Lakeshore.label>
+  <!-- EN: This tile borders a lake. -->
+  <Lakeshore.description>Ô bản đồ này nằm giáp một hồ nước.</Lakeshore.description>
+
+  <!-- EN: lake with island -->
+  <LakeWithIsland.label>hồ có đảo</LakeWithIsland.label>
+  <!-- EN: A large body of fresh water encircles one or more islands. -->
+  <LakeWithIsland.description>Một vùng nước ngọt rộng lớn bao quanh một hoặc nhiều hòn đảo.</LakeWithIsland.description>
+
+  <!-- EN: lake with island -->
+  <LakeWithIslands.label>hồ có đảo</LakeWithIslands.label>
+  <!-- EN: A large body of fresh water encircles one or more islands. -->
+  <LakeWithIslands.description>Một vùng nước ngọt rộng lớn bao quanh một hoặc nhiều hòn đảo.</LakeWithIslands.description>
+
+  <!-- EN: lava caves -->
+  <LavaCaves.label>hang dung nham</LavaCaves.label>
+  <!-- EN: Small lava-filled cave networks can be found here. -->
+  <LavaCaves.description>Có thể tìm thấy các mạng lưới hang động nhỏ chứa đầy dung nham tại đây.</LavaCaves.description>
+
+  <!-- EN: lava lake -->
+  <LavaCrater.label>hồ dung nham</LavaCrater.label>
+  <!-- EN: A lake of deep lava terrain surrounded by volcanic rock. -->
+  <LavaCrater.description>Một hồ địa hình dung nham sâu được bao quanh bởi đá núi lửa.</LavaCrater.description>
+
+  <!-- EN: lava flow -->
+  <LavaFlow.label>dòng chảy dung nham</LavaFlow.label>
+  <!-- EN: The surrounding landscape routinely funnels large amounts of lava into this area, making it extremely inhospitable. -->
+  <LavaFlow.description>Cảnh quan xung quanh thường xuyên dồn lượng lớn dung nham tràn vào khu vực này, khiến nơi đây cực kỳ khắc nghiệt cho sự sống.</LavaFlow.description>
+
+  <!-- EN: lava lake -->
+  <LavaLake.label>hồ dung nham</LavaLake.label>
+  <!-- EN: A lake of deep lava terrain surrounded by volcanic rock. -->
+  <LavaLake.description>Một hồ địa hình dung nham sâu được bao quanh bởi đá núi lửa.</LavaLake.description>
+
+  <!-- EN: marshy -->
+  <Marshy.label>nhiều đầm lầy</Marshy.label>
+  <!-- EN: Patches of marsh break up this area. -->
+  <Marshy.description>Những mảng đầm lầy chia cắt khu vực này.</Marshy.description>
+
+  <!-- EN: mixed biome -->
+  <MixedBiome.label>quần xã hỗn hợp</MixedBiome.label>
+  <!-- EN: This area is at the boundary of two distinct biomes and has elements of both. -->
+  <MixedBiome.description>Khu vực này nằm ở ranh giới giữa hai quần xã sinh học tách biệt và mang những đặc trưng của cả hai.</MixedBiome.description>
+
+  <!-- EN: muddy -->
+  <Muddy.label>lầy lội</Muddy.label>
+  <!-- EN: This area is muddier than normal. -->
+  <Muddy.description>Khu vực này lầy lội hơn bình thường.</Muddy.description>
+
+  <!-- EN: oasis -->
+  <Oasis.label>ốc đảo</Oasis.label>
+  <!-- EN: A lush spring featuring abundant plant life and water. -->
+  <Oasis.description>Một con suối xanh tươi với nguồn nước dồi dào cùng thảm thực vật sum suê.</Oasis.description>
+
+  <!-- EN: peninsula -->
+  <Peninsula.label>bán đảo</Peninsula.label>
+  <!-- EN: An outcropping of land surrounded by ocean. -->
+  <Peninsula.description>Một phần đất nhô ra được đại dương bao bọc xung quanh.</Peninsula.description>
+
+  <!-- EN: plateau -->
+  <Plateau.label>cao nguyên</Plateau.label>
+  <!-- EN: A small rise with sharp cliffs and a flat top. -->
+  <Plateau.description>Một vùng đất nhô cao nhỏ với những vách đá sắc cạnh và phần đỉnh bằng phẳng.</Plateau.description>
+
+  <!-- EN: pond -->
+  <Pond.label>ao nước</Pond.label>
+  <!-- EN: A small body of fresh water. -->
+  <Pond.description>Một vùng nước ngọt nhỏ.</Pond.description>
+
+  <!-- EN: river confluence -->
+  <RiverConfluence.label>nơi hợp lưu sông</RiverConfluence.label>
+  <!-- EN: A merging of two rivers. -->
+  <RiverConfluence.description>Nơi hai con sông hợp lưu lại với nhau.</RiverConfluence.description>
+
+  <!-- EN: delta -->
+  <RiverDelta.label>châu thổ</RiverDelta.label>
+  <!-- EN: A river splitting into many branches as it enters the ocean. -->
+  <RiverDelta.description>Một con sông tách thành nhiều nhánh khi đổ ra đại dương.</RiverDelta.description>
+
+  <!-- EN: river island -->
+  <RiverIsland.label>đảo giữa sông</RiverIsland.label>
+  <!-- EN: A river splitting into two and then merging again. -->
+  <RiverIsland.description>Một con sông tách làm đôi rồi lại hợp dòng trở lại.</RiverIsland.description>
+
+  <!-- EN: sandy -->
+  <Sandy.label>nhiều cát</Sandy.label>
+  <!-- EN: Large patches of sand are scattered throughout this area. -->
+  <Sandy.description>Những bãi cát lớn nằm rải rác khắp khu vực này.</Sandy.description>
+
+  <!-- EN: terraforming scar -->
+  <TerraformingScar.label>vết sẹo cải tạo địa hình</TerraformingScar.label>
+  <!-- EN: A misaligned blast from an ancient terraforming device has warped the earth into serpentine spirals. The area has since recovered, though the twisted and deformed hills remain. -->
+  <TerraformingScar.description>Một vụ nổ lệch hướng từ thiết bị cải tạo địa hình cổ đại đã làm mặt đất vặn xoắn thành những đường xoắn ốc uốn lượn. Khu vực này từ đó đã phục hồi, dù những ngọn đồi vặn vẹo biến dạng thì vẫn còn sót lại.</TerraformingScar.description>
+
+  <!-- EN: toxic lake -->
+  <ToxicLake.label>hồ nhiễm độc</ToxicLake.label>
+  <!-- EN: A body of water that has been poisoned by chemicals leaching out of the ground. The water will cause toxic buildup. -->
+  <ToxicLake.description>Một hồ nước đã bị nhiễm độc bởi hóa chất rò rỉ từ lòng đất. Nước ở đây sẽ gây tích tụ độc tố.</ToxicLake.description>
+
+  <!-- EN: valley -->
+  <Valley.label>thung lũng</Valley.label>
+  <!-- EN: A steep valley carved through a mountain. -->
+  <Valley.description>Một thung lũng dốc đứng bị khoét xuyên qua ngọn núi.</Valley.description>
+
+  <!-- EN: wetland -->
+  <Wetland.label>vùng đất ngập nước</Wetland.label>
+  <!-- EN: Large interconnected waterways dominate the area. -->
+  <Wetland.description>Những tuyến đường thủy lớn thông nối với nhau chiếm lĩnh toàn bộ khu vực.</Wetland.description>
+  
+</LanguageData>

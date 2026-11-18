@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+<!-- EN: aurora -->
+  <Aurora.label>cực quang</Aurora.label>
+  <!-- EN: Aurora -->
+  <Aurora.letterLabel>Cực quang</Aurora.letterLabel>
+  <Aurora.letterText>Một dải cực quang tuyệt đẹp đang thắp sáng bầu trời.\n\nNhững dải màu uốn lượn sẽ nâng cao tâm trạng của bất kỳ ai ở ngoài trời chiêm ngưỡng chúng, đồng thời khiến màn đêm trở nên sáng hơn.</Aurora.letterText>
+  
+  <!-- EN: eclipse -->
+  <Eclipse.label>nhật thực</Eclipse.label>
+  <!-- EN: Eclipse -->
+  <Eclipse.letterLabel>Nhật thực</Eclipse.letterLabel>
+  <Eclipse.letterText>Một trong các mặt trăng của hành tinh này đã quay vào vị trí chắn trước mặt trời. Nhật thực đã bắt đầu.</Eclipse.letterText>
+  
+  <!-- EN: solar flare -->
+  <SolarFlare.label>bão từ mặt trời</SolarFlare.label>
+  <!-- EN: Solar flare -->
+  <SolarFlare.letterLabel>Bão từ mặt trời</SolarFlare.letterLabel>
+  <SolarFlare.letterText>Một cơn bão từ mặt trời đã bắt đầu.\n\nBức xạ cường độ cao sẽ làm sập toàn bộ các thiết bị điện.\n\nHiện tượng này sẽ qua đi sau khoảng một ngày.</SolarFlare.letterText>
+  
+</LanguageData>

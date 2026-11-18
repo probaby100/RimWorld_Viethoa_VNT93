@@ -1,0 +1,101 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+<!-- EN: tox shell -->
+  <Bullet_Shell_Tox.label>đạn cối khí độc</Bullet_Shell_Tox.label>
+  
+  <!-- EN: deathrest capacity serum -->
+  <DeathrestCapacitySerum.label>huyết thanh tăng sức chứa ngủ đông hồi huyết</DeathrestCapacitySerum.label>
+  <!-- EN: A serum that permanently increases the number of deathrest buildings a person can connect to during deathrest.\n\nThe serum can only be ingested by individuals with the deathrest gene. -->
+  <DeathrestCapacitySerum.description>Một loại huyết thanh làm tăng vĩnh viễn số lượng công trình Ngủ Đông Hồi Huyết mà một người có thể kết nối trong lúc Ngủ Đông Hồi Huyết.\n\nLoại huyết thanh này chỉ có thể được hấp thụ bởi những cá nhân mang gen ngủ đông hồi huyết.</DeathrestCapacitySerum.description>
+  <!-- EN: Ingest {0_label} -->
+  <DeathrestCapacitySerum.comps.CompUsable.useLabel>Hấp thụ {0_label}</DeathrestCapacitySerum.comps.CompUsable.useLabel>
+  
+  <!-- EN: nano structuring chip -->
+  <NanostructuringChip.label>chip cấu trúc nano</NanostructuringChip.label>
+  <!-- EN: A molecular-restructing mechanoid micro-organ. It is necessary to produce certain advanced mechanoids and equipment.\n\nA mechanitor can study this chip to help unlock higher tiers of mechtech research. -->
+  <NanostructuringChip.description>Một cơ quan vi mô tái cấu trúc phân tử của thực thể cơ giới. Nó cần thiết để sản xuất một số thực thể cơ giới và trang bị tiên tiến.\n\nMột người điều khiển robot cơ giới có thể nghiên cứu con chip này để giúp mở khóa các cấp nghiên cứu công nghệ cơ giới cao hơn.</NanostructuringChip.description>
+  <!-- EN: Analyze the nano structuring chip. -->
+  <NanostructuringChip.comps.CompAnalyzableUnlockResearch.activateDescString>Phân tích chip cấu trúc nano.</NanostructuringChip.comps.CompAnalyzableUnlockResearch.activateDescString>
+  <!-- EN: Analyze... -->
+  <NanostructuringChip.comps.CompAnalyzableUnlockResearch.activateLabelString>Phân tích...</NanostructuringChip.comps.CompAnalyzableUnlockResearch.activateLabelString>
+  <!-- EN: By studying the nano structuring chip, {PAWN_labelShort} has acquired the insight needed for the research project(s) {RESEARCH}.\n\nYour researchers can now use research benches to begin researching how to actually use the technology. -->
+  <NanostructuringChip.comps.CompAnalyzableUnlockResearch.completedLetter>Nhờ nghiên cứu chip cấu trúc nano, {PAWN_labelShort} đã thu được những hiểu biết cần thiết cho dự án nghiên cứu {RESEARCH}.\n\nCác nhà nghiên cứu của bạn giờ đây có thể sử dụng bàn nghiên cứu để bắt đầu tìm hiểu cách ứng dụng công nghệ này vào thực tế.</NanostructuringChip.comps.CompAnalyzableUnlockResearch.completedLetter>
+  <!-- EN: Nano structuring chip studied: {RESEARCH} unlocked -->
+  <NanostructuringChip.comps.CompAnalyzableUnlockResearch.completedLetterLabel>Đã nghiên cứu chip cấu trúc nano: mở khóa {RESEARCH}</NanostructuringChip.comps.CompAnalyzableUnlockResearch.completedLetterLabel>
+  <!-- EN: Choose who should analyze this -->
+  <NanostructuringChip.comps.CompAnalyzableUnlockResearch.guiLabelString>Chọn người sẽ phân tích vật này</NanostructuringChip.comps.CompAnalyzableUnlockResearch.guiLabelString>
+  <!-- EN: Can be analyzed by a colonist. -->
+  <NanostructuringChip.comps.CompAnalyzableUnlockResearch.inspectString>Dân thuộc địa có thể phân tích.</NanostructuringChip.comps.CompAnalyzableUnlockResearch.inspectString>
+  <!-- EN: Analyze nano structuring chip -->
+  <NanostructuringChip.comps.CompAnalyzableUnlockResearch.jobString>Phân tích chip cấu trúc nano</NanostructuringChip.comps.CompAnalyzableUnlockResearch.jobString>
+  
+  <!-- EN: powerfocus chip -->
+  <PowerfocusChip.label>chip hội tụ năng lượng</PowerfocusChip.label>
+  <!-- EN: An energy-focusing mechanoid micro-organ. It is necessary to produce certain advanced types of mechanoids and equipment.\n\nA mechanitor can study this chip to help unlock higher tiers of mechtech research. -->
+  <PowerfocusChip.description>Một cơ quan vi mô hội tụ năng lượng của thực thể cơ giới. Nó cần thiết để sản xuất một số loại thực thể cơ giới và trang bị tiên tiến.\n\nMột người điều khiển robot cơ giới có thể nghiên cứu con chip này để giúp mở khóa các cấp nghiên cứu công nghệ cơ giới cao hơn.</PowerfocusChip.description>
+  <!-- EN: Analyze the powerfocus chip. -->
+  <PowerfocusChip.comps.CompAnalyzableUnlockResearch.activateDescString>Phân tích chip hội tụ năng lượng.</PowerfocusChip.comps.CompAnalyzableUnlockResearch.activateDescString>
+  <!-- EN: Analyze... -->
+  <PowerfocusChip.comps.CompAnalyzableUnlockResearch.activateLabelString>Phân tích...</PowerfocusChip.comps.CompAnalyzableUnlockResearch.activateLabelString>
+  <!-- EN: By studying the powerfocus chip, {PAWN_labelShort} has acquired the insight needed for the research project(s) {RESEARCH}.\n\nYour researchers can now use research benches to begin researching how to actually use the technology. -->
+  <PowerfocusChip.comps.CompAnalyzableUnlockResearch.completedLetter>Nhờ nghiên cứu chip hội tụ năng lượng, {PAWN_labelShort} đã thu được những hiểu biết cần thiết cho dự án nghiên cứu {RESEARCH}.\n\nCác nhà nghiên cứu của bạn giờ đây có thể sử dụng bàn nghiên cứu để bắt đầu tìm hiểu cách ứng dụng công nghệ này vào thực tế.</PowerfocusChip.comps.CompAnalyzableUnlockResearch.completedLetter>
+  <!-- EN: Powerfocus chip studied: {RESEARCH} unlocked -->
+  <PowerfocusChip.comps.CompAnalyzableUnlockResearch.completedLetterLabel>Đã nghiên cứu chip hội tụ năng lượng: mở khóa {RESEARCH}</PowerfocusChip.comps.CompAnalyzableUnlockResearch.completedLetterLabel>
+  <!-- EN: Choose who should analyze this -->
+  <PowerfocusChip.comps.CompAnalyzableUnlockResearch.guiLabelString>Chọn người sẽ phân tích vật này</PowerfocusChip.comps.CompAnalyzableUnlockResearch.guiLabelString>
+  <!-- EN: Can be analyzed by a colonist. -->
+  <PowerfocusChip.comps.CompAnalyzableUnlockResearch.inspectString>Dân thuộc địa có thể phân tích.</PowerfocusChip.comps.CompAnalyzableUnlockResearch.inspectString>
+  <!-- EN: Analyze powerfocus chip -->
+  <PowerfocusChip.comps.CompAnalyzableUnlockResearch.jobString>Phân tích chip hội tụ năng lượng</PowerfocusChip.comps.CompAnalyzableUnlockResearch.jobString>
+  
+  <!-- EN: tox shell -->
+  <Shell_Toxic.label>đạn cối khí độc</Shell_Toxic.label>
+  <!-- EN: An artillery shell containing reagents that, when combined, generate deadly tox gas. When fired, it will stick into the ground and release tox gas for some time before expiring.\n\nTox gas burns the lungs and eyes, causing a temporary shortness of breath and reduction in sight. Continued exposure to tox gas results in toxic buildup that can be lethal. -->
+  <Shell_Toxic.description>Một quả đạn pháo chứa các thuốc thử mà khi kết hợp sẽ tạo ra khí độc chết người. Sau khi bắn, nó sẽ cắm xuống đất và tỏa ra khí độc trong một khoảng thời gian trước khi cạn kiệt.\n\nKhí độc làm bỏng rát phổi và mắt, gây khó thở tạm thời và suy giảm thị lực. Tiếp xúc liên tục với khí độc sẽ dẫn đến tích tụ độc tố có thể gây chết người.</Shell_Toxic.description>
+  
+  <!-- EN: tox shell -->
+  <Shell_Toxic_Releasing.label>đạn cối khí độc</Shell_Toxic_Releasing.label>
+  
+  <!-- EN: tox shell -->
+  <Shell_Toxic_Releasing_Water.label>đạn cối khí độc</Shell_Toxic_Releasing_Water.label>
+  
+  <!-- EN: signal chip -->
+  <SignalChip.label>chip tín hiệu</SignalChip.label>
+  <!-- EN: A mechanoid-band synchronization micro-organ. It is necessary to produce certain advanced types of mechanoids and equipment.\n\nA mechanitor can study this chip to help unlock higher tiers of mechtech research. -->
+  <SignalChip.description>Một cơ quan vi mô đồng bộ dải băng của thực thể cơ giới. Nó cần thiết để sản xuất một số loại thực thể cơ giới và trang bị tiên tiến.\n\nMột người điều khiển robot cơ giới có thể nghiên cứu con chip này để giúp mở khóa các cấp nghiên cứu công nghệ cơ giới cao hơn.</SignalChip.description>
+  <!-- EN: Analyze the signal chip. -->
+  <SignalChip.comps.CompAnalyzableUnlockResearch.activateDescString>Phân tích chip tín hiệu.</SignalChip.comps.CompAnalyzableUnlockResearch.activateDescString>
+  <!-- EN: Analyze... -->
+  <SignalChip.comps.CompAnalyzableUnlockResearch.activateLabelString>Phân tích...</SignalChip.comps.CompAnalyzableUnlockResearch.activateLabelString>
+  <!-- EN: By studying the signal chip, {PAWN_labelShort} has acquired the insight needed for the research project(s) {RESEARCH}.\n\nYour researchers can now use research benches to begin researching how to actually use the technology. -->
+  <SignalChip.comps.CompAnalyzableUnlockResearch.completedLetter>Nhờ nghiên cứu chip tín hiệu, {PAWN_labelShort} đã thu được những hiểu biết cần thiết cho dự án nghiên cứu {RESEARCH}.\n\nCác nhà nghiên cứu của bạn giờ đây có thể sử dụng bàn nghiên cứu để bắt đầu tìm hiểu cách ứng dụng công nghệ này vào thực tế.</SignalChip.comps.CompAnalyzableUnlockResearch.completedLetter>
+  <!-- EN: Signal chip studied: {RESEARCH} unlocked -->
+  <SignalChip.comps.CompAnalyzableUnlockResearch.completedLetterLabel>Đã nghiên cứu chip tín hiệu: mở khóa {RESEARCH}</SignalChip.comps.CompAnalyzableUnlockResearch.completedLetterLabel>
+  <!-- EN: Choose who should analyze this -->
+  <SignalChip.comps.CompAnalyzableUnlockResearch.guiLabelString>Chọn người sẽ phân tích vật này</SignalChip.comps.CompAnalyzableUnlockResearch.guiLabelString>
+  <!-- EN: Can be analyzed by a colonist. -->
+  <SignalChip.comps.CompAnalyzableUnlockResearch.inspectString>Dân thuộc địa có thể phân tích.</SignalChip.comps.CompAnalyzableUnlockResearch.inspectString>
+  <!-- EN: Analyze signal chip -->
+  <SignalChip.comps.CompAnalyzableUnlockResearch.jobString>Phân tích chip tín hiệu</SignalChip.comps.CompAnalyzableUnlockResearch.jobString>
+  
+  <!-- EN: basic subcore -->
+  <SubcoreBasic.label>lõi cơ giới cơ bản</SubcoreBasic.label>
+  <!-- EN: The simplest possible mechanoid brain, this is a tiny psychodynamic substrate unit housing a dull subpersona. Since this is only a basic-tier subcore, it can only drive the simplest of mechanoids.\n\nLike all mechanoid subcores, it contains a subpersona with a psychic presence, albeit a very faint one. -->
+  <SubcoreBasic.description>Bộ não thực thể cơ giới đơn giản nhất có thể, đây là một đơn vị nền tảng tâm động học nhỏ xíu chứa một nhân cách phụ đần độn. Vì đây chỉ là lõi cơ giới cấp cơ bản, nó chỉ có thể vận hành những thực thể cơ giới đơn giản nhất.\n\nGiống như mọi lõi cơ giới khác, nó chứa một nhân cách phụ có sự hiện diện tâm linh, dù vô cùng mờ nhạt.</SubcoreBasic.description>
+  
+  <!-- EN: high subcore -->
+  <SubcoreHigh.label>lõi cơ giới cao cấp</SubcoreHigh.label>
+  <!-- EN: A high-tier mechanoid brain, this is a psychodynamic substrate unit which supports a sophisticated subpersona. This particular subcore is of the strongest tier, and can power complex ultra-heavy mechanoids.\n\nThe subpersona inside this core approaches a live human in its complexity, though it is of a very different nature. Like any such mind, it has a noticeable psychic presence.\n\nThis subcore could only have been produced by rich pattern transfer from another sophisticated mind. The only way to do this without huge facilities is to ripscan a living person's brain, killing them in the process. -->
+  <SubcoreHigh.description>Một bộ não thực thể cơ giới cấp cao, đây là đơn vị nền tảng tâm động học hỗ trợ một nhân cách phụ tinh vi. Lõi cơ giới đặc biệt này thuộc cấp độ mạnh nhất, có thể vận hành những thực thể cơ giới siêu nặng phức tạp.\n\nNhân cách phụ bên trong lõi này đạt đến mức độ phức tạp gần ngang với một con người đang sống, dù mang bản chất hoàn toàn khác biệt. Giống như bất kỳ tâm trí nào như vậy, nó có một sự hiện diện tâm linh rất rõ rệt.\n\nLõi cơ giới này chỉ có thể được tạo ra thông qua việc chuyển giao mẫu hình hoàn chỉnh từ một tâm trí tinh vi khác. Cách duy nhất để làm điều đó mà không cần đến các cơ sở khổng lồ là quét phân tách não của một người sống, giết chết họ trong quá trình này.</SubcoreHigh.description>
+  
+  <!-- EN: standard subcore -->
+  <SubcoreRegular.label>lõi cơ giới tiêu chuẩn</SubcoreRegular.label>
+  <!-- EN: A standard-tier mechanoid brain, this is a psychodynamic substrate unit supporting a thinking subpersona. This particular subcore is strong enough to drive standard-tier mechanoids.\n\nMechanoids are more than robots, and this is more than a silicon computer. Its thinking, psychically-present subpersona makes it more adaptable than silicon systems. However, this also means it can only be produced by analog pattern transfer from another thinking mind. -->
+  <SubcoreRegular.description>Một bộ não thực thể cơ giới cấp tiêu chuẩn, đây là đơn vị nền tảng tâm động học hỗ trợ một nhân cách phụ biết tư duy. Lõi cơ giới này đủ mạnh để vận hành các thực thể cơ giới cấp tiêu chuẩn.\n\nThực thể cơ giới không chỉ là robot, và chiếc lõi này cũng không đơn thuần là máy tính silicon. Nhân cách phụ biết suy nghĩ và mang hiện diện tâm linh của nó giúp nó thích ứng tốt hơn các hệ thống silicon. Tuy nhiên, điều này cũng có nghĩa là nó chỉ có thể được tạo ra bằng cách chuyển giao mẫu hình tương tự từ một tâm trí biết tư duy khác.</SubcoreRegular.description>
+  
+  <!-- EN: toxic wastepack -->
+  <Wastepack.label>túi chất thải độc</Wastepack.label>
+  <!-- EN: A compacted package of toxic waste that will slowly dissolve if not frozen. The surface is heat-sealed for safe transport. Wastepacks will pollute the surrounding terrain if they dissolve, deteriorate, or are otherwise destroyed.\n\nToxic wastepacks are flammable. If burned or damaged, they will release tox gas. -->
+  <Wastepack.description>Một gói chất thải độc hại được nén chặt sẽ từ từ phân rã nếu không được đông lạnh. Bề mặt được hàn kín bằng nhiệt để vận chuyển an toàn. Túi chất thải độc sẽ làm ô nhiễm địa hình xung quanh nếu bị phân rã, xuống cấp hoặc bị phá hủy theo cách khác.\n\nTúi chất thải độc rất dễ cháy. Nếu bị cháy hoặc hư hại, chúng sẽ giải phóng khí độc.</Wastepack.description>
+  
+</LanguageData>

@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+<!-- EN: blood warmer -->
+  <BloodWarmer.label>bộ sưởi ấm máu</BloodWarmer.label>
+  <!-- EN: A modified human kidney reconfigured to heat the blood of a ghoul, allowing survival in extremely cold environments. -->
+  <BloodWarmer.description>Một quả thận người đã được cải biến để làm ấm máu của quái nhân Ghoul, giúp sinh tồn trong những môi trường cực kỳ lạnh giá.</BloodWarmer.description>
+  
+  <!-- EN: pilot assistant -->
+  <PilotAssistant.label>bộ hỗ trợ điều khiển bay</PilotAssistant.label>
+  <!-- EN: An installed pilot assistant. This neural interface connects a pilot's brain directly to a vehicle, enhancing the pilot's control and reaction speed. -->
+  <PilotAssistant.description>Một bộ hỗ trợ điều khiển bay đã được cấy ghép. Giao diện thần kinh này kết nối trực tiếp não bộ của phi công với phương tiện, tăng cường khả năng điều khiển và tốc độ phản xạ của phi công.</PilotAssistant.description>
+  <!-- EN: a pilot assistant -->
+  <PilotAssistant.labelNoun>một bộ hỗ trợ điều khiển bay</PilotAssistant.labelNoun>
+  
+  <!-- EN: sentience catalyst -->
+  <SentienceCatalyst.label>chất xúc tác nhận thức</SentienceCatalyst.label>
+  <!-- EN: Special mechanites have enhanced the neural pathways of this animal, allowing for training that would not otherwise be possible. -->
+  <SentienceCatalyst.description>Các hạt nano đặc biệt đã tăng cường đường dẫn truyền thần kinh của con vật này, giúp nó có thể tiếp nhận việc huấn luyện mà bình thường không thể thực hiện.</SentienceCatalyst.description>
+  <!-- EN: sentience catalyst -->
+  <SentienceCatalyst.labelNoun>chất xúc tác nhận thức</SentienceCatalyst.labelNoun>
+  
+  <!-- EN: vacskin gland -->
+  <VacskinGland.label>tuyến da kháng chân không</VacskinGland.label>
+  <!-- EN: An installed vacskin gland. Releases a waxy substance that forms an insulating barrier on the skin, preventing vacuum burns but restricting movement. The gland also regulates blood oxygen levels, allowing longer survival in the vacuum of space. -->
+  <VacskinGland.description>Một tuyến da kháng chân không đã được cấy ghép. Tuyến này tiết ra một chất sáp tạo thành lớp màng cách ly trên da, ngăn ngừa vết bỏng chân không nhưng gây hạn chế cử động. Tuyến này cũng điều hòa nồng độ oxy trong máu, cho phép sinh tồn lâu hơn trong môi trường chân không ngoài không gian.</VacskinGland.description>
+  <!-- EN: a vacskin gland -->
+  <VacskinGland.labelNoun>một tuyến da kháng chân không</VacskinGland.labelNoun>
+  
+</LanguageData>

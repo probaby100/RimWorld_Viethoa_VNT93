@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+<!-- EN: burn -->
+  <Burn.label>bỏng</Burn.label>
+  <!-- EN: {0} has burned to death. -->
+  <Burn.deathMessage>{0} đã chết cháy.</Burn.deathMessage>
+  
+  <!-- EN: flame -->
+  <Flame.label>lửa</Flame.label>
+  <!-- EN: {0} has burned to death. -->
+  <Flame.deathMessage>{0} đã chết cháy.</Flame.deathMessage>
+  
+  <!-- EN: frostbite -->
+  <Frostbite.label>bỏng lạnh</Frostbite.label>
+  <!-- EN: {0} has succumbed to frostbite. -->
+  <Frostbite.deathMessage>{0} đã chết vì bỏng lạnh.</Frostbite.deathMessage>
+  
+  <!-- EN: scratch -->
+  <TornadoScratch.label>cào</TornadoScratch.label>
+  <!-- EN: {0} has been killed by a tornado. -->
+  <TornadoScratch.deathMessage>{0} đã chết vì lốc xoáy.</TornadoScratch.deathMessage>
+  
+</LanguageData>

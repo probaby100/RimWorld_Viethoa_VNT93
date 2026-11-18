@@ -1,0 +1,184 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+<!-- EN: You can dismiss letters and messages by right-clicking on them. -->
+  <GameplayTips.DismissLetters>Bạn có thể đóng các bức thư và thông báo bằng cách nhấp chuột phải vào chúng.</GameplayTips.DismissLetters>
+  <!-- EN: You can hold the shift key to queue orders on your colonists. -->
+  <GameplayTips.QueueOrders>Bạn có thể giữ phím Shift để xếp hàng các mệnh lệnh cho dân thuộc địa của mình.</GameplayTips.QueueOrders>
+  <!-- EN: You can right-click and drag to reorder colonists on the colonist bar. -->
+  <GameplayTips.ReorderColonistbar>Bạn có thể nhấn giữ chuột phải và kéo để sắp xếp lại thứ tự dân thuộc địa trên thanh dân thuộc địa.</GameplayTips.ReorderColonistbar>
+  <!-- EN: You can select the previous or next colonist with the , and . keys. -->
+  <GameplayTips.SelectPrevNextColonist>Bạn có thể chọn dân thuộc địa trước đó hoặc tiếp theo bằng các phím ',' và '.'.</GameplayTips.SelectPrevNextColonist>
+  <!-- EN: Many menus allow you to click and drag a setting to 'paint' it over many entries. This even works for things like outfits or food restrictions. -->
+  <GameplayTips.SettingPainting>Nhiều bảng chọn cho phép bạn nhấp và kéo một thiết lập để 'sao chép hàng loạt' sang nhiều mục cùng lúc. Cách này thậm chí dùng được cho những mục như bộ trang phục hay quy tắc ăn uống.</GameplayTips.SettingPainting>
+  <!-- EN: In the work tab's manual priorities mode, 1 is first priority, while 4 is last priority. -->
+  <GameplayTips.ManualPriorities>Ở chế độ ưu tiên thủ công trong thẻ Công việc, mức 1 là ưu tiên trước hết, còn mức 4 là ưu tiên sau cùng.</GameplayTips.ManualPriorities>
+  <!-- EN: Each colonists' mood is displayed in the background of their icon in the colonist bar at the top of the screen. -->
+  <GameplayTips.ColonistMood>Tâm trạng của từng dân thuộc địa được hiển thị ở phần nền biểu tượng của họ trên thanh dân thuộc địa ở phía trên màn hình.</GameplayTips.ColonistMood>
+  <!-- EN: Shift-clicking the name of a work type in the Work tab changes settings for all colonists at once. -->
+  <GameplayTips.WorkTabChangeAllColonists>Giữ phím Shift và nhấp vào tên một loại công việc trong thẻ Công việc sẽ thay đổi thiết lập cho tất cả dân thuộc địa cùng một lúc.</GameplayTips.WorkTabChangeAllColonists>
+  <!-- EN: Right-clicking a number in the Work tab using manual priorities will reduce the priority instead of increasing it. -->
+  <GameplayTips.WorkTabDecreasePriority>Nhấp chuột phải vào một con số trong thẻ Công việc khi dùng chế độ ưu tiên thủ công sẽ làm giảm mức ưu tiên thay vì tăng lên.</GameplayTips.WorkTabDecreasePriority>
+  <!-- EN: You can hold the alt key to show detailed information about a specific tile. -->
+  <GameplayTips.CellInspector>Bạn có thể giữ phím Alt để hiển thị thông tin chi tiết về một ô đất cụ thể.</GameplayTips.CellInspector>
+  <!-- EN: In a gunfight, always be behind cover! Right-click and drag to have your drafted fighters form a line. -->
+  <GameplayTips.GunfightCover>Khi đấu súng, hãy luôn đứng sau vật che chắn! Nhấn giữ chuột phải và kéo để xếp các chiến binh đang dàn trận thành một hàng.</GameplayTips.GunfightCover>
+  <!-- EN: Right-click and drag to have your drafted fighters form a line. Bunched-up targets are easy to hit! -->
+  <GameplayTips.GunfightSpread>Nhấn giữ chuột phải và kéo để xếp các chiến binh đang dàn trận thành một hàng. Những mục tiêu tụm lại một chỗ rất dễ bị bắn trúng!</GameplayTips.GunfightSpread>
+  <!-- EN: Smoke totally prevents turrets from detecting targets, but people can still shoot with reduced accuracy. -->
+  <GameplayTips.ShootingAccuracySmoke>Khói ngăn chặn hoàn toàn các ụ súng phát hiện mục tiêu, nhưng con người vẫn có thể bắn xuyên qua với độ chính xác bị giảm.</GameplayTips.ShootingAccuracySmoke>
+  <!-- EN: When designing defences, assume enemies will get inside using drop pods or tunnels. Build internal defensive positions. -->
+  <GameplayTips.DesignDefenses>Khi thiết kế hệ thống phòng thủ, hãy giả định rằng kẻ địch sẽ đột nhập vào bên trong bằng khoang đổ bộ hoặc đường hầm. Hãy xây dựng cả các vị trí phòng thủ bên trong.</GameplayTips.DesignDefenses>
+  <!-- EN: Foggy or rainy weather reduces the accuracy of ranged weapons. -->
+  <GameplayTips.ShootingAccuracyFogRain>Thời tiết sương mù hoặc mưa bão làm giảm độ chính xác của vũ khí tầm xa.</GameplayTips.ShootingAccuracyFogRain>
+  <!-- EN: You can analyze the chance a shot will hit by selecting the shooter and placing the mouse over the target. -->
+  <GameplayTips.ShootingTooltip>Bạn có thể phân tích tỷ lệ bắn trúng của một phát bắn bằng cách chọn xạ thủ và di chuột lên mục tiêu.</GameplayTips.ShootingTooltip>
+  <!-- EN: Turrets explode when they take a lot of damage. Don't put them too close together, and don't put your people too close to them. -->
+  <GameplayTips.TurretsExplode>Ụ súng sẽ phát nổ khi chịu nhiều sát thương. Đừng đặt chúng quá gần nhau, và cũng đừng để người của bạn đứng quá gần chúng.</GameplayTips.TurretsExplode>
+  <!-- EN: Some animals explode upon death. You can use transport pods to drop animals on enemies. Think about it. -->
+  <GameplayTips.AnimalDeathExplosion>Một số loài động vật phát nổ khi chết. Bạn có thể dùng kén vận tải để thả động vật xuống đầu kẻ địch. Hãy thử nghĩ xem.</GameplayTips.AnimalDeathExplosion>
+  <!-- EN: If you need help in a fight, call your allies using the comms console. -->
+  <GameplayTips.CallAllies>Nếu bạn cần trợ giúp trong một trận chiến, hãy gọi đồng minh bằng bàn liên lạc viễn thông.</GameplayTips.CallAllies>
+  <!-- EN: Maddened animals will attack any human, including your enemies. You can use this. -->
+  <GameplayTips.MaddenedAnimals>Động vật phát cuồng sẽ tấn công bất kỳ con người nào, bao gồm cả kẻ thù của bạn. Bạn có thể tận dụng điều này.</GameplayTips.MaddenedAnimals>
+  <!-- EN: EMP bursts will temporarily disable turrets and shields. -->
+  <GameplayTips.EMPDisablesTurretsShields>Xung điện từ EMP sẽ tạm thời vô hiệu hóa các ụ súng và lá chắn.</GameplayTips.EMPDisablesTurretsShields>
+  <!-- EN: EMP bursts instantly break personal shields. -->
+  <GameplayTips.EMPDisablesPersonalShields>Xung điện từ EMP phá vỡ ngay lập tức các lá chắn cá nhân.</GameplayTips.EMPDisablesPersonalShields>
+  <!-- EN: The hunter stealth stat reduces the chance of animal attacks. It is affected by the hunter's animals and shooting skills. -->
+  <GameplayTips.HunterStealth>Chỉ số ẩn nấp của thợ săn giúp giảm nguy cơ bị động vật tấn công. Chỉ số này chịu ảnh hưởng bởi kỹ năng Thuần Thú và Bắn Súng của thợ săn.</GameplayTips.HunterStealth>
+  <!-- EN: Animals are more likely to attack when harmed from close range. Long-range, slow-firing weapons are safest for hunting. -->
+  <GameplayTips.AnimalsAttackCloseRange>Động vật có xu hướng phản công cao hơn khi bị gây thương tích từ cự ly gần. Những vũ khí tầm xa có tốc độ bắn chậm là an toàn nhất để đi săn.</GameplayTips.AnimalsAttackCloseRange>
+  <!-- EN: Entire herds of animals may attack you when you try to hunt them. Accept the risk before hunting, or choose weaker prey. -->
+  <GameplayTips.AnimalsMayAttack>Cả đàn động vật có thể lao vào tấn công bạn khi bạn cố săn bắt chúng. Hãy cân nhắc rủi ro trước khi đi săn, hoặc chọn con mồi yếu hơn.</GameplayTips.AnimalsMayAttack>
+  <!-- EN: If you hunt boomrats and boomalopes when it's raining, their deaths won't cause forest fires. -->
+  <GameplayTips.AnimalDeathExplosionRain>Nếu bạn săn chuột nổ và Boomalope khi trời đang mưa, cái chết của chúng sẽ không gây ra cháy rừng.</GameplayTips.AnimalDeathExplosionRain>
+  <!-- EN: Carefully-slaughtered animals yield more meat and leather than those who were killed violently. -->
+  <GameplayTips.GreaterSlaughterYield>Động vật được giết mổ cẩn thận sẽ cho ra nhiều thịt và da hơn so với những con bị hạ sát bằng bạo lực.</GameplayTips.GreaterSlaughterYield>
+  <!-- EN: Place the caravan hitching spot where you want your caravans to form up. It's usually best to place it near your storage areas. -->
+  <GameplayTips.CaravanHitchingSpot>Hãy đặt cọc buộc đoàn lữ hành tại nơi bạn muốn các đoàn lữ hành tập hợp. Thường thì đặt nó gần các khu vực kho chứa là tốt nhất.</GameplayTips.CaravanHitchingSpot>
+  <!-- EN: During encounters away from home, you can place a caravan hitching spot to keep your animals from wandering. -->
+  <GameplayTips.CaravanHitchingSpotRoamers>Trong những chuyến đụng độ xa nhà, bạn có thể đặt một cọc buộc đoàn lữ hành để giữ cho động vật của mình không đi lang thang.</GameplayTips.CaravanHitchingSpotRoamers>
+  <!-- EN: Caravans move faster if they include rideable animals like horses, donkeys and dromedaries. -->
+  <GameplayTips.CaravanRideableAnimals>Đoàn lữ hành di chuyển nhanh hơn nếu có các loài vật cưỡi được như ngựa, lừa và lạc đà một bướu.</GameplayTips.CaravanRideableAnimals>
+  <!-- EN: Smaller caravans get attacked less often because they're less visible. -->
+  <GameplayTips.CaravanSmallerLessVisible>Đoàn lữ hành quy mô nhỏ hơn sẽ ít bị tấn công hơn vì chúng khó bị phát hiện hơn.</GameplayTips.CaravanSmallerLessVisible>
+  <!-- EN: Before forming a caravan, collect the items you want to send in a stockpile near your caravan hitching spot. This will make packing much faster. -->
+  <GameplayTips.CaravanStockpileNearPackingSpot>Trước khi lập đoàn lữ hành, hãy tập kết những vật phẩm bạn muốn mang theo vào một bãi chứa đồ gần cọc buộc đoàn lữ hành. Việc này sẽ giúp đóng hàng nhanh hơn nhiều.</GameplayTips.CaravanStockpileNearPackingSpot>
+  <!-- EN: If you have untrained animals in your caravan, you can split them into a separate caravan before attacking an enemy, to keep them out of the fight. -->
+  <GameplayTips.CaravanUntrainedAnimals>Nếu bạn có những động vật chưa qua huấn luyện trong đoàn lữ hành, bạn có thể tách chúng sang một đoàn lữ hành riêng trước khi tấn công kẻ địch để giữ chúng đứng ngoài cuộc giao tranh.</GameplayTips.CaravanUntrainedAnimals>
+  <!-- EN: Don't forget to pack medicine on your caravans. -->
+  <GameplayTips.CaravanDontForgetMedicine>Đừng quên mang theo thuốc men cho các đoàn lữ hành của bạn.</GameplayTips.CaravanDontForgetMedicine>
+  <!-- EN: RimWorld is a story generator, not a skill test. A ruined colony is a dramatic tragedy, not a failure. -->
+  <GameplayTips.StoryGenerator>RimWorld là một trình tạo câu chuyện, chứ không phải bài kiểm tra kỹ năng. Một khu thuộc địa bị hủy hoại là một bi kịch đầy kịch tính, chứ không phải một thất bại.</GameplayTips.StoryGenerator>
+  <!-- EN: Some colonists are worse than useless. Bad allies are part of the challenge. -->
+  <GameplayTips.BadAllies>Một số dân thuộc địa còn tệ hơn cả vô dụng. Những đồng minh yếu kém cũng là một phần của thử thách.</GameplayTips.BadAllies>
+  <!-- EN: If you can't defend against a threat, make a caravan and run. You may lose your home, but your story can continue. -->
+  <GameplayTips.MakeCaravanRunBeforeDefeat>Nếu bạn không thể phòng thủ trước một mối đe dọa, hãy lập đoàn lữ hành và bỏ chạy. Bạn có thể mất nhà cửa, nhưng câu chuyện của bạn vẫn có thể tiếp tục.</GameplayTips.MakeCaravanRunBeforeDefeat>
+  <!-- EN: When you have more wealth, more powerful enemies attack. If you want the challenge to scale with time instead, select 'Wealth-independent progress mode' in the storyteller settings. -->
+  <GameplayTips.FixedWealthMode>Khi bạn có càng nhiều tài sản, những kẻ địch hùng mạnh hơn sẽ tấn công. Nếu bạn muốn thử thách tăng dần theo thời gian thay vào đó, hãy chọn 'Chế độ tiến trình độc lập tài sản' trong phần thiết lập người kể chuyện.</GameplayTips.FixedWealthMode>
+  <!-- EN: Avoid using stone for doors. They open very slowly, which wastes your colonists' time. -->
+  <GameplayTips.StoneDoors>Tránh dùng đá để làm cửa. Cửa đá mở rất chậm, điều này gây lãng phí thời gian của dân thuộc địa.</GameplayTips.StoneDoors>
+  <!-- EN: Put chairs in front of workbenches so workers can sit comfortably while working. -->
+  <GameplayTips.ChairsWorkbench>Hãy đặt ghế trước các bàn chế tác để người lao động có thể ngồi thoải mái trong lúc làm việc.</GameplayTips.ChairsWorkbench>
+  <!-- EN: Mechanical structures break down and require replacement components. Don't build things you don't need. -->
+  <GameplayTips.MechanicalBreakdown>Các công trình cơ khí sẽ bị hỏng hóc theo thời gian và cần linh kiện thay thế. Đừng xây những thứ bạn không cần thiết.</GameplayTips.MechanicalBreakdown>
+  <!-- EN: Be careful what you construct on bridges. Bridges collapse easily under explosions, and your buildings will go with them. -->
+  <GameplayTips.CarefulConstructionOnBridges>Hãy cẩn thận với những gì bạn xây trên cầu. Cầu rất dễ sập dưới tác động của vụ nổ, và các công trình của bạn sẽ chìm theo chúng.</GameplayTips.CarefulConstructionOnBridges>
+  <!-- EN: Clean rooms increase research speed, improve medical outcomes, and reduce food poisoning. Sterile tiles make rooms extra-clean. -->
+  <GameplayTips.CleanRooms>Phòng sạch sẽ giúp tăng tốc độ nghiên cứu, cải thiện hiệu quả y tế và giảm ngộ độc thực phẩm. Gạch vô trùng giúp căn phòng trở nên cực kỳ sạch sẽ.</GameplayTips.CleanRooms>
+  <!-- EN: Building your whole colony in one structure saves resources, but also makes it difficult to contain fires. -->
+  <GameplayTips.ColonyOneStructure>Xây dựng toàn bộ khu thuộc địa bên trong một khối công trình duy nhất giúp tiết kiệm tài nguyên, nhưng đồng thời cũng khiến việc khống chế hỏa hoạn trở nên khó khăn.</GameplayTips.ColonyOneStructure>
+  <!-- EN: Terrain affects movement speed. Build floors to help your colonists get around quicker. -->
+  <GameplayTips.TerrainMovementSpeed>Địa hình ảnh hưởng đến tốc độ di chuyển. Hãy lát sàn để giúp dân thuộc địa của bạn đi lại nhanh hơn.</GameplayTips.TerrainMovementSpeed>
+  <!-- EN: Different terrain has different inherent cleanliness levels. Tiles are inherently clean; dirt is inherently dirty. -->
+  <GameplayTips.TerrainCleanliness>Các loại địa hình khác nhau có mức độ sạch sẽ vốn có khác nhau. Gạch lát vốn dĩ sạch sẽ; đất cát vốn dĩ bẩn thỉu.</GameplayTips.TerrainCleanliness>
+  <!-- EN: Some floor types are faster to clean than others. It takes much longer to clean carpet compared to metal tile. -->
+  <GameplayTips.TerrainCleanSpeed>Một số loại sàn lau dọn nhanh hơn những loại khác. Lau dọn thảm mất nhiều thời gian hơn hẳn so với gạch lát kim loại.</GameplayTips.TerrainCleanSpeed>
+  <!-- EN: You can give prisoners as gifts. Giving a prisoner back to their own faction will be highly appreciated. -->
+  <GameplayTips.PrisonersAsGifts>Bạn có thể trao trả tù nhân như quà tặng. Việc trả lại một tù nhân cho chính phe phái của họ sẽ được đánh giá rất cao.</GameplayTips.PrisonersAsGifts>
+  <!-- EN: You can request specific types of trade caravans using the comms console. -->
+  <GameplayTips.RequestTradeCaravans>Bạn có thể yêu cầu những loại đoàn thương nhân cụ thể thông qua bàn liên lạc viễn thông.</GameplayTips.RequestTradeCaravans>
+<!-- EN: You can use transport pods to send gifts directly to other factions' bases - even your enemies. This improves faction relations. -->
+  <GameplayTips.TransportPodsSendGift>Bạn có thể dùng kén vận tải để gửi quà trực tiếp đến căn cứ của các phe phái khác — kể cả kẻ thù của bạn. Việc này sẽ giúp cải thiện quan hệ giữa các phe.</GameplayTips.TransportPodsSendGift>
+  <!-- EN: Keeping prisoners together saves space. However, prisoners kept together will try to break out together. -->
+  <GameplayTips.KeepingPrisonersTogether>Giam giữ chung các tù nhân giúp tiết kiệm không gian. Tuy nhiên, những tù nhân bị giam chung sẽ tìm cách vượt ngục cùng nhau.</GameplayTips.KeepingPrisonersTogether>
+  <!-- EN: Enemy faction bases are very well-defended. You don't need to attack them - but be well-prepared if you choose to try. -->
+  <GameplayTips.EnemyFactionBaseDefenses>Căn cứ của các phe phái thù địch được phòng thủ rất kiên cố. Bạn không bắt buộc phải tấn công chúng — nhưng hãy chuẩn bị thật kỹ nếu bạn quyết định thử sức.</GameplayTips.EnemyFactionBaseDefenses>
+  <!-- EN: Cute tame animals will nuzzle your colonists, improving their mood. -->
+  <GameplayTips.AnimalNuzzle>Những con vật nuôi đáng yêu đã thuần hóa sẽ dụi vào làm nũng với dân thuộc địa, giúp cải thiện tâm trạng của họ.</GameplayTips.AnimalNuzzle>
+  <!-- EN: Assign your herbivorous animals to areas with lots of grass. They'll eat the grass and spare you the need to feed them. -->
+  <GameplayTips.AnimalHerbivorousGrassArea>Hãy phân vùng cho các loài động vật ăn cỏ của bạn ở những khu vực có nhiều cỏ. Chúng sẽ tự ăn cỏ và giúp bạn không phải tốn công cho ăn.</GameplayTips.AnimalHerbivorousGrassArea>
+  <!-- EN: If someone has a serious infection in a limb, you can remove the limb to save their life. -->
+  <GameplayTips.RemoveLimbInfection>Nếu ai đó bị nhiễm trùng nghiêm trọng ở tay hoặc chân, bạn có thể cắt bỏ chi đó để cứu mạng họ.</GameplayTips.RemoveLimbInfection>
+  <!-- EN: Sloshing through water makes people unhappy. Build a bridge when you can. -->
+  <GameplayTips.SloshingWater>Việc lội bì bõm qua nước khiến mọi người khó chịu. Hãy xây một cây cầu bất cứ khi nào có thể.</GameplayTips.SloshingWater>
+  <!-- EN: Luciferium can heal scars - even those on the eye or brain. It is, however, a permanent commitment. -->
+  <GameplayTips.Luciferium>Luciferium có thể chữa lành các vết sẹo — ngay cả những vết sẹo ở mắt hoặc não. Tuy nhiên, đây là một sự ràng buộc vĩnh viễn.</GameplayTips.Luciferium>
+  <!-- EN: Work and movement speed are affected by lighting. Everything is slower in the dark. -->
+  <GameplayTips.WorkMovementSpeedLighting>Tốc độ làm việc và di chuyển đều chịu ảnh hưởng bởi ánh sáng. Mọi thứ sẽ diễn ra chậm hơn trong bóng tối.</GameplayTips.WorkMovementSpeedLighting>
+  <!-- EN: Deep underground caverns have a naturally stable temperature, even if it's very hot or cold outside. -->
+  <GameplayTips.DeepCavesTemperature>Những hang động nằm sâu dưới lòng đất có nhiệt độ ổn định tự nhiên, ngay cả khi bên ngoài trời rất nóng hoặc rất lạnh.</GameplayTips.DeepCavesTemperature>
+  <!-- EN: Mountain bases are easy to defend. The downside is that people go crazy spending too long underground. And giant insects. -->
+  <GameplayTips.MountainBases>Căn cứ trong lòng núi rất dễ phòng thủ. Nhược điểm là mọi người dễ phát điên nếu ở dưới lòng đất quá lâu. Và còn lũ côn trùng khổng lồ nữa.</GameplayTips.MountainBases>
+  <!-- EN: Prisoners will join much quicker and attempt fewer breakouts when they're in a good mood. -->
+  <GameplayTips.PrisonersGoodMood>Tù nhân sẽ gia nhập nhanh hơn nhiều và ít tìm cách vượt ngục hơn khi họ có tâm trạng tốt.</GameplayTips.PrisonersGoodMood>
+  <!-- EN: You can have multiple researchers working simultaneously at multiple research tables. -->
+  <GameplayTips.MultipleResearchers>Bạn có thể cho nhiều nhà nghiên cứu làm việc cùng lúc tại nhiều bàn nghiên cứu khác nhau.</GameplayTips.MultipleResearchers>
+  <!-- EN: Geysers heat up rooms if enclosed. This can be dangerous, or useful. -->
+  <GameplayTips.GeysersHeatRooms>Mạch phun hơi sẽ làm nóng căn phòng nếu được xây quây kín. Điều này có thể nguy hiểm, hoặc cũng có thể rất hữu ích.</GameplayTips.GeysersHeatRooms>
+  <!-- EN: Explosions extinguish fires in their blast radius. This makes artillery shells useful for stopping fires when there is no other choice. -->
+  <GameplayTips.ExtinguishFireArtillery>Các vụ nổ sẽ dập tắt lửa trong bán kính vụ nổ của chúng. Điều này khiến đạn pháo trở nên hữu dụng để dập lửa khi không còn lựa chọn nào khác.</GameplayTips.ExtinguishFireArtillery>
+  <!-- EN: Even serious setbacks don't mean the game has to end. Try playing out a lost battle - often the best stories come from the darkest situations. -->
+  <GameplayTips.BestStoriesFromDarkestSituations>Ngay cả những tổn thất nặng nề cũng không có nghĩa là trò chơi phải chấm dứt. Hãy thử chơi tiếp sau một trận thua — thường thì những câu chuyện hay nhất lại nảy sinh từ những hoàn cảnh tăm tối nhất.</GameplayTips.BestStoriesFromDarkestSituations>
+  <!-- EN: Keep weapon stockpiles away from your prisons. Prison breaks are much more dangerous with guns and explosives. -->
+  <GameplayTips.KeepWeaponsAwayFromPrisoners>Hãy đặt kho chứa vũ khí cách xa nhà tù của bạn. Các vụ vượt ngục sẽ nguy hiểm hơn nhiều nếu tù nhân vớ được súng và chất nổ.</GameplayTips.KeepWeaponsAwayFromPrisoners>
+  <!-- EN: When taming animals, make sure you have enough food of the correct type to feed them. -->
+  <GameplayTips.MakeSureYouHaveFoodForTamedAnimals>Khi thuần hóa động vật, hãy chắc chắn rằng bạn có đủ lượng thức ăn đúng loại để cho chúng ăn.</GameplayTips.MakeSureYouHaveFoodForTamedAnimals>
+  <!-- EN: Dropping a stone or slag chunk in a doorway will force it open, leaving you vulnerable to hostile wildlife and raiders. -->
+  <GameplayTips.DroppingChunksWillForceDoorsOpen>Việc làm rơi một khối đá hoặc khối xỉ kim loại ngay tại khung cửa sẽ khiến cửa bị kẹt mở, khiến bạn dễ bị động vật hoang dã hung dữ và kẻ tập kích tấn công.</GameplayTips.DroppingChunksWillForceDoorsOpen>
+  <!-- EN: Clean labs with sterile tile give research speed bonuses. -->
+  <GameplayTips.CleanLabs>Phòng thí nghiệm sạch sẽ được lát gạch vô trùng sẽ mang lại phần thưởng tăng tốc độ nghiên cứu.</GameplayTips.CleanLabs>
+  <!-- EN: You can change storyteller and playstyle at any time through the options menu. -->
+  <GameplayTips.ChangeStoryteller>Bạn có thể thay đổi người kể chuyện và lối chơi bất cứ lúc nào thông qua bảng chọn tùy chọn.</GameplayTips.ChangeStoryteller>
+  <!-- EN: The more factions you are allied with, the more random traders and military aid you will receive. -->
+  <GameplayTips.MoreAlliesMoreTraders>Bạn liên minh với càng nhiều phe phái, bạn sẽ càng nhận được nhiều đoàn thương nhân ngẫu nhiên và viện binh quân sự hơn.</GameplayTips.MoreAlliesMoreTraders>
+  <!-- EN: You can use drug policies to have your fighters carry combat drugs like go-juice. A quick dose at the start of combat can win the battle. -->
+  <GameplayTips.CombatDrugsFromInventory>Bạn có thể dùng quy tắc chất kích thích để cho các chiến binh mang theo chất kích thích chiến đấu như Go-juice. Một liều nhanh ngay khi bắt đầu giao tranh có thể định đoạt chiến thắng của trận đánh.</GameplayTips.CombatDrugsFromInventory>
+  <!-- EN: Set schedules with long stretches of one activity to minimize travel time. -->
+  <GameplayTips.SchedulesSetLong>Hãy thiết lập lịch trình với các khoảng thời gian dài cho cùng một hoạt động để giảm thiểu thời gian di chuyển.</GameplayTips.SchedulesSetLong>
+  <!-- EN: Straw matting ignores filth. Use it as the floor for your barn. -->
+  <GameplayTips.StrawMatting>Thảm rơm bỏ qua vết bẩn. Hãy dùng nó để lót sàn cho chuồng trại của bạn.</GameplayTips.StrawMatting>
+  <!-- EN: Some animals produce a lot of filth. Keep your elephants and cattle outside. -->
+  <GameplayTips.AnimalFilth>Một số loài động vật thải ra rất nhiều chất bẩn. Hãy nuôi voi và gia súc của bạn ở ngoài trời.</GameplayTips.AnimalFilth>
+  <!-- EN: Predators won't hunt animals which are on the other side of fences or barricades. -->
+  <GameplayTips.PredatorsAndFences>Động vật săn mồi sẽ không săn bắt những con vật nằm ở phía bên kia của hàng rào hoặc rào chắn.</GameplayTips.PredatorsAndFences>
+  <!-- EN: It's never game over. If everyone is dead or gone, you can create new wanderers to take over the remains of your colony. -->
+  <GameplayTips.NeverGameOver>Trò chơi không bao giờ kết thúc hẳn. Nếu tất cả mọi người đều đã chết hoặc rời đi, bạn vẫn có thể tạo những kẻ lang thang mới để tiếp quản phần còn lại của khu thuộc địa.</GameplayTips.NeverGameOver>
+  <!-- EN: Store books in bookcases. This increases the beauty of a room, makes nearby research benches faster, and increases the XP and recreation gained from reading. -->
+  <GameplayTips.StoreBooksInBookcases>Hãy cất giữ sách trong tủ sách. Điều này giúp tăng độ đẹp của căn phòng, giúp các bàn nghiên cứu gần đó làm việc nhanh hơn, đồng thời tăng điểm kinh nghiệm và điểm giải trí nhận được khi đọc sách.</GameplayTips.StoreBooksInBookcases>
+  <!-- EN: Want a newly crafted item to be taken to a specific shelf? Once a shelf is named or linked with other shelves, it will appear as a hauling destination in the bill's “Details...” window. -->
+  <GameplayTips.TakeToShelves>Muốn vật phẩm vừa chế tạo được mang tới một chiếc kệ cụ thể? Một khi kệ đã được đặt tên hoặc liên kết với các kệ khác, nó sẽ xuất hiện dưới dạng điểm đến khuân vác trong cửa sổ “Chi tiết...” của đơn chế tạo.</GameplayTips.TakeToShelves>
+  <!-- EN: You can change to a 12 hour clock, or change Celsius temperatures to Fahrenheit, in the options menu. -->
+  <GameplayTips.ChangeUnits>Bạn có thể đổi sang đồng hồ 12 giờ, hoặc chuyển nhiệt độ từ độ C sang độ F, trong bảng chọn tùy chọn.</GameplayTips.ChangeUnits>
+  <!-- EN: When targeting a colonist with an ability or item, you can also target their portrait in the top colonist bar. -->
+  <GameplayTips.TargetColonistBar>Khi nhắm mục tiêu vào một dân thuộc địa bằng kỹ năng hoặc vật phẩm, bạn cũng có thể nhắm thẳng vào ảnh chân dung của họ trên thanh dân thuộc địa ở phía trên.</GameplayTips.TargetColonistBar>
+  <!-- EN: Some buildings are more efficient if they're in a dedicated room. Workbenches in their own room make a workshop. Research benches in their own room make a laboratory. -->
+  <GameplayTips.WorkTableRoomRole>Một số công trình đạt hiệu suất cao hơn nếu nằm trong một căn phòng chuyên biệt. Bàn chế tác đặt trong phòng riêng sẽ tạo thành xưởng chế tác. Bàn nghiên cứu đặt trong phòng riêng sẽ tạo thành phòng thí nghiệm.</GameplayTips.WorkTableRoomRole>
+  <!-- EN: You can rename bills in the bill details dialog. -->
+  <GameplayTips.RenamingBills>Bạn có thể đổi tên các đơn chế tạo trong hộp thoại chi tiết đơn chế tạo.</GameplayTips.RenamingBills>
+  <!-- EN: Friendly fire can't happen if the shooter is close to their ally. You can safely put melee colonists in front of gun-wielding colonists. -->
+  <GameplayTips.FriendlyFire>Sẽ không xảy ra tình trạng bắn nhầm đồng đội nếu xạ thủ đứng gần đồng minh của họ. Bạn có thể yên tâm bố trí các dân thuộc địa cận chiến đứng phía trước những dân thuộc địa cầm súng.</GameplayTips.FriendlyFire>
+  <!-- EN: Right-click on certain buttons in the orders menu for additional options. For example, you can forbid all items on a map or cancel all hunting jobs. -->
+  <GameplayTips.RightClickGizmos>Hãy nhấp chuột phải vào một số nút trong bảng chọn mệnh lệnh để mở thêm các tùy chọn bổ sung. Ví dụ, bạn có thể cấm nhặt toàn bộ vật phẩm trên bản đồ hoặc hủy tất cả công việc săn bắn.</GameplayTips.RightClickGizmos>
+  <!-- EN: Hold the shift key while scrolling the map to scroll faster. -->
+  <GameplayTips.FastScroll>Giữ phím Shift trong lúc cuộn bản đồ để di chuyển nhanh hơn.</GameplayTips.FastScroll>
+  <!-- EN: Shelves aren't just for show. They increase your storage capacity by holding multiple items on the same spot. -->
+  <GameplayTips.Shelves>Kệ chứa đồ không chỉ để trưng bày. Chúng giúp tăng sức chứa kho lưu trữ của bạn bằng cách chứa nhiều vật phẩm trên cùng một ô.</GameplayTips.Shelves>
+  <!-- EN: Mechanoids have some psychic sensitivity. Use a psychic lance on one to turn a fight. -->
+  <GameplayTips.MechanoidPsychicSensitivity>Robot cơ giới vẫn có một chút độ nhạy tâm linh. Hãy dùng giáo tâm linh lên một con để xoay chuyển cục diện trận chiến.</GameplayTips.MechanoidPsychicSensitivity>
+  <!-- EN: Most colonists hate eating insect meat. Turn it into chemfuel using a biofuel refinery. -->
+  <GameplayTips.InsectMeat>Hầu hết dân thuộc địa đều ghét ăn thịt côn trùng. Hãy biến nó thành nhiên liệu hóa học bằng máy tinh chế nhiên liệu sinh học.</GameplayTips.InsectMeat>
+  <!-- EN: Pressing Z will let you search the map for items, creatures, buildings, and more. You can search the world map too. -->
+  <GameplayTips.MapSearch>Nhấn phím Z sẽ cho phép bạn tìm kiếm vật phẩm, sinh vật, công trình và nhiều thứ khác trên bản đồ. Bạn cũng có thể tìm kiếm trên bản đồ thế giới.</GameplayTips.MapSearch>
+  
+</LanguageData>

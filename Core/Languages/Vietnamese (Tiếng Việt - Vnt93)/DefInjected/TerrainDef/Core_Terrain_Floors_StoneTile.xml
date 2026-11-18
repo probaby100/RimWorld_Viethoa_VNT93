@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+<!-- EN: granite flagstone -->
+  <FlagstoneGranite.label>phiến lát đá hoa cương</FlagstoneGranite.label>
+  <!-- EN: Roughly-cut stone tiles. These are not beautiful, but they make good surfaces for roads and outdoor walkways. Deconstructing flagstone yields no resources. -->
+  <FlagstoneGranite.description>Những viên gạch đá cắt thô. Chúng không đẹp mắt, nhưng tạo nên bề mặt tốt cho đường đi và lối đi ngoài trời. Phá dỡ đá phiến lát sẽ không thu hồi được tài nguyên nào.</FlagstoneGranite.description>
+
+  <!-- EN: limestone flagstone -->
+  <FlagstoneLimestone.label>phiến lát đá vôi</FlagstoneLimestone.label>
+  <!-- EN: Roughly-cut stone tiles. These are not beautiful, but they make good surfaces for roads and outdoor walkways. Deconstructing flagstone yields no resources. -->
+  <FlagstoneLimestone.description>Những viên gạch đá cắt thô. Chúng không đẹp mắt, nhưng tạo nên bề mặt tốt cho đường đi và lối đi ngoài trời. Phá dỡ đá phiến lát sẽ không thu hồi được tài nguyên nào.</FlagstoneLimestone.description>
+
+  <!-- EN: marble flagstone -->
+  <FlagstoneMarble.label>phiến lát đá cẩm thạch</FlagstoneMarble.label>
+  <!-- EN: Roughly-cut stone tiles. These are not beautiful, but they make good surfaces for roads and outdoor walkways. Deconstructing flagstone yields no resources. -->
+  <FlagstoneMarble.description>Những viên gạch đá cắt thô. Chúng không đẹp mắt, nhưng tạo nên bề mặt tốt cho đường đi và lối đi ngoài trời. Phá dỡ đá phiến lát sẽ không thu hồi được tài nguyên nào.</FlagstoneMarble.description>
+
+  <!-- EN: sandstone flagstone -->
+  <FlagstoneSandstone.label>phiến lát đá sa thạch</FlagstoneSandstone.label>
+  <!-- EN: Roughly-cut stone tiles. These are not beautiful, but they make good surfaces for roads and outdoor walkways. Deconstructing flagstone yields no resources. -->
+  <FlagstoneSandstone.description>Những viên gạch đá cắt thô. Chúng không đẹp mắt, nhưng tạo nên bề mặt tốt cho đường đi và lối đi ngoài trời. Phá dỡ đá phiến lát sẽ không thu hồi được tài nguyên nào.</FlagstoneSandstone.description>
+
+  <!-- EN: slate flagstone -->
+  <FlagstoneSlate.label>phiến lát đá phiến đen</FlagstoneSlate.label>
+  <!-- EN: Roughly-cut stone tiles. These are not beautiful, but they make good surfaces for roads and outdoor walkways. Deconstructing flagstone yields no resources. -->
+  <FlagstoneSlate.description>Những viên gạch đá cắt thô. Chúng không đẹp mắt, nhưng tạo nên bề mặt tốt cho đường đi và lối đi ngoài trời. Phá dỡ đá phiến lát sẽ không thu hồi được tài nguyên nào.</FlagstoneSlate.description>
+
+  <!-- EN: granite tile -->
+  <TileGranite.label>gạch đá hoa cương</TileGranite.label>
+  <!-- EN: Carefully-cut and fit stone tiles for a castle feeling. They are pretty to look at, but they take a long time to lay. -->
+  <TileGranite.description>Những viên gạch đá được cắt gọt cẩn thận và ghép khít mang lại cảm giác như trong lâu đài. Chúng rất đẹp mắt, nhưng mất nhiều thời gian để lát.</TileGranite.description>
+
+  <!-- EN: limestone tile -->
+  <TileLimestone.label>gạch đá vôi</TileLimestone.label>
+  <!-- EN: Carefully-cut and fit stone tiles for a castle feeling. They are pretty to look at, but they take a long time to lay. -->
+  <TileLimestone.description>Những viên gạch đá được cắt gọt cẩn thận và ghép khít mang lại cảm giác như trong lâu đài. Chúng rất đẹp mắt, nhưng mất nhiều thời gian để lát.</TileLimestone.description>
+
+  <!-- EN: marble tile -->
+  <TileMarble.label>gạch đá cẩm thạch</TileMarble.label>
+  <!-- EN: Carefully-cut and fit stone tiles for a castle feeling. They are pretty to look at, but they take a long time to lay. -->
+  <TileMarble.description>Những viên gạch đá được cắt gọt cẩn thận và ghép khít mang lại cảm giác như trong lâu đài. Chúng rất đẹp mắt, nhưng mất nhiều thời gian để lát.</TileMarble.description>
+
+  <!-- EN: sandstone tile -->
+  <TileSandstone.label>gạch đá sa thạch</TileSandstone.label>
+  <!-- EN: Carefully-cut and fit stone tiles for a castle feeling. They are pretty to look at, but they take a long time to lay. -->
+  <TileSandstone.description>Những viên gạch đá được cắt gọt cẩn thận và ghép khít mang lại cảm giác như trong lâu đài. Chúng rất đẹp mắt, nhưng mất nhiều thời gian để lát.</TileSandstone.description>
+
+  <!-- EN: slate tile -->
+  <TileSlate.label>gạch đá phiến đen</TileSlate.label>
+  <!-- EN: Carefully-cut and fit stone tiles for a castle feeling. They are pretty to look at, but they take a long time to lay. -->
+  <TileSlate.description>Những viên gạch đá được cắt gọt cẩn thận và ghép khít mang lại cảm giác như trong lâu đài. Chúng rất đẹp mắt, nhưng mất nhiều thời gian để lát.</TileSlate.description>
+  
+</LanguageData>

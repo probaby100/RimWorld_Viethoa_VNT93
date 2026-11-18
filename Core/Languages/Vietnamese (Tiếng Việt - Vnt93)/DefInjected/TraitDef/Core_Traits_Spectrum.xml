@@ -1,0 +1,141 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+<!-- EN: beautiful -->
+  <Beauty.degreeDatas.beautiful.label>tuyệt sắc</Beauty.degreeDatas.beautiful.label>
+  <!-- EN: [PAWN_nameDef] is exceptionally beautiful, with an exotic-yet-familiar facial structure and an arresting gaze. People are attracted to [PAWN_objective] before [PAWN_pronoun] even opens [PAWN_possessive] mouth. -->
+  <Beauty.degreeDatas.beautiful.description>[PAWN_nameDef] sở hữu vẻ đẹp xuất chúng, với đường nét khuôn mặt vừa lạ lẫm vừa gần gũi cùng ánh nhìn hút hồn. Mọi người đã bị [PAWN_objective] thu hút ngay cả trước khi [PAWN_pronoun] kịp mở miệng [PAWN_possessive].</Beauty.degreeDatas.beautiful.description>
+  <!-- EN: pretty -->
+  <Beauty.degreeDatas.pretty.label>ưa nhìn</Beauty.degreeDatas.pretty.label>
+  <!-- EN: [PAWN_nameDef] has a pretty face, which predisposes people to like [PAWN_objective]. -->
+  <Beauty.degreeDatas.pretty.description>[PAWN_nameDef] có khuôn mặt xinh đẹp, khiến mọi người dễ có thiện cảm với [PAWN_objective].</Beauty.degreeDatas.pretty.description>
+  <!-- EN: ugly -->
+  <Beauty.degreeDatas.ugly.label>xấu xí</Beauty.degreeDatas.ugly.label>
+  <!-- EN: [PAWN_nameDef] is somewhat ugly. This subtly repels others during social interactions. -->
+  <Beauty.degreeDatas.ugly.description>[PAWN_nameDef] trông hơi xấu xí. Điều này âm thầm khiến người khác dè chừng khi giao tiếp xã hội.</Beauty.degreeDatas.ugly.description>
+  <!-- EN: staggeringly ugly -->
+  <Beauty.degreeDatas.staggeringly_ugly.label>xấu kinh dị</Beauty.degreeDatas.staggeringly_ugly.label>
+  <!-- EN: [PAWN_nameDef] is staggeringly ugly. [PAWN_possessive] face looks like a cross between a drawing by an untalented child, a malformed fetus in a jar of formaldehyde, and a piece of modern art. Others must exert conscious effort to look at [PAWN_objective] while conversing. -->
+  <Beauty.degreeDatas.staggeringly_ugly.description>[PAWN_nameDef] xấu đến mức kinh ngạc. Khuôn mặt [PAWN_possessive] trông như sự lai tạp giữa nét vẽ của một đứa trẻ bất tài, một bào thai dị dạng ngâm trong bình phoóc-môn, và một tác phẩm nghệ thuật hiện đại. Người khác phải cố gắng gượng lắm mới nhìn thẳng vào [PAWN_objective] được khi trò chuyện.</Beauty.degreeDatas.staggeringly_ugly.description>
+  
+  <!-- EN: chemical fascination -->
+  <DrugDesire.degreeDatas.chemical_fascination.label>cuồng chất kích thích</DrugDesire.degreeDatas.chemical_fascination.label>
+  <!-- EN: [PAWN_nameDef] is utterly fascinated with chemical sources of enjoyment. Consuming recreational drugs will create a good mood, while abstaining will lead to increasing frustration over time and possibly drug binges. [PAWN_pronoun] will ignore directives to not use recreational drugs, and will consume more than a normal person. -->
+  <DrugDesire.degreeDatas.chemical_fascination.description>[PAWN_nameDef] hoàn toàn mê mẩn những nguồn khoái cảm từ chất kích thích. Dùng các loại thuốc giải trí sẽ mang lại tâm trạng tốt, trong khi kiêng khem sẽ dẫn đến sự bứt rứt ngày càng tăng theo thời gian và có thể dẫn đến cơn dùng thuốc vô độ. [PAWN_pronoun] sẽ phớt lờ chỉ thị cấm dùng thuốc giải trí và tiêu thụ nhiều hơn người bình thường.</DrugDesire.degreeDatas.chemical_fascination.description>
+  <!-- EN: chemical interest -->
+  <DrugDesire.degreeDatas.chemical_interest.label>thích chất kích thích</DrugDesire.degreeDatas.chemical_interest.label>
+  <!-- EN: [PAWN_nameDef] has an unusual interest in chemical sources of enjoyment. Consuming recreational drugs will create a good mood, while abstaining will lead to increasing frustration over time and possible drug binges. [PAWN_pronoun] will ignore directives to not use recreational drugs, and will consume more than a normal person. -->
+  <DrugDesire.degreeDatas.chemical_interest.description>[PAWN_nameDef] có niềm yêu thích đặc biệt đối với những nguồn khoái cảm từ chất kích thích. Dùng các loại thuốc giải trí sẽ mang lại tâm trạng tốt, trong khi kiêng khem sẽ dẫn đến sự bứt rứt ngày càng tăng theo thời gian và có thể dẫn đến cơn dùng thuốc vô độ. [PAWN_pronoun] sẽ phớt lờ chỉ thị cấm dùng thuốc giải trí và tiêu thụ nhiều hơn người bình thường.</DrugDesire.degreeDatas.chemical_interest.description>
+  <!-- EN: teetotaler -->
+  <DrugDesire.degreeDatas.teetotaler.label>kiêng chất kích thích</DrugDesire.degreeDatas.teetotaler.label>
+  <!-- EN: [PAWN_nameDef] abhors the idea of gaining pleasure from chemicals. [PAWN_pronoun] strictly avoids alcohol and recreational drugs. -->
+  <DrugDesire.degreeDatas.teetotaler.description>[PAWN_nameDef] ghê tởm ý nghĩ tìm kiếm khoái cảm từ hóa chất. [PAWN_pronoun] tuyệt đối tránh xa chất cồn và các loại thuốc giải trí.</DrugDesire.degreeDatas.teetotaler.description>
+  
+  <!-- EN: super-immune -->
+  <Immunity.degreeDatas.superimmune.label>siêu miễn dịch</Immunity.degreeDatas.superimmune.label>
+  <!-- EN: [PAWN_nameDef] has a naturally powerful immune system. [PAWN_pronoun] will gain immunity much faster than a normal person would, and can survive illnesses that would kill others. -->
+  <Immunity.degreeDatas.superimmune.description>[PAWN_nameDef] sở hữu hệ miễn dịch bẩm sinh cực kỳ mạnh mẽ. [PAWN_pronoun] sẽ hình thành miễn dịch nhanh hơn hẳn người bình thường và có thể sống sót qua những căn bệnh đủ giết chết người khác.</Immunity.degreeDatas.superimmune.description>
+  <!-- EN: sickly -->
+  <Immunity.degreeDatas.sickly.label>hay ốm vặt</Immunity.degreeDatas.sickly.label>
+  <!-- EN: [PAWN_nameDef] has an awful immune system. [PAWN_pronoun] gets sick more often than usual, frequently with illnesses that nobody in the colony has been afflicted by. -->
+  <Immunity.degreeDatas.sickly.description>[PAWN_nameDef] có hệ miễn dịch rất kém. [PAWN_pronoun] dễ mắc bệnh thường xuyên hơn bình thường, nhiều khi là những căn bệnh chưa ai trong thuộc địa từng mắc phải.</Immunity.degreeDatas.sickly.description>
+  
+  <!-- EN: industrious -->
+  <Industriousness.degreeDatas.industrious.label>cần cù bậc thầy</Industriousness.degreeDatas.industrious.label>
+  <!-- EN: [PAWN_nameDef] has an easy time staying on-task and focused, and gets things done much faster than the average person. -->
+  <Industriousness.degreeDatas.industrious.description>[PAWN_nameDef] dễ dàng bám sát công việc và tập trung cao độ, hoàn thành mọi việc nhanh hơn hẳn người bình thường.</Industriousness.degreeDatas.industrious.description>
+  <!-- EN: hard worker -->
+  <Industriousness.degreeDatas.hard_worker.label>chăm chỉ</Industriousness.degreeDatas.hard_worker.label>
+  <!-- EN: [PAWN_nameDef] is a natural hard worker and will finish tasks faster than most. -->
+  <Industriousness.degreeDatas.hard_worker.description>[PAWN_nameDef] có bản tính chăm chỉ và sẽ hoàn thành công việc nhanh hơn phần đông mọi người.</Industriousness.degreeDatas.hard_worker.description>
+  <!-- EN: lazy -->
+  <Industriousness.degreeDatas.lazy.label>lười biếng</Industriousness.degreeDatas.lazy.label>
+  <!-- EN: [PAWN_nameDef] is a little bit lazy. -->
+  <Industriousness.degreeDatas.lazy.description>[PAWN_nameDef] hơi lười biếng một chút.</Industriousness.degreeDatas.lazy.description>
+  <!-- EN: slothful -->
+  <Industriousness.degreeDatas.slothful.label>lười biếng tột độ</Industriousness.degreeDatas.slothful.label>
+  <!-- EN: [PAWN_nameDef] loves idleness and hates anything productive. [PAWN_pronoun] moves slowly and rarely stays focused on a task. -->
+  <Industriousness.degreeDatas.slothful.description>[PAWN_nameDef] thích ăn không ngồi rồi và ghét mọi thứ đòi hỏi năng suất. [PAWN_pronoun] di chuyển chậm chạp và hiếm khi tập trung được vào một công việc nào.</Industriousness.degreeDatas.slothful.description>
+  
+  <!-- EN: sanguine -->
+  <NaturalMood.degreeDatas.sanguine.label>lạc quan yêu đời</NaturalMood.degreeDatas.sanguine.label>
+  <!-- EN: [PAWN_nameDef] is just naturally upbeat about [PAWN_possessive] situation, pretty much all the time, no matter what it is. -->
+  <NaturalMood.degreeDatas.sanguine.description>[PAWN_nameDef] luôn giữ tinh thần phấn chấn một cách tự nhiên trước hoàn cảnh [PAWN_possessive], gần như mọi lúc, bất kể chuyện gì xảy ra.</NaturalMood.degreeDatas.sanguine.description>
+  <!-- EN: optimist -->
+  <NaturalMood.degreeDatas.optimist.label>lạc quan</NaturalMood.degreeDatas.optimist.label>
+  <!-- EN: [PAWN_nameDef] is naturally optimistic about life. It's hard to get [PAWN_objective] down. -->
+  <NaturalMood.degreeDatas.optimist.description>[PAWN_nameDef] có cái nhìn lạc quan bẩm sinh về cuộc sống. Rất khó để làm [PAWN_objective] nản lòng.</NaturalMood.degreeDatas.optimist.description>
+  <!-- EN: pessimist -->
+  <NaturalMood.degreeDatas.pessimist.label>bi quan</NaturalMood.degreeDatas.pessimist.label>
+  <!-- EN: [PAWN_nameDef] tends to look on the bad side of life. -->
+  <NaturalMood.degreeDatas.pessimist.description>[PAWN_nameDef] thường có xu hướng nhìn vào mặt tiêu cực của cuộc sống.</NaturalMood.degreeDatas.pessimist.description>
+  <!-- EN: depressive -->
+  <NaturalMood.degreeDatas.depressive.label>trầm cảm</NaturalMood.degreeDatas.depressive.label>
+  <!-- EN: [PAWN_nameDef] is perenially unhappy. [PAWN_pronoun] has trouble sustaining a good mood even when everything is fine. -->
+  <NaturalMood.degreeDatas.depressive.description>[PAWN_nameDef] quanh năm suốt tháng cảm thấy bất mãn. [PAWN_pronoun] gặp khó khăn trong việc duy trì tâm trạng tốt ngay cả khi mọi thứ đều ổn thỏa.</NaturalMood.degreeDatas.depressive.description>
+  
+  <!-- EN: iron-willed -->
+  <Nerves.degreeDatas.ironwilled.label>ý chí sắt đá</Nerves.degreeDatas.ironwilled.label>
+  <!-- EN: [PAWN_nameDef]'s will is an iron shield. [PAWN_pronoun] keeps going through thick and thin, when others broke down long before. -->
+  <Nerves.degreeDatas.ironwilled.description>Ý chí của [PAWN_nameDef] tựa như một tấm khiên sắt. [PAWN_pronoun] vẫn vững bước vượt qua mọi gian nan, trong khi những người khác đã gục ngã từ lâu.</Nerves.degreeDatas.ironwilled.description>
+  <!-- EN: steadfast -->
+  <Nerves.degreeDatas.steadfast.label>kiên định</Nerves.degreeDatas.steadfast.label>
+  <!-- EN: [PAWN_nameDef] is mentally tough and won't break down under stresses that would crack most people. -->
+  <Nerves.degreeDatas.steadfast.description>[PAWN_nameDef] có tinh thần vững vàng và sẽ không suy sụp dưới những áp lực đủ khiến hầu hết mọi người gục ngã.</Nerves.degreeDatas.steadfast.description>
+  <!-- EN: nervous -->
+  <Nerves.degreeDatas.nervous.label>dễ căng thẳng</Nerves.degreeDatas.nervous.label>
+  <!-- EN: [PAWN_nameDef] tends to crack under pressure. -->
+  <Nerves.degreeDatas.nervous.description>[PAWN_nameDef] thường dễ suy sụp khi chịu áp lực.</Nerves.degreeDatas.nervous.description>
+  <!-- EN: volatile -->
+  <Nerves.degreeDatas.volatile.label>tâm lý bất ổn</Nerves.degreeDatas.volatile.label>
+  <!-- EN: [PAWN_nameDef] is on a hair-trigger all the time. [PAWN_pronoun] is the first to break in any tough situation. -->
+  <Nerves.degreeDatas.volatile.description>[PAWN_nameDef] lúc nào cũng căng như dây đàn sắp đứt. [PAWN_pronoun] là người đầu tiên suy sụp trong bất kỳ tình huống khó khăn nào.</Nerves.degreeDatas.volatile.description>
+  
+  <!-- EN: neurotic -->
+  <Neurotic.degreeDatas.neurotic.label>lo âu thái quá</Neurotic.degreeDatas.neurotic.label>
+  <!-- EN: [PAWN_nameDef] likes to have things squared away. [PAWN_pronoun] will work harder than most to attain this state of affairs, but [PAWN_possessive] nerves can get the better of [PAWN_objective]. -->
+  <Neurotic.degreeDatas.neurotic.description>[PAWN_nameDef] thích mọi thứ phải đâu vào đấy. [PAWN_pronoun] sẽ làm việc chăm chỉ hơn phần đông để đạt được trạng thái đó, nhưng sự căng thẳng thần kinh [PAWN_possessive] có thể lấn át [PAWN_objective].</Neurotic.degreeDatas.neurotic.description>
+  <!-- EN: very neurotic -->
+  <Neurotic.degreeDatas.very_neurotic.label>lo âu cực độ</Neurotic.degreeDatas.very_neurotic.label>
+  <!-- EN: [PAWN_nameDef] feels constantly nervous about everything that has to get done. [PAWN_pronoun] will work extremely hard to attain this state of affairs, but [PAWN_possessive] nerves can easily get the better of [PAWN_objective]. -->
+  <Neurotic.degreeDatas.very_neurotic.description>[PAWN_nameDef] luôn cảm thấy bồn chồn lo lắng về mọi việc cần phải hoàn thành. [PAWN_pronoun] sẽ làm việc cực kỳ cật lực để đạt được sự yên tâm đó, nhưng sự căng thẳng thần kinh [PAWN_possessive] có thể dễ dàng lấn át [PAWN_objective].</Neurotic.degreeDatas.very_neurotic.description>
+  
+  <!-- EN: psychically hypersensitive -->
+  <PsychicSensitivity.degreeDatas.psychically_hypersensitive.label>siêu nhạy cảm tâm linh</PsychicSensitivity.degreeDatas.psychically_hypersensitive.label>
+  <!-- EN: [PAWN_nameDef]'s mind is like a psychic tuning fork. [PAWN_pronoun] is extremely sensitive to psychic phenomena. -->
+  <PsychicSensitivity.degreeDatas.psychically_hypersensitive.description>Tâm trí của [PAWN_nameDef] giống như một âm thoa tâm linh. [PAWN_pronoun] cực kỳ nhạy cảm với các hiện tượng tâm linh.</PsychicSensitivity.degreeDatas.psychically_hypersensitive.description>
+  <!-- EN: psychically sensitive -->
+  <PsychicSensitivity.degreeDatas.psychically_sensitive.label>nhạy cảm tâm linh</PsychicSensitivity.degreeDatas.psychically_sensitive.label>
+  <!-- EN: [PAWN_nameDef]'s mind is unusually sensitive to psychic phenomena. -->
+  <PsychicSensitivity.degreeDatas.psychically_sensitive.description>Tâm trí của [PAWN_nameDef] nhạy cảm bất thường với các hiện tượng tâm linh.</PsychicSensitivity.degreeDatas.psychically_sensitive.description>
+  <!-- EN: psychically dull -->
+  <PsychicSensitivity.degreeDatas.psychically_dull.label>trơ lỳ tâm linh</PsychicSensitivity.degreeDatas.psychically_dull.label>
+  <!-- EN: [PAWN_nameDef]'s mind is psychically out of tune with others. [PAWN_pronoun] isn't as affected by psychic phenomena. -->
+  <PsychicSensitivity.degreeDatas.psychically_dull.description>Tâm trí của [PAWN_nameDef] lệch pha tâm linh so với người khác. [PAWN_pronoun] ít bị ảnh hưởng bởi các hiện tượng tâm linh.</PsychicSensitivity.degreeDatas.psychically_dull.description>
+  <!-- EN: psychically deaf -->
+  <PsychicSensitivity.degreeDatas.psychically_deaf.label>điếc tâm linh</PsychicSensitivity.degreeDatas.psychically_deaf.label>
+  <!-- EN: [PAWN_nameDef]'s mind works on a psychic frequency different from everyone else. [PAWN_pronoun] just isn't affected by psychic phenomena. -->
+  <PsychicSensitivity.degreeDatas.psychically_deaf.description>Tâm trí của [PAWN_nameDef] vận hành ở một tần số tâm linh khác hẳn mọi người. [PAWN_pronoun] hoàn toàn không bị ảnh hưởng bởi các hiện tượng tâm linh.</PsychicSensitivity.degreeDatas.psychically_deaf.description>
+  
+  <!-- EN: careful shooter -->
+  <ShootingAccuracy.degreeDatas.careful_shooter.label>xạ thủ cẩn trọng</ShootingAccuracy.degreeDatas.careful_shooter.label>
+  <!-- EN: [PAWN_nameDef] takes more time to aim when shooting. [PAWN_pronoun] shoots less often than others, but with more accuracy. -->
+  <ShootingAccuracy.degreeDatas.careful_shooter.description>[PAWN_nameDef] dành nhiều thời gian hơn để ngắm bắn khi khai hỏa. [PAWN_pronoun] bắn thưa hơn người khác, nhưng đạt độ chính xác cao hơn.</ShootingAccuracy.degreeDatas.careful_shooter.description>
+  <!-- EN: trigger-happy -->
+  <ShootingAccuracy.degreeDatas.triggerhappy.label>cò súng hấp tấp</ShootingAccuracy.degreeDatas.triggerhappy.label>
+  <!-- EN: Pew! Pew! Pew! [PAWN_nameDef] just likes pulling the trigger. [PAWN_pronoun] shoots faster than others, but less accurately. -->
+  <ShootingAccuracy.degreeDatas.triggerhappy.description>Đoàng! Đoàng! Đoàng! [PAWN_nameDef] chỉ thích bóp cò liên tục. [PAWN_pronoun] bắn nhanh hơn người khác, nhưng kém chính xác hơn.</ShootingAccuracy.degreeDatas.triggerhappy.description>
+  
+  <!-- EN: slowpoke -->
+  <SpeedOffset.degreeDatas.slowpoke.label>lề mề</SpeedOffset.degreeDatas.slowpoke.label>
+  <!-- EN: [PAWN_nameDef] is always falling behind the group whenever [PAWN_pronoun] goes anywhere. -->
+  <SpeedOffset.degreeDatas.slowpoke.description>[PAWN_nameDef] lúc nào cũng tụt lại phía sau cả nhóm mỗi khi [PAWN_pronoun] đi bất cứ đâu.</SpeedOffset.degreeDatas.slowpoke.description>
+  <!-- EN: fast walker -->
+  <SpeedOffset.degreeDatas.fast_walker.label>đi nhanh</SpeedOffset.degreeDatas.fast_walker.label>
+  <!-- EN: [PAWN_nameDef] likes to be where [PAWN_pronoun]'s going. [PAWN_pronoun] walks quicker than most people. -->
+  <SpeedOffset.degreeDatas.fast_walker.description>[PAWN_nameDef] thích nhanh chóng tới được nơi [PAWN_pronoun] cần đến. [PAWN_pronoun] bước đi nhanh hơn hầu hết mọi người.</SpeedOffset.degreeDatas.fast_walker.description>
+  <!-- EN: jogger -->
+  <SpeedOffset.degreeDatas.jogger.label>bước chân thần tốc</SpeedOffset.degreeDatas.jogger.label>
+  <!-- EN: [PAWN_nameDef] always moves with a sense of urgency - so much so that others often fail to keep up. -->
+  <SpeedOffset.degreeDatas.jogger.description>[PAWN_nameDef] luôn di chuyển với vẻ hối hả khẩn trương - đến mức những người khác thường không thể theo kịp.</SpeedOffset.degreeDatas.jogger.description>
+  
+</LanguageData>

@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+<!-- EN: cataphract armor -->
+  <Apparel_ArmorCataphract.label>giáp hạng nặng Cataphract</Apparel_ArmorCataphract.label>
+  <!-- EN: A suit of heavy powered armor, built for maximum protection at the cost of mobility. Heavy layered plasteel-weave plates with solid ablative coatings stop all but the most well-aimed or powerful attacks. Neuro-memetic assistors prevent the suit's massive weight from immobilizing the wearer entirely, but the suit is still quite cumbersome.\n\nArmor like this is used by imperial cataphracts to break heavily fortified positions in frontal assaults when no other option is available. -->
+  <Apparel_ArmorCataphract.description>Một bộ giáp trợ lực hạng nặng, được chế tạo để bảo vệ tối đa với cái giá là độ cơ động. Các lớp tấm dệt thép nhựa dày dặn phủ lớp mạ chịu nhiệt rắn chắc chặn đứng hầu hết mọi đòn tấn công, ngoại trừ những phát bắn quá uy lực hoặc nhắm cực chuẩn. Các bộ hỗ trợ thần kinh giúp trọng lượng khổng lồ của bộ giáp không làm người mặc bị bất động hoàn toàn, nhưng bộ giáp vẫn khá cồng kềnh.\n\nLoại giáp như thế này được kỵ binh thiết giáp đế chế sử dụng để đột phá các cứ điểm phòng thủ kiên cố trong các cuộc tấn công trực diện khi không còn lựa chọn nào khác.</Apparel_ArmorCataphract.description>
+  
+  <!-- EN: phoenix armor -->
+  <Apparel_ArmorCataphractPhoenix.label>giáp phượng hoàng kháng lửa</Apparel_ArmorCataphractPhoenix.label>
+  <!-- EN: A variant of cataphract armor with a shoulder-mounted flamebolt launcher. This armor is slightly less protective than standard cataphract armor against normal damage, but is especially flame-resistant. The flamebolt launcher has very limited ammo and must be reloaded after use.\n\nPhoenixes specialize in clearing out very confined spaces full of enemies, as in underground or shipborne operations. They can absorb hits while moving down a corridor, fill rooms with flame, and emerge from the smoke unscathed. -->
+  <Apparel_ArmorCataphractPhoenix.description>Một biến thể của giáp hạng nặng Cataphract được gắn bộ phóng đạn cháy trên vai. Bộ giáp này bảo vệ kém hơn một chút so với giáp hạng nặng Cataphract tiêu chuẩn trước các sát thương thông thường, nhưng lại có khả năng kháng lửa đặc biệt tốt. Bộ phóng đạn cháy có lượng đạn rất hạn chế và phải nạp lại sau khi sử dụng.\n\nLính Phượng Hoàng chuyên càn quét những không gian cực kỳ chật hẹp đầy rẫy kẻ địch, như trong các chiến dịch dưới lòng đất hoặc trên phi thuyền. Họ có thể hứng chịu hỏa lực trong lúc tiến dọc hành lang, nhấn chìm các căn phòng trong biển lửa rồi bước ra khỏi làn khói mà không hề hấn gì.</Apparel_ArmorCataphractPhoenix.description>
+  <!-- EN: incendiary -->
+  <Apparel_ArmorCataphractPhoenix.comps.CompApparelReloadable.chargeNoun>đạn gây cháy</Apparel_ArmorCataphractPhoenix.comps.CompApparelReloadable.chargeNoun>
+  <!-- EN: on cooldown -->
+  <Apparel_ArmorCataphractPhoenix.comps.CompApparelReloadable.cooldownGerund>đang hồi chiêu</Apparel_ArmorCataphractPhoenix.comps.CompApparelReloadable.cooldownGerund>
+  <!-- EN: launch incendiary -->
+  <Apparel_ArmorCataphractPhoenix.verbs.launch_incendiary.label>phóng đạn gây cháy</Apparel_ArmorCataphractPhoenix.verbs.launch_incendiary.label>
+  
+  <!-- EN: prestige cataphract armor -->
+  <Apparel_ArmorCataphractPrestige.label>giáp hạng nặng Cataphract danh giá</Apparel_ArmorCataphractPrestige.label>
+  <!-- EN: A suit of heavy powered armor, built for maximum protection at the cost of mobility. Heavy layered plasteel-weave plates with solid ablative coatings stop all but the most well-aimed or powerful attacks. Neuro-memetic assistors prevent the suit's massive weight from immobilizing the wearer entirely, but the suit is still quite cumbersome.\n\nExpensive and beautiful, prestige armor like this is usually made for those of high status. Embedded eltex threads also enhance the wearer's psychic sensitivity. -->
+  <Apparel_ArmorCataphractPrestige.description>Một bộ giáp trợ lực hạng nặng, được chế tạo để bảo vệ tối đa với cái giá là độ cơ động. Các lớp tấm dệt thép nhựa dày dặn phủ lớp mạ chịu nhiệt rắn chắc chặn đứng hầu hết mọi đòn tấn công, ngoại trừ những phát bắn quá uy lực hoặc nhắm cực chuẩn. Các bộ hỗ trợ thần kinh giúp trọng lượng khổng lồ của bộ giáp không làm người mặc bị bất động hoàn toàn, nhưng bộ giáp vẫn khá cồng kềnh.\n\nĐắt đỏ và lộng lẫy, loại giáp danh giá thế này thường được chế tạo dành cho những người có địa vị cao. Các sợi chỉ eltex đính kèm bên trong cũng giúp tăng cường độ nhạy tâm linh cho người mặc.</Apparel_ArmorCataphractPrestige.description>
+  
+  <!-- EN: cataphract helmet -->
+  <Apparel_ArmorHelmetCataphract.label>mũ giáp hạng nặng Cataphract</Apparel_ArmorHelmetCataphract.label>
+  <!-- EN: A heavily-armored high-tech helmet, with a solid plasteel-weave shell and indirect visual system for non-frontal view angles. It protects against all but the most powerful or luckily-aimed shots.\n\nArmor like this is used by imperial cataphracts to break heavily fortified positions in frontal assaults when no other option is available. -->
+  <Apparel_ArmorHelmetCataphract.description>Một chiếc mũ giáp công nghệ cao bọc giáp dày dặn, với lớp vỏ dệt thép nhựa cứng chắc và hệ thống quan sát gián tiếp cho các góc nhìn không thuộc phía chính diện. Nó bảo vệ khỏi hầu hết mọi phát bắn, ngoại trừ những đòn quá uy lực hoặc nhắm trúng một cách may mắn.\n\nLoại giáp như thế này được kỵ binh thiết giáp đế chế sử dụng để đột phá các cứ điểm phòng thủ kiên cố trong các cuộc tấn công trực diện khi không còn lựa chọn nào khác.</Apparel_ArmorHelmetCataphract.description>
+  
+  <!-- EN: prestige cataphract helmet -->
+  <Apparel_ArmorHelmetCataphractPrestige.label>mũ giáp hạng nặng Cataphract danh giá</Apparel_ArmorHelmetCataphractPrestige.label>
+  <!-- EN: A heavily-armored high-tech helmet, with a solid plasteel-weave shell and indirect visual system for non-frontal view angles. It protects against all but the most powerful or luckily-aimed shots.\n\nExpensive and beautiful, prestige armor like this is usually made for those of high status. Embedded eltex threads also enhance the wearer's psychic sensitivity. -->
+  <Apparel_ArmorHelmetCataphractPrestige.description>Một chiếc mũ giáp công nghệ cao bọc giáp dày dặn, với lớp vỏ dệt thép nhựa cứng chắc và hệ thống quan sát gián tiếp cho các góc nhìn không thuộc phía chính diện. Nó bảo vệ khỏi hầu hết mọi phát bắn, ngoại trừ những đòn quá uy lực hoặc nhắm trúng một cách may mắn.\n\nĐắt đỏ và lộng lẫy, loại giáp danh giá thế này thường được chế tạo dành cho những người có địa vị cao. Các sợi chỉ eltex đính kèm bên trong cũng giúp tăng cường độ nhạy tâm linh cho người mặc.</Apparel_ArmorHelmetCataphractPrestige.description>
+  
+  <!-- EN: prestige recon helmet -->
+  <Apparel_ArmorHelmetReconPrestige.label>mũ giáp trinh sát danh giá</Apparel_ArmorHelmetReconPrestige.label>
+  <!-- EN: A high-tech armored helmet with a built-in status computer and a protective plasteel-weave plate.\n\nExpensive and beautiful, prestige armor like this is usually made for those of high status. Embedded eltex threads also enhance the wearer's psychic sensitivity. -->
+  <Apparel_ArmorHelmetReconPrestige.description>Một chiếc mũ giáp công nghệ cao tích hợp máy tính theo dõi trạng thái cùng tấm bảo vệ dệt từ thép nhựa.\n\nĐắt đỏ và lộng lẫy, loại giáp danh giá thế này thường được chế tạo dành cho những người có địa vị cao. Các sợi chỉ eltex đính kèm bên trong cũng giúp tăng cường độ nhạy tâm linh cho người mặc.</Apparel_ArmorHelmetReconPrestige.description>
+  
+  <!-- EN: locust armor -->
+  <Apparel_ArmorLocust.label>giáp châu chấu phản lực</Apparel_ArmorLocust.label>
+  <!-- EN: A variant of recon armor with an integrated burst rocket for short-ranged flight. Locust armor is slightly less protective than standard recon armor. Each jump consumes a burst of fuel, so the armor must be reloaded after several uses.\n\nUnlike most ultratech military units, locusts train primarily with melee weapons. They usually avoid static shootouts, preferring to jump straight into enemy fortifications and fight hand-to-hand. They do poorly in static defense or confined quarters, but excel in mixed cover or shipcracking operations. -->
+  <Apparel_ArmorLocust.description>Một biến thể của giáp trinh sát tích hợp tên lửa đẩy kích nổ để bay tầm ngắn. Giáp châu chấu phản lực bảo vệ kém hơn một chút so với giáp trinh sát tiêu chuẩn. Mỗi cú nhảy tiêu tốn một luồng nhiên liệu, vì vậy bộ giáp phải được nạp lại sau vài lần sử dụng.\n\nKhông giống hầu hết các đơn vị quân sự công nghệ siêu tân tiến khác, binh lính Châu Chấu chủ yếu huấn luyện với vũ khí cận chiến. Họ thường tránh các màn đấu súng cố định, mà ưu tiên phóng thẳng vào công sự địch để giao tranh giáp lá cà. Họ tác chiến kém trong phòng thủ tĩnh hoặc không gian chật hẹp, nhưng lại xuất sắc ở địa hình nhiều vật che chắn đan xen hoặc trong các chiến dịch đột kích phá tàu.</Apparel_ArmorLocust.description>
+  <!-- EN: jump -->
+  <Apparel_ArmorLocust.comps.CompApparelReloadable.chargeNoun>lượt nhảy</Apparel_ArmorLocust.comps.CompApparelReloadable.chargeNoun>
+  <!-- EN: on cooldown -->
+  <Apparel_ArmorLocust.comps.CompApparelReloadable.cooldownGerund>đang hồi chiêu</Apparel_ArmorLocust.comps.CompApparelReloadable.cooldownGerund>
+  <!-- EN: jump -->
+  <Apparel_ArmorLocust.verbs.jump.label>nhảy</Apparel_ArmorLocust.verbs.jump.label>
+  
+  <!-- EN: grenadier armor -->
+  <Apparel_ArmorMarineGrenadier.label>giáp lựu đạn</Apparel_ArmorMarineGrenadier.label>
+  <!-- EN: A variant of marine armor with an integrated frag launcher on the shoulder. The armor is slightly less protective than standard marine armor. The launcher can only hold a limited amount of ammo and must be reloaded after use.\n\nGrenadiers usually specialize in breaching buildings or internal ship bulkheads. While not effective at very long range, grenadiers can be surprisingly deadly in confined quarters. -->
+  <Apparel_ArmorMarineGrenadier.description>Một biến thể của giáp thủy quân lục chiến tích hợp súng phóng lựu đạn nổ mảnh trên vai. Bộ giáp này bảo vệ kém hơn một chút so với giáp thủy quân lục chiến tiêu chuẩn. Súng phóng chỉ chứa được lượng đạn hạn chế và phải nạp lại sau khi sử dụng.\n\nLính phóng lựu thường chuyên về đột phá công trình hoặc các vách ngăn bên trong tàu. Tuy không hiệu quả ở tầm rất xa, lính phóng lựu lại có thể gây sát thương chết người đến bất ngờ trong những khu vực chật hẹp.</Apparel_ArmorMarineGrenadier.description>
+  <!-- EN: grenade -->
+  <Apparel_ArmorMarineGrenadier.comps.CompApparelReloadable.chargeNoun>quả lựu đạn</Apparel_ArmorMarineGrenadier.comps.CompApparelReloadable.chargeNoun>
+  <!-- EN: on cooldown -->
+  <Apparel_ArmorMarineGrenadier.comps.CompApparelReloadable.cooldownGerund>đang hồi chiêu</Apparel_ArmorMarineGrenadier.comps.CompApparelReloadable.cooldownGerund>
+  <!-- EN: launch frag grenade -->
+  <Apparel_ArmorMarineGrenadier.verbs.launch_frag_grenade.label>phóng lựu đạn nổ mảnh</Apparel_ArmorMarineGrenadier.verbs.launch_frag_grenade.label>
+  
+  <!-- EN: prestige marine helmet -->
+  <Apparel_ArmorMarineHelmetPrestige.label>mũ giáp thủy quân lục chiến danh giá</Apparel_ArmorMarineHelmetPrestige.label>
+  <!-- EN: A marine armor helmet, with a built-in status computer and layered plasteel-weave plates.\n\nExpensive and beautiful, prestige armor like this is usually made for those of high status. Embedded eltex threads also enhance the wearer's psychic sensitivity. -->
+  <Apparel_ArmorMarineHelmetPrestige.description>Một chiếc mũ của bộ giáp thủy quân lục chiến, tích hợp máy tính theo dõi trạng thái cùng các lớp tấm bảo vệ dệt từ thép nhựa.\n\nĐắt đỏ và lộng lẫy, loại giáp danh giá thế này thường được chế tạo dành cho những người có địa vị cao. Các sợi chỉ eltex đính kèm bên trong cũng giúp tăng cường độ nhạy tâm linh cho người mặc.</Apparel_ArmorMarineHelmetPrestige.description>
+  
+  <!-- EN: prestige marine armor -->
+  <Apparel_ArmorMarinePrestige.label>giáp thủy quân lục chiến danh giá</Apparel_ArmorMarinePrestige.label>
+  <!-- EN: A suit of powered armor. Layered plasteel-weave plates are very effective at stopping attacks, with few vulnerable joint sections. Neuro-memetic assistors allow a human to wear the armor and still move easily.\n\nExpensive and beautiful, prestige armor like this is usually made for those of high status. Embedded eltex threads also enhance the wearer's psychic sensitivity. -->
+  <Apparel_ArmorMarinePrestige.description>Một bộ giáp trợ lực. Các lớp tấm bảo vệ dệt từ thép nhựa xếp tầng cực kỳ hiệu quả trong việc ngăn chặn đòn tấn công, với rất ít phần khớp nối dễ tổn thương. Các bộ hỗ trợ thần kinh cho phép con người mặc giáp mà vẫn di chuyển dễ dàng.\n\nĐắt đỏ và lộng lẫy, loại giáp danh giá thế này thường được chế tạo dành cho những người có địa vị cao. Các sợi chỉ eltex đính kèm bên trong cũng giúp tăng cường độ nhạy tâm linh cho người mặc.</Apparel_ArmorMarinePrestige.description>
+  
+  <!-- EN: prestige recon armor -->
+  <Apparel_ArmorReconPrestige.label>giáp trinh sát danh giá</Apparel_ArmorReconPrestige.label>
+  <!-- EN: A suit of light partially-powered armor, designed to permit quick movement. Plasteel-weave plates block attacks without compromising mobility, and neuro-memetic assistors in the lower body allow a human to wear the armor and still move easily.\n\nExpensive and beautiful, prestige armor like this is usually made for those of high status. Embedded eltex threads also enhance the wearer's psychic sensitivity. -->
+  <Apparel_ArmorReconPrestige.description>Một bộ giáp nhẹ có trợ lực một phần, được thiết kế để cho phép di chuyển nhanh nhẹn. Các tấm dệt thép nhựa giúp chặn đòn tấn công mà không làm giảm độ cơ động, còn các bộ hỗ trợ thần kinh ở phần thân dưới cho phép con người mặc giáp mà vẫn cử động dễ dàng.\n\nĐắt đỏ và lộng lẫy, loại giáp danh giá thế này thường được chế tạo dành cho những người có địa vị cao. Các sợi chỉ eltex đính kèm bên trong cũng giúp tăng cường độ nhạy tâm linh cho người mặc.</Apparel_ArmorReconPrestige.description>
+  
+  <!-- EN: gunlink -->
+  <Apparel_Gunlink.label>bộ liên kết ngắm súng</Apparel_Gunlink.label>
+  <!-- EN: A targeting computer that helps the user aim. It detects and analyzes targets using infrared, visible, and millimeter-wave electromagnetic sensors. An onboard targeting computer displays firing solutions on a retinal projection. It offers no protection at all. -->
+  <Apparel_Gunlink.description>Một máy tính ngắm bắn giúp người dùng xác định đường đạn. Thiết bị phát hiện và phân tích mục tiêu bằng cảm biến điện từ hồng ngoại, ánh sáng khả kiến và sóng milimet. Một máy tính ngắm bắn tích hợp sẽ hiển thị phương án khai hỏa trực tiếp lên võng mạc. Nó hoàn toàn không có tác dụng bảo vệ.</Apparel_Gunlink.description>
+  
+  <!-- EN: incendiary grenade -->
+  <Proj_GrenadePhoenixFire.label>lựu đạn gây cháy</Proj_GrenadePhoenixFire.label>
+  
+  <!-- EN: frag grenade -->
+  <Proj_GrenadierGrenade.label>lựu đạn nổ mảnh</Proj_GrenadierGrenade.label>
+  
+</LanguageData>

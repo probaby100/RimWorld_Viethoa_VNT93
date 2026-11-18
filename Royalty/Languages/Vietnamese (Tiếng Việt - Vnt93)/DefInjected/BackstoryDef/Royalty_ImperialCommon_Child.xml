@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+<!-- EN: [PAWN_nameDef] was the child of a lord and a prostitute.\n\n[PAWN_possessive] father's line was secure and his holdings strong. Nobody ever came to [PAWN_nameDef] to endorse a bid for the title. [PAWN_pronoun] earned [PAWN_possessive] bread cleaning the brothel, but always felt [PAWN_pronoun] deserved much more. -->
+  <RoyalBastard64.description>[PAWN_nameDef] là đứa con của một vị lãnh chúa và một kỹ nữ.\n\nDòng dõi bên cha [PAWN_possessive] vốn đã vững vàng, gia sản lại hùng mạnh. Chưa từng có ai tìm đến [PAWN_nameDef] để hậu thuẫn cho việc tranh giành tước vị. [PAWN_pronoun] phải kiếm từng miếng ăn [PAWN_possessive] bằng việc dọn dẹp lầu xanh, nhưng trong lòng luôn cảm thấy [PAWN_pronoun] xứng đáng với nhiều điều hơn thế.</RoyalBastard64.description>
+  <!-- EN: royal bastard -->
+  <RoyalBastard64.title>con rơi hoàng gia</RoyalBastard64.title>
+  <!-- EN: bastard -->
+  <RoyalBastard64.titleShort>con rơi</RoyalBastard64.titleShort>
+  
+  <!-- EN: [PAWN_nameDef] was the child of house servants, and was trained to carry on the family duty.\n\n[PAWN_pronoun] carried things and polished silverware, but was never allowed into the lords' part of the house. -->
+  <ServingBoy97.description>[PAWN_nameDef] là con của những gia nhân trong phủ, và được dạy dỗ để nối tiếp bổn phận của gia đình.\n\n[PAWN_pronoun] thường khuân vác đồ đạc và đánh bóng bộ đồ ăn bằng bạc, nhưng chưa bao giờ được phép bước chân vào khu vực dành cho các bậc chủ nhân trong dinh thự.</ServingBoy97.description>
+  <!-- EN: serving boy -->
+  <ServingBoy97.title>tiểu đồng hầu hạ</ServingBoy97.title>
+  <!-- EN: serving girl -->
+  <ServingBoy97.titleFemale>tiểu nữ tỳ</ServingBoy97.titleFemale>
+  <!-- EN: house boy -->
+  <ServingBoy97.titleShort>tiểu đồng</ServingBoy97.titleShort>
+  <!-- EN: house girl -->
+  <ServingBoy97.titleShortFemale>nữ tỳ</ServingBoy97.titleShortFemale>
+  
+  <!-- EN: [PAWN_nameDef] was born nine months after [PAWN_possessive] mother's town was conquered by enemy soldiers. The child of violence with no acknowledged father, [PAWN_nameDef] grew up at the bottom of the social pyramid.\n\n[PAWN_possessive] mother instilled her bitterness towards men and war into [PAWN_nameDef]. [PAWN_possessive] pet rabbit offered more warmth than any human in [PAWN_possessive] life. -->
+  <WarBastard60.description>[PAWN_nameDef] chào đời chín tháng sau khi thị trấn của mẹ [PAWN_possessive] bị binh lính địch chinh phục. Là kết quả của bạo lực và không có người cha nào thừa nhận, [PAWN_nameDef] lớn lên dưới đáy cùng của tháp giai cấp xã hội.\n\nNgười mẹ [PAWN_possessive] đã trút hết nỗi cay đắng đối với đàn ông và chiến tranh lên [PAWN_nameDef]. Chú thỏ cưng [PAWN_possessive] còn mang lại nhiều hơi ấm hơn bất kỳ con người nào từng xuất hiện trong đời [PAWN_possessive].</WarBastard60.description>
+  <!-- EN: war bastard -->
+  <WarBastard60.title>con rơi thời chiến</WarBastard60.title>
+  <!-- EN: bastard -->
+  <WarBastard60.titleShort>con rơi</WarBastard60.titleShort>
+  
+</LanguageData>

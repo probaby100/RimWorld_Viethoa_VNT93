@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+<!-- EN: clear -->
+  <Clear.label>quang đãng</Clear.label>
+  <!-- EN: A clear day. No penalties or modifiers. -->
+  <Clear.description>Một ngày trời quang đãng. Không có bất lợi hay điều chỉnh nào.</Clear.description>
+
+  <!-- EN: dry thunderstorm -->
+  <DryThunderstorm.label>dông sét khô</DryThunderstorm.label>
+  <!-- EN: Dry thunderstorms are dangerous because the lightning can start fires and there is no rain to put them out. -->
+  <DryThunderstorm.description>Dông sét khô rất nguy hiểm vì tia sét có thể châm ngòi hỏa hoạn mà lại không có mưa để dập tắt.</DryThunderstorm.description>
+
+  <!-- EN: fog -->
+  <Fog.label>sương mù</Fog.label>
+  <!-- EN: Fog reduces the accuracy of ranged weapons. -->
+  <Fog.description>Sương mù làm giảm độ chính xác của vũ khí tầm xa.</Fog.description>
+
+  <!-- EN: foggy rain -->
+  <FoggyRain.label>mưa sương mù</FoggyRain.label>
+  <!-- EN: Reduces accuracy and movement speed. -->
+  <FoggyRain.description>Làm giảm độ chính xác và tốc độ di chuyển.</FoggyRain.description>
+
+  <!-- EN: rain -->
+  <Rain.label>mưa</Rain.label>
+  <!-- EN: Rain reduces the accuracy of ranged weapons, extinguishes fire, and slows people down. -->
+  <Rain.description>Mưa làm giảm độ chính xác của vũ khí tầm xa, dập tắt lửa và làm chậm tốc độ di chuyển của mọi người.</Rain.description>
+
+  <!-- EN: rainy thunderstorm -->
+  <RainyThunderstorm.label>mưa dông</RainyThunderstorm.label>
+  <!-- EN: The lightning will start fires, but the rain will put it out. The rain also reduces movement speed and shooting accuracy. -->
+  <RainyThunderstorm.description>Sét sẽ châm ngòi hỏa hoạn, nhưng mưa sẽ dập tắt chúng. Cơn mưa cũng làm giảm tốc độ di chuyển và độ chính xác khi bắn.</RainyThunderstorm.description>
+
+  <!-- EN: gentle snow -->
+  <SnowGentle.label>tuyết nhẹ</SnowGentle.label>
+  <!-- EN: Snow reduces the accuracy of ranged weapons, extinguishes fire, and slows people down. -->
+  <SnowGentle.description>Tuyết làm giảm độ chính xác của vũ khí tầm xa, dập tắt lửa và làm chậm tốc độ di chuyển của mọi người.</SnowGentle.description>
+
+  <!-- EN: hard snow -->
+  <SnowHard.label>tuyết rơi dày</SnowHard.label>
+  <!-- EN: Snow reduces the accuracy of ranged weapons, extinguishes fire, and slows people down. -->
+  <SnowHard.description>Tuyết làm giảm độ chính xác của vũ khí tầm xa, dập tắt lửa và làm chậm tốc độ di chuyển của mọi người.</SnowHard.description>
+
+  <!-- EN: underground -->
+  <Underground.label>dưới lòng đất</Underground.label>
+  <!-- EN: There is no weather underground. -->
+  <Underground.description>Dưới lòng đất không có thời tiết.</Underground.description>
+  
+</LanguageData>

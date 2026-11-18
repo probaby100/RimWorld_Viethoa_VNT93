@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+<!-- EN: gestate centipede blaster -->
+  <CentipedeBlaster.label>nuôi cấy cơ giới rết xung năng</CentipedeBlaster.label>
+  <!-- EN: Gestate a centipede mechanoid armed with a heavy charge blaster. -->
+  <CentipedeBlaster.description>Nuôi cấy một đơn vị cơ giới rết được trang bị pháo xung năng hạng nặng.</CentipedeBlaster.description>
+  <!-- EN: Gestating mech. -->
+  <CentipedeBlaster.jobString>Đang nuôi cấy cơ giới.</CentipedeBlaster.jobString>
+
+  <!-- EN: gestate lancer -->
+  <Lancer.label>nuôi cấy cơ giới xung kích</Lancer.label>
+  <!-- EN: Gestate a lancer mechanoid. -->
+  <Lancer.description>Nuôi cấy một đơn vị cơ giới xung kích.</Lancer.description>
+  <!-- EN: Gestating mech. -->
+  <Lancer.jobString>Đang nuôi cấy cơ giới.</Lancer.jobString>
+
+  <!-- EN: gestate legionary -->
+  <Legionary.label>nuôi cấy cơ giới khiên chắn</Legionary.label>
+  <!-- EN: Gestate a legionary mechanoid. -->
+  <Legionary.description>Nuôi cấy một đơn vị cơ giới khiên chắn.</Legionary.description>
+  <!-- EN: Gestating mech. -->
+  <Legionary.jobString>Đang nuôi cấy cơ giới.</Legionary.jobString>
+
+  <!-- EN: gestate pikeman -->
+  <Pikeman.label>nuôi cấy cơ giới pháo kích</Pikeman.label>
+  <!-- EN: Gestate a pikeman mechanoid. -->
+  <Pikeman.description>Nuôi cấy một đơn vị cơ giới pháo kích.</Pikeman.description>
+  <!-- EN: Gestating mech. -->
+  <Pikeman.jobString>Đang nuôi cấy cơ giới.</Pikeman.jobString>
+
+  <!-- EN: gestate scorcher -->
+  <Scorcher.label>nuôi cấy cơ giới phun lửa</Scorcher.label>
+  <!-- EN: Gestate a scorcher mechanoid. -->
+  <Scorcher.description>Nuôi cấy một đơn vị cơ giới phun lửa.</Scorcher.description>
+  <!-- EN: Gestating mech. -->
+  <Scorcher.jobString>Đang nuôi cấy cơ giới.</Scorcher.jobString>
+
+  <!-- EN: gestate scyther -->
+  <Scyther.label>nuôi cấy cơ giới lưỡi hái</Scyther.label>
+  <!-- EN: Gestate a scyther mechanoid. -->
+  <Scyther.description>Nuôi cấy một đơn vị cơ giới lưỡi hái.</Scyther.description>
+  <!-- EN: Gestating mech. -->
+  <Scyther.jobString>Đang nuôi cấy cơ giới.</Scyther.jobString>
+
+  <!-- EN: gestate tesseron -->
+  <Tesseron.label>nuôi cấy cơ giới tia quét</Tesseron.label>
+  <!-- EN: Gestate a tesseron mechanoid. -->
+  <Tesseron.description>Nuôi cấy một đơn vị cơ giới tia quét.</Tesseron.description>
+  <!-- EN: Gestating mech. -->
+  <Tesseron.jobString>Đang nuôi cấy cơ giới.</Tesseron.jobString>
+  
+</LanguageData>

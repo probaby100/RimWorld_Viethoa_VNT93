@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+<!-- EN: salvagers -->
+  <Salvagers.label>nhóm trục vớt quỹ đạo</Salvagers.label>
+  <!-- EN: A ruthless faction of orbital scavengers who scour space for derelict ships and valuable wreckage. Salvagers operate entirely in space. -->
+  <Salvagers.description>Một phe thu gom phế liệu quỹ đạo tàn nhẫn chuyên lùng sục ngoài không gian để tìm những xác tàu bỏ hoang và mảnh vỡ có giá trị. Nhóm trục vớt này chỉ hoạt động ngoài vũ trụ.</Salvagers.description>
+  <!-- EN: boss -->
+  <Salvagers.leaderTitle>tên trùm</Salvagers.leaderTitle>
+  <!-- EN: {0} from {1} are attacking your {2}. -->
+  <Salvagers.messageDefendersAttacking>{0} của {1} đang tấn công {2} của bạn.</Salvagers.messageDefendersAttacking>
+  <!-- EN: pirate -->
+  <Salvagers.pawnSingular>tên cướp</Salvagers.pawnSingular>
+  <!-- EN: pirates -->
+  <Salvagers.pawnsPlural>bọn cướp</Salvagers.pawnsPlural>
+
+  <!-- EN: traders guild -->
+  <TradersGuild.label>hiệp hội thương nhân</TradersGuild.label>
+  <!-- EN: A loose coalition of orbital traders. Together they form an orbital marketplace that buys and sells goods from around the planet. Orbital traders will also buy goods from the occasional interplanetary trading vessel, giving them access to rare technologies.\n\nThese merchants are rarely found on the planet itself, preferring to live in the safety of their orbital platforms. -->
+  <TradersGuild.description>Một liên minh lỏng lẻo gồm các thương nhân quỹ đạo. Họ cùng nhau tạo thành một khu chợ quỹ đạo chuyên mua bán hàng hóa từ khắp nơi trên hành tinh. Các thương nhân quỹ đạo cũng mua hàng hóa từ những tàu buôn liên hành tinh thi thoảng ghé qua, nhờ đó tiếp cận được nhiều công nghệ quý hiếm.\n\nNhững thương nhân này rất hiếm khi xuất hiện ngay trên bề mặt hành tinh, mà thích sinh sống an toàn trên các trạm quỹ đạo của họ.</TradersGuild.description>
+  <!-- EN: magister of trade -->
+  <TradersGuild.leaderTitle>hội trưởng thương mại</TradersGuild.leaderTitle>
+  <!-- EN: {0} from {1} are attacking your {2}. -->
+  <TradersGuild.messageDefendersAttacking>{0} của {1} đang tấn công {2} của bạn.</TradersGuild.messageDefendersAttacking>
+  <!-- EN: guild member -->
+  <TradersGuild.pawnSingular>thành viên hiệp hội</TradersGuild.pawnSingular>
+  <!-- EN: guild members -->
+  <TradersGuild.pawnsPlural>thành viên hiệp hội</TradersGuild.pawnsPlural>
+  
+</LanguageData>

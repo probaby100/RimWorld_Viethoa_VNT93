@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+<!-- EN: Planetary habitat -->
+  <SpaceHabitat_Mood.stages.Planetary_habitat.label>Môi trường sống trên hành tinh</SpaceHabitat_Mood.stages.Planetary_habitat.label>
+  <!-- EN: I'll never feel at home here in the dirt. We should be in space. -->
+  <SpaceHabitat_Mood.stages.Planetary_habitat.description>Tôi chẳng bao giờ thấy thân thuộc khi sống giữa chốn bụi đất này cả. Chúng ta phải ở ngoài vũ trụ mới đúng.</SpaceHabitat_Mood.stages.Planetary_habitat.description>
+  <!-- EN: Space habitat -->
+  <SpaceHabitat_Mood.stages.Space_habitat.label>Môi trường sống ngoài vũ trụ</SpaceHabitat_Mood.stages.Space_habitat.label>
+  <!-- EN: It feels good to be where I belong. I can't stand being down there in the dirt. -->
+  <SpaceHabitat_Mood.stages.Space_habitat.description>Thật dễ chịu khi được ở đúng nơi mình thuộc về. Tôi không thể chịu nổi cảnh ở tít dưới đống bụi đất kia nữa.</SpaceHabitat_Mood.stages.Space_habitat.description>
+  
+</LanguageData>

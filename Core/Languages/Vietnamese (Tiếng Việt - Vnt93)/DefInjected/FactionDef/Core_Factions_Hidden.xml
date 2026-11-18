@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+<!-- EN: neutral ancients -->
+  <Ancients.label>người cổ đại trung lập</Ancients.label>
+  <!-- EN: Ancients -->
+  <Ancients.fixedName>Người Cổ Đại</Ancients.fixedName>
+  <!-- EN: leader -->
+  <Ancients.leaderTitle>thủ lĩnh</Ancients.leaderTitle>
+  <!-- EN: Ancient soldiers are attacking. -->
+  <Ancients.messageDefendersAttacking>Các chiến binh cổ đại đang tấn công.</Ancients.messageDefendersAttacking>
+  <!-- EN: ancient -->
+  <Ancients.pawnSingular>người cổ đại</Ancients.pawnSingular>
+  <!-- EN: ancients -->
+  <Ancients.pawnsPlural>người cổ đại</Ancients.pawnsPlural>
+
+  <!-- EN: hostile ancients -->
+  <AncientsHostile.label>người cổ đại thù địch</AncientsHostile.label>
+  <!-- EN: Ancients -->
+  <AncientsHostile.fixedName>Người Cổ Đại</AncientsHostile.fixedName>
+  <!-- EN: leader -->
+  <AncientsHostile.leaderTitle>thủ lĩnh</AncientsHostile.leaderTitle>
+  <!-- EN: Ancient soldiers are attacking. -->
+  <AncientsHostile.messageDefendersAttacking>Các chiến binh cổ đại đang tấn công.</AncientsHostile.messageDefendersAttacking>
+  <!-- EN: ancient -->
+  <AncientsHostile.pawnSingular>người cổ đại</AncientsHostile.pawnSingular>
+  <!-- EN: ancients -->
+  <AncientsHostile.pawnsPlural>người cổ đại</AncientsHostile.pawnsPlural>
+
+  <!-- EN: insect geneline -->
+  <Insect.label>đàn côn trùng</Insect.label>
+  <!-- EN: These giant insect-like creatures live underground and burrow up to attack when attracted by noise or pheromone signals. Originally from the planet Sorne, interstellar entrepreneurs managed to capture, genetically-modify, and vat-grow the insect colonies for use as weapons. It's not clear who placed Sorne insects on this planet, but they are here and as dangerous as ever. -->
+  <Insect.description>Những sinh vật khổng lồ giống côn trùng này sống dưới lòng đất và sẽ đào trồi lên tấn công khi bị thu hút bởi tiếng ồn hoặc tín hiệu pheromone. Vốn có nguồn gốc từ hành tinh Sorne, các doanh nhân liên sao đã tìm cách bắt giữ, biến đổi gen và nuôi cấy trong bồn các đàn côn trùng này để làm vũ khí. Hiện vẫn chưa rõ ai đã đưa loài côn trùng Sorne đến hành tinh này, nhưng chúng đang ở đây và vẫn nguy hiểm như thuở nào.</Insect.description>
+  <!-- EN: Sorne Geneline -->
+  <Insect.fixedName>Chủng Côn Trùng Sorne</Insect.fixedName>
+  <!-- EN: leader -->
+  <Insect.leaderTitle>thủ lĩnh</Insect.leaderTitle>
+  <!-- EN: {0} from {1} are attacking your {2}. -->
+  <Insect.messageDefendersAttacking>{0} của {1} đang tấn công {2} của bạn.</Insect.messageDefendersAttacking>
+  <!-- EN: insect -->
+  <Insect.pawnSingular>côn trùng</Insect.pawnSingular>
+  <!-- EN: insects -->
+  <Insect.pawnsPlural>côn trùng</Insect.pawnsPlural>
+
+  <!-- EN: mechanoid hive -->
+  <Mechanoid.label>tổ cơ giới</Mechanoid.label>
+  <!-- EN: Killer machines of unknown origin. Hidden in ancient structures, under mounds of dust, or at the bottom of the ocean, mechanoids can self-maintain for thousands of years. This group of mechs seems to be unified in purpose, but not well-coordinated in action. While local scholars believe they're autonomous weapons left over from an ancient war, tribal legends describe them as the demonic servants of a sleeping god. -->
+  <Mechanoid.description>Những cỗ máy sát nhân không rõ nguồn gốc. Ẩn mình trong các công trình cổ đại, dưới những gò bụi hay tận đáy đại dương, các robot cơ giới có thể tự duy trì hoạt động suốt hàng nghìn năm. Nhóm cơ giới này dường như có chung một mục đích, nhưng lại thiếu sự phối hợp ăn ý trong hành động. Trong khi giới học giả địa phương tin rằng chúng là vũ khí tự hành sót lại từ một cuộc chiến cổ đại, các truyền thuyết bộ lạc lại mô tả chúng như những tôi tớ quỷ dữ của một vị thần đang say ngủ.</Mechanoid.description>
+  <Mechanoid.fixedName>Tổ Cơ Giới</Mechanoid.fixedName>
+  <!-- EN: leader -->
+  <Mechanoid.leaderTitle>thủ lĩnh</Mechanoid.leaderTitle>
+  <!-- EN: {0} from {1} are attacking your {2}. -->
+  <Mechanoid.messageDefendersAttacking>{0} của {1} đang tấn công {2} của bạn.</Mechanoid.messageDefendersAttacking>
+  <!-- EN: mechanoid -->
+  <Mechanoid.pawnSingular>cơ giới</Mechanoid.pawnSingular>
+  <!-- EN: mechanoids -->
+  <Mechanoid.pawnsPlural>cơ giới</Mechanoid.pawnsPlural>
+  
+</LanguageData>

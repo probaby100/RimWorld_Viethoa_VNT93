@@ -1,0 +1,352 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+<!-- EN: unisex beards -->
+  <Beard_Always.label>râu mọc cả hai giới</Beard_Always.label>
+  <!-- EN: Carriers of this gene always have thick facial hair, even women. -->
+  <Beard_Always.description>Người mang gen này luôn có bộ râu rậm rạp trên mặt, ngay cả ở phụ nữ.</Beard_Always.description>
+  <!-- EN: bearded -->
+  <Beard_Always.labelShortAdj>có râu</Beard_Always.labelShortAdj>
+  
+  <!-- EN: only bushy beards -->
+  <Beard_BushyOnly.label>chỉ mọc râu rậm</Beard_BushyOnly.label>
+  <!-- EN: Male carriers of this gene experience rapid beard growth and are uncomfortable cutting their beards. -->
+  <Beard_BushyOnly.description>Nam giới mang gen này mọc râu cực kỳ nhanh và cảm thấy khó chịu khi phải cắt tỉa râu của mình.</Beard_BushyOnly.description>
+  <!-- EN: bushy -->
+  <Beard_BushyOnly.labelShortAdj>râu rậm</Beard_BushyOnly.labelShortAdj>
+  <!-- EN: beard -->
+  <Beard_BushyOnly.symbolPack.prefixSymbols.0.symbol>râu</Beard_BushyOnly.symbolPack.prefixSymbols.0.symbol>
+  <!-- EN: bush -->
+  <Beard_BushyOnly.symbolPack.prefixSymbols.1.symbol>rậm rạp</Beard_BushyOnly.symbolPack.prefixSymbols.1.symbol>
+  <!-- EN: lumber -->
+  <Beard_BushyOnly.symbolPack.prefixSymbols.2.symbol>tiều phu</Beard_BushyOnly.symbolPack.prefixSymbols.2.symbol>
+  <!-- EN: bristle -->
+  <Beard_BushyOnly.symbolPack.prefixSymbols.3.symbol>râu cứng</Beard_BushyOnly.symbolPack.prefixSymbols.3.symbol>
+  <!-- EN: beard -->
+  <Beard_BushyOnly.symbolPack.suffixSymbols.0.symbol>bộ râu</Beard_BushyOnly.symbolPack.suffixSymbols.0.symbol>
+  <!-- EN: bush -->
+  <Beard_BushyOnly.symbolPack.suffixSymbols.1.symbol>bờm xờm</Beard_BushyOnly.symbolPack.suffixSymbols.1.symbol>
+  
+  <!-- EN: beardless -->
+  <Beard_NoBeardOnly.label>không mọc râu</Beard_NoBeardOnly.label>
+  <!-- EN: Carriers of this gene grow no facial hair. -->
+  <Beard_NoBeardOnly.description>Người mang gen này không mọc lông trên khuôn mặt.</Beard_NoBeardOnly.description>
+  <!-- EN: beardless -->
+  <Beard_NoBeardOnly.labelShortAdj>không râu</Beard_NoBeardOnly.labelShortAdj>
+  <!-- EN: smooth -->
+  <Beard_NoBeardOnly.symbolPack.prefixSymbols.0.symbol>nhẵn nhụi</Beard_NoBeardOnly.symbolPack.prefixSymbols.0.symbol>
+  <!-- EN: bare -->
+  <Beard_NoBeardOnly.symbolPack.prefixSymbols.1.symbol>trơ</Beard_NoBeardOnly.symbolPack.prefixSymbols.1.symbol>
+  <!-- EN: clean -->
+  <Beard_NoBeardOnly.symbolPack.prefixSymbols.2.symbol>mày râu nhẵn</Beard_NoBeardOnly.symbolPack.prefixSymbols.2.symbol>
+  <!-- EN: chin -->
+  <Beard_NoBeardOnly.symbolPack.suffixSymbols.0.symbol>cằm</Beard_NoBeardOnly.symbolPack.suffixSymbols.0.symbol>
+  <!-- EN: smoothchin -->
+  <Beard_NoBeardOnly.symbolPack.wholeNameSymbols.0.symbol>cằm nhẵn</Beard_NoBeardOnly.symbolPack.wholeNameSymbols.0.symbol>
+  
+  <!-- EN: heavy brow -->
+  <Brow_Heavy.label>chân mày rậm</Brow_Heavy.label>
+  <!-- EN: Carriers of this gene have a prominent brow. -->
+  <Brow_Heavy.description>Người mang gen này có phần vòm mày nổi bật.</Brow_Heavy.description>
+  
+  <!-- EN: gray eyes -->
+  <Eyes_Gray.label>mắt xám</Eyes_Gray.label>
+  <!-- EN: Carriers of this gene have pale white-gray eyes. -->
+  <Eyes_Gray.description>Người mang gen này có đôi mắt màu trắng xám nhợt nhạt.</Eyes_Gray.description>
+  <!-- EN: gray-eyed -->
+  <Eyes_Gray.labelShortAdj>mắt xám</Eyes_Gray.labelShortAdj>
+  
+  <!-- EN: red eyes -->
+  <Eyes_Red.label>mắt đỏ</Eyes_Red.label>
+  <!-- EN: Carriers of this gene have deeply red-pigmented eyes. -->
+  <Eyes_Red.description>Người mang gen này có đôi mắt mang sắc tố đỏ thẫm.</Eyes_Red.description>
+  <!-- EN: red-eyed -->
+  <Eyes_Red.labelShortAdj>mắt đỏ</Eyes_Red.labelShortAdj>
+  
+  <!-- EN: facial ridges -->
+  <FacialRidges.label>gờ nổi trên mặt</FacialRidges.label>
+  <!-- EN: Carriers of this gene grow raised ridges of skin on their face. -->
+  <FacialRidges.description>Người mang gen này mọc những đường gờ da nhô lên trên khuôn mặt.</FacialRidges.description>
+  
+  <!-- EN: furskin -->
+  <Furskin.label>lớp lông dày</Furskin.label>
+  <!-- EN: Carriers of this gene grow thick fur all over their body, which protects them from cold temperatures. -->
+  <Furskin.description>Người mang gen này mọc lớp lông dày khắp cơ thể, giúp bảo vệ họ khỏi thời tiết giá lạnh.</Furskin.description>
+  <!-- EN: furskinned -->
+  <Furskin.labelShortAdj>phủ lông dày</Furskin.labelShortAdj>
+  
+  <!-- EN: no hair -->
+  <Hair_BaldOnly.label>không mọc tóc</Hair_BaldOnly.label>
+  <!-- EN: Carriers of this gene grow no hair on the head. -->
+  <Hair_BaldOnly.description>Người mang gen này không mọc tóc trên đầu.</Hair_BaldOnly.description>
+  <!-- EN: bald -->
+  <Hair_BaldOnly.labelShortAdj>hói đầu</Hair_BaldOnly.labelShortAdj>
+  <!-- EN: bald -->
+  <Hair_BaldOnly.symbolPack.prefixSymbols.0.symbol>hói</Hair_BaldOnly.symbolPack.prefixSymbols.0.symbol>
+  <!-- EN: chrome -->
+  <Hair_BaldOnly.symbolPack.prefixSymbols.1.symbol>bóng loáng</Hair_BaldOnly.symbolPack.prefixSymbols.1.symbol>
+  <!-- EN: dome -->
+  <Hair_BaldOnly.symbolPack.prefixSymbols.2.symbol>chỏm đầu</Hair_BaldOnly.symbolPack.prefixSymbols.2.symbol>
+  <!-- EN: smooth -->
+  <Hair_BaldOnly.symbolPack.prefixSymbols.3.symbol>nhẵn bóng</Hair_BaldOnly.symbolPack.prefixSymbols.3.symbol>
+  <!-- EN: bare -->
+  <Hair_BaldOnly.symbolPack.prefixSymbols.4.symbol>trơ trụi</Hair_BaldOnly.symbolPack.prefixSymbols.4.symbol>
+  <!-- EN: dome -->
+  <Hair_BaldOnly.symbolPack.suffixSymbols.0.symbol>đầu trọc</Hair_BaldOnly.symbolPack.suffixSymbols.0.symbol>
+  <!-- EN: smooth -->
+  <Hair_BaldOnly.symbolPack.suffixSymbols.1.symbol>nhẵn thín</Hair_BaldOnly.symbolPack.suffixSymbols.1.symbol>
+  <!-- EN: bare -->
+  <Hair_BaldOnly.symbolPack.suffixSymbols.2.symbol>trống trơn</Hair_BaldOnly.symbolPack.suffixSymbols.2.symbol>
+<!-- EN: grayless hair -->
+  <Hair_Grayless.label>tóc không bạc</Hair_Grayless.label>
+  <!-- EN: Carriers of this gene keep their natural hair color as they age. -->
+  <Hair_Grayless.description>Người mang gen này giữ nguyên được màu tóc tự nhiên khi về già.</Hair_Grayless.description>
+  <!-- EN: No age-related gray hair. -->
+  <Hair_Grayless.customEffectDescriptions.0>Không bị bạc tóc do tuổi tác.</Hair_Grayless.customEffectDescriptions.0>
+  
+  <!-- EN: long-haired -->
+  <Hair_LongOnly.label>tóc dài</Hair_LongOnly.label>
+  <!-- EN: Carriers of this gene grow hair on the head very quickly. -->
+  <Hair_LongOnly.description>Người mang gen này mọc tóc trên đầu rất nhanh.</Hair_LongOnly.description>
+  
+  <!-- EN: short-haired -->
+  <Hair_ShortOnly.label>tóc ngắn</Hair_ShortOnly.label>
+  <!-- EN: Carriers of this gene can only grow short hair. -->
+  <Hair_ShortOnly.description>Người mang gen này chỉ có thể nuôi tóc ngắn.</Hair_ShortOnly.description>
+  <!-- EN: crop -->
+  <Hair_ShortOnly.labelShortAdj>tóc cắt ngắn</Hair_ShortOnly.labelShortAdj>
+  <!-- EN: crop -->
+  <Hair_ShortOnly.symbolPack.prefixSymbols.0.symbol>tóc tém</Hair_ShortOnly.symbolPack.prefixSymbols.0.symbol>
+  <!-- EN: fuzz -->
+  <Hair_ShortOnly.symbolPack.prefixSymbols.1.symbol>lông tơ</Hair_ShortOnly.symbolPack.prefixSymbols.1.symbol>
+  <!-- EN: stub -->
+  <Hair_ShortOnly.symbolPack.prefixSymbols.2.symbol>tóc cụt</Hair_ShortOnly.symbolPack.prefixSymbols.2.symbol>
+  <!-- EN: patch -->
+  <Hair_ShortOnly.symbolPack.prefixSymbols.3.symbol>chỏm tóc</Hair_ShortOnly.symbolPack.prefixSymbols.3.symbol>
+  <!-- EN: crop -->
+  <Hair_ShortOnly.symbolPack.suffixSymbols.0.symbol>đầu đinh</Hair_ShortOnly.symbolPack.suffixSymbols.0.symbol>
+  <!-- EN: fuzz -->
+  <Hair_ShortOnly.symbolPack.suffixSymbols.1.symbol>tóc tơ</Hair_ShortOnly.symbolPack.suffixSymbols.1.symbol>
+  <!-- EN: stub -->
+  <Hair_ShortOnly.symbolPack.suffixSymbols.2.symbol>chân tóc ngắn</Hair_ShortOnly.symbolPack.suffixSymbols.2.symbol>
+  <!-- EN: patch -->
+  <Hair_ShortOnly.symbolPack.suffixSymbols.3.symbol>chỏm ngắn</Hair_ShortOnly.symbolPack.suffixSymbols.3.symbol>
+  
+  <!-- EN: blue skin -->
+  <Skin_Blue.label>da xanh lam</Skin_Blue.label>
+  <!-- EN: Carriers of this gene produce a pigment that turns their skin a blue color. -->
+  <Skin_Blue.description>Người mang gen này tạo ra sắc tố khiến làn da của họ chuyển sang màu xanh lam.</Skin_Blue.description>
+  <!-- EN: blue -->
+  <Skin_Blue.labelShortAdj>xanh lam</Skin_Blue.labelShortAdj>
+  <!-- EN: blue -->
+  <Skin_Blue.symbolPack.prefixSymbols.0.symbol>xanh lam</Skin_Blue.symbolPack.prefixSymbols.0.symbol>
+  <!-- EN: ice -->
+  <Skin_Blue.symbolPack.prefixSymbols.1.symbol>băng giá</Skin_Blue.symbolPack.prefixSymbols.1.symbol>
+  <!-- EN: sky -->
+  <Skin_Blue.symbolPack.prefixSymbols.2.symbol>trời xanh</Skin_Blue.symbolPack.prefixSymbols.2.symbol>
+  
+  <!-- EN: deep red skin -->
+  <Skin_DeepRed.label>da đỏ thẫm</Skin_DeepRed.label>
+  <!-- EN: Carriers of this gene produce a deep-red pigment that gives their skin an almost bloody appearance. -->
+  <Skin_DeepRed.description>Người mang gen này tạo ra sắc tố đỏ thẫm khiến làn da của họ trông gần như nhuốm máu.</Skin_DeepRed.description>
+  <!-- EN: red -->
+  <Skin_DeepRed.labelShortAdj>đỏ thẫm</Skin_DeepRed.labelShortAdj>
+  <!-- EN: red -->
+  <Skin_DeepRed.symbolPack.prefixSymbols.0.symbol>đỏ</Skin_DeepRed.symbolPack.prefixSymbols.0.symbol>
+  <!-- EN: crim -->
+  <Skin_DeepRed.symbolPack.prefixSymbols.1.symbol>đỏ thẫm</Skin_DeepRed.symbolPack.prefixSymbols.1.symbol>
+  <!-- EN: fire -->
+  <Skin_DeepRed.symbolPack.prefixSymbols.2.symbol>lửa</Skin_DeepRed.symbolPack.prefixSymbols.2.symbol>
+  <!-- EN: rose -->
+  <Skin_DeepRed.symbolPack.prefixSymbols.3.symbol>hoa hồng</Skin_DeepRed.symbolPack.prefixSymbols.3.symbol>
+  <!-- EN: wine -->
+  <Skin_DeepRed.symbolPack.prefixSymbols.4.symbol>rượu vang</Skin_DeepRed.symbolPack.prefixSymbols.4.symbol>
+  
+  <!-- EN: deep yellow skin -->
+  <Skin_DeepYellow.label>da vàng sẫm</Skin_DeepYellow.label>
+  <!-- EN: Carriers of this gene produce a pigment that gives their skin a deep yellow color. -->
+  <Skin_DeepYellow.description>Người mang gen này tạo ra sắc tố khiến làn da của họ có màu vàng sẫm.</Skin_DeepYellow.description>
+  <!-- EN: yellow -->
+  <Skin_DeepYellow.labelShortAdj>vàng sẫm</Skin_DeepYellow.labelShortAdj>
+  <!-- EN: yellow -->
+  <Skin_DeepYellow.symbolPack.prefixSymbols.0.symbol>vàng</Skin_DeepYellow.symbolPack.prefixSymbols.0.symbol>
+  <!-- EN: lemon -->
+  <Skin_DeepYellow.symbolPack.prefixSymbols.1.symbol>chanh vàng</Skin_DeepYellow.symbolPack.prefixSymbols.1.symbol>
+  <!-- EN: gold -->
+  <Skin_DeepYellow.symbolPack.prefixSymbols.2.symbol>vàng ròng</Skin_DeepYellow.symbolPack.prefixSymbols.2.symbol>
+  
+  <!-- EN: green skin -->
+  <Skin_Green.label>da xanh lục</Skin_Green.label>
+  <!-- EN: Carriers of this gene produce a pigment that gives their skin a green color. -->
+  <Skin_Green.description>Người mang gen này tạo ra sắc tố khiến làn da của họ có màu xanh lục.</Skin_Green.description>
+  <!-- EN: green -->
+  <Skin_Green.labelShortAdj>xanh lục</Skin_Green.labelShortAdj>
+  <!-- EN: green -->
+  <Skin_Green.symbolPack.prefixSymbols.0.symbol>xanh lục</Skin_Green.symbolPack.prefixSymbols.0.symbol>
+  <!-- EN: lime -->
+  <Skin_Green.symbolPack.prefixSymbols.1.symbol>chanh xanh</Skin_Green.symbolPack.prefixSymbols.1.symbol>
+  <!-- EN: jade -->
+  <Skin_Green.symbolPack.prefixSymbols.2.symbol>ngọc bích</Skin_Green.symbolPack.prefixSymbols.2.symbol>
+  <!-- EN: leaf -->
+  <Skin_Green.symbolPack.prefixSymbols.3.symbol>lá xanh</Skin_Green.symbolPack.prefixSymbols.3.symbol>
+  <!-- EN: greenskin -->
+  <Skin_Green.symbolPack.wholeNameSymbols.0.symbol>da xanh</Skin_Green.symbolPack.wholeNameSymbols.0.symbol>
+<!-- EN: ink black skin -->
+  <Skin_InkBlack.label>da đen mực</Skin_InkBlack.label>
+  <!-- EN: Carriers of this gene produce a pigment that turns their skin a pale black color almost as dark as ink. -->
+  <Skin_InkBlack.description>Người mang gen này tạo ra sắc tố khiến làn da của họ chuyển sang màu đen nhạt gần như tối như mực.</Skin_InkBlack.description>
+  <!-- EN: noir -->
+  <Skin_InkBlack.labelShortAdj>đen huyền</Skin_InkBlack.labelShortAdj>
+  <!-- EN: ink -->
+  <Skin_InkBlack.symbolPack.prefixSymbols.0.symbol>mực đen</Skin_InkBlack.symbolPack.prefixSymbols.0.symbol>
+  <!-- EN: dark -->
+  <Skin_InkBlack.symbolPack.prefixSymbols.1.symbol>tăm tối</Skin_InkBlack.symbolPack.prefixSymbols.1.symbol>
+  <!-- EN: coal -->
+  <Skin_InkBlack.symbolPack.prefixSymbols.2.symbol>than đen</Skin_InkBlack.symbolPack.prefixSymbols.2.symbol>
+  <!-- EN: pitch -->
+  <Skin_InkBlack.symbolPack.prefixSymbols.3.symbol>nhựa hắc ín</Skin_InkBlack.symbolPack.prefixSymbols.3.symbol>
+  <!-- EN: shadow -->
+  <Skin_InkBlack.symbolPack.prefixSymbols.4.symbol>bóng tối</Skin_InkBlack.symbolPack.prefixSymbols.4.symbol>
+  <!-- EN: raven -->
+  <Skin_InkBlack.symbolPack.prefixSymbols.5.symbol>quạ đen</Skin_InkBlack.symbolPack.prefixSymbols.5.symbol>
+  <!-- EN: jet -->
+  <Skin_InkBlack.symbolPack.prefixSymbols.6.symbol>đen tuyền</Skin_InkBlack.symbolPack.prefixSymbols.6.symbol>
+  <!-- EN: shadow -->
+  <Skin_InkBlack.symbolPack.suffixSymbols.0.symbol>bóng đêm</Skin_InkBlack.symbolPack.suffixSymbols.0.symbol>
+  <!-- EN: raven -->
+  <Skin_InkBlack.symbolPack.suffixSymbols.1.symbol>quạ đen</Skin_InkBlack.symbolPack.suffixSymbols.1.symbol>
+  <!-- EN: jet -->
+  <Skin_InkBlack.symbolPack.suffixSymbols.2.symbol>đen nhánh</Skin_InkBlack.symbolPack.suffixSymbols.2.symbol>
+  
+  <!-- EN: light gray skin -->
+  <Skin_LightGray.label>da xám nhạt</Skin_LightGray.label>
+  <!-- EN: Carriers of this produce a light-gray pigment in their skin. -->
+  <Skin_LightGray.description>Người mang gen này tạo ra sắc tố màu xám nhạt trên làn da của họ.</Skin_LightGray.description>
+  <!-- EN: gray -->
+  <Skin_LightGray.labelShortAdj>xám</Skin_LightGray.labelShortAdj>
+  <!-- EN: gray -->
+  <Skin_LightGray.symbolPack.prefixSymbols.0.symbol>xám</Skin_LightGray.symbolPack.prefixSymbols.0.symbol>
+  <!-- EN: pale -->
+  <Skin_LightGray.symbolPack.prefixSymbols.1.symbol>tái nhợt</Skin_LightGray.symbolPack.prefixSymbols.1.symbol>
+  
+  <!-- EN: orange skin -->
+  <Skin_Orange.label>da cam</Skin_Orange.label>
+  <!-- EN: Carriers of this gene produce a pigment that gives their skin an orange color. -->
+  <Skin_Orange.description>Người mang gen này tạo ra sắc tố khiến làn da của họ có màu cam.</Skin_Orange.description>
+  <!-- EN: orange -->
+  <Skin_Orange.labelShortAdj>cam</Skin_Orange.labelShortAdj>
+  <!-- EN: orange -->
+  <Skin_Orange.symbolPack.prefixSymbols.0.symbol>cam</Skin_Orange.symbolPack.prefixSymbols.0.symbol>
+  
+  <!-- EN: pale red skin -->
+  <Skin_PaleRed.label>da đỏ nhạt</Skin_PaleRed.label>
+  <!-- EN: Carriers of this gene produce a pigment that turns their skin a moderate red color. -->
+  <Skin_PaleRed.description>Người mang gen này tạo ra sắc tố khiến làn da của họ chuyển sang màu đỏ nhạt vừa phải.</Skin_PaleRed.description>
+  <!-- EN: pink -->
+  <Skin_PaleRed.labelShortAdj>hồng nhạt</Skin_PaleRed.labelShortAdj>
+  <!-- EN: pink -->
+  <Skin_PaleRed.symbolPack.prefixSymbols.0.symbol>hồng</Skin_PaleRed.symbolPack.prefixSymbols.0.symbol>
+  <!-- EN: red -->
+  <Skin_PaleRed.symbolPack.prefixSymbols.1.symbol>đỏ</Skin_PaleRed.symbolPack.prefixSymbols.1.symbol>
+  <!-- EN: rose -->
+  <Skin_PaleRed.symbolPack.prefixSymbols.2.symbol>hoa hồng</Skin_PaleRed.symbolPack.prefixSymbols.2.symbol>
+  
+  <!-- EN: pale yellow skin -->
+  <Skin_PaleYellow.label>da vàng nhạt</Skin_PaleYellow.label>
+  <!-- EN: Carriers of this gene produce a pigment that turns their skin a grayish yellow color. -->
+  <Skin_PaleYellow.description>Người mang gen này tạo ra sắc tố khiến làn da của họ chuyển sang màu vàng xám nhạt.</Skin_PaleYellow.description>
+  <!-- EN: cream -->
+  <Skin_PaleYellow.labelShortAdj>vàng kem</Skin_PaleYellow.labelShortAdj>
+  <!-- EN: yellow -->
+  <Skin_PaleYellow.symbolPack.prefixSymbols.0.symbol>vàng</Skin_PaleYellow.symbolPack.prefixSymbols.0.symbol>
+  <!-- EN: banana -->
+  <Skin_PaleYellow.symbolPack.prefixSymbols.1.symbol>chuối chín</Skin_PaleYellow.symbolPack.prefixSymbols.1.symbol>
+  <!-- EN: cream -->
+  <Skin_PaleYellow.symbolPack.prefixSymbols.2.symbol>vàng kem</Skin_PaleYellow.symbolPack.prefixSymbols.2.symbol>
+  <!-- EN: banana -->
+  <Skin_PaleYellow.symbolPack.suffixSymbols.0.symbol>chuối vàng</Skin_PaleYellow.symbolPack.suffixSymbols.0.symbol>
+  
+  <!-- EN: purple skin -->
+  <Skin_Purple.label>da tím</Skin_Purple.label>
+  <!-- EN: Carriers of this gene produce a pigment that gives their skin a purple color. -->
+  <Skin_Purple.description>Người mang gen này tạo ra sắc tố khiến làn da của họ có màu tím.</Skin_Purple.description>
+  <!-- EN: purple -->
+  <Skin_Purple.labelShortAdj>tím</Skin_Purple.labelShortAdj>
+  <!-- EN: purp -->
+  <Skin_Purple.symbolPack.prefixSymbols.0.symbol>tím</Skin_Purple.symbolPack.prefixSymbols.0.symbol>
+  <!-- EN: grape -->
+  <Skin_Purple.symbolPack.prefixSymbols.1.symbol>nho tím</Skin_Purple.symbolPack.prefixSymbols.1.symbol>
+<!-- EN: sheer white skin -->
+  <Skin_SheerWhite.label>da trắng muốt</Skin_SheerWhite.label>
+  <!-- EN: Carriers of this gene have sheer white skin, unlike natural skin tones, due to a special engineered reflective cell covering. -->
+  <Skin_SheerWhite.description>Người mang gen này có làn da trắng muốt, khác hẳn các tông màu da tự nhiên, nhờ một lớp tế bào phản xạ được thiết kế đặc biệt bao phủ bên ngoài.</Skin_SheerWhite.description>
+  <!-- EN: pale -->
+  <Skin_SheerWhite.labelShortAdj>trắng bệch</Skin_SheerWhite.labelShortAdj>
+  <!-- EN: white -->
+  <Skin_SheerWhite.symbolPack.prefixSymbols.0.symbol>trắng muốt</Skin_SheerWhite.symbolPack.prefixSymbols.0.symbol>
+  <!-- EN: pale -->
+  <Skin_SheerWhite.symbolPack.prefixSymbols.1.symbol>tái nhợt</Skin_SheerWhite.symbolPack.prefixSymbols.1.symbol>
+  <!-- EN: snow -->
+  <Skin_SheerWhite.symbolPack.prefixSymbols.2.symbol>tuyết trắng</Skin_SheerWhite.symbolPack.prefixSymbols.2.symbol>
+  <!-- EN: glow -->
+  <Skin_SheerWhite.symbolPack.prefixSymbols.3.symbol>phát sáng</Skin_SheerWhite.symbolPack.prefixSymbols.3.symbol>
+  <!-- EN: shine -->
+  <Skin_SheerWhite.symbolPack.prefixSymbols.4.symbol>sáng bóng</Skin_SheerWhite.symbolPack.prefixSymbols.4.symbol>
+  <!-- EN: ala -->
+  <Skin_SheerWhite.symbolPack.prefixSymbols.5.symbol>trắng ngà</Skin_SheerWhite.symbolPack.prefixSymbols.5.symbol>
+  <!-- EN: bleach -->
+  <Skin_SheerWhite.symbolPack.prefixSymbols.6.symbol>bạc trắng</Skin_SheerWhite.symbolPack.prefixSymbols.6.symbol>
+  <!-- EN: pearl -->
+  <Skin_SheerWhite.symbolPack.prefixSymbols.7.symbol>ngọc trai</Skin_SheerWhite.symbolPack.prefixSymbols.7.symbol>
+  <!-- EN: frost -->
+  <Skin_SheerWhite.symbolPack.prefixSymbols.8.symbol>sương giá</Skin_SheerWhite.symbolPack.prefixSymbols.8.symbol>
+  <!-- EN: ice -->
+  <Skin_SheerWhite.symbolPack.prefixSymbols.9.symbol>băng giá</Skin_SheerWhite.symbolPack.prefixSymbols.9.symbol>
+  <!-- EN: milk -->
+  <Skin_SheerWhite.symbolPack.prefixSymbols.10.symbol>trắng sữa</Skin_SheerWhite.symbolPack.prefixSymbols.10.symbol>
+  <!-- EN: chalk -->
+  <Skin_SheerWhite.symbolPack.prefixSymbols.11.symbol>phấn trắng</Skin_SheerWhite.symbolPack.prefixSymbols.11.symbol>
+  <!-- EN: salt -->
+  <Skin_SheerWhite.symbolPack.prefixSymbols.12.symbol>trắng muối</Skin_SheerWhite.symbolPack.prefixSymbols.12.symbol>
+  <!-- EN: ghost -->
+  <Skin_SheerWhite.symbolPack.suffixSymbols.0.symbol>bóng ma</Skin_SheerWhite.symbolPack.suffixSymbols.0.symbol>
+  
+  <!-- EN: slate gray skin -->
+  <Skin_SlateGray.label>da xám đá phiến</Skin_SlateGray.label>
+  <!-- EN: Carriers of this gene produce a pigment that turns their skin slate gray. -->
+  <Skin_SlateGray.description>Người mang gen này tạo ra sắc tố khiến làn da của họ chuyển sang màu xám đá phiến.</Skin_SlateGray.description>
+  <!-- EN: slate -->
+  <Skin_SlateGray.labelShortAdj>xám đá phiến</Skin_SlateGray.labelShortAdj>
+  <!-- EN: gray -->
+  <Skin_SlateGray.symbolPack.prefixSymbols.0.symbol>xám</Skin_SlateGray.symbolPack.prefixSymbols.0.symbol>
+  <!-- EN: slate -->
+  <Skin_SlateGray.symbolPack.prefixSymbols.1.symbol>đá phiến</Skin_SlateGray.symbolPack.prefixSymbols.1.symbol>
+  <!-- EN: fog -->
+  <Skin_SlateGray.symbolPack.prefixSymbols.2.symbol>sương mù</Skin_SlateGray.symbolPack.prefixSymbols.2.symbol>
+  <!-- EN: gloom -->
+  <Skin_SlateGray.symbolPack.prefixSymbols.3.symbol>u ám</Skin_SlateGray.symbolPack.prefixSymbols.3.symbol>
+  <!-- EN: smoke -->
+  <Skin_SlateGray.symbolPack.prefixSymbols.4.symbol>làn khói</Skin_SlateGray.symbolPack.prefixSymbols.4.symbol>
+  <!-- EN: grim -->
+  <Skin_SlateGray.symbolPack.prefixSymbols.5.symbol>ảm đạm</Skin_SlateGray.symbolPack.prefixSymbols.5.symbol>
+  <!-- EN: murk -->
+  <Skin_SlateGray.symbolPack.prefixSymbols.6.symbol>mờ mịt</Skin_SlateGray.symbolPack.prefixSymbols.6.symbol>
+  <!-- EN: mist -->
+  <Skin_SlateGray.symbolPack.prefixSymbols.7.symbol>màn sương</Skin_SlateGray.symbolPack.prefixSymbols.7.symbol>
+  <!-- EN: wisp -->
+  <Skin_SlateGray.symbolPack.suffixSymbols.0.symbol>bóng mờ</Skin_SlateGray.symbolPack.suffixSymbols.0.symbol>
+  <!-- EN: ghost -->
+  <Skin_SlateGray.symbolPack.suffixSymbols.1.symbol>bóng ma</Skin_SlateGray.symbolPack.suffixSymbols.1.symbol>
+  <!-- EN: murk -->
+  <Skin_SlateGray.symbolPack.suffixSymbols.2.symbol>bóng tối</Skin_SlateGray.symbolPack.suffixSymbols.2.symbol>
+  
+  <!-- EN: furry tail -->
+  <Tail_Furry.label>đuôi lông xù</Tail_Furry.label>
+  <!-- EN: Carriers of this gene grow a fluffy tail which partially protects them from cold temperatures. -->
+  <Tail_Furry.description>Người mang gen này mọc một chiếc đuôi bông xù giúp bảo vệ họ phần nào khỏi nhiệt độ lạnh giá.</Tail_Furry.description>
+  
+  <!-- EN: smooth tail -->
+  <Tail_Smooth.label>đuôi trơn</Tail_Smooth.label>
+  <!-- EN: Carriers of this gene grow a slender tail that can act as a dexterous fifth limb. -->
+  <Tail_Smooth.description>Người mang gen này mọc một chiếc đuôi thon dài có thể hoạt động như một chi thứ năm khéo léo.</Tail_Smooth.description>
+  
+</LanguageData>

@@ -1,0 +1,164 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+<!-- EN: anesthetic -->
+  <Anesthetic.label>gây mê</Anesthetic.label>
+  <!-- EN: Sleep drugs in the bloodstream. Anesthetic renders creatures unconscious. -->
+  <Anesthetic.description>Thuốc gây ngủ đang lưu thông trong máu. Thuốc mê khiến sinh vật rơi vào trạng thái bất tỉnh.</Anesthetic.description>
+  <!-- EN: wearing off -->
+  <Anesthetic.stages.wearing_off.label>đang tan thuốc</Anesthetic.stages.wearing_off.label>
+  <!-- EN: woozy -->
+  <Anesthetic.stages.woozy.label>lơ mơ</Anesthetic.stages.woozy.label>
+  <!-- EN: sedated -->
+  <Anesthetic.stages.sedated.label>đã gây mê</Anesthetic.stages.sedated.label>
+  
+  <!-- EN: blood loss -->
+  <BloodLoss.label>mất máu</BloodLoss.label>
+  <!-- EN: A reduction in the normal blood volume. Minor blood loss has relatively mild effects, but when blood loss becomes severe, oxygen transport becomes badly impaired and the victim loses the ability to move. Extreme blood loss leads to death.\n\nBlood loss naturally recovers over time as the body slowly regenerates its blood supply. -->
+  <BloodLoss.description>Sự suy giảm lượng máu bình thường trong cơ thể. Mất máu nhẹ chỉ gây ra tác động tương đối nhỏ, nhưng khi mất máu trở nên nặng, khả năng vận chuyển oxy bị suy giảm nghiêm trọng và nạn nhân sẽ mất khả năng di chuyển. Mất máu cực độ sẽ dẫn đến cái chết.\n\nTình trạng mất máu sẽ tự nhiên hồi phục theo thời gian khi cơ thể từ từ tái tạo lại lượng máu.</BloodLoss.description>
+  <!-- EN: minor -->
+  <BloodLoss.stages.minor-0.label>nhẹ</BloodLoss.stages.minor-0.label>
+  <!-- EN: minor -->
+  <BloodLoss.stages.minor-1.label>nhẹ</BloodLoss.stages.minor-1.label>
+  <!-- EN: moderate -->
+  <BloodLoss.stages.moderate.label>vừa</BloodLoss.stages.moderate.label>
+  <!-- EN: severe -->
+  <BloodLoss.stages.severe.label>nặng</BloodLoss.stages.severe.label>
+  <!-- EN: extreme -->
+  <BloodLoss.stages.extreme.label>cực độ</BloodLoss.stages.extreme.label>
+  
+  <!-- EN: brain shock -->
+  <BrainShock.label>sốc não</BrainShock.label>
+  <!-- EN: After-effects of an electrical shock to the brain. This is generally cause by feedback from brain implants hit by EMP pulses. -->
+  <BrainShock.description>Hậu quả của một cú sốc điện tác động lên não bộ. Tình trạng này thường xảy ra do phản hồi ngược từ các bộ cấy ghép não khi trúng xung EMP.</BrainShock.description>
+  <!-- EN: a brain shock -->
+  <BrainShock.labelNoun>một cơn sốc não</BrainShock.labelNoun>
+  
+  <!-- EN: catatonic breakdown -->
+  <CatatonicBreakdown.label>hôn mê căng thẳng</CatatonicBreakdown.label>
+  <!-- EN: A state of mental shock which leads to a total inability to function. The victim collapses, effectively unconscious. -->
+  <CatatonicBreakdown.description>Một trạng thái sốc tinh thần dẫn đến mất hoàn toàn khả năng hoạt động. Nạn nhân gục xuống và rơi vào tình trạng gần như bất tỉnh.</CatatonicBreakdown.description>
+  <!-- EN: a catatonic breakdown -->
+  <CatatonicBreakdown.labelNoun>một cơn hôn mê căng thẳng</CatatonicBreakdown.labelNoun>
+  
+  <!-- EN: covered in firefoam -->
+  <CoveredInFirefoam.label>phủ bọt dập lửa</CoveredInFirefoam.label>
+  <!-- EN: Covered in a fire-retardant foam. -->
+  <CoveredInFirefoam.description>Được bao phủ bởi một lớp bọt chống cháy.</CoveredInFirefoam.description>
+  
+  <!-- EN: cryptosleep sickness -->
+  <CryptosleepSickness.label>hội chứng sau ngủ đông</CryptosleepSickness.label>
+  <!-- EN: After-effects of using a cryptosleep pod. Cryptosleep suspends and replaces many bodily functions in order to prevent aging and death. Upon exiting cryptosleep, the body takes time to restart and rebalance its natural metabolic processes. While this is ongoing, the patient suffers from nausea, dizziness, and a sense of fuzziness in the mind. -->
+  <CryptosleepSickness.description>Di chứng sau khi sử dụng kén ngủ đông. Trạng thái ngủ đông tạm ngừng và thay thế nhiều chức năng cơ thể nhằm ngăn chặn lão hóa và cái chết. Khi bước ra khỏi kén ngủ đông, cơ thể cần thời gian để khởi động lại và cân bằng lại các quá trình trao đổi chất tự nhiên. Trong lúc đó, người bệnh sẽ cảm thấy buồn nôn, chóng mặt và đầu óc mơ hồ.</CryptosleepSickness.description>
+  <!-- EN: After-effects of using a cryptosleep pod including dizziness, nausea, and vomiting. -->
+  <CryptosleepSickness.descriptionShort>Di chứng sau khi sử dụng kén ngủ đông bao gồm chóng mặt, buồn nôn và nôn mửa.</CryptosleepSickness.descriptionShort>
+  
+  <!-- EN: drug overdose -->
+  <DrugOverdose.label>quá liều chất kích thích</DrugOverdose.label>
+  <!-- EN: Generalized toxic effects due to over-concentration of drugs in the bloodstream. -->
+  <DrugOverdose.description>Các tác động nhiễm độc toàn thân do nồng độ chất kích thích trong máu quá cao.</DrugOverdose.description>
+  <!-- EN: Overdose: {0} -->
+  <DrugOverdose.comps.HediffComp_Discoverable.discoverLetterLabel>Quá liều: {0}</DrugOverdose.comps.HediffComp_Discoverable.discoverLetterLabel>
+  <!-- EN: {0} is overdosing! -->
+  <DrugOverdose.comps.HediffComp_Discoverable.discoverLetterText>{0} đang bị sốc quá liều!</DrugOverdose.comps.HediffComp_Discoverable.discoverLetterText>
+  <!-- EN: a drug overdose -->
+  <DrugOverdose.labelNoun>một cơn quá liều chất kích thích</DrugOverdose.labelNoun>
+  <!-- EN: minor -->
+  <DrugOverdose.stages.minor-0.label>nhẹ</DrugOverdose.stages.minor-0.label>
+  <!-- EN: minor -->
+  <DrugOverdose.stages.minor-1.label>nhẹ</DrugOverdose.stages.minor-1.label>
+  <!-- EN: major -->
+  <DrugOverdose.stages.major.label>nặng</DrugOverdose.stages.major.label>
+  
+  <!-- EN: food poisoning -->
+  <FoodPoisoning.label>ngộ độc thực phẩm</FoodPoisoning.label>
+  <!-- EN: Gastrointestinal illness caused by consuming decayed or unclean food. It can be caused by eating rotten food, by incompetent cooks accidentally poisoning meals, or by eating from unsafe wild sources. The patient will vomit and feel sick for some time. -->
+  <FoodPoisoning.description>Bệnh đường tiêu hóa do tiêu thụ thức ăn ôi thiu hoặc mất vệ sinh. Bệnh có thể xảy ra do ăn đồ thối rữa, do đầu bếp tay nghề kém vô tình làm nhiễm bẩn bữa ăn, hoặc do ăn phải thực phẩm không an toàn ngoài tự nhiên. Người bệnh sẽ nôn mửa và cảm thấy khó chịu trong một khoảng thời gian.</FoodPoisoning.description>
+  <!-- EN: recovering -->
+  <FoodPoisoning.stages.recovering.label>đang hồi phục</FoodPoisoning.stages.recovering.label>
+  <!-- EN: major -->
+  <FoodPoisoning.stages.major.label>nặng</FoodPoisoning.stages.major.label>
+  <!-- EN: initial -->
+  <FoodPoisoning.stages.initial.label>khởi phát</FoodPoisoning.stages.initial.label>
+  
+  <!-- EN: heart attack -->
+  <HeartAttack.label>đau tim</HeartAttack.label>
+  <!-- EN: A disruption in the heart's normal beating rhythm. Heart attacks can be debilitatingly painful. They can worsen and lead to death, or recover. -->
+  <HeartAttack.description>Sự rối loạn nhịp đập bình thường của tim. Cơn đau tim có thể gây đau đớn đến mức suy kiệt. Tình trạng này có thể chuyển biến xấu dẫn đến cái chết, hoặc tự hồi phục.</HeartAttack.description>
+  <!-- EN: a heart attack -->
+  <HeartAttack.labelNoun>một cơn đau tim</HeartAttack.labelNoun>
+  <!-- EN: painful -->
+  <HeartAttack.stages.painful.label>đau nhói</HeartAttack.stages.painful.label>
+  <!-- EN: debilitating -->
+  <HeartAttack.stages.debilitating.label>suy kiệt</HeartAttack.stages.debilitating.label>
+  <!-- EN: fatal -->
+  <HeartAttack.stages.fatal.label>nguy kịch</HeartAttack.stages.fatal.label>
+<!-- EN: pregnant -->
+  <Pregnant.label>mang thai</Pregnant.label>
+  <!-- EN: This creature is gestating offspring. It will give birth if the pregnancy comes to term. If starved or injured, there may be a miscarriage. -->
+  <Pregnant.description>Sinh vật này đang mang thai. Nó sẽ sinh con nếu thai kỳ đủ ngày đủ tháng. Nếu bị bỏ đói hoặc bị thương, nó có thể bị sảy thai.</Pregnant.description>
+  <!-- EN: {0} is pregnant! -->
+  <Pregnant.comps.HediffComp_MessageAfterTicks.message>{0} đã mang thai!</Pregnant.comps.HediffComp_MessageAfterTicks.message>
+  <!-- EN: pregnancy -->
+  <Pregnant.labelNoun>thai kỳ</Pregnant.labelNoun>
+  <!-- EN: early-stage -->
+  <Pregnant.stages.earlystage.label>giai đoạn đầu</Pregnant.stages.earlystage.label>
+  <!-- EN: middle-stage -->
+  <Pregnant.stages.middlestage.label>giai đoạn giữa</Pregnant.stages.middlestage.label>
+  <!-- EN: late-stage -->
+  <Pregnant.stages.latestage.label>giai đoạn cuối</Pregnant.stages.latestage.label>
+  
+  <!-- EN: psychic coma -->
+  <PsychicComa.label>hôn mê tâm linh</PsychicComa.label>
+  <!-- EN: A form of benign coma during which the brain recovers from a psychic overload. -->
+  <PsychicComa.description>Một dạng hôn mê lành tính giúp não bộ phục hồi sau tình trạng quá tải tâm linh.</PsychicComa.description>
+  <!-- EN: a psychic coma -->
+  <PsychicComa.labelNoun>một cơn hôn mê tâm linh</PsychicComa.labelNoun>
+  
+  <!-- EN: psychic hangover -->
+  <PsychicHangover.label>nôn nao tâm linh</PsychicHangover.label>
+  <!-- EN: An after-effect of neural heat. Psychic hangover is bothersome, but not dangerous. -->
+  <PsychicHangover.description>Một dư chấn của nhiệt thần kinh. Cảm giác nôn nao tâm linh tuy gây khó chịu nhưng không nguy hiểm.</PsychicHangover.description>
+  <!-- EN: a psychic hangover -->
+  <PsychicHangover.labelNoun>một cơn nôn nao tâm linh</PsychicHangover.labelNoun>
+  <!-- EN: forming -->
+  <PsychicHangover.stages.forming.label>đang hình thành</PsychicHangover.stages.forming.label>
+  <!-- EN: buzzing -->
+  <PsychicHangover.stages.buzzing.label>ong ong đầu óc</PsychicHangover.stages.buzzing.label>
+  
+  <!-- EN: psychic invisibility -->
+  <PsychicInvisibility.label>tàng hình tâm linh</PsychicInvisibility.label>
+  <!-- EN: Psychically-induced invisibility. This actually affects others nearby, making their brains unable to perceive the sight of this individual, even if the eyes are unaffected. -->
+  <PsychicInvisibility.description>Trạng thái tàng hình tạo ra bằng năng lực tâm linh. Thực chất hiệu ứng này tác động lên những người xung quanh, khiến não bộ của họ không thể nhận thức được hình ảnh của cá thể này dù đôi mắt không hề bị ảnh hưởng.</PsychicInvisibility.description>
+  
+  <!-- EN: psychic shock -->
+  <PsychicShock.label>sốc tâm linh</PsychicShock.label>
+  <!-- EN: A state of psychic chaos in the brain and mind. Caused by psychic attacks or critical level of neural heat, this effect is debilitating until it wears off. -->
+  <PsychicShock.description>Trạng thái hỗn loạn tâm linh trong não bộ và tâm trí. Gây ra bởi các đòn tấn công tâm linh hoặc mức nhiệt thần kinh chạm ngưỡng nguy hiểm, hiệu ứng này khiến nạn nhân suy kiệt cho đến khi tan biến.</PsychicShock.description>
+  <!-- EN: a psychic shock -->
+  <PsychicShock.labelNoun>một cú sốc tâm linh</PsychicShock.labelNoun>
+  
+  <!-- EN: resurrection sickness -->
+  <ResurrectionSickness.label>di chứng hồi sinh</ResurrectionSickness.label>
+  <!-- EN: After-effects of resurrection. Artificially-restarted body processes take time to rebalance themselves. -->
+  <ResurrectionSickness.description>Dư chấn sau khi hồi sinh. Các quá trình sinh học trong cơ thể được khởi động lại một cách nhân tạo cần thời gian để tự cân bằng trở lại.</ResurrectionSickness.description>
+  
+  <!-- EN: toxic buildup -->
+  <ToxicBuildup.label>tích tụ độc tố</ToxicBuildup.label>
+  <!-- EN: Poison in the bloodstream. This can come from various sources, including environmental toxins, venomous bites, or poisoned weapons.\n\nAt high doses, toxic buildup is lethal. Even at low doses, it can generate cancers.\n\nIf a creature dies with toxic buildup, there's a chance that they cannot be eaten. The higher the toxic buildup, the higher the chance. -->
+  <ToxicBuildup.description>Chất độc trong máu. Tình trạng này có thể bắt nguồn từ nhiều nguyên nhân, bao gồm độc tố môi trường, vết cắn có nọc độc hoặc vũ khí tẩm độc.\n\nỞ liều lượng cao, tích tụ độc tố sẽ gây chết người. Ngay cả ở liều lượng thấp, nó cũng có thể gây ra ung thư.\n\nNếu một sinh vật chết khi đang bị tích tụ độc tố, có khả năng thịt của chúng sẽ không thể ăn được. Mức tích tụ độc tố càng cao thì khả năng này càng lớn.</ToxicBuildup.description>
+  <!-- EN: {PAWN_nameDef} is showing early signs of toxic buildup. Keep {PAWN_objective} away from sources of toxins. -->
+  <ToxicBuildup.comps.HediffComp_SurgeryInspectable.surgicalDetectionDesc>{PAWN_nameDef} đang xuất hiện những dấu hiệu sớm của tình trạng tích tụ độc tố. Hãy giữ {PAWN_objective} tránh xa các nguồn độc.</ToxicBuildup.comps.HediffComp_SurgeryInspectable.surgicalDetectionDesc>
+  <!-- EN: initial -->
+  <ToxicBuildup.stages.initial-0.label>khởi phát</ToxicBuildup.stages.initial-0.label>
+  <!-- EN: initial -->
+  <ToxicBuildup.stages.initial-1.label>khởi phát</ToxicBuildup.stages.initial-1.label>
+  <!-- EN: minor -->
+  <ToxicBuildup.stages.minor.label>nhẹ</ToxicBuildup.stages.minor.label>
+  <!-- EN: moderate -->
+  <ToxicBuildup.stages.moderate.label>vừa</ToxicBuildup.stages.moderate.label>
+  <!-- EN: serious -->
+  <ToxicBuildup.stages.serious.label>nghiêm trọng</ToxicBuildup.stages.serious.label>
+  <!-- EN: extreme -->
+  <ToxicBuildup.stages.extreme.label>cực độ</ToxicBuildup.stages.extreme.label>
+  
+</LanguageData>

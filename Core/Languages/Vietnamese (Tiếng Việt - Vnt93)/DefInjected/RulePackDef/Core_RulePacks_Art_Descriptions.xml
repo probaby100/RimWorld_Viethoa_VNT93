@@ -1,0 +1,375 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+<!-- EN:
+    <li>r_art_description->[physical_description_root] [context_sentence]</li>
+    <li>circumstance_group->[circumstance_phrase]</li>
+    <li>desc_sentence_group->[desc_sentence] [style_group]</li>
+    <li>context_sentence->This [depiction] refers to [tale_noun] on [DATE].</li>
+    <li>context_sentence->This [depiction] relates to [tale_noun] on [DATE].</li>
+    <li>context_sentence->This [depiction] tells the story of [tale_noun] on [DATE].</li>
+  -->
+  <ArtDescriptionRoot_HasTale.rulePack.rulesStrings>
+    <li>r_art_description->[physical_description_root] [context_sentence]</li>
+    <li>circumstance_group->[circumstance_phrase]</li>
+    <li>desc_sentence_group->[desc_sentence] [style_group]</li>
+    <li>context_sentence->[depiction] này nhắc đến [tale_noun] vào [DATE].</li>
+    <li>context_sentence->[depiction] này liên quan đến [tale_noun] vào [DATE].</li>
+    <li>context_sentence->[depiction] này kể lại câu chuyện về [tale_noun] vào [DATE].</li>
+  </ArtDescriptionRoot_HasTale.rulePack.rulesStrings>
+  
+  <!-- EN:
+    <li>r_art_description->[physical_description_root]</li>
+    <li>desc_sentence_group->[style_group]</li>
+  -->
+  <ArtDescriptionRoot_Taleless.rulePack.rulesStrings>
+    <li>r_art_description->[physical_description_root]</li>
+    <li>desc_sentence_group->[style_group]</li>
+  </ArtDescriptionRoot_Taleless.rulePack.rulesStrings>
+<!-- EN:
+    <li>style_group->[artextra_clause]. [style_clause].</li>
+    <li>style_group->[style_clause]. [artconjunction] [artextra_clause].</li>
+    <li>style_group->[style_clause].</li>
+    <li>style_group->[artextra_clause].</li>
+    <li>style_group-></li>
+    <li>artconjunction(p=6)-></li>
+    <li>artconjunction->as an interesting contrast,</li>
+    <li>artconjunction->rounding out the work,</li>
+    <li>artconjunction->in addition to that,</li>
+    <li>artconjunction->strikingly,</li>
+    <li>artconjunction->provocatively,</li>
+    <li>artconjunction->unusually for this kind of work,</li>
+    <li>artconjunction->though few would expect it,</li>
+    <li>artconjunction->besides that,</li>
+    <li>artextra_clause->the image is bordered by [subimageplural]</li>
+    <li>artextra_clause->at the edge of the image are [subimageplural]</li>
+    <li>artextra_clause->there is [subimagesingle] [side_position]</li>
+    <li>artextra_clause->the subjects are in front of [subimageany]</li>
+    <li>artextra_clause->the lower part of the image is dominated by [subimageany]</li>
+    <li>artextra_clause->the scene takes place in the middle of a [Community]</li>
+    <li>artextra_clause->the scene takes place on the outskirts of a [Community]</li>
+    <li>artextra_clause->the scene takes place inside a [Community] built near a [TerrainFeature]</li>
+    <li>artextra_clause->a [Character] [idles] [side_position]</li>
+    <li>artextra_clause->a [pawn_adj] [Character] [idles] [side_position]</li>
+    <li>artextra_clause->[Quantity_adjphrase] [Character]s appear [side_position]</li>
+    <li>artextra_clause->[Quantity_adjphrase] [pawn_adj] [Character]s appear [side_position]</li>
+    <li>artextra_clause->a [Animal] [idles] [side_position]</li>
+    <li>artextra_clause->if you squint your eyes, the [composition] composition of the image reveals the outline of [subimageany]</li>
+    <li>artextra_clause->the [emotional_expression] head of a [pawn_adj] [PersonJob] watches over all</li>
+    <li>artextra_clause->a [pawn_adj] [PersonJob] watches over all while [emotional_expression]</li>
+    <li>artextra_clause->the head of a [pawn_adj] [PersonJob] watches over all</li>
+    <li>artextra_clause->the whole image is depicted by the careful arrangement of [subimageplural]</li>
+    <li>subimageany->[subimagesingle]</li>
+    <li>subimageany->[subimageplural]</li>
+    <li>subimagesingle(p=4)->a [Character]</li>
+    <li>subimagesingle->a [TerrainFeature]</li>
+    <li>subimagesingle->a [Community]</li>
+    <li>subimagesingle->a [TreeType] tree</li>
+    <li>subimagesingle->a [Vegetable]</li>
+    <li>subimagesingle->a [AnimalGroup] of [Animal]s</li>
+    <li>subimageplural(p=3)->[Quantity_adjphrase] [Character]s</li>
+    <li>subimageplural->[Quantity_adjphrase] [Vegetable]s</li>
+    <li>subimageplural->[Quantity_adjphrase] [Shape]s</li>
+    <li>pawn_adj->dead</li>
+    <li>pawn_adj->dying</li>
+    <li>pawn_adj->injured</li>
+    <li>pawn_adj->sleeping</li>
+    <li>pawn_adj->standing</li>
+    <li>pawn_adj->sitting</li>
+    <li>pawn_adj->crazy</li>
+    <li>pawn_adj->young</li>
+    <li>pawn_adj->old</li>
+    <li>pawn_adj->[Gore]-covered</li>
+    <li>pawn_adj->filthy</li>
+    <li>pawn_adj->[Apparel]-wearing</li>
+    <li>pawn_adj->[Weapon]-wielding</li>
+    <li>pawn_adj->[Vegetable]-eating</li>
+    <li>emotional_expression->smiling</li>
+    <li>emotional_expression->frowning</li>
+    <li>emotional_expression->scowling</li>
+    <li>emotional_expression->laughing</li>
+    <li>emotional_expression->staring</li>
+    <li>emotional_expression->crying</li>
+    <li>emotional_expression->screaming</li>
+    <li>emotional_expression->overjoyed</li>
+    <li>idles->sits</li>
+    <li>idles->stands</li>
+    <li>idles->waits</li>
+    <li>idles->smiles</li>
+    <li>idles->lies</li>
+    <li>idles->poses</li>
+    <li>idles->appears</li>
+    <li>idles->is shown</li>
+    <li>idles->fades in</li>
+    <li>idles->floats</li>
+    <li>side_position->off to one side</li>
+    <li>side_position->in the background</li>
+    <li>side_position->in the distance</li>
+    <li>side_position->in the lower part of the image</li>
+    <li>side_position->in the upper part of the image</li>
+    <li>side_position->to the left of the main scene</li>
+    <li>side_position->to the right of the main scene</li>
+    <li>side_position->near the edge of the image</li>
+    <li>side_position->near the main subject</li>
+    <li>side_position->far from the main subject</li>
+    <li>side_position->beneath the main subject</li>
+    <li>side_position->behind the focal point</li>
+    <li>style_clause(p=4)->the work [symbolizes] [ConceptAny]</li>
+    <li>artextra_clause->[subimagesingle] [side_position] [symbolizes] [ConceptAny]</li>
+    <li>style_clause->the work is infused with the idea of [ConceptAny] and is done in a [artstyle_adj] style</li>
+    <li>style_clause->the work is executed in a [artstyle_adj] style</li>
+    <li>style_clause->the [artstyle_adj] style of the central scene clashes with the [artstyle_adj] depiction of the background</li>
+    <li>style_clause->the work has a [artstyle_adj] feeling and a [composition] structure</li>
+    <li>style_clause->the overall composition is [composition]</li>
+    <li>style_clause->the style is [artstyle_adj] with [artstyle_adj] elements</li>
+    <li>style_clause->the image somehow expresses both [ConceptAny] and [ConceptAny]</li>
+    <li>style_clause->the image contrasts [ConceptAny] with [ConceptAny]</li>
+    <li>style_clause->the [composition] structure of the image almost conflicts with its [artstyle_adj] style</li>
+    <li>style_clause->the work is shaded in hues of [Color] and [Color]</li>
+    <li>style_clause->almost every shape in the image seems to be [composition]</li>
+    <li>symbolizes->symbolizes</li>
+    <li>symbolizes->seems to symbolize</li>
+    <li>symbolizes->represents</li>
+    <li>symbolizes->seems to represent</li>
+    <li>symbolizes->seems to express</li>
+    <li>symbolizes->reminds the viewer of</li>
+    <li>symbolizes->conveys the emotions of</li>
+    <li>symbolizes->makes the viewer think of</li>
+    <li>symbolizes->represents the artist's</li>
+    <li>symbolizes->suggests the concept of</li>
+    <li>depicts->depicts</li>
+    <li>depicts->shows</li>
+    <li>depicts->portrays</li>
+    <li>depicts->resembles</li>
+    <li>depicts->illustrates</li>
+    <li>depicts->represents</li>
+    <li>depicts->is shaped like</li>
+    <li>depiction->depiction</li>
+    <li>depiction->image</li>
+    <li>depiction->portrayal</li>
+    <li>depiction->representation</li>
+    <li>depiction->illustration</li>
+    <li>depiction->artwork</li>
+    <li>composition->triangular</li>
+    <li>composition->rectangular</li>
+    <li>composition->square</li>
+    <li>composition->unbalanced</li>
+    <li>composition->well-balanced</li>
+    <li>composition->dynamic</li>
+    <li>composition->static</li>
+    <li>composition->vertical</li>
+    <li>composition->horizontal</li>
+    <li>composition->focused</li>
+    <li>artstyle_adj->unoriginal</li>
+    <li>artstyle_adj->simple</li>
+    <li>artstyle_adj->complex and realistic</li>
+    <li>artstyle_adj->surrealistic</li>
+    <li>artstyle_adj->classical</li>
+    <li>artstyle_adj->modern</li>
+    <li>artstyle_adj->symbolic</li>
+    <li>artstyle_adj->amateurish yet attractive</li>
+    <li>artstyle_adj->detail-oriented</li>
+    <li>artstyle_adj->blocky</li>
+    <li>artstyle_adj->cubist</li>
+    <li>artstyle_adj->impressionistic</li>
+    <li>artstyle_adj->expressionistic</li>
+    <li>artstyle_adj->photographic</li>
+    <li>artstyle_adj->baroque</li>
+    <li>artstyle_adj->dadaist</li>
+    <li>artstyle_adj->glitch-art</li>
+    <li>artstyle_adj->pixelated</li>
+    <li>artstyle_adj->fauvist</li>
+    <li>artstyle_adj->folksy</li>
+    <li>artstyle_adj->figurative</li>
+    <li>artstyle_adj->sinuous</li>
+    <li>artstyle_adj->geometric</li>
+    <li>artstyle_adj->abstract</li>
+    <li>artstyle_adj->hyper-realistic</li>
+    <li>artstyle_adj->pop art</li>
+    <li>artstyle_adj->minimalistic</li>
+    <li>artstyle_adj->neoclassical</li>
+    <li>artstyle_adj->cel-shaded</li>
+    <li>artstyle_adj->post-impressionistic</li>
+    <li>artstyle_adj->purist</li>
+    <li>artstyle_adj->rococo</li>
+    <li>artstyle_adj->romanesque</li>
+    <li>artstyle_adj->romantic</li>
+    <li>artstyle_adj->graffiti-like</li>
+    <li>artstyle_adj->erotic</li>
+    <li>artstyle_adj->sensual</li>
+    <li>artstyle_adj->heartfelt</li>
+  -->
+  <ArtDescriptionUtility_Global.rulePack.rulesStrings>
+    <li>style_group->[artextra_clause]. [style_clause].</li>
+    <li>style_group->[style_clause]. [artconjunction] [artextra_clause].</li>
+    <li>style_group->[style_clause].</li>
+    <li>style_group->[artextra_clause].</li>
+    <li>style_group-></li>
+    <li>artconjunction(p=6)-></li>
+    <li>artconjunction->như một sự tương phản thú vị,</li>
+    <li>artconjunction->góp phần hoàn thiện tác phẩm,</li>
+    <li>artconjunction->ngoài ra,</li>
+    <li>artconjunction->đáng kinh ngạc là,</li>
+    <li>artconjunction->đầy khiêu khích,</li>
+    <li>artconjunction->khác với thông lệ của thể loại này,</li>
+    <li>artconjunction->dù ít ai ngờ tới,</li>
+    <li>artconjunction->bên cạnh đó,</li>
+    <li>artextra_clause->viền quanh bức hình là [subimageplural]</li>
+    <li>artextra_clause->nơi rìa bức hình có [subimageplural]</li>
+    <li>artextra_clause->có [subimagesingle] [side_position]</li>
+    <li>artextra_clause->các nhân vật chính đứng phía trước [subimageany]</li>
+    <li>artextra_clause->[subimageany] chiếm trọn phần dưới của bức hình</li>
+    <li>artextra_clause->cảnh tượng diễn ra ngay giữa một [Community]</li>
+    <li>artextra_clause->cảnh tượng diễn ra ở vùng ngoại ô một [Community]</li>
+    <li>artextra_clause->cảnh tượng diễn ra bên trong một [Community] xây gần một [TerrainFeature]</li>
+    <li>artextra_clause->một [Character] [idles] [side_position]</li>
+    <li>artextra_clause->một [Character] [pawn_adj] [idles] [side_position]</li>
+    <li>artextra_clause->[Quantity_adjphrase] [Character] xuất hiện [side_position]</li>
+    <li>artextra_clause->[Quantity_adjphrase] [Character] [pawn_adj] xuất hiện [side_position]</li>
+    <li>artextra_clause->một con [Animal] [idles] [side_position]</li>
+    <li>artextra_clause->nếu nheo mắt lại, bố cục [composition] của bức hình sẽ hé lộ đường nét của [subimageany]</li>
+    <li>artextra_clause->gương mặt [emotional_expression] của một [PersonJob] [pawn_adj] dõi theo tất cả</li>
+    <li>artextra_clause->một [PersonJob] [pawn_adj] vừa [emotional_expression] vừa dõi theo tất cả</li>
+    <li>artextra_clause->đầu của một [PersonJob] [pawn_adj] dõi theo tất cả</li>
+    <li>artextra_clause->toàn bộ bức hình hiện lên từ sự sắp đặt tỉ mỉ các [subimageplural]</li>
+    <li>subimageany->[subimagesingle]</li>
+    <li>subimageany->[subimageplural]</li>
+    <li>subimagesingle(p=4)->một [Character]</li>
+    <li>subimagesingle->một [TerrainFeature]</li>
+    <li>subimagesingle->một [Community]</li>
+    <li>subimagesingle->một cây [TreeType]</li>
+    <li>subimagesingle->một [Vegetable]</li>
+    <li>subimagesingle->một [AnimalGroup] [Animal]</li>
+    <li>subimageplural(p=3)->[Quantity_adjphrase] [Character]</li>
+    <li>subimageplural->[Quantity_adjphrase] [Vegetable]</li>
+    <li>subimageplural->[Quantity_adjphrase] [Shape]</li>
+    <li>pawn_adj->đã chết</li>
+    <li>pawn_adj->đang hấp hối</li>
+    <li>pawn_adj->bị thương</li>
+    <li>pawn_adj->đang ngủ</li>
+    <li>pawn_adj->đang đứng</li>
+    <li>pawn_adj->đang ngồi</li>
+    <li>pawn_adj->điên loạn</li>
+    <li>pawn_adj->trẻ tuổi</li>
+    <li>pawn_adj->già nua</li>
+    <li>pawn_adj->bê bết [Gore]</li>
+    <li>pawn_adj->dơ bẩn</li>
+    <li>pawn_adj->mặc [Apparel]</li>
+    <li>pawn_adj->cầm [Weapon]</li>
+    <li>pawn_adj->đang ăn [Vegetable]</li>
+    <li>emotional_expression->mỉm cười</li>
+    <li>emotional_expression->cau mày</li>
+    <li>emotional_expression->nhăn nhó giận dữ</li>
+    <li>emotional_expression->cười vang</li>
+    <li>emotional_expression->nhìn chằm chằm</li>
+    <li>emotional_expression->bật khóc</li>
+    <li>emotional_expression->gào thét</li>
+    <li>emotional_expression->vui sướng tột độ</li>
+    <li>idles->ngồi</li>
+    <li>idles->đứng</li>
+    <li>idles->chờ đợi</li>
+    <li>idles->mỉm cười</li>
+    <li>idles->nằm</li>
+    <li>idles->tạo dáng</li>
+    <li>idles->xuất hiện</li>
+    <li>idles->hiện ra</li>
+    <li>idles->hiện dần lên</li>
+    <li>idles->lơ lửng</li>
+    <li>side_position->ở một bên</li>
+    <li>side_position->trong phần nền</li>
+    <li>side_position->nơi xa xăm</li>
+    <li>side_position->ở phần dưới bức hình</li>
+    <li>side_position->ở phần trên bức hình</li>
+    <li>side_position->bên trái khung cảnh chính</li>
+    <li>side_position->bên phải khung cảnh chính</li>
+    <li>side_position->gần rìa bức hình</li>
+    <li>side_position->gần chủ thể chính</li>
+    <li>side_position->cách xa chủ thể chính</li>
+    <li>side_position->bên dưới chủ thể chính</li>
+    <li>side_position->phía sau tâm điểm</li>
+    <li>style_clause(p=4)->tác phẩm [symbolizes] [ConceptAny]</li>
+    <li>artextra_clause->[subimagesingle] [side_position] [symbolizes] [ConceptAny]</li>
+    <li>style_clause->tác phẩm thấm đẫm ý niệm [ConceptAny] và mang phong cách [artstyle_adj]</li>
+    <li>style_clause->tác phẩm thể hiện theo phong cách [artstyle_adj]</li>
+    <li>style_clause->phong cách [artstyle_adj] của cảnh trung tâm đối chọi với nét vẽ [artstyle_adj] ở phần nền</li>
+    <li>style_clause->tác phẩm mang cảm giác [artstyle_adj] cùng kết cấu [composition]</li>
+    <li>style_clause->bố cục tổng thể mang dáng dấp [composition]</li>
+    <li>style_clause->phong cách thiên về [artstyle_adj] pha lẫn các chi tiết [artstyle_adj]</li>
+    <li>style_clause->bằng cách nào đó bức hình bộc lộ cả [ConceptAny] lẫn [ConceptAny]</li>
+    <li>style_clause->bức hình tạo nên sự tương phản giữa [ConceptAny] với [ConceptAny]</li>
+    <li>style_clause->kết cấu [composition] của bức hình gần như xung đột với phong cách [artstyle_adj] của nó</li>
+    <li>style_clause->tác phẩm dùng gam màu [Color] và [Color] để đánh bóng</li>
+    <li>style_clause->gần như mọi hình khối trong bức hình đều mang nét [composition]</li>
+    <li>symbolizes->tượng trưng cho</li>
+    <li>symbolizes->dường như tượng trưng cho</li>
+    <li>symbolizes->đại diện cho</li>
+    <li>symbolizes->dường như đại diện cho</li>
+    <li>symbolizes->dường như bộc lộ</li>
+    <li>symbolizes->gợi cho người xem nhớ đến</li>
+    <li>symbolizes->truyền tải cảm xúc về</li>
+    <li>symbolizes->khiến người xem nghĩ đến</li>
+    <li>symbolizes->thể hiện góc nhìn nghệ sĩ về</li>
+    <li>symbolizes->hé lộ khái niệm về</li>
+    <li>depicts->khắc họa</li>
+    <li>depicts->trình bày</li>
+    <li>depicts->miêu tả</li>
+    <li>depicts->trông giống</li>
+    <li>depicts->minh họa</li>
+    <li>depicts->tái hiện</li>
+    <li>depicts->mang hình dáng của</li>
+    <li>depiction->hình khắc họa</li>
+    <li>depiction->bức hình</li>
+    <li>depiction->bức chân dung</li>
+    <li>depiction->hình tượng</li>
+    <li>depiction->bức minh họa</li>
+    <li>depiction->tác phẩm nghệ thuật</li>
+    <li>composition->tam giác</li>
+    <li>composition->chữ nhật</li>
+    <li>composition->hình vuông</li>
+    <li>composition->mất cân bằng</li>
+    <li>composition->cân đối</li>
+    <li>composition->năng động</li>
+    <li>composition->tĩnh tại</li>
+    <li>composition->chiều dọc</li>
+    <li>composition->chiều ngang</li>
+    <li>composition->tập trung</li>
+    <li>artstyle_adj->sáo rỗng</li>
+    <li>artstyle_adj->đơn giản</li>
+    <li>artstyle_adj->phức tạp mà chân thực</li>
+    <li>artstyle_adj->siêu thực</li>
+    <li>artstyle_adj->cổ điển</li>
+    <li>artstyle_adj->hiện đại</li>
+    <li>artstyle_adj->tượng trưng</li>
+    <li>artstyle_adj->nghiệp dư nhưng cuốn hút</li>
+    <li>artstyle_adj->tỉ mỉ từng chi tiết</li>
+    <li>artstyle_adj->góc cạnh</li>
+    <li>artstyle_adj->lập thể</li>
+    <li>artstyle_adj->ấn tượng</li>
+    <li>artstyle_adj->biểu hiện</li>
+    <li>artstyle_adj->như ảnh chụp</li>
+    <li>artstyle_adj->Baroque cầu kỳ</li>
+    <li>artstyle_adj->chủ nghĩa Dada</li>
+    <li>artstyle_adj->nhiễu kỹ thuật số</li>
+    <li>artstyle_adj->điểm ảnh</li>
+    <li>artstyle_adj->dã thú</li>
+    <li>artstyle_adj->dân dã</li>
+    <li>artstyle_adj->tạo hình</li>
+    <li>artstyle_adj->uốn lượn</li>
+    <li>artstyle_adj->hình học</li>
+    <li>artstyle_adj->trừu tượng</li>
+    <li>artstyle_adj->siêu tả thực</li>
+    <li>artstyle_adj->nghệ thuật đại chúng</li>
+    <li>artstyle_adj->tối giản</li>
+    <li>artstyle_adj->tân cổ điển</li>
+    <li>artstyle_adj->đổ bóng hoạt họa</li>
+    <li>artstyle_adj->hậu ấn tượng</li>
+    <li>artstyle_adj->thuần khiết</li>
+    <li>artstyle_adj->hoa mỹ Rococo</li>
+    <li>artstyle_adj->kiểu La Mã cổ</li>
+    <li>artstyle_adj->lãng mạn</li>
+    <li>artstyle_adj->phun sơn đường phố</li>
+    <li>artstyle_adj->khêu gợi</li>
+    <li>artstyle_adj->gợi cảm</li>
+    <li>artstyle_adj->chân thành sâu sắc</li>
+  </ArtDescriptionUtility_Global.rulePack.rulesStrings>
+  
+</LanguageData>

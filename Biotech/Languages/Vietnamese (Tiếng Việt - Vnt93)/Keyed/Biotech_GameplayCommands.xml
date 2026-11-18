@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+<!-- EN: Auto-repair -->
+  <CommandAutoRepair>Tự động sửa chữa</CommandAutoRepair>
+  <!-- EN: If active, a mechanitor will automatically repair this mechanoid. Repairing a mechanoid drains its energy. -->
+  <CommandAutoRepairDesc>Nếu bật, người điều khiển robot cơ giới sẽ tự động sửa chữa robot cơ giới này. Việc sửa chữa robot cơ giới sẽ tiêu hao năng lượng của nó.</CommandAutoRepairDesc>
+
+  <!-- EN: {0_labelShort} is deathresting. -->
+  <CommandDisabledDeathresting>{0_labelShort} đang Ngủ Đông Hồi Huyết.</CommandDisabledDeathresting>
+
+  <!-- EN: Cancel vatgrowth -->
+  <CommandCancelGrowth>Hủy nuôi tăng trưởng</CommandCancelGrowth>
+  <!-- EN: Cancel vatgrowth for the current occupant. The occupant will be ejected. -->
+  <CommandCancelGrowthDesc>Hủy quá trình nuôi tăng trưởng đối với người đang ở trong bồn. Người đó sẽ được đẩy ra ngoài.</CommandCancelGrowthDesc>
+
+  <!-- EN: Select overseer -->
+  <CommandSelectOverseer>Chọn người điều khiển</CommandSelectOverseer>
+  <!-- EN: Select the mechanitor who is the overseer of this mech. -->
+  <CommandSelectOverseerDesc>Chọn người điều khiển robot cơ giới đang phụ trách robot cơ giới này.</CommandSelectOverseerDesc>
+  <!-- EN: No overseer. -->
+  <CommandSelectOverseerDisabledDesc>Không có người điều khiển.</CommandSelectOverseerDisabledDesc>
+
+  <!-- EN: Cancel extraction -->
+  <CommandCancelExtraction>Hủy trích xuất</CommandCancelExtraction>
+  <!-- EN: Cancel the extraction process. The contained person will be ejected. -->
+  <CommandCancelExtractionDesc>Hủy quá trình trích xuất. Người đang ở bên trong sẽ được đẩy ra ngoài.</CommandCancelExtractionDesc>
+
+  <!-- EN: Summon mech threat... -->
+  <CommandCallBossgroup>Triệu gọi mối đe dọa cơ giới...</CommandCallBossgroup>
+  <!-- EN: Summon an enemy leader mechanoid along with escorts.\n\nIf you defeat the leader mechanoid, it will drop a special chip which you can use to advance your own mechanoid technology.\n\nThere are three leader mechanoid types, each summoned a different way, each dropping a different type of chip. -->
+  <CommandCallBossgroupDesc>Triệu gọi một robot cơ giới thủ lĩnh địch cùng đội hộ tống.\n\nNếu đánh bại robot cơ giới thủ lĩnh, nó sẽ rơi ra một con chip đặc biệt giúp bạn nâng cao công nghệ robot cơ giới của mình.\n\nCó ba loại robot cơ giới thủ lĩnh, mỗi loại được triệu gọi theo một cách khác nhau và rơi ra một loại chip khác nhau.</CommandCallBossgroupDesc>
+
+  <!-- EN: Toggle auto load {0} -->
+  <CommandAutoLoad>Bật/tắt tự động nạp {0}</CommandAutoLoad>
+  <!-- EN: If active, colonists will automatically load this with {0}. -->
+  <CommandAutoLoadDesc>Nếu bật, người định cư sẽ tự động nạp {0} vào đây.</CommandAutoLoadDesc>
+
+  <!-- EN: Eject contents -->
+  <CommandEjectContents>Đẩy toàn bộ ra ngoài</CommandEjectContents>
+  <!-- EN: Eject all contained {0} onto the ground. -->
+  <CommandEjectContentsDesc>Đẩy toàn bộ {0} đang chứa bên trong xuống mặt đất.</CommandEjectContentsDesc>
+
+  <!-- EN: Select all mechs -->
+  <CommandSelectAllMechs>Chọn tất cả robot cơ giới</CommandSelectAllMechs>
+  <!-- EN: Select all mechanoids controlled by this mechanitor. -->
+  <CommandSelectAllMechsDesc>Chọn tất cả robot cơ giới do người điều khiển robot cơ giới này chỉ huy.</CommandSelectAllMechsDesc>
+
+  <!-- EN: Turret enabled -->
+  <CommandToggleTurret>Bật ụ súng</CommandToggleTurret>
+  <!-- EN: Toggle turret being able to fire at will.\n\nWhen disabled, the turret will not automatically fire. This is useful while sneaking up on enemies. -->
+  <CommandToggleTurretDesc>Bật hoặc tắt khả năng tự do khai hỏa của ụ súng.\n\nKhi tắt, ụ súng sẽ không tự động bắn. Điều này rất hữu ích khi đang lén lút tiếp cận kẻ địch.</CommandToggleTurretDesc>
+
+  <!-- EN: Cancel scan -->
+  <CommandCancelSubcoreScan>Hủy quét</CommandCancelSubcoreScan>
+  <!-- EN: Cancel the scan process. The contained person will be ejected. -->
+  <CommandCancelSubcoreScanDesc>Hủy quá trình quét. Người đang ở bên trong sẽ được đẩy ra ngoài.</CommandCancelSubcoreScanDesc>
+
+  <!-- EN: Force xenogerm implantation -->
+  <ForceXenogermImplantation>Cưỡng chế cấy phôi gen</ForceXenogermImplantation>
+  <!-- EN: Force this person to implant their xenogenes into another individual using a special injector organ. If this person's genes are currently regrowing, they will die in the process.\n\nWhen implanted, a xenogerm will overwrite the target's xenogenes. Germline genes will be unaffected. -->
+  <ForceXenogermImplantationDesc>Buộc người này dùng cơ quan tiêm cấy đặc biệt để cấy các gen ngoại sinh của họ vào một cá thể khác. Nếu các gen của người này hiện đang trong quá trình tái sinh, họ sẽ chết khi thực hiện việc này.\n\nKhi được cấy ghép, phôi gen cấy ghép sẽ ghi đè lên các gen ngoại sinh của mục tiêu. Các gen nội sinh dòng mầm sẽ không bị ảnh hưởng.</ForceXenogermImplantationDesc>
+</LanguageData>

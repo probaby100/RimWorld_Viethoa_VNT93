@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+<!-- EN: paralytic abasia -->
+  <Abasia.label>bại liệt thần kinh</Abasia.label>
+  <!-- EN: A condition that makes a person unable to walk by interfering with the motor cortex. After enough time, patients recover naturally as the brain rewires itself, but the process is slow. There is also a chance of a lucky early recovery. This illness can be completely cured with a special procedure, but the procedure requires large amounts of glitterworld medicine. -->
+  <Abasia.description>Một tình trạng khiến người bệnh không thể đi lại do ảnh hưởng tới vùng vỏ não vận động. Sau đủ thời gian, bệnh nhân sẽ tự hồi phục khi não bộ tái kết nối các mạch thần kinh, nhưng quá trình này diễn ra rất chậm. Cũng có khả năng may mắn hồi phục sớm. Căn bệnh này có thể được chữa khỏi hoàn toàn bằng một thủ thuật đặc biệt, nhưng ca phẫu thuật đòi hỏi lượng lớn thuốc y tế tối tân.</Abasia.description>
+  <!-- EN: A neurological condition that makes a person unable to walk. Patients recover naturally but the process is slow. -->
+  <Abasia.descriptionShort>Một chứng bệnh thần kinh khiến người bệnh không thể đi lại. Bệnh nhân tự hồi phục nhưng quá trình diễn ra rất chậm.</Abasia.descriptionShort>
+  
+  <!-- EN: blood rot -->
+  <BloodRot.label>hoại huyết</BloodRot.label>
+  <!-- EN: A slow-growing bacterial disease. The bacteria have little effect on the victim during their growing phase, but upon reaching saturation levels will induce a toxin storm that leads to immediate death.\n\nThe body's immune system will clear blood rot eventually, so the standard treatment is to use normal medicine to suppress it until that happens. Glitterworld doctors can use a massive mechanite dose to clear the infection immediately, but it is expensive. -->
+  <BloodRot.description>Một căn bệnh do vi khuẩn phát triển chậm. Trong giai đoạn sinh sôi, vi khuẩn ít gây ảnh hưởng lên nạn nhân, nhưng khi đạt đến ngưỡng bão hòa, chúng sẽ kích hoạt một cơn bão độc tố dẫn đến cái chết ngay lập tức.\n\nHệ miễn dịch của cơ thể cuối cùng sẽ loại bỏ được bệnh hoại huyết, vì vậy phác đồ điều trị tiêu chuẩn là dùng thuốc y tế thông thường để kìm hãm bệnh cho đến lúc đó. Các bác sĩ ở thế giới hào nhoáng có thể dùng một liều hạt nano cực lớn để dứt điểm ca nhiễm ngay lập tức, nhưng chi phí rất đắt đỏ.</BloodRot.description>
+  <!-- EN: A slow-growing bacterial disease. Upon reaching full saturation, it will kill the affected individual. -->
+  <BloodRot.descriptionShort>Một căn bệnh vi khuẩn phát triển chậm. Khi đạt mức bão hòa hoàn toàn, bệnh sẽ giết chết người mắc.</BloodRot.descriptionShort>
+  <!-- EN: minor -->
+  <BloodRot.stages.minor.label>nhẹ</BloodRot.stages.minor.label>
+  <!-- EN: major -->
+  <BloodRot.stages.major.label>nặng</BloodRot.stages.major.label>
+  <!-- EN: extreme -->
+  <BloodRot.stages.extreme.label>cực độ</BloodRot.stages.extreme.label>
+  
+</LanguageData>

@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+<!-- EN: grav nausea -->
+  <GravNausea.letterLabel>buồn nôn trọng lực</GravNausea.letterLabel>
+  <!-- EN: While landing {GRAVSHIP}, {PILOT_nameDef} was forced to do an emergency maneuver, resulting in an intense and prolonged deceleration. The experience has left your colonists feeling extremely nauseous. The effects will quickly fade. -->
+  <GravNausea.letterText>Trong lúc hạ cánh {GRAVSHIP}, {PILOT_nameDef} buộc phải thực hiện một thao tác cơ động khẩn cấp, gây ra sự giảm tốc đột ngột và kéo dài. Trải nghiệm này khiến dân thuộc địa của bạn cảm thấy vô cùng buồn nôn. Tác động này sẽ nhanh chóng qua đi.</GravNausea.letterText>
+  
+  <!-- EN: minor gravship crash -->
+  <MinorGravshipCrash.letterLabel>tai nạn đáp nhẹ tàu phản trọng lực</MinorGravshipCrash.letterLabel>
+  <!-- EN: While landing {GRAVSHIP}, {PILOT_nameDef} accidentally disengaged the grav engine too early, causing the gravship to free-fall for several feet. Some buildings on the gravship have sustained light damage from the crash. -->
+  <MinorGravshipCrash.letterText>Trong lúc hạ cánh {GRAVSHIP}, {PILOT_nameDef} đã vô tình ngắt động cơ phản trọng lực quá sớm, khiến tàu phản trọng lực rơi tự do một đoạn ngắn. Một số công trình trên tàu đã bị hư hại nhẹ do cú va chạm.</MinorGravshipCrash.letterText>
+  
+  <!-- EN: overheated grav engine -->
+  <OverheatedGravEngine.letterLabel>động cơ phản trọng lực quá nhiệt</OverheatedGravEngine.letterLabel>
+  <!-- EN: While landing {GRAVSHIP}, {PILOT_nameDef} over-engaged the grav engine, causing it to overheat. The grav engine will take longer than normal to cool down. In the meantime, the gravship can't be launched. -->
+  <OverheatedGravEngine.letterText>Trong lúc hạ cánh {GRAVSHIP}, {PILOT_nameDef} đã đẩy công suất động cơ phản trọng lực lên quá mức, khiến nó bị quá nhiệt. Động cơ phản trọng lực sẽ mất nhiều thời gian hơn bình thường để nguội lại. Trong lúc chờ đợi, tàu phản trọng lực không thể phóng đi.</OverheatedGravEngine.letterText>
+  
+  <!-- EN: thruster breakdown -->
+  <ThrusterBreakdown.letterLabel>động cơ đẩy hỏng hóc</ThrusterBreakdown.letterLabel>
+  <!-- EN: While landing {GRAVSHIP}, {PILOT_nameDef} overheated the ship's thrusters, frying valuable components. The thrusters will need to be repaired before they can be used again. -->
+  <ThrusterBreakdown.letterText>Trong lúc hạ cánh {GRAVSHIP}, {PILOT_nameDef} đã khiến các động cơ đẩy của tàu bị quá nhiệt, làm cháy hỏng nhiều linh kiện quý giá. Các động cơ đẩy cần được sửa chữa trước khi có thể sử dụng lại.</ThrusterBreakdown.letterText>
+  
+</LanguageData>

@@ -1,0 +1,150 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+<!-- EN: Analyzing TargetA. -->
+  <AnalyzeItem.reportString>Đang phân tích TargetA.</AnalyzeItem.reportString>
+  <!-- EN: arresting TargetA. -->
+  <Arrest.reportString>đang bắt giữ TargetA.</Arrest.reportString>
+  <!-- EN: building roof. -->
+  <BuildRoof.reportString>đang lợp mái.</BuildRoof.reportString>
+  <!-- EN: capturing TargetA. -->
+  <Capture.reportString>đang bắt TargetA làm tù binh.</Capture.reportString>
+  <!-- EN: carrying TargetA. -->
+  <CarryDownedPawnDrafted.reportString>đang khiêng TargetA.</CarryDownedPawnDrafted.reportString>
+  <!-- EN: carrying TargetA. -->
+  <CarryDownedPawnToExit.reportString>đang khiêng TargetA.</CarryDownedPawnToExit.reportString>
+  <!-- EN: carrying TargetA. -->
+  <CarryDownedPawnToPortal.reportString>đang khiêng TargetA.</CarryDownedPawnToPortal.reportString>
+  <!-- EN: carrying TargetA to cryptosleep casket. -->
+  <CarryToCryptosleepCasket.reportString>đang khiêng TargetA vào kén ngủ đông.</CarryToCryptosleepCasket.reportString>
+  <!-- EN: carrying TargetA to cryptosleep casket. -->
+  <CarryToCryptosleepCasketDrafted.reportString>đang khiêng TargetA vào kén ngủ đông.</CarryToCryptosleepCasketDrafted.reportString>
+  <!-- EN: arresting TargetA. -->
+  <CarryToPrisonerBedDrafted.reportString>đang bắt giữ TargetA.</CarryToPrisonerBedDrafted.reportString>
+  <!-- EN: cleaning TargetA. -->
+  <Clean.reportString>đang dọn dẹp TargetA.</Clean.reportString>
+  <!-- EN: cutting TargetA. -->
+  <CutPlant.reportString>đang chặt bỏ TargetA.</CutPlant.reportString>
+  <!-- EN: cutting TargetA. -->
+  <CutPlantDesignated.reportString>đang chặt bỏ TargetA.</CutPlantDesignated.reportString>
+  <!-- EN: deconstructing TargetA. -->
+  <Deconstruct.reportString>đang tháo dỡ TargetA.</Deconstruct.reportString>
+  <!-- EN: deconstructing TargetA. -->
+  <DeconstructForBlueprint.reportString>đang tháo dỡ TargetA.</DeconstructForBlueprint.reportString>
+  <!-- EN: feeding TargetA to TargetB. -->
+  <DeliverFood.reportString>đang cho TargetB ăn TargetA.</DeliverFood.reportString>
+  <!-- EN: doing bill at TargetA. -->
+  <DoBill.reportString>đang làm việc tại TargetA.</DoBill.reportString>
+  <!-- EN: escorting prisoner TargetA. -->
+  <EscortPrisonerToBed.reportString>đang áp giải tù nhân TargetA.</EscortPrisonerToBed.reportString>
+  <!-- EN: extracting skull from TargetA. -->
+  <ExtractSkull.reportString>đang lấy hộp sọ từ TargetA.</ExtractSkull.reportString>
+  <!-- EN: extracting TargetA. -->
+  <ExtractTree.reportString>đang bứng TargetA.</ExtractTree.reportString>
+  <!-- EN: feeding TargetA to TargetB. -->
+  <FeedPatient.reportString>đang cho TargetB ăn TargetA.</FeedPatient.reportString>
+  <!-- EN: filling in TargetA. -->
+  <FillIn.reportString>đang lấp lại TargetA.</FillIn.reportString>
+  <!-- EN: building TargetA. -->
+  <FinishFrame.reportString>đang xây dựng TargetA.</FinishFrame.reportString>
+  <!-- EN: replacing broken components in TargetA. -->
+  <FixBrokenDownBuilding.reportString>đang thay linh kiện hỏng trong TargetA.</FixBrokenDownBuilding.reportString>
+  <!-- EN: executing TargetA. -->
+  <GuiltyColonistExecution.reportString>đang hành quyết TargetA.</GuiltyColonistExecution.reportString>
+  <!-- EN: hacking TargetA. -->
+  <Hack.reportString>đang xâm nhập TargetA.</Hack.reportString>
+  <!-- EN: harvesting TargetA. -->
+  <Harvest.reportString>đang thu hoạch TargetA.</Harvest.reportString>
+  <!-- EN: harvesting TargetA. -->
+  <HarvestDesignated.reportString>đang thu hoạch TargetA.</HarvestDesignated.reportString>
+  <!-- EN: hauling TargetA. -->
+  <HaulToCell.reportString>đang vận chuyển TargetA.</HaulToCell.reportString>
+  <!-- EN: hauling TargetA. -->
+  <HaulToContainer.reportString>đang vận chuyển TargetA.</HaulToContainer.reportString>
+  <!-- EN: hunting TargetA. -->
+  <Hunt.reportString>đang săn bắn TargetA.</Hunt.reportString>
+  <!-- EN: kidnapping TargetA. -->
+  <Kidnap.reportString>đang bắt cóc TargetA.</Kidnap.reportString>
+  <!-- EN: milking TargetA. -->
+  <Milk.reportString>đang vắt sữa TargetA.</Milk.reportString>
+<!-- EN: digging at TargetA. -->
+  <Mine.reportString>đang đào tại TargetA.</Mine.reportString>
+  <!-- EN: drilling at TargetA. -->
+  <OperateDeepDrill.reportString>đang khoan tại TargetA.</OperateDeepDrill.reportString>
+  <!-- EN: scanning at TargetA. -->
+  <OperateScanner.reportString>đang quét tại TargetA.</OperateScanner.reportString>
+  <!-- EN: painting TargetA. -->
+  <PaintBuilding.reportString>đang sơn TargetA.</PaintBuilding.reportString>
+  <!-- EN: painting TargetA. -->
+  <PaintFloor.reportString>đang sơn TargetA.</PaintFloor.reportString>
+  <!-- EN: building TargetA. -->
+  <PlaceNoCostFrame.reportString>đang xây dựng TargetA.</PlaceNoCostFrame.reportString>
+  <!-- EN: planting TargetA. -->
+  <PlantSeed.reportString>đang trồng TargetA.</PlantSeed.reportString>
+  <!-- EN: attempting to recruit TargetA. -->
+  <PrisonerAttemptRecruit.reportString>đang cố gắng chiêu mộ TargetA.</PrisonerAttemptRecruit.reportString>
+  <!-- EN: executing TargetA. -->
+  <PrisonerExecution.reportString>đang hành quyết TargetA.</PrisonerExecution.reportString>
+  <!-- EN: releasing TargetA into the wild. -->
+  <ReleaseAnimalToWild.reportString>đang thả TargetA về tự nhiên.</ReleaseAnimalToWild.reportString>
+  <!-- EN: releasing TargetA. -->
+  <ReleasePrisoner.reportString>đang thả TargetA.</ReleasePrisoner.reportString>
+  <!-- EN: removing floor. -->
+  <RemoveFloor.reportString>đang gỡ bỏ sàn.</RemoveFloor.reportString>
+  <!-- EN: removing foundation. -->
+  <RemoveFoundation.reportString>đang gỡ bỏ nền móng.</RemoveFoundation.reportString>
+  <!-- EN: removing paint from TargetA. -->
+  <RemovePaintBuilding.reportString>đang tẩy sơn khỏi TargetA.</RemovePaintBuilding.reportString>
+  <!-- EN: removing paint from TargetA. -->
+  <RemovePaintFloor.reportString>đang tẩy sơn khỏi TargetA.</RemovePaintFloor.reportString>
+  <!-- EN: removing roof. -->
+  <RemoveRoof.reportString>đang dỡ mái.</RemoveRoof.reportString>
+  <!-- EN: repairing TargetA. -->
+  <Repair.reportString>đang sửa chữa TargetA.</Repair.reportString>
+  <!-- EN: replanting TargetA. -->
+  <Replant.reportString>đang trồng lại TargetA.</Replant.reportString>
+  <!-- EN: rescuing TargetA. -->
+  <Rescue.reportString>đang giải cứu TargetA.</Rescue.reportString>
+  <!-- EN: researching. -->
+  <Research.reportString>đang nghiên cứu.</Research.reportString>
+  <!-- EN: leading TargetA to hitching spot. -->
+  <RopeRoamerToHitchingPost.reportString>đang dắt TargetA tới điểm buộc dây.</RopeRoamerToHitchingPost.reportString>
+  <!-- EN: leading TargetA to TargetC. -->
+  <RopeRoamerToUnenclosedPen.reportString>đang dắt TargetA tới TargetC.</RopeRoamerToUnenclosedPen.reportString>
+  <!-- EN: leading TargetA to TargetC. -->
+  <RopeToPen.reportString>đang dắt TargetA tới TargetC.</RopeToPen.reportString>
+  <!-- EN: shearing TargetA. -->
+  <Shear.reportString>đang xén lông TargetA.</Shear.reportString>
+  <!-- EN: slaughtering TargetA. -->
+  <Slaughter.reportString>đang giết mổ TargetA.</Slaughter.reportString>
+  <!-- EN: smoothing floor. -->
+  <SmoothFloor.reportString>đang làm nhẵn nền.</SmoothFloor.reportString>
+  <!-- EN: smoothing wall. -->
+  <SmoothWall.reportString>đang làm nhẵn tường.</SmoothWall.reportString>
+  <!-- EN: sowing TargetA. -->
+  <Sow.reportString>đang gieo hạt TargetA.</Sow.reportString>
+  <!-- EN: stealing TargetA. -->
+  <Steal.reportString>đang đánh cắp TargetA.</Steal.reportString>
+  <!-- EN: Studying TargetA. -->
+  <StudyInteract.reportString>Đang nghiên cứu TargetA.</StudyInteract.reportString>
+  <!-- EN: Studying TargetA. -->
+  <StudyItem.reportString>Đang nghiên cứu TargetA.</StudyItem.reportString>
+  <!-- EN: taking TargetA to bed. -->
+  <TakeDownedPawnToBedDrafted.reportString>đang đưa TargetA về giường.</TakeDownedPawnToBedDrafted.reportString>
+  <!-- EN: taking TargetA to bed. -->
+  <TakeToBedToOperate.reportString>đang đưa TargetA về giường.</TakeToBedToOperate.reportString>
+  <!-- EN: taking wounded prisoner TargetA. -->
+  <TakeWoundedPrisonerToBed.reportString>đang đưa tù nhân bị thương TargetA.</TakeWoundedPrisonerToBed.reportString>
+  <!-- EN: taming TargetA. -->
+  <Tame.reportString>đang thuần hóa TargetA.</Tame.reportString>
+  <!-- EN: tending to TargetA. -->
+  <TendPatient.reportString>đang điều trị cho TargetA.</TendPatient.reportString>
+  <!-- EN: training TargetA. -->
+  <Train.reportString>đang huấn luyện TargetA.</Train.reportString>
+  <!-- EN: uninstalling TargetA. -->
+  <Uninstall.reportString>đang gỡ bỏ TargetA.</Uninstall.reportString>
+  <!-- EN: unroping TargetA. -->
+  <Unrope.reportString>đang tháo dây cho TargetA.</Unrope.reportString>
+  <!-- EN: using comms console. -->
+  <UseCommsConsole.reportString>đang dùng bàn liên lạc viễn thông.</UseCommsConsole.reportString>
+  
+</LanguageData>

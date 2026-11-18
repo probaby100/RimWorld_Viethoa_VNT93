@@ -1,0 +1,293 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+<!-- EN: unique greatbow -->
+  <Bow_Great_Unique.label>cung lớn độc bản</Bow_Great_Unique.label>
+  <!-- EN: A greatbow with customized parts. -->
+  <Bow_Great_Unique.description>Một cây cung lớn với các bộ phận tùy chỉnh.</Bow_Great_Unique.description>
+  <!-- EN: charge -->
+  <Bow_Great_Unique.comps.CompEquippableAbilityReloadable.chargeNoun>lượng nạp</Bow_Great_Unique.comps.CompEquippableAbilityReloadable.chargeNoun>
+  <!-- EN: on cooldown -->
+  <Bow_Great_Unique.comps.CompEquippableAbilityReloadable.cooldownGerund>đang hồi chiêu</Bow_Great_Unique.comps.CompEquippableAbilityReloadable.cooldownGerund>
+  <!-- EN: greatbow -->
+  <Bow_Great_Unique.comps.CompUniqueWeapon.namerLabels.0>cung lớn</Bow_Great_Unique.comps.CompUniqueWeapon.namerLabels.0>
+  <!-- EN: bow -->
+  <Bow_Great_Unique.comps.CompUniqueWeapon.namerLabels.1>cung</Bow_Great_Unique.comps.CompUniqueWeapon.namerLabels.1>
+  <!-- EN: limb -->
+  <Bow_Great_Unique.tools.limb.label>cánh cung</Bow_Great_Unique.tools.limb.label>
+  <!-- EN: unique greatbow -->
+  <Bow_Great_Unique.verbs.Verb_Shoot.label>cung lớn độc bản</Bow_Great_Unique.verbs.Verb_Shoot.label>
+
+  <!-- EN: unique assault rifle -->
+  <Gun_AssaultRifle_Unique.label>súng trường tấn công độc bản</Gun_AssaultRifle_Unique.label>
+  <!-- EN: An assault rifle with customized parts. -->
+  <Gun_AssaultRifle_Unique.description>Một khẩu súng trường tấn công với các bộ phận tùy chỉnh.</Gun_AssaultRifle_Unique.description>
+  <!-- EN: charge -->
+  <Gun_AssaultRifle_Unique.comps.CompEquippableAbilityReloadable.chargeNoun>lượng nạp</Gun_AssaultRifle_Unique.comps.CompEquippableAbilityReloadable.chargeNoun>
+  <!-- EN: on cooldown -->
+  <Gun_AssaultRifle_Unique.comps.CompEquippableAbilityReloadable.cooldownGerund>đang hồi chiêu</Gun_AssaultRifle_Unique.comps.CompEquippableAbilityReloadable.cooldownGerund>
+  <!-- EN: assault rifle -->
+  <Gun_AssaultRifle_Unique.comps.CompUniqueWeapon.namerLabels.0>súng trường tấn công</Gun_AssaultRifle_Unique.comps.CompUniqueWeapon.namerLabels.0>
+  <!-- EN: carbine -->
+  <Gun_AssaultRifle_Unique.comps.CompUniqueWeapon.namerLabels.1>súng cạc-bin</Gun_AssaultRifle_Unique.comps.CompUniqueWeapon.namerLabels.1>
+  <!-- EN: battle rifle -->
+  <Gun_AssaultRifle_Unique.comps.CompUniqueWeapon.namerLabels.2>súng trường chiến đấu</Gun_AssaultRifle_Unique.comps.CompUniqueWeapon.namerLabels.2>
+  <!-- EN: war rifle -->
+  <Gun_AssaultRifle_Unique.comps.CompUniqueWeapon.namerLabels.3>súng trường chiến tranh</Gun_AssaultRifle_Unique.comps.CompUniqueWeapon.namerLabels.3>
+  <!-- EN: wargun -->
+  <Gun_AssaultRifle_Unique.comps.CompUniqueWeapon.namerLabels.4>súng chiến trận</Gun_AssaultRifle_Unique.comps.CompUniqueWeapon.namerLabels.4>
+  <!-- EN: fusil -->
+  <Gun_AssaultRifle_Unique.comps.CompUniqueWeapon.namerLabels.5>súng trường nhẹ</Gun_AssaultRifle_Unique.comps.CompUniqueWeapon.namerLabels.5>
+  <!-- EN: stock -->
+  <Gun_AssaultRifle_Unique.tools.stock.label>báng súng</Gun_AssaultRifle_Unique.tools.stock.label>
+  <!-- EN: barrel -->
+  <Gun_AssaultRifle_Unique.tools.barrel.label>nòng súng</Gun_AssaultRifle_Unique.tools.barrel.label>
+  <!-- EN: unique assault rifle -->
+  <Gun_AssaultRifle_Unique.verbs.Verb_Shoot.label>súng trường tấn công độc bản</Gun_AssaultRifle_Unique.verbs.Verb_Shoot.label>
+
+  <!-- EN: unique beam repeater -->
+  <Gun_BeamRepeater_Unique.label>súng liên thanh chùm tia độc bản</Gun_BeamRepeater_Unique.label>
+  <!-- EN: A beam repeater with customized parts. -->
+  <Gun_BeamRepeater_Unique.description>Một khẩu súng liên thanh chùm tia với các bộ phận tùy chỉnh.</Gun_BeamRepeater_Unique.description>
+  <!-- EN: charge -->
+  <Gun_BeamRepeater_Unique.comps.CompEquippableAbilityReloadable.chargeNoun>lượng nạp</Gun_BeamRepeater_Unique.comps.CompEquippableAbilityReloadable.chargeNoun>
+  <!-- EN: on cooldown -->
+  <Gun_BeamRepeater_Unique.comps.CompEquippableAbilityReloadable.cooldownGerund>đang hồi chiêu</Gun_BeamRepeater_Unique.comps.CompEquippableAbilityReloadable.cooldownGerund>
+  <!-- EN: repeater -->
+  <Gun_BeamRepeater_Unique.comps.CompUniqueWeapon.namerLabels.0>súng liên thanh</Gun_BeamRepeater_Unique.comps.CompUniqueWeapon.namerLabels.0>
+  <!-- EN: beam repeater -->
+  <Gun_BeamRepeater_Unique.comps.CompUniqueWeapon.namerLabels.1>súng liên thanh chùm tia</Gun_BeamRepeater_Unique.comps.CompUniqueWeapon.namerLabels.1>
+  <!-- EN: beamgun -->
+  <Gun_BeamRepeater_Unique.comps.CompUniqueWeapon.namerLabels.2>súng chùm tia</Gun_BeamRepeater_Unique.comps.CompUniqueWeapon.namerLabels.2>
+  <!-- EN: barrels -->
+  <Gun_BeamRepeater_Unique.tools.barrels.label>nòng súng</Gun_BeamRepeater_Unique.tools.barrels.label>
+  <!-- EN: unique beam repeater -->
+  <Gun_BeamRepeater_Unique.verbs.Verb_Shoot.label>súng liên thanh chùm tia độc bản</Gun_BeamRepeater_Unique.verbs.Verb_Shoot.label>
+
+  <!-- EN: unique bolt-action rifle -->
+  <Gun_BoltActionRifle_Unique.label>súng trường khóa nòng độc bản</Gun_BoltActionRifle_Unique.label>
+  <!-- EN: A bolt-action rifle with customized parts. -->
+  <Gun_BoltActionRifle_Unique.description>Một khẩu súng trường khóa nòng với các bộ phận tùy chỉnh.</Gun_BoltActionRifle_Unique.description>
+  <!-- EN: charge -->
+  <Gun_BoltActionRifle_Unique.comps.CompEquippableAbilityReloadable.chargeNoun>lượng nạp</Gun_BoltActionRifle_Unique.comps.CompEquippableAbilityReloadable.chargeNoun>
+  <!-- EN: on cooldown -->
+  <Gun_BoltActionRifle_Unique.comps.CompEquippableAbilityReloadable.cooldownGerund>đang hồi chiêu</Gun_BoltActionRifle_Unique.comps.CompEquippableAbilityReloadable.cooldownGerund>
+  <!-- EN: bolt-action rifle -->
+  <Gun_BoltActionRifle_Unique.comps.CompUniqueWeapon.namerLabels.0>súng trường khóa nòng</Gun_BoltActionRifle_Unique.comps.CompUniqueWeapon.namerLabels.0>
+  <!-- EN: thumper -->
+  <Gun_BoltActionRifle_Unique.comps.CompUniqueWeapon.namerLabels.1>súng trường nòng nặng</Gun_BoltActionRifle_Unique.comps.CompUniqueWeapon.namerLabels.1>
+  <!-- EN: bolt-gun -->
+  <Gun_BoltActionRifle_Unique.comps.CompUniqueWeapon.namerLabels.2>súng khóa nòng</Gun_BoltActionRifle_Unique.comps.CompUniqueWeapon.namerLabels.2>
+  <!-- EN: rifle -->
+  <Gun_BoltActionRifle_Unique.comps.CompUniqueWeapon.namerLabels.3>súng trường</Gun_BoltActionRifle_Unique.comps.CompUniqueWeapon.namerLabels.3>
+  <!-- EN: longshot -->
+  <Gun_BoltActionRifle_Unique.comps.CompUniqueWeapon.namerLabels.4>súng bắn xa</Gun_BoltActionRifle_Unique.comps.CompUniqueWeapon.namerLabels.4>
+  <!-- EN: longshooter -->
+  <Gun_BoltActionRifle_Unique.comps.CompUniqueWeapon.namerLabels.5>súng trường tầm xa</Gun_BoltActionRifle_Unique.comps.CompUniqueWeapon.namerLabels.5>
+  <!-- EN: stock -->
+  <Gun_BoltActionRifle_Unique.tools.stock.label>báng súng</Gun_BoltActionRifle_Unique.tools.stock.label>
+  <!-- EN: barrel -->
+  <Gun_BoltActionRifle_Unique.tools.barrel.label>nòng súng</Gun_BoltActionRifle_Unique.tools.barrel.label>
+  <!-- EN: unique bolt-action rifle -->
+  <Gun_BoltActionRifle_Unique.verbs.Verb_Shoot.label>súng trường khóa nòng độc bản</Gun_BoltActionRifle_Unique.verbs.Verb_Shoot.label>
+<!-- EN: unique chain shotgun -->
+  <Gun_ChainShotgun_Unique.label>súng hoa cải liên thanh độc bản</Gun_ChainShotgun_Unique.label>
+  <!-- EN: A chain shotgun with customized parts. -->
+  <Gun_ChainShotgun_Unique.description>Một khẩu súng hoa cải liên thanh với các bộ phận tùy chỉnh.</Gun_ChainShotgun_Unique.description>
+  <!-- EN: charge -->
+  <Gun_ChainShotgun_Unique.comps.CompEquippableAbilityReloadable.chargeNoun>lượng nạp</Gun_ChainShotgun_Unique.comps.CompEquippableAbilityReloadable.chargeNoun>
+  <!-- EN: on cooldown -->
+  <Gun_ChainShotgun_Unique.comps.CompEquippableAbilityReloadable.cooldownGerund>đang hồi chiêu</Gun_ChainShotgun_Unique.comps.CompEquippableAbilityReloadable.cooldownGerund>
+  <!-- EN: chain shotgun -->
+  <Gun_ChainShotgun_Unique.comps.CompUniqueWeapon.namerLabels.0>súng hoa cải liên thanh</Gun_ChainShotgun_Unique.comps.CompUniqueWeapon.namerLabels.0>
+  <!-- EN: shotgun -->
+  <Gun_ChainShotgun_Unique.comps.CompUniqueWeapon.namerLabels.1>súng hoa cải</Gun_ChainShotgun_Unique.comps.CompUniqueWeapon.namerLabels.1>
+  <!-- EN: chainshot -->
+  <Gun_ChainShotgun_Unique.comps.CompUniqueWeapon.namerLabels.2>súng liên xạ</Gun_ChainShotgun_Unique.comps.CompUniqueWeapon.namerLabels.2>
+  <!-- EN: blaster -->
+  <Gun_ChainShotgun_Unique.comps.CompUniqueWeapon.namerLabels.3>súng nổ</Gun_ChainShotgun_Unique.comps.CompUniqueWeapon.namerLabels.3>
+  <!-- EN: blaststick -->
+  <Gun_ChainShotgun_Unique.comps.CompUniqueWeapon.namerLabels.4>súng công phá</Gun_ChainShotgun_Unique.comps.CompUniqueWeapon.namerLabels.4>
+  <!-- EN: sweeper -->
+  <Gun_ChainShotgun_Unique.comps.CompUniqueWeapon.namerLabels.5>súng quét sạch</Gun_ChainShotgun_Unique.comps.CompUniqueWeapon.namerLabels.5>
+  <!-- EN: gutspewer -->
+  <Gun_ChainShotgun_Unique.comps.CompUniqueWeapon.namerLabels.6>súng xé ruột</Gun_ChainShotgun_Unique.comps.CompUniqueWeapon.namerLabels.6>
+  <!-- EN: stock -->
+  <Gun_ChainShotgun_Unique.tools.stock.label>báng súng</Gun_ChainShotgun_Unique.tools.stock.label>
+  <!-- EN: barrel -->
+  <Gun_ChainShotgun_Unique.tools.barrel.label>nòng súng</Gun_ChainShotgun_Unique.tools.barrel.label>
+  <!-- EN: unique chain shotgun -->
+  <Gun_ChainShotgun_Unique.verbs.Verb_Shoot.label>súng hoa cải liên thanh độc bản</Gun_ChainShotgun_Unique.verbs.Verb_Shoot.label>
+
+  <!-- EN: unique charge lance -->
+  <Gun_ChargeLance_Unique.label>thương xung năng độc bản</Gun_ChargeLance_Unique.label>
+  <!-- EN: A charge lance with customized parts. -->
+  <Gun_ChargeLance_Unique.description>Một cây thương xung năng với các bộ phận tùy chỉnh.</Gun_ChargeLance_Unique.description>
+  <!-- EN: charge -->
+  <Gun_ChargeLance_Unique.comps.CompEquippableAbilityReloadable.chargeNoun>lượng nạp</Gun_ChargeLance_Unique.comps.CompEquippableAbilityReloadable.chargeNoun>
+  <!-- EN: on cooldown -->
+  <Gun_ChargeLance_Unique.comps.CompEquippableAbilityReloadable.cooldownGerund>đang hồi chiêu</Gun_ChargeLance_Unique.comps.CompEquippableAbilityReloadable.cooldownGerund>
+  <!-- EN: charge lance -->
+  <Gun_ChargeLance_Unique.comps.CompUniqueWeapon.namerLabels.0>thương xung năng</Gun_ChargeLance_Unique.comps.CompUniqueWeapon.namerLabels.0>
+  <!-- EN: barrel -->
+  <Gun_ChargeLance_Unique.tools.barrel.label>nòng súng</Gun_ChargeLance_Unique.tools.barrel.label>
+  <!-- EN: unique charge lance -->
+  <Gun_ChargeLance_Unique.verbs.Verb_Shoot.label>thương xung năng độc bản</Gun_ChargeLance_Unique.verbs.Verb_Shoot.label>
+
+  <!-- EN: unique charge rifle -->
+  <Gun_ChargeRifle_Unique.label>súng trường xung năng độc bản</Gun_ChargeRifle_Unique.label>
+  <!-- EN: A charge rifle with customized parts. -->
+  <Gun_ChargeRifle_Unique.description>Một khẩu súng trường xung năng với các bộ phận tùy chỉnh.</Gun_ChargeRifle_Unique.description>
+  <!-- EN: charge -->
+  <Gun_ChargeRifle_Unique.comps.CompEquippableAbilityReloadable.chargeNoun>lượng nạp</Gun_ChargeRifle_Unique.comps.CompEquippableAbilityReloadable.chargeNoun>
+  <!-- EN: on cooldown -->
+  <Gun_ChargeRifle_Unique.comps.CompEquippableAbilityReloadable.cooldownGerund>đang hồi chiêu</Gun_ChargeRifle_Unique.comps.CompEquippableAbilityReloadable.cooldownGerund>
+  <!-- EN: charge rifle -->
+  <Gun_ChargeRifle_Unique.comps.CompUniqueWeapon.namerLabels.0>súng trường xung năng</Gun_ChargeRifle_Unique.comps.CompUniqueWeapon.namerLabels.0>
+  <!-- EN: stock -->
+  <Gun_ChargeRifle_Unique.tools.stock.label>báng súng</Gun_ChargeRifle_Unique.tools.stock.label>
+  <!-- EN: barrel -->
+  <Gun_ChargeRifle_Unique.tools.barrel.label>nòng súng</Gun_ChargeRifle_Unique.tools.barrel.label>
+  <!-- EN: unique charge rifle -->
+  <Gun_ChargeRifle_Unique.verbs.Verb_Shoot.label>súng trường xung năng độc bản</Gun_ChargeRifle_Unique.verbs.Verb_Shoot.label>
+
+  <!-- EN: unique heavy SMG -->
+  <Gun_HeavySMG_Unique.label>tiểu liên hạng nặng độc bản</Gun_HeavySMG_Unique.label>
+  <!-- EN: A heavy SMG with customized parts. -->
+  <Gun_HeavySMG_Unique.description>Một khẩu tiểu liên hạng nặng với các bộ phận tùy chỉnh.</Gun_HeavySMG_Unique.description>
+  <!-- EN: charge -->
+  <Gun_HeavySMG_Unique.comps.CompEquippableAbilityReloadable.chargeNoun>lượng nạp</Gun_HeavySMG_Unique.comps.CompEquippableAbilityReloadable.chargeNoun>
+  <!-- EN: on cooldown -->
+  <Gun_HeavySMG_Unique.comps.CompEquippableAbilityReloadable.cooldownGerund>đang hồi chiêu</Gun_HeavySMG_Unique.comps.CompEquippableAbilityReloadable.cooldownGerund>
+  <!-- EN: heavy SMG -->
+  <Gun_HeavySMG_Unique.comps.CompUniqueWeapon.namerLabels.0>tiểu liên hạng nặng</Gun_HeavySMG_Unique.comps.CompUniqueWeapon.namerLabels.0>
+  <!-- EN: SMG -->
+  <Gun_HeavySMG_Unique.comps.CompUniqueWeapon.namerLabels.1>súng tiểu liên</Gun_HeavySMG_Unique.comps.CompUniqueWeapon.namerLabels.1>
+  <!-- EN: chugger -->
+  <Gun_HeavySMG_Unique.comps.CompUniqueWeapon.namerLabels.2>tiểu liên cỡ lớn</Gun_HeavySMG_Unique.comps.CompUniqueWeapon.namerLabels.2>
+  <!-- EN: grip -->
+  <Gun_HeavySMG_Unique.tools.grip.label>báng cầm</Gun_HeavySMG_Unique.tools.grip.label>
+  <!-- EN: barrel -->
+  <Gun_HeavySMG_Unique.tools.barrel.label>nòng súng</Gun_HeavySMG_Unique.tools.barrel.label>
+  <!-- EN: unique heavy SMG -->
+  <Gun_HeavySMG_Unique.verbs.Verb_Shoot.label>tiểu liên hạng nặng độc bản</Gun_HeavySMG_Unique.verbs.Verb_Shoot.label>
+<!-- EN: unique hellcat rifle -->
+  <Gun_HellcatRifle_Unique.label>súng trường Hellcat độc bản</Gun_HellcatRifle_Unique.label>
+  <!-- EN: A hellcat rifle with customized parts. -->
+  <Gun_HellcatRifle_Unique.description>Một khẩu súng trường Hellcat với các bộ phận tùy chỉnh.</Gun_HellcatRifle_Unique.description>
+  <!-- EN: burner charge -->
+  <Gun_HellcatRifle_Unique.comps.CompEquippableAbilityReloadable.chargeNoun>lượng nạp đầu đốt</Gun_HellcatRifle_Unique.comps.CompEquippableAbilityReloadable.chargeNoun>
+  <!-- EN: on cooldown -->
+  <Gun_HellcatRifle_Unique.comps.CompEquippableAbilityReloadable.cooldownGerund>đang hồi chiêu</Gun_HellcatRifle_Unique.comps.CompEquippableAbilityReloadable.cooldownGerund>
+  <!-- EN: hellcat rifle -->
+  <Gun_HellcatRifle_Unique.comps.CompUniqueWeapon.namerLabels.0>súng trường Hellcat</Gun_HellcatRifle_Unique.comps.CompUniqueWeapon.namerLabels.0>
+  <!-- EN: hellcat -->
+  <Gun_HellcatRifle_Unique.comps.CompUniqueWeapon.namerLabels.1>súng Hellcat</Gun_HellcatRifle_Unique.comps.CompUniqueWeapon.namerLabels.1>
+  <!-- EN: flamer -->
+  <Gun_HellcatRifle_Unique.comps.CompUniqueWeapon.namerLabels.2>súng lửa</Gun_HellcatRifle_Unique.comps.CompUniqueWeapon.namerLabels.2>
+  <!-- EN: flamegun -->
+  <Gun_HellcatRifle_Unique.comps.CompUniqueWeapon.namerLabels.3>súng phun lửa</Gun_HellcatRifle_Unique.comps.CompUniqueWeapon.namerLabels.3>
+  <!-- EN: burner -->
+  <Gun_HellcatRifle_Unique.comps.CompUniqueWeapon.namerLabels.4>súng hỏa thiêu</Gun_HellcatRifle_Unique.comps.CompUniqueWeapon.namerLabels.4>
+  <!-- EN: burngun -->
+  <Gun_HellcatRifle_Unique.comps.CompUniqueWeapon.namerLabels.5>súng thiêu rụi</Gun_HellcatRifle_Unique.comps.CompUniqueWeapon.namerLabels.5>
+  <!-- EN: stock -->
+  <Gun_HellcatRifle_Unique.tools.stock.label>báng súng</Gun_HellcatRifle_Unique.tools.stock.label>
+  <!-- EN: barrel -->
+  <Gun_HellcatRifle_Unique.tools.barrel.label>nòng súng</Gun_HellcatRifle_Unique.tools.barrel.label>
+  <!-- EN: unique hellcat rifle -->
+  <Gun_HellcatRifle_Unique.verbs.Verb_Shoot.label>súng trường Hellcat độc bản</Gun_HellcatRifle_Unique.verbs.Verb_Shoot.label>
+
+  <!-- EN: unique LMG -->
+  <Gun_LMG_Unique.label>súng máy hạng nhẹ độc bản</Gun_LMG_Unique.label>
+  <!-- EN: An LMG with customized parts. -->
+  <Gun_LMG_Unique.description>Một khẩu súng máy hạng nhẹ với các bộ phận tùy chỉnh.</Gun_LMG_Unique.description>
+  <!-- EN: charge -->
+  <Gun_LMG_Unique.comps.CompEquippableAbilityReloadable.chargeNoun>lượng nạp</Gun_LMG_Unique.comps.CompEquippableAbilityReloadable.chargeNoun>
+  <!-- EN: on cooldown -->
+  <Gun_LMG_Unique.comps.CompEquippableAbilityReloadable.cooldownGerund>đang hồi chiêu</Gun_LMG_Unique.comps.CompEquippableAbilityReloadable.cooldownGerund>
+  <!-- EN: LMG -->
+  <Gun_LMG_Unique.comps.CompUniqueWeapon.namerLabels.0>súng máy hạng nhẹ</Gun_LMG_Unique.comps.CompUniqueWeapon.namerLabels.0>
+  <!-- EN: machine gun -->
+  <Gun_LMG_Unique.comps.CompUniqueWeapon.namerLabels.1>súng máy</Gun_LMG_Unique.comps.CompUniqueWeapon.namerLabels.1>
+  <!-- EN: light machine gun -->
+  <Gun_LMG_Unique.comps.CompUniqueWeapon.namerLabels.2>trung liên</Gun_LMG_Unique.comps.CompUniqueWeapon.namerLabels.2>
+  <!-- EN: stock -->
+  <Gun_LMG_Unique.tools.stock.label>báng súng</Gun_LMG_Unique.tools.stock.label>
+  <!-- EN: barrel -->
+  <Gun_LMG_Unique.tools.barrel.label>nòng súng</Gun_LMG_Unique.tools.barrel.label>
+  <!-- EN: unique LMG -->
+  <Gun_LMG_Unique.verbs.Verb_Shoot.label>súng máy hạng nhẹ độc bản</Gun_LMG_Unique.verbs.Verb_Shoot.label>
+
+  <!-- EN: unique minigun -->
+  <Gun_Minigun_Unique.label>súng máy nòng xoay độc bản</Gun_Minigun_Unique.label>
+  <!-- EN: A minigun with customized parts. -->
+  <Gun_Minigun_Unique.description>Một khẩu súng máy nòng xoay với các bộ phận tùy chỉnh.</Gun_Minigun_Unique.description>
+  <!-- EN: charge -->
+  <Gun_Minigun_Unique.comps.CompEquippableAbilityReloadable.chargeNoun>lượng nạp</Gun_Minigun_Unique.comps.CompEquippableAbilityReloadable.chargeNoun>
+  <!-- EN: on cooldown -->
+  <Gun_Minigun_Unique.comps.CompEquippableAbilityReloadable.cooldownGerund>đang hồi chiêu</Gun_Minigun_Unique.comps.CompEquippableAbilityReloadable.cooldownGerund>
+  <!-- EN: minigun -->
+  <Gun_Minigun_Unique.comps.CompUniqueWeapon.namerLabels.0>súng máy nòng xoay</Gun_Minigun_Unique.comps.CompUniqueWeapon.namerLabels.0>
+  <!-- EN: gatling gun -->
+  <Gun_Minigun_Unique.comps.CompUniqueWeapon.namerLabels.1>súng máy gatling</Gun_Minigun_Unique.comps.CompUniqueWeapon.namerLabels.1>
+  <!-- EN: six-barrel -->
+  <Gun_Minigun_Unique.comps.CompUniqueWeapon.namerLabels.2>súng sáu nòng</Gun_Minigun_Unique.comps.CompUniqueWeapon.namerLabels.2>
+  <!-- EN: barrels -->
+  <Gun_Minigun_Unique.tools.barrels.label>cụm nòng súng</Gun_Minigun_Unique.tools.barrels.label>
+  <!-- EN: unique minigun -->
+  <Gun_Minigun_Unique.verbs.Verb_Shoot.label>súng máy nòng xoay độc bản</Gun_Minigun_Unique.verbs.Verb_Shoot.label>
+
+  <!-- EN: unique revolver -->
+  <Gun_Revolver_Unique.label>súng lục ổ quay độc bản</Gun_Revolver_Unique.label>
+  <!-- EN: A revolver with customized parts. -->
+  <Gun_Revolver_Unique.description>Một khẩu súng lục ổ quay với các bộ phận tùy chỉnh.</Gun_Revolver_Unique.description>
+  <!-- EN: charge -->
+  <Gun_Revolver_Unique.comps.CompEquippableAbilityReloadable.chargeNoun>lượng nạp</Gun_Revolver_Unique.comps.CompEquippableAbilityReloadable.chargeNoun>
+  <!-- EN: on cooldown -->
+  <Gun_Revolver_Unique.comps.CompEquippableAbilityReloadable.cooldownGerund>đang hồi chiêu</Gun_Revolver_Unique.comps.CompEquippableAbilityReloadable.cooldownGerund>
+  <!-- EN: revolver -->
+  <Gun_Revolver_Unique.comps.CompUniqueWeapon.namerLabels.0>súng lục ổ quay</Gun_Revolver_Unique.comps.CompUniqueWeapon.namerLabels.0>
+  <!-- EN: six-shooter -->
+  <Gun_Revolver_Unique.comps.CompUniqueWeapon.namerLabels.1>súng lục sáu phát</Gun_Revolver_Unique.comps.CompUniqueWeapon.namerLabels.1>
+  <!-- EN: iron -->
+  <Gun_Revolver_Unique.comps.CompUniqueWeapon.namerLabels.2>súng sắt</Gun_Revolver_Unique.comps.CompUniqueWeapon.namerLabels.2>
+  <!-- EN: hammer -->
+  <Gun_Revolver_Unique.comps.CompUniqueWeapon.namerLabels.3>súng búa</Gun_Revolver_Unique.comps.CompUniqueWeapon.namerLabels.3>
+  <!-- EN: grip -->
+  <Gun_Revolver_Unique.tools.grip.label>báng cầm</Gun_Revolver_Unique.tools.grip.label>
+  <!-- EN: barrel -->
+  <Gun_Revolver_Unique.tools.barrel.label>nòng súng</Gun_Revolver_Unique.tools.barrel.label>
+  <!-- EN: unique revolver -->
+  <Gun_Revolver_Unique.verbs.Verb_Shoot.label>súng lục ổ quay độc bản</Gun_Revolver_Unique.verbs.Verb_Shoot.label>
+<!-- EN: unique sniper rifle -->
+  <Gun_SniperRifle_Unique.label>súng trường bắn tỉa độc bản</Gun_SniperRifle_Unique.label>
+  <!-- EN: A sniper rifle with customized parts. -->
+  <Gun_SniperRifle_Unique.description>Một khẩu súng trường bắn tỉa với các bộ phận tùy chỉnh.</Gun_SniperRifle_Unique.description>
+  <!-- EN: charge -->
+  <Gun_SniperRifle_Unique.comps.CompEquippableAbilityReloadable.chargeNoun>lượng nạp</Gun_SniperRifle_Unique.comps.CompEquippableAbilityReloadable.chargeNoun>
+  <!-- EN: on cooldown -->
+  <Gun_SniperRifle_Unique.comps.CompEquippableAbilityReloadable.cooldownGerund>đang hồi chiêu</Gun_SniperRifle_Unique.comps.CompEquippableAbilityReloadable.cooldownGerund>
+  <!-- EN: sniper rifle -->
+  <Gun_SniperRifle_Unique.comps.CompUniqueWeapon.namerLabels.0>súng trường bắn tỉa</Gun_SniperRifle_Unique.comps.CompUniqueWeapon.namerLabels.0>
+  <!-- EN: precision rifle -->
+  <Gun_SniperRifle_Unique.comps.CompUniqueWeapon.namerLabels.1>súng trường chính xác</Gun_SniperRifle_Unique.comps.CompUniqueWeapon.namerLabels.1>
+  <!-- EN: marksman rifle -->
+  <Gun_SniperRifle_Unique.comps.CompUniqueWeapon.namerLabels.2>súng trường thiện xạ</Gun_SniperRifle_Unique.comps.CompUniqueWeapon.namerLabels.2>
+  <!-- EN: sniper -->
+  <Gun_SniperRifle_Unique.comps.CompUniqueWeapon.namerLabels.3>súng bắn tỉa</Gun_SniperRifle_Unique.comps.CompUniqueWeapon.namerLabels.3>
+  <!-- EN: headshotter -->
+  <Gun_SniperRifle_Unique.comps.CompUniqueWeapon.namerLabels.4>súng xuyên sọ</Gun_SniperRifle_Unique.comps.CompUniqueWeapon.namerLabels.4>
+  <!-- EN: snipegun -->
+  <Gun_SniperRifle_Unique.comps.CompUniqueWeapon.namerLabels.5>súng tỉa</Gun_SniperRifle_Unique.comps.CompUniqueWeapon.namerLabels.5>
+  <!-- EN: stalker -->
+  <Gun_SniperRifle_Unique.comps.CompUniqueWeapon.namerLabels.6>súng rình mồi</Gun_SniperRifle_Unique.comps.CompUniqueWeapon.namerLabels.6>
+  <!-- EN: assassinator -->
+  <Gun_SniperRifle_Unique.comps.CompUniqueWeapon.namerLabels.7>súng ám sát</Gun_SniperRifle_Unique.comps.CompUniqueWeapon.namerLabels.7>
+  <!-- EN: stock -->
+  <Gun_SniperRifle_Unique.tools.stock.label>báng súng</Gun_SniperRifle_Unique.tools.stock.label>
+  <!-- EN: barrel -->
+  <Gun_SniperRifle_Unique.tools.barrel.label>nòng súng</Gun_SniperRifle_Unique.tools.barrel.label>
+  <!-- EN: unique sniper rifle -->
+  <Gun_SniperRifle_Unique.verbs.Verb_Shoot.label>súng trường bắn tỉa độc bản</Gun_SniperRifle_Unique.verbs.Verb_Shoot.label>
+  
+</LanguageData>

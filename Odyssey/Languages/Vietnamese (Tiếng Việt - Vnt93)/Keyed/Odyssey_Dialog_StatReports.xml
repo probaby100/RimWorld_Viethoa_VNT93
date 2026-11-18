@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+<!-- Gravship -->
+  <!-- EN: Gravship range offset -->
+  <StatsReport_GravshipRangeOffset>Độ lệch tầm bay tàu phản trọng lực</StatsReport_GravshipRangeOffset>
+  <!-- EN: How much further this building lets a gravship travel on the world map. -->
+  <StatsReport_GravshipRangeOffset_Desc>Công trình này cho phép tàu phản trọng lực di chuyển xa thêm bao nhiêu trên bản đồ thế giới.</StatsReport_GravshipRangeOffset_Desc>
+  <!-- EN: Fuel savings -->
+  <StatsReport_GravshipFuelSavings>Tiết kiệm nhiên liệu</StatsReport_GravshipFuelSavings>
+  <!-- EN: How much this building reduces fuel needed for gravship travel. -->
+  <StatsReport_GravshipFuelSavings_Desc>Công trình này giúp giảm bao nhiêu lượng nhiên liệu cần thiết cho hành trình của tàu phản trọng lực.</StatsReport_GravshipFuelSavings_Desc>
+  <!-- EN: Fuel consumption -->
+  <StatsReport_GravEngineFuelConsumption>Mức tiêu thụ nhiên liệu</StatsReport_GravEngineFuelConsumption>
+  <!-- EN: A multiplier on how much fuel is needed during gravship travel. -->
+  <StatsReport_GravEngineFuelConsumption_Desc>Hệ số nhân cho lượng nhiên liệu cần thiết trong hành trình của tàu phản trọng lực.</StatsReport_GravEngineFuelConsumption_Desc>
+
+  <!-- EN: Traits -->
+  <Stat_ThingUniqueWeaponTrait_Label>Đặc tính</Stat_ThingUniqueWeaponTrait_Label>
+  <!-- EN: This weapon's individual traits. -->
+  <Stat_ThingUniqueWeaponTrait_Desc>Các đặc tính riêng biệt của vũ khí này.</Stat_ThingUniqueWeaponTrait_Desc>
+
+  <!-- EN: Weapon traits -->
+  <StatsReport_WeaponTraits>Đặc tính vũ khí</StatsReport_WeaponTraits>
+  <!-- EN: Burst shot count multiplier -->
+  <StatsReport_BurstShotCountMultiplier>Hệ số nhân số phát bắn loạt</StatsReport_BurstShotCountMultiplier>
+  <!-- EN: Fire rate multiplier -->
+  <StatsReport_BurstShotSpeedMultiplier>Hệ số nhân tốc độ bắn</StatsReport_BurstShotSpeedMultiplier>
+  <!-- EN: Stopping power offset -->
+  <StatsReport_AdditionalStoppingPower>Độ lệch lực hãm</StatsReport_AdditionalStoppingPower>
+
+  <!-- EN: Airtight -->
+  <Stat_Airtight>Kín khí</Stat_Airtight>
+  <!-- EN: Airtight walls prevent a room from depressurizing in the vacuum of space. -->
+  <Stat_Airtight_Desc>Tường kín khí ngăn căn phòng khỏi bị mất áp suất trong môi trường chân không ngoài không gian.</Stat_Airtight_Desc>
+
+  <!-- EN: Contained apparel beauty -->
+  <ContainedApparelBeauty>Độ đẹp của trang phục bên trong</ContainedApparelBeauty>
+
+  <!-- EN: Sentience catalyst installed. -->
+  <StatsReport_SentienceCatalystInstalled>Đã gắn chất xúc tác nhận thức.</StatsReport_SentienceCatalystInstalled>
+
+</LanguageData>

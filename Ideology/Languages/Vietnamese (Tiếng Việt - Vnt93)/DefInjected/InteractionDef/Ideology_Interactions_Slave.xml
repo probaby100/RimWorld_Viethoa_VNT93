@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+<!-- EN: spark slave rebellion -->
+  <SparkSlaveRebellion.label>kích động nô lệ nổi loạn</SparkSlaveRebellion.label>
+  <!-- EN:
+    <li>r_logentry->[INITIATOR_nameDef] suggested they make a break for it.</li>
+    <li>r_logentry->[INITIATOR_nameDef] encouraged [RECIPIENT_nameDef] to take back [RECIPIENT_possessive] freedom.</li>
+    <li>r_logentry->[INITIATOR_nameDef] spoke of ending their enslavement and making a break for it.</li>
+    <li>r_logentry->[INITIATOR_nameDef] spoke of a life beyond servitude and encouraged [RECIPIENT_nameDef] to escape.</li>
+    <li>r_logentry->[INITIATOR_nameDef] whispered that security was lax and now would be a good time to escape.</li>
+  -->
+  <SparkSlaveRebellion.logRulesInitiator.rulesStrings>
+    <li>r_logentry->[INITIATOR_nameDef] gợi ý cả bọn cùng nhau bỏ trốn.</li>
+    <li>r_logentry->[INITIATOR_nameDef] khích lệ [RECIPIENT_nameDef] giành lại sự tự do [RECIPIENT_possessive].</li>
+    <li>r_logentry->[INITIATOR_nameDef] nói về việc chấm dứt kiếp nô dịch và cùng nhau tháo chạy.</li>
+    <li>r_logentry->[INITIATOR_nameDef] kể về cuộc sống không còn xiềng xích và khuyến khích [RECIPIENT_nameDef] trốn thoát.</li>
+    <li>r_logentry->[INITIATOR_nameDef] thì thầm rằng lính canh đang lơ là và đây là lúc thích hợp để bỏ trốn.</li>
+  </SparkSlaveRebellion.logRulesInitiator.rulesStrings>
+  
+  <!-- EN: suppress -->
+  <Suppress.label>đàn áp</Suppress.label>
+  <!-- EN:
+    <li>r_logentry->[INITIATOR_nameDef] told [RECIPIENT_nameDef] there would be punishments for rebellion.</li>
+    <li>r_logentry->[INITIATOR_nameDef] warned [RECIPIENT_nameDef] that disobedience would be punished.</li>
+    <li>r_logentry->[INITIATOR_nameDef] cautioned [RECIPIENT_nameDef] against infractions of any kind.</li>
+    <li>r_logentry->[INITIATOR_nameDef] suggested that [RECIPIENT_nameDef] follow orders and not ask questions.</li>
+  -->
+  <Suppress.logRulesInitiator.rulesStrings>
+    <li>r_logentry->[INITIATOR_nameDef] bảo với [RECIPIENT_nameDef] rằng hễ nổi loạn là sẽ bị trừng phạt.</li>
+    <li>r_logentry->[INITIATOR_nameDef] cảnh báo [RECIPIENT_nameDef] rằng kẻ bất tuân sẽ phải chịu phạt.</li>
+    <li>r_logentry->[INITIATOR_nameDef] răn đe [RECIPIENT_nameDef] chớ có dại dột phạm phải bất kỳ lỗi lầm nào.</li>
+    <li>r_logentry->[INITIATOR_nameDef] khuyên [RECIPIENT_nameDef] tốt nhất là cứ tuân lệnh và đừng hỏi nhiều.</li>
+  </Suppress.logRulesInitiator.rulesStrings>
+  
+</LanguageData>

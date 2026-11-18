@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+<!-- EN: civil outlander union -->
+  <OutlanderCivil.label>liên minh vùng ngoài ôn hòa</OutlanderCivil.label>
+  <!-- EN: These people have lived here for decades or centuries, and have lost most of the technology that brought them to this world. They usually work with simple machinery and defend themselves with advanced gunpowder weapons.\n\nThey are concerned with the practical matters of trade, trust, and survival.\n\nThis particular group holds civil behavior in high regard. -->
+  <OutlanderCivil.description>Những người này đã sinh sống tại đây hàng thập kỷ hay hàng thế kỷ, và đã đánh mất phần lớn công nghệ từng đưa họ đến thế giới này. Họ thường làm việc với máy móc thô sơ và tự vệ bằng các loại vũ khí thuốc súng tiên tiến.\n\nHọ quan tâm đến những vấn đề thiết thực như giao thương, lòng tin và sự sinh tồn.\n\nNhóm người này đặc biệt coi trọng phép lịch sự văn minh.</OutlanderCivil.description>
+  <!-- EN: prime councilor -->
+  <OutlanderCivil.leaderTitle>thủ lĩnh hội đồng</OutlanderCivil.leaderTitle>
+  <!-- EN: {0} from {1} are attacking your {2}. -->
+  <OutlanderCivil.messageDefendersAttacking>{0} của {1} đang tấn công {2} của bạn.</OutlanderCivil.messageDefendersAttacking>
+  <!-- EN: outlander -->
+  <OutlanderCivil.pawnSingular>dân vùng ngoài</OutlanderCivil.pawnSingular>
+  <!-- EN: outlanders -->
+  <OutlanderCivil.pawnsPlural>dân vùng ngoài</OutlanderCivil.pawnsPlural>
+
+  <!-- EN: rough outlander union -->
+  <OutlanderRough.label>liên minh vùng ngoài hiếu chiến</OutlanderRough.label>
+  <!-- EN: These people have lived here for decades or centuries, and have lost most of the technology that brought them to this world. They usually work with simple machinery and defend themselves with advanced gunpowder weapons.\n\nThey are concerned with the practical matters of trade, trust, and survival.\n\nThis particular group has a streak of barbarity in them. -->
+  <OutlanderRough.description>Những người này đã sinh sống tại đây hàng thập kỷ hay hàng thế kỷ, và đã đánh mất phần lớn công nghệ từng đưa họ đến thế giới này. Họ thường làm việc với máy móc thô sơ và tự vệ bằng các loại vũ khí thuốc súng tiên tiến.\n\nHọ quan tâm đến những vấn đề thiết thực như giao thương, lòng tin và sự sinh tồn.\n\nNhóm người này mang trong mình chút bản tính hung bạo.</OutlanderRough.description>
+  <!-- EN: prime councilor -->
+  <OutlanderRough.leaderTitle>thủ lĩnh hội đồng</OutlanderRough.leaderTitle>
+  <!-- EN: {0} from {1} are attacking your {2}. -->
+  <OutlanderRough.messageDefendersAttacking>{0} của {1} đang tấn công {2} của bạn.</OutlanderRough.messageDefendersAttacking>
+  <!-- EN: outlander -->
+  <OutlanderRough.pawnSingular>dân vùng ngoài</OutlanderRough.pawnSingular>
+  <!-- EN: outlanders -->
+  <OutlanderRough.pawnsPlural>dân vùng ngoài</OutlanderRough.pawnsPlural>
+
+  <!-- EN: pirate gang -->
+  <Pirate.label>băng cướp</Pirate.label>
+  <!-- EN: A loose confederation of pirate gangs who've agreed to mostly fight outsiders instead of fighting each other.\n\nPirates don't sow, they don't build, and they rarely trade. Driven by a blood-and-honor culture that values personal strength and ruthlessness, they enrich themselves by raiding and robbing their more productive neighbors.\n\nTheir technology level depends mostly on who they've managed to steal from recently. Mostly they carry gunpowder weapons, though some prefer to stab victims at close range. -->
+  <Pirate.description>Một liên minh lỏng lẻo gồm các băng cướp đã thỏa thuận với nhau rằng chủ yếu sẽ đánh người ngoài thay vì tự chém giết lẫn nhau.\n\nBọn cướp không gieo trồng, không xây dựng và hiếm khi giao thương. Bị thúc đẩy bởi văn hóa máu và danh dự đề cao sức mạnh cá nhân cùng sự tàn nhẫn, chúng làm giàu bằng cách tập kích và cướp bóc những người láng giềng chăm chỉ hơn.\n\nTrình độ công nghệ của chúng phụ thuộc chủ yếu vào việc gần đây chúng cướp phá được của ai. Phần lớn chúng mang theo vũ khí thuốc súng, dù một số tên lại thích áp sát đâm nạn nhân ở cự ly gần.</Pirate.description>
+  <!-- EN: boss -->
+  <Pirate.leaderTitle>tên trùm</Pirate.leaderTitle>
+  <!-- EN: {0} from {1} are attacking your {2}. -->
+  <Pirate.messageDefendersAttacking>{0} của {1} đang tấn công {2} của bạn.</Pirate.messageDefendersAttacking>
+  <!-- EN: pirate -->
+  <Pirate.pawnSingular>tên cướp</Pirate.pawnSingular>
+  <!-- EN: pirates -->
+  <Pirate.pawnsPlural>bọn cướp</Pirate.pawnsPlural>
+
+  <!-- EN: gentle tribe -->
+  <TribeCivil.label>Bộ lạc ôn hòa</TribeCivil.label>
+  <!-- EN: These people have been here a very long time. Maybe their ancestors crashed here a thousand years ago. Maybe they survived some cataclysm that destroyed a technological civilization here. In any case, the tribals are mostly nomadic people who live off the land using primitive tools and weapons.\n\nDespite their apparent technological weakness, the tribals can be dangerous enemies and valuable friends because of their skill with low-tech warfare, their numbers, and their hardiness.\n\nThis particular tribe pursues a gentle way of life where they can. They are quite open to trade and alliances, even with strange peoples. -->
+  <TribeCivil.description>Những người này đã ở đây từ rất lâu rồi. Có thể tổ tiên họ đã rơi phi thuyền xuống đây từ một nghìn năm trước. Cũng có thể họ là những người sống sót sau một đại họa từng hủy diệt nền văn minh công nghệ tại nơi này. Dù thế nào đi nữa, dân bộ lạc phần lớn là những người du mục sống nương tựa vào đất đai bằng công cụ và vũ khí thô sơ.\n\nBất chấp sự yếu kém rõ rệt về mặt công nghệ, các bộ lạc vẫn có thể trở thành kẻ thù nguy hiểm hoặc những người bạn quý giá nhờ kỹ năng tác chiến công nghệ thấp, quân số đông đảo và sức bền bỉ dẻo dai.\n\nBộ lạc này luôn cố gắng theo đuổi lối sống ôn hòa hết mức có thể. Họ rất cởi mở với việc giao thương và kết đồng minh, ngay cả với những tộc người xa lạ.</TribeCivil.description>
+  <!-- EN: chief -->
+  <TribeCivil.leaderTitle>tù trưởng</TribeCivil.leaderTitle>
+  <!-- EN: {0} from {1} are attacking your {2}. -->
+  <TribeCivil.messageDefendersAttacking>{0} của {1} đang tấn công {2} của bạn.</TribeCivil.messageDefendersAttacking>
+  <!-- EN: tribesman -->
+  <TribeCivil.pawnSingular>người bộ lạc</TribeCivil.pawnSingular>
+  <!-- EN: tribespeople -->
+  <TribeCivil.pawnsPlural>dân bộ lạc</TribeCivil.pawnsPlural>
+
+  <!-- EN: fierce tribe -->
+  <TribeRough.label>Bộ lạc hung hãn</TribeRough.label>
+  <!-- EN: These people have been here a very long time. Maybe their ancestors crashed here a thousand years ago. Maybe they survived some cataclysm that destroyed a technological civilization here. In any case, the tribals are mostly nomadic people who live off the land using primitive tools and weapons.\n\nDespite their apparent technological weakness, the tribals can be dangerous enemies and valuable friends because of their skill with low-tech warfare, their numbers, and their hardiness.\n\nThis particular tribe values warlike dominance; it may be difficult to turn them into an ally. -->
+  <TribeRough.description>Những người này đã ở đây từ rất lâu rồi. Có thể tổ tiên họ đã rơi phi thuyền xuống đây từ một nghìn năm trước. Cũng có thể họ là những người sống sót sau một đại họa từng hủy diệt nền văn minh công nghệ tại nơi này. Dù thế nào đi nữa, dân bộ lạc phần lớn là những người du mục sống nương tựa vào đất đai bằng công cụ và vũ khí thô sơ.\n\nBất chấp sự yếu kém rõ rệt về mặt công nghệ, các bộ lạc vẫn có thể trở thành kẻ thù nguy hiểm hoặc những người bạn quý giá nhờ kỹ năng tác chiến công nghệ thấp, quân số đông đảo và sức bền bỉ dẻo dai.\n\nBộ lạc này đề cao quyền uy hiếu chiến; sẽ rất khó để biến họ thành đồng minh.</TribeRough.description>
+  <!-- EN: chief -->
+  <TribeRough.leaderTitle>tù trưởng</TribeRough.leaderTitle>
+  <!-- EN: {0} from {1} are attacking your {2}. -->
+  <TribeRough.messageDefendersAttacking>{0} của {1} đang tấn công {2} của bạn.</TribeRough.messageDefendersAttacking>
+  <!-- EN: tribesman -->
+  <TribeRough.pawnSingular>người bộ lạc</TribeRough.pawnSingular>
+  <!-- EN: tribespeople -->
+  <TribeRough.pawnsPlural>dân bộ lạc</TribeRough.pawnsPlural>
+
+  <!-- EN: savage tribe -->
+  <TribeSavage.label>bộ lạc man rợ</TribeSavage.label>
+  <!-- EN: These people have been here a very long time. Maybe their ancestors crashed here a thousand years ago. Maybe they survived some cataclysm that destroyed a technological civilization here. In any case, the tribals are mostly nomadic people who live off the land using primitive tools and weapons.\n\nDespite their apparent technological weakness, the tribals can be dangerous enemies and valuable friends because of their skill with low-tech warfare, their numbers, and their hardiness.\n\nThis particular tribe is driven by a blood-and-honor culture; you will not be able to ally with them! -->
+  <TribeSavage.description>Những người này đã ở đây từ rất lâu rồi. Có thể tổ tiên họ đã rơi phi thuyền xuống đây từ một nghìn năm trước. Cũng có thể họ là những người sống sót sau một đại họa từng hủy diệt nền văn minh công nghệ tại nơi này. Dù thế nào đi nữa, dân bộ lạc phần lớn là những người du mục sống nương tựa vào đất đai bằng công cụ và vũ khí thô sơ.\n\nBất chấp sự yếu kém rõ rệt về mặt công nghệ, các bộ lạc vẫn có thể trở thành kẻ thù nguy hiểm hoặc những người bạn quý giá nhờ kỹ năng tác chiến công nghệ thấp, quân số đông đảo và sức bền bỉ dẻo dai.\n\nBộ lạc này bị chi phối bởi nền văn hóa máu và danh dự; bạn sẽ không thể nào kết làm đồng minh với họ!</TribeSavage.description>
+  <!-- EN: chief -->
+  <TribeSavage.leaderTitle>tù trưởng</TribeSavage.leaderTitle>
+  <!-- EN: {0} from {1} are attacking your {2}. -->
+  <TribeSavage.messageDefendersAttacking>{0} của {1} đang tấn công {2} của bạn.</TribeSavage.messageDefendersAttacking>
+  <!-- EN: tribesman -->
+  <TribeSavage.pawnSingular>người bộ lạc</TribeSavage.pawnSingular>
+  <!-- EN: tribespeople -->
+  <TribeSavage.pawnsPlural>dân bộ lạc</TribeSavage.pawnsPlural>
+  
+</LanguageData>

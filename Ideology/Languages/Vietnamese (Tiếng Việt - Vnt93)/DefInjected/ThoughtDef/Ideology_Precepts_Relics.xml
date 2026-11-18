@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+<!-- EN: relic destroyed -->
+  <RelicDestroyed.stages.relic_destroyed.label>thánh vật bị phá hủy</RelicDestroyed.stages.relic_destroyed.label>
+  <!-- EN: The relic was destroyed! A travesty! -->
+  <RelicDestroyed.stages.relic_destroyed.description>Thánh vật đã bị phá hủy! Thật là một bi kịch báng bổ!</RelicDestroyed.stages.relic_destroyed.description>
+  
+  <!-- EN: relic lost -->
+  <RelicLost.stages.relic_lost.label>thánh vật bị thất lạc</RelicLost.stages.relic_lost.label>
+  <!-- EN: The relic has been lost! A travesty! -->
+  <RelicLost.stages.relic_lost.description>Thánh vật đã bị thất lạc! Thật là một bi kịch báng bổ!</RelicLost.stages.relic_lost.description>
+  
+</LanguageData>

@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+<!-- EN: An abandoned orbital platform containing valuable resources. -->
+  <Opportunity_AbandonedPlatform.description>Một trạm quỹ đạo bỏ hoang chứa các tài nguyên giá trị.</Opportunity_AbandonedPlatform.description>
+  
+  <!-- EN: An orbital platform used to produce mechanoids, controlled by a distant mechhive. -->
+  <Opportunity_MechanoidPlatform.description>Một trạm quỹ đạo dùng để sản xuất cơ giới, được điều khiển bởi một Tổ Chúa Cơ Giới ở xa.</Opportunity_MechanoidPlatform.description>
+  
+  <!-- EN: The wreckage of an orbital platform containing valuable resources. These wrecks are commonly guarded by orbital pirates. -->
+  <Opportunity_OrbitalWreck.description>Xác một trạm quỹ đạo chứa đầy tài nguyên giá trị, thường có bọn cướp quỹ đạo canh giữ xung quanh.</Opportunity_OrbitalWreck.description>
+  
+  <!-- EN: survey site -->
+  <Opportunity_SurveySite.label>địa điểm khảo sát</Opportunity_SurveySite.label>
+  <!-- EN: The site of a remote surveying operation. -->
+  <Opportunity_SurveySite.description>Địa điểm của một hoạt động khảo sát từ xa.</Opportunity_SurveySite.description>
+  
+  <!-- EN: An unmanned satellite incapable of supporting life. Satellites serve a wide variety of purposes, from power collection to weapons platforms. -->
+  <OpportunitySite_Satellite.description>Một vệ tinh không người lái không có khả năng duy trì sự sống. Các vệ tinh phục vụ nhiều mục đích đa dạng, từ thu thập năng lượng cho đến làm trạm vũ khí.</OpportunitySite_Satellite.description>
+  
+</LanguageData>

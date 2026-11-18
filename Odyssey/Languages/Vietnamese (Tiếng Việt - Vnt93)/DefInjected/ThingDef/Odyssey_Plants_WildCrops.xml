@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+<!-- EN: wild cotton plant -->
+  <Plant_Cotton_Wild.label>cây bông dại</Plant_Cotton_Wild.label>
+  <!-- EN: A mid-size crop that yields fine white cotton fibers. These are used to make cloth. -->
+  <Plant_Cotton_Wild.description>Một loại cây trồng cỡ vừa cho ra những sợi bông trắng mịn. Chúng được dùng để dệt vải.</Plant_Cotton_Wild.description>
+
+  <!-- EN: wild fibercorn -->
+  <Plant_Fibercorn_Wild.label>cây ngô sợi dại</Plant_Fibercorn_Wild.label>
+  <!-- EN: An inedible, fibrous plant which produces a small amount of a wood-like substance. -->
+  <Plant_Fibercorn_Wild.description>Một loài cây nhiều xơ sợi không ăn được, tạo ra một lượng nhỏ chất giống như gỗ.</Plant_Fibercorn_Wild.description>
+
+  <!-- EN: wild psychoid plant -->
+  <Plant_Psychoid_Wild.label>cây Psychoid dại</Plant_Psychoid_Wild.label>
+  <!-- EN: A leafy plant which generates the chemical compound psychite. Originally evolved as a defense mechanism to ward off plant-eating animals by overstimulating and sickening them, the psychite drug can be extracted and refined into various forms for recreational use. It is addictive. -->
+  <Plant_Psychoid_Wild.description>Một loài cây nhiều lá sinh ra hợp chất hóa học Psychite. Vốn tiến hóa như một cơ chế tự vệ để xua đuổi động vật ăn cỏ bằng cách kích thích quá mức và gây buồn nôn cho chúng, chất kích thích Psychite có thể được chiết xuất và tinh chế thành nhiều dạng khác nhau để giải trí. Nó có tính gây nghiện.</Plant_Psychoid_Wild.description>
+
+  <!-- EN: wild smokeleaf plant -->
+  <Plant_Smokeleaf_Wild.label>cây lá khói dại</Plant_Smokeleaf_Wild.label>
+  <!-- EN: A leafy crop grown for the psychological effects of chemicals in its leaves. Smokeleaf leaves can be prepared into joints at the crafting spot. Smokeleaf makes a user feel relaxed, but reduces motivation, and can be addictive. -->
+  <Plant_Smokeleaf_Wild.description>Một loại cây trồng lấy lá nhờ các tác động tâm lý từ hóa chất bên trong lá của nó. Lá cây lá khói có thể được chế biến thành điếu lá khói tại điểm gia công. Lá khói giúp người dùng cảm thấy thư giãn, nhưng làm giảm động lực và có thể gây nghiện.</Plant_Smokeleaf_Wild.description>
+
+  <!-- EN: wild strawberry plant -->
+  <Plant_Strawberry_Wild.label>cây dâu tây dại</Plant_Strawberry_Wild.label>
+  <!-- EN: A low bush-like plant that yields fragile but delicious strawberries. While it isn't quite as productive calorie-for-calorie as other crops, strawberries are delicious even when raw. -->
+  <Plant_Strawberry_Wild.description>Một loài cây bụi thấp cho ra những quả dâu tây dễ dập nhưng thơm ngon. Tuy không đạt năng suất calo cao bằng các loại cây trồng khác, dâu tây ăn sống ngay vẫn rất ngon miệng.</Plant_Strawberry_Wild.description>
+
+  <!-- EN: wild tinctoria -->
+  <Plant_Tinctoria_Wild.label>cây tinctoria dại</Plant_Tinctoria_Wild.label>
+  <!-- EN: A genetically-engineered flower-like crop which secretes a self-altering dye. Tinctoria dye can be coaxed into different colors and used to change the color of walls, buildings, and more. -->
+  <Plant_Tinctoria_Wild.description>Một loại cây trồng dạng hoa được biến đổi gen, tiết ra một loại thuốc nhuộm tự biến đổi màu. Thuốc nhuộm từ cây tinctoria có thể được điều chỉnh thành nhiều màu khác nhau và dùng để đổi màu tường, công trình cùng nhiều thứ khác.</Plant_Tinctoria_Wild.description>
+
+  <!-- EN: wild cocoa tree -->
+  <Plant_TreeCocoa_Wild.label>cây ca cao dại</Plant_TreeCocoa_Wild.label>
+  <!-- EN: A tropical tree that produces chocolate, genetically engineered to sweeten its own product, and survive in slightly less-warm climates. -->
+  <Plant_TreeCocoa_Wild.description>Một loài cây nhiệt đới cho ra sô cô la, được biến đổi gen để tự làm ngọt thành phẩm của mình và sống sót được ở những vùng khí hậu hơi mát hơn một chút.</Plant_TreeCocoa_Wild.description>
+  
+</LanguageData>

@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+<!-- EN: Crashlanded -->
+  <Crashlanded.label>Rơi Tàu Sống Sót</Crashlanded.label>
+  <!-- EN: The three of you awake in your cryptosleep sarcophagi to the sound of sirens and ripping metal. You barely get to the escape pods before the ship is torn apart. Some time later, you land on this unknown rimworld. -->
+  <Crashlanded.description>Ba người các bạn choàng tỉnh trong kén ngủ đông giữa tiếng còi báo động inh ỏi và tiếng kim loại bị xé toạc. Cả nhóm chỉ vừa kịp lao vào khoang thoát hiểm trước khi con tàu vỡ tan tành. Ít lâu sau, các bạn đáp xuống hành tinh vùng rìa xa lạ này.</Crashlanded.description>
+  <!-- EN: The three of you awake in your cryptosleep sarcophagi to the sound of sirens and ripping metal. You barely get to the escape pods before the ship is torn apart. Some time later, you land on this unknown rimworld. -->
+  <Crashlanded.scenario.description>Ba người các bạn choàng tỉnh trong kén ngủ đông giữa tiếng còi báo động inh ỏi và tiếng kim loại bị xé toạc. Cả nhóm chỉ vừa kịp lao vào khoang thoát hiểm trước khi con tàu vỡ tan tành. Ít lâu sau, các bạn đáp xuống hành tinh vùng rìa xa lạ này.</Crashlanded.scenario.description>
+  <!-- EN: Crashlanded -->
+  <Crashlanded.scenario.name>Rơi Tàu Sống Sót</Crashlanded.scenario.name>
+  <!-- EN: Three crashlanded survivors - the classic RimWorld experience. -->
+  <Crashlanded.scenario.summary>Ba người sống sót sau vụ rơi tàu — trải nghiệm RimWorld kinh điển.</Crashlanded.scenario.summary>
+  
+  <!-- EN: Lost Tribe -->
+  <LostTribe.label>Bộ Lạc Thất Lạc</LostTribe.label>
+  <!-- EN: Your tribe was destroyed by the great blood machines sent by the gods. Five of you managed to escape. Now, it's time to build up a new home.\n\nNote: Since you'll start poor and lack technology, this is a difficult scenario. -->
+  <LostTribe.description>Bộ lạc của bạn đã bị hủy diệt khi các vị thần sai những cỗ máy khát máu khổng lồ giáng xuống. Năm người may mắn thoát nạn. Giờ là lúc gây dựng một mái ấm mới.\n\nLưu ý: Vì khởi đầu nghèo khó và thiếu thốn công nghệ, đây là kịch bản có độ khó cao.</LostTribe.description>
+  <!-- EN: Your tribe was destroyed by the great blood machines sent by the gods. Five of you managed to escape. Now, it's time to build up a new home.\n\nNote: Since you'll start poor and lack technology, this is a difficult scenario. -->
+  <LostTribe.scenario.description>Bộ lạc của bạn đã bị hủy diệt khi các vị thần sai những cỗ máy khát máu khổng lồ giáng xuống. Năm người may mắn thoát nạn. Giờ là lúc gây dựng một mái ấm mới.\n\nLưu ý: Vì khởi đầu nghèo khó và thiếu thốn công nghệ, đây là kịch bản có độ khó cao.</LostTribe.scenario.description>
+  <!-- EN: Lost Tribe -->
+  <LostTribe.scenario.name>Bộ Lạc Thất Lạc</LostTribe.scenario.name>
+  <!-- EN: The gods were very angry. The blood machines came at night. They swept through your village, cutting and burning your people with their blades and devil-fire.\n\nOnly a few of you escaped.\n\nNow, after a harrowing journey, with no friends to turn to, you must build a new home in the wilderness - like your ancestors did. -->
+  <LostTribe.scenario.parts.GameStartDialog.text>Các vị thần đã nổi cơn thịnh nộ. Lũ máy khát máu ập đến trong đêm. Chúng càn quét khắp ngôi làng, chém giết và thiêu rụi dân làng bằng lưỡi đao sắc lẹm cùng ngọn lửa quỷ dữ.\n\nChỉ vài người may mắn thoát thân.\n\nGiờ đây, sau chuyến hành trình gian khổ, không còn người thân hay bạn bè nương tựa, các bạn buộc phải dựng xây mái ấm mới giữa chốn hoang vu — hệt như tổ tiên mình thuở trước.</LostTribe.scenario.parts.GameStartDialog.text>
+  <!-- EN: Five lost tribespeople attempt to rebuild. Difficult. -->
+  <LostTribe.scenario.summary>Năm người bộ lạc sống sót nỗ lực gây dựng lại cuộc sống. Độ khó cao.</LostTribe.scenario.summary>
+  
+  <!-- EN: Naked Brutality -->
+  <NakedBrutality.label>Trần Trụi Khắc Nghiệt</NakedBrutality.label>
+  <!-- EN: You went under anesthetic for a minor surgery. Now you've awoken in a drop pod crashing into a distant planet. You're naked, alone, and totally unprepared. Can you survive?\n\nWarning: There is nothing fair about this scenario - it is extremely difficult and death can happen for any reason. -->
+  <NakedBrutality.description>Bạn vừa được gây mê để làm một ca tiểu phẫu, nhưng khi mở mắt ra lại thấy mình nằm trong khoang đổ bộ đang lao thẳng xuống một hành tinh xa lạ. Trần trụi, đơn độc và hoàn toàn tay trắng. Liệu bạn có sống sót nổi không?\n\nCảnh báo: Kịch bản này hoàn toàn không có sự công bằng — độ khó cực cao và cái chết có thể ập đến bất cứ lúc nào.</NakedBrutality.description>
+  <!-- EN: You went under anesthetic for a minor surgery. Now you've awoken in a drop pod crashing into a distant planet. You're naked, alone, and totally unprepared. Can you survive?\n\nWarning: There is nothing fair about this scenario - it is extremely difficult and death can happen for any reason. -->
+  <NakedBrutality.scenario.description>Bạn vừa được gây mê để làm một ca tiểu phẫu, nhưng khi mở mắt ra lại thấy mình nằm trong khoang đổ bộ đang lao thẳng xuống một hành tinh xa lạ. Trần trụi, đơn độc và hoàn toàn tay trắng. Liệu bạn có sống sót nổi không?\n\nCảnh báo: Kịch bản này hoàn toàn không có sự công bằng — độ khó cực cao và cái chết có thể ập đến bất cứ lúc nào.</NakedBrutality.scenario.description>
+  <!-- EN: Naked Brutality -->
+  <NakedBrutality.scenario.name>Trần Trụi Khắc Nghiệt</NakedBrutality.scenario.name>
+  <!-- EN: It was supposed to be a minor surgery. Just an hour under anesthetic. You felt totally safe.\n\nNow you've awoken inside a drop pod punching through the atmosphere of a distant rimworld.\n\nAside from a slick of mysterious goo all over your body, you are totally naked. With no preparation, no supplies, and no tools, can you survive? -->
+  <NakedBrutality.scenario.parts.GameStartDialog.text>Đáng lẽ đó chỉ là một ca tiểu phẫu nhẹ nhàng. Gây mê một tiếng đồng hồ là xong. Bạn đã hoàn toàn yên tâm.\n\nThế mà giờ đây, bạn tỉnh dậy bên trong một khoang đổ bộ đang xé toạc bầu khí quyển của một hành tinh vùng rìa xa xôi.\n\nNgoài lớp dịch nhầy bí ẩn phủ khắp người, trên thân bạn không có lấy một mảnh vải. Không sự chuẩn bị, không nhu yếu phẩm, không cả công cụ trong tay — liệu bạn có thể sống sót?</NakedBrutality.scenario.parts.GameStartDialog.text>
+  <!-- EN: Naked, alone, and utterly unprepared. Can you survive? Extremely difficult and unfair. -->
+  <NakedBrutality.scenario.summary>Trần trụi, đơn độc và hoàn toàn tay trắng. Liệu bạn có sống sót nổi? Cực kỳ khắc nghiệt và bất công.</NakedBrutality.scenario.summary>
+  
+  <!-- EN: The Rich Explorer -->
+  <TheRichExplorer.label>Nhà Thám Hiểm Giàu Có</TheRichExplorer.label>
+  <!-- EN: People called you crazy for leaving your glitterworld home, but you always yearned to explore the stars - outside the neurosimulator. Now you're at the end of your long journey in cryptosleep, landing on an unknown rimworld to see what it's like.\n\nNote: Since your starting character will lack some skills, this is an especially difficult scenario in the early game. -->
+  <TheRichExplorer.description>Mọi người bảo bạn bị điên khi rời bỏ quê hương nơi thế giới hào nhoáng, nhưng bạn luôn khao khát khám phá các vì sao — bên ngoài những cỗ máy mô phỏng thần kinh. Giờ đây bạn đang ở chặng cuối của hành trình dài trong kén ngủ đông, đáp xuống một hành tinh vùng rìa xa lạ để tự mình trải nghiệm nơi đây.\n\nLưu ý: Vì nhân vật khởi đầu của bạn sẽ thiếu một số kỹ năng, đây là kịch bản đặc biệt khó ở giai đoạn đầu trò chơi.</TheRichExplorer.description>
+  <!-- EN: People called you crazy for leaving your glitterworld home, but you always yearned to explore the stars - outside the neurosimulator. Now you're at the end of your long journey in cryptosleep, landing on an unknown rimworld to see what it's like.\n\nNote: Since your starting character will lack some skills, this is an especially difficult scenario in the early game. -->
+  <TheRichExplorer.scenario.description>Mọi người bảo bạn bị điên khi rời bỏ quê hương nơi thế giới hào nhoáng, nhưng bạn luôn khao khát khám phá các vì sao — bên ngoài những cỗ máy mô phỏng thần kinh. Giờ đây bạn đang ở chặng cuối của hành trình dài trong kén ngủ đông, đáp xuống một hành tinh vùng rìa xa lạ để tự mình trải nghiệm nơi đây.\n\nLưu ý: Vì nhân vật khởi đầu của bạn sẽ thiếu một số kỹ năng, đây là kịch bản đặc biệt khó ở giai đoạn đầu trò chơi.</TheRichExplorer.scenario.description>
+  <!-- EN: The Rich Explorer -->
+  <TheRichExplorer.scenario.name>Nhà Thám Hiểm Giàu Có</TheRichExplorer.scenario.name>
+  <!-- EN: The neurosimulations, holo-games, and free-orgies were never enough for you. You wanted more - the grit and consequence of real life, like they talk about in the history books. You wanted to know what real challenge and consequence feel like.\n\nNow, after a journey of decades in cryptosleep, you're landing on this unknown rimworld. Real consequences await you. -->
+  <TheRichExplorer.scenario.parts.GameStartDialog.text>Những trải nghiệm mô phỏng thần kinh, trò chơi toàn ảnh và các buổi tiệc tùng phóng túng chưa bao giờ là đủ với bạn. Bạn khao khát nhiều hơn thế — sự gai góc và hệ quả thật sự của cuộc đời, như những gì sách lịch sử vẫn kể. Bạn muốn tận tay nếm trải cảm giác thử thách và trả giá ngoài đời thực là thế nào.\n\nGiờ đây, sau hành trình hàng thập kỷ trong kén ngủ đông, bạn đang đáp xuống hành tinh vùng rìa xa lạ này. Những hệ quả thực sự đang chờ đợi bạn.</TheRichExplorer.scenario.parts.GameStartDialog.text>
+  <!-- EN: One rich explorer out to experience the universe. Extra difficult. -->
+  <TheRichExplorer.scenario.summary>Một nhà thám hiểm giàu có lên đường trải nghiệm vũ trụ. Độ khó rất cao.</TheRichExplorer.scenario.summary>
+  
+  <!-- EN: tutorial -->
+  <Tutorial.label>hướng dẫn</Tutorial.label>
+  <!-- EN: The three of you awake in your cryptosleep sarcophagi to the sound of sirens and ripping metal. You barely get to the escape pods before the ship is torn apart. Some time later, you land on this unknown rimworld. -->
+  <Tutorial.description>Ba người các bạn choàng tỉnh trong kén ngủ đông giữa tiếng còi báo động inh ỏi và tiếng kim loại bị xé toạc. Cả nhóm chỉ vừa kịp lao vào khoang thoát hiểm trước khi con tàu vỡ tan tành. Ít lâu sau, các bạn đáp xuống hành tinh vùng rìa xa lạ này.</Tutorial.description>
+  <!-- EN: The three of you awake in your cryptosleep sarcophagi to the sound of sirens and ripping metal. You barely get to the escape pods before the ship is torn apart. Some time later, you land on this unknown rimworld. -->
+  <Tutorial.scenario.description>Ba người các bạn choàng tỉnh trong kén ngủ đông giữa tiếng còi báo động inh ỏi và tiếng kim loại bị xé toạc. Cả nhóm chỉ vừa kịp lao vào khoang thoát hiểm trước khi con tàu vỡ tan tành. Ít lâu sau, các bạn đáp xuống hành tinh vùng rìa xa lạ này.</Tutorial.scenario.description>
+  <!-- EN: tutorial -->
+  <Tutorial.scenario.name>Hướng Dẫn</Tutorial.scenario.name>
+  <!-- EN: Three crashlanded survivors - the classic RimWorld experience. -->
+  <Tutorial.scenario.summary>Ba người sống sót sau vụ rơi tàu — trải nghiệm RimWorld kinh điển.</Tutorial.scenario.summary>
+  
+</LanguageData>

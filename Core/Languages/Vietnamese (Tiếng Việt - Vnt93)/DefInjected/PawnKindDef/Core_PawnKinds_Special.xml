@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+<!-- EN: slave -->
+  <Slave.label>nô lệ</Slave.label>
+  <Slave.labelPlural>nô lệ</Slave.labelPlural>
+  
+  <!-- EN: stranger in black -->
+  <StrangerInBlack.label>người lạ mặc đồ đen</StrangerInBlack.label>
+  <!-- EN: woman in black -->
+  <StrangerInBlack.labelFemale>người phụ nữ mặc đồ đen</StrangerInBlack.labelFemale>
+  <!-- EN: man in black -->
+  <StrangerInBlack.labelMale>người đàn ông mặc đồ đen</StrangerInBlack.labelMale>
+  <!-- EN: strangers in black -->
+  <StrangerInBlack.labelPlural>người lạ mặc đồ đen</StrangerInBlack.labelPlural>
+  
+  <!-- EN: wild man -->
+  <WildMan.label>người rừng</WildMan.label>
+  <!-- EN: wild woman -->
+  <WildMan.labelFemale>người rừng nữ</WildMan.labelFemale>
+  <!-- EN: wild women -->
+  <WildMan.labelFemalePlural>người rừng nữ</WildMan.labelFemalePlural>
+  <WildMan.labelMale>người rừng nam</WildMan.labelMale>
+  <WildMan.labelMalePlural>người rừng nam</WildMan.labelMalePlural>
+  <!-- EN: wild men -->
+  <WildMan.labelPlural>người rừng</WildMan.labelPlural>
+  
+</LanguageData>

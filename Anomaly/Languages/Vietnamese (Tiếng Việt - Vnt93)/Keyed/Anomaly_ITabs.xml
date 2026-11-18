@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+<!-- ITab_Entity -->
+  <!-- EN: Escape interval -->
+  <HoldingPlatformEscapeMTBDays>Chu kỳ trốn thoát</HoldingPlatformEscapeMTBDays>
+  <!-- EN: The average time between escapes. This is affected by containment strength, the type of entity, the entity's movement capability, and the duration of the entity's imprisonment. Some entities are also suppressed by cold. -->
+  <HoldingPlatformEscapeMTBDaysDesc>Khoảng thời gian trung bình giữa các lần trốn thoát. Giá trị này chịu ảnh hưởng bởi độ kiên cố giam giữ, chủng loại thực thể, khả năng di chuyển của thực thể và thời gian thực thể bị giam giữ. Một số thực thể còn bị nhiệt độ lạnh ức chế.</HoldingPlatformEscapeMTBDaysDesc>
+  <!-- EN: Entity -->
+  <TabEntity>Thực thể</TabEntity>
+  <!-- EN: Study interval -->
+  <StudyInterval>Chu kỳ nghiên cứu</StudyInterval>
+  <!-- EN: How often this entity can be studied. -->
+  <StudyIntervalDesc>Tần suất thực thể này có thể được nghiên cứu.</StudyIntervalDesc>
+  <!-- EN: Maintain only -->
+  <EntityStudyMode_MaintainOnly>Chỉ duy trì</EntityStudyMode_MaintainOnly>
+  <!-- EN: Wardens will not perform special actions on this entity, but other interactions are still available. -->
+  <EntityStudyMode_MaintainOnlyDesc>Cai Ngục sẽ không thực hiện hành động đặc biệt nào lên thực thể này, nhưng các tương tác khác vẫn khả dụng.</EntityStudyMode_MaintainOnlyDesc>
+  <!-- EN: Study -->
+  <EntityStudyMode_Study>Nghiên cứu</EntityStudyMode_Study>
+  <!-- EN: Researchers will study the entity. -->
+  <EntityStudyMode_StudyDesc>Các nhà nghiên cứu sẽ nghiên cứu thực thể này.</EntityStudyMode_StudyDesc>
+  <!-- EN: Release -->
+  <EntityStudyMode_Release>Thả ra</EntityStudyMode_Release>
+  <!-- EN: A warden will release the entity from the holding platform. Entities may be hostile when released. -->
+  <EntityStudyMode_ReleaseDesc>Một Cai Ngục sẽ thả thực thể khỏi bệ giam giữ thực thể. Thực thể có thể trở nên thù địch khi được thả.</EntityStudyMode_ReleaseDesc>
+  <!-- EN: Execute -->
+  <EntityStudyMode_Execute>Hành quyết</EntityStudyMode_Execute>
+  <!-- EN: A warden will execute the restrained entity. -->
+  <EntityStudyMode_ExecuteDesc>Một Cai Ngục sẽ hành quyết thực thể đang bị khống chế.</EntityStudyMode_ExecuteDesc>
+  <!-- EN: Extract bioferrite -->
+  <EntityStudyMode_Extract>Trích xuất sắt sinh học</EntityStudyMode_Extract>
+  <!-- EN: Doctors will extract bioferrite from the captured entity whenever possible. This extraction method is simple, but inefficient. Can't be done if the entity is attached to a bioferrite harvester. -->
+  <EntityStudyMode_ExtractDesc>Bác Sĩ sẽ trích xuất sắt sinh học từ thực thể bị bắt giữ bất cứ khi nào có thể. Phương pháp trích xuất này đơn giản nhưng kém hiệu quả. Không thể thực hiện nếu thực thể đang được nối với máy thu hoạch sắt sinh học.</EntityStudyMode_ExtractDesc>
+  <!-- EN: Requires bioferrite extraction. -->
+  <RequiresBioferriteExtraction>Yêu cầu nghiên cứu trích xuất sắt sinh học.</RequiresBioferriteExtraction>
+  <!-- EN: Blocked by bioferrite harvester. -->
+  <BioferriteHarvesterAttached>Đang bị máy thu hoạch sắt sinh học chặn lại.</BioferriteHarvesterAttached>
+  <!-- EN: Can't be executed. -->
+  <CantBeExecuted>Không thể hành quyết.</CantBeExecuted>
+  <!-- EN: Knowledge gain -->
+  <StudyKnowledgeGain>Kiến thức thu được</StudyKnowledgeGain>
+  <!-- EN: Amount of knowledge gained per study interval. Better containment helps the researcher focus on study instead of safety, yielding more knowledge. -->
+  <StudyKnowledgeGainDesc>Lượng kiến thức thu được sau mỗi chu kỳ nghiên cứu. Giam giữ chắc chắn hơn giúp nhà nghiên cứu tập trung vào việc nghiên cứu thay vì lo cho an toàn, qua đó thu về nhiều kiến thức hơn.</StudyKnowledgeGainDesc>
+  <!-- EN: What type of medicine can be given to this entity. -->
+  <MedicineQualityDescriptionEntity>Loại thuốc có thể dùng để điều trị cho thực thể này.</MedicineQualityDescriptionEntity>
+
+  <!-- EN: Electroharvester -->
+  <FactorForElectroharvester>Máy thu hoạch điện sinh học</FactorForElectroharvester>
+  <!-- EN: Long captivity -->
+  <FactorForDaysInCaptivity>Thời gian giam giữ lâu</FactorForDaysInCaptivity>
+  <!-- EN: Cold containment bonus -->
+  <FactorForColdCaptivity>Thưởng giam giữ lạnh</FactorForColdCaptivity>
+  <!-- EN: Incapable of escaping -->
+  <IncapableOfEscaping>Không có khả năng trốn thoát</IncapableOfEscaping>
+  <!-- EN: Entity downed -->
+  <EntityDowned>Thực thể gục ngã</EntityDowned>
+  <!-- EN: Containment strength -->
+  <FactorContainmentStrength>Độ kiên cố giam giữ</FactorContainmentStrength>
+  <!-- EN: Electroharvester -->
+  <FactorElectroharvester>Máy thu hoạch điện sinh học</FactorElectroharvester>
+  <!-- EN: Activity -->
+  <FactorActivity>Mức độ hoạt động</FactorActivity>
+
+</LanguageData>

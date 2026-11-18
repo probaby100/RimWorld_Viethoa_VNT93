@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+<!-- EN: always abhorrent -->
+  <Execution_Abhorrent.label>luôn ghê tởm</Execution_Abhorrent.label>
+  <!-- EN: Executing a prisoner is an abhorrent evil under any circumstances. -->
+  <Execution_Abhorrent.description>Hành quyết một tù nhân là tội ác ghê tởm trong mọi hoàn cảnh.</Execution_Abhorrent.description>
+  <!-- EN: Executed prisoner -->
+  <Execution_Abhorrent.comps.2.description>Đã hành quyết tù nhân</Execution_Abhorrent.comps.2.description>
+  <!-- EN: Responsible for prisoner death -->
+  <Execution_Abhorrent.comps.3.description>Chịu trách nhiệm về cái chết của tù nhân</Execution_Abhorrent.comps.3.description>
+  <!-- EN: Someone executed a colonist -->
+  <Execution_Abhorrent.comps.4.description>Có người đã hành quyết một dân thuộc địa</Execution_Abhorrent.comps.4.description>
+  <!-- EN: Someone executed a guest -->
+  <Execution_Abhorrent.comps.5.description>Có người đã hành quyết một vị khách</Execution_Abhorrent.comps.5.description>
+  <!-- EN: Someone executed a prisoner -->
+  <Execution_Abhorrent.comps.6.description>Có người đã hành quyết một tù nhân</Execution_Abhorrent.comps.6.description>
+
+  <!-- EN: don't care -->
+  <Execution_DontCare.label>không quan tâm</Execution_DontCare.label>
+  <!-- EN: Executing prisoners is acceptable, whether they are guilty or innocent. -->
+  <Execution_DontCare.description>Việc hành quyết tù nhân là có thể chấp nhận được, bất kể họ có tội hay vô tội.</Execution_DontCare.description>
+
+  <!-- EN: always horrible -->
+  <Execution_Horrible.label>luôn kinh khủng</Execution_Horrible.label>
+  <!-- EN: Executing a prisoner is a horrible thing under any circumstances. -->
+  <Execution_Horrible.description>Hành quyết một tù nhân là việc kinh khủng trong mọi hoàn cảnh.</Execution_Horrible.description>
+  <!-- EN: Executed prisoner -->
+  <Execution_Horrible.comps.2.description>Đã hành quyết tù nhân</Execution_Horrible.comps.2.description>
+  <!-- EN: Responsible for prisoner death -->
+  <Execution_Horrible.comps.3.description>Chịu trách nhiệm về cái chết của tù nhân</Execution_Horrible.comps.3.description>
+  <!-- EN: Someone executed a colonist -->
+  <Execution_Horrible.comps.5.description>Có người đã hành quyết một dân thuộc địa</Execution_Horrible.comps.5.description>
+  <!-- EN: Someone executed a guest -->
+  <Execution_Horrible.comps.6.description>Có người đã hành quyết một vị khách</Execution_Horrible.comps.6.description>
+  <!-- EN: Someone executed a prisoner -->
+  <Execution_Horrible.comps.7.description>Có người đã hành quyết một tù nhân</Execution_Horrible.comps.7.description>
+
+  <!-- EN: horrible if innocent -->
+  <Execution_HorribleIfInnocent.label>kinh khủng nếu vô tội</Execution_HorribleIfInnocent.label>
+  <!-- EN: Executing an innocent prisoner is a horrible thing. If the prisoner is guilty, it's acceptable. -->
+  <Execution_HorribleIfInnocent.description>Hành quyết một tù nhân vô tội là việc kinh khủng. Nếu tù nhân có tội thì điều đó có thể chấp nhận được.</Execution_HorribleIfInnocent.description>
+  <!-- EN: Executed innocent prisoner -->
+  <Execution_HorribleIfInnocent.comps.2.description>Đã hành quyết tù nhân vô tội</Execution_HorribleIfInnocent.comps.2.description>
+  <!-- EN: Responsible for innocent prisoner death -->
+  <Execution_HorribleIfInnocent.comps.3.description>Chịu trách nhiệm về cái chết của tù nhân vô tội</Execution_HorribleIfInnocent.comps.3.description>
+  <!-- EN: Someone executed a colonist -->
+  <Execution_HorribleIfInnocent.comps.5.description>Có người đã hành quyết một dân thuộc địa</Execution_HorribleIfInnocent.comps.5.description>
+  <!-- EN: Someone executed a guest -->
+  <Execution_HorribleIfInnocent.comps.6.description>Có người đã hành quyết một vị khách</Execution_HorribleIfInnocent.comps.6.description>
+  <!-- EN: Someone executed a prisoner -->
+  <Execution_HorribleIfInnocent.comps.7.description>Có người đã hành quyết một tù nhân</Execution_HorribleIfInnocent.comps.7.description>
+
+  <!-- EN: required -->
+  <Execution_Required.label>bắt buộc</Execution_Required.label>
+  <!-- EN: Prisoners must be executed on a regular basis. When they are, it is a happy occasion. -->
+  <Execution_Required.description>Tù nhân phải bị hành quyết định kỳ. Khi điều đó diễn ra, đó là một dịp vui.</Execution_Required.description>
+  <!-- EN: Executed prisoner -->
+  <Execution_Required.comps.2.description>Đã hành quyết tù nhân</Execution_Required.comps.2.description>
+  <!-- EN: Responsible for prisoner death -->
+  <Execution_Required.comps.3.description>Chịu trách nhiệm về cái chết của tù nhân</Execution_Required.comps.3.description>
+  <!-- EN: Someone executed a prisoner -->
+  <Execution_Required.comps.4.description>Có người đã hành quyết một tù nhân</Execution_Required.comps.4.description>
+  <!-- EN: Someone executed a guest -->
+  <Execution_Required.comps.5.description>Có người đã hành quyết một vị khách</Execution_Required.comps.5.description>
+  <!-- EN: No execution for {MINDAYSLASTEXECUTION} days -->
+  <Execution_Required.comps.6.description>Không có vụ hành quyết nào trong {MINDAYSLASTEXECUTION} ngày</Execution_Required.comps.6.description>
+  <!-- EN: executed someone -->
+  <Execution_Required.comps.7.eventLabel>đã hành quyết ai đó</Execution_Required.comps.7.eventLabel>
+
+  <!-- EN: respected if guilty -->
+  <Execution_RespectedIfGuilty.label>được kính trọng nếu có tội</Execution_RespectedIfGuilty.label>
+  <!-- EN: Executing prisoners is acceptable. If the prisoner is guilty, it is cause for great happiness. -->
+  <Execution_RespectedIfGuilty.description>Việc hành quyết tù nhân là có thể chấp nhận được. Nếu tù nhân có tội, đó là lý do để vô cùng vui sướng.</Execution_RespectedIfGuilty.description>
+  <!-- EN: executed someone -->
+  <Execution_RespectedIfGuilty.comps.3.eventLabel>đã hành quyết ai đó</Execution_RespectedIfGuilty.comps.3.eventLabel>
+  
+</LanguageData>

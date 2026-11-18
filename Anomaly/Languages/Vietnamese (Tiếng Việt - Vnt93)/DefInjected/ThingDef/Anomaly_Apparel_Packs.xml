@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+<!-- EN: deadlife pack -->
+  <Apparel_DeadlifePack.label>ba lô bụi gọi xác</Apparel_DeadlifePack.label>
+  <!-- EN: A single-use pack that launches a capsule which explodes into deadlife dust. The dust animates human and animal corpses as shamblers that will only attack your enemies.\n\nDeadlife dust is composed of microscopic machine-like archites which hang in the air. Where they touch a corpse, they induce a chaotic and violent resurrection. -->
+  <Apparel_DeadlifePack.description>Một chiếc ba lô dùng một lần phóng ra một viên nang phát nổ thành bụi gọi xác. Thứ bụi này kích hoạt các xác chết người và động vật thành thây ma vật vờ chỉ tấn công kẻ địch của bạn.\n\nBụi gọi xác được tạo thành từ các hạt nano Archite siêu nhỏ lơ lửng trong không khí. Bất cứ nơi nào chạm vào xác chết, chúng sẽ kích hoạt một quá trình hồi sinh hỗn loạn và dữ dội.</Apparel_DeadlifePack.description>
+  <!-- EN: charge -->
+  <Apparel_DeadlifePack.comps.CompApparelVerbOwner_Charged.chargeNoun>lượt dùng</Apparel_DeadlifePack.comps.CompApparelVerbOwner_Charged.chargeNoun>
+  <!-- EN: deploy deadlife dust -->
+  <Apparel_DeadlifePack.verbs.deploy_deadlife_dust.label>triển khai bụi gọi xác</Apparel_DeadlifePack.verbs.deploy_deadlife_dust.label>
+
+  <!-- EN: disruptor flare pack -->
+  <Apparel_DisruptorFlarePack.label>ba lô pháo sáng xung nhiễu</Apparel_DisruptorFlarePack.label>
+  <!-- EN: A utility pack that shoots disruptor flares. On impact, the flare burns a capsule of bioferrite, which creates a bright flash and a local psychic disruption. This stuns psychically sensitive creatures, revealing those that are invisible, and reducing their consciousness and movement speed for a short while. Afterwards, the flare continues to burn, lighting up a wide area for some time. -->
+  <Apparel_DisruptorFlarePack.description>Một chiếc ba lô tiện ích bắn ra pháo sáng xung nhiễu. Khi va chạm, quả pháo sáng sẽ đốt hết một viên nang sắt sinh học, tạo ra tia chớp sáng lòa và nhiễu loạn tâm linh cục bộ. Điều này làm choáng các sinh vật nhạy cảm tâm linh, làm lộ diện những sinh vật đang tàng hình, đồng thời làm giảm ý thức và tốc độ di chuyển của chúng trong một khoảng thời gian ngắn. Sau đó, quả pháo sáng tiếp tục cháy, thắp sáng một khu vực rộng lớn trong một thời gian.</Apparel_DisruptorFlarePack.description>
+  <!-- EN: flare -->
+  <Apparel_DisruptorFlarePack.comps.CompApparelReloadable.chargeNoun>quả pháo sáng</Apparel_DisruptorFlarePack.comps.CompApparelReloadable.chargeNoun>
+  <!-- EN: on cooldown -->
+  <Apparel_DisruptorFlarePack.comps.CompApparelReloadable.cooldownGerund>đang hồi chiêu</Apparel_DisruptorFlarePack.comps.CompApparelReloadable.cooldownGerund>
+  <!-- EN: deploy flare -->
+  <Apparel_DisruptorFlarePack.verbs.deploy_flare.label>triển khai pháo sáng</Apparel_DisruptorFlarePack.verbs.deploy_flare.label>
+
+  <!-- EN: turret pack -->
+  <Apparel_PackTurret.label>ba lô tháp pháo triển khai</Apparel_PackTurret.label>
+  <!-- EN: A wearable pack that allows the user to deploy a battery-powered turret. The pack contains a propulsion device, letting the user launch the turret a short distance. These turrets are effective for flanking and distracting enemies. However, the turret's limited AI can't be directly controlled, so it can cause friendly fire incidents. The turret battery lasts for several hours. -->
+  <Apparel_PackTurret.description>Một chiếc ba lô đeo trên người cho phép người mặc triển khai một tháp pháo chạy bằng pin. Ba lô chứa một thiết bị đẩy, cho phép người dùng phóng tháp pháo ra một khoảng cách ngắn. Những tháp pháo này rất hiệu quả để đánh bọc sườn và đánh lạc hướng kẻ địch. Tuy nhiên, trí tuệ nhân tạo hạn chế của tháp pháo không thể được điều khiển trực tiếp, nên có thể gây ra sự cố bắn nhầm đồng minh. Pin của tháp pháo hoạt động được trong vài giờ.</Apparel_PackTurret.description>
+  <!-- EN: charge -->
+  <Apparel_PackTurret.comps.CompApparelVerbOwner_Charged.chargeNoun>lượt dùng</Apparel_PackTurret.comps.CompApparelVerbOwner_Charged.chargeNoun>
+  <!-- EN: deploy turret -->
+  <Apparel_PackTurret.verbs.deploy_turret.label>triển khai tháp pháo</Apparel_PackTurret.verbs.deploy_turret.label>
+
+  <!-- EN: disruptor flare -->
+  <DisruptorFlare.label>pháo sáng xung nhiễu</DisruptorFlare.label>
+
+  <!-- EN: deadlife capsule -->
+  <Grenade_Deadlife.label>viên nang bụi gọi xác</Grenade_Deadlife.label>
+
+  <!-- EN: disruptor flare -->
+  <Grenade_DisruptorFlare.label>pháo sáng xung nhiễu</Grenade_DisruptorFlare.label>
+
+  <!-- EN: turret pack capsule -->
+  <Grenade_TurretPack.label>viên nang ba lô tháp pháo</Grenade_TurretPack.label>
+  
+</LanguageData>

@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+<!-- EN: blind fog -->
+  <BlindFog.label>sương mù dày đặc</BlindFog.label>
+  <!-- EN: A heavy fog that reduces the accuracy of ranged weapons, as well as their maximum range. -->
+  <BlindFog.description>Một màn sương mù dày đặc làm giảm độ chính xác của vũ khí tầm xa cũng như tầm bắn tối đa của chúng.</BlindFog.description>
+  <!-- EN: Blind fog -->
+  <BlindFog.letterLabel>Sương mù dày đặc</BlindFog.letterLabel>
+  <!-- EN: A thick fog is setting in, dramatically reducing vision. Ranged weapons will be less accurate and their maximum range will be reduced. -->
+  <BlindFog.letterText>Một làn sương mù đặc quánh đang tràn về, làm giảm mạnh tầm nhìn. Vũ khí tầm xa sẽ kém chính xác hơn và tầm bắn tối đa của chúng cũng bị rút ngắn.</BlindFog.letterText>
+
+  <!-- EN: blizzard -->
+  <Blizzard.label>bão tuyết</Blizzard.label>
+  <!-- EN: Snow reduces the accuracy of ranged weapons, extinguishes fire, and slows people down. -->
+  <Blizzard.description>Tuyết làm giảm độ chính xác của vũ khí tầm xa, dập tắt lửa và làm chậm tốc độ di chuyển của mọi người.</Blizzard.description>
+
+  <!-- EN: orbit -->
+  <Orbit.label>quỹ đạo</Orbit.label>
+  <!-- EN: There is no weather in orbit. -->
+  <Orbit.description>Trên quỹ đạo không có thời tiết.</Orbit.description>
+
+  <!-- EN: overcast -->
+  <Overcast.label>âm u</Overcast.label>
+  <!-- EN: Thick clouds obscure the sky, reducing light levels. -->
+  <Overcast.description>Những đám mây dày đặc che khuất bầu trời, làm giảm cường độ ánh sáng.</Overcast.description>
+
+  <!-- EN: sandstorm -->
+  <Sandstorm.label>bão cát</Sandstorm.label>
+  <!-- EN: Sandstorms reduce the accuracy of ranged weapons, slow people down, and get sand everywhere. -->
+  <Sandstorm.description>Bão cát làm giảm độ chính xác của vũ khí tầm xa, làm chậm tốc độ di chuyển của mọi người và phủ cát khắp mọi nơi.</Sandstorm.description>
+
+  <!-- EN: torrential rain -->
+  <TorrentialRain.label>mưa xối xả</TorrentialRain.label>
+  <!-- EN: Torrential rain causes flooding. It also reduces the accuracy of ranged weapons, extinguishes fire, and slows people down. -->
+  <TorrentialRain.description>Mưa xối xả gây ra ngập lụt. Nó cũng làm giảm độ chính xác của vũ khí tầm xa, dập tắt lửa và làm chậm tốc độ di chuyển của mọi người.</TorrentialRain.description>
+  <!-- EN: Torrential rain -->
+  <TorrentialRain.letterLabel>Mưa xối xả</TorrentialRain.letterLabel>
+  <!-- EN: Heavy rain is beginning to pour from the sky. It will cause temporary flooding around bodies of water. Build barriers to prevent floodwater from spreading. -->
+  <TorrentialRain.letterText>Cơn mưa lớn bắt đầu trút xuống từ bầu trời. Nó sẽ gây ra tình trạng ngập lụt tạm thời quanh các vùng nước. Hãy dựng rào chắn để ngăn nước lũ tràn lan.</TorrentialRain.letterText>
+
+  <!-- EN: tox rain -->
+  <ToxRain.label>mưa độc</ToxRain.label>
+  <!-- EN: Tox rain makes creatures sick with toxic buildup. It also reduces the accuracy of ranged weapons, extinguishes fire, and slows people down. -->
+  <ToxRain.description>Mưa độc khiến các sinh vật nhiễm bệnh do tích tụ độc tố. Nó cũng làm giảm độ chính xác của vũ khí tầm xa, dập tắt lửa và làm chậm tốc độ di chuyển của mọi người.</ToxRain.description>
+  <!-- EN: Tox rain -->
+  <ToxRain.letterLabel>Mưa độc</ToxRain.letterLabel>
+  <!-- EN: Toxic rain has begun to fall from the sky. It will slowly sicken anyone it touches. Keep your colonists under a roof. -->
+  <ToxRain.letterText>Mưa độc hại đã bắt đầu rơi xuống từ bầu trời. Nó sẽ từ từ gây bệnh cho bất kỳ ai chạm phải. Hãy giữ các dân thuộc địa của bạn ở dưới mái che.</ToxRain.letterText>
+
+  <!-- EN: windy -->
+  <Windy.label>gió mạnh</Windy.label>
+  <!-- EN: Strong winds reduce movement speed. -->
+  <Windy.description>Gió mạnh làm giảm tốc độ di chuyển.</Windy.description>
+  
+</LanguageData>

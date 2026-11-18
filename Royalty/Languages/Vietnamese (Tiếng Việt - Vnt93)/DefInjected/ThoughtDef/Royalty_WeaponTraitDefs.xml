@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+<!-- EN: {WEAPON}'s calm thoughts -->
+  <BondedThoughtCalm.stages.s_calm_thoughts.label>suy nghĩ bình thản của {WEAPON}</BondedThoughtCalm.stages.s_calm_thoughts.label>
+  <!-- EN: {WEAPON}, my bonded weapon, is whispering calming thoughts to me. -->
+  <BondedThoughtCalm.stages.s_calm_thoughts.description>{WEAPON}, vũ khí gắn kết của tôi, đang thì thầm những suy nghĩ bình thản dịu êm với tôi.</BondedThoughtCalm.stages.s_calm_thoughts.description>
+  
+  <!-- EN: {WEAPON}'s kind thoughts -->
+  <BondedThoughtKind.stages.s_kind_thoughts.label>suy nghĩ tử tế của {WEAPON}</BondedThoughtKind.stages.s_kind_thoughts.label>
+  <!-- EN: {WEAPON}, my bonded weapon, is whispering kind thoughts to me. -->
+  <BondedThoughtKind.stages.s_kind_thoughts.description>{WEAPON}, vũ khí gắn kết của tôi, đang thì thầm những suy nghĩ tử tế ấm áp với tôi.</BondedThoughtKind.stages.s_kind_thoughts.description>
+  
+  <!-- EN: {WEAPON}'s muttering -->
+  <BondedThoughtMuttering.stages.s_muttering.label>tiếng lẩm bẩm của {WEAPON}</BondedThoughtMuttering.stages.s_muttering.label>
+  <!-- EN: {WEAPON}, my bonded weapon, is muttering in my head. It's hard to ignore sometimes. -->
+  <BondedThoughtMuttering.stages.s_muttering.description>{WEAPON}, vũ khí gắn kết của tôi, đang lẩm bẩm trong đầu tôi. Đôi lúc thật khó để phớt lờ nó.</BondedThoughtMuttering.stages.s_muttering.description>
+  
+  <!-- EN: {WEAPON}'s wailing -->
+  <BondedThoughtWailing.stages.s_wailing.label>tiếng gào thét của {WEAPON}</BondedThoughtWailing.stages.s_wailing.label>
+  <!-- EN: {WEAPON}, my bonded weapon, is wailing madly in my head. I wish I could ignore it. -->
+  <BondedThoughtWailing.stages.s_wailing.description>{WEAPON}, vũ khí gắn kết của tôi, đang gào thét điên loạn trong đầu tôi. Ước gì tôi có thể phớt lờ nó.</BondedThoughtWailing.stages.s_wailing.description>
+  
+  <!-- EN: {WEAPON}'s jealousy -->
+  <JealousRage.stages.s_jealousy.label>cơn ghen tuông của {WEAPON}</JealousRage.stages.s_jealousy.label>
+  <!-- EN: My bonded weapon {WEAPON} is jealous I am using another weapon. I can feel the rage it is screaming into my head. -->
+  <JealousRage.stages.s_jealousy.description>Vũ khí gắn kết {WEAPON} của tôi đang ghen tuông vì tôi dùng vũ khí khác. Tôi có thể cảm nhận cơn thịnh nộ đang gào thét trong đầu mình.</JealousRage.stages.s_jealousy.description>
+  
+  <!-- EN: {WEAPON}'s kill thirst -->
+  <KillThirst_Weapon.stages.s_kill_thirst.label>cơn khát máu của {WEAPON}</KillThirst_Weapon.stages.s_kill_thirst.label>
+  <!-- EN: My bonded weapon {WEAPON} is angry it has gone so long without killing. I can feel its rage. -->
+  <KillThirst_Weapon.stages.s_kill_thirst.description>Vũ khí gắn kết {WEAPON} của tôi đang nổi giận vì đã quá lâu rồi chưa được giết chóc. Tôi có thể cảm nhận cơn thịnh nộ của nó.</KillThirst_Weapon.stages.s_kill_thirst.description>
+  
+  <!-- EN: {WEAPON}'s kill sorrow -->
+  <OnKill_BadThought.stages.s_kill_sorrow.label>nỗi buồn sát sinh của {WEAPON}</OnKill_BadThought.stages.s_kill_sorrow.label>
+  <!-- EN: {WEAPON}'s sorrow over its kill is affecting my mind as well. -->
+  <OnKill_BadThought.stages.s_kill_sorrow.description>Nỗi sầu muộn của {WEAPON} trước cái chết vừa gây ra cũng đang ảnh hưởng tới tâm trí tôi.</OnKill_BadThought.stages.s_kill_sorrow.description>
+  
+  <!-- EN: {WEAPON}'s kill happiness -->
+  <OnKill_GoodThought.stages.s_kill_happiness.label>niềm hân hoan sát sinh của {WEAPON}</OnKill_GoodThought.stages.s_kill_happiness.label>
+  <!-- EN: {WEAPON} was overjoyed with its kill, and I feel some of that too. -->
+  <OnKill_GoodThought.stages.s_kill_happiness.description>{WEAPON} đã vô cùng hân hoan trước chiến tích sát sinh vừa rồi, và tôi cũng cảm nhận được phần nào niềm vui ấy.</OnKill_GoodThought.stages.s_kill_happiness.description>
+  
+</LanguageData>

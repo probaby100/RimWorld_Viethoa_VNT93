@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+<!-- EN: Mote -->
+  <Mote_Bestow.label>Hạt hiệu ứng</Mote_Bestow.label>
+  
+  <!-- EN: Mote -->
+  <Mote_CastPsycast.label>Hạt hiệu ứng</Mote_CastPsycast.label>
+  
+  <!-- EN: Mote -->
+  <Mote_ProximityScannerActivated.label>Hạt hiệu ứng</Mote_ProximityScannerActivated.label>
+  
+  <!-- EN: Mote -->
+  <Mote_ProximityScannerRadius.label>Hạt hiệu ứng</Mote_ProximityScannerRadius.label>
+  
+  <!-- EN: Mote -->
+  <Mote_PsychicLinkLine.label>Hạt hiệu ứng</Mote_PsychicLinkLine.label>
+  
+  <!-- EN: Mote -->
+  <Mote_PsychicLinkPulse.label>Hạt hiệu ứng</Mote_PsychicLinkPulse.label>
+  
+  <!-- EN: Mote -->
+  <Mote_PsyfocusPulse.label>Hạt hiệu ứng</Mote_PsyfocusPulse.label>
+  
+  <!-- EN: Mote -->
+  <Mote_WarmupNeuroquake.label>Hạt hiệu ứng</Mote_WarmupNeuroquake.label>
+  
+  <!-- EN: Mote -->
+  <Mote_WarmupWordOf.label>Hạt hiệu ứng</Mote_WarmupWordOf.label>
+  
+</LanguageData>

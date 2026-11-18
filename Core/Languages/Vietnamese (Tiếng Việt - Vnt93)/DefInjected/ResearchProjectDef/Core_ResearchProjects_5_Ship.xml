@@ -1,0 +1,131 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+<!-- EN: starflight basics -->
+  <ShipBasics.label>cơ bản về du hành liên sao</ShipBasics.label>
+  <!-- EN: Construct the structural and supportive elements of a starship. This is the first step in building a ship to leave this star system. -->
+  <ShipBasics.description>Xây dựng các bộ phận kết cấu và hỗ trợ của một phi thuyền liên sao. Đây là bước đầu tiên để chế tạo một con tàu rời khỏi hệ sao này.</ShipBasics.description>
+  <!-- EN: Escaping from this planet - it would be freedom at last, and maybe a return home.\n\nBut also incredibly dangerous.\n\nA new Ship category is available in the Architect menu from which you may build ship parts once the appropriate technology is researched. Ships require several different parts in order to launch, including a ship reactor.\n\nShip reactors take 15 days to charge up and many desperate souls want off this planet. Once you begin that process, the ship reactor will emit an energy signature detectable from thousands of kilometers away. Raiders will flock to attack you in waves, with an intensity you've never seen. Mechanoids are also known to be attracted to such energy signatures.\n\nIt won't start until you activate your ship's reactor, but when it does, it'll be ferocious. You'll need to stockpile resources, weapons, and defenses for the onslaught if you hope to escape alive. -->
+  <ShipBasics.discoveredLetterText>Thoát khỏi hành tinh này - cuối cùng cũng sẽ là tự do, và biết đâu còn là đường trở về quê hương.\n\nNhưng việc đó cũng vô cùng nguy hiểm.\n\nMột danh mục Phi Thuyền mới đã khả dụng trong bảng Kiến Trúc, nơi bạn có thể xây dựng các bộ phận phi thuyền sau khi đã nghiên cứu công nghệ tương ứng. Phi thuyền cần nhiều bộ phận khác nhau để phóng đi, bao gồm một lò phản ứng phi thuyền.\n\nLò phản ứng phi thuyền mất 15 ngày để nạp đầy và có rất nhiều kẻ tuyệt vọng muốn rời khỏi hành tinh này. Một khi bạn bắt đầu quy trình đó, lò phản ứng phi thuyền sẽ phát ra tín hiệu năng lượng có thể bị phát hiện từ cách xa hàng nghìn km. Bọn cướp bóc sẽ kéo đến tấn công bạn hết đợt này đến đợt khác với cường độ khốc liệt chưa từng thấy. Các cỗ máy cơ giới cũng nổi tiếng là bị thu hút bởi những tín hiệu năng lượng như vậy.\n\nQuá trình đó sẽ chưa bắt đầu cho tới khi bạn kích hoạt lò phản ứng phi thuyền, nhưng một khi đã bắt đầu thì sẽ cực kỳ dữ dội. Bạn sẽ cần tích trữ tài nguyên, vũ khí và hệ thống phòng thủ cho cuộc tổng tấn công này nếu muốn sống sót thoát ra ngoài.</ShipBasics.discoveredLetterText>
+  <!-- EN: About: Launching the ship -->
+  <ShipBasics.discoveredLetterTitle>Về việc: Phóng phi thuyền</ShipBasics.discoveredLetterTitle>
+  <!-- EN:
+    <li>subject->starship structural engineering</li>
+    <li>subject_story->recruited starship engineers for a glitterworld fleet</li>
+    <li>subject_story->was a structural designer in an urbworld skyripper district</li>
+    <li>subject_story->harvested shipwrecks in the debris belt of a deadworld</li>
+    <li>subject_gerund->constructing starship structures</li>
+  -->
+  <ShipBasics.generalRules.rulesStrings>
+    <li>subject->kỹ thuật kết cấu phi thuyền liên sao</li>
+    <li>subject_story->đã tuyển mộ kỹ sư phi thuyền liên sao cho một hạm đội thế giới hào nhoáng</li>
+    <li>subject_story->từng là nhà thiết kế kết cấu tại một khu nhà chọc trời trên thế giới đô thị đặc</li>
+    <li>subject_story->đã thu hồi xác tàu đắm trong vành đai mảnh vỡ của một thế giới chết</li>
+    <li>subject_gerund->xây dựng kết cấu phi thuyền liên sao</li>
+  </ShipBasics.generalRules.rulesStrings>
+
+  <!-- EN: machine persuasion -->
+  <ShipComputerCore.label>thuyết phục trí tuệ máy</ShipComputerCore.label>
+  <!-- EN: Build a reward-signal system to persuade an existing persona core into serving as a ship's machine captain. Since people sleep during interstellar travel, a persona core is necessary to handle the complex decisions of a years-long starflight. -->
+  <ShipComputerCore.description>Xây dựng hệ thống tín hiệu phần thưởng để thuyết phục một lõi nhân cách sẵn có đảm nhận vai trò thuyền trưởng máy cho phi thuyền. Vì con người ngủ đông suốt hành trình liên sao, một lõi nhân cách là cần thiết để đảm đương các quyết định phức tạp trong chuyến bay kéo dài nhiều năm.</ShipComputerCore.description>
+  <!-- EN:
+    <li>subject->persona core incentivization</li>
+    <li>subject->starship AI sanity maintenance</li>
+    <li>subject_story->regained control of an aberrant ship's core with careful reconditioning</li>
+    <li>subject_story->set up colony-management simulations to occupy the ship's core during the many years of interstellar travel</li>
+    <li>subject_story->kept a ship's core company during a 'short' interstellar trip, learning much about cores in the process</li>
+    <li>subject_gerund->incentivizing persona cores</li>
+    <li>subject_gerund->maintaining starship AI sanity</li>
+    <li>subject_gerund->constructing reward-signal systems</li>
+  -->
+  <ShipComputerCore.generalRules.rulesStrings>
+    <li>subject->khích lệ lõi nhân cách</li>
+    <li>subject->duy trì sự tỉnh táo của AI phi thuyền liên sao</li>
+    <li>subject_story->đã giành lại quyền kiểm soát lõi của một con tàu bất thường bằng quá trình tái hiệu chỉnh cẩn trọng</li>
+    <li>subject_story->đã thiết lập các bài mô phỏng quản lý khu thuộc địa để giữ cho lõi của phi thuyền luôn bận rộn suốt nhiều năm du hành liên sao</li>
+    <li>subject_story->đã bầu bạn với lõi của một phi thuyền trong một chuyến đi liên sao 'ngắn ngày', qua đó học hỏi được rất nhiều điều về các lõi nhân cách</li>
+    <li>subject_gerund->khích lệ lõi nhân cách</li>
+    <li>subject_gerund->duy trì sự tỉnh táo của AI phi thuyền liên sao</li>
+    <li>subject_gerund->xây dựng hệ thống tín hiệu phần thưởng</li>
+  </ShipComputerCore.generalRules.rulesStrings>
+
+  <!-- EN: vacuum cryptosleep casket -->
+  <ShipCryptosleep.label>kén ngủ đông chân không</ShipCryptosleep.label>
+  <!-- EN: Construct hardened cryptosleep caskets tough enough to be exposed to vacuum, for transporting people on the years-long journey between stars. -->
+  <ShipCryptosleep.description>Xây dựng các kén ngủ đông gia cường đủ bền bỉ để tiếp xúc trực tiếp với môi trường chân không, dùng để chuyên chở con người trong hành trình dài nhiều năm giữa các vì sao.</ShipCryptosleep.description>
+  <!-- EN:
+    <li>subject->starship-grade cryptosleep caskets</li>
+    <li>subject_story->replaced the failed cryptosleep caskets on the CMC Celeste, so the old generation ship could be used again</li>
+    <li>subject_story->was accidentally ejected in deep space, surviving in a self-designed casket for two months</li>
+    <li>subject_story->lectured on the differences between planetary- and starship-grade equipment</li>
+    <li>subject_gerund->constructing hardened cryptosleep caskets</li>
+  -->
+  <ShipCryptosleep.generalRules.rulesStrings>
+    <li>subject->kén ngủ đông chuẩn phi thuyền liên sao</li>
+    <li>subject_story->đã thay thế các kén ngủ đông bị hỏng trên tàu CMC Celeste, giúp con tàu thế hệ cũ kỹ đó có thể vận hành trở lại</li>
+    <li>subject_story->đã vô tình bị phóng ra ngoài không gian sâu thẳm và sống sót suốt hai tháng trong một chiếc kén tự thiết kế</li>
+    <li>subject_story->đã giảng dạy về sự khác biệt giữa thiết bị chuẩn hành tinh và chuẩn phi thuyền liên sao</li>
+    <li>subject_gerund->xây dựng kén ngủ đông gia cường</li>
+  </ShipCryptosleep.generalRules.rulesStrings>
+
+  <!-- EN: Johnson-Tanaka drive -->
+  <ShipEngine.label>động cơ Johnson-Tanaka</ShipEngine.label>
+  <!-- EN: Construct a Johnson-Tanaka drive for a ship. The JT drive can push you to other stars by leveraging quantum scale effects to beam momentum to distant stars. Of course, as with all starships, it still takes many years to get anywhere. -->
+  <ShipEngine.description>Xây dựng động cơ Johnson-Tanaka cho phi thuyền. Động cơ JT có thể đẩy bạn tới các vì sao khác bằng cách tận dụng hiệu ứng quy mô lượng tử để truyền xung lượng tới những ngôi sao xa xôi. Dĩ nhiên, giống như mọi phi thuyền liên sao khác, chuyến đi vẫn mất nhiều năm mới tới được bất kỳ đâu.</ShipEngine.description>
+  <!-- EN:
+    <li>subject->Johnson-Tanaka theory</li>
+    <li>subject->exotic momentum transfer</li>
+    <li>subject_story->lectured in the university on Johnson, Tanaka and quantum-scale effects</li>
+    <li>subject_story->constructed a Johnson-Tanaka drive from first principles for a thesis</li>
+    <li>subject_story->maintained a Johnson-Tanaka drive for two decades, as the ship traveled between the stars</li>
+    <li>subject_gerund->constructing starship drives</li>
+  -->
+  <ShipEngine.generalRules.rulesStrings>
+    <li>subject->học thuyết Johnson-Tanaka</li>
+    <li>subject->truyền xung lượng kỳ dị</li>
+    <li>subject_story->đã giảng dạy tại trường đại học về Johnson, Tanaka và các hiệu ứng quy mô lượng tử</li>
+    <li>subject_story->đã tự chế tạo một động cơ Johnson-Tanaka từ các nguyên lý cơ bản cho luận văn của mình</li>
+    <li>subject_story->đã bảo trì một động cơ Johnson-Tanaka suốt hai thập kỷ khi con tàu du hành giữa các vì sao</li>
+    <li>subject_gerund->xây dựng động cơ phi thuyền liên sao</li>
+  </ShipEngine.generalRules.rulesStrings>
+
+  <!-- EN: starship reactor -->
+  <ShipReactor.label>lò phản ứng phi thuyền liên sao</ShipReactor.label>
+  <!-- EN: Build a long-duration nuclear reactor to power a starship. Note that reactors have a long startup process that will attract raiders. -->
+  <ShipReactor.description>Xây dựng một lò phản ứng hạt nhân hoạt động dài ngày để cấp năng lượng cho phi thuyền liên sao. Lưu ý rằng lò phản ứng có quy trình khởi động kéo dài và sẽ thu hút bọn cướp bóc.</ShipReactor.description>
+  <!-- EN:
+    <li>subject->starship nuclear reactor</li>
+    <li>subject_story->constructed a new reactor for a colony ship, but never lived to see it lift off</li>
+    <li>subject_story->defended the ship whilst the reactor span up, against raiders desperate to get off-world</li>
+    <li>subject_story->used a starship reactor as the back-up power for a genebank buried beneath the planet's ice-cap</li>
+    <li>subject_gerund->constructing starship reactors</li>
+  -->
+  <ShipReactor.generalRules.rulesStrings>
+    <li>subject->lò phản ứng hạt nhân phi thuyền liên sao</li>
+    <li>subject_story->đã chế tạo một lò phản ứng mới cho tàu thuộc địa, nhưng không còn sống để kịp nhìn thấy nó cất cánh</li>
+    <li>subject_story->đã bảo vệ con tàu trong khi lò phản ứng khởi động, chống lại bọn cướp bóc đang tuyệt vọng muốn rời khỏi hành tinh</li>
+    <li>subject_story->đã dùng lò phản ứng phi thuyền liên sao làm nguồn điện dự phòng cho một ngân hàng gen chôn vùi dưới chỏm băng của hành tinh</li>
+    <li>subject_gerund->xây dựng lò phản ứng phi thuyền liên sao</li>
+  </ShipReactor.generalRules.rulesStrings>
+
+  <!-- EN: starflight sensors -->
+  <ShipSensorCluster.label>cảm biến du hành liên sao</ShipSensorCluster.label>
+  <!-- EN: Construct long-range sensors for a starship. These sensors are essential for navigation, communication, and threat avoidance. -->
+  <ShipSensorCluster.description>Xây dựng hệ thống cảm biến tầm xa cho phi thuyền liên sao. Những cảm biến này thiết yếu cho việc định vị, liên lạc và né tránh mối đe dọa.</ShipSensorCluster.description>
+  <!-- EN:
+    <li>subject->interstellar navigation</li>
+    <li>subject_story->used prototype starship sensors to detect an incoming extinction-level asteroid and evacuate the planet</li>
+    <li>subject_story->was employed as navigator and cook on a Glitterworld star-yacht</li>
+    <li>subject_story->refined the design of long-range sensors, improving their utility</li>
+    <li>subject_gerund->navigating interstellar space</li>
+    <li>subject_gerund->constructing starship sensors</li>
+  -->
+  <ShipSensorCluster.generalRules.rulesStrings>
+    <li>subject->định vị liên sao</li>
+    <li>subject_story->đã dùng cảm biến phi thuyền liên sao mẫu thử để phát hiện một tiểu hành tinh cấp độ tuyệt chủng đang lao tới và sơ tán cả hành tinh</li>
+    <li>subject_story->từng làm hoa tiêu kiêm đầu bếp trên một chiếc du thuyền vũ trụ của thế giới hào nhoáng</li>
+    <li>subject_story->đã tinh chỉnh thiết kế của cảm biến tầm xa, nâng cao tính hữu dụng của chúng</li>
+    <li>subject_gerund->định vị trong không gian liên sao</li>
+    <li>subject_gerund->xây dựng cảm biến phi thuyền liên sao</li>
+  </ShipSensorCluster.generalRules.rulesStrings>
+  
+</LanguageData>

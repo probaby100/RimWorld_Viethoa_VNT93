@@ -1,0 +1,99 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+<!-- EN: Mote -->
+  <CracksShieldBreak.label>Hạt hiệu ứng</CracksShieldBreak.label>
+  
+  <!-- EN: Mote -->
+  <FlashShieldBreak.label>Hạt hiệu ứng</FlashShieldBreak.label>
+  
+  <!-- EN: Mote -->
+  <GroundCrackHuge.label>Hạt hiệu ứng</GroundCrackHuge.label>
+  
+  <!-- EN: Mote -->
+  <Mote_ActivatorCountdownGlow.label>Hạt hiệu ứng</Mote_ActivatorCountdownGlow.label>
+  
+  <!-- EN: Mote -->
+  <Mote_ActivatorProximityGlow.label>Hạt hiệu ứng</Mote_ActivatorProximityGlow.label>
+  
+  <!-- EN: Mote -->
+  <Mote_AnimalWarcallDistortion.label>Hạt hiệu ứng</Mote_AnimalWarcallDistortion.label>
+  
+  <!-- EN: Mote -->
+  <Mote_AnimalWarcallFlash.label>Hạt hiệu ứng</Mote_AnimalWarcallFlash.label>
+  
+  <!-- EN: Mote -->
+  <Mote_Bombardment.label>Hạt hiệu ứng</Mote_Bombardment.label>
+  
+  <!-- EN: Mote -->
+  <Mote_CocoonBreaking.label>Hạt hiệu ứng</Mote_CocoonBreaking.label>
+  
+  <!-- EN: Mote -->
+  <Mote_CocoonDestroyedFlyingPiece.label>Hạt hiệu ứng</Mote_CocoonDestroyedFlyingPiece.label>
+  
+  <!-- EN: Mote -->
+  <Mote_CocoonDestroyedFlyingSlime.label>Hạt hiệu ứng</Mote_CocoonDestroyedFlyingSlime.label>
+  
+  <!-- EN: Mote -->
+  <Mote_CocoonDestroyedMist.label>Hạt hiệu ứng</Mote_CocoonDestroyedMist.label>
+  
+  <!-- EN: Mote -->
+  <Mote_CookBit.label>Hạt hiệu ứng</Mote_CookBit.label>
+  
+  <!-- EN: Mote -->
+  <Mote_FoodBitMeat.label>Hạt hiệu ứng</Mote_FoodBitMeat.label>
+  
+  <!-- EN: Mote -->
+  <Mote_FoodBitVegetarian.label>Hạt hiệu ứng</Mote_FoodBitVegetarian.label>
+  
+  <!-- EN: Mote -->
+  <Mote_ForcedVisible.label>Hạt hiệu ứng</Mote_ForcedVisible.label>
+  
+  <!-- EN: Mote -->
+  <Mote_ForceJob.label>Hạt hiệu ứng</Mote_ForceJob.label>
+  
+  <!-- EN: Mote -->
+  <Mote_ForceJobMaintained.label>Hạt hiệu ứng</Mote_ForceJobMaintained.label>
+  
+  <!-- EN: Mote -->
+  <Mote_GiantExplosion.label>Hạt hiệu ứng</Mote_GiantExplosion.label>
+  
+  <!-- EN: Mote -->
+  <Mote_GiantExplosionInner.label>Hạt hiệu ứng</Mote_GiantExplosionInner.label>
+  
+  <!-- EN: Mote -->
+  <Mote_Hacking.label>Hạt hiệu ứng</Mote_Hacking.label>
+  
+  <!-- EN: Mote -->
+  <Mote_Leaf.label>Hạt hiệu ứng</Mote_Leaf.label>
+  
+  <!-- EN: Mote -->
+  <Mote_PowerBeam.label>Hạt hiệu ứng</Mote_PowerBeam.label>
+  
+  <!-- EN: Mote -->
+  <Mote_PowerCellBurning.label>Hạt hiệu ứng</Mote_PowerCellBurning.label>
+  
+  <!-- EN: Mote -->
+  <Mote_PsychicConditionCauserEffect.label>Hạt hiệu ứng</Mote_PsychicConditionCauserEffect.label>
+  
+  <!-- EN: Mote -->
+  <Mote_PsychicEmanatorEffect.label>Hạt hiệu ứng</Mote_PsychicEmanatorEffect.label>
+  
+  <!-- EN: Mote -->
+  <Mote_ResurrectAbility.label>Hạt hiệu ứng</Mote_ResurrectAbility.label>
+  
+  <!-- EN: Mote -->
+  <Mote_ResurrectFlash.label>Hạt hiệu ứng</Mote_ResurrectFlash.label>
+  
+  <!-- EN: Mote -->
+  <Mote_SparkThrownFastBright.label>Hạt hiệu ứng</Mote_SparkThrownFastBright.label>
+  
+  <!-- EN: Mote -->
+  <Mote_StoneBit.label>Hạt hiệu ứng</Mote_StoneBit.label>
+  
+  <!-- EN: Mote -->
+  <Mote_TerrorHalo.label>Hạt hiệu ứng</Mote_TerrorHalo.label>
+  
+  <!-- EN: Mote -->
+  <Mote_VomitBit.label>Hạt hiệu ứng</Mote_VomitBit.label>
+  
+</LanguageData>

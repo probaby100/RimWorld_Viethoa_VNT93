@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+<!-- EN: aggression judgement scramble -->
+  <BerserkMechanoid.label>nhiễu loạn nhận diện thù địch</BerserkMechanoid.label>
+  <!-- EN: Aggression judgment scrambled -->
+  <BerserkMechanoid.baseInspectLine>Nhiễu loạn nhận diện thù địch</BerserkMechanoid.baseInspectLine>
+  <!-- EN: cocoon disturbed -->
+  <CocoonDisturbed.label>kén bị đánh động</CocoonDisturbed.label>
+  <!-- EN: Enraged: Cocoon disturbed -->
+  <CocoonDisturbed.baseInspectLine>Nổi giận: Kén bị đánh động</CocoonDisturbed.baseInspectLine>
+  <!-- EN: manhunter -->
+  <Manhunter.label>săn người</Manhunter.label>
+  <!-- EN: Maddened: Manhunter -->
+  <Manhunter.baseInspectLine>Hóa điên: Săn người</Manhunter.baseInspectLine>
+  <!-- EN: {0} has become a manhunter! -->
+  <Manhunter.beginLetter>{0} đã hóa điên săn người!</Manhunter.beginLetter>
+  <Manhunter.beginLetterLabel>săn người</Manhunter.beginLetterLabel>
+  <!-- EN: {0}'s manhunting bloodlust has come to an end. -->
+  <Manhunter.recoveryMessage>Cơn khát máu săn người của {0} đã chấm dứt.</Manhunter.recoveryMessage>
+  <!-- EN: manhunter -->
+  <ManhunterPermanent.label>săn người</ManhunterPermanent.label>
+  <!-- EN: Maddened: Manhunter -->
+  <ManhunterPermanent.baseInspectLine>Hóa điên: Săn người</ManhunterPermanent.baseInspectLine>
+  <!-- EN: {0} has become a manhunter! -->
+  <ManhunterPermanent.beginLetter>{0} đã hóa điên săn người!</ManhunterPermanent.beginLetter>
+  <ManhunterPermanent.beginLetterLabel>săn người</ManhunterPermanent.beginLetterLabel>
+  <!-- EN: {0}'s manhunting bloodlust has come to an end. -->
+  <ManhunterPermanent.recoveryMessage>Cơn khát máu săn người của {0} đã chấm dứt.</ManhunterPermanent.recoveryMessage>
+  <!-- EN: panic fleeing -->
+  <PanicFlee.label>hoảng loạn bỏ chạy</PanicFlee.label>
+  <!-- EN: Mental state: Fleeing in panic -->
+  <PanicFlee.baseInspectLine>Trạng thái tinh thần: Hoảng loạn bỏ chạy</PanicFlee.baseInspectLine>
+  <!-- EN: {0} is fleeing in panic. -->
+  <PanicFlee.beginLetter>{0} đang hoảng loạn bỏ chạy.</PanicFlee.beginLetter>
+  <!-- EN: flee -->
+  <PanicFlee.beginLetterLabel>bỏ chạy</PanicFlee.beginLetterLabel>
+  <!-- EN: {0} is no longer fleeing in panic. -->
+  <PanicFlee.recoveryMessage>{0} không còn hoảng loạn bỏ chạy nữa.</PanicFlee.recoveryMessage>
+  <!-- EN: roaming -->
+  <Roaming.label>đi lang thang</Roaming.label>
+  <!-- EN: Mental state: Roaming -->
+  <Roaming.baseInspectLine>Trạng thái tinh thần: Đi lang thang</Roaming.baseInspectLine>
+  <!-- EN: social fighting -->
+  <SocialFighting.label>ẩu đả nội bộ</SocialFighting.label>
+  <!-- EN: Mental state: Social fighting -->
+  <SocialFighting.baseInspectLine>Trạng thái tinh thần: Ẩu đả nội bộ</SocialFighting.baseInspectLine>
+  <!-- EN: confused wandering -->
+  <WanderConfused.label>lang thang bối rối</WanderConfused.label>
+  <!-- EN: Mental state: Confused and wandering -->
+  <WanderConfused.baseInspectLine>Trạng thái tinh thần: Bối rối và đi lang thang</WanderConfused.baseInspectLine>
+  <!-- EN: {0} has broken down and is wandering around confused. -->
+  <WanderConfused.beginLetter>{0} đã suy sụp và đang đi lang thang trong trạng thái bối rối.</WanderConfused.beginLetter>
+  <!-- EN: confusion -->
+  <WanderConfused.beginLetterLabel>bối rối</WanderConfused.beginLetterLabel>
+  <!-- EN: {0} is no longer confused. -->
+  <WanderConfused.recoveryMessage>{0} không còn bối rối nữa.</WanderConfused.recoveryMessage>
+  
+</LanguageData>

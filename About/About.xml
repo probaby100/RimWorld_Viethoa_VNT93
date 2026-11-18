@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ModMetaData>
+  <name>RimWorld Tiếng Việt (VNT93)</name>
+  <author>Văn Ngọc Tuyên (VNT93)</author>
+  <packageId>vnt93.rimworld.tiengviet</packageId>
+  <supportedVersions>
+    <li>1.5</li>
+    <li>1.6</li>
+    <li>1.7</li>
+  </supportedVersions>
+  <loadAfter>
+    <li>Ludeon.RimWorld</li>
+    <li>Ludeon.RimWorld.Royalty</li>
+    <li>Ludeon.RimWorld.Ideology</li>
+    <li>Ludeon.RimWorld.Biotech</li>
+    <li>Ludeon.RimWorld.Anomaly</li>
+    <li>Ludeon.RimWorld.Odyssey</li>
+  </loadAfter>
+  <description>Bản dịch Tiếng Việt hoàn chỉnh, tự nhiên và nhất quán thuật ngữ cho RimWorld cùng toàn bộ 5 DLC chính thức (Royalty, Ideology, Biotech, Anomaly, Odyssey), tương thích RimWorld 1.5, 1.6 và 1.7.
+
+Biên dịch qua quy trình kiểm soát ngữ cảnh v6.0 (1.581 tệp XML/TXT chuẩn hóa, 0 lỗi kiểm định) và hiệu chỉnh bởi VNT93.
+
+Hướng dẫn bật nhanh:
+1. Bật mod "RimWorld Tiếng Việt (VNT93)" trong mục Mods và khởi động lại game.
+2. Nhấn biểu tượng Quả Địa Cầu ở góc phải màn hình chính -&gt; chọn "Tiếng Việt (VNT93)" (hoặc chọn "Vietnamese (Tiếng Việt - Vnt93)" trong Cài đặt -&gt; Chung).
+(Mod tự động tương thích khi thiếu DLC nhờ LoadFolders.xml và vẫn nhận bản dịch Languages/Vietnamese của các mod khác).</description>
+</ModMetaData>

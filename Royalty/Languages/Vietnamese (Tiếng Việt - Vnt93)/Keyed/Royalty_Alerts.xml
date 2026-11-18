@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+<!-- EN: Need throneroom -->
+  <NeedThroneAssigned>Cần phòng ngai vàng</NeedThroneAssigned>
+  <!-- EN: One of your people has a royal title that requires a throneroom, but no throneroom is assigned.\n\nEnsure the title holder is assigned a throne inside a throneroom.\n\nThe throneroom should be appropriately sized and decorated to satisfy the title's specific requirements.\n\nMultiple thrones may be placed in one throneroom. -->
+  <NeedThroneAssignedDesc>Một người của bạn có tước vị hoàng gia đòi hỏi phải có phòng ngai vàng, nhưng hiện chưa có phòng ngai vàng nào được chỉ định.\n\nHãy đảm bảo người giữ tước vị được gán cho một ngai vàng nằm bên trong phòng ngai vàng.\n\nPhòng ngai vàng phải có kích thước và trang trí phù hợp để đáp ứng các yêu cầu cụ thể của tước vị đó.\n\nCó thể đặt nhiều ngai vàng trong cùng một phòng ngai vàng.</NeedThroneAssignedDesc>
+
+  <!-- EN: Undignified bedroom -->
+  <UndignifiedBedroom>Phòng ngủ thiếu trang trọng</UndignifiedBedroom>
+  <!-- EN: One of your people has a royal title that requires a bedroom with specific features. Either no bedroom is assigned, or the assigned bedroom doesn't satisfy the requirements. -->
+  <UndignifiedBedroomDesc>Một người của bạn có tước vị hoàng gia đòi hỏi phòng ngủ phải có những tiện nghi nhất định. Hiện chưa có phòng ngủ nào được chỉ định, hoặc phòng ngủ được chỉ định chưa đáp ứng đủ các yêu cầu.</UndignifiedBedroomDesc>
+
+  <!-- EN: Title requires bedroom -->
+  <NeedBedroomAssigned>Tước vị yêu cầu phòng ngủ</NeedBedroomAssigned>
+  <!-- EN: One of your people has a royal title that requires a personal bedroom, but no bedroom is assigned.\n\nAssign them a personal bedroom. The bedroom should be appropriately sized and decorated to satisfy the title's specific requirements. -->
+  <NeedBedroomAssignedDesc>Một người của bạn có tước vị hoàng gia đòi hỏi phòng ngủ riêng, nhưng hiện chưa có phòng ngủ nào được chỉ định.\n\nHãy chỉ định cho họ một phòng ngủ riêng. Phòng ngủ phải có kích thước và trang trí phù hợp để đáp ứng các yêu cầu cụ thể của tước vị đó.</NeedBedroomAssignedDesc>
+
+  <!-- EN: Undignified throneroom -->
+  <UndignifiedThroneroom>Phòng ngai vàng thiếu trang trọng</UndignifiedThroneroom>
+  <!-- EN: One of your people has a royal title and a throne, but the throne room does not satisfy the title's requirements. -->
+  <UndignifiedThroneroomDesc>Một người của bạn có tước vị hoàng gia và ngai vàng, nhưng phòng ngai vàng chưa đáp ứng đủ các yêu cầu của tước vị đó.</UndignifiedThroneroomDesc>
+
+  <!-- EN: No acceptable food -->
+  <RoyalNoAcceptableFood>Không có thức ăn phù hợp</RoyalNoAcceptableFood>
+  <!-- EN: One of your people has a royal title with specific food requirements. But there's no food available that satisfies these requirements. -->
+  <RoyalNoAcceptableFoodDesc>Một người của bạn có tước vị hoàng gia với các yêu cầu riêng về ăn uống. Nhưng hiện không có loại thức ăn nào đáp ứng được những yêu cầu này.</RoyalNoAcceptableFoodDesc>
+
+  <!-- EN: {0} days until requirement begins -->
+  <RoomRequirementGracePeriodDesc>Còn {0} ngày nữa trước khi yêu cầu bắt đầu áp dụng</RoomRequirementGracePeriodDesc>
+
+  <!-- EN: Throne not usable -->
+  <ThroneroomInvalidConfiguration>Ngai vàng không sử dụng được</ThroneroomInvalidConfiguration>
+  <!-- EN: A throne is not usable because of how it is set up: -->
+  <ThroneroomInvalidConfigurationDesc>Một ngai vàng không thể sử dụng được do cách bố trí hiện tại:</ThroneroomInvalidConfigurationDesc>
+
+  <!-- EN: Monument missing blueprints -->
+  <MonumentMarkerMissingBlueprints>Đài tưởng niệm thiếu bản thiết kế</MonumentMarkerMissingBlueprints>
+  <!-- EN: The monument won't be completed because blueprints have not been placed for all its parts.\n\nSelect the monument marker and click "Place blueprints", or place the blueprints manually. -->
+  <MonumentMarkerMissingBlueprintsDesc>Đài tưởng niệm sẽ không thể hoàn thành vì các bản thiết kế vẫn chưa được đặt cho toàn bộ phần cấu trúc của nó.\n\nHãy chọn mốc đánh dấu đài tưởng niệm và nhấp "Đặt bản thiết kế", hoặc tự đặt các bản thiết kế theo cách thủ công.</MonumentMarkerMissingBlueprintsDesc>
+
+  <!-- EN: Beacon unusable -->
+  <ShipLandingBeaconUnusable>Đèn hiệu hạ cánh không dùng được</ShipLandingBeaconUnusable>
+  <!-- EN: A ship landing beacon is powered but can't be used. To be usable, four of these must be placed on the corners of a square at least 9 tiles wide, and the entire square area must be clear of obstructions including buildings, people, and animals. -->
+  <ShipLandingBeaconUnusableDesc>Một đèn hiệu hạ cánh phi thuyền đã được cấp điện nhưng không thể sử dụng. Để dùng được, phải đặt bốn đèn hiệu ở bốn góc của một hình vuông rộng tối thiểu 9 ô, và toàn bộ vùng vuông đó phải thông thoáng, không có vật cản gồm công trình, con người và động vật.</ShipLandingBeaconUnusableDesc>
+
+  <!-- EN: Need meditation spot -->
+  <NeedMeditationSpotAlert>Cần điểm thiền tập trung</NeedMeditationSpotAlert>
+  <!-- EN: These colonists have a psyfocus need or are scheduled to meditate, but don't have any meditation spots available for them.\n{0}\n\nPlace a meditation spot and ensure it is reachable and usable. Colonists will prefer the meditation spot near the best focus object they can use. Colonists won't meditate in another colonist's bedroom. -->
+  <NeedMeditationSpotAlertDesc>Những dân thuộc địa này có nhu cầu độ tập trung tâm linh hoặc đã được lên lịch thiền, nhưng không có điểm thiền tập trung nào khả dụng cho họ.\n{0}\n\nHãy đặt một điểm thiền tập trung và đảm bảo nơi đó có thể tiếp cận và sử dụng được. Dân thuộc địa sẽ ưu tiên điểm thiền tập trung gần vật thể tiêu điểm tốt nhất mà họ có thể dùng. Dân thuộc địa sẽ không thiền trong phòng ngủ của dân thuộc địa khác.</NeedMeditationSpotAlertDesc>
+
+  <!-- EN: Unusable meditation focus -->
+  <UnusableMeditationFocusAlert>Tiêu điểm thiền không dùng được</UnusableMeditationFocusAlert>
+  <!-- EN: These colonists are meditating near a focus object they can't use.\n{0}\n\nEach person can meditate to different objects, depending on their meditation focus types. A person's focus types depend on their backstories, traits, and titles. To see a person's meditation focus types, look at their details window by selecting them and clicking the 'i' button. -->
+  <UnusableMeditationFocusAlertDesc>Những dân thuộc địa này đang thiền gần một vật thể tiêu điểm mà họ không thể sử dụng.\n{0}\n\nMỗi người có thể thiền hướng về những vật thể khác nhau, tùy thuộc vào các loại tiêu điểm thiền của họ. Loại tiêu điểm của một người phụ thuộc vào tiểu sử, tính cách và tước vị. Để xem các loại tiêu điểm thiền của một người, hãy mở cửa sổ chi tiết bằng cách chọn họ rồi nhấp vào nút 'i'.</UnusableMeditationFocusAlertDesc>
+
+  <!-- EN: Permit choice ready -->
+  <PermitChoiceReadyAlert>Sẵn sàng chọn đặc quyền</PermitChoiceReadyAlert>
+  <!-- EN: {PAWN_nameDef} can choose a new permit. -->
+  <PermitChoiceReadyAlertDesc>{PAWN_nameDef} có thể chọn một đặc quyền mới.</PermitChoiceReadyAlertDesc>
+
+  <!-- EN: Bestower waiting -->
+  <BestowerWaitingAlert>Đặc sứ phong tước đang chờ</BestowerWaitingAlert>
+  <!-- EN: A bestower is waiting to begin the bestowing ceremony. -->
+  <BestowerWaitingAlertDesc>Một đặc sứ phong tước đang chờ để bắt đầu lễ phong tước.</BestowerWaitingAlertDesc>
+
+  <!-- EN: Anima linking ceremony ready -->
+  <AnimaLinkingReadyLabel>Sẵn sàng nghi lễ liên kết cây Anima</AnimaLinkingReadyLabel>
+  <!-- EN: An anima tree has enough anima grass to carry out the linking ceremony and level up psylink for these colonists -->
+  <AnimaLinkingReadyDesc>Một cây tâm linh Anima đã có đủ cỏ Anima để tiến hành nghi lễ liên kết và nâng cấp liên kết tâm linh cho những dân thuộc địa sau</AnimaLinkingReadyDesc>
+  <!-- EN: In order to start the ceremony, select a colonist, click the 'begin anima tree linking' button and select the anima tree you want to use. -->
+  <AnimaLinkingReadyDescExtra>Để bắt đầu nghi lễ, hãy chọn một dân thuộc địa, nhấp nút 'bắt đầu liên kết cây tâm linh Anima' rồi chọn cây tâm linh Anima bạn muốn sử dụng.</AnimaLinkingReadyDescExtra>
+  
+</LanguageData>

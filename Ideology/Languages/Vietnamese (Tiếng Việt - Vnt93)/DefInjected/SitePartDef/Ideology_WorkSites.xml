@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+<!-- EN: farming work site -->
+  <WorkSite_Farming.label>khu trại canh tác</WorkSite_Farming.label>
+  <!-- EN: A work site built by another faction. It will expire in time. Until then, you can raid it if you wish. -->
+  <WorkSite_Farming.description>Một khu trại lao động do phe phái khác dựng lên. Nó sẽ tự giải tán sau một thời gian. Cho đến lúc đó, bạn có thể tập kích nơi này nếu muốn.</WorkSite_Farming.description>
+  <!-- EN: Attacking {0}. -->
+  <WorkSite_Farming.approachingReportString>Đang tấn công {0}.</WorkSite_Farming.approachingReportString>
+  <!-- EN: Attack {0} -->
+  <WorkSite_Farming.approachOrderString>Tấn công {0}</WorkSite_Farming.approachOrderString>
+  <!-- EN: There is a neutral camp in this area. -->
+  <WorkSite_Farming.arrivedLetter>Có một khu trại trung lập trong khu vực này.</WorkSite_Farming.arrivedLetter>
+  
+  <!-- EN: hunting work site -->
+  <WorkSite_Hunting.label>khu trại săn bắn</WorkSite_Hunting.label>
+  <!-- EN: A work site built by another faction. It will expire in time. Until then, you can raid it if you wish. -->
+  <WorkSite_Hunting.description>Một khu trại lao động do phe phái khác dựng lên. Nó sẽ tự giải tán sau một thời gian. Cho đến lúc đó, bạn có thể tập kích nơi này nếu muốn.</WorkSite_Hunting.description>
+  <!-- EN: Attacking {0}. -->
+  <WorkSite_Hunting.approachingReportString>Đang tấn công {0}.</WorkSite_Hunting.approachingReportString>
+  <!-- EN: Attack {0} -->
+  <WorkSite_Hunting.approachOrderString>Tấn công {0}</WorkSite_Hunting.approachOrderString>
+  <!-- EN: There is a neutral camp in this area. -->
+  <WorkSite_Hunting.arrivedLetter>Có một khu trại trung lập trong khu vực này.</WorkSite_Hunting.arrivedLetter>
+  
+  <!-- EN: logging work site -->
+  <WorkSite_Logging.label>khu trại đốn gỗ</WorkSite_Logging.label>
+  <!-- EN: A work site built by another faction. It will expire in time. Until then, you can raid it if you wish. -->
+  <WorkSite_Logging.description>Một khu trại lao động do phe phái khác dựng lên. Nó sẽ tự giải tán sau một thời gian. Cho đến lúc đó, bạn có thể tập kích nơi này nếu muốn.</WorkSite_Logging.description>
+  <!-- EN: Attacking {0}. -->
+  <WorkSite_Logging.approachingReportString>Đang tấn công {0}.</WorkSite_Logging.approachingReportString>
+  <!-- EN: Attack {0} -->
+  <WorkSite_Logging.approachOrderString>Tấn công {0}</WorkSite_Logging.approachOrderString>
+  <!-- EN: There is a neutral camp in this area. -->
+  <WorkSite_Logging.arrivedLetter>Có một khu trại trung lập trong khu vực này.</WorkSite_Logging.arrivedLetter>
+  
+  <!-- EN: {THING_label} mining work site -->
+  <WorkSite_Mining.label>khu trại khai thác {THING_label}</WorkSite_Mining.label>
+  <!-- EN: A work site built by another faction. It will expire in time. Until then, you can raid it if you wish. -->
+  <WorkSite_Mining.description>Một khu trại lao động do phe phái khác dựng lên. Nó sẽ tự giải tán sau một thời gian. Cho đến lúc đó, bạn có thể tập kích nơi này nếu muốn.</WorkSite_Mining.description>
+  <!-- EN: Attacking {0}. -->
+  <WorkSite_Mining.approachingReportString>Đang tấn công {0}.</WorkSite_Mining.approachingReportString>
+  <!-- EN: Attack {0} -->
+  <WorkSite_Mining.approachOrderString>Tấn công {0}</WorkSite_Mining.approachOrderString>
+  <!-- EN: There is a neutral camp in this area. -->
+  <WorkSite_Mining.arrivedLetter>Có một khu trại trung lập trong khu vực này.</WorkSite_Mining.arrivedLetter>
+  
+</LanguageData>

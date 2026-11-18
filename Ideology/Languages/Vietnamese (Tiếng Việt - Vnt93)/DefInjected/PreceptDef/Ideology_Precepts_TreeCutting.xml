@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+<!-- EN: disapproved -->
+  <TreeCutting_Disapproved.label>không tán thành</TreeCutting_Disapproved.label>
+  <!-- EN: To cut down a tree is a distasteful thing to do. -->
+  <TreeCutting_Disapproved.description>Đốn hạ một cái cây là việc làm khó ưa.</TreeCutting_Disapproved.description>
+  <!-- EN: Someone cut down a tree -->
+  <TreeCutting_Disapproved.comps.2.description>Có người đã đốn hạ một cái cây</TreeCutting_Disapproved.comps.2.description>
+
+  <!-- EN: horrible -->
+  <TreeCutting_Horrible.label>kinh khủng</TreeCutting_Horrible.label>
+  <!-- EN: To cut down a tree is a horrible act. -->
+  <TreeCutting_Horrible.description>Đốn hạ một cái cây là hành động kinh khủng.</TreeCutting_Horrible.description>
+  <!-- EN: Someone cut down a tree -->
+  <TreeCutting_Horrible.comps.2.description>Có người đã đốn hạ một cái cây</TreeCutting_Horrible.comps.2.description>
+
+  <!-- EN: prohibited -->
+  <TreeCutting_Prohibited.label>cấm đoán</TreeCutting_Prohibited.label>
+  <!-- EN: To violate the forest by cutting down a tree is a deeply abhorrent act and should never be done. -->
+  <TreeCutting_Prohibited.description>Xâm phạm khu rừng bằng cách đốn hạ cây cối là hành động hết sức ghê tởm và không bao giờ nên làm.</TreeCutting_Prohibited.description>
+  <!-- EN: Someone cut down a tree -->
+  <TreeCutting_Prohibited.comps.2.description>Có người đã đốn hạ một cái cây</TreeCutting_Prohibited.comps.2.description>
+  
+</LanguageData>

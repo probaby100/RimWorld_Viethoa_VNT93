@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+<!-- EN: heatstroke -->
+  <Heatstroke.label>sốc nhiệt</Heatstroke.label>
+  <!-- EN: A generalized disruption to body functioning caused by excessive exposure to heat and sun. The victim becomes dizzy, weak, and confused. Recovery is quick once in a cool area, but if heat exposure continues, heat stroke gets worse until death. -->
+  <Heatstroke.description>Sự rối loạn toàn diện chức năng cơ thể do tiếp xúc quá mức với nhiệt độ cao và ánh nắng mặt trời. Nạn nhân trở nên chóng mặt, yếu ớt và lú lẫn. Quá trình hồi phục diễn ra nhanh chóng khi vào nơi mát mẻ, nhưng nếu tiếp tục phơi nhiệt, tình trạng sốc nhiệt sẽ trở nặng cho đến chết.</Heatstroke.description>
+  <!-- EN: initial -->
+  <Heatstroke.stages.initial-0.label>khởi phát</Heatstroke.stages.initial-0.label>
+  <!-- EN: initial -->
+  <Heatstroke.stages.initial-1.label>khởi phát</Heatstroke.stages.initial-1.label>
+  <!-- EN: minor -->
+  <Heatstroke.stages.minor.label>nhẹ</Heatstroke.stages.minor.label>
+  <!-- EN: serious -->
+  <Heatstroke.stages.serious.label>nghiêm trọng</Heatstroke.stages.serious.label>
+  <!-- EN: extreme -->
+  <Heatstroke.stages.extreme.label>cực độ</Heatstroke.stages.extreme.label>
+  
+  <!-- EN: hypothermia -->
+  <Hypothermia.label>hạ thân nhiệt</Hypothermia.label>
+  <!-- EN: Dangerously low core body temperature. Unless re-warmed, hypothermia gets worse and ends in death. Recovery is quick once the victim is re-warmed. Avoid hypothermia by wearing warm clothes in cold environments. -->
+  <Hypothermia.description>Nhiệt độ lõi cơ thể hạ xuống mức thấp nguy hiểm. Trừ khi được sưởi ấm lại, chứng hạ thân nhiệt sẽ ngày càng trầm trọng và kết thúc bằng cái chết. Nạn nhân sẽ hồi phục nhanh chóng sau khi được làm ấm trở lại. Hãy phòng tránh hạ thân nhiệt bằng cách mặc quần áo ấm trong môi trường lạnh giá.</Hypothermia.description>
+  <!-- EN: shivering -->
+  <Hypothermia.stages.shivering-0.label>run rẩy</Hypothermia.stages.shivering-0.label>
+  <!-- EN: shivering -->
+  <Hypothermia.stages.shivering-1.label>run rẩy</Hypothermia.stages.shivering-1.label>
+  <!-- EN: minor -->
+  <Hypothermia.stages.minor.label>nhẹ</Hypothermia.stages.minor.label>
+  <!-- EN: serious -->
+  <Hypothermia.stages.serious.label>nghiêm trọng</Hypothermia.stages.serious.label>
+  <!-- EN: extreme -->
+  <Hypothermia.stages.extreme.label>cực độ</Hypothermia.stages.extreme.label>
+  
+  <!-- EN: hypothermic slowdown -->
+  <HypothermicSlowdown.label>trì trệ do hạ thân nhiệt</HypothermicSlowdown.label>
+  <!-- EN: A special biological state used by some creatures to survive extreme cold. Instead of trying to stay warm, the creature's body chemistry adapts to prevent internal freezing despite very low temperature. Bodily functions are slowed and capacities are reduced, but the cold does no permanent damage. Some biologists call it a wakeful form of hibernation. -->
+  <HypothermicSlowdown.description>Một trạng thái sinh học đặc biệt được một số sinh vật sử dụng để sinh tồn trong giá rét cực độ. Thay vì cố gắng giữ ấm, cơ chế hóa sinh của sinh vật tự thích nghi để ngăn cơ thể bị đóng băng từ bên trong bất chấp nhiệt độ cực thấp. Các chức năng cơ thể chậm lại và năng lực bị suy giảm, nhưng cái lạnh không gây tổn thương vĩnh viễn nào. Một số nhà sinh học gọi đây là một dạng ngủ đông trong trạng thái tỉnh táo.</HypothermicSlowdown.description>
+  <!-- EN: minor -->
+  <HypothermicSlowdown.stages.minor-0.label>nhẹ</HypothermicSlowdown.stages.minor-0.label>
+  <!-- EN: minor -->
+  <HypothermicSlowdown.stages.minor-1.label>nhẹ</HypothermicSlowdown.stages.minor-1.label>
+  <!-- EN: moderate -->
+  <HypothermicSlowdown.stages.moderate.label>vừa</HypothermicSlowdown.stages.moderate.label>
+  <!-- EN: serious -->
+  <HypothermicSlowdown.stages.serious.label>nghiêm trọng</HypothermicSlowdown.stages.serious.label>
+  <!-- EN: extreme -->
+  <HypothermicSlowdown.stages.extreme.label>cực độ</HypothermicSlowdown.stages.extreme.label>
+  
+</LanguageData>

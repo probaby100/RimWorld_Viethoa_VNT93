@@ -1,0 +1,115 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+<!-- EN: [PAWN_nameDef] was the only survivor of a ship crash on an unhabited animal world. For many years until [PAWN_possessive] rescue [PAWN_pronoun] scrounged an existence out of whatever [PAWN_pronoun] could find.\n\n[PAWN_possessive] survival skills became razor-sharp, but spending so long alone severely dampened [PAWN_possessive] conversational abilities. -->
+  <Castaway57.description>[PAWN_nameDef] là người sống sót duy nhất sau một vụ rơi phi thuyền xuống một thế giới hoang dã chỉ toàn muông thú. Suốt nhiều năm ròng trước ngày giải cứu [PAWN_possessive], [PAWN_pronoun] phải bòn mót từng thứ mà [PAWN_pronoun] kiếm được để cầm cự qua ngày.\n\nKỹ năng sinh tồn [PAWN_possessive] trở nên sắc bén tột bậc, nhưng quãng thời gian cô độc quá lâu đã làm thui chột nghiêm trọng khả năng giao tiếp [PAWN_possessive].</Castaway57.description>
+  <!-- EN: castaway -->
+  <Castaway57.title>người lưu lạc</Castaway57.title>
+  <!-- EN: castaway -->
+  <Castaway57.titleShort>lưu lạc</Castaway57.titleShort>
+  
+  <!-- EN: Among tunnel-dwellers, those with vision as strong as [PAWN_nameDef]'s are revered as sages. [PAWN_pronoun] would lead the way, marking spots to dig with bioluminescent fungus and warning others of impending danger. -->
+  <CaveworldIlluminator95.description>Trong cộng đồng cư dân sống trong đường hầm, những người sở hữu thị lực sắc bén như của [PAWN_nameDef] được tôn kính như bậc hiền triết. [PAWN_pronoun] luôn dẫn đường chỉ lối, dùng nấm phát quang sinh học để đánh dấu những vị trí cần đào và cảnh báo mọi người trước những hiểm nguy đang ập tới.</CaveworldIlluminator95.description>
+  <!-- EN: caveworld illuminator -->
+  <CaveworldIlluminator95.title>người soi đường hang động</CaveworldIlluminator95.title>
+  <!-- EN: illuminator -->
+  <CaveworldIlluminator95.titleShort>người soi đường</CaveworldIlluminator95.titleShort>
+  
+  <!-- EN: [PAWN_nameDef] was a settler on a new colony world.\n\nSuch a life requires a jack-of-all trades at basic hands-on tasks. -->
+  <ColonySettler53.description>[PAWN_nameDef] từng là một người khai hoang trên một thế giới thuộc địa mới.\n\nCuộc sống như thế đòi hỏi phải là một người đa năng trong mọi công việc chân tay cơ bản.</ColonySettler53.description>
+  <!-- EN: colony settler -->
+  <ColonySettler53.title>người khai hoang thuộc địa</ColonySettler53.title>
+  <!-- EN: settler -->
+  <ColonySettler53.titleShort>người khai hoang</ColonySettler53.titleShort>
+  
+  <!-- EN: [PAWN_nameDef] did the sweaty, grimy work of pulling metal out of asteroids on a deep space rig. [PAWN_pronoun] used [PAWN_possessive] hands-on industrial skills daily - and wasn't bad in a bar fight either. -->
+  <DeepSpaceMiner3.description>[PAWN_nameDef] từng làm công việc đẫm mồ hôi và lấm lem bụi bặm: khai thác kim loại từ các tiểu hành tinh trên một giàn khoan không gian sâu. [PAWN_pronoun] vận dụng những kỹ năng công nghiệp thực hành [PAWN_possessive] hằng ngày - và khi đánh lộn trong quán bar cũng chẳng hề kém cạnh ai.</DeepSpaceMiner3.description>
+  <!-- EN: deep space miner -->
+  <DeepSpaceMiner3.title>thợ mỏ không gian sâu</DeepSpaceMiner3.title>
+  <!-- EN: miner -->
+  <DeepSpaceMiner3.titleShort>thợ mỏ</DeepSpaceMiner3.titleShort>
+  
+  <!-- EN: [PAWN_nameDef] did menial, unskilled work in an industrial factory. [PAWN_possessive] job also included caring for the mules and horses which transported the goods. -->
+  <FactoryWorker58.description>[PAWN_nameDef] từng làm những công việc nặng nhọc, phổ thông trong một nhà máy công nghiệp. Công việc [PAWN_possessive] cũng bao gồm việc chăm sóc đàn la và ngựa dùng để chuyên chở hàng hóa.</FactoryWorker58.description>
+  <!-- EN: factory worker -->
+  <FactoryWorker58.title>công nhân nhà máy</FactoryWorker58.title>
+  <!-- EN: worker -->
+  <FactoryWorker58.titleShort>công nhân</FactoryWorker58.titleShort>
+  
+  <!-- EN: [PAWN_nameDef] turned out to have an excellent memory and a gift for performing complex calculations in [PAWN_possessive] head. An industrial-world dictator decided to employ [PAWN_nameDef] to keep track of [PAWN_possessive] state's finances and expenditure. -->
+  <HumanComputer83.description>[PAWN_nameDef] hóa ra sở hữu trí nhớ siêu phàm cùng thiên bẩm thực hiện những phép tính phức tạp hoàn toàn trong đầu [PAWN_possessive]. Một tên độc tài trên thế giới công nghiệp quyết định thuê [PAWN_nameDef] theo dõi tình hình tài chính và chi tiêu cho nhà nước [PAWN_possessive].</HumanComputer83.description>
+  <!-- EN: human computer -->
+  <HumanComputer83.title>máy tính sống</HumanComputer83.title>
+  <!-- EN: computer -->
+  <HumanComputer83.titleShort>máy tính sống</HumanComputer83.titleShort>
+  
+  <!-- EN: [PAWN_nameDef] worked in an urbworld lab developing cutting-edge joywire software to maximize user pleasure.\n\nWhen the local government imposed harsh restrictions on joywire manufacturing, [PAWN_pronoun] began selling [PAWN_possessive] products on the black market. -->
+  <JoywireArtist8.description>[PAWN_nameDef] từng làm việc trong một phòng thí nghiệm trên thế giới đô thị đặc, phát triển phần mềm chip khoái cảm tối tân nhằm tối đa hóa khoái lạc cho người dùng.\n\nKhi chính quyền địa phương áp đặt những lệnh hạn chế khắt khe đối với việc sản xuất chip khoái cảm, [PAWN_pronoun] bắt đầu tuồn các sản phẩm [PAWN_possessive] ra bán ở chợ đen.</JoywireArtist8.description>
+  <!-- EN: joywire artist -->
+  <JoywireArtist8.title>nghệ nhân chip khoái cảm</JoywireArtist8.title>
+  <!-- EN: joywirer -->
+  <JoywireArtist8.titleShort>thợ chip khoái cảm</JoywireArtist8.titleShort>
+  
+  <!-- EN: [PAWN_nameDef] was a high-ranking member of an urbworld crime syndicate.\n\n[PAWN_pronoun] bribed officials, maintained the loyalty of [PAWN_possessive] subordinates, and extracted overdue payments - by any means necessary. -->
+  <MafiaBoss17.description>[PAWN_nameDef] từng là thành viên cấp cao của một băng đảng tội phạm có tổ chức trên thế giới đô thị đặc.\n\n[PAWN_pronoun] hối lộ quan chức, duy trì lòng trung thành của đám thuộc hạ [PAWN_possessive] và siết nợ quá hạn - bằng bất kỳ thủ đoạn nào cần thiết.</MafiaBoss17.description>
+  <!-- EN: mafia boss -->
+  <MafiaBoss17.title>ông trùm mafia</MafiaBoss17.title>
+  <!-- EN: boss -->
+  <MafiaBoss17.titleShort>ông trùm</MafiaBoss17.titleShort>
+  
+  <!-- EN: [PAWN_nameDef] spent most of [PAWN_possessive] adult life in an insane asylum. [PAWN_possessive] industrial homeworld had a poor understanding of mental illness, and [PAWN_pronoun] was treated more like an animal than a person.\n\nThough [PAWN_pronoun] eventually recovered and was released, [PAWN_possessive] experience dampened many of [PAWN_possessive] basic life skills. -->
+  <PsychiatricPatient94.description>Bên trong một viện tâm thần, [PAWN_nameDef] đã trải qua phần lớn tuổi trưởng thành [PAWN_possessive]. Quê hương công nghiệp [PAWN_possessive] hiểu biết vô cùng hạn chế về bệnh lý tâm thần, khiến [PAWN_pronoun] bị đối xử chẳng khác nào thú vật.\n\nTuy cuối cùng [PAWN_pronoun] cũng hồi phục và được trả tự do, những trải nghiệm cay đắng [PAWN_possessive] đã làm mai một nhiều kỹ năng sống cơ bản [PAWN_possessive].</PsychiatricPatient94.description>
+  <!-- EN: psychiatric patient -->
+  <PsychiatricPatient94.title>người bệnh tâm thần</PsychiatricPatient94.title>
+  <!-- EN: patient -->
+  <PsychiatricPatient94.titleShort>người bệnh</PsychiatricPatient94.titleShort>
+  
+  <!-- EN: [PAWN_nameDef] was the law enforcer in an isolated industrial town. [PAWN_pronoun] dealt with petty crime, dispute resolution, and the occasional drunken saloon shootout. -->
+  <Sheriff52.description>[PAWN_nameDef] là người thực thi pháp luật tại một thị trấn công nghiệp hẻo lánh. [PAWN_pronoun] giải quyết các vụ phạm pháp vặt, đứng ra phân xử tranh chấp và dẹp loạn những vụ đấu súng say xỉn thỉnh thoảng nổ ra trong quán rượu.</Sheriff52.description>
+  <!-- EN: sheriff -->
+  <Sheriff52.title>cảnh sát trưởng</Sheriff52.title>
+  <!-- EN: sheriff -->
+  <Sheriff52.titleShort>cảnh sát trưởng</Sheriff52.titleShort>
+  
+  <!-- EN: [PAWN_nameDef] joined the space navy in an unstable system, fraught with large-scale interplanetary wars. [PAWN_pronoun] turned out to have a sharp mind for battle, and became adept at commanding combat units to great effect. -->
+  <SpaceTactician28.description>[PAWN_nameDef] gia nhập hạm đội không gian tại một hệ sao bất ổn, nơi triền miên xảy ra những cuộc chiến tranh liên hành tinh quy mô lớn. [PAWN_pronoun] bộc lộ tư duy chiến trận sắc bén và trở nên lão luyện trong việc chỉ huy các đơn vị tác chiến đạt hiệu quả cao.</SpaceTactician28.description>
+  <!-- EN: space tactician -->
+  <SpaceTactician28.title>nhà chiến thuật không gian</SpaceTactician28.title>
+  <!-- EN: tactician -->
+  <SpaceTactician28.titleShort>nhà chiến thuật</SpaceTactician28.titleShort>
+  
+  <!-- EN: While other passengers pass the years between star systems in cryptosleep sarcophagi, [PAWN_nameDef] had to wake up at periodic intervals to perform inspections, check the navigation systems, and to oil the mechanoids. -->
+  <StarshipJanitor33.description>Trong lúc các hành khách khác ngủ say suốt nhiều năm di chuyển giữa các hệ sao trong những chiếc kén ngủ đông, [PAWN_nameDef] phải thức dậy định kỳ để tiến hành kiểm tra, rà soát hệ thống dẫn đường và tra dầu cho đám Cơ giới.</StarshipJanitor33.description>
+  <!-- EN: starship janitor -->
+  <StarshipJanitor33.title>lao công phi thuyền</StarshipJanitor33.title>
+  <!-- EN: janitor -->
+  <StarshipJanitor33.titleShort>lao công</StarshipJanitor33.titleShort>
+  
+  <!-- EN: [PAWN_nameDef] traveled between star systems, studying and classifying the plant and animal life [PAWN_pronoun] found in the hopes of creating a complete catalogue. -->
+  <Taxonomist0.description>[PAWN_nameDef] du hành giữa các hệ sao, nghiên cứu và phân loại những loài thực vật lẫn động vật mà [PAWN_pronoun] bắt gặp với hy vọng lập nên một danh mục hoàn chỉnh.</Taxonomist0.description>
+  <!-- EN: taxonomist -->
+  <Taxonomist0.title>nhà phân loại học</Taxonomist0.title>
+  <!-- EN: taxonomist -->
+  <Taxonomist0.titleShort>phân loại học</Taxonomist0.titleShort>
+  
+  <!-- EN: [PAWN_nameDef] worked as a mindless construction drone on a massive urbworld. Though [PAWN_pronoun] is now freed from the brutal social experiments to which [PAWN_pronoun] was subjected, [PAWN_pronoun] remains incapable of creative thought and leadership. -->
+  <UrbworldDrone32.description>[PAWN_nameDef] từng làm công nhân xây dựng vô tri như một con ong thợ trên một thế giới đô thị đặc khổng lồ. Dù giờ đây [PAWN_pronoun] đã thoát khỏi những thí nghiệm xã hội tàn khốc mà [PAWN_pronoun] từng phải gánh chịu, [PAWN_pronoun] vẫn hoàn toàn mất khả năng tư duy sáng tạo và lãnh đạo.</UrbworldDrone32.description>
+  <!-- EN: urbworld drone -->
+  <UrbworldDrone32.title>ong thợ thế giới đô thị đặc</UrbworldDrone32.title>
+  <!-- EN: drone -->
+  <UrbworldDrone32.titleShort>ong thợ</UrbworldDrone32.titleShort>
+  
+  <!-- EN: In the urbworlds, most suffer. But someone has to run the corporations.\n\n[PAWN_nameDef] learned the skills of the trade - greasing palms and technical analysis. [PAWN_pronoun] is a sociointellectual machine. -->
+  <UrbworldEntrepreneur14.description>Trên những thế giới đô thị đặc, phần đông mọi người đều phải chịu cảnh cơ cực. Nhưng vẫn phải có ai đó điều hành các tập đoàn.\n\n[PAWN_nameDef] đã thông thạo những mánh khóe thương trường - từ hối lộ chạy chọt đến phân tích kỹ thuật. [PAWN_pronoun] thực sự là một cỗ máy xã hội trí tuệ.</UrbworldEntrepreneur14.description>
+  <!-- EN: urbworld entrepreneur -->
+  <UrbworldEntrepreneur14.title>doanh nhân thế giới đô thị đặc</UrbworldEntrepreneur14.title>
+  <!-- EN: entrepreneur -->
+  <UrbworldEntrepreneur14.titleShort>doanh nhân</UrbworldEntrepreneur14.titleShort>
+  
+  <!-- EN: Most of the people on [PAWN_nameDef]'s world gave up their individuality to join together in an online hivemind. [PAWN_nameDef] joined a rebel faction that rejected technology entirely. -->
+  <UrbworldRebel56.description>Phần lớn cư dân trên hành tinh của [PAWN_nameDef] đã từ bỏ bản sắc cá nhân để hòa chung vào một tâm trí tập thể trực tuyến. Riêng [PAWN_nameDef] lại gia nhập một phe nổi dậy hoàn toàn bài trừ công nghệ.</UrbworldRebel56.description>
+  <!-- EN: urbworld rebel -->
+  <UrbworldRebel56.title>quân nổi dậy thế giới đô thị đặc</UrbworldRebel56.title>
+  <!-- EN: rebel -->
+  <UrbworldRebel56.titleShort>nổi dậy</UrbworldRebel56.titleShort>
+  
+</LanguageData>

@@ -1,0 +1,184 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+<!-- EN: animals learning factor -->
+  <AnimalsLearningFactor.label>hệ số học kỹ năng động vật</AnimalsLearningFactor.label>
+  <!-- EN: A multiplier on the learning rate for animals skill. -->
+  <AnimalsLearningFactor.description>Hệ số nhân lên tốc độ học kỹ năng động vật.</AnimalsLearningFactor.description>
+  
+  <!-- EN: bed hunger rate multiplier -->
+  <BedHungerRateFactor.label>hệ số tốc độ đói trên giường</BedHungerRateFactor.label>
+  
+  <!-- EN: caravan riding speed -->
+  <CaravanRidingSpeedFactor.label>tốc độ cưỡi thú đoàn lữ hành</CaravanRidingSpeedFactor.label>
+  <!-- EN: The multiplier applied to a person's movement speed when they ride this animal as part of a caravan. Animals can only be ridden in caravans. -->
+  <CaravanRidingSpeedFactor.description>Hệ số nhân áp dụng cho tốc độ di chuyển của một người khi cưỡi loài vật này trong đoàn lữ hành. Động vật chỉ có thể cưỡi được khi đi theo đoàn lữ hành.</CaravanRidingSpeedFactor.description>
+  
+  <!-- EN: carrying capacity -->
+  <CarryingCapacity.label>khả năng mang vác</CarryingCapacity.label>
+  <!-- EN: The amount of stuff this creature can carry in its hands, mouth, or other manipulators.\n\nThis is separate from the ability to carry cargo on long cross-world trips. -->
+  <CarryingCapacity.description>Lượng đồ vật sinh vật này có thể mang bằng tay, miệng hoặc các bộ phận thao tác khác.\n\nChỉ số này tách biệt với khả năng thồ hàng trong những chuyến đi dài xuyên thế giới.</CarryingCapacity.description>
+  
+  <!-- EN: max comfortable temperature -->
+  <ComfyTemperatureMax.label>nhiệt độ dễ chịu tối đa</ComfyTemperatureMax.label>
+  <!-- EN: Above this temperature, characters will be unhappy.\n\nSignificantly above this temperature, they will develop heatstroke and eventually die. -->
+  <ComfyTemperatureMax.description>Trên mức nhiệt độ này, nhân vật sẽ cảm thấy khó chịu.\n\nNếu cao hơn đáng kể so với mức này, họ sẽ bị sốc nhiệt và cuối cùng sẽ chết.</ComfyTemperatureMax.description>
+  
+  <!-- EN: min comfortable temperature -->
+  <ComfyTemperatureMin.label>nhiệt độ dễ chịu tối thiểu</ComfyTemperatureMin.label>
+  <!-- EN: Below this temperature, characters will be unhappy.\n\nSignificantly below this temperature, they will develop hypothermia and frostbite and eventually die. -->
+  <ComfyTemperatureMin.description>Dưới mức nhiệt độ này, nhân vật sẽ cảm thấy khó chịu.\n\nNếu thấp hơn đáng kể so với mức này, họ sẽ bị hạ thân nhiệt, tê cóng và cuối cùng sẽ chết.</ComfyTemperatureMin.description>
+  
+  <!-- EN: crawl speed -->
+  <CrawlSpeed.label>tốc độ bò</CrawlSpeed.label>
+  <!-- EN: Speed of crawling in cells per second. -->
+  <CrawlSpeed.description>Tốc độ bò tính bằng số ô mỗi giây.</CrawlSpeed.description>
+  <!-- EN: {0} c/s -->
+  <CrawlSpeed.formatString>{0} ô/giây</CrawlSpeed.formatString>
+  
+  <!-- EN: eating speed -->
+  <EatingSpeed.label>tốc độ ăn uống</EatingSpeed.label>
+  <!-- EN: A multiplier on eating speed. -->
+  <EatingSpeed.description>Hệ số nhân lên tốc độ ăn uống.</EatingSpeed.description>
+  
+  <!-- EN: EMP resistance -->
+  <EMPResistance.label>kháng EMP</EMPResistance.label>
+  <!-- EN: This mechanoid has special shielding and shock-dissipation filaments that reduce the effect of EMP damage by this percentage. This reduces the duration of stuns caused by EMP. -->
+  <EMPResistance.description>Đơn vị cơ giới này có lớp chắn đặc biệt và các sợi tiêu tán xung kích giúp giảm tác động của sát thương EMP theo tỉ lệ phần trăm này. Điều này giúp rút ngắn thời gian choáng do EMP gây ra.</EMPResistance.description>
+  
+  <!-- EN: filth rate -->
+  <FilthRate.label>mức độ gây bẩn</FilthRate.label>
+  <!-- EN: How much filth this creature produces.\n\nIt's best to keep filth-producing animals outdoors or on straw matting where their filth won't be a problem. -->
+  <FilthRate.description>Lượng chất bẩn mà sinh vật này tạo ra.\n\nTốt nhất nên nuôi những loài vật gây nhiều chất bẩn ở ngoài trời hoặc trên thảm rơm để chất bẩn của chúng không trở thành vấn đề.</FilthRate.description>
+  
+  <!-- EN: flight cooldown -->
+  <FlightCooldown.label>thời gian hồi bay</FlightCooldown.label>
+  <!-- EN: The rest time needed before this creature can fly again. -->
+  <FlightCooldown.description>Thời gian nghỉ ngơi cần thiết trước khi sinh vật này có thể bay lại.</FlightCooldown.description>
+  <!-- EN: {0}s -->
+  <FlightCooldown.formatString>{0} giây</FlightCooldown.formatString>
+  
+  <!-- EN: foraged food amount -->
+  <ForagedNutritionPerDay.label>lượng thức ăn kiếm được</ForagedNutritionPerDay.label>
+  <!-- EN: The amount of nutrition this person will automatically forage per day while traveling by caravan. -->
+  <ForagedNutritionPerDay.description>Lượng dinh dưỡng người này tự động kiếm được mỗi ngày khi di chuyển theo đoàn lữ hành.</ForagedNutritionPerDay.description>
+  
+  <!-- EN: global learning factor -->
+  <GlobalLearningFactor.label>hệ số học tập tổng</GlobalLearningFactor.label>
+  <!-- EN: A multiplier on the learning rate for all skills. -->
+  <GlobalLearningFactor.description>Hệ số nhân lên tốc độ học của mọi kỹ năng.</GlobalLearningFactor.description>
+  
+  <!-- EN: immunity gain speed -->
+  <ImmunityGainSpeed.label>tốc độ tạo miễn dịch</ImmunityGainSpeed.label>
+  <!-- EN: The speed at which this character gains immunity to diseases.\n\nIf this is too slow, the character will die from a disease before developing immunity. -->
+  <ImmunityGainSpeed.description>Tốc độ nhân vật này hình thành miễn dịch trước bệnh tật.\n\nNếu tốc độ này quá chậm, nhân vật sẽ chết vì bệnh trước khi kịp tạo ra miễn dịch.</ImmunityGainSpeed.description>
+  
+  <!-- EN: injury healing factor -->
+  <InjuryHealingFactor.label>hệ số hồi phục vết thương</InjuryHealingFactor.label>
+  <!-- EN: The multiplier applied to a person's injury healing rate. -->
+  <InjuryHealingFactor.description>Hệ số nhân áp dụng cho tốc độ lành vết thương của một người.</InjuryHealingFactor.description>
+  
+  <!-- EN: recreation fall rate -->
+  <JoyFallRateFactor.label>tốc độ tụt giải trí</JoyFallRateFactor.label>
+  <!-- EN: A multiplier on the speed that a person's recreation need falls. -->
+  <JoyFallRateFactor.description>Hệ số nhân lên tốc độ sụt giảm nhu cầu giải trí của một người.</JoyFallRateFactor.description>
+  
+  <!-- EN: leather amount -->
+  <LeatherAmount.label>sản lượng da</LeatherAmount.label>
+  <!-- EN: The amount of leather yielded when butchering this creature. This value is reduced if the creature is not slaughtered cleanly, or if it is wounded when killed. -->
+  <LeatherAmount.description>Lượng da thu được khi xẻ thịt sinh vật này. Giá trị này sẽ giảm đi nếu sinh vật không được giết mổ gọn gàng, hoặc bị thương trước khi chết.</LeatherAmount.description>
+  
+  <!-- EN: lifespan factor -->
+  <LifespanFactor.label>hệ số tuổi thọ</LifespanFactor.label>
+  <!-- EN: Lifespan factor alters the effective lifespan of a creature by shortening or lengthening the time until they develop age-related diseases. A lifespan factor over 100% delays disease onset and increases overall lifespan, while a lifespan factor under 100% speeds up disease onset and reduces lifespan. -->
+  <LifespanFactor.description>Hệ số tuổi thọ làm thay đổi tuổi thọ hiệu dụng của sinh vật bằng cách rút ngắn hoặc kéo dài thời gian cho đến khi chúng mắc các bệnh liên quan đến tuổi tác. Hệ số tuổi thọ trên 100% sẽ làm chậm thời điểm phát bệnh và tăng tuổi thọ tổng thể, trong khi hệ số dưới 100% sẽ đẩy nhanh quá trình phát bệnh và làm giảm tuổi thọ.</LifespanFactor.description>
+  
+  <!-- EN: max flight time -->
+  <MaxFlightTime.label>thời gian bay tối đa</MaxFlightTime.label>
+  <!-- EN: The maximum amount of time this creature can stay in flight before landing. -->
+  <MaxFlightTime.description>Khoảng thời gian tối đa sinh vật này có thể duy trì trạng thái bay trước khi hạ cánh.</MaxFlightTime.description>
+  <!-- EN: {0}s -->
+  <MaxFlightTime.formatString>{0} giây</MaxFlightTime.formatString>
+<!-- EN: max nutrition -->
+  <MaxNutrition.label>dinh dưỡng tối đa</MaxNutrition.label>
+  <!-- EN: The amount of nutrition needed to completely fill this creature's stomach. -->
+  <MaxNutrition.description>Lượng dinh dưỡng cần thiết để lấp đầy hoàn toàn dạ dày của sinh vật này.</MaxNutrition.description>
+  
+  <!-- EN: meat amount -->
+  <MeatAmount.label>sản lượng thịt</MeatAmount.label>
+  <!-- EN: The amount of meat yielded when butchering this creature. This value is reduced if the creature is not slaughtered cleanly, or if it is wounded when killed. -->
+  <MeatAmount.description>Lượng thịt thu được khi xẻ thịt sinh vật này. Giá trị này sẽ giảm đi nếu sinh vật không được giết mổ gọn gàng, hoặc bị thương trước khi chết.</MeatAmount.description>
+  
+  <!-- EN: meditation psyfocus gain -->
+  <MeditationFocusGain.label>lượng độ tập trung tâm linh khi thiền</MeditationFocusGain.label>
+  <!-- EN: The amount of psyfocus a person gains per day of meditation, ignoring bonuses from focus objects. -->
+  <MeditationFocusGain.description>Lượng độ tập trung tâm linh một người nhận được sau mỗi ngày thiền định, không tính phần cộng thêm từ các vật tập trung thiền.</MeditationFocusGain.description>
+  <!-- EN: {0} / day -->
+  <MeditationFocusGain.formatString>{0} / ngày</MeditationFocusGain.formatString>
+  <!-- EN: {0} / day -->
+  <MeditationFocusGain.formatStringUnfinalized>{0} / ngày</MeditationFocusGain.formatStringUnfinalized>
+  
+  <!-- EN: mental break threshold -->
+  <MentalBreakThreshold.label>ngưỡng suy sụp tinh thần</MentalBreakThreshold.label>
+  <!-- EN: As long as someone's mood is below this level, they are in danger of having a mental break.\n\nThe severity of the mental break will depend on how far below the threshold they are. -->
+  <MentalBreakThreshold.description>Chừng nào tâm trạng của một người còn ở dưới mức này, họ sẽ có nguy cơ rơi vào trạng thái suy sụp tinh thần.\n\nMức độ nghiêm trọng của cơn suy sụp tinh thần sẽ phụ thuộc vào việc tâm trạng tụt xuống dưới ngưỡng bao xa.</MentalBreakThreshold.description>
+  
+  <!-- EN: minimum handling skill -->
+  <MinimumHandlingSkill.label>kỹ năng thuần hóa tối thiểu</MinimumHandlingSkill.label>
+  <!-- EN: This creature cannot be tamed, trained, or commanded by anyone with less than this skill in animals. -->
+  <MinimumHandlingSkill.description>Sinh vật này không thể bị thuần hóa, huấn luyện hay ra lệnh bởi bất kỳ ai có kỹ năng Động vật thấp hơn mức này.</MinimumHandlingSkill.description>
+  
+  <!-- EN: move speed -->
+  <MoveSpeed.label>tốc độ di chuyển</MoveSpeed.label>
+  <!-- EN: Speed of movement in cells per second. -->
+  <MoveSpeed.description>Tốc độ di chuyển tính bằng số ô mỗi giây.</MoveSpeed.description>
+  <!-- EN: {0} c/s -->
+  <MoveSpeed.formatString>{0} ô/giây</MoveSpeed.formatString>
+  
+  <!-- EN: pain shock threshold -->
+  <PainShockThreshold.label>ngưỡng sốc vì đau</PainShockThreshold.label>
+  <!-- EN: The pain level at which this creature is downed from pain. -->
+  <PainShockThreshold.description>Mức độ đau đớn khiến sinh vật này gục ngã vì đau.</PainShockThreshold.description>
+  
+  <!-- EN: neural heat limit -->
+  <PsychicEntropyMax.label>giới hạn nhiệt thần kinh</PsychicEntropyMax.label>
+  <!-- EN: The maximum amount of neural heat individual can tolerate safely. -->
+  <PsychicEntropyMax.description>Lượng nhiệt thần kinh tối đa mà một cá thể có thể chịu đựng an toàn.</PsychicEntropyMax.description>
+  
+  <!-- EN: neural heat recovery rate -->
+  <PsychicEntropyRecoveryRate.label>tốc độ hạ nhiệt thần kinh</PsychicEntropyRecoveryRate.label>
+  <!-- EN: The rate at which this person reduces neural heat. -->
+  <PsychicEntropyRecoveryRate.description>Tốc độ người này làm giảm lượng nhiệt thần kinh.</PsychicEntropyRecoveryRate.description>
+  <!-- EN: {0}/s -->
+  <PsychicEntropyRecoveryRate.formatString>{0}/giây</PsychicEntropyRecoveryRate.formatString>
+  
+  <!-- EN: psychic sensitivity -->
+  <PsychicSensitivity.label>độ nhạy cảm tâm linh</PsychicSensitivity.label>
+  <!-- EN: More sensitive people suffer more from negative psychic effects, and benefit more from positive ones. Higher psychic sensitivity also increases neural heat limit. -->
+  <PsychicSensitivity.description>Người càng nhạy cảm càng chịu tác động nặng nề hơn từ các hiệu ứng tâm linh tiêu cực, và hưởng lợi nhiều hơn từ các hiệu ứng tích cực. Độ nhạy cảm tâm linh cao hơn cũng làm tăng giới hạn nhiệt thần kinh.</PsychicSensitivity.description>
+  
+  <!-- EN: sleep fall rate -->
+  <RestFallRateFactor.label>tốc độ giảm nhu cầu ngủ</RestFallRateFactor.label>
+  <!-- EN: A multiplier on the speed that a person's sleep need falls. -->
+  <RestFallRateFactor.description>Hệ số nhân lên tốc độ sụt giảm nhu cầu ngủ của một người.</RestFallRateFactor.description>
+  
+  <!-- EN: rest rate multiplier -->
+  <RestRateMultiplier.label>hệ số tốc độ nghỉ ngơi</RestRateMultiplier.label>
+  <!-- EN: A multiplier on how quickly a creature rests while sleeping. -->
+  <RestRateMultiplier.description>Hệ số nhân lên tốc độ hồi sức của sinh vật khi đang ngủ.</RestRateMultiplier.description>
+  
+  <!-- EN: toxic environment resistance -->
+  <ToxicEnvironmentResistance.label>kháng môi trường độc hại</ToxicEnvironmentResistance.label>
+  <!-- EN: How resistant this creature is to the effects of environmental toxins. This protects against tox gas, rot stink, toxic fallout, and polluted terrain, but not against direct attacks with venom or injected poison. When this value is higher, exposure to pollution produces proportionally less toxic buildup in the body. -->
+  <ToxicEnvironmentResistance.description>Khả năng sinh vật này chống chịu tác động của độc tố môi trường. Chỉ số này giúp bảo vệ khỏi khí độc, mùi xác thối, bụi phóng xạ độc hại và địa hình ô nhiễm, nhưng không chống lại các đòn tấn công trực tiếp bằng nọc độc hay chất độc tiêm vào cơ thể. Khi giá trị này cao hơn, việc tiếp xúc với ô nhiễm sẽ tạo ra ít tích tụ độc tố trong cơ thể hơn theo tỉ lệ tương ứng.</ToxicEnvironmentResistance.description>
+  
+  <!-- EN: toxic resistance -->
+  <ToxicResistance.label>kháng độc tố</ToxicResistance.label>
+  <!-- EN: How well this creature resists toxic buildup. -->
+  <ToxicResistance.description>Khả năng sinh vật này chống lại sự tích tụ độc tố tốt đến mức nào.</ToxicResistance.description>
+  
+  <!-- EN: wildness -->
+  <Wildness.label>độ hoang dã</Wildness.label>
+  <!-- EN: Wilder creatures are naturally more difficult to tame, train, and handle. -->
+  <Wildness.description>Sinh vật càng hoang dã thì tự nhiên càng khó thuần hóa, huấn luyện và điều khiển hơn.</Wildness.description>
+  
+</LanguageData>

@@ -1,0 +1,125 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+<!-- EN: [PAWN_nameDef] worked on factory assembly lines, putting together products with the help of robots. -->
+  <Assembler69.description>[PAWN_nameDef] từng làm việc trên dây chuyền lắp ráp trong nhà máy, ghép nối các sản phẩm với sự trợ giúp của người máy.</Assembler69.description>
+  <!-- EN: assembler -->
+  <Assembler69.title>thợ lắp ráp</Assembler69.title>
+  <!-- EN: assembler -->
+  <Assembler69.titleShort>thợ lắp ráp</Assembler69.titleShort>
+  
+  <!-- EN: [PAWN_nameDef] was a dancer in a traditional ballet troupe. [PAWN_pronoun] mastered the ancient motions and entertained thousands. -->
+  <BalletDancer81.description>[PAWN_nameDef] từng là một vũ công trong đoàn ba-lê truyền thống. [PAWN_pronoun] đã thông thạo những vũ điệu cổ xưa và mua vui cho hàng nghìn khán giả.</BalletDancer81.description>
+  <!-- EN: ballet dancer -->
+  <BalletDancer81.title>vũ công ba-lê</BalletDancer81.title>
+  <!-- EN: dancer -->
+  <BalletDancer81.titleShort>vũ công</BalletDancer81.titleShort>
+  <!-- EN: ballerina -->
+  <BalletDancer81.titleShortFemale>nữ vũ công ba-lê</BalletDancer81.titleShortFemale>
+  
+  <!-- EN: [PAWN_nameDef] worked on construction sites, building everyday structures according to [PAWN_possessive] boss' instructions. -->
+  <Builder96.description>[PAWN_nameDef] từng làm việc tại các công trường xây dựng, dựng nên những công trình thường nhật theo chỉ dẫn từ ông chủ [PAWN_possessive].</Builder96.description>
+  <!-- EN: builder -->
+  <Builder96.title>thợ xây dựng</Builder96.title>
+  <!-- EN: builder -->
+  <Builder96.titleShort>thợ xây</Builder96.titleShort>
+  
+  <!-- EN: [PAWN_nameDef] was a psychic in the imperial church's psychic school.\n\n[PAWN_nameDef] trained [PAWN_possessive] mind to sense the collective emotions and impressions of the people. It was a way to touch the spirit of the empire. It was also a way to root out heretical trends in thought. -->
+  <ChurchPsychic98.description>[PAWN_nameDef] từng là một nhà tâm linh tại học viện tâm linh của giáo hội đế chế.\n\n[PAWN_nameDef] rèn luyện tâm trí [PAWN_possessive] để cảm nhận những xúc cảm và ấn tượng tập thể của dân chúng. Đó là cách để chạm tới tinh thần của đế chế, và cũng là cách để nhổ tận gốc các xu hướng tư tưởng dị giáo.</ChurchPsychic98.description>
+  <!-- EN: church psychic -->
+  <ChurchPsychic98.title>nhà tâm linh giáo hội</ChurchPsychic98.title>
+  <!-- EN: psychic -->
+  <ChurchPsychic98.titleShort>nhà tâm linh</ChurchPsychic98.titleShort>
+  
+  <!-- EN: [PAWN_nameDef] worked in a very large office complex along with thousands of other suited drones.\n\nThe work itself consisted of endless organizational drudgery and pointless meetings, punctuated by the occasional performance review. -->
+  <CorporateDrone10.description>[PAWN_nameDef] từng làm việc trong một khu phức hợp văn phòng khổng lồ cùng hàng nghìn nhân viên mặc vest lặp đi lặp lại như máy khác.\n\nCông việc quanh đi quẩn lại chỉ gồm những việc hành chính buồn tẻ bất tận và những cuộc họp vô nghĩa, thỉnh thoảng điểm xuyết thêm vài đợt đánh giá năng lực.</CorporateDrone10.description>
+  <!-- EN: corporate drone -->
+  <CorporateDrone10.title>nhân viên tập đoàn</CorporateDrone10.title>
+  <!-- EN: drone -->
+  <CorporateDrone10.titleShort>nhân viên quèn</CorporateDrone10.titleShort>
+  
+  <!-- EN: [PAWN_nameDef] was a fixer for an energy corporation. [PAWN_pronoun] work required knowing when to push, when to pull, when to back down and when to strike. The job fit [PAWN_possessive] natural lack of empathy.\n\nWhile violence was unusual, [PAWN_nameDef] stayed prepared for anything. -->
+  <CorporateFixer36.description>[PAWN_nameDef] từng là người dàn xếp sự vụ cho một tập đoàn năng lượng. Trong công việc đó, [PAWN_pronoun] cần phải biết lúc nào nên gây sức ép, lúc nào nên rút lui, lúc nào nên nhún nhường và lúc nào nên ra đòn. Công việc này rất hợp với bản tính thiếu đồng cảm bẩm sinh [PAWN_possessive].\n\nDù bạo lực ít khi xảy ra, [PAWN_nameDef] vẫn luôn trong tư thế sẵn sàng cho mọi tình huống.</CorporateFixer36.description>
+  <!-- EN: corporate fixer -->
+  <CorporateFixer36.title>người dàn xếp tập đoàn</CorporateFixer36.title>
+  <!-- EN: fixer -->
+  <CorporateFixer36.titleShort>người dàn xếp</CorporateFixer36.titleShort>
+  
+  <!-- EN: [PAWN_nameDef] was the head servant in a royal house.\n\n[PAWN_pronoun] managed the other servants to ensure the lord's will was done, even before the lord knew what it was. -->
+  <HeadButler50.description>[PAWN_nameDef] từng là tổng quản hầu trong một gia tộc hoàng gia.\n\n[PAWN_pronoun] quản lý các gia nhân khác để bảo đảm ý nguyện của lãnh chúa được thực thi, thậm chí trước cả khi vị lãnh chúa ấy nhận ra mình muốn gì.</HeadButler50.description>
+  <!-- EN: head butler -->
+  <HeadButler50.title>tổng quản gia</HeadButler50.title>
+  <!-- EN: butler -->
+  <HeadButler50.titleShort>quản gia</HeadButler50.titleShort>
+  
+  <!-- EN: [PAWN_nameDef] was a low-level servant in a royal house.\n\n[PAWN_pronoun] cleaned rooms and moved items as directed by the senior staff, while attempting to remain invisible to the lords and ladies of the house. -->
+  <HouseServant86.description>[PAWN_nameDef] từng là một gia nhân cấp thấp trong một gia tộc hoàng gia.\n\n[PAWN_pronoun] dọn dẹp phòng ốc và khuân vác đồ đạc theo chỉ thị của các quản sự cấp trên, đồng thời luôn cố giữ mình vô hình trước mặt các vị lãnh chúa và tiểu thư phu nhân trong phủ.</HouseServant86.description>
+  <!-- EN: house servant -->
+  <HouseServant86.title>gia nhân</HouseServant86.title>
+  <!-- EN: servant -->
+  <HouseServant86.titleShort>người hầu</HouseServant86.titleShort>
+  
+  <!-- EN: [PAWN_nameDef] was an inquisitor in the imperial church's anti-heresy school.\n\n[PAWN_nameDef] hunted unorthodox thoughts wherever they could be found - art, music, code, even private conversations. Upon finding deviance, [PAWN_pronoun] exposed it to bring on the punishment of the collective. And [PAWN_pronoun] could always find the deviance if [PAWN_pronoun] looked hard enough. -->
+  <ImperialInquisitor53.description>[PAWN_nameDef] từng là một thẩm phán điều tra thuộc phân viện chống dị giáo của giáo hội đế chế.\n\n[PAWN_nameDef] truy lùng những tư tưởng trái chuẩn mực ở bất cứ nơi đâu chúng xuất hiện — từ nghệ thuật, âm nhạc, mã nguồn cho đến cả những cuộc trò chuyện riêng tư. Khi phát hiện dấu hiệu lệch chuẩn, [PAWN_pronoun] liền phanh phui để đưa ra trước hình phạt của tập thể. Và [PAWN_pronoun] luôn có thể tìm ra sai lệch miễn là [PAWN_pronoun] chịu khó lục tìm đủ kỹ.</ImperialInquisitor53.description>
+  <!-- EN: imperial inquisitor -->
+  <ImperialInquisitor53.title>thẩm phán đế chế</ImperialInquisitor53.title>
+  <!-- EN: inquisitor -->
+  <ImperialInquisitor53.titleShort>thẩm phán</ImperialInquisitor53.titleShort>
+  <!-- EN: inquisitress -->
+  <ImperialInquisitor53.titleShortFemale>nữ thẩm phán</ImperialInquisitor53.titleShortFemale>
+  
+  <!-- EN: [PAWN_nameDef] was a priest in the imperial church.\n\n[PAWN_pronoun] spent half [PAWN_possessive] time studying books to understand the relationship between God's aspects and the facets of [PAWN_possessive] society. The other half was spent preaching the evils of sloth and drink. -->
+  <ImperialPriest24.description>[PAWN_nameDef] từng là một tư tế trong giáo hội đế chế.\n\n[PAWN_pronoun] dành một nửa thời gian [PAWN_possessive] để nghiền ngẫm kinh sách nhằm thấu hiểu mối liên hệ giữa các diện mạo của Thượng Đế với từng khía cạnh trong xã hội [PAWN_possessive]. Nửa thời gian còn lại dùng để thuyết giảng về tội lỗi của sự lười biếng và thói rượu chè.</ImperialPriest24.description>
+  <!-- EN: imperial priest -->
+  <ImperialPriest24.title>tư tế đế chế</ImperialPriest24.title>
+  <!-- EN: priest -->
+  <ImperialPriest24.titleShort>tư tế</ImperialPriest24.titleShort>
+  <!-- EN: priestess -->
+  <ImperialPriest24.titleShortFemale>nữ tư tế</ImperialPriest24.titleShortFemale>
+  
+  <!-- EN: [PAWN_nameDef] carried mail on [PAWN_possessive] assigned routes. Sometimes [PAWN_pronoun] was even sent to deliver special packages to stylish corporate offices or mansions.\n\n[PAWN_nameDef] got pretty good at avoiding and fighting off angry dogs. -->
+  <Mailman2.description>[PAWN_nameDef] đảm nhiệm việc đưa thư trên các tuyến đường được phân công [PAWN_possessive]. Đôi khi [PAWN_pronoun] còn được cử đi giao những kiện hàng đặc biệt tới các văn phòng tập đoàn sang trọng hoặc dinh thự lớn.\n\n[PAWN_nameDef] trở nên khá thuần thục trong việc né tránh và đánh trả lũ chó dữ.</Mailman2.description>
+  <!-- EN: mailman -->
+  <Mailman2.title>người đưa thư</Mailman2.title>
+  <!-- EN: mail carrier -->
+  <Mailman2.titleFemale>nữ nhân viên đưa thư</Mailman2.titleFemale>
+  <!-- EN: mailman -->
+  <Mailman2.titleShort>người đưa thư</Mailman2.titleShort>
+  <!-- EN: mailwoman -->
+  <Mailman2.titleShortFemale>nữ đưa thư</Mailman2.titleShortFemale>
+  
+  <!-- EN: [PAWN_nameDef] managed the royal menagerie of a powerful family at their estate.\n\n[PAWN_nameDef]'s job saw [PAWN_pronoun] feeding elephants, tranquilizing lions, and training birds to display their plumage to titled visitors. -->
+  <MenagerieKeeper1.description>[PAWN_nameDef] quản lý vườn thú hoàng gia tại điền trang của một gia tộc quyền thế.\n\nCông việc của [PAWN_nameDef] đưa [PAWN_pronoun] vào những ngày tháng cho voi ăn, bắn thuốc mê sư tử và huấn luyện các loài chim xòe bộ lông rực rỡ trước những vị khách mang tước vị cao quý.</MenagerieKeeper1.description>
+  <!-- EN: menagerie keeper -->
+  <MenagerieKeeper1.title>người trông vườn thú</MenagerieKeeper1.title>
+  <!-- EN: zookeeper -->
+  <MenagerieKeeper1.titleShort>chăm vườn thú</MenagerieKeeper1.titleShort>
+  
+  <!-- EN: [PAWN_nameDef] crafted watches, medals, machined jewelry and other complex curios for royal patrons. -->
+  <OrnamentMaker56.description>[PAWN_nameDef] chế tác đồng hồ, huy chương, trang sức gia công tinh xảo và nhiều cổ vật cầu kỳ khác cho các vị bảo trợ hoàng gia.</OrnamentMaker56.description>
+  <!-- EN: ornament maker -->
+  <OrnamentMaker56.title>thợ kim hoàn</OrnamentMaker56.title>
+  <!-- EN: ornamenter -->
+  <OrnamentMaker56.titleShort>kim hoàn</OrnamentMaker56.titleShort>
+  
+  <!-- EN: [PAWN_nameDef] was a mining engineer for a major planetary mining corporation. [PAWN_pronoun] work kept [PAWN_objective] underground for weeks at a time, and [PAWN_pronoun] grew to appreciate the darkness. -->
+  <PlanetaryMiner64.description>[PAWN_nameDef] từng là kỹ sư khai mỏ cho một tập đoàn khai khoáng cấp hành tinh lớn. Trong công việc ấy, [PAWN_pronoun] buộc phải chôn chân [PAWN_objective] dưới lòng đất suốt nhiều tuần liền, và dần dà [PAWN_pronoun] lại sinh lòng yêu thích bóng tối.</PlanetaryMiner64.description>
+  <!-- EN: planetary miner -->
+  <PlanetaryMiner64.title>thợ mỏ hành tinh</PlanetaryMiner64.title>
+  <!-- EN: miner -->
+  <PlanetaryMiner64.titleShort>thợ mỏ</PlanetaryMiner64.titleShort>
+  
+  <!-- EN: [PAWN_nameDef] made meals for [PAWN_possessive] aristocratic patrons.\n\nOnly the finest food was acceptable, so [PAWN_nameDef] tended a small garden on the mansion grounds to get the freshest herbs and vegetables. [PAWN_pronoun] fell in love with the food [PAWN_objective]self. -->
+  <RoyalCook18.description>[PAWN_nameDef] nấu những bữa ăn phục vụ các vị chủ nhân quý tộc [PAWN_possessive].\n\nChỉ những món ăn thượng hạng nhất mới được chấp nhận, vì vậy [PAWN_nameDef] đã tự tay chăm sóc một khu vườn nhỏ ngay trong khuôn viên dinh thự để thu hái các loại rau thơm và rau củ tươi ngon nhất. Rồi [PAWN_pronoun] lại phải lòng chính những món ăn do tự tay [PAWN_objective] làm ra.</RoyalCook18.description>
+  <!-- EN: royal cook -->
+  <RoyalCook18.title>đầu bếp hoàng gia</RoyalCook18.title>
+  <!-- EN: cook -->
+  <RoyalCook18.titleShort>đầu bếp</RoyalCook18.titleShort>
+  
+  <!-- EN: [PAWN_nameDef] was a massage artist for an extended royal house. [PAWN_pronoun] serviced many members of the royal family, and their guests.\n\n[PAWN_nameDef] occasionally offered something extra, if the lord or lady was in the mood. Advancing in this line of work meant having refined social skills. -->
+  <RoyalMasseuse43.description>[PAWN_nameDef] từng là chuyên viên xoa bóp cho một đại gia tộc hoàng gia. [PAWN_pronoun] từng phục vụ nhiều thành viên hoàng tộc cùng quan khách của họ.\n\n[PAWN_nameDef] thỉnh thoảng cũng chiều chuộng thêm vài dịch vụ ngoài lề, nếu vị lãnh chúa hay phu nhân đang có nhã hứng. Để thăng tiến trong nghề này đòi hỏi phải có kỹ năng giao tiếp thật tinh tế.</RoyalMasseuse43.description>
+  <!-- EN: royal masseuse -->
+  <RoyalMasseuse43.title>chuyên viên xoa bóp hoàng gia</RoyalMasseuse43.title>
+  <!-- EN: masseuse -->
+  <RoyalMasseuse43.titleShort>thợ xoa bóp</RoyalMasseuse43.titleShort>
+  
+</LanguageData>

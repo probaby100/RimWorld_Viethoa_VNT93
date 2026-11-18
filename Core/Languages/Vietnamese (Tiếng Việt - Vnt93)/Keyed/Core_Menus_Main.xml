@@ -1,0 +1,768 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+<!-- EN: Tutorial -->
+  <Tutorial>Hướng dẫn chơi</Tutorial>
+  <!-- EN: New colony -->
+  <NewColony>Khu định cư mới</NewColony>
+  <!-- EN: Back to game -->
+  <BackToGame>Quay lại trò chơi</BackToGame>
+  <!-- EN: Review scenario -->
+  <ReviewScenario>Xem lại kịch bản</ReviewScenario>
+  <!-- EN: Save -->
+  <Save>Lưu</Save>
+  <!-- EN: Load game -->
+  <LoadGame>Tải game</LoadGame>
+  <!-- EN: Options -->
+  <Options>Tùy chọn</Options>
+  <!-- EN: Mod -->
+  <Mod>Bản mod</Mod>
+  <!-- EN: Mods -->
+  <Mods>Quản lý bản mod</Mods>
+  <!-- EN: Save translation report -->
+  <SaveTranslationReport>Lưu báo cáo dịch thuật</SaveTranslationReport>
+  <!-- EN: Generating translation report -->
+  <GeneratingTranslationReport>Đang tạo báo cáo dịch thuật</GeneratingTranslationReport>
+  <!-- EN: Cleanup translation files -->
+  <CleanupTranslationFiles>Dọn dẹp tệp dịch thuật</CleanupTranslationFiles>
+  <!-- EN: Update translations files (TKey's) -->
+  <TranslationFilesTKeyUpdate>Cập nhật tệp dịch thuật (TKey)</TranslationFilesTKeyUpdate>
+  <!-- EN: Cleaning translation files -->
+  <CleaningTranslationFiles>Đang dọn dẹp tệp dịch thuật</CleaningTranslationFiles>
+  <!-- EN: Dev quicktest -->
+  <DevQuickTest>Kiểm tra nhanh (Dev)</DevQuickTest>
+  <!-- EN: Credits -->
+  <Credits>Đội ngũ thực hiện</Credits>
+  <!-- EN: Quit to main menu -->
+  <QuitToMainMenu>Về màn hình chính</QuitToMainMenu>
+  <!-- EN: Save and quit to menu -->
+  <SaveAndQuitToMainMenu>Lưu và về màn hình chính</SaveAndQuitToMainMenu>
+  <!-- EN: Quit to OS -->
+  <QuitToOS>Thoát ra màn hình nền</QuitToOS>
+  <!-- EN: Save and quit to OS -->
+  <SaveAndQuitToOS>Lưu và thoát ra màn hình nền</SaveAndQuitToOS>
+  <!-- EN: Fiction primer -->
+  <FictionPrimer>Bối cảnh thế giới</FictionPrimer>
+  <!-- EN: Ludeon blog -->
+  <LudeonBlog>Trang blog của Ludeon</LudeonBlog>
+  <!-- EN: Subreddit -->
+  <Subreddit>Cộng đồng Reddit</Subreddit>
+  <!-- EN: Official wiki -->
+  <OfficialWiki>Wiki chính thức</OfficialWiki>
+  <!-- EN: Tynan's X -->
+  <TynansX>Tài khoản X của Tynan</TynansX>
+  <!-- EN: Tynan's design book -->
+  <TynansDesignBook>Sách thiết kế của Tynan</TynansDesignBook>
+  <!-- EN: Help translate RimWorld -->
+  <HelpTranslate>Chung tay dịch RimWorld</HelpTranslate>
+  <!-- EN: Create world -->
+  <CreateWorld>Tạo thế giới</CreateWorld>
+  <!-- EN: Buy soundtrack -->
+  <BuySoundtrack>Mua nhạc nền</BuySoundtrack>
+  <!-- EN: RimWorld Soundtrack -->
+  <BuySoundtrack_Classic>Nhạc nền RimWorld</BuySoundtrack_Classic>
+  <!-- EN: RimWorld - Royalty Soundtrack -->
+  <BuySoundtrack_Royalty>Nhạc nền RimWorld - Royalty</BuySoundtrack_Royalty>
+  <!-- EN: RimWorld - Anomaly Soundtrack -->
+  <BuySoundtrack_Anomaly>Nhạc nền RimWorld - Anomaly</BuySoundtrack_Anomaly>
+  <!-- EN: RimWorld - Odyssey Soundtrack -->
+  <BuySoundtrack_Odyssey>Nhạc nền RimWorld - Odyssey</BuySoundtrack_Odyssey>
+
+  <!-- EN: All translations of RimWorld are fan-made. This fan-made translation was created by the following excellent volunteers:\n\n{0} -->
+  <TranslationThanks>Toàn bộ các bản dịch của RimWorld đều do cộng đồng người chơi thực hiện. Bản dịch tiếng Việt này được đóng góp bởi những tình nguyện viên tuyệt vời sau:\n\n{0}</TranslationThanks>
+  <!-- EN: You can contribute too. Click below to learn more (opens web browser). -->
+  <TranslationHowToContribute>Bạn cũng có thể tham gia đóng góp. Nhấn vào bên dưới để tìm hiểu thêm (mở trình duyệt web).</TranslationHowToContribute>
+  <!-- EN: Learn more -->
+  <LearnMore>Tìm hiểu thêm</LearnMore>
+
+  <!-- EN: Warning: This is an unstable development build. This means we are running design experiments and doing technical development.\n\nSome things will be temporarily unbalanced on purpose. This is a classic game design method where we deliberately go too far with a balance change in order to better understand balance boundaries. We can then use that information to decide on the final balance points.\n\nThere will also be bugs, including game-breaking ones. Save compatibility may break any time.\n\nIf you're okay with all of this, thanks for testing! If you don't want to be subject to our experiments, please play the latest stable version. -->
+  <DevBuildWarning>Cảnh báo: Đây là phiên bản thử nghiệm chưa ổn định. Nghĩa là chúng tôi đang tiến hành các thử nghiệm thiết kế và phát triển kỹ thuật.\n\nMột số yếu tố sẽ tạm thời bị chỉnh lệch cân bằng có chủ đích. Đây là phương pháp thiết kế game quen thuộc: cố tình đẩy thay đổi đi quá xa để hiểu rõ ranh giới cân bằng, từ đó xác định thông số tối ưu cuối cùng.\n\nSẽ có lỗi phát sinh, thậm chí là lỗi làm hỏng trải nghiệm. Khả năng tương thích file lưu cũng có thể đứt gãy bất cứ lúc nào.\n\nNếu bạn sẵn sàng chấp nhận, xin cảm ơn đã tham gia thử nghiệm! Còn nếu không muốn chịu ảnh hưởng bởi các thử nghiệm này, vui lòng chơi phiên bản ổn định mới nhất.</DevBuildWarning>
+
+  <!-- EN: Review world -->
+  <ReviewWorld>Xem lại thế giới</ReviewWorld>
+  <!-- EN: Generate -->
+  <WorldGenerate>Tạo thế giới</WorldGenerate>
+  <!-- EN: Save and finish -->
+  <WorldSaveAndFinish>Lưu và hoàn tất</WorldSaveAndFinish>
+  <!-- EN: Reset factions -->
+  <ResetFactions>Đặt lại phe phái</ResetFactions>
+  <!-- EN: Globe coverage -->
+  <PlanetCoverage>Độ phủ hành tinh</PlanetCoverage>
+  <!-- EN: Overall rainfall -->
+  <PlanetRainfall>Lượng mưa chung</PlanetRainfall>
+  <!-- EN: Overall temperature -->
+  <PlanetTemperature>Nhiệt độ chung</PlanetTemperature>
+  <!-- EN: Population -->
+  <PlanetPopulation>Mật độ dân số</PlanetPopulation>
+  <!-- EN: Low -->
+  <PlanetRainfall_Low>Thấp</PlanetRainfall_Low>
+<!-- EN: Normal -->
+  <PlanetRainfall_Normal>Trung bình</PlanetRainfall_Normal>
+  <!-- EN: High -->
+  <PlanetRainfall_High>Cao</PlanetRainfall_High>
+  <!-- EN: Low -->
+  <PlanetTemperature_Low>Thấp</PlanetTemperature_Low>
+  <!-- EN: Normal -->
+  <PlanetTemperature_Normal>Trung bình</PlanetTemperature_Normal>
+  <!-- EN: High -->
+  <PlanetTemperature_High>Cao</PlanetTemperature_High>
+  <!-- EN: Sparse -->
+  <PlanetPopulation_Low>Thưa thớt</PlanetPopulation_Low>
+  <!-- EN: Normal -->
+  <PlanetPopulation_Normal>Trung bình</PlanetPopulation_Normal>
+  <!-- EN: Crowded -->
+  <PlanetPopulation_High>Đông đúc</PlanetPopulation_High>
+  <!-- EN: Seed -->
+  <WorldSeed>Mã thế giới</WorldSeed>
+  <!-- EN: Randomize seed -->
+  <RandomizeSeed>Tạo mã ngẫu nhiên</RandomizeSeed>
+  <!-- EN: The planet is always the same diameter, but since it's far larger than needed for play, we don't generate the whole surface because it can take a very long time. This is the percentage of the surface that you want generated. -->
+  <PlanetCoverageTip>Kích thước hành tinh luôn cố định, nhưng vì rộng hơn nhiều so với nhu cầu chơi nên trò chơi không tạo toàn bộ bề mặt để tránh mất quá nhiều thời gian. Đây là tỉ lệ phần trăm bề mặt hành tinh sẽ được tạo ra.</PlanetCoverageTip>
+  <!-- EN: Factions -->
+  <WorldFactionsTab>Phe phái</WorldFactionsTab>
+  <!-- EN: Advanced settings -->
+  <AdvancedSettings>Cài đặt nâng cao</AdvancedSettings>
+
+  <!-- EN: Select world -->
+  <SelectWorld>Chọn thế giới</SelectWorld>
+  <!-- EN: Select -->
+  <WorldChooseButton>Chọn</WorldChooseButton>
+  <!-- EN: No world files found. Create a world first. -->
+  <NoWorldsFilesFound>Không tìm thấy tệp thế giới nào. Hãy tạo một thế giới trước.</NoWorldsFilesFound>
+
+  <!-- EN: Version {0} is now available. Check ludeon.com for more info. -->
+  <BuildNowAvailable>Phiên bản {0} đã ra mắt. Truy cập ludeon.com để biết thêm thông tin.</BuildNowAvailable>
+  <!-- EN: This is the latest version. -->
+  <BuildUpToDate>Đây là phiên bản mới nhất.</BuildUpToDate>
+  <!-- EN: Error getting version info: {0} -->
+  <ErrorGettingVersionInfo>Lỗi khi lấy thông tin phiên bản: {0}</ErrorGettingVersionInfo>
+  <!-- EN: Loading version info... -->
+  <LoadingVersionInfo>Đang tải thông tin phiên bản...</LoadingVersionInfo>
+
+  <!-- EN: Generate world -->
+  <GenerateWorld>Tạo thế giới</GenerateWorld>
+
+  <!-- EN: Open Steam Workshop -->
+  <OpenSteamWorkshop>Mở Steam Workshop</OpenSteamWorkshop>
+  <!-- EN: Get mods from forum -->
+  <GetModsFromForum>Tìm bản mod trên diễn đàn</GetModsFromForum>
+  <!-- EN: Open mods data folder -->
+  <OpenModsDataFolder>Mở thư mục dữ liệu bản mod</OpenModsDataFolder>
+  <!-- EN: Show mods data location -->
+  <ShowModsDataLocation>Hiển thị đường dẫn dữ liệu bản mod</ShowModsDataLocation>
+  <!-- EN: Are you sure you want to disable the core mod? The game won't work at all unless you have another mod that replaces all the core functionality.\n\nRemember, other mods can override defs in the core mod by using the same defName. -->
+  <ConfirmDisableCoreMod>Bạn có chắc chắn muốn tắt bản mod lõi Core không? Trò chơi sẽ không thể chạy trừ khi bạn có bản mod khác thay thế toàn bộ tính năng gốc.\n\nHãy nhớ rằng các bản mod khác có thể ghi đè định nghĩa trong bản mod lõi bằng cách dùng chung defName.</ConfirmDisableCoreMod>
+  <!-- EN: Are you sure you want to delete all the content for {0}? -->
+  <ConfirmDeleteMod>Bạn có chắc chắn muốn xóa toàn bộ nội dung của {0} không?</ConfirmDeleteMod>
+  <!-- EN: Auto-sort mods -->
+  <ResolveModOrder>Tự động sắp xếp bản mod</ResolveModOrder>
+  <!-- EN: Save and apply changes -->
+  <SaveModChanges>Lưu và áp dụng thay đổi</SaveModChanges>
+  <!-- EN: Mod changes have not been saved. Are you sure you want to continue? -->
+  <DiscardModChanges>Các thay đổi về bản mod chưa được lưu. Bạn có chắc muốn tiếp tục không?</DiscardModChanges>
+  <!-- EN: Cannot move {0}: It must be loaded after {1}. -->
+  <ModReorderConflict_MustLoadAfter>Không thể di chuyển {0}: Bản mod này phải được tải sau {1}.</ModReorderConflict_MustLoadAfter>
+  <!-- EN: Cannot move {0}: It must be loaded before {1}. -->
+  <ModReorderConflict_MustLoadBefore>Không thể di chuyển {0}: Bản mod này phải được tải trước {1}.</ModReorderConflict_MustLoadBefore>
+  <!-- EN: Unsubscribe -->
+  <Unsubscribe>Hủy đăng ký</Unsubscribe>
+  <!-- EN: Are you sure you want to unsubscribe? -->
+  <ConfirmUnsubscribe>Bạn có chắc chắn muốn hủy đăng ký không?</ConfirmUnsubscribe>
+  <!-- EN: Are you sure you want to unsubscribe from {0}? -->
+  <ConfirmUnsubscribeFrom>Bạn có chắc chắn muốn hủy đăng ký {0} không?</ConfirmUnsubscribeFrom>
+  <!-- EN: Are you sure you want to unsubscribe from:\n\n{0} -->
+  <ConfirmUnsubscribeFromMultiple>Bạn có chắc chắn muốn hủy đăng ký các mục sau:\n\n{0}</ConfirmUnsubscribeFromMultiple>
+  <!-- EN: Author -->
+  <Author>Tác giả</Author>
+  <!-- EN: Enabled -->
+  <Enabled>Đã bật</Enabled>
+  <!-- EN: Disabled -->
+  <Disabled>Đã tắt</Disabled>
+  <!-- EN: Enable -->
+  <Enable>Bật</Enable>
+  <!-- EN: Disable -->
+  <Disable>Tắt</Disable>
+  <!-- EN: Get mods from... -->
+  <GetMods>Tìm bản mod từ...</GetMods>
+  <!-- EN: Unsubscribe from... -->
+  <UnsubscribeMultiple>Hủy đăng ký hàng loạt...</UnsubscribeMultiple>
+  <!-- EN: Save / load list... -->
+  <SaveLoadList>Lưu / tải danh sách...</SaveLoadList>
+  <!-- EN: Save mod list -->
+  <SaveModList>Lưu danh sách bản mod</SaveModList>
+  <!-- EN: Load mod list -->
+  <LoadModList>Tải danh sách bản mod</LoadModList>
+<!-- EN: Added mods -->
+  <AddedModsList>Bản mod đã thêm</AddedModsList>
+  <!-- EN: Missing mods -->
+  <MissingModsList>Bản mod bị thiếu</MissingModsList>
+  <!-- EN: Shared mods -->
+  <SharedModsList>Bản mod dùng chung</SharedModsList>
+  <!-- EN: Website -->
+  <ModWebsite>Trang web</ModWebsite>
+  <!-- EN: Open folder -->
+  <ModFolder>Mở thư mục</ModFolder>
+  <!-- EN: Mod options -->
+  <ModOptions>Tùy chọn bản mod</ModOptions>
+  <!-- EN: Workshop -->
+  <FromWorkshop>Kho Workshop</FromWorkshop>
+  <!-- EN: Forum -->
+  <FromForum>Diễn đàn</FromForum>
+  <!-- EN: Advanced... -->
+  <MoreActions>Nâng cao...</MoreActions>
+  <!-- EN: All selected mods -->
+  <AllSelectedMods>Tất cả bản mod đã chọn</AllSelectedMods>
+  <!-- EN: All disabled mods -->
+  <AllDisabledMods>Tất cả bản mod đã tắt</AllDisabledMods>
+  <!-- EN: All incompatible mods -->
+  <AllIncompatibleMods>Tất cả bản mod không tương thích</AllIncompatibleMods>
+  <!-- EN: Workshop page -->
+  <WorkshopPage>Trang Workshop</WorkshopPage>
+  <!-- EN: Upload to Steam Workshop -->
+  <UploadToSteamWorkshop>Tải lên Steam Workshop</UploadToSteamWorkshop>
+  <!-- EN: Update on Steam Workshop -->
+  <UpdateOnSteamWorkshop>Cập nhật trên Steam Workshop</UpdateOnSteamWorkshop>
+  <!-- EN: Upload already in progress. -->
+  <UploadAlreadyInProgress>Quá trình tải lên đang diễn ra.</UploadAlreadyInProgress>
+  <!-- EN: Workshop submission failed.\n\nReason: {0} -->
+  <WorkshopSubmissionFailed>Gửi lên Workshop thất bại.\n\nLý do: {0}</WorkshopSubmissionFailed>
+  <!-- EN: Successfully uploaded {0}. -->
+  <WorkshopUploadSucceeded>Đã tải lên thành công {0}.</WorkshopUploadSucceeded>
+  <!-- EN: Downloading -->
+  <Downloading>Đang tải xuống</Downloading>
+  <!-- EN: Workshop ID -->
+  <WorkshopId>Mã Workshop</WorkshopId>
+  <!-- EN: Display fulfilled requirements -->
+  <ModDisplayFulfilledRequirements>Hiện các yêu cầu đã đáp ứng</ModDisplayFulfilledRequirements>
+  <!-- EN: Click to select. -->
+  <ModClickToSelect>Nhấn để chọn.</ModClickToSelect>
+  <!-- EN: Click to go to website. -->
+  <ModClickToGoToWebsite>Nhấn để mở trang web.</ModClickToGoToWebsite>
+  <!-- EN: Source -->
+  <Source>Nguồn</Source>
+  <!-- EN: Game versions -->
+  <ModTargetVersion>Phiên bản game</ModTargetVersion>
+  <!-- EN: Mod version -->
+  <ModVersion>Phiên bản bản mod</ModVersion>
+  <!-- EN: ID -->
+  <ModPackageId>Mã ID</ModPackageId>
+  <!-- EN: This must be loaded before: {0}. -->
+  <ModMustLoadBefore>Bản mod này phải được tải trước: {0}.</ModMustLoadBefore>
+  <!-- EN: This must be loaded after: {0}. -->
+  <ModMustLoadAfter>Bản mod này phải được tải sau: {0}.</ModMustLoadAfter>
+  <!-- EN: Depends on: {0} -->
+  <ModDependsOn>Phụ thuộc vào: {0}</ModDependsOn>
+  <!-- EN: Incompatible with: {0} -->
+  <ModIncompatibleWith>Không tương thích với: {0}</ModIncompatibleWith>
+  <!-- EN: This mod is incompatible with: {0}. -->
+  <ModIncompatibleWithTip>Bản mod này không tương thích với: {0}.</ModIncompatibleWithTip>
+  <!-- EN: This mod is loading in the wrong order relative to another mod. Use the 'auto-sort' button, or re-order the mods manually. -->
+  <ModOrderingWarning>Bản mod này đang được tải sai thứ tự so với một bản mod khác. Hãy dùng nút 'tự động sắp xếp' hoặc sắp xếp lại thứ tự bản mod thủ công.</ModOrderingWarning>
+  <!-- EN: Another active mod uses the same ID: {0}. -->
+  <ModWithSameIdAlreadyActive>Một bản mod khác đang bật có cùng mã ID: {0}.</ModWithSameIdAlreadyActive>
+  <!-- EN: There is a cyclic mod dependency starting with {0}. -->
+  <ModCyclicDependency>Có phụ thuộc vòng tròn giữa các bản mod bắt đầu từ {0}.</ModCyclicDependency>
+  <!-- EN: This requires the following mods to work: {0}. -->
+  <ModUnsatisfiedDependency>Cần có các bản mod sau để hoạt động: {0}.</ModUnsatisfiedDependency>
+  <!-- EN: This mod was not made for this version of RimWorld, and will probably not work correctly. -->
+  <ModNotMadeForThisVersion>Bản mod này không được làm cho phiên bản RimWorld hiện tại và có thể sẽ không hoạt động đúng.</ModNotMadeForThisVersion>
+  <!-- EN: This mod is not made for this version of RimWorld. -->
+  <ModNotMadeForThisVersionShort>Bản mod này không được làm cho phiên bản RimWorld hiện tại.</ModNotMadeForThisVersionShort>
+  <!-- EN: This mod was made for a newer version of RimWorld than this, and will probably not work correctly. -->
+  <ModNotMadeForThisVersion_Newer>Bản mod này được làm cho phiên bản RimWorld mới hơn phiên bản hiện tại và có thể sẽ không hoạt động đúng.</ModNotMadeForThisVersion_Newer>
+  <!-- EN: Mod needs properly formatted supported version information in About.xml. Like this: <supportedVersions><li>{0}</li></supportedVersions> - <targetVersion> is deprecated. Check log for further information. -->
+  <MessageModNeedsWellFormattedTargetVersion>Bản mod cần thông tin phiên bản hỗ trợ đúng định dạng trong About.xml. Ví dụ: &lt;supportedVersions&gt;&lt;li&gt;{0}&lt;/li&gt;&lt;/supportedVersions&gt; - thẻ &lt;targetVersion&gt; đã lỗi thời. Kiểm tra nhật ký để biết thêm thông tin.</MessageModNeedsWellFormattedTargetVersion>
+  <!-- EN: Mod needs a unique, properly formatted packageId in About.xml. It must must meet following requirements:\n\n  - Alphanumeric characters and dot only.\n  - No spaces.\n  - At least one dot.\n  - No repeated dots in a row, or starting or ending with a dot.\n  - 60 characters or less.\n  - Cannot contain word "Ludeon".\n\nFor example:\n<packageId>AuthorName.ModName</packageId>\n<packageId>AuthorName.ModName.Specific</packageId> -->
+  <MessageModNeedsWellFormattedPackageId>Bản mod cần một packageId duy nhất và đúng định dạng trong About.xml. Nó phải đáp ứng các yêu cầu sau:\n\n  - Chỉ gồm ký tự chữ-số và dấu chấm.\n  - Không có khoảng trắng.\n  - Có ít nhất một dấu chấm.\n  - Không có nhiều dấu chấm liên tiếp, hoặc bắt đầu hay kết thúc bằng dấu chấm.\n  - Tối đa 60 ký tự.\n  - Không được chứa từ "Ludeon".\n\nVí dụ:\n&lt;packageId&gt;AuthorName.ModName&lt;/packageId&gt;\n&lt;packageId&gt;AuthorName.ModName.Specific&lt;/packageId&gt;</MessageModNeedsWellFormattedPackageId>
+  <!-- EN: This mod has issues in LoadFolders.xml, that you need to resolve before uploading: -->
+  <ModHadLoadFolderIssues>Bản mod này gặp sự cố trong LoadFolders.xml cần khắc phục trước khi tải lên:</ModHadLoadFolderIssues>
+  <!-- EN: Folder {0} specified for version {1} doesn't exist. -->
+  <ModLoadFolderDoesntExist>Thư mục {0} được chỉ định cho phiên bản {1} không tồn tại.</ModLoadFolderDoesntExist>
+  <!-- EN: Malformed version string '{0}'. Correct format is Major.Minor (e.g. 1.1) -->
+  <ModLoadFolderMalformedVersion>Chuỗi phiên bản '{0}' sai định dạng. Định dạng đúng là Chính.Phụ (ví dụ: 1.1)</ModLoadFolderMalformedVersion>
+  <!-- EN: The list of load folders for version {0} is empty. -->
+  <ModLoadFolderListEmpty>Danh sách thư mục tải cho phiên bản {0} đang trống.</ModLoadFolderListEmpty>
+  <!-- EN: Version {0} lists the same folder more than once: {1}. -->
+  <ModLoadFolderRepeatingFolder>Phiên bản {0} liệt kê cùng một thư mục nhiều hơn một lần: {1}.</ModLoadFolderRepeatingFolder>
+  <!-- EN: Invalid version order: {0} should come before {1}. -->
+  <ModLoadFolderOutOfOrder>Thứ tự phiên bản không hợp lệ: {0} phải đứng trước {1}.</ModLoadFolderOutOfOrder>
+  <!-- EN: Invalid version order: 'default' should be defined first. -->
+  <ModLoadFolderOutOfOrderDefault>Thứ tự phiên bản không hợp lệ: 'default' phải được định nghĩa đầu tiên.</ModLoadFolderOutOfOrderDefault>
+  <!-- EN: Using 'default' in load folders is deprecated. Please define folders for each version using the <v...> tags. -->
+  <ModLoadFolderDefaultDeprecated>Việc dùng 'default' trong thư mục tải đã lỗi thời. Vui lòng định nghĩa thư mục cho từng phiên bản bằng các thẻ &lt;v...&gt;.</ModLoadFolderDefaultDeprecated>
+  <!-- EN: Version {0} is defined in load folders, but is not listed in 'supportedVersions' of mod's About.xml. -->
+  <ModLoadFolderDefinesUnsupportedGameVersion>Phiên bản {0} được định nghĩa trong thư mục tải, nhưng không có trong 'supportedVersions' của tệp About.xml thuộc bản mod.</ModLoadFolderDefinesUnsupportedGameVersion>
+<!-- EN: Drag to reorder -->
+  <DragToReorder>Kéo để sắp xếp lại</DragToReorder>
+
+  <!-- EN: Choose scenario -->
+  <ChooseScenario>Chọn kịch bản</ChooseScenario>
+  <!-- EN: Custom -->
+  <ScenariosCustom>Tùy chỉnh</ScenariosCustom>
+  <!-- EN: Steam Workshop -->
+  <ScenariosSteamWorkshop>Kho Steam Workshop</ScenariosSteamWorkshop>
+  <!-- EN: Scenario editor -->
+  <ScenarioEditor>Trình chỉnh sửa kịch bản</ScenarioEditor>
+  <!-- EN: Delete -->
+  <Delete>Xóa</Delete>
+
+  <!-- EN: seed -->
+  <Seed>mã khởi tạo</Seed>
+  <!-- EN: Load -->
+  <Load>Tải</Load>
+  <!-- EN: edit mode -->
+  <EditMode>chế độ chỉnh sửa</EditMode>
+  <!-- EN: Summary -->
+  <Summary>Tóm tắt</Summary>
+  <!-- EN: Add part -->
+  <AddPart>Thêm thành phần</AddPart>
+  <!-- EN: All text fields must be filled. -->
+  <TextFieldsMustBeFilled>Phải điền đầy đủ tất cả các ô văn bản.</TextFieldsMustBeFilled>
+  <!-- EN: Are you sure you want to upload this to the Steam Workshop?\n\nYou must agree to the Steam Workshop terms of service. Find the full terms here:\n\nhttp://steamcommunity.com/sharedfiles/workshoplegalagreement -->
+  <ConfirmSteamWorkshopUpload>Bạn có chắc chắn muốn tải nội dung này lên Steam Workshop không?\n\nBạn phải đồng ý với điều khoản dịch vụ của Steam Workshop. Xem toàn bộ điều khoản tại đây:\n\nhttp://steamcommunity.com/sharedfiles/workshoplegalagreement</ConfirmSteamWorkshopUpload>
+  <!-- EN: Obviously you should only upload content that you created yourself.\n\nDid you create this content yourself? -->
+  <ConfirmContentAuthor>Rõ ràng là bạn chỉ nên tải lên những nội dung do chính mình tạo ra.\n\nNội dung này có phải do bạn tự tạo không?</ConfirmContentAuthor>
+  <!-- EN: Incompatible -->
+  <Incompatible>Không tương thích</Incompatible>
+  <!-- EN: Tag as translation -->
+  <TagAsTranslation>Gắn thẻ là bản dịch</TagAsTranslation>
+  <!-- EN: Build asset pack -->
+  <UploadBuildAssetPack>Đóng gói tài nguyên</UploadBuildAssetPack>
+  <!-- EN: Packs textures and sounds into an asset pack in each load folder before uploading, to improve download and load times. Untick this to upload the mod folder as it is. -->
+  <UploadBuildAssetPackTip>Đóng gói vân bề mặt và âm thanh thành gói tài nguyên trong mỗi thư mục tải trước khi tải lên, giúp cải thiện tốc độ tải xuống và tải game. Bỏ chọn mục này để tải lên nguyên thư mục bản mod như hiện tại.</UploadBuildAssetPackTip>
+  <!-- EN: Don't upload source textures -->
+  <UploadSkipSourceTextures>Không tải lên vân bề mặt gốc</UploadSkipSourceTextures>
+  <!-- EN: Skips uploading the original image and sound files that were included in asset packs. Leave this unticked if you need compatibility with RimWorld 1.6 or earlier. -->
+  <UploadSkipSourceTexturesTip>Bỏ qua việc tải lên các tệp hình ảnh và âm thanh gốc đã được đưa vào gói tài nguyên. Hãy để trống ô này nếu bạn cần tương thích với RimWorld 1.6 trở về trước.</UploadSkipSourceTexturesTip>
+  <!-- EN: Baking asset packs -->
+  <BakingModAssetPacks>Đang đóng gói tài nguyên</BakingModAssetPacks>
+  <!-- EN: Baking asset packs for {0} -->
+  <BakingModAssetPacksFor>Đang đóng gói tài nguyên cho {0}</BakingModAssetPacksFor>
+  <!-- EN: Baking the asset packs for {0} failed, the mod was not uploaded: -->
+  <ModAssetPackBakeFailed>Đóng gói tài nguyên cho {0} thất bại, bản mod chưa được tải lên:</ModAssetPackBakeFailed>
+  <!-- EN: Too many (max {0}):  -->
+  <TooMany>Quá nhiều (tối đa {0}): </TooMany>
+  <!-- EN: Can be updated on Workshop, since you are the author. -->
+  <CanBeUpdatedOnWorkshop>Có thể cập nhật trên Workshop vì bạn là tác giả.</CanBeUpdatedOnWorkshop>
+  <!-- EN: This scenario has been edited.\n\nDo you want to save it before proceeding? -->
+  <ScenarioChangedSavePrompt>Kịch bản này đã được chỉnh sửa.\n\nBạn có muốn lưu trước khi tiếp tục không?</ScenarioChangedSavePrompt>
+
+  <!-- EN: Choose AI Storyteller -->
+  <ChooseAIStoryteller>Chọn Người kể chuyện AI</ChooseAIStoryteller>
+  <!-- EN: The AI Storyteller creates events like pirate raids, resource drops, or animal attacks. Their choices will affect the story of your colony. You can change these settings at any time. -->
+  <HowStorytellersWork>Người kể chuyện AI sẽ tạo ra các sự kiện như cướp biển tập kích, khoang tài nguyên rơi hay thú dữ tấn công. Những lựa chọn của họ sẽ định hình câu chuyện của khu định cư. Bạn có thể thay đổi cài đặt này bất cứ lúc nào.</HowStorytellersWork>
+  <!-- EN: Please choose a difficulty setting. -->
+  <MustChooseDifficulty>Vui lòng chọn một mức độ khó.</MustChooseDifficulty>
+  <!-- EN: Difficulty -->
+  <Difficulty>Độ khó</Difficulty>
+  <!-- EN: Commitment mode -->
+  <CommitmentMode>Chế độ Cam kết</CommitmentMode>
+  <!-- EN: Reload anytime mode -->
+  <ReloadAnytimeMode>Chế độ Tải lại tùy ý</ReloadAnytimeMode>
+  <!-- EN: Please choose commitment mode or reload anytime mode. -->
+  <MustChoosePermadeath>Vui lòng chọn chế độ Cam kết hoặc chế độ Tải lại tùy ý.</MustChoosePermadeath>
+  <!-- EN: You can save and load the game at any time.\n\nThis is a good choice if you're still learning the game, if it fits your personal playstyle, if you're using mods that may break your game, or if you intend to self-enforce commitment mode. -->
+  <ReloadAnytimeModeInfo>Bạn có thể lưu và tải game bất cứ lúc nào.\n\nĐây là lựa chọn phù hợp nếu bạn vẫn đang làm quen với game, hợp với phong cách chơi của bạn, có dùng các bản mod dễ gây lỗi game, hoặc muốn tự áp dụng kỷ luật như chế độ Cam kết.</ReloadAnytimeModeInfo>
+  <!-- EN: You can only save when quitting the game.\n\nSince RimWorld is a story generator, even losing all but one person is not the end of the game - it's part of the story. The game is designed to allow recovery after losses.\n\nPlaying out these terrible situations makes a story with both tragedy and triumph. It's the way RimWorld was designed to be played.\n\nThere's a reason Luke Skywalker didn't quit and reload when his family got killed - loss and recovery is dramatic. -->
+  <PermadeathModeInfo>Bạn chỉ có thể lưu game khi thoát trò chơi.\n\nVì RimWorld là một cỗ máy tạo câu chuyện, ngay cả khi mất gần hết mọi người và chỉ còn lại một người sống sót thì đó cũng chưa phải dấu chấm hết - mà là một phần của câu chuyện. Trò chơi được thiết kế để bạn có thể gượng dậy sau mất mát.\n\nViệc xoay xở vượt qua những tình huống khắc nghiệt ấy tạo nên một câu chuyện có cả bi kịch lẫn vinh quang. Đó chính là cách RimWorld được thiết kế để trải nghiệm.\n\nCó lý do khiến Luke Skywalker đã không thoát ra rồi tải lại khi gia đình anh bị sát hại - mất mát và hồi sinh mới tạo nên kịch tính.</PermadeathModeInfo>
+  <!-- EN: Storyteller and playstyle can be changed any time. -->
+  <CanChangeStorytellerSettingsDuringPlay>Người kể chuyện và lối chơi có thể thay đổi bất cứ lúc nào.</CanChangeStorytellerSettingsDuringPlay>
+
+  <!-- EN: Custom playstyle settings -->
+  <DifficultyCustomSectionLabel>Cài đặt lối chơi tùy chỉnh</DifficultyCustomSectionLabel>
+  <!-- EN: Set to standard playstyle... -->
+  <DifficultyReset>Đặt về lối chơi tiêu chuẩn...</DifficultyReset>
+
+  <!-- EN: Threats -->
+  <DifficultyThreatSection>Mối đe dọa</DifficultyThreatSection>
+  <!-- EN: Threat scale -->
+  <Difficulty_ThreatScale_Label>Quy mô mối đe dọa</Difficulty_ThreatScale_Label>
+  <!-- EN: Adjust the size of threats like raids and infestations, and the difficulty of quests. -->
+  <Difficulty_ThreatScale_Info>Điều chỉnh quy mô các mối đe dọa như tập kích và ổ côn trùng, cũng như độ khó của nhiệm vụ.</Difficulty_ThreatScale_Info>
+  <!-- EN: Major threats -->
+  <Difficulty_AllowBigThreats_Label>Mối đe dọa lớn</Difficulty_AllowBigThreats_Label>
+  <!-- EN: Allow major threats such as raids, infestations, manhunter packs, crashed mechanoid ships and more. -->
+  <Difficulty_AllowBigThreats_Info>Cho phép các mối đe dọa lớn như tập kích, ổ côn trùng, bầy thú hóa điên săn người, tàu cơ giới rơi và nhiều sự kiện khác.</Difficulty_AllowBigThreats_Info>
+  <!-- EN: Quest threats -->
+  <Difficulty_AllowViolentQuests_Label>Mối đe dọa nhiệm vụ</Difficulty_AllowViolentQuests_Label>
+  <!-- EN: Allow quests to present with violent threats and challenges. If this is disabled, quests will be modified to be non-violent. -->
+  <Difficulty_AllowViolentQuests_Info>Cho phép nhiệm vụ đi kèm các mối đe dọa và thử thách bạo lực. Nếu tắt tùy chọn này, nhiệm vụ sẽ được điều chỉnh thành phi bạo lực.</Difficulty_AllowViolentQuests_Info>
+<!-- EN: Intro threats -->
+  <Difficulty_AllowIntroThreats_Label>Mối đe dọa mở đầu</Difficulty_AllowIntroThreats_Label>
+  <!-- EN: Enable the fixed intro threats that appear near game start. -->
+  <Difficulty_AllowIntroThreats_Info>Bật các mối đe dọa cố định xuất hiện ở giai đoạn đầu game.</Difficulty_AllowIntroThreats_Info>
+  <!-- EN: Predators hunt humans -->
+  <Difficulty_PredatorsHuntHumanlikes_Label>Thú săn mồi săn người</Difficulty_PredatorsHuntHumanlikes_Label>
+  <!-- EN: Allow wild predators to hunt humans. -->
+  <Difficulty_PredatorsHuntHumanlikes_Info>Cho phép các loài thú săn mồi hoang dã đi săn con người.</Difficulty_PredatorsHuntHumanlikes_Info>
+  <!-- EN: Extreme weather -->
+  <Difficulty_AllowExtremeWeatherIncidents_Label>Thời tiết cực đoan</Difficulty_AllowExtremeWeatherIncidents_Label>
+  <!-- EN: Allow extreme weather incidents such as toxic fallout, volcanic winters and flashstorms. -->
+  <Difficulty_AllowExtremeWeatherIncidents_Info>Cho phép các sự kiện thời tiết cực đoan như bụi phóng xạ độc, mùa đông núi lửa và bão sét.</Difficulty_AllowExtremeWeatherIncidents_Info>
+
+  <!-- EN: Economy -->
+  <DifficultyEconomySection>Kinh tế</DifficultyEconomySection>
+  <!-- EN: Trade price disadvantage -->
+  <Difficulty_TradePriceFactorLoss_Label>Bất lợi giá giao thương</Difficulty_TradePriceFactorLoss_Label>
+  <!-- EN: When trading, buy prices are increased by this amount while sell prices are reduced by this amount. -->
+  <Difficulty_TradePriceFactorLoss_Info>Khi giao thương, giá mua vào sẽ tăng thêm và giá bán ra sẽ giảm đi một lượng tương ứng với mức này.</Difficulty_TradePriceFactorLoss_Info>
+  <!-- EN: Harvest yield -->
+  <Difficulty_CropYieldFactor_Label>Sản lượng thu hoạch</Difficulty_CropYieldFactor_Label>
+  <!-- EN: Adjust the amount of materials produced when harvesting plants and crops. This includes harvesting plants and cutting trees. -->
+  <Difficulty_CropYieldFactor_Info>Điều chỉnh lượng nguyên liệu thu được khi thu hoạch cây trồng và thực vật. Bao gồm cả hái lượm cây dại lẫn đốn gỗ.</Difficulty_CropYieldFactor_Info>
+  <!-- EN: Mining yield -->
+  <Difficulty_MineYieldFactor_Label>Sản lượng khai thác</Difficulty_MineYieldFactor_Label>
+  <!-- EN: Adjust the amount of materials produced when mining. -->
+  <Difficulty_MineYieldFactor_Info>Điều chỉnh lượng tài nguyên thu được khi khai thác mỏ.</Difficulty_MineYieldFactor_Info>
+  <!-- EN: Butchering yield -->
+  <Difficulty_ButcherYieldFactor_Label>Sản lượng xẻ thịt</Difficulty_ButcherYieldFactor_Label>
+  <!-- EN: Adjust the amount of materials produced when butchering. This includes meat, leather, and yield from shredding mechanoids. -->
+  <Difficulty_ButcherYieldFactor_Info>Điều chỉnh lượng nguyên liệu thu được khi làm thịt và tháo dỡ. Bao gồm thịt, da và nguyên liệu từ việc tháo dỡ cơ giới.</Difficulty_ButcherYieldFactor_Info>
+  <!-- EN: Research speed -->
+  <Difficulty_ResearchSpeedFactor_Label>Tốc độ nghiên cứu</Difficulty_ResearchSpeedFactor_Label>
+  <!-- EN: Adjust the speed of research. -->
+  <Difficulty_ResearchSpeedFactor_Info>Điều chỉnh tốc độ nghiên cứu.</Difficulty_ResearchSpeedFactor_Info>
+  <!-- EN: Quest rewards -->
+  <Difficulty_QuestRewardValueFactor_Label>Phần thưởng nhiệm vụ</Difficulty_QuestRewardValueFactor_Label>
+  <!-- EN: Adjust the value of rewards given for quests.\n\nNote: Quest reward value is also automatically scaled to compensate for threat scale. If you adjust this setting, you'll be adding an additional multiplier. -->
+  <Difficulty_QuestRewardValueFactor_Info>Điều chỉnh giá trị phần thưởng nhận được từ nhiệm vụ.\n\nLưu ý: Giá trị phần thưởng nhiệm vụ cũng tự động điều chỉnh để bù lại quy mô mối đe dọa. Nếu thay đổi cài đặt này, bạn sẽ áp dụng thêm một hệ số nhân phụ.</Difficulty_QuestRewardValueFactor_Info>
+  <!-- EN: Raid loot -->
+  <Difficulty_RaidLootPointsFactor_Label>Chiến lợi phẩm tập kích</Difficulty_RaidLootPointsFactor_Label>
+  <!-- EN: Adjust the value of loot carried by raiders.\n\nNote: Raid loot value is also automatically scaled to compensate for threat scale. If you adjust this setting, you'll be adding an additional multiplier. -->
+  <Difficulty_RaidLootPointsFactor_Info>Điều chỉnh giá trị chiến lợi phẩm do quân tập kích mang theo.\n\nLưu ý: Giá trị chiến lợi phẩm tập kích cũng tự động điều chỉnh để bù lại quy mô mối đe dọa. Nếu thay đổi cài đặt này, bạn sẽ áp dụng thêm một hệ số nhân phụ.</Difficulty_RaidLootPointsFactor_Info>
+  <!-- EN: Turret rearm cost -->
+  <Difficulty_MaintenanceCostFactor_Label>Chi phí tái nạp tháp pháo</Difficulty_MaintenanceCostFactor_Label>
+  <!-- EN: Adjust the cost of rearming turrets. -->
+  <Difficulty_MaintenanceCostFactor_Info>Điều chỉnh chi phí nạp lại đạn cho tháp pháo.</Difficulty_MaintenanceCostFactor_Info>
+  <!-- EN: Scaria rot chance -->
+  <Difficulty_ScariaRotChance_Label>Tỉ lệ thối rữa do bệnh điên Scaria</Difficulty_ScariaRotChance_Label>
+  <!-- EN: The probability that a corpse will immediately rot upon death, if the creature has the scaria disease.\n\nNote: The default settings are designed to exactly balance out the increase in animal count at higher difficulties, so all players get the same meat rewards. -->
+  <Difficulty_ScariaRotChance_Info>Xác suất cái xác bị thối rữa ngay khi chết nếu sinh vật đó mắc bệnh điên Scaria.\n\nLưu ý: Cài đặt mặc định được tính toán để cân bằng chính xác với việc tăng số lượng động vật ở độ khó cao hơn, giúp mọi người chơi nhận được lượng thịt tương đương nhau.</Difficulty_ScariaRotChance_Info>
+  <!-- EN: Enemy death on downed -->
+  <Difficulty_EnemyDeathOnDownedChanceFactor_Label>Kẻ địch chết khi gục ngã</Difficulty_EnemyDeathOnDownedChanceFactor_Label>
+  <!-- EN: Adjust the extra chance that an enemy will immediately die when downed. This affects the chances to take prisoners, and thus colony population growth rates. -->
+  <Difficulty_EnemyDeathOnDownedChanceFactor_Info>Điều chỉnh tỉ lệ phụ khiến kẻ địch chết ngay lập tức khi gục ngã. Điều này ảnh hưởng đến cơ hội bắt tù nhân, từ đó tác động đến tốc độ tăng dân số của khu định cư.</Difficulty_EnemyDeathOnDownedChanceFactor_Info>
+
+  <!-- EN: General -->
+  <DifficultyGeneralSection>Chung</DifficultyGeneralSection>
+  <!-- EN: Colonist mood -->
+  <Difficulty_ColonistMoodOffset_Label>Tâm trạng cư dân</Difficulty_ColonistMoodOffset_Label>
+  <!-- EN: A permanent mood offset applied to every colonist and prisoner. Colonists have a base mood of 50%. -->
+  <Difficulty_ColonistMoodOffset_Info>Mức cộng/trừ tâm trạng vĩnh viễn áp dụng cho mọi cư dân và tù nhân. Cư dân có mức tâm trạng cơ bản là 50%.</Difficulty_ColonistMoodOffset_Info>
+  <!-- EN: Food poison chance -->
+  <Difficulty_FoodPoisonChanceFactor_Label>Tỉ lệ ngộ độc thực phẩm</Difficulty_FoodPoisonChanceFactor_Label>
+  <!-- EN: Adjust the chance that a person will get food poisoning from eating a potentially-poisoned meal. -->
+  <Difficulty_FoodPoisonChanceFactor_Info>Điều chỉnh xác suất một người bị ngộ độc thực phẩm khi ăn phải bữa ăn có nguy cơ nhiễm độc.</Difficulty_FoodPoisonChanceFactor_Info>
+  <!-- EN: Animal revenge chance -->
+  <Difficulty_ManhunterChanceOnDamageFactor_Label>Tỉ lệ thú phản công</Difficulty_ManhunterChanceOnDamageFactor_Label>
+  <!-- EN: Adjust the chance that injuring a wild animal will cause it to attack. -->
+  <Difficulty_ManhunterChanceOnDamageFactor_Info>Điều chỉnh xác suất việc gây thương tích cho thú hoang sẽ khiến nó nổi điên tấn công lại.</Difficulty_ManhunterChanceOnDamageFactor_Info>
+  <!-- EN: Friendly fire -->
+  <Difficulty_FriendlyFireChanceFactor_Label>Bắn nhầm đồng đội</Difficulty_FriendlyFireChanceFactor_Label>
+  <!-- EN: Adjust the chance of friendly fire.\n\nNote: This setting only affects direct shots which were going to hit their target. It does not prevent damage from explosions, or from shots which were going to miss their target. -->
+  <Difficulty_FriendlyFireChanceFactor_Info>Điều chỉnh tỉ lệ bắn nhầm đồng đội.\n\nLưu ý: Cài đặt này chỉ ảnh hưởng đến các phát bắn trực tiếp vốn trúng mục tiêu. Nó không ngăn sát thương từ vụ nổ hoặc từ những phát bắn vốn trượt mục tiêu.</Difficulty_FriendlyFireChanceFactor_Info>
+  <!-- EN: Colonist instant kills -->
+  <Difficulty_AllowInstantKillChance_Label>Cư dân chết ngay lập tức</Difficulty_AllowInstantKillChance_Label>
+  <!-- EN: Adjust the chance that a colonist can die instantly due to an attack. The incoming damage is adjusted so it will down the colonist instead.\n\nThis only prevents some kinds of instant kills - colonists can still be downed and bleed to death, die from fire, explosions, disease, and so on. -->
+  <Difficulty_AllowInstantKillChance_Info>Điều chỉnh tỉ lệ cư dân có thể chết ngay lập tức khi trúng đòn. Sát thương nhận vào sẽ được điều chỉnh để khiến cư dân gục ngã thay vì chết ngay.\n\nĐiều này chỉ ngăn được một số dạng chết tức thì - cư dân vẫn có thể gục ngã rồi mất máu đến chết, chết vì hỏa hoạn, cháy nổ, bệnh tật và các nguyên nhân khác.</Difficulty_AllowInstantKillChance_Info>
+  <!-- EN: Infection chance -->
+  <Difficulty_PlayerPawnInfectionChanceFactor_Label>Tỉ lệ nhiễm trùng</Difficulty_PlayerPawnInfectionChanceFactor_Label>
+  <!-- EN: Adjust the chance that a wound will become infected. -->
+  <Difficulty_PlayerPawnInfectionChanceFactor_Info>Điều chỉnh xác suất vết thương bị nhiễm trùng.</Difficulty_PlayerPawnInfectionChanceFactor_Info>
+  <!-- EN: Disease frequency -->
+  <Difficulty_DiseaseIntervalFactor_Inverted_Label>Tần suất bệnh tật</Difficulty_DiseaseIntervalFactor_Inverted_Label>
+  <!-- EN: Adjust the frequency of random disease events. -->
+  <Difficulty_DiseaseIntervalFactor_Inverted_Info>Điều chỉnh tần suất xuất hiện các sự kiện dịch bệnh ngẫu nhiên.</Difficulty_DiseaseIntervalFactor_Inverted_Info>
+  <!-- EN: Insect spawning rate -->
+  <Difficulty_EnemyReproductionRateFactor_Label>Tốc độ sinh sôi côn trùng</Difficulty_EnemyReproductionRateFactor_Label>
+  <!-- EN: Adjust the rate at which existing insect hives spawn new insects. Lower values means more time between spawn events.\n\nThis does not affect whether infestations can occur - only the speed at which active hives produce insects. -->
+  <Difficulty_EnemyReproductionRateFactor_Info>Điều chỉnh tốc độ các tổ côn trùng hiện có sinh ra côn trùng mới. Giá trị thấp hơn đồng nghĩa thời gian giữa các đợt sinh nở sẽ lâu hơn.\n\nĐiều này không ảnh hưởng đến việc sự kiện ổ côn trùng có xảy ra hay không - chỉ tác động đến tốc độ các tổ đang hoạt động tạo ra côn trùng.</Difficulty_EnemyReproductionRateFactor_Info>
+  <!-- EN: Deep drilling infestations -->
+  <Difficulty_DeepDrillInfestationChanceFactor_Label>Ổ côn trùng khi khoan sâu</Difficulty_DeepDrillInfestationChanceFactor_Label>
+  <!-- EN: Adjust the chance that deep drilling will trigger an infestation. -->
+  <Difficulty_DeepDrillInfestationChanceFactor_Info>Điều chỉnh xác suất việc khoan sâu lòng đất kích hoạt một ổ côn trùng.</Difficulty_DeepDrillInfestationChanceFactor_Info>
+  <!-- EN: Map generation ancient threats -->
+  <Difficulty_PeacefulTemples_Inverted_Label>Mối đe dọa cổ đại khi tạo bản đồ</Difficulty_PeacefulTemples_Inverted_Label>
+  <!-- EN: Ancient structures may contain dangerous threats. -->
+  <Difficulty_PeacefulTemples_Inverted_Info>Các công trình cổ đại có thể ẩn chứa những mối đe dọa nguy hiểm.</Difficulty_PeacefulTemples_Inverted_Info>
+  <!-- EN: Map generation natural hives -->
+  <Difficulty_AllowCaveHives_Label>Tổ côn trùng tự nhiên khi tạo bản đồ</Difficulty_AllowCaveHives_Label>
+<!-- EN: Dormant insect hives may spawn in natural caves.\n\nThis setting only applies to map generation and does not affect active insects that may tunnel in during play. -->
+  <Difficulty_AllowCaveHives_Info>Các tổ côn trùng đang ngủ đông có thể xuất hiện trong hang động tự nhiên.\n\nCài đặt này chỉ áp dụng khi tạo bản đồ và không ảnh hưởng đến côn trùng hoạt động đào hầm xâm nhập trong lúc chơi.</Difficulty_AllowCaveHives_Info>
+  <!-- EN: Add unwavering prisoners -->
+  <Difficulty_UnwaveringPrisoners_Label>Thêm tù nhân bất khuất</Difficulty_UnwaveringPrisoners_Label>
+  <!-- EN: This option adds additional capturable prisoners to the game who cannot be recruited due to unwavering loyalty.\n\nUnwavering prisoners are added on top of normal prisoners, so turning this off won't give more recruitable prisoners - it simply removes the unwavering ones.\n\nUnwavering prisoners can still be released for diplomatic gains, sold, enslaved, harvested for organs, or otherwise made use of. In general, they offer more options and resources, and make the game a bit richer and easier. -->
+  <Difficulty_UnwaveringPrisoners_Info>Tùy chọn này bổ sung thêm những tù nhân có thể bắt giữ nhưng không thể chiêu mộ do lòng trung thành bất khuất.\n\nTù nhân bất khuất được thêm vào bên cạnh số tù nhân thông thường, nên việc tắt tùy chọn này sẽ không tạo thêm tù nhân chiêu mộ được - nó chỉ loại bỏ nhóm tù nhân bất khuất mà thôi.\n\nTù nhân bất khuất vẫn có thể được thả để lấy điểm ngoại giao, đem bán, bắt làm nô lệ, lấy nội tạng hoặc tận dụng theo cách khác. Nhìn chung, họ mang lại thêm lựa chọn và tài nguyên, giúp trò chơi phong phú và dễ thở hơn đôi chút.</Difficulty_UnwaveringPrisoners_Info>
+  <!-- EN: Nomadic mineable resources -->
+  <Difficulty_NomadicMineableResourcesFactor_Label>Tài nguyên khai thác du mục</Difficulty_NomadicMineableResourcesFactor_Label>
+  <!-- EN: Adjust how many mineable resources are generated on maps after your first.\n\nNote: Your first colony map will always generate with the standard amount of resources. -->
+  <Difficulty_NomadicMineableResourcesFactor_Info>Điều chỉnh lượng tài nguyên có thể khai thác sinh ra trên các bản đồ sau bản đồ đầu tiên của bạn.\n\nLưu ý: Bản đồ khu định cư đầu tiên sẽ luôn tạo ra lượng tài nguyên tiêu chuẩn.</Difficulty_NomadicMineableResourcesFactor_Info>
+
+  <!-- EN: Player tools -->
+  <DifficultyPlayerToolsSection>Công cụ người chơi</DifficultyPlayerToolsSection>
+  <!-- EN: Player can build traps -->
+  <Difficulty_AllowTraps_Label>Người chơi có thể đặt bẫy</Difficulty_AllowTraps_Label>
+  <!-- EN: Player can build traps like spike traps and IED traps. -->
+  <Difficulty_AllowTraps_Info>Người chơi có thể xây các loại bẫy như bẫy chông và bẫy nổ tự chế IED.</Difficulty_AllowTraps_Info>
+  <!-- EN: Player can build turrets -->
+  <Difficulty_AllowTurrets_Label>Người chơi có thể xây tháp pháo</Difficulty_AllowTurrets_Label>
+  <!-- EN: Player can build static turrets like mini-turrets, autocannon turrets, and uranium slug turrets.\n\nYou can still use captured turrets even if this is disabled. -->
+  <Difficulty_AllowTurrets_Info>Người chơi có thể xây các tháp pháo cố định như tháp pháo mini, tháp pháo tự động và tháp pháo đạn thanh urani.\n\nBạn vẫn có thể sử dụng các tháp pháo chiếm được ngay cả khi tắt tùy chọn này.</Difficulty_AllowTurrets_Info>
+  <!-- EN: Player can build mortars -->
+  <Difficulty_AllowMortars_Label>Người chơi có thể xây súng cối</Difficulty_AllowMortars_Label>
+  <!-- EN: Player can build mortars.\n\nYou can still use captured mortars even if this is disabled. -->
+  <Difficulty_AllowMortars_Info>Người chơi có thể xây súng cối.\n\nBạn vẫn có thể sử dụng súng cối chiếm được ngay cả khi tắt tùy chọn này.</Difficulty_AllowMortars_Info>
+  <!-- EN: Classic mortars -->
+  <Difficulty_ClassicMortars_Label>Súng cối cổ điển</Difficulty_ClassicMortars_Label>
+  <!-- EN: Mortars will not require reinforced barrels to construct or reload, and are balanced for this ease of access. -->
+  <Difficulty_ClassicMortars_Info>Súng cối sẽ không cần nòng gia cường để chế tạo hay nạp đạn, và được cân bằng lại cho phù hợp với mức độ tiếp cận dễ dàng này.</Difficulty_ClassicMortars_Info>
+
+  <!-- EN: Adaptation -->
+  <DifficultyAdaptationSection>Thích ứng</DifficultyAdaptationSection>
+  <!-- EN: Adaptation growth rate -->
+  <Difficulty_AdaptationGrowthRateFactorOverZero_Label>Tốc độ tăng mức thích ứng</Difficulty_AdaptationGrowthRateFactorOverZero_Label>
+  <!-- EN: Adaptation means the storyteller makes the game more challenging when you're doing well. An adaptation score grows over time, and is knocked down when you take damage.\n\nThis setting adjusts how fast the adaptation score grows over time. -->
+  <Difficulty_AdaptationGrowthRateFactorOverZero_Info>Thích ứng có nghĩa là người kể chuyện sẽ tăng dần thử thách khi bạn đang làm ăn thuận lợi. Điểm thích ứng tăng theo thời gian và sẽ giảm xuống khi bạn chịu tổn thất.\n\nCài đặt này điều chỉnh tốc độ tăng của điểm thích ứng theo thời gian.</Difficulty_AdaptationGrowthRateFactorOverZero_Info>
+  <!-- EN: Adaptation impact -->
+  <Difficulty_AdaptationEffectFactor_Label>Mức ảnh hưởng thích ứng</Difficulty_AdaptationEffectFactor_Label>
+  <!-- EN: Adaptation means the storyteller makes the game more challenging when you're doing well. An adaptation score grows over time, and is knocked down when you take damage.\n\nThis setting adjusts how much the adaptation score affects the difficulty. -->
+  <Difficulty_AdaptationEffectFactor_Info>Thích ứng có nghĩa là người kể chuyện sẽ tăng dần thử thách khi bạn đang làm ăn thuận lợi. Điểm thích ứng tăng theo thời gian và sẽ giảm xuống khi bạn chịu tổn thất.\n\nCài đặt này điều chỉnh mức độ tác động của điểm thích ứng lên độ khó.</Difficulty_AdaptationEffectFactor_Info>
+  <!-- EN: Wealth-independent progress mode -->
+  <Difficulty_FixedWealthMode_Label>Chế độ tiến trình độc lập tài sản</Difficulty_FixedWealthMode_Label>
+  <!-- EN: Play in a wealth-independent progress mode.\n\nIn normal mode, the storyteller scales threats according to colonist count, player wealth, and a variety of other factors. Wealth-independent mode removes the wealth factor and replaces it with a fixed progress curve based on time. The time is counted from the founding of each colony.\n\nThis is only recommended for those looking for a strict skill challenge. In wealth-independent mode, it may be nearly impossible to recover from serious losses unless you found a new settlement. It's also possible to get too far ahead of the curve and find the game too easy. -->
+  <Difficulty_FixedWealthMode_Info>Chơi theo chế độ tiến trình không phụ thuộc vào tài sản.\n\nỞ chế độ bình thường, người kể chuyện điều chỉnh mối đe dọa theo số lượng cư dân, giá trị tài sản của người chơi và nhiều yếu tố khác. Chế độ độc lập tài sản loại bỏ yếu tố tài sản và thay bằng đường cong tiến trình cố định theo thời gian, được tính từ lúc thành lập mỗi khu định cư.\n\nChế độ này chỉ khuyến nghị cho những ai muốn thử thách kỹ năng khắt khe. Khi bật chế độ này, bạn gần như không thể gượng dậy sau tổn thất nặng nề trừ khi lập một khu định cư mới. Ngược lại, bạn cũng có thể phát triển vượt xa đường cong và thấy trò chơi trở nên quá dễ.</Difficulty_FixedWealthMode_Info>
+  <!-- EN: Years until maximum threat -->
+  <Difficulty_FixedWealthTimeFactor_Label>Số năm đạt mối đe dọa tối đa</Difficulty_FixedWealthTimeFactor_Label>
+  <!-- EN: The number of game years until the wealth-independent mode reaches its maximum threat level.\n\nNote that the storyteller will still scale threats according to colonist count and a variety of other factors. -->
+  <Difficulty_FixedWealthTimeFactor_Info>Số năm trong game để chế độ độc lập tài sản đạt đến mức mối đe dọa tối đa.\n\nLưu ý rằng người kể chuyện vẫn sẽ điều chỉnh mối đe dọa dựa theo số lượng cư dân và nhiều yếu tố khác.</Difficulty_FixedWealthTimeFactor_Info>
+
+  <!-- EN: Ideology -->
+  <DifficultyIdeologySection>Hệ tư tưởng</DifficultyIdeologySection>
+  <!-- EN: Low pop conversion boost -->
+  <Difficulty_LowPopConversionBoost_Label>Hỗ trợ cải đạo khi ít người</Difficulty_LowPopConversionBoost_Label>
+  <!-- EN: With a single colonist of the player's starting ideoligion, conversion chance to their ideoligion is multiplied by this amount. Conversion attempts against them have their impact divided by that amount.\n\nWith two colonists of the player's starting ideoligion, the effect is halved.\n\nWith three or more colonists of the player's starting ideoligion, this has no effect. -->
+  <Difficulty_LowPopConversionBoost_Info>Khi chỉ có một cư dân theo hệ tư tưởng khởi đầu của người chơi, tỉ lệ cải đạo người khác sang hệ tư tưởng đó sẽ được nhân với hệ số này. Các nỗ lực cải đạo nhắm vào họ cũng bị chia nhỏ tác động theo hệ số đó.\n\nKhi có hai cư dân theo hệ tư tưởng khởi đầu, hiệu ứng này giảm một nửa.\n\nKhi có từ ba cư dân trở lên theo hệ tư tưởng khởi đầu, cài đặt này không còn tác dụng.</Difficulty_LowPopConversionBoost_Info>
+
+  <!-- EN: Select starting site -->
+  <SelectStartingSite>Chọn điểm hạ cánh khởi đầu</SelectStartingSite>
+  <!-- EN: Select random site -->
+  <SelectRandomSite>Chọn vị trí ngẫu nhiên</SelectRandomSite>
+  <!-- EN: Select site -->
+  <SelectSite>Chọn vị trí</SelectSite>
+  <!-- EN: Please select a site. -->
+  <MustSelectStartingSite>Vui lòng chọn một vị trí.</MustSelectStartingSite>
+  <!-- EN: You cannot land on this biome: {0} -->
+  <CannotLandBiome>Bạn không thể hạ cánh xuống quần xã sinh vật này: {0}</CannotLandBiome>
+  <!-- EN: Biome not implemented -->
+  <BiomeNotImplemented>Quần xã sinh vật chưa được hoàn thiện</BiomeNotImplemented>
+  <!-- EN: You cannot land on impassable mountains. -->
+  <CannotLandImpassableMountains>Bạn không thể hạ cánh lên vùng núi hiểm trở không thể vượt qua.</CannotLandImpassableMountains>
+  <!-- EN: {0} already have a base there. -->
+  <BaseAlreadyThere>{0} đã có căn cứ tại đó rồi.</BaseAlreadyThere>
+  <!-- EN: You already have a base there. -->
+  <YourBaseAlreadyThere>Bạn đã có một căn cứ tại đó rồi.</YourBaseAlreadyThere>
+  <!-- EN: This tile is occupied. -->
+  <TileOccupied>Ô bản đồ này đã có người chiếm giữ.</TileOccupied>
+  <!-- EN: Settlements cannot be directly adjacent to each other. -->
+  <FactionBaseAdjacent>Các khu định cư không thể nằm sát cạnh trực tiếp với nhau.</FactionBaseAdjacent>
+  <!-- EN: Biome -->
+  <Biome>Quần xã</Biome>
+  <!-- EN: Terrain -->
+  <Terrain>Địa hình</Terrain>
+  <!-- EN: Road -->
+  <Road>Đường đi</Road>
+  <!-- EN: River -->
+  <River>Sông ngòi</River>
+  <!-- EN: Elevation -->
+  <Elevation>Độ cao</Elevation>
+  <!-- EN: Features -->
+  <TileMutators>Đặc điểm</TileMutators>
+  <!-- EN: Fertility -->
+  <Fertility>Độ màu mỡ</Fertility>
+  <!-- EN: fertility -->
+  <FertilityLower>độ màu mỡ</FertilityLower>
+  <!-- EN: Average temperature -->
+  <AvgTemp>Nhiệt độ trung bình</AvgTemp>
+  <!-- EN: Rainfall -->
+  <Rainfall>Lượng mưa</Rainfall>
+<!-- EN: Special features -->
+  <SpecialFeatures>Đặc điểm nổi bật</SpecialFeatures>
+  <!-- EN: northern coast -->
+  <HasCoast0>bờ biển phía bắc</HasCoast0>
+  <!-- EN: eastern coast -->
+  <HasCoast1>bờ biển phía đông</HasCoast1>
+  <!-- EN: southern coast -->
+  <HasCoast2>bờ biển phía nam</HasCoast2>
+  <!-- EN: western coast -->
+  <HasCoast3>bờ biển phía tây</HasCoast3>
+  <!-- EN: caves -->
+  <HasCaves>hang động</HasCaves>
+  <!-- EN: Faction base -->
+  <FactionBase>Căn cứ phe phái</FactionBase>
+  <!-- EN: Stone types -->
+  <StoneTypesHere>Các loại đá</StoneTypesHere>
+  <!-- EN: Time zone -->
+  <TimeZone>Múi giờ</TimeZone>
+  <!-- EN: Movement difficulty -->
+  <MovementDifficulty>Độ khó di chuyển</MovementDifficulty>
+  <!-- EN: Animals can graze now -->
+  <AnimalsCanGrazeNow>Thú có thể gặm cỏ lúc này</AnimalsCanGrazeNow>
+  <!-- EN: Average disease frequency -->
+  <AverageDiseaseFrequency>Tần suất dịch bệnh trung bình</AverageDiseaseFrequency>
+  <!-- EN: per year -->
+  <PerYear>mỗi năm</PerYear>
+  <!-- EN: Forageability -->
+  <Forageability>Khả năng kiếm ăn dã ngoại</Forageability>
+  <!-- EN: None of the selected people can do the following jobs:\n\n{0}\n\nThis can make the game more difficult than usual. Are you sure you want to continue? -->
+  <ConfirmRequiredWorkTypeDisabledForEveryone>Không có ai trong số những người đã chọn làm được các công việc sau:\n\n{0}\n\nĐiều này có thể khiến trò chơi khó khăn hơn bình thường. Bạn có chắc muốn tiếp tục không?</ConfirmRequiredWorkTypeDisabledForEveryone>
+  <!-- EN: temperature -->
+  <TemperatureLower>nhiệt độ</TemperatureLower>
+  <!-- EN: light -->
+  <LightLower>ánh sáng</LightLower>
+
+  <!-- EN: Create characters -->
+  <CreateCharacters>Tạo nhân vật</CreateCharacters>
+  <!-- EN: The character's first name.\n\nThis is only displayed in certain menus. -->
+  <FirstNameDesc>Tên riêng của nhân vật.\n\nChỉ hiển thị trong một số trình đơn nhất định.</FirstNameDesc>
+  <!-- EN: The character's short identifier.\n\nThis is displayed at all times. It can be the first or last name, or a completely separate nickname. -->
+  <ShortIdentifierDesc>Tên gọi ngắn gọn của nhân vật.\n\nHiển thị xuyên suốt mọi lúc. Có thể là tên, họ hoặc một biệt danh riêng.</ShortIdentifierDesc>
+  <!-- EN: The character's last name.\n\nThis is only displayed in certain menus. -->
+  <LastNameDesc>Họ của nhân vật.\n\nChỉ hiển thị trong một số trình đơn nhất định.</LastNameDesc>
+  <!-- EN: Randomize -->
+  <Randomize>Ngẫu nhiên</Randomize>
+  <!-- EN: age {0} -->
+  <AgeIndicator>{0} tuổi</AgeIndicator>
+  <!-- EN: {PAWN_race}, age {PAWN_ageFull} -->
+  <PawnSummary>{PAWN_race}, {PAWN_ageFull} tuổi</PawnSummary>
+  <!-- EN: {PAWN_gender} {PAWN_race}, age {PAWN_ageFull} -->
+  <PawnSummaryWithGender>{PAWN_race} {PAWN_gender}, {PAWN_ageFull} tuổi</PawnSummaryWithGender>
+  <!-- EN: Backstory -->
+  <Backstory>Xuất thân</Backstory>
+  <!-- EN: Incapable of -->
+  <IncapableOf>Không thể làm</IncapableOf>
+  <!-- EN: Abilities -->
+  <Abilities>Năng lực</Abilities>
+  <!-- EN: Caused by -->
+  <IncapableOfTooltipHediff>Gây ra bởi</IncapableOfTooltipHediff>
+  <!-- EN: Disabled work types: -->
+  <IncapableOfTooltipWorkTypes>Công việc bị vô hiệu hóa:</IncapableOfTooltipWorkTypes>
+  <!-- EN: Caused by backstory -->
+  <IncapableOfTooltipBackstory>Do xuất thân</IncapableOfTooltipBackstory>
+  <!-- EN: Caused by title -->
+  <IncapableOfTooltipTitle>Do tước hiệu</IncapableOfTooltipTitle>
+  <!-- EN: Caused by trait -->
+  <IncapableOfTooltipTrait>Do nét tính cách</IncapableOfTooltipTrait>
+  <!-- EN: Caused by quest status -->
+  <IncapableOfTooltipQuest>Do trạng thái nhiệm vụ</IncapableOfTooltipQuest>
+  <!-- EN: Caused by role -->
+  <IncapableOfTooltipRole>Do vai trò</IncapableOfTooltipRole>
+  <!-- EN: Caused by gene -->
+  <IncapableOfTooltipGene>Do gen</IncapableOfTooltipGene>
+  <!-- EN: Caused by -->
+  <IncapableOfTooltipMutant>Gây ra bởi</IncapableOfTooltipMutant>
+  <!-- EN: Traits -->
+  <Traits>Tính cách</Traits>
+  <!-- EN: Permanent mood effect -->
+  <PermanentMoodEffect>Ảnh hưởng tâm trạng vĩnh viễn</PermanentMoodEffect>
+  <!-- EN: Skills -->
+  <Skills>Kỹ năng</Skills>
+  <!-- EN: none -->
+  <NoneLower>không có</NoneLower>
+  <!-- EN: Adulthood -->
+  <Adulthood>Tuổi trưởng thành</Adulthood>
+  <!-- EN: Childhood -->
+  <Childhood>Thời thơ ấu</Childhood>
+  <!-- EN: male -->
+  <Male>nam</Male>
+  <!-- EN: female -->
+  <Female>nữ</Female>
+  <!-- EN: male and female -->
+  <MaleAndFemale>nam và nữ</MaleAndFemale>
+  <!-- EN: male -->
+  <MaleAnimal>đực</MaleAnimal>
+  <!-- EN: female -->
+  <FemaleAnimal>cái</FemaleAnimal>
+  <!-- EN: Pain -->
+  <Pain>Đau đớn</Pain>
+<!-- EN: Health -->
+  <Health>Sức khỏe</Health>
+  <!-- EN: Relations -->
+  <Relations>Quan hệ</Relations>
+  <!-- EN: Possessions -->
+  <Possessions>Tài sản mang theo</Possessions>
+  <!-- EN: Team skills -->
+  <TeamSkills>Kỹ năng cả đội</TeamSkills>
+  <!-- EN: Selected -->
+  <StartingPawnsSelected>Đã chọn</StartingPawnsSelected>
+  <!-- EN: Left behind -->
+  <StartingPawnsLeftBehind>Bỏ lại</StartingPawnsLeftBehind>
+  <!-- EN: This person is considered guilty. Others won't be bothered if you banish, execute or arrest them.\n\nGuilt expires in -->
+  <GuiltyDesc>Người này đang bị coi là có tội. Những người khác sẽ không phiền lòng nếu bạn trục xuất, xử tử hoặc bắt giam họ.\n\nThời hạn tội trạng hết sau</GuiltyDesc>
+
+  <!-- EN: Start -->
+  <Start>Bắt đầu</Start>
+  <!-- EN: Advanced -->
+  <Advanced>Nâng cao</Advanced>
+  <!-- EN: Next -->
+  <Next>Tiếp tục</Next>
+  <!-- EN: Back -->
+  <Back>Quay lại</Back>
+  <!-- EN: Change material... -->
+  <ShowMaterials>Đổi vật liệu...</ShowMaterials>
+  <!-- EN: Gameplay -->
+  <Gameplay>Lối chơi</Gameplay>
+  <!-- EN: Really quit? You'll lose unsaved progress. -->
+  <ConfirmQuit>Bạn thật sự muốn thoát? Mọi tiến trình chưa lưu sẽ bị mất.</ConfirmQuit>
+  <!-- EN: Each person needs a valid name. -->
+  <EveryoneNeedsValidName>Mỗi người đều cần có một cái tên hợp lệ.</EveryoneNeedsValidName>
+  <!-- EN: None of the selected people can do the following jobs -->
+  <RequiredWorkTypeDisabledForEveryone>Không ai trong số những người đã chọn có thể làm các công việc sau</RequiredWorkTypeDisabledForEveryone>
+  <!-- EN: Quit -->
+  <Quit>Thoát</Quit>
+  <!-- EN: Ignore -->
+  <Ignore>Bỏ qua</Ignore>
+
+  <!-- EN: Generating world -->
+  <GeneratingWorld>Đang tạo thế giới</GeneratingWorld>
+  <!-- EN: Generating planet -->
+  <GeneratingPlanet>Đang tạo hành tinh</GeneratingPlanet>
+  <!-- EN: Generating map -->
+  <GeneratingMap>Đang tạo bản đồ</GeneratingMap>
+  <!-- EN: Generating map for new encounter -->
+  <GeneratingMapForNewEncounter>Đang tạo bản đồ cho cuộc chạm trán mới</GeneratingMapForNewEncounter>
+
+  <!-- EN: Click for more info. -->
+  <ClickForMoreInfo>Nhấn để xem thêm thông tin.</ClickForMoreInfo>
+  <!-- EN: No more information is available. -->
+  <NoMoreInfoAvailable>Không có thêm thông tin nào khác.</NoMoreInfoAvailable>
+  <!-- EN: Best skill -->
+  <BestSkillLabel>Kỹ năng tốt nhất</BestSkillLabel>
+  <!-- EN: {PAWN_nameDef}'s best stat -->
+  <BestSkillLetterLabel>Chỉ số mạnh nhất của {PAWN_nameDef}</BestSkillLetterLabel>
+  <!-- EN: skill level {0} -->
+  <BestSkillInfoLevel>kỹ năng cấp {0}</BestSkillInfoLevel>
+
+  <!-- EN: Factions -->
+  <Factions>Phe phái</Factions>
+  <!-- EN: max {0} basic factions allowed -->
+  <TotalFactionsAllowed>cho phép tối đa {0} phe phái cơ bản</TotalFactionsAllowed>
+  <!-- EN: max {0} -->
+  <MaxFactionsForType>tối đa {0}</MaxFactionsForType>
+  <!-- EN: Select the factions in the world. You can select up to {0} factions total. -->
+  <FactionSelectionDesc>Chọn các phe phái hiện diện trên thế giới. Bạn có thể chọn tối đa {0} phe phái.</FactionSelectionDesc>
+  <!-- EN: Disabling {0} means less quest variety and other reduced content. -->
+  <FactionDisabledContentWarning>Tắt {0} sẽ làm giảm sự đa dạng của nhiệm vụ và một số nội dung khác.</FactionDisabledContentWarning>
+  <!-- EN: Disabling {0} means less spontaneous threat variety. -->
+  <InsectsDisabledContentWarning>Tắt {0} sẽ làm giảm sự đa dạng của các mối đe dọa bất ngờ.</InsectsDisabledContentWarning>
+  <!-- EN: Disabling {0} means less quest and spontaneous threat variety. -->
+  <MechanoidsDisabledContentWarning>Tắt {0} sẽ làm giảm sự đa dạng của nhiệm vụ và các mối đe dọa bất ngờ.</MechanoidsDisabledContentWarning>
+  <!-- EN: Without other factions, raids, trading, and quests won't occur as normal. -->
+  <FactionsDisabledWarning>Nếu không có các phe phái khác, các đợt tập kích, giao thương và nhiệm vụ sẽ không diễn ra như bình thường.</FactionsDisabledWarning>
+  <!-- EN: Cannot be removed for this scenario. -->
+  <FactionRemovalDisabled>Không thể gỡ bỏ đối với kịch bản này.</FactionRemovalDisabled>
+
+  <!-- EN: Preparing upload -->
+  <PreparingWorkshopUpload>Đang chuẩn bị tải lên</PreparingWorkshopUpload>
+  <!-- EN: Preparing {0} for upload failed, the mod was not uploaded: -->
+  <WorkshopUploadStagingFailed>Chuẩn bị tải lên {0} thất bại, bản mod chưa được tải lên:</WorkshopUploadStagingFailed>
+
+</LanguageData>

@@ -1,0 +1,99 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+<!-- EN: bio-starvation -->
+  <BioStarvation.label>đói dưỡng chất sinh học</BioStarvation.label>
+  <!-- EN: This person was in a growth vat which wasn't functioning properly due to lack of power or nutrition feedstock. This has left their body in a state of bio-starvation. -->
+  <BioStarvation.description>Người này từng nằm trong một bồn nuôi tăng trưởng hoạt động không đúng cách do thiếu điện hoặc thiếu nguồn dinh dưỡng nạp vào. Điều này khiến cơ thể họ rơi vào trạng thái đói dưỡng chất sinh học.</BioStarvation.description>
+  
+  <!-- EN: deathresting -->
+  <Deathrest.label>đang ngủ đông hồi huyết</Deathrest.label>
+  <!-- EN: A deep coma-like sleep that lasts several days and restores the body's resources. Certain genes create a need for deathrest. Deathrest can also be enhanced with various support buildings that give special bonuses to the deathrester. -->
+  <Deathrest.description>Một giấc ngủ sâu tựa hôn mê kéo dài nhiều ngày để phục hồi nguồn dự trữ sinh lực của cơ thể. Một số gen tạo ra nhu cầu phải Ngủ Đông Hồi Huyết. Quá trình này cũng có thể được tăng cường bằng nhiều công trình hỗ trợ khác nhau giúp mang lại các hiệu ứng đặc biệt cho người thực hiện.</Deathrest.description>
+  
+  <!-- EN: deathrest exhaustion -->
+  <DeathrestExhaustion.label>kiệt sức vì thiếu ngủ đông hồi huyết</DeathrestExhaustion.label>
+  <!-- EN: This person desperately needs to deathrest to rebalance their metabolism. -->
+  <DeathrestExhaustion.description>Người này đang vô cùng cần Ngủ Đông Hồi Huyết để cân bằng lại quá trình trao đổi chất của cơ thể.</DeathrestExhaustion.description>
+  
+  <!-- EN: chemical dependency -->
+  <GeneticDrugNeed.label>lệ thuộc chất hóa học</GeneticDrugNeed.label>
+  <!-- EN: This person has a genetically-induced biochemical dependency on a specific drug. Without regular doses of the drug, their body cannot maintain itself in a healthy state and they will suffer degrading health and mood until they die.\n\nTakes effect after age: 13. -->
+  <GeneticDrugNeed.description>Người này mang chứng lệ thuộc sinh hóa bẩm sinh do di truyền đối với một loại chất kích thích cụ thể. Nếu không dùng liều đều đặn, cơ thể họ không thể duy trì trạng thái khỏe mạnh, sức khỏe và tâm trạng sẽ suy sụp dần cho đến khi chết.\n\nCó hiệu lực sau độ tuổi: 13.</GeneticDrugNeed.description>
+  <!-- EN: deficiency -->
+  <GeneticDrugNeed.stages.deficiency.label>thiếu hụt</GeneticDrugNeed.stages.deficiency.label>
+  <GeneticDrugNeed.stages.deficiency.overrideLabel>hôn mê</GeneticDrugNeed.stages.deficiency.overrideLabel>
+  <!-- EN: deficiency coma -->
+  <GeneticDrugNeed.stages.3.overrideLabel>hôn mê do thiếu chất</GeneticDrugNeed.stages.3.overrideLabel>
+  
+  <!-- EN: hemogen craving -->
+  <HemogenCraving.label>cơn thèm tinh chất máu</HemogenCraving.label>
+  <!-- EN: Due to a lack of hemogen, this person's body is breaking down hemogen reserves in their bone marrow. This causes disorientation and a painful craving for human blood. -->
+  <HemogenCraving.description>Do thiếu hụt Tinh Chất Máu, cơ thể người này đang phải phân giải nguồn dự trữ tinh chất máu trong tủy xương. Điều này gây ra tình trạng mất phương hướng và cơn thèm khát máu người đầy đau đớn.</HemogenCraving.description>
+  <!-- EN: minor -->
+  <HemogenCraving.stages.minor.label>nhẹ</HemogenCraving.stages.minor.label>
+  <!-- EN: moderate -->
+  <HemogenCraving.stages.moderate.label>vừa</HemogenCraving.stages.moderate.label>
+  <!-- EN: major -->
+  <HemogenCraving.stages.major.label>nặng</HemogenCraving.stages.major.label>
+  
+  <!-- EN: interrupted deathrest -->
+  <InterruptedDeathrest.label>gián đoạn ngủ đông hồi huyết</InterruptedDeathrest.label>
+  <!-- EN: Deathrest was interrupted while this person's metabolism was still out of balance. They will be sick for days while regaining equilibrium. -->
+  <InterruptedDeathrest.description>Quá trình Ngủ Đông Hồi Huyết đã bị gián đoạn khi sự trao đổi chất của người này vẫn chưa ổn định trở lại. Họ sẽ cảm thấy ốm yếu suốt nhiều ngày trong lúc cơ thể tự lấy lại trạng thái cân bằng.</InterruptedDeathrest.description>
+  
+  <!-- EN: psychic bond -->
+  <PsychicBond.label>gắn kết tâm linh</PsychicBond.label>
+  <!-- EN: This person has a psychic bond with another person based on the psychic bonding gene. The bond itself grants some limited psychic awareness, allowing it to connect even with the psychically deaf. -->
+  <PsychicBond.description>Người này có một mối gắn kết tâm linh với một người khác nhờ gen gắn kết tâm linh. Bản thân mối liên kết này tự tạo ra một khả năng cảm nhận tâm linh hạn chế, cho phép kết nối ngay cả với người điếc tâm linh.</PsychicBond.description>
+  <!-- EN: This person's bonded individual is nearby. -->
+  <PsychicBond.stages.0.extraTooltip>Người có gắn kết tâm linh với họ đang ở gần.</PsychicBond.stages.0.extraTooltip>
+  <!-- EN: psychic bond -->
+  <PsychicBond.stages.0.overrideLabel>gắn kết tâm linh</PsychicBond.stages.0.overrideLabel>
+  <!-- EN: This person feels separated from their bonded individual. -->
+  <PsychicBond.stages.1.extraTooltip>Người này cảm thấy bị xa cách khỏi người gắn kết tâm linh với mình.</PsychicBond.stages.1.extraTooltip>
+  <!-- EN: psychic bond distance -->
+  <PsychicBond.stages.1.overrideLabel>khoảng cách gắn kết tâm linh</PsychicBond.stages.1.overrideLabel>
+  
+  <!-- EN: psychic bond torn -->
+  <PsychicBondTorn.label>đứt gãy gắn kết tâm linh</PsychicBondTorn.label>
+  <!-- EN: This person had a psychic bond with another, but the bond was torn when their partner died. -->
+  <PsychicBondTorn.description>Người này từng có mối gắn kết tâm linh với một người khác, nhưng sợi dây liên kết đó đã bị xé toạc khi bạn đời của họ qua đời.</PsychicBondTorn.description>
+  
+  <!-- EN: regeneration coma -->
+  <RegenerationComa.label>hôn mê tái sinh</RegenerationComa.label>
+  <!-- EN: Had this person not been genetically deathless, they would have already died from their health conditions. Instead, they have fallen into a regeneration coma, during which they will regenerate their body. -->
+  <RegenerationComa.description>Nếu người này không mang gen bất tử, họ đã chết vì tình trạng sức khỏe nguy kịch rồi. Thay vào đó, họ rơi vào trạng thái hôn mê tái sinh để cơ thể tự phục hồi trở lại.</RegenerationComa.description>
+  
+  <!-- EN: Scanning sickness -->
+  <ScanningSickness.label>Hội chứng sau quét</ScanningSickness.label>
+  <!-- EN: This person was scanned by a softscanner to produce a mechanoid subcore. The high-energy scanning device has caused disturbances in their brain chemistry which will take time to resolve themselves. There won't be any long-term damage. -->
+  <ScanningSickness.description>Người này vừa bị quét bởi máy quét mềm để tạo ra một lõi phụ cơ giới. Thiết bị quét năng lượng cao đã gây rối loạn sinh hóa não bộ và sẽ cần thời gian để tự hồi phục. Sẽ không có tổn thương lâu dài nào để lại.</ScanningSickness.description>
+  
+  <!-- EN: vat growing -->
+  <VatGrowing.label>tăng trưởng trong bồn</VatGrowing.label>
+  <!-- EN: The growth vat is stimulating this person's body to increase the rate of cell division and aging. -->
+  <VatGrowing.description>Bồn nuôi tăng trưởng đang kích thích cơ thể người này để đẩy nhanh tốc độ phân chia tế bào và trưởng thành.</VatGrowing.description>
+  
+  <!-- EN: vat learning -->
+  <VatLearning.label>học tập trong bồn</VatLearning.label>
+  <!-- EN: The growth vat is electrically stimulating this person's brain to induce skill development. This process is not very effective, and will only partially replace the skills missed from not growing in the outside world. -->
+  <VatLearning.description>Bồn nuôi tăng trưởng đang dùng xung điện kích thích não bộ của người này để thúc đẩy phát triển kỹ năng. Quá trình này không hiệu quả lắm và chỉ có thể bù đắp một phần kỹ năng bị thiếu hụt do không lớn lên ở thế giới bên ngoài.</VatLearning.description>
+  
+  <!-- EN: xenogermination coma -->
+  <XenogerminationComa.label>hôn mê tích hợp phôi gen</XenogerminationComa.label>
+  <!-- EN: A xenogerm was implanted in this person. The xenogerm needs time to integrate itself into the host and modify the genes and chemistry of various tissues throughout the body. During this time, the person cannot safely wake up, so the xenogerm keeps them in a coma.\n\nThe duration of this coma can be reduced by implanting a xenogerm with better medical facilities and more skilled doctors. -->
+  <XenogerminationComa.description>Một phôi gen cấy ghép đã được đưa vào cơ thể người này. Phôi gen cần thời gian để tích hợp vào vật chủ và tái cấu trúc gen cũng như thành phần hóa sinh của nhiều loại mô khắp cơ thể. Trong thời gian này, người được cấy không thể tỉnh dậy an toàn nên phôi gen sẽ duy trì họ ở trạng thái hôn mê.\n\nThời gian hôn mê này có thể rút ngắn nếu thực hiện cấy phôi gen với cơ sở y tế tốt hơn và bác sĩ có tay nghề cao hơn.</XenogerminationComa.description>
+  
+  <!-- EN: gene loss shock -->
+  <XenogermLossShock.label>sốc mất gen</XenogermLossShock.label>
+  <!-- EN: This person's genes were recently removed or expelled. This has destabilized the person's metabolism and hormones, leaving them temporarily weak and drowsy, with a weakened immune system. -->
+  <XenogermLossShock.description>Các gen của người này gần đây đã bị loại bỏ hoặc đào thải. Điều này làm mất ổn định quá trình trao đổi chất và nội tiết tố, khiến họ tạm thời suy nhược, lờ đờ và suy giảm hệ miễn dịch.</XenogermLossShock.description>
+  
+  <!-- EN: genes regrowing -->
+  <XenogermReplicating.label>gen đang tái sinh</XenogermReplicating.label>
+  <!-- EN: This person's genetic material is regrowing. This process doesn't have any direct health effects. However, extracting their genes while they are regrowing will kill them. -->
+  <XenogermReplicating.description>Vật chất di truyền của người này đang tái sinh trở lại. Quá trình này không gây ảnh hưởng trực tiếp nào tới sức khỏe. Tuy nhiên, việc chiết xuất gen của họ trong lúc chúng đang tái sinh sẽ giết chết họ.</XenogermReplicating.description>
+  <!-- EN: {PAWN_nameDef}'s genes have finished regrowing. -->
+  <XenogermReplicating.comps.HediffComp_Disappears.messageOnDisappear>Các gen của {PAWN_nameDef} đã tái sinh hoàn tất.</XenogermReplicating.comps.HediffComp_Disappears.messageOnDisappear>
+  
+</LanguageData>

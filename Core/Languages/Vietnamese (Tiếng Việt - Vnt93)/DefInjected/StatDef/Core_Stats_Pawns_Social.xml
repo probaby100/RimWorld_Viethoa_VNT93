@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+<!-- EN: Arrest success chance -->
+  <ArrestSuccessChance.label>Tỉ lệ bắt giữ thành công</ArrestSuccessChance.label>
+  <!-- EN: How effective this person is in arresting people. This affects chance that this person will be able to arrest someone without resistance. -->
+  <ArrestSuccessChance.description>Khả năng bắt giữ người khác hiệu quả của nhân vật này. Điều này ảnh hưởng đến tỉ lệ bắt được ai đó mà không vấp phải sự kháng cự.</ArrestSuccessChance.description>
+  
+  <!-- EN: bond chance factor -->
+  <BondAnimalChanceFactor.label>hệ số gắn kết với thú</BondAnimalChanceFactor.label>
+  <!-- EN: A multiplier on the chance to bond with an animal when interacting with it. -->
+  <BondAnimalChanceFactor.description>Hệ số nhân lên cơ hội gắn kết với một loài vật khi tương tác với nó.</BondAnimalChanceFactor.description>
+  
+  <!-- EN: drug sell price improvement -->
+  <DrugSellPriceImprovement.label>cải thiện giá bán dược chất</DrugSellPriceImprovement.label>
+  <!-- EN: When this person sells non-medical drugs, prices are improved by this percentage. -->
+  <DrugSellPriceImprovement.description>Khi người này bán các dược chất phi y tế, giá bán sẽ được cải thiện thêm theo tỉ lệ phần trăm này.</DrugSellPriceImprovement.description>
+  
+  <!-- EN: negotiation ability -->
+  <NegotiationAbility.label>khả năng đàm phán</NegotiationAbility.label>
+  <!-- EN: How effective this person is as a negotiator.\n\nThis affects the speed of prisoner recruitment, impact on faction relations when giving gifts, and the outcome of peace talks. -->
+  <NegotiationAbility.description>Hiệu quả của người này trong vai trò nhà đàm phán.\n\nChỉ số này ảnh hưởng đến tốc độ chiêu mộ tù nhân, mức độ tác động lên quan hệ phe phái khi tặng quà và kết quả của các cuộc hòa đàm.</NegotiationAbility.description>
+  
+  <!-- EN: beauty -->
+  <PawnBeauty.label>Độ Đẹp</PawnBeauty.label>
+  <!-- EN: How physically attractive this person is. This affects social interactions. -->
+  <PawnBeauty.description>Mức độ hấp dẫn về ngoại hình của người này. Điều này ảnh hưởng đến các tương tác xã hội.</PawnBeauty.description>
+  
+  <!-- EN: social impact -->
+  <SocialImpact.label>tác động xã hội</SocialImpact.label>
+  <!-- EN: A multiplier on how much other people are affected by this person's social interactions. -->
+  <SocialImpact.description>Hệ số nhân lên mức độ người khác bị ảnh hưởng bởi các tương tác xã hội của người này.</SocialImpact.description>
+  
+  <!-- EN: tame animal chance -->
+  <TameAnimalChance.label>tỉ lệ thuần hóa động vật</TameAnimalChance.label>
+  <!-- EN: The base chance this person will successfully tame an animal on any given attempt.\n\nThe actual chance is also affected by the animal's wildness.\nFailed tame attempt can induce animal attacks, especially for more vicious animals. -->
+  <TameAnimalChance.description>Tỉ lệ cơ bản người này thuần hóa thành công một con vật trong mỗi lần thử.\n\nTỉ lệ thực tế còn phụ thuộc vào độ hoang dã của con vật.\nViệc thuần hóa thất bại có thể chọc giận khiến con vật tấn công, đặc biệt đối với những loài hung dữ hơn.</TameAnimalChance.description>
+  
+  <!-- EN: trade price improvement -->
+  <TradePriceImprovement.label>cải thiện giá giao dịch</TradePriceImprovement.label>
+  <!-- EN: When this person acts as a trade negotiator, buy and sell prices are improved by this percentage. -->
+  <TradePriceImprovement.description>Khi người này đóng vai trò người thương lượng giao dịch, giá mua và giá bán sẽ được cải thiện theo tỉ lệ phần trăm này.</TradePriceImprovement.description>
+  
+  <!-- EN: train animal chance -->
+  <TrainAnimalChance.label>tỉ lệ huấn luyện động vật</TrainAnimalChance.label>
+  <!-- EN: The base chance this person will make progress training an animal on a given attempt.\n\nThe actual chance for a given attempt will also depend on the animal's wildness, whether it is bonded with the trainer, and so on. -->
+  <TrainAnimalChance.description>Tỉ lệ cơ bản người này đạt được tiến triển khi huấn luyện động vật trong mỗi lần thử.\n\nTỉ lệ thực tế cho mỗi lần thử còn phụ thuộc vào độ hoang dã của con vật, việc nó có gắn kết với người huấn luyện hay không, cùng các yếu tố khác.</TrainAnimalChance.description>
+  
+</LanguageData>

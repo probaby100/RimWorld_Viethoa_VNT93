@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+<!-- EN:
+    <li>mechanitorShuttleCrashedLetterLabel->Mechanitor ship</li>
+    <li>mechanitorShuttleCrashedLetterText->A mechanitor ship containing feral mechanoids has crashed nearby. The mechanoids will exit the crashed ship and prepare to fight.</li>
+    <li>assaultBeginLetterLabel->Mechanoid attack</li>
+    <li>assaultBeginLetterText->The feral mechanoids are coming to assault the colony!</li>
+    <li>mechlinkAvailableLetterLabel->[mechanitor_nameDef]'s mechlink available</li>
+    <li>mechlinkAvailableLetterText->The crashed ship contained the corpse of an ancient mechanitor.\n\nExtract [mechanitor_possessive] mechlink by selecting a colonist and right-clicking the corpse.</li>
+  -->
+  <MechanitorShip.questContentRules.rulesStrings>
+    <li>mechanitorShuttleCrashedLetterLabel->Con tàu của người điều khiển robot cơ giới</li>
+    <li>mechanitorShuttleCrashedLetterText->Một con tàu của người điều khiển robot cơ giới chở theo những robot cơ giới mất kiểm soát vừa rơi xuống gần đây. Đám cơ giới sẽ thoát ra khỏi con tàu gặp nạn và chuẩn bị chiến đấu.</li>
+    <li>assaultBeginLetterLabel->Cơ giới tấn công</li>
+    <li>assaultBeginLetterText->Những robot cơ giới mất kiểm soát đang kéo tới tấn công thuộc địa!</li>
+    <li>mechlinkAvailableLetterLabel->Có sẵn chip liên kết cơ giới của [mechanitor_nameDef]</li>
+    <li>mechlinkAvailableLetterText->Con tàu gặp nạn chứa thi thể của một người điều khiển robot cơ giới cổ đại.\n\nHãy chiết xuất chip liên kết cơ giới [mechanitor_possessive] bằng cách chọn một dân thuộc địa rồi nhấp chuột phải vào thi thể.</li>
+  </MechanitorShip.questContentRules.rulesStrings>
+  <!-- EN:
+    <li>questDescription->You have decrypted an ancient transponder, revealing the location of a mechanoid ship in orbit. The ship is badly damaged but you can signal it to land nearby.\n\nThe ship contains the remains of a long-dead mechanitor. Mechanitors can create and control mechanoids for work and combat. By extracting the deceased mechanitor's mechlink, you can turn one of your own colonists into a mechanitor.\n\nBeware - the ship also contains hostile mechanoids. The mechanoid group is composed of:\n\n[mechList]</li>
+  -->
+  <MechanitorShip.questDescriptionRules.rulesStrings>
+    <li>questDescription->Bạn đã giải mã một bộ phát đáp cổ đại, qua đó phát hiện vị trí của một con tàu cơ giới trên quỹ đạo. Con tàu đã hư hỏng nặng nhưng bạn có thể phát tín hiệu cho nó hạ cánh xuống gần đây.\n\nTrên tàu có di hài của một người điều khiển robot cơ giới đã qua đời từ lâu. Người điều khiển robot cơ giới có thể chế tạo và chỉ huy các robot cơ giới để làm việc cũng như chiến đấu. Bằng cách chiết xuất chip liên kết cơ giới của người quá cố đó, bạn có thể biến một dân thuộc địa của mình thành người điều khiển robot cơ giới.\n\nHãy cẩn thận - con tàu cũng mang theo các robot cơ giới thù địch. Nhóm cơ giới này bao gồm:\n\n[mechList]</li>
+  </MechanitorShip.questDescriptionRules.rulesStrings>
+  <!-- EN:
+    <li>questName->[shipAdjective] [shipNoun]</li>
+    <li>shipAdjective->mechanitor</li>
+    <li>shipAdjective->the overseer's</li>
+    <li>shipAdjective->ancient</li>
+    <li>shipAdjective->mechanoid</li>
+    <li>shipNoun->ship</li>
+    <li>shipNoun->shuttle</li>
+    <li>shipNoun->craft</li>
+    <li>shipNoun->wreck</li>
+    <li>shipNoun->wreckage</li>
+    <li>shipNoun->transport</li>
+  -->
+  <MechanitorShip.questNameRules.rulesStrings>
+    <li>questName->[shipNoun] [shipAdjective]</li>
+    <li>shipAdjective->của người điều khiển robot cơ giới</li>
+    <li>shipAdjective->của người giám sát</li>
+    <li>shipAdjective->cổ đại</li>
+    <li>shipAdjective->cơ giới</li>
+    <li>shipNoun->Con tàu</li>
+    <li>shipNoun->Tàu con thoi</li>
+    <li>shipNoun->Phi thuyền</li>
+    <li>shipNoun->Xác tàu</li>
+    <li>shipNoun->Mảnh xác tàu</li>
+    <li>shipNoun->Tàu vận tải</li>
+  </MechanitorShip.questNameRules.rulesStrings>
+  
+</LanguageData>

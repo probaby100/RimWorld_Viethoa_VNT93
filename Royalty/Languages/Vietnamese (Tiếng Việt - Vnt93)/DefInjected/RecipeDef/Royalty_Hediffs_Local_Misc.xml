@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+<!-- EN: anti-abasia mechanite infusion -->
+  <CureAbasia.label>truyền hạt nano trị bại liệt thần kinh</CureAbasia.label>
+  <!-- EN: This special medical operation uses a massive dose of mechanites to saturate brain tissue and execute a coordinated restructure of neural activity without damaging the brain. It permanently cures a patient's abasia-induced paralysis, but consumes a large amount of glitterworld medicine. -->
+  <CureAbasia.description>Ca phẫu thuật y tế đặc biệt này sử dụng một lượng lớn hạt nano để thấm đẫm mô não và thực hiện tái cấu trúc có phối hợp hoạt động thần kinh mà không làm tổn thương não. Nó chữa khỏi vĩnh viễn chứng tê liệt do bại liệt thần kinh gây ra cho bệnh nhân, nhưng tiêu tốn một lượng lớn thuốc y tế tối tân.</CureAbasia.description>
+  <!-- EN: Infusing anti-abasia mechanites. -->
+  <CureAbasia.jobString>Đang truyền hạt nano trị bại liệt thần kinh.</CureAbasia.jobString>
+  <!-- EN: {0} has successfully cured {1}'s paralytic abasia. -->
+  <CureAbasia.successfullyRemovedHediffMessage>{0} đã chữa khỏi thành công chứng bại liệt thần kinh cho {1}.</CureAbasia.successfullyRemovedHediffMessage>
+
+  <!-- EN: cure blood rot -->
+  <CureBloodRot.label>chữa bệnh hoại huyết</CureBloodRot.label>
+  <!-- EN: This special medical operation cures blood rot by a massive infusion of bacteriophage mechanites. -->
+  <CureBloodRot.description>Ca phẫu thuật y tế đặc biệt này chữa khỏi bệnh hoại huyết bằng cách truyền một lượng cực lớn hạt nano thực khuẩn.</CureBloodRot.description>
+  <!-- EN: Curing blood rot. -->
+  <CureBloodRot.jobString>Đang chữa bệnh hoại huyết.</CureBloodRot.jobString>
+  <!-- EN: {0} has successfully cured {1}'s blood rot. -->
+  <CureBloodRot.successfullyRemovedHediffMessage>{0} đã chữa khỏi thành công bệnh hoại huyết cho {1}.</CureBloodRot.successfullyRemovedHediffMessage>
+  
+</LanguageData>

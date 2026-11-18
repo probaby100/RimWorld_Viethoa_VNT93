@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+<!-- EN: ancient chemfuel refinery -->
+  <AncientChemfuelRefinery.label>nhà máy lọc nhiên liệu hóa học cổ đại</AncientChemfuelRefinery.label>
+  <!-- EN: An abandoned industrial installation containing large quantities of chemfuel. It may also contain dangerous security systems. -->
+  <AncientChemfuelRefinery.description>Một cơ sở công nghiệp bỏ hoang chứa lượng lớn nhiên liệu hóa học. Nơi đây cũng có thể ẩn chứa những hệ thống an ninh nguy hiểm.</AncientChemfuelRefinery.description>
+
+  <!-- EN: ancient garrison -->
+  <AncientGarrison.label>đồn trú cổ đại</AncientGarrison.label>
+  <!-- EN: A long-abandoned military structure. It may still contain valuable items, as well as active security systems. Use caution while exploring these ruins. -->
+  <AncientGarrison.description>Một công trình quân sự đã bị bỏ hoang từ lâu. Nơi đây vẫn có thể chứa những vật phẩm giá trị, cùng với các hệ thống an ninh còn đang hoạt động. Hãy hết sức thận trọng khi thám hiểm những tàn tích này.</AncientGarrison.description>
+
+  <!-- EN: infested settlement -->
+  <AncientInfestedSettlement.label>khu định cư bị xâm nhiễm</AncientInfestedSettlement.label>
+  <!-- EN: A once-prosperous settlement that was destroyed by an insect infestation. It may still contain valuable resources. -->
+  <AncientInfestedSettlement.description>Một khu định cư từng một thời phồn thịnh nhưng đã bị hủy hoại bởi một ổ dịch côn trùng. Nơi đây vẫn có thể chứa những nguồn tài nguyên giá trị.</AncientInfestedSettlement.description>
+
+  <!-- EN: ancient launch site -->
+  <AncientLaunchSite.label>bãi phóng cổ đại</AncientLaunchSite.label>
+  <!-- EN: An abandoned collection of launch pads used to deliver supplies to orbital platforms. It contains working transport pods. -->
+  <AncientLaunchSite.description>Một tổ hợp bệ phóng bỏ hoang từng được dùng để vận chuyển vật tư lên các trạm quỹ đạo. Nơi đây vẫn còn những kén vận tải phóng đi đang hoạt động.</AncientLaunchSite.description>
+
+  <!-- EN: ancient warehouse -->
+  <AncientWarehouse.label>nhà kho cổ đại</AncientWarehouse.label>
+  <!-- EN: An abandoned warehouse. It still contains valuables. It may also contain dangerous security systems. -->
+  <AncientWarehouse.description>Một nhà kho bỏ hoang. Nơi đây vẫn còn nhiều vật phẩm giá trị, và cũng có thể ẩn chứa những hệ thống an ninh nguy hiểm.</AncientWarehouse.description>
+  
+</LanguageData>

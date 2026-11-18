@@ -1,0 +1,149 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+<!-- EN: warped obelisk -->
+  <WarpedObelisk_Abductor.label>trụ tâm linh biến dạng</WarpedObelisk_Abductor.label>
+  <!-- EN: A large metallic pillar that emanates a putrid psychic energy. The pillar hums ominously and appears to be increasing in activity. It's not clear what will happen when it reaches its full capacity.\n\nYou can send colonists to suppress the obelisk to prevent it from activating. You can also mark the obelisk for study to try to learn its purpose and perhaps make use of it.\n\nYou can attack the obelisk to destroy it, but doing so may unleash unnatural and dangerous phenomena. -->
+  <WarpedObelisk_Abductor.description>Một trụ kim loại lớn tỏa ra nguồn năng lượng tâm linh hôi thối. Cây trụ ngân lên âm âm đầy điềm gở và có vẻ đang ngày càng gia tăng hoạt động. Vẫn chưa rõ chuyện gì sẽ xảy ra khi nó đạt đến công suất tối đa.\n\nBạn có thể cử dân thuộc địa đến chế ngự trụ tâm linh để ngăn nó tự kích hoạt. Bạn cũng có thể đánh dấu trụ tâm linh để nghiên cứu nhằm tìm hiểu mục đích của nó và có lẽ tận dụng được nó.\n\nBạn có thể tấn công để phá hủy trụ tâm linh, nhưng làm vậy có thể giải phóng những hiện tượng dị thường và nguy hiểm.</WarpedObelisk_Abductor.description>
+  <!-- EN: Obelisk study progress -->
+  <WarpedObelisk_Abductor.comps.CompStudyUnlocks.studyNotes.0.label>Tiến độ nghiên cứu trụ tâm linh</WarpedObelisk_Abductor.comps.CompStudyUnlocks.studyNotes.0.label>
+  <!-- EN: Investigation of the obelisk has revealed some information. It is an archotechnological device that seems to interact with organic creatures at a distance. It is probably a piece of a much larger archotech structure that was destroyed or broken apart long ago. The machinery at its core is inhumanly complex and frighteningly powerful. Its purpose and method of action remain totally mysterious.\n\nIf not suppressed, its activity level will increase over time. You can't tell what will happen when the device fully activates. -->
+  <WarpedObelisk_Abductor.comps.CompStudyUnlocks.studyNotes.0.text>Cuộc điều tra trụ tâm linh đã hé lộ một số thông tin. Đây là một thiết bị công nghệ Archotech dường như có khả năng tương tác từ xa với các sinh vật hữu cơ. Nó có thể là một mảnh vỡ của một công trình Archotech lớn hơn nhiều đã bị phá hủy hoặc vỡ nát từ rất lâu trước đây. Bộ máy bên trong lõi của nó phức tạp đến mức phi nhân tính và mạnh mẽ một cách đáng sợ. Mục đích cũng như cơ chế hoạt động của nó vẫn hoàn toàn bí ẩn.\n\nNếu không bị chế ngự, mức độ hoạt động của nó sẽ tăng dần theo thời gian. Không thể lường trước chuyện gì sẽ xảy ra khi thiết bị này kích hoạt hoàn toàn.</WarpedObelisk_Abductor.comps.CompStudyUnlocks.studyNotes.0.text>
+  <!-- EN: Obelisk study complete -->
+  <WarpedObelisk_Abductor.comps.CompStudyUnlocks.studyNotes.1.label>Hoàn thành nghiên cứu trụ tâm linh</WarpedObelisk_Abductor.comps.CompStudyUnlocks.studyNotes.1.label>
+  <!-- EN: You've completed your investigation of the obelisk. It creates a bridge to a point in a spacetime void separated from ours along usually inaccessible spatial dimensions.\n\nThe void plane is filled with a gray labyrinthine structure of astronomical scale. Someone trapped there could return by finding the obelisk's mirror version inside the gray rooms and hallways.\n\nThe gray structures seem to have been created by an archotech superintelligence, but there's no way to know their purpose, age, or spatial limits.\n\nThe obelisk is damaged and unstable, so its energy level rises unless suppressed. If it were to fully activate, it could begin to abduct individuals at random.\n\nYou can now intentionally provoke a response from the warped obelisk. -->
+  <WarpedObelisk_Abductor.comps.CompStudyUnlocks.studyNotes.1.text>Bạn đã hoàn tất cuộc điều tra trụ tâm linh. Nó tạo ra một cầu nối dẫn đến một điểm trong khoảng không-thời gian tách biệt khỏi thế giới của chúng ta dọc theo những chiều không gian vốn không thể tiếp cận được.\n\nBình diện hư vô ấy chứa đầy một cấu trúc mê cung màu xám với quy mô thiên văn. Người bị mắc kẹt ở đó có thể quay trở về bằng cách tìm phiên bản đối xứng của khối trụ tâm linh bên trong các căn phòng và hành lang màu xám.\n\nNhững cấu trúc màu xám này dường như do một siêu trí tuệ Archotech tạo ra, nhưng không có cách nào biết được mục đích, niên đại hay giới hạn không gian của chúng.\n\nTrụ tâm linh đã bị hư hại và mất ổn định, nên mức năng lượng của nó sẽ tăng lên trừ khi được chế ngự. Nếu kích hoạt hoàn toàn, nó có thể bắt đầu bắt cóc ngẫu nhiên từng cá nhân.\n\nGiờ đây bạn có thể chủ động kích thích phản ứng từ trụ tâm linh biến dạng.</WarpedObelisk_Abductor.comps.CompStudyUnlocks.studyNotes.1.text>
+  <!-- EN: Transport a willing person to a distant spatial dimension. It may be difficult for them to return. -->
+  <WarpedObelisk_Abductor.comps.CompObeliskTriggerInteractor.activateDescString>Dịch chuyển một người tự nguyện sang một chiều không gian xa xôi. Họ có thể sẽ rất khó quay trở về.</WarpedObelisk_Abductor.comps.CompObeliskTriggerInteractor.activateDescString>
+  <!-- EN: Teleport... -->
+  <WarpedObelisk_Abductor.comps.CompObeliskTriggerInteractor.activateLabelString>Dịch chuyển...</WarpedObelisk_Abductor.comps.CompObeliskTriggerInteractor.activateLabelString>
+  <!-- EN: triggering obelisk teleportation: {1}s -->
+  <WarpedObelisk_Abductor.comps.CompObeliskTriggerInteractor.activatingString>đang kích hoạt dịch chuyển trụ tâm linh: {1} giây</WarpedObelisk_Abductor.comps.CompObeliskTriggerInteractor.activatingString>
+  <!-- EN: triggering obelisk teleportation -->
+  <WarpedObelisk_Abductor.comps.CompObeliskTriggerInteractor.activatingStringPending>đang kích hoạt dịch chuyển trụ tâm linh</WarpedObelisk_Abductor.comps.CompObeliskTriggerInteractor.activatingStringPending>
+  <!-- EN: Choose who should do this -->
+  <WarpedObelisk_Abductor.comps.CompObeliskTriggerInteractor.guiLabelString>Chọn người thực hiện</WarpedObelisk_Abductor.comps.CompObeliskTriggerInteractor.guiLabelString>
+  <!-- EN: Trigger teleportation -->
+  <WarpedObelisk_Abductor.comps.CompObeliskTriggerInteractor.jobString>Kích hoạt dịch chuyển</WarpedObelisk_Abductor.comps.CompObeliskTriggerInteractor.jobString>
+  <!-- EN: {PAWN_nameDef} has successfully triggered obelisk teleportation. -->
+  <WarpedObelisk_Abductor.comps.CompObeliskTriggerInteractor.messageCompletedString>{PAWN_nameDef} đã kích hoạt thành công phép dịch chuyển của trụ tâm linh.</WarpedObelisk_Abductor.comps.CompObeliskTriggerInteractor.messageCompletedString>
+  <!-- EN: The warped obelisk is ready to use again. -->
+  <WarpedObelisk_Abductor.comps.CompObeliskTriggerInteractor.messageCooldownEnded>Trụ tâm linh biến dạng đã sẵn sàng để sử dụng lại.</WarpedObelisk_Abductor.comps.CompObeliskTriggerInteractor.messageCooldownEnded>
+  <!-- EN: Teleportation cooldown -->
+  <WarpedObelisk_Abductor.comps.CompObeliskTriggerInteractor.onCooldownString>Hồi chiêu dịch chuyển</WarpedObelisk_Abductor.comps.CompObeliskTriggerInteractor.onCooldownString>
+
+  <!-- EN: corrupted obelisk -->
+  <WarpedObelisk_Duplicator.label>trụ tâm linh tha hóa</WarpedObelisk_Duplicator.label>
+  <!-- EN: A large metallic pillar that emanates a putrid psychic energy. The pillar hums ominously and appears to be increasing in activity. It's not clear what will happen when it reaches its full capacity.\n\nYou can send colonists to suppress the obelisk to prevent it from activating. You can also mark the obelisk for study to try to learn its purpose and perhaps make use of it.\n\nYou can attack the obelisk to destroy it, but doing so may unleash unnatural and dangerous phenomena. -->
+  <WarpedObelisk_Duplicator.description>Một trụ kim loại lớn tỏa ra nguồn năng lượng tâm linh hôi thối. Cây trụ ngân lên âm âm đầy điềm gở và có vẻ đang ngày càng gia tăng hoạt động. Vẫn chưa rõ chuyện gì sẽ xảy ra khi nó đạt đến công suất tối đa.\n\nBạn có thể cử dân thuộc địa đến chế ngự trụ tâm linh để ngăn nó tự kích hoạt. Bạn cũng có thể đánh dấu trụ tâm linh để nghiên cứu nhằm tìm hiểu mục đích của nó và có lẽ tận dụng được nó.\n\nBạn có thể tấn công để phá hủy trụ tâm linh, nhưng làm vậy có thể giải phóng những hiện tượng dị thường và nguy hiểm.</WarpedObelisk_Duplicator.description>
+  <!-- EN: Obelisk study progress -->
+  <WarpedObelisk_Duplicator.comps.CompStudyUnlocks.studyNotes.0.label>Tiến độ nghiên cứu trụ tâm linh</WarpedObelisk_Duplicator.comps.CompStudyUnlocks.studyNotes.0.label>
+  <!-- EN: Investigation of the obelisk has revealed some information. It is an archotechnological device that seems to interact with organic creatures at a distance. It is probably a piece of a much larger archotech structure that was destroyed or broken apart long ago. The machinery at its core is inhumanly complex and frighteningly powerful. Its purpose and method of action remain totally mysterious.\n\nIf not suppressed, its activity level will increase over time. You can't tell what will happen when the device fully activates. -->
+  <WarpedObelisk_Duplicator.comps.CompStudyUnlocks.studyNotes.0.text>Cuộc điều tra trụ tâm linh đã hé lộ một số thông tin. Đây là một thiết bị công nghệ Archotech dường như có khả năng tương tác từ xa với các sinh vật hữu cơ. Nó có thể là một mảnh vỡ của một công trình Archotech lớn hơn nhiều đã bị phá hủy hoặc vỡ nát từ rất lâu trước đây. Bộ máy bên trong lõi của nó phức tạp đến mức phi nhân tính và mạnh mẽ một cách đáng sợ. Mục đích cũng như cơ chế hoạt động của nó vẫn hoàn toàn bí ẩn.\n\nNếu không bị chế ngự, mức độ hoạt động của nó sẽ tăng dần theo thời gian. Không thể lường trước chuyện gì sẽ xảy ra khi thiết bị này kích hoạt hoàn toàn.</WarpedObelisk_Duplicator.comps.CompStudyUnlocks.studyNotes.0.text>
+  <!-- EN: Obelisk study progress -->
+  <WarpedObelisk_Duplicator.comps.CompStudyUnlocks.studyNotes.1.label>Tiến độ nghiên cứu trụ tâm linh</WarpedObelisk_Duplicator.comps.CompStudyUnlocks.studyNotes.1.label>
+  <!-- EN: You've learned more about the obelisk. The device has the power to duplicate intelligent creatures. In theory, it can produce duplicates without limit.\n\nThe obelisk appears damaged and unstable, so its energy level rises unless suppressed. If it were to fully activate, it would go into a duplication loop, chaotically pumping out a large number of flawed human duplicates.\n\n{PAWN_nameDef} thinks that it may be possible to safely shut down the obelisk but this will need significantly more study.\n\nYou can now intentionally provoke a response from the corrupted obelisk. -->
+  <WarpedObelisk_Duplicator.comps.CompStudyUnlocks.studyNotes.1.text>Bạn đã hiểu thêm về khối trụ tâm linh này. Thiết bị sở hữu sức mạnh nhân bản các sinh vật có trí tuệ. Về mặt lý thuyết, nó có thể tạo ra các bản sao không giới hạn.\n\nKhối trụ tâm linh có vẻ đã bị hư hại và mất ổn định, nên mức năng lượng của nó sẽ tăng lên trừ khi được chế ngự. Nếu kích hoạt hoàn toàn, nó sẽ rơi vào vòng lặp nhân bản, tuôn ra một cách hỗn loạn hàng loạt bản sao con người khiếm khuyết.\n\n{PAWN_nameDef} cho rằng có thể tắt an toàn khối trụ tâm linh này nhưng việc đó sẽ cần nghiên cứu sâu hơn đáng kể.\n\nGiờ đây bạn có thể chủ động kích thích phản ứng từ trụ tâm linh tha hóa.</WarpedObelisk_Duplicator.comps.CompStudyUnlocks.studyNotes.1.text>
+  <!-- EN: Obelisk study complete -->
+  <WarpedObelisk_Duplicator.comps.CompStudyUnlocks.studyNotes.2.label>Hoàn thành nghiên cứu trụ tâm linh</WarpedObelisk_Duplicator.comps.CompStudyUnlocks.studyNotes.2.label>
+  <!-- EN: {PAWN_nameDef} has completed {PAWN_possessive} investigation of the corrupted obelisk. {PAWN_pronoun} has discovered a method for safely deactivating the obelisk using shards of archotechnology.\n\nYou can no longer study the obelisk after deactivating it. -->
+  <WarpedObelisk_Duplicator.comps.CompStudyUnlocks.studyNotes.2.text>{PAWN_nameDef} đã hoàn tất cuộc điều tra {PAWN_possessive} về trụ tâm linh tha hóa. {PAWN_pronoun} đã tìm ra phương pháp vô hiệu hóa an toàn khối trụ tâm linh bằng các mảnh vỡ công nghệ Archotech.\n\nBạn không thể tiếp tục nghiên cứu trụ tâm linh sau khi đã vô hiệu hóa nó.</WarpedObelisk_Duplicator.comps.CompStudyUnlocks.studyNotes.2.text>
+  <!-- EN: Provoke the obelisk into duplicating a willing person. -->
+  <WarpedObelisk_Duplicator.comps.CompObeliskTriggerInteractor.activateDescString>Kích thích trụ tâm linh nhân bản một người tự nguyện.</WarpedObelisk_Duplicator.comps.CompObeliskTriggerInteractor.activateDescString>
+  <!-- EN: Duplicate... -->
+  <WarpedObelisk_Duplicator.comps.CompObeliskTriggerInteractor.activateLabelString>Nhân bản...</WarpedObelisk_Duplicator.comps.CompObeliskTriggerInteractor.activateLabelString>
+  <!-- EN: triggering obelisk duplication: {1}s -->
+  <WarpedObelisk_Duplicator.comps.CompObeliskTriggerInteractor.activatingString>đang kích hoạt nhân bản trụ tâm linh: {1} giây</WarpedObelisk_Duplicator.comps.CompObeliskTriggerInteractor.activatingString>
+  <!-- EN: triggering obelisk duplication -->
+  <WarpedObelisk_Duplicator.comps.CompObeliskTriggerInteractor.activatingStringPending>đang kích hoạt nhân bản trụ tâm linh</WarpedObelisk_Duplicator.comps.CompObeliskTriggerInteractor.activatingStringPending>
+  <!-- EN: Choose who should do this -->
+  <WarpedObelisk_Duplicator.comps.CompObeliskTriggerInteractor.guiLabelString>Chọn người thực hiện</WarpedObelisk_Duplicator.comps.CompObeliskTriggerInteractor.guiLabelString>
+  <!-- EN: Trigger duplication -->
+  <WarpedObelisk_Duplicator.comps.CompObeliskTriggerInteractor.jobString>Kích hoạt nhân bản</WarpedObelisk_Duplicator.comps.CompObeliskTriggerInteractor.jobString>
+  <!-- EN: The corrupted obelisk is ready to use again. -->
+  <WarpedObelisk_Duplicator.comps.CompObeliskTriggerInteractor.messageCooldownEnded>Trụ tâm linh tha hóa đã sẵn sàng để sử dụng lại.</WarpedObelisk_Duplicator.comps.CompObeliskTriggerInteractor.messageCooldownEnded>
+  <!-- EN: Duplication cooldown -->
+  <WarpedObelisk_Duplicator.comps.CompObeliskTriggerInteractor.onCooldownString>Hồi chiêu nhân bản</WarpedObelisk_Duplicator.comps.CompObeliskTriggerInteractor.onCooldownString>
+  <!-- EN: Permanently and safely disable the corrupted obelisk. This will prevent it from activating, and from being studied further.\n\nRequires 2 shards. -->
+  <WarpedObelisk_Duplicator.comps.CompObeliskDeactivationInteractor.activateDescString>Vô hiệu hóa vĩnh viễn và an toàn trụ tâm linh tha hóa. Việc này sẽ ngăn nó tự kích hoạt và không thể nghiên cứu thêm được nữa.\n\nCần 2 mảnh vỡ.</WarpedObelisk_Duplicator.comps.CompObeliskDeactivationInteractor.activateDescString>
+  <!-- EN: Deactivate... -->
+  <WarpedObelisk_Duplicator.comps.CompObeliskDeactivationInteractor.activateLabelString>Vô hiệu hóa...</WarpedObelisk_Duplicator.comps.CompObeliskDeactivationInteractor.activateLabelString>
+  <!-- EN: deactivating obelisk: {1}s -->
+  <WarpedObelisk_Duplicator.comps.CompObeliskDeactivationInteractor.activatingString>đang vô hiệu hóa trụ tâm linh: {1} giây</WarpedObelisk_Duplicator.comps.CompObeliskDeactivationInteractor.activatingString>
+  <!-- EN: deactivating obelisk -->
+  <WarpedObelisk_Duplicator.comps.CompObeliskDeactivationInteractor.activatingStringPending>đang vô hiệu hóa trụ tâm linh</WarpedObelisk_Duplicator.comps.CompObeliskDeactivationInteractor.activatingStringPending>
+  <!-- EN: Choose who should do this -->
+  <WarpedObelisk_Duplicator.comps.CompObeliskDeactivationInteractor.guiLabelString>Chọn người thực hiện</WarpedObelisk_Duplicator.comps.CompObeliskDeactivationInteractor.guiLabelString>
+  <!-- EN: Deactivate obelisk -->
+  <WarpedObelisk_Duplicator.comps.CompObeliskDeactivationInteractor.jobString>Vô hiệu hóa trụ tâm linh</WarpedObelisk_Duplicator.comps.CompObeliskDeactivationInteractor.jobString>
+  <!-- EN: {PAWN_nameDef} has successfully deactivated the obelisk. -->
+  <WarpedObelisk_Duplicator.comps.CompObeliskDeactivationInteractor.messageCompletedString>{PAWN_nameDef} đã vô hiệu hóa thành công trụ tâm linh.</WarpedObelisk_Duplicator.comps.CompObeliskDeactivationInteractor.messageCompletedString>
+
+  <!-- EN: warped obelisk -->
+  <WarpedObelisk_Labyrinth.label>trụ tâm linh biến dạng</WarpedObelisk_Labyrinth.label>
+  <!-- EN: A large metallic pillar that emanates a psychic energy. It can be activated to return home. -->
+  <WarpedObelisk_Labyrinth.description>Một trụ kim loại lớn tỏa ra năng lượng tâm linh. Có thể kích hoạt nó để quay trở về nhà.</WarpedObelisk_Labyrinth.description>
+  <!-- EN: Activate the obelisk. -->
+  <WarpedObelisk_Labyrinth.comps.CompObelisk_Labyrinth.activateDescString>Kích hoạt trụ tâm linh.</WarpedObelisk_Labyrinth.comps.CompObelisk_Labyrinth.activateDescString>
+  <!-- EN: Activate... -->
+  <WarpedObelisk_Labyrinth.comps.CompObelisk_Labyrinth.activateLabelString>Kích hoạt...</WarpedObelisk_Labyrinth.comps.CompObelisk_Labyrinth.activateLabelString>
+  <!-- EN: activating obelisk: {1}s -->
+  <WarpedObelisk_Labyrinth.comps.CompObelisk_Labyrinth.activatingString>đang kích hoạt trụ tâm linh: {1} giây</WarpedObelisk_Labyrinth.comps.CompObelisk_Labyrinth.activatingString>
+  <!-- EN: activating obelisk -->
+  <WarpedObelisk_Labyrinth.comps.CompObelisk_Labyrinth.activatingStringPending>đang kích hoạt trụ tâm linh</WarpedObelisk_Labyrinth.comps.CompObelisk_Labyrinth.activatingStringPending>
+  <!-- EN: Choose who should do this -->
+  <WarpedObelisk_Labyrinth.comps.CompObelisk_Labyrinth.guiLabelString>Chọn người thực hiện</WarpedObelisk_Labyrinth.comps.CompObelisk_Labyrinth.guiLabelString>
+  <!-- EN: Activate obelisk -->
+  <WarpedObelisk_Labyrinth.comps.CompObelisk_Labyrinth.jobString>Kích hoạt trụ tâm linh</WarpedObelisk_Labyrinth.comps.CompObelisk_Labyrinth.jobString>
+  <!-- EN: The obelisk has begun to activate. -->
+  <WarpedObelisk_Labyrinth.comps.CompObelisk_Labyrinth.messageActivating>Trụ tâm linh đã bắt đầu kích hoạt.</WarpedObelisk_Labyrinth.comps.CompObelisk_Labyrinth.messageActivating>
+
+  <!-- EN: twisted obelisk -->
+  <WarpedObelisk_Mutator.label>trụ tâm linh vặn xoắn</WarpedObelisk_Mutator.label>
+  <!-- EN: A large metallic pillar that emanates a putrid psychic energy. The pillar hums ominously and appears to be increasing in activity. It's not clear what will happen when it reaches its full capacity.\n\nYou can send colonists to suppress the obelisk to prevent it from activating. You can also mark the obelisk for study to try to learn its purpose and perhaps make use of it.\n\nYou can attack the obelisk to destroy it, but doing so may unleash unnatural and dangerous phenomena. -->
+  <WarpedObelisk_Mutator.description>Một trụ kim loại lớn tỏa ra nguồn năng lượng tâm linh hôi thối. Cây trụ ngân lên âm âm đầy điềm gở và có vẻ đang ngày càng gia tăng hoạt động. Vẫn chưa rõ chuyện gì sẽ xảy ra khi nó đạt đến công suất tối đa.\n\nBạn có thể cử dân thuộc địa đến chế ngự trụ tâm linh để ngăn nó tự kích hoạt. Bạn cũng có thể đánh dấu trụ tâm linh để nghiên cứu nhằm tìm hiểu mục đích của nó và có lẽ tận dụng được nó.\n\nBạn có thể tấn công để phá hủy trụ tâm linh, nhưng làm vậy có thể giải phóng những hiện tượng dị thường và nguy hiểm.</WarpedObelisk_Mutator.description>
+  <!-- EN: Obelisk study progress -->
+  <WarpedObelisk_Mutator.comps.CompStudyUnlocks.studyNotes.0.label>Tiến độ nghiên cứu trụ tâm linh</WarpedObelisk_Mutator.comps.CompStudyUnlocks.studyNotes.0.label>
+  <!-- EN: Investigation of the obelisk has revealed some information. It is an archotechnological device that seems to interact with organic creatures at a distance. It is probably a piece of a much larger archotech structure that was destroyed or broken apart long ago. The machinery at its core is inhumanly complex and frighteningly powerful. Its purpose and method of action remain totally mysterious.\n\nIf not suppressed, its activity level will increase over time. You can't tell what will happen when the device fully activates. -->
+  <WarpedObelisk_Mutator.comps.CompStudyUnlocks.studyNotes.0.text>Cuộc điều tra trụ tâm linh đã hé lộ một số thông tin. Đây là một thiết bị công nghệ Archotech dường như có khả năng tương tác từ xa với các sinh vật hữu cơ. Nó có thể là một mảnh vỡ của một công trình Archotech lớn hơn nhiều đã bị phá hủy hoặc vỡ nát từ rất lâu trước đây. Bộ máy bên trong lõi của nó phức tạp đến mức phi nhân tính và mạnh mẽ một cách đáng sợ. Mục đích cũng như cơ chế hoạt động của nó vẫn hoàn toàn bí ẩn.\n\nNếu không bị chế ngự, mức độ hoạt động của nó sẽ tăng dần theo thời gian. Không thể lường trước chuyện gì sẽ xảy ra khi thiết bị này kích hoạt hoàn toàn.</WarpedObelisk_Mutator.comps.CompStudyUnlocks.studyNotes.0.text>
+  <!-- EN: Obelisk study progress -->
+  <WarpedObelisk_Mutator.comps.CompStudyUnlocks.studyNotes.1.label>Tiến độ nghiên cứu trụ tâm linh</WarpedObelisk_Mutator.comps.CompStudyUnlocks.studyNotes.1.label>
+  <!-- EN: You've learned more about the obelisk. It is an archotech machine that transforms flesh creatures into different forms. The device is damaged, so the new forms would be chaotic and unstable - a person or animal so transformed would become something totally unrecognizable.\n\nThe obelisk's energy level rises unless suppressed. If it fully activates, it could transform an endless number of creatures, creating a nightmarish horde of flesh mutants.\n\n{PAWN_nameDef} thinks that it may be possible to safely shut down the obelisk but this will need significantly more study.\n\nYou can now intentionally provoke a response from the twisted obelisk. -->
+  <WarpedObelisk_Mutator.comps.CompStudyUnlocks.studyNotes.1.text>Bạn đã hiểu thêm về khối trụ tâm linh này. Nó là một cỗ máy Archotech có khả năng biến đổi các sinh vật bằng thịt sang nhiều hình hài khác nhau. Thiết bị đã bị hư hại, nên những hình hài mới sẽ hỗn loạn và bất ổn - con người hay động vật bị biến đổi như vậy sẽ trở thành thứ gì đó hoàn toàn không thể nhận dạng được.\n\nMức năng lượng của trụ tâm linh sẽ tăng lên trừ khi được chế ngự. Nếu kích hoạt hoàn toàn, nó có thể biến đổi vô số sinh vật, tạo ra một bầy dị nhân thịt đầy ác mộng.\n\n{PAWN_nameDef} cho rằng có thể tắt an toàn khối trụ tâm linh này nhưng việc đó sẽ cần nghiên cứu sâu hơn đáng kể.\n\nGiờ đây bạn có thể chủ động kích thích phản ứng từ trụ tâm linh vặn xoắn.</WarpedObelisk_Mutator.comps.CompStudyUnlocks.studyNotes.1.text>
+  <!-- EN: Obelisk study complete -->
+  <WarpedObelisk_Mutator.comps.CompStudyUnlocks.studyNotes.2.label>Hoàn thành nghiên cứu trụ tâm linh</WarpedObelisk_Mutator.comps.CompStudyUnlocks.studyNotes.2.label>
+  <!-- EN: {PAWN_nameDef} has completed {PAWN_possessive} investigation of the twisted obelisk. {PAWN_pronoun} has discovered a method for safely deactivating the obelisk using shards of archotechnology.\n\nYou can no longer study the obelisk after deactivating it. -->
+  <WarpedObelisk_Mutator.comps.CompStudyUnlocks.studyNotes.2.text>{PAWN_nameDef} đã hoàn tất cuộc điều tra {PAWN_possessive} về trụ tâm linh vặn xoắn. {PAWN_pronoun} đã tìm ra phương pháp vô hiệu hóa an toàn khối trụ tâm linh bằng các mảnh vỡ công nghệ Archotech.\n\nBạn không thể tiếp tục nghiên cứu trụ tâm linh sau khi đã vô hiệu hóa nó.</WarpedObelisk_Mutator.comps.CompStudyUnlocks.studyNotes.2.text>
+  <!-- EN: Induce rapid cellular growth in a person causing them to grow a tentacle or fleshmass organ. -->
+  <WarpedObelisk_Mutator.comps.CompObeliskTriggerInteractor.activateDescString>Kích thích sự phát triển tế bào nhanh chóng ở một người, khiến họ mọc ra xúc tu hoặc cơ quan khối thịt.</WarpedObelisk_Mutator.comps.CompObeliskTriggerInteractor.activateDescString>
+  <!-- EN: Mutate... -->
+  <WarpedObelisk_Mutator.comps.CompObeliskTriggerInteractor.activateLabelString>Biến dị...</WarpedObelisk_Mutator.comps.CompObeliskTriggerInteractor.activateLabelString>
+  <!-- EN: triggering obelisk mutation: {1}s -->
+  <WarpedObelisk_Mutator.comps.CompObeliskTriggerInteractor.activatingString>đang kích hoạt biến dị trụ tâm linh: {1} giây</WarpedObelisk_Mutator.comps.CompObeliskTriggerInteractor.activatingString>
+  <!-- EN: triggering obelisk mutation -->
+  <WarpedObelisk_Mutator.comps.CompObeliskTriggerInteractor.activatingStringPending>đang kích hoạt biến dị trụ tâm linh</WarpedObelisk_Mutator.comps.CompObeliskTriggerInteractor.activatingStringPending>
+  <!-- EN: Choose who should do this -->
+  <WarpedObelisk_Mutator.comps.CompObeliskTriggerInteractor.guiLabelString>Chọn người thực hiện</WarpedObelisk_Mutator.comps.CompObeliskTriggerInteractor.guiLabelString>
+  <!-- EN: Trigger mutation -->
+  <WarpedObelisk_Mutator.comps.CompObeliskTriggerInteractor.jobString>Kích hoạt biến dị</WarpedObelisk_Mutator.comps.CompObeliskTriggerInteractor.jobString>
+  <!-- EN: {PAWN_nameDef} has successfully triggered obelisk mutation. -->
+  <WarpedObelisk_Mutator.comps.CompObeliskTriggerInteractor.messageCompletedString>{PAWN_nameDef} đã kích hoạt thành công biến dị của trụ tâm linh.</WarpedObelisk_Mutator.comps.CompObeliskTriggerInteractor.messageCompletedString>
+  <!-- EN: The twisted obelisk is ready to use again. -->
+  <WarpedObelisk_Mutator.comps.CompObeliskTriggerInteractor.messageCooldownEnded>Trụ tâm linh vặn xoắn đã sẵn sàng để sử dụng lại.</WarpedObelisk_Mutator.comps.CompObeliskTriggerInteractor.messageCooldownEnded>
+  <!-- EN: Mutation cooldown -->
+  <WarpedObelisk_Mutator.comps.CompObeliskTriggerInteractor.onCooldownString>Hồi chiêu biến dị</WarpedObelisk_Mutator.comps.CompObeliskTriggerInteractor.onCooldownString>
+  <!-- EN: Permanently and safely disable the twisted obelisk. This will prevent it from activating and being studied further.\n\nRequires 2 shards. -->
+  <WarpedObelisk_Mutator.comps.CompObeliskDeactivationInteractor.activateDescString>Vô hiệu hóa vĩnh viễn và an toàn trụ tâm linh vặn xoắn. Việc này sẽ ngăn nó tự kích hoạt và không thể nghiên cứu thêm được nữa.\n\nCần 2 mảnh vỡ.</WarpedObelisk_Mutator.comps.CompObeliskDeactivationInteractor.activateDescString>
+  <!-- EN: Deactivate... -->
+  <WarpedObelisk_Mutator.comps.CompObeliskDeactivationInteractor.activateLabelString>Vô hiệu hóa...</WarpedObelisk_Mutator.comps.CompObeliskDeactivationInteractor.activateLabelString>
+  <!-- EN: deactivating obelisk: {1}s -->
+  <WarpedObelisk_Mutator.comps.CompObeliskDeactivationInteractor.activatingString>đang vô hiệu hóa trụ tâm linh: {1} giây</WarpedObelisk_Mutator.comps.CompObeliskDeactivationInteractor.activatingString>
+  <!-- EN: deactivating obelisk -->
+  <WarpedObelisk_Mutator.comps.CompObeliskDeactivationInteractor.activatingStringPending>đang vô hiệu hóa trụ tâm linh</WarpedObelisk_Mutator.comps.CompObeliskDeactivationInteractor.activatingStringPending>
+  <!-- EN: Choose who should do this -->
+  <WarpedObelisk_Mutator.comps.CompObeliskDeactivationInteractor.guiLabelString>Chọn người thực hiện</WarpedObelisk_Mutator.comps.CompObeliskDeactivationInteractor.guiLabelString>
+  <!-- EN: Deactivate obelisk -->
+  <WarpedObelisk_Mutator.comps.CompObeliskDeactivationInteractor.jobString>Vô hiệu hóa trụ tâm linh</WarpedObelisk_Mutator.comps.CompObeliskDeactivationInteractor.jobString>
+  <!-- EN: {PAWN_nameDef} has successfully deactivated the obelisk. -->
+  <WarpedObelisk_Mutator.comps.CompObeliskDeactivationInteractor.messageCompletedString>{PAWN_nameDef} đã vô hiệu hóa thành công trụ tâm linh.</WarpedObelisk_Mutator.comps.CompObeliskDeactivationInteractor.messageCompletedString>
+  
+</LanguageData>

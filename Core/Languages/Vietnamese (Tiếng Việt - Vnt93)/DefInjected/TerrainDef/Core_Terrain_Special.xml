@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+<!-- EN: ancient bridge -->
+  <AncientBridge.label>cầu cổ đại</AncientBridge.label>
+  <!-- EN: An ancient bridge made of wood. You can build light structures on bridges, but be careful - bridges are fragile. If a bridge falls, buildings on top of it fall as well. -->
+  <AncientBridge.description>Một cây cầu cổ đại làm bằng gỗ. Bạn có thể xây các công trình nhẹ trên cầu, nhưng hãy cẩn thận — cầu rất mỏng manh. Nếu cầu sập, các công trình nằm phía trên cũng sẽ sập theo.</AncientBridge.description>
+
+  <!-- EN: ancient concrete -->
+  <AncientConcrete.label>bê tông cổ đại</AncientConcrete.label>
+  <!-- EN: Ancient concrete flooring. -->
+  <AncientConcrete.description>Sàn bê tông cổ đại.</AncientConcrete.description>
+
+  <!-- EN: ancient tile -->
+  <AncientTile.label>gạch cổ đại</AncientTile.label>
+  <!-- EN: Ancient metal tiles. -->
+  <AncientTile.description>Gạch kim loại cổ đại.</AncientTile.description>
+
+  <!-- EN: ancient wood floor -->
+  <AncientWoodPlankFloor.label>sàn gỗ cổ đại</AncientWoodPlankFloor.label>
+
+  <!-- EN: underwall -->
+  <Underwall.label>dưới tường</Underwall.label>
+  
+</LanguageData>

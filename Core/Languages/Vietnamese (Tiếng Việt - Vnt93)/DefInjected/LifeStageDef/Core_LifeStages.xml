@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+<!-- EN: adult -->
+  <AnimalAdult.label>trưởng thành</AnimalAdult.label>
+  <!-- EN: baby -->
+  <AnimalBaby.label>sơ sinh</AnimalBaby.label>
+  <!-- EN: baby -->
+  <AnimalBabyTiny.label>sơ sinh</AnimalBabyTiny.label>
+  <!-- EN: juvenile -->
+  <AnimalJuvenile.label>non trẻ</AnimalJuvenile.label>
+  <!-- EN: adult -->
+  <EusocialInsectAdult.label>trưởng thành</EusocialInsectAdult.label>
+  <!-- EN: immature -->
+  <EusocialInsectJuvenile.label>chưa trưởng thành</EusocialInsectJuvenile.label>
+  <!-- EN: larva -->
+  <EusocialInsectLarva.label>ấu trùng</EusocialInsectLarva.label>
+  <!-- EN: adult -->
+  <HumanlikeAdult.label>trưởng thành</HumanlikeAdult.label>
+  <!-- EN: baby -->
+  <HumanlikeBaby.label>trẻ sơ sinh</HumanlikeBaby.label>
+  <!-- EN: Mood represents how happy or stressed someone is. Babies with low mood are more likely to cry, while babies with a high mood are more likely to giggle. -->
+  <HumanlikeBaby.customMoodTipString>Tâm trạng thể hiện mức độ vui vẻ hay căng thẳng của một người. Trẻ sơ sinh có tâm trạng thấp sẽ dễ khóc hơn, trong khi trẻ sơ sinh có tâm trạng cao sẽ dễ cười khúc khích hơn.</HumanlikeBaby.customMoodTipString>
+  <!-- EN: child -->
+  <HumanlikeChild.label>trẻ em</HumanlikeChild.label>
+  <!-- EN: teenager -->
+  <HumanlikeTeenager.label>thiếu niên</HumanlikeTeenager.label>
+  <!-- EN: teenage -->
+  <HumanlikeTeenager.adjective>thiếu niên</HumanlikeTeenager.adjective>
+  <!-- EN: fully-formed -->
+  <MechanoidFullyFormed.label>thể hoàn chỉnh</MechanoidFullyFormed.label>
+  
+</LanguageData>

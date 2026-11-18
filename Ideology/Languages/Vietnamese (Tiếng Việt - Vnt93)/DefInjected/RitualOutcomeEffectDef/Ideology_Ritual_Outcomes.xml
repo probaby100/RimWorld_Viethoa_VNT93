@@ -1,0 +1,571 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+<!-- EN: Depending on ritual quality, participants will get between {MINMOOD} and {MAXMOOD} mood for {MOODDAYS} days. -->
+  <AttendedFuneral.description>Tùy thuộc vào chất lượng nghi lễ, những người tham dự sẽ nhận từ {MINMOOD} đến {MAXMOOD} điểm tâm trạng trong {MOODDAYS} ngày.</AttendedFuneral.description>
+  <!-- EN: moral guide present -->
+  <AttendedFuneral.comps.0.label>có người dẫn dắt đạo đức tham dự</AttendedFuneral.comps.0.label>
+  <!-- EN: participant count -->
+  <AttendedFuneral.comps.1.label>số lượng người tham dự</AttendedFuneral.comps.1.label>
+  <!-- EN: Terrible -->
+  <AttendedFuneral.outcomeChances.0.label>Tệ hại</AttendedFuneral.outcomeChances.0.label>
+  <!-- EN: The {0} was a terrible! Everyone felt insulted for having had to endure it. -->
+  <AttendedFuneral.outcomeChances.0.description>Buổi {0} thật tệ hại! Mọi người đều cảm thấy bị xúc phạm khi phải chịu đựng nó.</AttendedFuneral.outcomeChances.0.description>
+  <!-- EN: Lackluster -->
+  <AttendedFuneral.outcomeChances.1.label>Nhạt nhòa</AttendedFuneral.outcomeChances.1.label>
+  <!-- EN: The {0} was lackluster. The speech was long-winded and failed to resolve any emotions. -->
+  <AttendedFuneral.outcomeChances.1.description>Buổi {0} thật nhạt nhòa. Bài phát biểu dài dòng lê thê và chẳng giải tỏa được cảm xúc nào.</AttendedFuneral.outcomeChances.1.description>
+  <!-- EN: Good -->
+  <AttendedFuneral.outcomeChances.2.label>Tốt</AttendedFuneral.outcomeChances.2.label>
+  <!-- EN: The {0} was good. The speaker's final words provided a path for everyone move on. -->
+  <AttendedFuneral.outcomeChances.2.description>Buổi {0} diễn ra tốt đẹp. Những lời sau cùng của người diễn thuyết đã mở ra lối đi giúp mọi người bước tiếp.</AttendedFuneral.outcomeChances.2.description>
+  <!-- EN: Heartwarming -->
+  <AttendedFuneral.outcomeChances.3.label>Ấm lòng</AttendedFuneral.outcomeChances.3.label>
+  <!-- EN: The {0} was heartwarming. The speech was captivating and heartfelt, and everyone came away focused on good memories. -->
+  <AttendedFuneral.outcomeChances.3.description>Buổi {0} thật ấm lòng. Bài phát biểu chân thành và đầy sức lay động, khiến ai nấy ra về đều đọng lại những ký ức đẹp.</AttendedFuneral.outcomeChances.3.description>
+
+  <!-- EN: Depending on ritual quality, participants will get between {MINMOOD} and {MAXMOOD} mood for {MOODDAYS} days. -->
+  <AttendedFuneralNoCorpse.description>Tùy thuộc vào chất lượng nghi lễ, những người tham dự sẽ nhận từ {MINMOOD} đến {MAXMOOD} điểm tâm trạng trong {MOODDAYS} ngày.</AttendedFuneralNoCorpse.description>
+  <!-- EN: moral guide present -->
+  <AttendedFuneralNoCorpse.comps.0.label>có người dẫn dắt đạo đức tham dự</AttendedFuneralNoCorpse.comps.0.label>
+  <!-- EN: participant count -->
+  <AttendedFuneralNoCorpse.comps.1.label>số lượng người tham dự</AttendedFuneralNoCorpse.comps.1.label>
+  <!-- EN: Terrible -->
+  <AttendedFuneralNoCorpse.outcomeChances.0.label>Tệ hại</AttendedFuneralNoCorpse.outcomeChances.0.label>
+  <!-- EN: The {0} was a terrible! Everyone felt insulted for having had to endure it. -->
+  <AttendedFuneralNoCorpse.outcomeChances.0.description>Buổi {0} thật tệ hại! Mọi người đều cảm thấy bị xúc phạm khi phải chịu đựng nó.</AttendedFuneralNoCorpse.outcomeChances.0.description>
+  <!-- EN: Lackluster -->
+  <AttendedFuneralNoCorpse.outcomeChances.1.label>Nhạt nhòa</AttendedFuneralNoCorpse.outcomeChances.1.label>
+  <!-- EN: The {0} was lackluster. The speech was long-winded and failed to resolve any emotions. -->
+  <AttendedFuneralNoCorpse.outcomeChances.1.description>Buổi {0} thật nhạt nhòa. Bài phát biểu dài dòng lê thê và chẳng giải tỏa được cảm xúc nào.</AttendedFuneralNoCorpse.outcomeChances.1.description>
+  <!-- EN: Good -->
+  <AttendedFuneralNoCorpse.outcomeChances.2.label>Tốt</AttendedFuneralNoCorpse.outcomeChances.2.label>
+  <!-- EN: The {0} was good. The speaker's final words provided a path for everyone move on. -->
+  <AttendedFuneralNoCorpse.outcomeChances.2.description>Buổi {0} diễn ra tốt đẹp. Những lời sau cùng của người diễn thuyết đã mở ra lối đi giúp mọi người bước tiếp.</AttendedFuneralNoCorpse.outcomeChances.2.description>
+  <!-- EN: Heartwarming -->
+  <AttendedFuneralNoCorpse.outcomeChances.3.label>Ấm lòng</AttendedFuneralNoCorpse.outcomeChances.3.label>
+  <!-- EN: The {0} was heartwarming. The speech was captivating and heartfelt, and everyone came away focused on good memories. -->
+  <AttendedFuneralNoCorpse.outcomeChances.3.description>Buổi {0} thật ấm lòng. Bài phát biểu chân thành và đầy sức lay động, khiến ai nấy ra về đều đọng lại những ký ức đẹp.</AttendedFuneralNoCorpse.outcomeChances.3.description>
+
+  <!-- EN: Depending on ritual quality, participants will get between {MINMOOD} and {MAXMOOD} mood for {MOODDAYS} days. -->
+  <BlindingCeremony.description>Tùy thuộc vào chất lượng nghi lễ, những người tham dự sẽ nhận từ {MINMOOD} đến {MAXMOOD} điểm tâm trạng trong {MOODDAYS} ngày.</BlindingCeremony.description>
+  <!-- EN: moral guide present -->
+  <BlindingCeremony.comps.2.label>có người dẫn dắt đạo đức tham dự</BlindingCeremony.comps.2.label>
+  <!-- EN: participant count -->
+  <BlindingCeremony.comps.3.label>số lượng người tham dự</BlindingCeremony.comps.3.label>
+  <!-- EN: started at altar -->
+  <BlindingCeremony.comps.4.label>bắt đầu tại bàn thờ</BlindingCeremony.comps.4.label>
+  <!-- EN: an altar -->
+  <BlindingCeremony.comps.4.expectedThingLabelTip>một bàn thờ</BlindingCeremony.comps.4.expectedThingLabelTip>
+  <!-- EN: If the {0} is satisfying, the blinded person might get a psylink upgrade or unlock new psychic powers. -->
+  <BlindingCeremony.extraPredictedOutcomeDescriptions.0>Nếu buổi {0} đạt mức hài lòng, người bị làm mù có thể được nâng cấp liên kết tâm linh hoặc mở khóa các kỹ năng tâm linh mới.</BlindingCeremony.extraPredictedOutcomeDescriptions.0>
+  <!-- EN: Terrible -->
+  <BlindingCeremony.outcomeChances.0.label>Tệ hại</BlindingCeremony.outcomeChances.0.label>
+  <!-- EN: The {0} was terrible! The speech was stuttering and incoherent. The blinding technique was botched. Everyone was waiting for it to end. -->
+  <BlindingCeremony.outcomeChances.0.description>Buổi {0} thật tệ hại! Bài phát biểu lắp bắp và lộn xộn. Kỹ thuật làm mù thì vụng về hỏng bét. Ai nấy chỉ mong nó chóng kết thúc.</BlindingCeremony.outcomeChances.0.description>
+  <!-- EN: Boring -->
+  <BlindingCeremony.outcomeChances.1.label>Nhàm chán</BlindingCeremony.outcomeChances.1.label>
+  <!-- EN: The {0} was boring. The speech was repetitive and the blinding technique was noticeably flawed. It just didn't feel dignified. -->
+  <BlindingCeremony.outcomeChances.1.description>Buổi {0} thật nhàm chán. Bài phát biểu lặp đi lặp lại còn kỹ thuật làm mù lộ rõ sai sót. Chẳng tạo được chút trang nghiêm nào.</BlindingCeremony.outcomeChances.1.description>
+  <!-- EN: Satisfying -->
+  <BlindingCeremony.outcomeChances.2.label>Hài lòng</BlindingCeremony.outcomeChances.2.label>
+  <!-- EN: The {0} was satisfying. The speech felt meaningful, and the blinding technique was precise and dignified. -->
+  <BlindingCeremony.outcomeChances.2.description>Buổi {0} thật hài lòng. Bài phát biểu đầy ý nghĩa, còn thao tác làm mù diễn ra chuẩn xác và trang nghiêm.</BlindingCeremony.outcomeChances.2.description>
+  <!-- EN: The blinded person will get a psylink upgrade or unlock a new psychic power. -->
+  <BlindingCeremony.outcomeChances.2.potentialExtraOutcomeDesc>Người bị làm mù sẽ được nâng cấp liên kết tâm linh hoặc mở khóa một kỹ năng tâm linh mới.</BlindingCeremony.outcomeChances.2.potentialExtraOutcomeDesc>
+  <!-- EN: Spectacular -->
+  <BlindingCeremony.outcomeChances.3.label>Hoành tráng</BlindingCeremony.outcomeChances.3.label>
+  <!-- EN: The {0} was spectacular! The speech brought everyone to the edge of a frenzy just as the eye came out with a satisfying wet noise. -->
+  <BlindingCeremony.outcomeChances.3.description>Buổi {0} thật hoành tráng! Bài phát biểu đưa tất cả lên đến đỉnh điểm cuồng nhiệt đúng khoảnh khắc đôi mắt rời khỏi hốc cùng tiếng động ướt át đầy thỏa mãn.</BlindingCeremony.outcomeChances.3.description>
+  <!-- EN: The blinded person will get a psylink upgrade or unlock a new psychic power. -->
+  <BlindingCeremony.outcomeChances.3.potentialExtraOutcomeDesc>Người bị làm mù sẽ được nâng cấp liên kết tâm linh hoặc mở khóa một kỹ năng tâm linh mới.</BlindingCeremony.outcomeChances.3.potentialExtraOutcomeDesc>
+<!-- EN: Depending on ritual quality, participants will get between {MINMOOD} and {MAXMOOD} mood for {MOODDAYS} days. -->
+  <CelebratedDate.description>Tùy thuộc vào chất lượng nghi lễ, những người tham dự sẽ nhận từ {MINMOOD} đến {MAXMOOD} điểm tâm trạng trong {MOODDAYS} ngày.</CelebratedDate.description>
+  <!-- EN: leader present -->
+  <CelebratedDate.comps.2.label>có thủ lĩnh tham dự</CelebratedDate.comps.2.label>
+  <!-- EN: participant count -->
+  <CelebratedDate.comps.3.label>số lượng người tham dự</CelebratedDate.comps.3.label>
+  <!-- EN: started at altar -->
+  <CelebratedDate.comps.4.label>bắt đầu tại bàn thờ</CelebratedDate.comps.4.label>
+  <!-- EN: an altar -->
+  <CelebratedDate.comps.4.expectedThingLabelTip>một bàn thờ</CelebratedDate.comps.4.expectedThingLabelTip>
+  <!-- EN: Terrible -->
+  <CelebratedDate.outcomeChances.0.label>Tệ hại</CelebratedDate.outcomeChances.0.label>
+  <!-- EN: The {0} was terrible! Participants endured hours of jaw-clenching small talk while waiting for it to end. -->
+  <CelebratedDate.outcomeChances.0.description>Buổi {0} thật tệ hại! Những người tham dự phải chịu đựng hàng giờ trò chuyện gượng gạo trong khi chờ đợi nó chóng tàn.</CelebratedDate.outcomeChances.0.description>
+  <!-- EN: Boring -->
+  <CelebratedDate.outcomeChances.1.label>Nhàm chán</CelebratedDate.outcomeChances.1.label>
+  <!-- EN: The {0} was boring. Everyone felt too awkward to open up and laugh. -->
+  <CelebratedDate.outcomeChances.1.description>Buổi {0} thật nhàm chán. Mọi người đều cảm thấy quá ngượng ngùng để cởi mở và cười đùa.</CelebratedDate.outcomeChances.1.description>
+  <!-- EN: Fun -->
+  <CelebratedDate.outcomeChances.2.label>Vui vẻ</CelebratedDate.outcomeChances.2.label>
+  <!-- EN: The {0} was fun. Everyone appreciated the chance to relax and have fun together. -->
+  <CelebratedDate.outcomeChances.2.description>Buổi {0} thật vui vẻ. Mọi người đều trân trọng cơ hội được cùng nhau thư giãn và giải trí.</CelebratedDate.outcomeChances.2.description>
+  <!-- EN: Unforgettable -->
+  <CelebratedDate.outcomeChances.3.label>Khó quên</CelebratedDate.outcomeChances.3.label>
+  <!-- EN: The {0} was unforgettable! Everyone learned about each other and felt like a family. -->
+  <CelebratedDate.outcomeChances.3.description>Buổi {0} thật khó quên! Mọi người càng thêm thấu hiểu lẫn nhau và cảm thấy gắn bó như một gia đình.</CelebratedDate.outcomeChances.3.description>
+
+  <!-- EN: Depending on ritual quality, participants will get between {MINMOOD} and {MAXMOOD} mood for {MOODDAYS} days. -->
+  <CelebratedDate_Consumable.description>Tùy thuộc vào chất lượng nghi lễ, những người tham dự sẽ nhận từ {MINMOOD} đến {MAXMOOD} điểm tâm trạng trong {MOODDAYS} ngày.</CelebratedDate_Consumable.description>
+  <!-- EN: participant count -->
+  <CelebratedDate_Consumable.comps.0.label>số lượng người tham dự</CelebratedDate_Consumable.comps.0.label>
+  <!-- EN: room impressiveness -->
+  <CelebratedDate_Consumable.comps.1.label>độ ấn tượng của phòng</CelebratedDate_Consumable.comps.1.label>
+  <!-- EN: If the {0} is satisfying, one participant might gain an inspiration. -->
+  <CelebratedDate_Consumable.extraPredictedOutcomeDescriptions.0>Nếu buổi {0} diễn ra hài lòng, một người tham dự có thể nhận được cảm hứng.</CelebratedDate_Consumable.extraPredictedOutcomeDescriptions.0>
+  <!-- EN: Terrible -->
+  <CelebratedDate_Consumable.outcomeChances.0.label>Tệ hại</CelebratedDate_Consumable.outcomeChances.0.label>
+  <!-- EN: The {0} was terrible! Participants endured hours of jaw-clenching small talk while waiting for it to end. -->
+  <CelebratedDate_Consumable.outcomeChances.0.description>Buổi {0} thật tệ hại! Những người tham dự phải chịu đựng hàng giờ trò chuyện gượng gạo trong khi chờ đợi nó chóng tàn.</CelebratedDate_Consumable.outcomeChances.0.description>
+  <!-- EN: Boring -->
+  <CelebratedDate_Consumable.outcomeChances.1.label>Nhàm chán</CelebratedDate_Consumable.outcomeChances.1.label>
+  <!-- EN: The {0} was boring. Everyone felt too awkward to open up and laugh. -->
+  <CelebratedDate_Consumable.outcomeChances.1.description>Buổi {0} thật nhàm chán. Mọi người đều cảm thấy quá ngượng ngùng để cởi mở và cười đùa.</CelebratedDate_Consumable.outcomeChances.1.description>
+  <!-- EN: Fun -->
+  <CelebratedDate_Consumable.outcomeChances.2.label>Vui vẻ</CelebratedDate_Consumable.outcomeChances.2.label>
+  <!-- EN: The {0} was good. Everyone appreciated the chance to relax and have fun together. -->
+  <CelebratedDate_Consumable.outcomeChances.2.description>Buổi {0} diễn ra tốt đẹp. Mọi người đều trân trọng cơ hội được cùng nhau thư giãn và giải trí.</CelebratedDate_Consumable.outcomeChances.2.description>
+  <!-- EN: There's a 5% chance that a random participant gains an inspiration. -->
+  <CelebratedDate_Consumable.outcomeChances.2.potentialExtraOutcomeDesc>Có 5% cơ hội một người tham dự ngẫu nhiên nhận được cảm hứng.</CelebratedDate_Consumable.outcomeChances.2.potentialExtraOutcomeDesc>
+  <!-- EN: Unforgettable -->
+  <CelebratedDate_Consumable.outcomeChances.3.label>Khó quên</CelebratedDate_Consumable.outcomeChances.3.label>
+  <!-- EN: The {0} was unforgettable! Everyone learned about each other and felt like a family. -->
+  <CelebratedDate_Consumable.outcomeChances.3.description>Buổi {0} thật khó quên! Mọi người càng thêm thấu hiểu lẫn nhau và cảm thấy gắn bó như một gia đình.</CelebratedDate_Consumable.outcomeChances.3.description>
+  <!-- EN: There's a 10% chance a random participant gains an inspiration. -->
+  <CelebratedDate_Consumable.outcomeChances.3.potentialExtraOutcomeDesc>Có 10% cơ hội một người tham dự ngẫu nhiên nhận được cảm hứng.</CelebratedDate_Consumable.outcomeChances.3.potentialExtraOutcomeDesc>
+
+  <!-- EN: Depending on ritual quality, participants will get between {MINMOOD} and {MAXMOOD} mood for {MOODDAYS} days. -->
+  <CelebrationPartyDanceDrum.description>Tùy thuộc vào chất lượng nghi lễ, những người tham dự sẽ nhận từ {MINMOOD} đến {MAXMOOD} điểm tâm trạng trong {MOODDAYS} ngày.</CelebrationPartyDanceDrum.description>
+  <!-- EN: participant count -->
+  <CelebrationPartyDanceDrum.comps.0.label>số lượng người tham dự</CelebrationPartyDanceDrum.comps.0.label>
+  <!-- EN: room impressiveness -->
+  <CelebrationPartyDanceDrum.comps.1.label>độ ấn tượng của phòng</CelebrationPartyDanceDrum.comps.1.label>
+  <!-- EN: played drum count -->
+  <CelebrationPartyDanceDrum.comps.2.label>số lượng trống được đánh</CelebrationPartyDanceDrum.comps.2.label>
+  <!-- EN: started at campfire -->
+  <CelebrationPartyDanceDrum.comps.3.label>bắt đầu tại lửa trại</CelebrationPartyDanceDrum.comps.3.label>
+  <!-- EN: a campfire -->
+  <CelebrationPartyDanceDrum.comps.3.expectedThingLabelTip>một đống lửa trại</CelebrationPartyDanceDrum.comps.3.expectedThingLabelTip>
+  <!-- EN: If the {0} is fun or unforgettable, participants may gain increased work speed for a while. -->
+  <CelebrationPartyDanceDrum.extraPredictedOutcomeDescriptions.0>Nếu buổi {0} diễn ra vui vẻ hoặc khó quên, những người tham dự có thể được tăng tốc độ làm việc trong một thời gian.</CelebrationPartyDanceDrum.extraPredictedOutcomeDescriptions.0>
+  <!-- EN: Terrible -->
+  <CelebrationPartyDanceDrum.outcomeChances.0.label>Tệ hại</CelebrationPartyDanceDrum.outcomeChances.0.label>
+  <!-- EN: The {0} was terrible! Awkward conversation, bad jokes, atrocious dancing, and dull music. -->
+  <CelebrationPartyDanceDrum.outcomeChances.0.description>Buổi {0} thật tệ hại! Toàn những câu chuyện gượng gạo, trò đùa nhạt nhẽo, điệu nhảy thảm họa và thứ âm nhạc tẻ ngắt.</CelebrationPartyDanceDrum.outcomeChances.0.description>
+  <!-- EN: Boring -->
+  <CelebrationPartyDanceDrum.outcomeChances.1.label>Nhàm chán</CelebrationPartyDanceDrum.outcomeChances.1.label>
+  <!-- EN: The {0} was boring. Bad dancing and so-so music made the whole thing feel like a waste of time. -->
+  <CelebrationPartyDanceDrum.outcomeChances.1.description>Buổi {0} thật nhàm chán. Những điệu nhảy vụng về cùng thứ âm nhạc xoàng xĩnh khiến cả buổi lễ chẳng khác nào trò lãng phí thời gian.</CelebrationPartyDanceDrum.outcomeChances.1.description>
+  <!-- EN: Fun -->
+  <CelebrationPartyDanceDrum.outcomeChances.2.label>Vui vẻ</CelebrationPartyDanceDrum.outcomeChances.2.label>
+  <!-- EN: The {0} was fun. Everyone enjoyed the break from everyday life and got in some good dancing together. -->
+  <CelebrationPartyDanceDrum.outcomeChances.2.description>Buổi {0} thật vui vẻ. Mọi người tận hưởng quãng nghỉ khỏi nhịp sống thường nhật và cùng nhau hòa mình vào những điệu nhảy đầy hứng khởi.</CelebrationPartyDanceDrum.outcomeChances.2.description>
+  <!-- EN: Everyone felt refreshed after their trance-like dancing experience. Participants will work faster for a while. -->
+  <CelebrationPartyDanceDrum.outcomeChances.2.potentialExtraOutcomeDesc>Mọi người đều cảm thấy sảng khoái sau trải nghiệm nhảy múa đầy mê đắm. Những người tham dự sẽ làm việc nhanh hơn trong một thời gian.</CelebrationPartyDanceDrum.outcomeChances.2.potentialExtraOutcomeDesc>
+  <!-- EN: Unforgettable -->
+  <CelebrationPartyDanceDrum.outcomeChances.3.label>Khó quên</CelebrationPartyDanceDrum.outcomeChances.3.label>
+  <!-- EN: The {0} was unforgettable! The dancers forgot themselves in the music, and the experience brought everyone together. -->
+  <CelebrationPartyDanceDrum.outcomeChances.3.description>Buổi {0} thật khó quên! Các vũ công hòa mình quên lối về trong tiếng nhạc, và trải nghiệm ấy đã gắn kết tất cả mọi người lại gần nhau hơn.</CelebrationPartyDanceDrum.outcomeChances.3.description>
+  <!-- EN: Everyone felt refreshed after their trance-like dancing experience. Participants will work faster for a while. -->
+  <CelebrationPartyDanceDrum.outcomeChances.3.potentialExtraOutcomeDesc>Mọi người đều cảm thấy sảng khoái sau trải nghiệm nhảy múa đầy mê đắm. Những người tham dự sẽ làm việc nhanh hơn trong một thời gian.</CelebrationPartyDanceDrum.outcomeChances.3.potentialExtraOutcomeDesc>
+<!-- EN: Depending on ritual quality, participants will get between {MINMOOD} and {MAXMOOD} mood for {MOODDAYS} days. -->
+  <CelebrationPartyDanceTech.description>Tùy thuộc vào chất lượng nghi lễ, những người tham dự sẽ nhận từ {MINMOOD} đến {MAXMOOD} điểm tâm trạng trong {MOODDAYS} ngày.</CelebrationPartyDanceTech.description>
+  <!-- EN: participant count -->
+  <CelebrationPartyDanceTech.comps.0.label>số lượng người tham dự</CelebrationPartyDanceTech.comps.0.label>
+  <!-- EN: room impressiveness -->
+  <CelebrationPartyDanceTech.comps.1.label>độ ấn tượng của phòng</CelebrationPartyDanceTech.comps.1.label>
+  <!-- EN: active speaker count -->
+  <CelebrationPartyDanceTech.comps.2.label>số loa phóng thanh đang bật</CelebrationPartyDanceTech.comps.2.label>
+  <!-- EN: started at lightball -->
+  <CelebrationPartyDanceTech.comps.3.label>bắt đầu tại quả cầu đèn</CelebrationPartyDanceTech.comps.3.label>
+  <!-- EN: a lightball -->
+  <CelebrationPartyDanceTech.comps.3.expectedThingLabelTip>một quả cầu đèn</CelebrationPartyDanceTech.comps.3.expectedThingLabelTip>
+  <!-- EN: If the {0} is fun or unforgettable, participants may gain increased work speed for a while. -->
+  <CelebrationPartyDanceTech.extraPredictedOutcomeDescriptions.0>Nếu buổi {0} diễn ra vui vẻ hoặc khó quên, những người tham dự có thể được tăng tốc độ làm việc trong một thời gian.</CelebrationPartyDanceTech.extraPredictedOutcomeDescriptions.0>
+  <!-- EN: Terrible -->
+  <CelebrationPartyDanceTech.outcomeChances.0.label>Tệ hại</CelebrationPartyDanceTech.outcomeChances.0.label>
+  <!-- EN: The {0} was terrible! Awkward conversation, bad jokes, atrocious dancing, and dull music. -->
+  <CelebrationPartyDanceTech.outcomeChances.0.description>Buổi {0} thật tệ hại! Toàn những câu chuyện gượng gạo, trò đùa nhạt nhẽo, điệu nhảy thảm họa và thứ âm nhạc tẻ ngắt.</CelebrationPartyDanceTech.outcomeChances.0.description>
+  <!-- EN: Boring -->
+  <CelebrationPartyDanceTech.outcomeChances.1.label>Nhàm chán</CelebrationPartyDanceTech.outcomeChances.1.label>
+  <!-- EN: The {0} was boring. Bad dancing and so-so music made the whole thing feel like a waste of time. -->
+  <CelebrationPartyDanceTech.outcomeChances.1.description>Buổi {0} thật nhàm chán. Những điệu nhảy vụng về cùng thứ âm nhạc xoàng xĩnh khiến cả buổi lễ chẳng khác nào trò lãng phí thời gian.</CelebrationPartyDanceTech.outcomeChances.1.description>
+  <!-- EN: Fun -->
+  <CelebrationPartyDanceTech.outcomeChances.2.label>Vui vẻ</CelebrationPartyDanceTech.outcomeChances.2.label>
+  <!-- EN: The {0} was fun. Everyone enjoyed the break from everyday life and got in some good dancing together. -->
+  <CelebrationPartyDanceTech.outcomeChances.2.description>Buổi {0} thật vui vẻ. Mọi người tận hưởng quãng nghỉ khỏi nhịp sống thường nhật và cùng nhau hòa mình vào những điệu nhảy đầy hứng khởi.</CelebrationPartyDanceTech.outcomeChances.2.description>
+  <!-- EN: Everyone felt refreshed after their trance-like dancing experience. Participants will work faster for a while. -->
+  <CelebrationPartyDanceTech.outcomeChances.2.potentialExtraOutcomeDesc>Mọi người đều cảm thấy sảng khoái sau trải nghiệm nhảy múa đầy mê đắm. Những người tham dự sẽ làm việc nhanh hơn trong một thời gian.</CelebrationPartyDanceTech.outcomeChances.2.potentialExtraOutcomeDesc>
+  <!-- EN: Unforgettable -->
+  <CelebrationPartyDanceTech.outcomeChances.3.label>Khó quên</CelebrationPartyDanceTech.outcomeChances.3.label>
+  <!-- EN: The {0} was unforgettable! The dancers forgot themselves in the music, and the experience brought everyone together. -->
+  <CelebrationPartyDanceTech.outcomeChances.3.description>Buổi {0} thật khó quên! Các vũ công hòa mình quên lối về trong tiếng nhạc, và trải nghiệm ấy đã gắn kết tất cả mọi người lại gần nhau hơn.</CelebrationPartyDanceTech.outcomeChances.3.description>
+  <!-- EN: Everyone felt refreshed after their trance-like dancing experience. Participants will work faster for a while. -->
+  <CelebrationPartyDanceTech.outcomeChances.3.potentialExtraOutcomeDesc>Mọi người đều cảm thấy sảng khoái sau trải nghiệm nhảy múa đầy mê đắm. Những người tham dự sẽ làm việc nhanh hơn trong một thời gian.</CelebrationPartyDanceTech.outcomeChances.3.potentialExtraOutcomeDesc>
+
+  <!-- EN: Depending on ritual quality, participants will get between {MINMOOD} and {MAXMOOD} mood for {MOODDAYS} days. -->
+  <CelebrationSkyLanterns.description>Tùy thuộc vào chất lượng nghi lễ, những người tham dự sẽ nhận từ {MINMOOD} đến {MAXMOOD} điểm tâm trạng trong {MOODDAYS} ngày.</CelebrationSkyLanterns.description>
+  <!-- EN: participant count -->
+  <CelebrationSkyLanterns.comps.0.label>số lượng người tham dự</CelebrationSkyLanterns.comps.0.label>
+  <!-- EN: Each participant will make a lantern out of 4 wood. -->
+  <CelebrationSkyLanterns.extraInfoLines.0>Mỗi người tham dự sẽ làm một chiếc đèn trời từ 4 gỗ.</CelebrationSkyLanterns.extraInfoLines.0>
+  <!-- EN: If the {0} is beautiful or unforgettable, the skylanterns might attract a group of friendly visitors. -->
+  <CelebrationSkyLanterns.extraPredictedOutcomeDescriptions.0>Nếu buổi {0} diễn ra tuyệt đẹp hoặc khó quên, những chiếc đèn trời có thể thu hút một nhóm khách thăm thân thiện tìm đến.</CelebrationSkyLanterns.extraPredictedOutcomeDescriptions.0>
+  <!-- EN: Terrible -->
+  <CelebrationSkyLanterns.outcomeChances.0.label>Tệ hại</CelebrationSkyLanterns.outcomeChances.0.label>
+  <!-- EN: The {0} was terrible! People kept getting annoyed making the lanterns and they looked like garbage on the wind. -->
+  <CelebrationSkyLanterns.outcomeChances.0.description>Buổi {0} thật tệ hại! Mọi người liên tục bực bội khi làm đèn trời và thành phẩm bay trong gió trông chẳng khác nào rác rưởi.</CelebrationSkyLanterns.outcomeChances.0.description>
+  <!-- EN: Unimpressive -->
+  <CelebrationSkyLanterns.outcomeChances.1.label>Tầm thường</CelebrationSkyLanterns.outcomeChances.1.label>
+  <!-- EN: The {0} was unimpressive. Lantern-making took too long and it all felt rather pointless. -->
+  <CelebrationSkyLanterns.outcomeChances.1.description>Buổi {0} thật tầm thường. Việc làm đèn trời tốn quá nhiều thời gian và mọi thứ đều có cảm giác vô vị.</CelebrationSkyLanterns.outcomeChances.1.description>
+  <!-- EN: Beautiful -->
+  <CelebrationSkyLanterns.outcomeChances.2.label>Tuyệt đẹp</CelebrationSkyLanterns.outcomeChances.2.label>
+  <!-- EN: The {0} was beautiful. The drifting lanterns made everyone feel at peace. -->
+  <CelebrationSkyLanterns.outcomeChances.2.description>Buổi {0} thật tuyệt đẹp. Những chiếc đèn trời trôi bồng bềnh khiến lòng người đều thấy bình yên.</CelebrationSkyLanterns.outcomeChances.2.description>
+  <!-- EN: The skylanterns lifted high and bright. Friendly visitors might see them and arrive with a gift. -->
+  <CelebrationSkyLanterns.outcomeChances.2.potentialExtraOutcomeDesc>Những chiếc đèn trời bay lên cao và tỏa sáng rực rỡ. Khách thăm thân thiện có thể trông thấy chúng và tìm đến cùng món quà.</CelebrationSkyLanterns.outcomeChances.2.potentialExtraOutcomeDesc>
+  <!-- EN: Unforgettable -->
+  <CelebrationSkyLanterns.outcomeChances.3.label>Khó quên</CelebrationSkyLanterns.outcomeChances.3.label>
+  <!-- EN: The {0} was unforgettable! Making the lanterns was a time of laughter, and everyone's spirits rose with them. -->
+  <CelebrationSkyLanterns.outcomeChances.3.description>Buổi {0} thật khó quên! Khoảng thời gian làm đèn trời tràn ngập tiếng cười, và tinh thần của mọi người cũng bay bổng cùng những ngọn đèn.</CelebrationSkyLanterns.outcomeChances.3.description>
+  <!-- EN: The skylanterns lifted high and bright. Friendly visitors might see them and arrive with a gift. -->
+  <CelebrationSkyLanterns.outcomeChances.3.potentialExtraOutcomeDesc>Những chiếc đèn trời bay lên cao và tỏa sáng rực rỡ. Khách thăm thân thiện có thể trông thấy chúng và tìm đến cùng món quà.</CelebrationSkyLanterns.outcomeChances.3.potentialExtraOutcomeDesc>
+
+  <!-- EN: The connector will connect to the tree. -->
+  <ConnectToTree.description>Người kết nối sẽ gắn kết với cây cộng sinh Gauranlen.</ConnectToTree.description>
+  <!-- EN: participant count -->
+  <ConnectToTree.comps.0.label>số lượng người tham dự</ConnectToTree.comps.0.label>
+  <!-- EN: The connector will start with 25-45% connection strength, depending on ritual quality. -->
+  <ConnectToTree.extraPredictedOutcomeDescriptions.0>Người kết nối sẽ khởi đầu với cường độ kết nối từ 25-45%, tùy thuộc vào chất lượng nghi lễ.</ConnectToTree.extraPredictedOutcomeDescriptions.0>
+  <!-- EN: Every 2% increase in quality will grow a patch of Gauranlen moss around the tree, beautifying the area. -->
+  <ConnectToTree.extraPredictedOutcomeDescriptions.1>Mỗi 2% chất lượng tăng thêm sẽ mọc ra một vạt rêu Gauranlen quanh gốc cây, giúp làm đẹp khu vực xung quanh.</ConnectToTree.extraPredictedOutcomeDescriptions.1>
+<!-- EN: If it goes well, target's ideoligion certainty will be reduced or they will convert. If it goes badly, they will gain certainty in their old beliefs. -->
+  <Conversion.description>Nếu diễn ra suôn sẻ, độ kiên định với hệ tư tưởng tín ngưỡng của đối tượng sẽ giảm xuống hoặc họ sẽ cải đạo. Nếu diễn ra tệ hại, họ sẽ càng thêm vững tin vào đức tin cũ của mình.</Conversion.description>
+  <!-- EN: room impressiveness -->
+  <Conversion.comps.0.label>độ ấn tượng của phòng</Conversion.comps.0.label>
+  <!-- EN: participant count -->
+  <Conversion.comps.1.label>số lượng người tham dự</Conversion.comps.1.label>
+  <!-- EN: {PAWN_labelShort}'s social impact -->
+  <Conversion.comps.2.label>ảnh hưởng giao tiếp của {PAWN_labelShort}</Conversion.comps.2.label>
+  <!-- EN: speaker's social impact -->
+  <Conversion.comps.2.labelAbstract>ảnh hưởng giao tiếp của người thuyết giảng</Conversion.comps.2.labelAbstract>
+  <!-- EN: {PAWN_labelShort}'s expectations -->
+  <Conversion.comps.3.label>kỳ vọng của {PAWN_labelShort}</Conversion.comps.3.label>
+  <!-- EN: convertee's expectations -->
+  <Conversion.comps.3.labelAbstract>kỳ vọng của người được cải đạo</Conversion.comps.3.labelAbstract>
+  <!-- EN: Terrible -->
+  <Conversion.outcomeChances.0.label>Tệ hại</Conversion.outcomeChances.0.label>
+  <!-- EN: The {0} was terrible! From the first word, it was a fruitless back-and-forth argument. It dragged on for a cringe-inducingly long time. -->
+  <Conversion.outcomeChances.0.description>Buổi {0} thật tệ hại! Ngay từ những lời đầu tiên, đó đã là một cuộc đôi co qua lại vô bổ. Mọi chuyện kéo dài lê thê đến mức ngượng chín mặt.</Conversion.outcomeChances.0.description>
+  <!-- EN: Ineffective -->
+  <Conversion.outcomeChances.1.label>Kém hiệu quả</Conversion.outcomeChances.1.label>
+  <!-- EN: The {0} was ineffective. Most of the arguments were unclear, and the convertee countered those that made sense. -->
+  <Conversion.outcomeChances.1.description>Buổi {0} chẳng mang lại hiệu quả gì. Phần lớn các lập luận đều mơ hồ, còn những ý hợp lý lại bị người được cải đạo bẻ lại dễ dàng.</Conversion.outcomeChances.1.description>
+  <!-- EN: Effective -->
+  <Conversion.outcomeChances.2.label>Hiệu quả</Conversion.outcomeChances.2.label>
+  <!-- EN: The {0} was effective. The speech not only delivered solid arguments and visibly swayed the convertee's thoughts, but kept the crowd entertained as well. -->
+  <Conversion.outcomeChances.2.description>Buổi {0} diễn ra hiệu quả. Bài thuyết giảng không chỉ đưa ra những luận điểm vững chắc làm lung lay rõ rệt suy nghĩ của người được cải đạo, mà còn khiến đám đông chăm chú hứng thú.</Conversion.outcomeChances.2.description>
+  <!-- EN: Masterful -->
+  <Conversion.outcomeChances.3.label>Tuyệt đỉnh</Conversion.outcomeChances.3.label>
+  <!-- EN: The {0} was masterful! Old beliefs seemed to dissolve effortlessly and inevitably, and our true knowledge was accepted. -->
+  <Conversion.outcomeChances.3.description>Buổi {0} thật tuyệt đỉnh! Niềm tin cũ dường như tan biến một cách nhẹ nhàng và tất yếu, để rồi chân lý đích thực của chúng ta được đón nhận.</Conversion.outcomeChances.3.description>
+
+  <!-- EN: The ritual target will be destroyed. -->
+  <DestroyConsumableBuilding.description>Mục tiêu của nghi lễ sẽ bị tiêu hủy.</DestroyConsumableBuilding.description>
+  <!-- EN: participant count -->
+  <DestroyConsumableBuilding.comps.0.label>số lượng người tham dự</DestroyConsumableBuilding.comps.0.label>
+  <!-- EN: room impressiveness -->
+  <DestroyConsumableBuilding.comps.1.label>độ ấn tượng của phòng</DestroyConsumableBuilding.comps.1.label>
+  <!-- EN: Terrible -->
+  <DestroyConsumableBuilding.outcomeChances.0.label>Tệ hại</DestroyConsumableBuilding.outcomeChances.0.label>
+  <!-- EN: The {0} was terrible! Participants endured hours of jaw-clenching small talk while waiting for it to end. -->
+  <DestroyConsumableBuilding.outcomeChances.0.description>Buổi {0} thật tệ hại! Những người tham dự phải chịu đựng hàng giờ trò chuyện gượng gạo trong khi chờ đợi nó chóng tàn.</DestroyConsumableBuilding.outcomeChances.0.description>
+  <!-- EN: Boring -->
+  <DestroyConsumableBuilding.outcomeChances.1.label>Nhàm chán</DestroyConsumableBuilding.outcomeChances.1.label>
+  <!-- EN: The {0} was boring. Everyone felt too awkward to open up and laugh. -->
+  <DestroyConsumableBuilding.outcomeChances.1.description>Buổi {0} thật nhàm chán. Mọi người đều cảm thấy quá ngượng ngùng để cởi mở và cười đùa.</DestroyConsumableBuilding.outcomeChances.1.description>
+  <!-- EN: Fun -->
+  <DestroyConsumableBuilding.outcomeChances.2.label>Vui vẻ</DestroyConsumableBuilding.outcomeChances.2.label>
+  <!-- EN: The {0} was good. Everyone appreciated the chance to relax and have fun together. -->
+  <DestroyConsumableBuilding.outcomeChances.2.description>Buổi {0} diễn ra tốt đẹp. Mọi người đều trân trọng cơ hội được cùng nhau thư giãn và giải trí.</DestroyConsumableBuilding.outcomeChances.2.description>
+  <!-- EN: There's a 5% chance that a random participant gains an inspiration. -->
+  <DestroyConsumableBuilding.outcomeChances.2.potentialExtraOutcomeDesc>Có 5% cơ hội một người tham dự ngẫu nhiên nhận được cảm hứng.</DestroyConsumableBuilding.outcomeChances.2.potentialExtraOutcomeDesc>
+  <!-- EN: Unforgettable -->
+  <DestroyConsumableBuilding.outcomeChances.3.label>Khó quên</DestroyConsumableBuilding.outcomeChances.3.label>
+  <!-- EN: The {0} was unforgettable! Everyone learned about each other and felt like a family. -->
+  <DestroyConsumableBuilding.outcomeChances.3.description>Buổi {0} thật khó quên! Mọi người càng thêm thấu hiểu lẫn nhau và cảm thấy gắn bó như một gia đình.</DestroyConsumableBuilding.outcomeChances.3.description>
+  <!-- EN: There's a 10% chance a random participant gains an inspiration. -->
+  <DestroyConsumableBuilding.outcomeChances.3.potentialExtraOutcomeDesc>Có 10% cơ hội một người tham dự ngẫu nhiên nhận được cảm hứng.</DestroyConsumableBuilding.outcomeChances.3.potentialExtraOutcomeDesc>
+
+  <!-- EN: The ritual target will be destroyed. -->
+  <DestroyConsumableBuilding_Burnbong.description>Mục tiêu của nghi lễ sẽ bị tiêu hủy.</DestroyConsumableBuilding_Burnbong.description>
+  <!-- EN: participant count -->
+  <DestroyConsumableBuilding_Burnbong.comps.0.label>số lượng người tham dự</DestroyConsumableBuilding_Burnbong.comps.0.label>
+  <!-- EN: room impressiveness -->
+  <DestroyConsumableBuilding_Burnbong.comps.1.label>độ ấn tượng của phòng</DestroyConsumableBuilding_Burnbong.comps.1.label>
+  <!-- EN: Terrible -->
+  <DestroyConsumableBuilding_Burnbong.outcomeChances.0.label>Tệ hại</DestroyConsumableBuilding_Burnbong.outcomeChances.0.label>
+  <!-- EN: The {0} was terrible! Participants endured hours of jaw-clenching small talk while waiting for it to end. -->
+  <DestroyConsumableBuilding_Burnbong.outcomeChances.0.description>Buổi {0} thật tệ hại! Những người tham dự phải chịu đựng hàng giờ trò chuyện gượng gạo trong khi chờ đợi nó chóng tàn.</DestroyConsumableBuilding_Burnbong.outcomeChances.0.description>
+  <!-- EN: Boring -->
+  <DestroyConsumableBuilding_Burnbong.outcomeChances.1.label>Nhàm chán</DestroyConsumableBuilding_Burnbong.outcomeChances.1.label>
+  <!-- EN: The {0} was boring. Everyone felt too awkward to open up and laugh. -->
+  <DestroyConsumableBuilding_Burnbong.outcomeChances.1.description>Buổi {0} thật nhàm chán. Mọi người đều cảm thấy quá ngượng ngùng để cởi mở và cười đùa.</DestroyConsumableBuilding_Burnbong.outcomeChances.1.description>
+  <!-- EN: Fun -->
+  <DestroyConsumableBuilding_Burnbong.outcomeChances.2.label>Vui vẻ</DestroyConsumableBuilding_Burnbong.outcomeChances.2.label>
+  <!-- EN: The {0} was good. Everyone appreciated the chance to relax and have fun together. -->
+  <DestroyConsumableBuilding_Burnbong.outcomeChances.2.description>Buổi {0} diễn ra tốt đẹp. Mọi người đều trân trọng cơ hội được cùng nhau thư giãn và giải trí.</DestroyConsumableBuilding_Burnbong.outcomeChances.2.description>
+  <!-- EN: There's a 5% chance that a random participant gains an inspiration. -->
+  <DestroyConsumableBuilding_Burnbong.outcomeChances.2.potentialExtraOutcomeDesc>Có 5% cơ hội một người tham dự ngẫu nhiên nhận được cảm hứng.</DestroyConsumableBuilding_Burnbong.outcomeChances.2.potentialExtraOutcomeDesc>
+  <!-- EN: Unforgettable -->
+  <DestroyConsumableBuilding_Burnbong.outcomeChances.3.label>Khó quên</DestroyConsumableBuilding_Burnbong.outcomeChances.3.label>
+  <!-- EN: The {0} was unforgettable! Everyone learned about each other and felt like a family. -->
+  <DestroyConsumableBuilding_Burnbong.outcomeChances.3.description>Buổi {0} thật khó quên! Mọi người càng thêm thấu hiểu lẫn nhau và cảm thấy gắn bó như một gia đình.</DestroyConsumableBuilding_Burnbong.outcomeChances.3.description>
+  <!-- EN: There's a 10% chance a random participant gains an inspiration. -->
+  <DestroyConsumableBuilding_Burnbong.outcomeChances.3.potentialExtraOutcomeDesc>Có 10% cơ hội một người tham dự ngẫu nhiên nhận được cảm hứng.</DestroyConsumableBuilding_Burnbong.outcomeChances.3.potentialExtraOutcomeDesc>
+<!-- EN: The ritual target will be destroyed. -->
+  <DestroyConsumableBuilding_CannibalPlatter.description>Mục tiêu của nghi lễ sẽ bị tiêu hủy.</DestroyConsumableBuilding_CannibalPlatter.description>
+  <!-- EN: participant count -->
+  <DestroyConsumableBuilding_CannibalPlatter.comps.0.label>số lượng người tham dự</DestroyConsumableBuilding_CannibalPlatter.comps.0.label>
+  <!-- EN: room impressiveness -->
+  <DestroyConsumableBuilding_CannibalPlatter.comps.1.label>độ ấn tượng của phòng</DestroyConsumableBuilding_CannibalPlatter.comps.1.label>
+  <!-- EN: Terrible -->
+  <DestroyConsumableBuilding_CannibalPlatter.outcomeChances.0.label>Tệ hại</DestroyConsumableBuilding_CannibalPlatter.outcomeChances.0.label>
+  <!-- EN: The {0} was terrible! Participants endured hours of jaw-clenching small talk while waiting for it to end. -->
+  <DestroyConsumableBuilding_CannibalPlatter.outcomeChances.0.description>Buổi {0} thật tệ hại! Những người tham dự phải chịu đựng hàng giờ trò chuyện gượng gạo trong khi chờ đợi nó chóng tàn.</DestroyConsumableBuilding_CannibalPlatter.outcomeChances.0.description>
+  <!-- EN: Boring -->
+  <DestroyConsumableBuilding_CannibalPlatter.outcomeChances.1.label>Nhàm chán</DestroyConsumableBuilding_CannibalPlatter.outcomeChances.1.label>
+  <!-- EN: The {0} was boring. Everyone felt too awkward to open up and laugh. -->
+  <DestroyConsumableBuilding_CannibalPlatter.outcomeChances.1.description>Buổi {0} thật nhàm chán. Mọi người đều cảm thấy quá ngượng ngùng để cởi mở và cười đùa.</DestroyConsumableBuilding_CannibalPlatter.outcomeChances.1.description>
+  <!-- EN: Fun -->
+  <DestroyConsumableBuilding_CannibalPlatter.outcomeChances.2.label>Vui vẻ</DestroyConsumableBuilding_CannibalPlatter.outcomeChances.2.label>
+  <!-- EN: The {0} was good. Everyone appreciated the chance to relax and have fun together. -->
+  <DestroyConsumableBuilding_CannibalPlatter.outcomeChances.2.description>Buổi {0} diễn ra tốt đẹp. Mọi người đều trân trọng cơ hội được cùng nhau thư giãn và giải trí.</DestroyConsumableBuilding_CannibalPlatter.outcomeChances.2.description>
+  <!-- EN: There's a 5% chance that a random participant gains an inspiration. -->
+  <DestroyConsumableBuilding_CannibalPlatter.outcomeChances.2.potentialExtraOutcomeDesc>Có 5% cơ hội một người tham dự ngẫu nhiên nhận được cảm hứng.</DestroyConsumableBuilding_CannibalPlatter.outcomeChances.2.potentialExtraOutcomeDesc>
+  <!-- EN: Unforgettable -->
+  <DestroyConsumableBuilding_CannibalPlatter.outcomeChances.3.label>Khó quên</DestroyConsumableBuilding_CannibalPlatter.outcomeChances.3.label>
+  <!-- EN: The {0} was unforgettable! Everyone learned about each other and felt like a family. -->
+  <DestroyConsumableBuilding_CannibalPlatter.outcomeChances.3.description>Buổi {0} thật khó quên! Mọi người càng thêm thấu hiểu lẫn nhau và cảm thấy gắn bó như một gia đình.</DestroyConsumableBuilding_CannibalPlatter.outcomeChances.3.description>
+  <!-- EN: There's a 10% chance a random participant gains an inspiration. -->
+  <DestroyConsumableBuilding_CannibalPlatter.outcomeChances.3.potentialExtraOutcomeDesc>Có 10% cơ hội một người tham dự ngẫu nhiên nhận được cảm hứng.</DestroyConsumableBuilding_CannibalPlatter.outcomeChances.3.potentialExtraOutcomeDesc>
+
+  <!-- EN: The ritual target will be destroyed. -->
+  <DestroyConsumableBuilding_ChristmasTree.description>Mục tiêu của nghi lễ sẽ bị tiêu hủy.</DestroyConsumableBuilding_ChristmasTree.description>
+  <!-- EN: participant count -->
+  <DestroyConsumableBuilding_ChristmasTree.comps.0.label>số lượng người tham dự</DestroyConsumableBuilding_ChristmasTree.comps.0.label>
+  <!-- EN: room impressiveness -->
+  <DestroyConsumableBuilding_ChristmasTree.comps.1.label>độ ấn tượng của phòng</DestroyConsumableBuilding_ChristmasTree.comps.1.label>
+  <!-- EN: Terrible -->
+  <DestroyConsumableBuilding_ChristmasTree.outcomeChances.0.label>Tệ hại</DestroyConsumableBuilding_ChristmasTree.outcomeChances.0.label>
+  <!-- EN: The {0} was terrible! Participants endured hours of jaw-clenching small talk while waiting for it to end. -->
+  <DestroyConsumableBuilding_ChristmasTree.outcomeChances.0.description>Buổi {0} thật tệ hại! Những người tham dự phải chịu đựng hàng giờ trò chuyện gượng gạo trong khi chờ đợi nó chóng tàn.</DestroyConsumableBuilding_ChristmasTree.outcomeChances.0.description>
+  <!-- EN: Boring -->
+  <DestroyConsumableBuilding_ChristmasTree.outcomeChances.1.label>Nhàm chán</DestroyConsumableBuilding_ChristmasTree.outcomeChances.1.label>
+  <!-- EN: The {0} was boring. Everyone felt too awkward to open up and laugh. -->
+  <DestroyConsumableBuilding_ChristmasTree.outcomeChances.1.description>Buổi {0} thật nhàm chán. Mọi người đều cảm thấy quá ngượng ngùng để cởi mở và cười đùa.</DestroyConsumableBuilding_ChristmasTree.outcomeChances.1.description>
+  <!-- EN: Fun -->
+  <DestroyConsumableBuilding_ChristmasTree.outcomeChances.2.label>Vui vẻ</DestroyConsumableBuilding_ChristmasTree.outcomeChances.2.label>
+  <!-- EN: The {0} was good. Everyone appreciated the chance to relax and have fun together. -->
+  <DestroyConsumableBuilding_ChristmasTree.outcomeChances.2.description>Buổi {0} diễn ra tốt đẹp. Mọi người đều trân trọng cơ hội được cùng nhau thư giãn và giải trí.</DestroyConsumableBuilding_ChristmasTree.outcomeChances.2.description>
+  <!-- EN: There's a 5% chance that a random participant gains an inspiration. -->
+  <DestroyConsumableBuilding_ChristmasTree.outcomeChances.2.potentialExtraOutcomeDesc>Có 5% cơ hội một người tham dự ngẫu nhiên nhận được cảm hứng.</DestroyConsumableBuilding_ChristmasTree.outcomeChances.2.potentialExtraOutcomeDesc>
+  <!-- EN: Unforgettable -->
+  <DestroyConsumableBuilding_ChristmasTree.outcomeChances.3.label>Khó quên</DestroyConsumableBuilding_ChristmasTree.outcomeChances.3.label>
+  <!-- EN: The {0} was unforgettable! Everyone learned about each other and felt like a family. -->
+  <DestroyConsumableBuilding_ChristmasTree.outcomeChances.3.description>Buổi {0} thật khó quên! Mọi người càng thêm thấu hiểu lẫn nhau và cảm thấy gắn bó như một gia đình.</DestroyConsumableBuilding_ChristmasTree.outcomeChances.3.description>
+  <!-- EN: There's a 10% chance a random participant gains an inspiration. -->
+  <DestroyConsumableBuilding_ChristmasTree.outcomeChances.3.potentialExtraOutcomeDesc>Có 10% cơ hội một người tham dự ngẫu nhiên nhận được cảm hứng.</DestroyConsumableBuilding_ChristmasTree.outcomeChances.3.potentialExtraOutcomeDesc>
+
+  <!-- EN: The ritual target will be destroyed. -->
+  <DestroyConsumableBuilding_Pyre.description>Mục tiêu của nghi lễ sẽ bị tiêu hủy.</DestroyConsumableBuilding_Pyre.description>
+  <!-- EN: participant count -->
+  <DestroyConsumableBuilding_Pyre.comps.0.label>số lượng người tham dự</DestroyConsumableBuilding_Pyre.comps.0.label>
+  <!-- EN: room impressiveness -->
+  <DestroyConsumableBuilding_Pyre.comps.1.label>độ ấn tượng của phòng</DestroyConsumableBuilding_Pyre.comps.1.label>
+  <!-- EN: Terrible -->
+  <DestroyConsumableBuilding_Pyre.outcomeChances.0.label>Tệ hại</DestroyConsumableBuilding_Pyre.outcomeChances.0.label>
+  <!-- EN: The {0} was terrible! Participants endured hours of jaw-clenching small talk while waiting for it to end. -->
+  <DestroyConsumableBuilding_Pyre.outcomeChances.0.description>Buổi {0} thật tệ hại! Những người tham dự phải chịu đựng hàng giờ trò chuyện gượng gạo trong khi chờ đợi nó chóng tàn.</DestroyConsumableBuilding_Pyre.outcomeChances.0.description>
+  <!-- EN: Boring -->
+  <DestroyConsumableBuilding_Pyre.outcomeChances.1.label>Nhàm chán</DestroyConsumableBuilding_Pyre.outcomeChances.1.label>
+  <!-- EN: The {0} was boring. Everyone felt too awkward to open up and laugh. -->
+  <DestroyConsumableBuilding_Pyre.outcomeChances.1.description>Buổi {0} thật nhàm chán. Mọi người đều cảm thấy quá ngượng ngùng để cởi mở và cười đùa.</DestroyConsumableBuilding_Pyre.outcomeChances.1.description>
+  <!-- EN: Fun -->
+  <DestroyConsumableBuilding_Pyre.outcomeChances.2.label>Vui vẻ</DestroyConsumableBuilding_Pyre.outcomeChances.2.label>
+  <!-- EN: The {0} was good. Everyone appreciated the chance to relax and have fun together. -->
+  <DestroyConsumableBuilding_Pyre.outcomeChances.2.description>Buổi {0} diễn ra tốt đẹp. Mọi người đều trân trọng cơ hội được cùng nhau thư giãn và giải trí.</DestroyConsumableBuilding_Pyre.outcomeChances.2.description>
+  <!-- EN: There's a 5% chance that a random participant gains an inspiration. -->
+  <DestroyConsumableBuilding_Pyre.outcomeChances.2.potentialExtraOutcomeDesc>Có 5% cơ hội một người tham dự ngẫu nhiên nhận được cảm hứng.</DestroyConsumableBuilding_Pyre.outcomeChances.2.potentialExtraOutcomeDesc>
+  <!-- EN: Unforgettable -->
+  <DestroyConsumableBuilding_Pyre.outcomeChances.3.label>Khó quên</DestroyConsumableBuilding_Pyre.outcomeChances.3.label>
+  <!-- EN: The {0} was unforgettable! Everyone learned about each other and felt like a family. -->
+  <DestroyConsumableBuilding_Pyre.outcomeChances.3.description>Buổi {0} thật khó quên! Mọi người càng thêm thấu hiểu lẫn nhau và cảm thấy gắn bó như một gia đình.</DestroyConsumableBuilding_Pyre.outcomeChances.3.description>
+  <!-- EN: There's a 10% chance a random participant gains an inspiration. -->
+  <DestroyConsumableBuilding_Pyre.outcomeChances.3.potentialExtraOutcomeDesc>Có 10% cơ hội một người tham dự ngẫu nhiên nhận được cảm hứng.</DestroyConsumableBuilding_Pyre.outcomeChances.3.potentialExtraOutcomeDesc>
+<!-- EN: Spectating slaves will be 100% suppressed. Depending on ritual quality, participants will get between {MINMOOD} and {MAXMOOD} mood for {MOODDAYS} days. -->
+  <Execution.description>Nô lệ đứng xem sẽ bị đàn áp 100%. Tùy thuộc vào chất lượng nghi lễ, những người tham dự sẽ nhận từ {MINMOOD} đến {MAXMOOD} điểm tâm trạng trong {MOODDAYS} ngày.</Execution.description>
+  <!-- EN: participant count -->
+  <Execution.comps.0.label>số lượng người tham dự</Execution.comps.0.label>
+  <!-- EN: started at altar or ideogram -->
+  <Execution.comps.1.label>bắt đầu tại bàn thờ hoặc biểu tượng tư tưởng</Execution.comps.1.label>
+  <!-- EN: an altar or an ideogram -->
+  <Execution.comps.1.expectedThingLabelTip>một bàn thờ hoặc một biểu tượng tư tưởng</Execution.comps.1.expectedThingLabelTip>
+  <!-- EN: Awkward -->
+  <Execution.outcomeChances.0.label>Ngượng ngập</Execution.outcomeChances.0.label>
+  <!-- EN: The {0} was awkward. The speech dragged on and when it came time to strike, the executioner slipped and barely recovered. None of it felt justified. -->
+  <Execution.outcomeChances.0.description>Buổi {0} thật ngượng ngập. Bài phát biểu kéo dài lê thê và đến lúc ra tay, đao phủ lại trượt chân suýt nữa không gượng dậy nổi. Chẳng ai cảm thấy việc này là chính đáng.</Execution.outcomeChances.0.description>
+  <!-- EN: Satisfying -->
+  <Execution.outcomeChances.1.label>Hài lòng</Execution.outcomeChances.1.label>
+  <!-- EN: The {0} was satisfying. Everyone could feel that justice was being upheld. -->
+  <Execution.outcomeChances.1.description>Buổi {0} thật hài lòng. Mọi người đều cảm nhận được công lý đang được thực thi.</Execution.outcomeChances.1.description>
+  <!-- EN: Spectacular -->
+  <Execution.outcomeChances.2.label>Hoành tráng</Execution.outcomeChances.2.label>
+  <!-- EN: The {0} was spectacular! One smooth strike was all it took, and everyone felt a rush of justice and power. -->
+  <Execution.outcomeChances.2.description>Buổi {0} thật hoành tráng! Chỉ một nhát chém gọn lẹ là đủ, khiến ai nấy đều dâng trào cảm giác công lý và quyền uy.</Execution.outcomeChances.2.description>
+
+  <!-- EN: Depending on ritual quality, participants will get between {MINMOOD} and {MAXMOOD} mood for {MOODDAYS} days. -->
+  <GladiatorDuel.description>Tùy thuộc vào chất lượng nghi lễ, những người tham dự sẽ nhận từ {MINMOOD} đến {MAXMOOD} điểm tâm trạng trong {MOODDAYS} ngày.</GladiatorDuel.description>
+  <!-- EN: participant count -->
+  <GladiatorDuel.comps.0.label>số lượng người tham dự</GladiatorDuel.comps.0.label>
+  <!-- EN: leader present -->
+  <GladiatorDuel.comps.1.label>có thủ lĩnh tham dự</GladiatorDuel.comps.1.label>
+  <!-- EN: duelist dies -->
+  <GladiatorDuel.comps.2.label>đấu sĩ chết</GladiatorDuel.comps.2.label>
+  <!-- EN: weapon used -->
+  <GladiatorDuel.comps.3.label>vũ khí được sử dụng</GladiatorDuel.comps.3.label>
+  <!-- EN: Duelists and viewers will gain melee combat experience. -->
+  <GladiatorDuel.extraPredictedOutcomeDescriptions.0>Các đấu sĩ và người xem sẽ nhận được kinh nghiệm cận chiến.</GladiatorDuel.extraPredictedOutcomeDescriptions.0>
+  <!-- EN: Spectators will gain a mood boost and fill their recreation bars. -->
+  <GladiatorDuel.extraPredictedOutcomeDescriptions.1>Khán giả sẽ được tăng tâm trạng và lấp đầy thanh giải trí của họ.</GladiatorDuel.extraPredictedOutcomeDescriptions.1>
+  <!-- EN: Terrible -->
+  <GladiatorDuel.outcomeChances.0.label>Tệ hại</GladiatorDuel.outcomeChances.0.label>
+  <!-- EN: The duel was terrible! The fighters bumbled around, ineptly avoiding each other in a extended display of cowardice and weakness. Watching it just made people sad. -->
+  <GladiatorDuel.outcomeChances.0.description>Trận đấu thật tệ hại! Hai đấu sĩ lúng túng né tránh nhau một cách vụng về, phô bày sự hèn nhát và yếu đuối kéo dài khiến người xem chỉ thấy chán nản.</GladiatorDuel.outcomeChances.0.description>
+  <!-- EN: Boring -->
+  <GladiatorDuel.outcomeChances.1.label>Nhàm chán</GladiatorDuel.outcomeChances.1.label>
+  <!-- EN: The duel was boring. The fighters wouldn't commit, so there were no exciting moments. -->
+  <GladiatorDuel.outcomeChances.1.description>Trận đấu thật nhàm chán. Hai đấu sĩ chẳng chịu dốc sức nên không hề có khoảnh khắc kịch tính nào.</GladiatorDuel.outcomeChances.1.description>
+  <!-- EN: Good -->
+  <GladiatorDuel.outcomeChances.2.label>Tốt</GladiatorDuel.outcomeChances.2.label>
+  <!-- EN: The duel was good. The fighters went for blood and showed real heart. -->
+  <GladiatorDuel.outcomeChances.2.description>Trận đấu diễn ra tốt đẹp. Hai đấu sĩ lao vào ăn thua đủ và thể hiện tinh thần quyết đấu thực sự.</GladiatorDuel.outcomeChances.2.description>
+  <!-- EN: Unforgettable -->
+  <GladiatorDuel.outcomeChances.3.label>Khó quên</GladiatorDuel.outcomeChances.3.label>
+  <!-- EN: The duel was unforgettable! Both fighters gave all they had, and the death showed their dedication. -->
+  <GladiatorDuel.outcomeChances.3.description>Trận đấu thật khó quên! Cả hai đấu sĩ đã cống hiến tất cả những gì mình có, và cái chết đã chứng minh lòng tận hiến của họ.</GladiatorDuel.outcomeChances.3.description>
+
+  <!-- EN: A new role will be assigned to a colonist. -->
+  <RoleChange.description>Một vai trò mới sẽ được giao cho một dân thuộc địa.</RoleChange.description>
+  <!-- EN: required spectator count -->
+  <RoleChange.comps.0.label>số lượng khán giả yêu cầu</RoleChange.comps.0.label>
+  <!-- EN: The required number of spectators must attend for the role change to apply. -->
+  <RoleChange.extraPredictedOutcomeDescriptions.0>Phải có đủ số lượng khán giả theo yêu cầu tham dự thì việc chuyển đổi vai trò mới có hiệu lực.</RoleChange.extraPredictedOutcomeDescriptions.0>
+  <!-- EN: Failed -->
+  <RoleChange.outcomeChances.0.label>Thất bại</RoleChange.outcomeChances.0.label>
+  <!-- EN: The role change was not attended by enough {IDEO_memberNamePlural}. -->
+  <RoleChange.outcomeChances.0.description>Buổi chuyển vai trò không có đủ {IDEO_memberNamePlural} tham dự.</RoleChange.outcomeChances.0.description>
+  <!-- EN: Successful -->
+  <RoleChange.outcomeChances.1.label>Thành công</RoleChange.outcomeChances.1.label>
+  <!-- EN: The role change ritual was completed. -->
+  <RoleChange.outcomeChances.1.description>Nghi lễ chuyển vai trò đã hoàn tất.</RoleChange.outcomeChances.1.description>
+
+  <!-- EN: Depending on ritual quality, participants will get between {MINMOOD} and {MAXMOOD} mood for {MOODDAYS} days. -->
+  <Sacrifice.description>Tùy thuộc vào chất lượng nghi lễ, những người tham dự sẽ nhận từ {MINMOOD} đến {MAXMOOD} điểm tâm trạng trong {MOODDAYS} ngày.</Sacrifice.description>
+  <!-- EN: moral guide present -->
+  <Sacrifice.comps.2.label>có người dẫn dắt đạo đức tham dự</Sacrifice.comps.2.label>
+  <!-- EN: participant count -->
+  <Sacrifice.comps.3.label>số lượng người tham dự</Sacrifice.comps.3.label>
+  <!-- EN: started at altar -->
+  <Sacrifice.comps.4.label>bắt đầu tại bàn thờ</Sacrifice.comps.4.label>
+  <!-- EN: an altar -->
+  <Sacrifice.comps.4.expectedThingLabelTip>một bàn thờ</Sacrifice.comps.4.expectedThingLabelTip>
+  <!-- EN: If the {0} is satisfying, one of the participants might gain an inspiration. -->
+  <Sacrifice.extraPredictedOutcomeDescriptions.0>Nếu buổi {0} đạt mức hài lòng, một trong những người tham dự có thể nhận được cảm hứng.</Sacrifice.extraPredictedOutcomeDescriptions.0>
+  <!-- EN: Terrible -->
+  <Sacrifice.outcomeChances.0.label>Tệ hại</Sacrifice.outcomeChances.0.label>
+  <!-- EN: The {0} was terrible! The speech was stuttering and incoherent, and the killing technique was botched. The victim took far too long to die - everyone was waiting for it to end. -->
+  <Sacrifice.outcomeChances.0.description>Buổi {0} thật tệ hại! Bài phát biểu lắp bắp lộn xộn, còn kỹ thuật hành quyết thì vụng về hỏng bét. Nạn nhân mất quá lâu mới chết — ai nấy chỉ mong nó chóng kết thúc.</Sacrifice.outcomeChances.0.description>
+  <!-- EN: Boring -->
+  <Sacrifice.outcomeChances.1.label>Nhàm chán</Sacrifice.outcomeChances.1.label>
+  <!-- EN: The {0} was boring. The speech was repetitive and the killing technique was noticeably flawed. It just didn't feel dignified. -->
+  <Sacrifice.outcomeChances.1.description>Buổi {0} thật nhàm chán. Bài phát biểu lặp đi lặp lại còn kỹ thuật hành quyết lộ rõ sai sót. Chẳng tạo được chút trang nghiêm nào.</Sacrifice.outcomeChances.1.description>
+  <!-- EN: Satisfying -->
+  <Sacrifice.outcomeChances.2.label>Hài lòng</Sacrifice.outcomeChances.2.label>
+  <!-- EN: The {0} was satisfying. The speech felt meaningful, and the killing technique was precise and dignified. -->
+  <Sacrifice.outcomeChances.2.description>Buổi {0} thật hài lòng. Bài phát biểu đầy ý nghĩa, còn thao tác hành quyết diễn ra chuẩn xác và trang nghiêm.</Sacrifice.outcomeChances.2.description>
+  <!-- EN: There's a 5% chance that a random participant gets an inspiration. -->
+  <Sacrifice.outcomeChances.2.potentialExtraOutcomeDesc>Có 5% cơ hội một người tham dự ngẫu nhiên nhận được cảm hứng.</Sacrifice.outcomeChances.2.potentialExtraOutcomeDesc>
+  <!-- EN: Spectacular -->
+  <Sacrifice.outcomeChances.3.label>Hoành tráng</Sacrifice.outcomeChances.3.label>
+  <!-- EN: The {0} was spectacular! The speech brought everyone to the edge of a frenzy just as the blade came down perfectly, and the spurting blood was like cleansing waters for the spirit. -->
+  <Sacrifice.outcomeChances.3.description>Buổi {0} thật hoành tráng! Bài phát biểu đưa tất cả lên đến đỉnh điểm cuồng nhiệt đúng khoảnh khắc lưỡi dao vung xuống hoàn hảo, và dòng máu tuôn trào tựa như làn nước thanh tẩy tâm hồn.</Sacrifice.outcomeChances.3.description>
+  <!-- EN: There's a 10% chance that a random participant gets an inspiration. -->
+  <Sacrifice.outcomeChances.3.potentialExtraOutcomeDesc>Có 10% cơ hội một người tham dự ngẫu nhiên nhận được cảm hứng.</Sacrifice.outcomeChances.3.potentialExtraOutcomeDesc>
+<!-- EN: Depending on ritual quality, participants will get between {MINMOOD} and {MAXMOOD} mood for {MOODDAYS} days. -->
+  <ScarificationCeremony.description>Tùy thuộc vào chất lượng nghi lễ, những người tham dự sẽ nhận từ {MINMOOD} đến {MAXMOOD} điểm tâm trạng trong {MOODDAYS} ngày.</ScarificationCeremony.description>
+  <!-- EN: moral guide present -->
+  <ScarificationCeremony.comps.2.label>có người dẫn dắt đạo đức tham dự</ScarificationCeremony.comps.2.label>
+  <!-- EN: participant count -->
+  <ScarificationCeremony.comps.3.label>số lượng người tham dự</ScarificationCeremony.comps.3.label>
+  <!-- EN: started at altar -->
+  <ScarificationCeremony.comps.4.label>bắt đầu tại bàn thờ</ScarificationCeremony.comps.4.label>
+  <!-- EN: an altar -->
+  <ScarificationCeremony.comps.4.expectedThingLabelTip>một bàn thờ</ScarificationCeremony.comps.4.expectedThingLabelTip>
+  <!-- EN: Terrible -->
+  <ScarificationCeremony.outcomeChances.0.label>Tệ hại</ScarificationCeremony.outcomeChances.0.label>
+  <!-- EN: The {0} was terrible! The speech was stuttering and incoherent, and the scarification technique was botched. Everyone was waiting for it to end. -->
+  <ScarificationCeremony.outcomeChances.0.description>Buổi {0} thật tệ hại! Bài phát biểu lắp bắp lộn xộn, còn kỹ thuật khắc sẹo thì vụng về hỏng bét. Ai nấy chỉ mong nó chóng kết thúc.</ScarificationCeremony.outcomeChances.0.description>
+  <!-- EN: Boring -->
+  <ScarificationCeremony.outcomeChances.1.label>Nhàm chán</ScarificationCeremony.outcomeChances.1.label>
+  <!-- EN: The {0} was boring. The speech was repetitive and the scarification technique was noticeably flawed. It just didn't feel dignified. -->
+  <ScarificationCeremony.outcomeChances.1.description>Buổi {0} thật nhàm chán. Bài phát biểu lặp đi lặp lại còn kỹ thuật khắc sẹo lộ rõ sai sót. Chẳng tạo được chút trang nghiêm nào.</ScarificationCeremony.outcomeChances.1.description>
+  <!-- EN: Satisfying -->
+  <ScarificationCeremony.outcomeChances.2.label>Hài lòng</ScarificationCeremony.outcomeChances.2.label>
+  <!-- EN: The {0} was satisfying. The speech felt meaningful, and the scarification technique was precise and dignified. -->
+  <ScarificationCeremony.outcomeChances.2.description>Buổi {0} thật hài lòng. Bài phát biểu đầy ý nghĩa, còn thao tác khắc sẹo diễn ra chuẩn xác và trang nghiêm.</ScarificationCeremony.outcomeChances.2.description>
+  <!-- EN: Spectacular -->
+  <ScarificationCeremony.outcomeChances.3.label>Hoành tráng</ScarificationCeremony.outcomeChances.3.label>
+  <!-- EN: The {0} was spectacular! The speech brought everyone to the edge of a frenzy as the bladeholder artfully rended living flesh. -->
+  <ScarificationCeremony.outcomeChances.3.description>Buổi {0} thật hoành tráng! Bài phát biểu đưa tất cả lên đến đỉnh điểm cuồng nhiệt khi người cầm dao khéo léo rạch lên da thịt sống.</ScarificationCeremony.outcomeChances.3.description>
+
+  <!-- EN: The trial quality determines the chance that the defendant will be convicted. -->
+  <Trial.description>Chất lượng phiên xét xử sẽ quyết định tỷ lệ bị cáo bị kết tội.</Trial.description>
+  <!-- EN: participant count -->
+  <Trial.comps.0.label>số lượng người tham dự</Trial.comps.0.label>
+  <!-- EN: {PAWN_labelShort}'s negotiation ability -->
+  <Trial.comps.1.label>khả năng thương thuyết của {PAWN_labelShort}</Trial.comps.1.label>
+  <!-- EN: Leader's negotiation ability -->
+  <Trial.comps.1.labelAbstract>Khả năng thương thuyết của thủ lĩnh</Trial.comps.1.labelAbstract>
+  <!-- EN: {PAWN_labelShort}'s negotiation ability -->
+  <Trial.comps.2.label>khả năng thương thuyết của {PAWN_labelShort}</Trial.comps.2.label>
+  <!-- EN: Defendant's negotiation ability -->
+  <Trial.comps.2.labelAbstract>Khả năng thương thuyết của bị cáo</Trial.comps.2.labelAbstract>
+  <!-- EN: exonerated -->
+  <Trial.outcomeChances.0.label>được tuyên vô tội</Trial.outcomeChances.0.label>
+  <!-- EN: The prosecutor {PROSECUTOR_labelShort}'s arguments failed to convince anyone. {PAWN_labelShort} was exonerated. -->
+  <Trial.outcomeChances.0.description>Lập luận của công tố viên {PROSECUTOR_labelShort} đã không thuyết phục được ai. {PAWN_labelShort} được tuyên vô tội.</Trial.outcomeChances.0.description>
+  <!-- EN: convicted -->
+  <Trial.outcomeChances.1.label>bị kết tội</Trial.outcomeChances.1.label>
+  <!-- EN: The prosecution convinced everyone of {PAWN_labelShort}'s guilt. {PAWN_labelShort} was convicted and can now be punished. You may execute or banish {PAWN_objective} and nobody will mind. -->
+  <Trial.outcomeChances.1.description>Bên buộc tội đã thuyết phục được mọi người về tội trạng của {PAWN_labelShort}. {PAWN_labelShort} đã bị kết tội và giờ có thể bị trừng phạt. Bạn có thể hành quyết hoặc trục xuất {PAWN_objective} mà chẳng ai phiền lòng.</Trial.outcomeChances.1.description>
+
+  <!-- EN: The trial quality determines the chance that the defendant will be convicted. -->
+  <TrialMentalState.description>Chất lượng phiên xét xử sẽ quyết định tỷ lệ bị cáo bị kết tội.</TrialMentalState.description>
+  <!-- EN: participant count -->
+  <TrialMentalState.comps.0.label>số lượng người tham dự</TrialMentalState.comps.0.label>
+  <!-- EN: {PAWN_labelShort}'s negotiation ability -->
+  <TrialMentalState.comps.1.label>khả năng thương thuyết của {PAWN_labelShort}</TrialMentalState.comps.1.label>
+  <!-- EN: Leader's negotiation ability -->
+  <TrialMentalState.comps.1.labelAbstract>Khả năng thương thuyết của thủ lĩnh</TrialMentalState.comps.1.labelAbstract>
+  <!-- EN: exonerated -->
+  <TrialMentalState.outcomeChances.0.label>được tuyên vô tội</TrialMentalState.outcomeChances.0.label>
+  <!-- EN: The prosecutor {PROSECUTOR_labelShort}'s arguments failed to convince anyone. {PAWN_labelShort} was exonerated. -->
+  <TrialMentalState.outcomeChances.0.description>Lập luận của công tố viên {PROSECUTOR_labelShort} đã không thuyết phục được ai. {PAWN_labelShort} được tuyên vô tội.</TrialMentalState.outcomeChances.0.description>
+  <!-- EN: convicted -->
+  <TrialMentalState.outcomeChances.1.label>bị kết tội</TrialMentalState.outcomeChances.1.label>
+  <!-- EN: The prosecution convinced everyone of {PAWN_labelShort}'s guilt. {PAWN_labelShort} was convicted and can now be punished. You may execute or banish {PAWN_objective} and nobody will mind. -->
+  <TrialMentalState.outcomeChances.1.description>Bên buộc tội đã thuyết phục được mọi người về tội trạng của {PAWN_labelShort}. {PAWN_labelShort} đã bị kết tội và giờ có thể bị trừng phạt. Bạn có thể hành quyết hoặc trục xuất {PAWN_objective} mà chẳng ai phiền lòng.</TrialMentalState.outcomeChances.1.description>
+  
+</LanguageData>

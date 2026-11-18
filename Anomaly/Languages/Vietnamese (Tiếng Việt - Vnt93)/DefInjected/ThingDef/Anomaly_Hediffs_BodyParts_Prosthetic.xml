@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+<!-- EN: adrenal heart -->
+  <AdrenalHeart.label>tim thượng thận</AdrenalHeart.label>
+  <!-- EN: A special bioferrite prosthetic that allows a ghoul to saturate its bloodstream with stress hormones and liquid energy. The ghoul will move and attack at incredible speeds for a short amount of time. The prosthetic slightly increases the ghoul's metabolism, causing it to eat more.\n\nDue to the extremely painful nature of the prosthetic, only ghouls can tolerate this enhancement. -->
+  <AdrenalHeart.description>Một bộ phận giả đặc biệt bằng sắt sinh học cho phép quái nhân Ghoul bơm bão hòa hormone căng thẳng và năng lượng lỏng vào dòng máu. Quái nhân Ghoul sẽ di chuyển và tấn công với tốc độ đáng kinh ngạc trong một khoảng thời gian ngắn. Bộ phận giả này làm tăng nhẹ quá trình trao đổi chất, khiến nó phải ăn nhiều hơn.\n\nDo bản chất gây đau đớn cực độ của bộ phận cấy ghép này, chỉ có quái nhân Ghoul mới chịu đựng nổi sự cường hóa đó.</AdrenalHeart.description>
+
+  <!-- EN: corrosive heart -->
+  <CorrosiveHeart.label>tim axit ăn mòn</CorrosiveHeart.label>
+  <!-- EN: A special bioferrite prosthetic that allows the ghoul to spray a corrosive fluid. The prosthetic repurposes a chamber of the ghoul's heart to create a strong acid, which can be projected from the ghoul's mouth.\n\nDue to the extremely painful nature of the prosthetic, only ghouls can tolerate this enhancement. -->
+  <CorrosiveHeart.description>Một bộ phận giả đặc biệt bằng sắt sinh học cho phép quái nhân Ghoul phun ra chất lỏng ăn mòn. Bộ phận này tái cấu trúc một buồng tim của quái nhân Ghoul để tạo ra loại axit mạnh, có thể phóng ra từ miệng của nó.\n\nDo bản chất gây đau đớn cực độ của bộ phận cấy ghép này, chỉ có quái nhân Ghoul mới chịu đựng nổi sự cường hóa đó.</CorrosiveHeart.description>
+
+  <!-- EN: ghoul barbs -->
+  <GhoulBarbs.label>gai quái nhân Ghoul</GhoulBarbs.label>
+  <!-- EN: A number of barbed bioferrite spikes that can be surgically attached to a ghoul. They drastically increase a ghoul's melee damage but also limit its range of motion, slowing it down.\n\nDue to the extremely painful nature of the prosthetic, only ghouls can tolerate this enhancement. -->
+  <GhoulBarbs.description>Một loạt gai sắt sinh học có ngạnh có thể phẫu thuật gắn lên người quái nhân Ghoul. Chúng làm tăng mạnh sát thương cận chiến của quái nhân Ghoul nhưng cũng hạn chế tầm cử động, khiến nó chậm chạp hơn.\n\nDo bản chất gây đau đớn cực độ của bộ phận cấy ghép này, chỉ có quái nhân Ghoul mới chịu đựng nổi sự cường hóa đó.</GhoulBarbs.description>
+
+  <!-- EN: ghoul plating -->
+  <GhoulPlating.label>giáp tấm quái nhân Ghoul</GhoulPlating.label>
+  <!-- EN: Bioferrite plates that can be surgically attached to a ghoul, protecting vulnerable areas. The plates will reduce incoming damage significantly but also slow the ghoul down.\n\nDue to the extremely painful nature of the prosthetic, only ghouls can tolerate this enhancement. -->
+  <GhoulPlating.description>Những tấm sắt sinh học có thể phẫu thuật gắn lên người quái nhân Ghoul để che chắn các vùng trọng yếu. Các tấm giáp sẽ giảm đáng kể sát thương nhận vào nhưng cũng làm quái nhân Ghoul chậm lại.\n\nDo bản chất gây đau đớn cực độ của bộ phận cấy ghép này, chỉ có quái nhân Ghoul mới chịu đựng nổi sự cường hóa đó.</GhoulPlating.description>
+
+  <!-- EN: metalblood heart -->
+  <MetalbloodHeart.label>tim máu kim loại</MetalbloodHeart.label>
+  <!-- EN: A special bioferrite prosthetic that can pump a small amount of metalblood into a ghoul's bloodstream, making it more resistant to damage for a short period of time. Metalblood also makes the ghoul more vulnerable to fire. The prosthetic causes widespread swelling, slowing the ghoul down.\n\nDue to the extremely painful nature of the prosthetic, only ghouls can tolerate this enhancement. -->
+  <MetalbloodHeart.description>Một bộ phận giả đặc biệt bằng sắt sinh học có thể bơm một lượng nhỏ máu kim loại vào dòng máu của quái nhân Ghoul, giúp nó chống chịu sát thương tốt hơn trong một khoảng thời gian ngắn. Máu kim loại cũng khiến quái nhân Ghoul dễ bị tổn thương hơn trước lửa. Bộ phận này gây sưng phù diện rộng, làm quái nhân Ghoul di chuyển chậm lại.\n\nDo bản chất gây đau đớn cực độ của bộ phận cấy ghép này, chỉ có quái nhân Ghoul mới chịu đựng nổi sự cường hóa đó.</MetalbloodHeart.description>
+
+  <!-- EN: revenant vertebrae -->
+  <RevenantVertebrae.label>đốt sống bóng ma thôi miên</RevenantVertebrae.label>
+  <!-- EN: A prosthetic spine that allows the user to temporarily become invisible. The prosthetic is crafted from a modified revenant spine and uses archotech shards to restrain the dormant revenant. The user can manipulate the visual centers of those nearby, effectively turning themself invisible for a short time. -->
+  <RevenantVertebrae.description>Một cột sống giả cho phép người mang tạm thời trở nên vô hình. Bộ phận cấy ghép này được chế tác từ xương sống của bóng ma thôi miên đã cải biến và sử dụng các mảnh Archotech để kiềm chế thực thể đang ngủ yên bên trong. Người dùng có thể thao túng trung khu thị giác của những kẻ xung quanh, giúp bản thân tàng hình hiệu quả trong chốc lát.</RevenantVertebrae.description>
+
+  <!-- EN: unfinished ghoul prosthetic -->
+  <UnfinishedHealthItemGhoul.label>bộ phận giả quái nhân Ghoul chưa hoàn thành</UnfinishedHealthItemGhoul.label>
+  <!-- EN: An unfinished ghoul prosthetic. -->
+  <UnfinishedHealthItemGhoul.description>Một bộ phận giả quái nhân Ghoul chưa hoàn thành.</UnfinishedHealthItemGhoul.description>
+  
+</LanguageData>

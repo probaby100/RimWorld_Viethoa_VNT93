@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+<!-- EN: minor pain -->
+  <Pain_Idealized.stages.minor_pain.label>đau nhẹ</Pain_Idealized.stages.minor_pain.label>
+  <!-- EN: The pain grounds me. I appreciate it. -->
+  <Pain_Idealized.stages.minor_pain.description>Cơn đau giúp tôi giữ vững tâm trí. Tôi trân trọng nó.</Pain_Idealized.stages.minor_pain.description>
+  <!-- EN: serious pain -->
+  <Pain_Idealized.stages.serious_pain.label>đau nặng</Pain_Idealized.stages.serious_pain.label>
+  <!-- EN: The pain cleanses me. I like it. -->
+  <Pain_Idealized.stages.serious_pain.description>Cơn đau thanh tẩy tôi. Tôi thích nó.</Pain_Idealized.stages.serious_pain.description>
+  <!-- EN: intense pain -->
+  <Pain_Idealized.stages.intense_pain.label>đau dữ dội</Pain_Idealized.stages.intense_pain.label>
+  <!-- EN: The pain purifies me. I need it! -->
+  <Pain_Idealized.stages.intense_pain.description>Cơn đau tinh khiết hóa tôi. Tôi cần nó!</Pain_Idealized.stages.intense_pain.description>
+  <!-- EN: mind-shattering pain -->
+  <Pain_Idealized.stages.mindshattering_pain.label>đau thấu tận óc</Pain_Idealized.stages.mindshattering_pain.label>
+  <!-- EN: The pain makes me sublime! I wish to become it! -->
+  <Pain_Idealized.stages.mindshattering_pain.description>Cơn đau khiến tôi trở nên thăng hoa! Tôi khao khát hòa làm một với nó!</Pain_Idealized.stages.mindshattering_pain.description>
+  
+</LanguageData>

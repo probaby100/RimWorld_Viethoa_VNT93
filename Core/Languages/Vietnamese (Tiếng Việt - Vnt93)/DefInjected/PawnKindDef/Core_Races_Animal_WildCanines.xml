@@ -1,0 +1,148 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+<!-- EN: arctic fox -->
+  <Fox_Arctic.label>cáo bắc cực</Fox_Arctic.label>
+  <Fox_Arctic.labelFemale>cáo bắc cực cái</Fox_Arctic.labelFemale>
+  <Fox_Arctic.labelFemalePlural>cáo bắc cực cái</Fox_Arctic.labelFemalePlural>
+  <Fox_Arctic.labelMale>cáo bắc cực đực</Fox_Arctic.labelMale>
+  <Fox_Arctic.labelMalePlural>cáo bắc cực đực</Fox_Arctic.labelMalePlural>
+  <!-- EN: arctic foxes -->
+  <Fox_Arctic.labelPlural>cáo bắc cực</Fox_Arctic.labelPlural>
+  <!-- EN: arctic fox puppy -->
+  <Fox_Arctic.lifeStages.arctic_fox_puppy.label>cáo bắc cực non</Fox_Arctic.lifeStages.arctic_fox_puppy.label>
+  <Fox_Arctic.lifeStages.arctic_fox_puppy.labelFemale>cáo bắc cực non</Fox_Arctic.lifeStages.arctic_fox_puppy.labelFemale>
+  <Fox_Arctic.lifeStages.arctic_fox_puppy.labelFemalePlural>cáo bắc cực non</Fox_Arctic.lifeStages.arctic_fox_puppy.labelFemalePlural>
+  <Fox_Arctic.lifeStages.arctic_fox_puppy.labelMale>cáo bắc cực non</Fox_Arctic.lifeStages.arctic_fox_puppy.labelMale>
+  <Fox_Arctic.lifeStages.arctic_fox_puppy.labelMalePlural>cáo bắc cực non</Fox_Arctic.lifeStages.arctic_fox_puppy.labelMalePlural>
+  <!-- EN: arctic fox puppies -->
+  <Fox_Arctic.lifeStages.arctic_fox_puppy.labelPlural>cáo bắc cực non</Fox_Arctic.lifeStages.arctic_fox_puppy.labelPlural>
+  <Fox_Arctic.lifeStages.1.label>cáo bắc cực tơ</Fox_Arctic.lifeStages.1.label>
+  <Fox_Arctic.lifeStages.1.labelFemale>cáo bắc cực cái tơ</Fox_Arctic.lifeStages.1.labelFemale>
+  <Fox_Arctic.lifeStages.1.labelFemalePlural>cáo bắc cực cái tơ</Fox_Arctic.lifeStages.1.labelFemalePlural>
+  <Fox_Arctic.lifeStages.1.labelMale>cáo bắc cực đực tơ</Fox_Arctic.lifeStages.1.labelMale>
+  <Fox_Arctic.lifeStages.1.labelMalePlural>cáo bắc cực đực tơ</Fox_Arctic.lifeStages.1.labelMalePlural>
+  <Fox_Arctic.lifeStages.1.labelPlural>cáo bắc cực tơ</Fox_Arctic.lifeStages.1.labelPlural>
+  <Fox_Arctic.lifeStages.2.label>cáo bắc cực</Fox_Arctic.lifeStages.2.label>
+  <Fox_Arctic.lifeStages.2.labelFemale>cáo bắc cực cái</Fox_Arctic.lifeStages.2.labelFemale>
+  <Fox_Arctic.lifeStages.2.labelFemalePlural>cáo bắc cực cái</Fox_Arctic.lifeStages.2.labelFemalePlural>
+  <Fox_Arctic.lifeStages.2.labelMale>cáo bắc cực đực</Fox_Arctic.lifeStages.2.labelMale>
+  <Fox_Arctic.lifeStages.2.labelMalePlural>cáo bắc cực đực</Fox_Arctic.lifeStages.2.labelMalePlural>
+  <Fox_Arctic.lifeStages.2.labelPlural>cáo bắc cực</Fox_Arctic.lifeStages.2.labelPlural>
+  
+  <!-- EN: fennec fox -->
+  <Fox_Fennec.label>cáo fennec</Fox_Fennec.label>
+  <Fox_Fennec.labelFemale>cáo fennec cái</Fox_Fennec.labelFemale>
+  <Fox_Fennec.labelFemalePlural>cáo fennec cái</Fox_Fennec.labelFemalePlural>
+  <Fox_Fennec.labelMale>cáo fennec đực</Fox_Fennec.labelMale>
+  <Fox_Fennec.labelMalePlural>cáo fennec đực</Fox_Fennec.labelMalePlural>
+  <!-- EN: fennec foxes -->
+  <Fox_Fennec.labelPlural>cáo fennec</Fox_Fennec.labelPlural>
+  <!-- EN: fennec fox puppy -->
+  <Fox_Fennec.lifeStages.fennec_fox_puppy.label>cáo fennec non</Fox_Fennec.lifeStages.fennec_fox_puppy.label>
+  <Fox_Fennec.lifeStages.fennec_fox_puppy.labelFemale>cáo fennec non</Fox_Fennec.lifeStages.fennec_fox_puppy.labelFemale>
+  <Fox_Fennec.lifeStages.fennec_fox_puppy.labelFemalePlural>cáo fennec non</Fox_Fennec.lifeStages.fennec_fox_puppy.labelFemalePlural>
+  <Fox_Fennec.lifeStages.fennec_fox_puppy.labelMale>cáo fennec non</Fox_Fennec.lifeStages.fennec_fox_puppy.labelMale>
+  <Fox_Fennec.lifeStages.fennec_fox_puppy.labelMalePlural>cáo fennec non</Fox_Fennec.lifeStages.fennec_fox_puppy.labelMalePlural>
+  <!-- EN: fennec fox puppies -->
+  <Fox_Fennec.lifeStages.fennec_fox_puppy.labelPlural>cáo fennec non</Fox_Fennec.lifeStages.fennec_fox_puppy.labelPlural>
+  <Fox_Fennec.lifeStages.1.label>cáo fennec tơ</Fox_Fennec.lifeStages.1.label>
+  <Fox_Fennec.lifeStages.1.labelFemale>cáo fennec cái tơ</Fox_Fennec.lifeStages.1.labelFemale>
+  <Fox_Fennec.lifeStages.1.labelFemalePlural>cáo fennec cái tơ</Fox_Fennec.lifeStages.1.labelFemalePlural>
+  <Fox_Fennec.lifeStages.1.labelMale>cáo fennec đực tơ</Fox_Fennec.lifeStages.1.labelMale>
+  <Fox_Fennec.lifeStages.1.labelMalePlural>cáo fennec đực tơ</Fox_Fennec.lifeStages.1.labelMalePlural>
+  <Fox_Fennec.lifeStages.1.labelPlural>cáo fennec tơ</Fox_Fennec.lifeStages.1.labelPlural>
+  <Fox_Fennec.lifeStages.2.label>cáo fennec</Fox_Fennec.lifeStages.2.label>
+  <Fox_Fennec.lifeStages.2.labelFemale>cáo fennec cái</Fox_Fennec.lifeStages.2.labelFemale>
+  <Fox_Fennec.lifeStages.2.labelFemalePlural>cáo fennec cái</Fox_Fennec.lifeStages.2.labelFemalePlural>
+  <Fox_Fennec.lifeStages.2.labelMale>cáo fennec đực</Fox_Fennec.lifeStages.2.labelMale>
+  <Fox_Fennec.lifeStages.2.labelMalePlural>cáo fennec đực</Fox_Fennec.lifeStages.2.labelMalePlural>
+  <Fox_Fennec.lifeStages.2.labelPlural>cáo fennec</Fox_Fennec.lifeStages.2.labelPlural>
+  
+  <!-- EN: red fox -->
+  <Fox_Red.label>cáo đỏ</Fox_Red.label>
+  <Fox_Red.labelFemale>cáo đỏ cái</Fox_Red.labelFemale>
+  <Fox_Red.labelFemalePlural>cáo đỏ cái</Fox_Red.labelFemalePlural>
+  <Fox_Red.labelMale>cáo đỏ đực</Fox_Red.labelMale>
+  <Fox_Red.labelMalePlural>cáo đỏ đực</Fox_Red.labelMalePlural>
+  <!-- EN: red foxes -->
+  <Fox_Red.labelPlural>cáo đỏ</Fox_Red.labelPlural>
+  <!-- EN: red fox puppy -->
+  <Fox_Red.lifeStages.red_fox_puppy.label>cáo đỏ non</Fox_Red.lifeStages.red_fox_puppy.label>
+  <Fox_Red.lifeStages.red_fox_puppy.labelFemale>cáo đỏ non</Fox_Red.lifeStages.red_fox_puppy.labelFemale>
+  <Fox_Red.lifeStages.red_fox_puppy.labelFemalePlural>cáo đỏ non</Fox_Red.lifeStages.red_fox_puppy.labelFemalePlural>
+  <Fox_Red.lifeStages.red_fox_puppy.labelMale>cáo đỏ non</Fox_Red.lifeStages.red_fox_puppy.labelMale>
+  <Fox_Red.lifeStages.red_fox_puppy.labelMalePlural>cáo đỏ non</Fox_Red.lifeStages.red_fox_puppy.labelMalePlural>
+  <!-- EN: red fox puppies -->
+  <Fox_Red.lifeStages.red_fox_puppy.labelPlural>cáo đỏ non</Fox_Red.lifeStages.red_fox_puppy.labelPlural>
+  <Fox_Red.lifeStages.1.label>cáo đỏ tơ</Fox_Red.lifeStages.1.label>
+  <Fox_Red.lifeStages.1.labelFemale>cáo đỏ cái tơ</Fox_Red.lifeStages.1.labelFemale>
+  <Fox_Red.lifeStages.1.labelFemalePlural>cáo đỏ cái tơ</Fox_Red.lifeStages.1.labelFemalePlural>
+  <Fox_Red.lifeStages.1.labelMale>cáo đỏ đực tơ</Fox_Red.lifeStages.1.labelMale>
+  <Fox_Red.lifeStages.1.labelMalePlural>cáo đỏ đực tơ</Fox_Red.lifeStages.1.labelMalePlural>
+  <Fox_Red.lifeStages.1.labelPlural>cáo đỏ tơ</Fox_Red.lifeStages.1.labelPlural>
+  <Fox_Red.lifeStages.2.label>cáo đỏ</Fox_Red.lifeStages.2.label>
+  <Fox_Red.lifeStages.2.labelFemale>cáo đỏ cái</Fox_Red.lifeStages.2.labelFemale>
+  <Fox_Red.lifeStages.2.labelFemalePlural>cáo đỏ cái</Fox_Red.lifeStages.2.labelFemalePlural>
+  <Fox_Red.lifeStages.2.labelMale>cáo đỏ đực</Fox_Red.lifeStages.2.labelMale>
+  <Fox_Red.lifeStages.2.labelMalePlural>cáo đỏ đực</Fox_Red.lifeStages.2.labelMalePlural>
+  <Fox_Red.lifeStages.2.labelPlural>cáo đỏ</Fox_Red.lifeStages.2.labelPlural>
+  
+  <!-- EN: arctic wolf -->
+  <Wolf_Arctic.label>sói bắc cực</Wolf_Arctic.label>
+  <Wolf_Arctic.labelFemale>sói bắc cực cái</Wolf_Arctic.labelFemale>
+  <Wolf_Arctic.labelFemalePlural>sói bắc cực cái</Wolf_Arctic.labelFemalePlural>
+  <Wolf_Arctic.labelMale>sói bắc cực đực</Wolf_Arctic.labelMale>
+  <Wolf_Arctic.labelMalePlural>sói bắc cực đực</Wolf_Arctic.labelMalePlural>
+  <!-- EN: arctic wolves -->
+  <Wolf_Arctic.labelPlural>sói bắc cực</Wolf_Arctic.labelPlural>
+  <!-- EN: arctic wolf puppy -->
+  <Wolf_Arctic.lifeStages.arctic_wolf_puppy.label>sói bắc cực non</Wolf_Arctic.lifeStages.arctic_wolf_puppy.label>
+  <Wolf_Arctic.lifeStages.arctic_wolf_puppy.labelFemale>sói bắc cực non</Wolf_Arctic.lifeStages.arctic_wolf_puppy.labelFemale>
+  <Wolf_Arctic.lifeStages.arctic_wolf_puppy.labelFemalePlural>sói bắc cực non</Wolf_Arctic.lifeStages.arctic_wolf_puppy.labelFemalePlural>
+  <Wolf_Arctic.lifeStages.arctic_wolf_puppy.labelMale>sói bắc cực non</Wolf_Arctic.lifeStages.arctic_wolf_puppy.labelMale>
+  <Wolf_Arctic.lifeStages.arctic_wolf_puppy.labelMalePlural>sói bắc cực non</Wolf_Arctic.lifeStages.arctic_wolf_puppy.labelMalePlural>
+  <!-- EN: arctic wolf puppies -->
+  <Wolf_Arctic.lifeStages.arctic_wolf_puppy.labelPlural>sói bắc cực non</Wolf_Arctic.lifeStages.arctic_wolf_puppy.labelPlural>
+  <Wolf_Arctic.lifeStages.1.label>sói bắc cực tơ</Wolf_Arctic.lifeStages.1.label>
+  <Wolf_Arctic.lifeStages.1.labelFemale>sói bắc cực cái tơ</Wolf_Arctic.lifeStages.1.labelFemale>
+  <Wolf_Arctic.lifeStages.1.labelFemalePlural>sói bắc cực cái tơ</Wolf_Arctic.lifeStages.1.labelFemalePlural>
+  <Wolf_Arctic.lifeStages.1.labelMale>sói bắc cực đực tơ</Wolf_Arctic.lifeStages.1.labelMale>
+  <Wolf_Arctic.lifeStages.1.labelMalePlural>sói bắc cực đực tơ</Wolf_Arctic.lifeStages.1.labelMalePlural>
+  <Wolf_Arctic.lifeStages.1.labelPlural>sói bắc cực tơ</Wolf_Arctic.lifeStages.1.labelPlural>
+  <Wolf_Arctic.lifeStages.2.label>sói bắc cực</Wolf_Arctic.lifeStages.2.label>
+  <Wolf_Arctic.lifeStages.2.labelFemale>sói bắc cực cái</Wolf_Arctic.lifeStages.2.labelFemale>
+  <Wolf_Arctic.lifeStages.2.labelFemalePlural>sói bắc cực cái</Wolf_Arctic.lifeStages.2.labelFemalePlural>
+  <Wolf_Arctic.lifeStages.2.labelMale>sói bắc cực đực</Wolf_Arctic.lifeStages.2.labelMale>
+  <Wolf_Arctic.lifeStages.2.labelMalePlural>sói bắc cực đực</Wolf_Arctic.lifeStages.2.labelMalePlural>
+  <Wolf_Arctic.lifeStages.2.labelPlural>sói bắc cực</Wolf_Arctic.lifeStages.2.labelPlural>
+  
+  <!-- EN: timber wolf -->
+  <Wolf_Timber.label>sói rừng</Wolf_Timber.label>
+  <Wolf_Timber.labelFemale>sói rừng cái</Wolf_Timber.labelFemale>
+  <Wolf_Timber.labelFemalePlural>sói rừng cái</Wolf_Timber.labelFemalePlural>
+  <Wolf_Timber.labelMale>sói rừng đực</Wolf_Timber.labelMale>
+  <Wolf_Timber.labelMalePlural>sói rừng đực</Wolf_Timber.labelMalePlural>
+  <!-- EN: timber wolves -->
+  <Wolf_Timber.labelPlural>sói rừng</Wolf_Timber.labelPlural>
+  <!-- EN: timber wolf puppy -->
+  <Wolf_Timber.lifeStages.timber_wolf_puppy.label>sói rừng non</Wolf_Timber.lifeStages.timber_wolf_puppy.label>
+  <Wolf_Timber.lifeStages.timber_wolf_puppy.labelFemale>sói rừng non</Wolf_Timber.lifeStages.timber_wolf_puppy.labelFemale>
+  <Wolf_Timber.lifeStages.timber_wolf_puppy.labelFemalePlural>sói rừng non</Wolf_Timber.lifeStages.timber_wolf_puppy.labelFemalePlural>
+  <Wolf_Timber.lifeStages.timber_wolf_puppy.labelMale>sói rừng non</Wolf_Timber.lifeStages.timber_wolf_puppy.labelMale>
+  <Wolf_Timber.lifeStages.timber_wolf_puppy.labelMalePlural>sói rừng non</Wolf_Timber.lifeStages.timber_wolf_puppy.labelMalePlural>
+  <!-- EN: timber wolf puppies -->
+  <Wolf_Timber.lifeStages.timber_wolf_puppy.labelPlural>sói rừng non</Wolf_Timber.lifeStages.timber_wolf_puppy.labelPlural>
+  <Wolf_Timber.lifeStages.1.label>sói rừng tơ</Wolf_Timber.lifeStages.1.label>
+  <Wolf_Timber.lifeStages.1.labelFemale>sói rừng cái tơ</Wolf_Timber.lifeStages.1.labelFemale>
+  <Wolf_Timber.lifeStages.1.labelFemalePlural>sói rừng cái tơ</Wolf_Timber.lifeStages.1.labelFemalePlural>
+  <Wolf_Timber.lifeStages.1.labelMale>sói rừng đực tơ</Wolf_Timber.lifeStages.1.labelMale>
+  <Wolf_Timber.lifeStages.1.labelMalePlural>sói rừng đực tơ</Wolf_Timber.lifeStages.1.labelMalePlural>
+  <Wolf_Timber.lifeStages.1.labelPlural>sói rừng tơ</Wolf_Timber.lifeStages.1.labelPlural>
+  <Wolf_Timber.lifeStages.2.label>sói rừng</Wolf_Timber.lifeStages.2.label>
+  <Wolf_Timber.lifeStages.2.labelFemale>sói rừng cái</Wolf_Timber.lifeStages.2.labelFemale>
+  <Wolf_Timber.lifeStages.2.labelFemalePlural>sói rừng cái</Wolf_Timber.lifeStages.2.labelFemalePlural>
+  <Wolf_Timber.lifeStages.2.labelMale>sói rừng đực</Wolf_Timber.lifeStages.2.labelMale>
+  <Wolf_Timber.lifeStages.2.labelMalePlural>sói rừng đực</Wolf_Timber.lifeStages.2.labelMalePlural>
+  <Wolf_Timber.lifeStages.2.labelPlural>sói rừng</Wolf_Timber.lifeStages.2.labelPlural>
+  
+</LanguageData>

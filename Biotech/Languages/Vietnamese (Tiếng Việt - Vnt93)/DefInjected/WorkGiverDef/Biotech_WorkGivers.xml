@@ -1,0 +1,184 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+<!-- EN: feed babies -->
+  <BottleFeedBaby.label>cho trẻ ăn</BottleFeedBaby.label>
+  <!-- EN: feeding -->
+  <BottleFeedBaby.gerund>cho ăn</BottleFeedBaby.gerund>
+  <!-- EN: feed -->
+  <BottleFeedBaby.verb>cho ăn</BottleFeedBaby.verb>
+  
+  <!-- EN: breastfeed babies -->
+  <BreastfeedBaby.label>cho trẻ bú sữa mẹ</BreastfeedBaby.label>
+  <!-- EN: breastfeeding -->
+  <BreastfeedBaby.gerund>cho bú sữa mẹ</BreastfeedBaby.gerund>
+  <!-- EN: breastfeed -->
+  <BreastfeedBaby.verb>cho bú sữa mẹ</BreastfeedBaby.verb>
+  
+  <!-- EN: bring babies to safe temperature -->
+  <BringBabyToSafety.label>đưa trẻ đến nơi có nhiệt độ an toàn</BringBabyToSafety.label>
+  <!-- EN: rescuing -->
+  <BringBabyToSafety.gerund>giải cứu</BringBabyToSafety.gerund>
+  <!-- EN: rescue -->
+  <BringBabyToSafety.verb>giải cứu</BringBabyToSafety.verb>
+  
+  <!-- EN: carry to mother -->
+  <CarryToBreastfeed.label>bế đến cho mẹ</CarryToBreastfeed.label>
+  <!-- EN: getting mother to breastfeed -->
+  <CarryToBreastfeed.gerund>đưa cho mẹ bú sữa</CarryToBreastfeed.gerund>
+  <!-- EN: get mother to breastfeed -->
+  <CarryToBreastfeed.verb>đưa cho mẹ bú sữa</CarryToBreastfeed.verb>
+  
+  <!-- EN: carry to gene extractor -->
+  <CarryToGeneExtractor.label>đưa vào máy trích xuất gen</CarryToGeneExtractor.label>
+  <!-- EN: extracting genes from -->
+  <CarryToGeneExtractor.gerund>trích xuất gen từ</CarryToGeneExtractor.gerund>
+  <!-- EN: extract genes -->
+  <CarryToGeneExtractor.verb>trích xuất gen</CarryToGeneExtractor.verb>
+  
+  <!-- EN: carry to growth vat -->
+  <CarryToGrowthVat.label>đưa vào bồn nuôi tăng trưởng</CarryToGrowthVat.label>
+  <!-- EN: growing -->
+  <CarryToGrowthVat.gerund>nuôi tăng trưởng</CarryToGrowthVat.gerund>
+  <!-- EN: grow -->
+  <CarryToGrowthVat.verb>nuôi tăng trưởng</CarryToGrowthVat.verb>
+  
+  <!-- EN: carry to subcore scanner -->
+  <CarryToSubcoreScanner.label>đưa vào máy quét lõi cơ giới</CarryToSubcoreScanner.label>
+  <!-- EN: carrying -->
+  <CarryToSubcoreScanner.gerund>đưa đi</CarryToSubcoreScanner.gerund>
+  <!-- EN: carry -->
+  <CarryToSubcoreScanner.verb>đưa đi</CarryToSubcoreScanner.verb>
+  
+  <!-- EN: teach child -->
+  <ChildcarerTeach.label>dạy trẻ</ChildcarerTeach.label>
+  <!-- EN: teaching -->
+  <ChildcarerTeach.gerund>giảng dạy</ChildcarerTeach.gerund>
+  <!-- EN: teach -->
+  <ChildcarerTeach.verb>dạy</ChildcarerTeach.verb>
+  
+  <!-- EN: clean pollution -->
+  <CleanClearPollution.label>dọn dẹp ô nhiễm</CleanClearPollution.label>
+  <!-- EN: cleaning pollution -->
+  <CleanClearPollution.gerund>dọn dẹp ô nhiễm</CleanClearPollution.gerund>
+  <!-- EN: clean pollution -->
+  <CleanClearPollution.verb>dọn dẹp ô nhiễm</CleanClearPollution.verb>
+  
+  <!-- EN: create xenogerm -->
+  <CreateXenogerm.label>tạo phôi gen cấy ghép</CreateXenogerm.label>
+  <!-- EN: creating xenogerm at -->
+  <CreateXenogerm.gerund>tạo phôi gen cấy ghép tại</CreateXenogerm.gerund>
+  <!-- EN: create xenogerm -->
+  <CreateXenogerm.verb>tạo phôi gen cấy ghép</CreateXenogerm.verb>
+  
+  <!-- EN: deliver hemogen to prisoners -->
+  <DeliverHemogenToPrisoner.label>mang tinh chất máu cho tù nhân</DeliverHemogenToPrisoner.label>
+  <!-- EN: delivering hemogen for -->
+  <DeliverHemogenToPrisoner.gerund>mang tinh chất máu cho</DeliverHemogenToPrisoner.gerund>
+  <!-- EN: deliver hemogen for -->
+  <DeliverHemogenToPrisoner.verb>mang tinh chất máu cho</DeliverHemogenToPrisoner.verb>
+  
+  <!-- EN: make things at mech gestator -->
+  <DoBillsMechGestator.label>chế tạo tại bồn nuôi cấy cơ giới</DoBillsMechGestator.label>
+  <!-- EN: working at -->
+  <DoBillsMechGestator.gerund>làm việc tại</DoBillsMechGestator.gerund>
+  <!-- EN: work at -->
+  <DoBillsMechGestator.verb>làm việc tại</DoBillsMechGestator.verb>
+  
+  <!-- EN: make things at subcore encoder -->
+  <DoBillsSubcoreEncoder.label>chế tạo tại bộ mã hóa lõi cơ giới</DoBillsSubcoreEncoder.label>
+  <!-- EN: working at -->
+  <DoBillsSubcoreEncoder.gerund>làm việc tại</DoBillsSubcoreEncoder.gerund>
+  <!-- EN: work -->
+  <DoBillsSubcoreEncoder.verb>làm việc</DoBillsSubcoreEncoder.verb>
+  
+  <!-- EN: empty waste container -->
+  <EmptyWasteContainer.label>dọn sạch khoang chứa chất thải</EmptyWasteContainer.label>
+  <!-- EN: extracting from -->
+  <EmptyWasteContainer.gerund>lấy ra từ</EmptyWasteContainer.gerund>
+  <!-- EN: extract from -->
+  <EmptyWasteContainer.verb>lấy ra từ</EmptyWasteContainer.verb>
+<!-- EN: enter gene extractor -->
+  <EnterGeneExtractor.label>đi vào máy trích xuất gen</EnterGeneExtractor.label>
+  <!-- EN: entering -->
+  <EnterGeneExtractor.gerund>đi vào</EnterGeneExtractor.gerund>
+  <!-- EN: enter -->
+  <EnterGeneExtractor.verb>đi vào</EnterGeneExtractor.verb>
+  
+  <!-- EN: enter growth vat -->
+  <EnterGrowthVat.label>đi vào bồn nuôi tăng trưởng</EnterGrowthVat.label>
+  <!-- EN: entering -->
+  <EnterGrowthVat.gerund>đi vào</EnterGrowthVat.gerund>
+  <!-- EN: enter -->
+  <EnterGrowthVat.verb>đi vào</EnterGrowthVat.verb>
+  
+  <!-- EN: enter subcore scanner -->
+  <EnterSubcoreScanner.label>đi vào máy quét lõi cơ giới</EnterSubcoreScanner.label>
+  <!-- EN: entering -->
+  <EnterSubcoreScanner.gerund>đi vào</EnterSubcoreScanner.gerund>
+  <!-- EN: enter -->
+  <EnterSubcoreScanner.verb>đi vào</EnterSubcoreScanner.verb>
+  
+  <!-- EN: administer hemogen -->
+  <FeedHemogen.label>cung cấp tinh chất máu</FeedHemogen.label>
+  <!-- EN: administering hemogen to -->
+  <FeedHemogen.gerund>cung cấp tinh chất máu cho</FeedHemogen.gerund>
+  <!-- EN: administer hemogen to -->
+  <FeedHemogen.verb>cung cấp tinh chất máu cho</FeedHemogen.verb>
+  
+  <!-- EN: haul mechs to charger -->
+  <HaulMechsToCharger.label>khuân robot cơ giới đến trạm sạc</HaulMechsToCharger.label>
+  <!-- EN: hauling -->
+  <HaulMechsToCharger.gerund>khuân vác</HaulMechsToCharger.gerund>
+  <!-- EN: haul -->
+  <HaulMechsToCharger.verb>khuân</HaulMechsToCharger.verb>
+  
+  <!-- EN: haul resources to carrier -->
+  <HaulToCarrier.label>khuân tài nguyên đến đơn vị vận chuyển</HaulToCarrier.label>
+  <!-- EN: hauling to -->
+  <HaulToCarrier.gerund>khuân đến</HaulToCarrier.gerund>
+  <!-- EN: haul to -->
+  <HaulToCarrier.verb>khuân đến</HaulToCarrier.verb>
+  
+  <!-- EN: bank genepack -->
+  <HaulToGeneBank.label>lưu trữ gói gen</HaulToGeneBank.label>
+  <!-- EN: banking -->
+  <HaulToGeneBank.gerund>lưu trữ</HaulToGeneBank.gerund>
+  <!-- EN: bank -->
+  <HaulToGeneBank.verb>lưu trữ</HaulToGeneBank.verb>
+  
+  <!-- EN: carry to growth vat -->
+  <HaulToGrowthVat.label>đưa vào bồn nuôi tăng trưởng</HaulToGrowthVat.label>
+  <!-- EN: filling -->
+  <HaulToGrowthVat.gerund>nạp vào</HaulToGrowthVat.gerund>
+  <!-- EN: fill -->
+  <HaulToGrowthVat.verb>nạp vào</HaulToGrowthVat.verb>
+  
+  <!-- EN: haul resources to subcore scanner -->
+  <HaulToSubcoreScanner.label>khuân tài nguyên đến máy quét lõi cơ giới</HaulToSubcoreScanner.label>
+  <!-- EN: hauling to -->
+  <HaulToSubcoreScanner.gerund>khuân đến</HaulToSubcoreScanner.gerund>
+  <!-- EN: haul to -->
+  <HaulToSubcoreScanner.verb>khuân đến</HaulToSubcoreScanner.verb>
+  
+  <!-- EN: haul resources to wastepack atomizer -->
+  <HaulToWastepackAtomizer.label>khuân tài nguyên đến máy phân rã chất thải</HaulToWastepackAtomizer.label>
+  <!-- EN: hauling to -->
+  <HaulToWastepackAtomizer.gerund>khuân đến</HaulToWastepackAtomizer.gerund>
+  <!-- EN: haul to -->
+  <HaulToWastepackAtomizer.verb>khuân đến</HaulToWastepackAtomizer.verb>
+  
+  <!-- EN: play with babies -->
+  <PlayWithBaby.label>chơi đùa với trẻ</PlayWithBaby.label>
+  <!-- EN: playing with -->
+  <PlayWithBaby.gerund>chơi đùa với</PlayWithBaby.gerund>
+  <!-- EN: play with -->
+  <PlayWithBaby.verb>chơi đùa với</PlayWithBaby.verb>
+  
+  <!-- EN: repair mech -->
+  <RepairMech.label>sửa chữa robot cơ giới</RepairMech.label>
+  <!-- EN: repairing -->
+  <RepairMech.gerund>sửa chữa</RepairMech.gerund>
+  <!-- EN: repair -->
+  <RepairMech.verb>sửa chữa</RepairMech.verb>
+  
+</LanguageData>

@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+<!-- EN: victory with despised weapon -->
+  <KillWithDespisedWeapon.label>chiến thắng bằng vũ khí bị khinh bỉ</KillWithDespisedWeapon.label>
+  
+  <!-- EN: victory with noble weapon -->
+  <KillWithNobleWeapon.label>chiến thắng bằng vũ khí cao quý</KillWithNobleWeapon.label>
+  
+  <!-- EN: used despised weapon -->
+  <UsedDespisedWeapon.label>đã dùng vũ khí bị khinh bỉ</UsedDespisedWeapon.label>
+  
+  <!-- EN: used noble weapon -->
+  <UsedNobleWeapon.label>đã dùng vũ khí cao quý</UsedNobleWeapon.label>
+  
+</LanguageData>

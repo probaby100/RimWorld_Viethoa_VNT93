@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+<!-- EN: asteroid -->
+  <Asteroid.label>tiểu hành tinh</Asteroid.label>
+  
+  <!-- EN: basic asteroid -->
+  <AsteroidBasic.label>tiểu hành tinh cơ bản</AsteroidBasic.label>
+  
+  <!-- EN: orbital item stash -->
+  <OrbitalItemStash.label>kho vật phẩm quỹ đạo</OrbitalItemStash.label>
+  
+  <!-- EN: orbital relay -->
+  <OrbitalRelay.label>trạm tiếp sóng quỹ đạo</OrbitalRelay.label>
+  
+  <!-- EN: settlement platform -->
+  <SettlementPlatform.label>nền tảng khu định cư</SettlementPlatform.label>
+  
+  <!-- EN: space -->
+  <Space.label>không gian</Space.label>
+  
+  <!-- EN: space -->
+  <SpacePocket.label>không gian</SpacePocket.label>
+  
+</LanguageData>

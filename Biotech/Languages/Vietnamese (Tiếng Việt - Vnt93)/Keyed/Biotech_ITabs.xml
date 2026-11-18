@@ -1,0 +1,134 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+<!-- EN: The recipe {0} requires a mechanitor to work on it. None of your colonists are mechanitors, so nobody will do this bill. -->
+  <RecipeRequiresMechanitor>Công thức {0} yêu cầu một người điều khiển robot cơ giới thực hiện. Không ai trong số các người định cư của bạn là người điều khiển robot cơ giới, vì vậy sẽ không có ai thực hiện lệnh sản xuất này.</RecipeRequiresMechanitor>
+
+  <!-- EN: genepacks -->
+  <GenepackPlural>gói gen</GenepackPlural>
+  <!-- EN: Traits develop later during childhood -->
+  <TraitsDevelopLaterBaby>Tính cách sẽ hình thành muộn hơn trong thời thơ ấu</TraitsDevelopLaterBaby>
+  <!-- EN: Skills develop later during childhood -->
+  <SkillsDevelopLaterBaby>Kỹ năng sẽ phát triển muộn hơn trong thời thơ ấu</SkillsDevelopLaterBaby>
+  <!-- EN: Genes -->
+  <TabGenes>Gen</TabGenes>
+
+  <!-- EN: View genes -->
+  <ViewGenes>Xem gen</ViewGenes>
+  <!-- EN: Click to view {PAWN_nameDef}'s genes. -->
+  <ViewGenesDesc>Nhấp để xem các gen của {PAWN_nameDef}.</ViewGenesDesc>
+
+  <!-- Feeding tab (human babies) -->
+  <!-- EN: Feeding -->
+  <TabFeeding>Cho ăn</TabFeeding>
+  <!-- EN: Auto feed settings -->
+  <AutofeedSectionHeader>Thiết lập tự động cho ăn</AutofeedSectionHeader>
+  <!-- EN: never -->
+  <AutofeedModeNever>không bao giờ</AutofeedModeNever>
+  <!-- EN: childcare -->
+  <AutofeedModeChildcare>chăm trẻ</AutofeedModeChildcare>
+  <!-- EN: urgent -->
+  <AutofeedModeUrgent>khẩn cấp</AutofeedModeUrgent>
+  <!-- EN: Nobody can feed this baby. -->
+  <AutofeedNone>Không ai có thể cho đứa trẻ này ăn.</AutofeedNone>
+  <!-- EN: {FEEDER_nameDef} will not automatically feed {BABY_nameDef}. -->
+  <AutofeedModeTooltipNever>{FEEDER_nameDef} sẽ không tự động cho {BABY_nameDef} ăn.</AutofeedModeTooltipNever>
+  <!-- EN: {FEEDER_nameDef} will feed {BABY_nameDef} as childcare work. -->
+  <AutofeedModeTooltipChildcare>{FEEDER_nameDef} sẽ cho {BABY_nameDef} ăn như một phần công việc Chăm Trẻ.</AutofeedModeTooltipChildcare>
+  <!-- EN: {FEEDER_nameDef} will feed {BABY_nameDef} day or night, even if {FEEDER_nameDef} is not assigned to childcare or is incapable of childcare. -->
+  <AutofeedModeTooltipUrgent>{FEEDER_nameDef} sẽ cho {BABY_nameDef} ăn cả ngày lẫn đêm, ngay cả khi {FEEDER_nameDef} không được giao việc Chăm Trẻ hoặc không có khả năng làm công việc Chăm Trẻ.</AutofeedModeTooltipUrgent>
+  <!-- EN: Consumable foods -->
+  <BabyFoodConsumables>Thức ăn có thể dùng</BabyFoodConsumables>
+
+  <!-- Social tab (human babies) -->
+  <!-- EN: ideoligion exposure -->
+  <IdeoExposureSectionHeader>mức tiếp xúc hệ tư tưởng</IdeoExposureSectionHeader>
+  <!-- EN: {BABY_labelShort} has not been exposed to any ideoligions yet. -->
+  <IdeoExposureNoExposure>{BABY_labelShort} chưa từng tiếp xúc với bất kỳ hệ tư tưởng nào.</IdeoExposureNoExposure>
+  <!-- EN: {BABY_pronoun} can be exposed to ideoligions by interacting with followers of an ideoligion. These interactions include being breastfed, carried, played with, and more. At the age of {CHILDAGE} {BABY_labelShort} will join one of the ideoligions {BABY_pronoun} has been exposed to. -->
+  <IdeoExposureNoExposureDetail>Thông qua tương tác, {BABY_pronoun} có thể tiếp xúc với các hệ tư tưởng khi giao tiếp với những người theo hệ tư tưởng đó. Những tương tác này bao gồm được cho bú mẹ, được bế ẵm, được chơi cùng và nhiều hoạt động khác. Ở độ tuổi {CHILDAGE}, {BABY_labelShort} sẽ gia nhập một trong những hệ tư tưởng mà {BABY_pronoun} đã tiếp xúc.</IdeoExposureNoExposureDetail>
+  <!-- EN: {BABY_labelShort} is {PERCENT} likely to join the ideoligion {IDEO_name}. -->
+  <IdeoExposurePointsTooltipJoinLikelihood>{BABY_labelShort} có khả năng {PERCENT} sẽ gia nhập hệ tư tưởng {IDEO_name}.</IdeoExposurePointsTooltipJoinLikelihood>
+  <!-- EN: As {BABY_labelShort} interacts with followers of an ideoligion {BABY_pronoun} becomes more likely to join that ideoligion. {BABY_labelShort} will join one of the ideoligions {BABY_pronoun} has been exposed to at the age of {CHILDAGE}. -->
+  <IdeoExposurePointsTooltipJoinDescription>Khi {BABY_labelShort} tương tác với những người theo một hệ tư tưởng, {BABY_pronoun} sẽ có nhiều khả năng gia nhập hệ tư tưởng đó hơn. Vào năm {CHILDAGE} tuổi, {BABY_labelShort} sẽ gia nhập một trong những hệ tư tưởng mà {BABY_pronoun} từng tiếp xúc.</IdeoExposurePointsTooltipJoinDescription>
+  <!-- EN: Ideoligion exposure is measured by exposure points. Interactions like being breastfed, carried, or played with will cause {BABY_labelShort} to gain exposure points for the ideoligions followed by those {BABY_pronoun} interacts with. -->
+  <IdeoExposurePointsTooltipExposureDescription>Mức tiếp xúc hệ tư tưởng được đo bằng điểm tiếp xúc. Những tương tác như được cho bú mẹ, được bế ẵm hoặc được chơi cùng sẽ giúp {BABY_labelShort} nhận thêm điểm tiếp xúc đối với các hệ tư tưởng của những người mà {BABY_pronoun} tương tác cùng.</IdeoExposurePointsTooltipExposureDescription>
+  <!-- EN: {IDEO_name} exposure points -->
+  <IdeoExposurePointsTooltipIdeoExposure>Điểm tiếp xúc {IDEO_name}</IdeoExposurePointsTooltipIdeoExposure>
+  <!-- EN: Total exposure points -->
+  <IdeoExposurePointsTooltipTotalExposure>Tổng điểm tiếp xúc</IdeoExposurePointsTooltipTotalExposure>
+
+  <!-- Social tab (romance) -->
+  <!-- EN: Romance -->
+  <TryRomanceButtonLabel>Tán tỉnh</TryRomanceButtonLabel>
+  <!-- EN: Nobody for {0_labelShort} to romance. -->
+  <TryRomanceNoOptsMessage>Không có ai để {0_labelShort} tán tỉnh.</TryRomanceNoOptsMessage>
+  <!-- EN: unreachable -->
+  <CantRomanceTargetUnreachable>không thể tiếp cận</CantRomanceTargetUnreachable>
+  <!-- EN: sleeping -->
+  <CantRomanceTargetSleeping>đang ngủ</CantRomanceTargetSleeping>
+  <!-- EN: incapacitated -->
+  <CantRomanceTargetDowned>mất khả năng hành động</CantRomanceTargetDowned>
+  <!-- EN: drafted -->
+  <CantRomanceTargetDrafted>đang được điều động</CantRomanceTargetDrafted>
+  <!-- EN: mental break -->
+  <CantRomanceTargetMentalState>suy sụp tinh thần</CantRomanceTargetMentalState>
+  <!-- EN: incestuous -->
+  <CantRomanceTargetIncest>loạn luân</CantRomanceTargetIncest>
+  <!-- EN: low opinion -->
+  <CantRomanceTargetOpinion>thiện cảm thấp</CantRomanceTargetOpinion>
+  <!-- EN: incompatible orientation -->
+  <CantRomanceTargetSexuality>xu hướng tính dục không tương thích</CantRomanceTargetSexuality>
+  <!-- EN: prisoner -->
+  <CantRomanceTargetPrisoner>tù nhân</CantRomanceTargetPrisoner>
+  <!-- EN: too young -->
+  <CantRomanceTargetYoung>còn quá trẻ</CantRomanceTargetYoung>
+  <!-- EN: zero chance -->
+  <CantRomanceTargetZeroChance>cơ hội bằng không</CantRomanceTargetZeroChance>
+  <!-- EN: {0_labelShort} cannot try to romance because {0_pronoun} is a prisoner. -->
+  <CantRomanceInitiateMessagePrisoner>{0_labelShort} không thể thử tán tỉnh vì {0_pronoun} đang là tù nhân.</CantRomanceInitiateMessagePrisoner>
+  <!-- EN: {0_labelShort} cannot try to romance because {0_pronoun} is a slave. -->
+  <CantRomanceInitiateMessageSlave>{0_labelShort} không thể thử tán tỉnh vì {0_pronoun} đang là nô lệ.</CantRomanceInitiateMessageSlave>
+  <!-- EN: {0_labelShort} cannot try to romance because {0_pronoun} has the asexual trait. -->
+  <CantRomanceInitiateMessageAsexual>{0_labelShort} không thể thử tán tỉnh vì {0_pronoun} có tính cách vô tính.</CantRomanceInitiateMessageAsexual>
+  <!-- EN: {0_labelShort} cannot try to romance because {0_pronoun} is incapacitated. -->
+  <CantRomanceInitiateMessageDowned>{0_labelShort} không thể thử tán tỉnh vì {0_pronoun} đang mất khả năng hành động.</CantRomanceInitiateMessageDowned>
+  <!-- EN: {0_labelShort} cannot try to romance because {0_pronoun} is drafted. -->
+  <CantRomanceInitiateMessageDrafted>{0_labelShort} không thể thử tán tỉnh vì {0_pronoun} đang được điều động.</CantRomanceInitiateMessageDrafted>
+  <!-- EN: {0_labelShort} cannot try to romance because {0_pronoun} is in an unfit mental state. -->
+  <CantRomanceInitiateMessageMentalState>{0_labelShort} không thể thử tán tỉnh vì {0_pronoun} đang trong trạng thái tinh thần không phù hợp.</CantRomanceInitiateMessageMentalState>
+  <!-- EN: {0_labelShort} cannot try to romance because {0_pronoun} is unable to speak. -->
+  <CantRomanceInitiateMessageTalk>{0_labelShort} không thể thử tán tỉnh vì {0_pronoun} không thể nói chuyện.</CantRomanceInitiateMessageTalk>
+  <!-- EN: {0_labelShort} tried romancing recently and must wait {1} until trying again. -->
+  <CantRomanceInitiateMessageCooldown>{0_labelShort} mới thử tán tỉnh gần đây và phải chờ {1} mới có thể thử lại.</CantRomanceInitiateMessageCooldown>
+  <!-- EN: {0_labelShort}'s attempt to romance {1_labelShort} was unsuccessful. -->
+  <TryRomanceFailedMessage>Lời tán tỉnh của {0_labelShort} dành cho {1_labelShort} đã không thành công.</TryRomanceFailedMessage>
+  <!-- EN: Having {INITIATOR_nameDef} romance {TARGET_nameDef} could sow resentment among existing partners, lead to breakups, and cause altercations. -->
+  <RomanceExistingRelationshipWarning>Việc để {INITIATOR_nameDef} tán tỉnh {TARGET_nameDef} có thể gieo rắc oán hận giữa những bạn đời hiện tại, dẫn đến chia tay và gây ra xung đột.</RomanceExistingRelationshipWarning>
+  <!-- EN: Romance chance -->
+  <RomanceChance>Tỷ lệ tán tỉnh thành công</RomanceChance>
+  <!-- EN: already {PAWN_nameDef}'s {RELATION} -->
+  <RomanceChanceExistingRelation>hiện đã là {RELATION} của {PAWN_nameDef}</RomanceChanceExistingRelation>
+  <!-- EN: Cannot romance -->
+  <RomanceChanceCant>Không thể tán tỉnh</RomanceChanceCant>
+  <!-- EN: Relative age -->
+  <RomanceChanceAgeFactor>Tuổi tác tương đối</RomanceChanceAgeFactor>
+  <!-- EN: Beauty -->
+  <RomanceChanceBeautyFactor>Độ Đẹp</RomanceChanceBeautyFactor>
+  <!-- EN: Opinion -->
+  <RomanceChanceOpinionFactor>Thiện cảm</RomanceChanceOpinionFactor>
+  <!-- EN: Opinion of partner -->
+  <RomanceChancePartnerFactor>Thiện cảm với bạn đời</RomanceChancePartnerFactor>
+  <!-- EN: {0_labelShort} was unable to romance {1_labelShort} -->
+  <RomanceFailedUnexpected>{0_labelShort} không thể tán tỉnh {1_labelShort}</RomanceFailedUnexpected>
+  <!-- EN: {0_nameDef} is already in a relationship. -->
+  <RomanceWarningMonogamous>{0_nameDef} hiện đã có mối quan hệ tình cảm.</RomanceWarningMonogamous>
+  <!-- EN: {0_nameDef} already has {1} partners. -->
+  <RomanceWarningPolygamous>{0_nameDef} hiện đã có {1} bạn đời.</RomanceWarningPolygamous>
+
+  <!-- Guest tab (prisoners) -->
+  <!-- EN: Genes -->
+  <FactorForGenes>Gen</FactorForGenes>
+  <!-- EN: Prison breaking is disabled by {GENE_label} gene. -->
+  <PrisonBreakingDisabledDueToGene>Khả năng vượt ngục đã bị gen {GENE_label} vô hiệu hóa.</PrisonBreakingDisabledDueToGene>
+
+</LanguageData>

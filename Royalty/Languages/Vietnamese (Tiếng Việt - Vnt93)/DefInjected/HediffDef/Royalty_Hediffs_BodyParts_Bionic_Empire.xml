@@ -1,0 +1,122 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+<!-- EN: aesthetic nose -->
+  <AestheticNose.label>mũi thẩm mỹ</AestheticNose.label>
+  <!-- EN: An installed aesthetic nose. Can be shaped to the user's desired form, matching prevalent beauty standards and enhancing physical impressions. -->
+  <AestheticNose.description>Một chiếc mũi thẩm mỹ đã được cấy ghép. Có thể tạo hình theo dáng mong muốn của người dùng, phù hợp với các tiêu chuẩn sắc đẹp phổ biến và nâng cao ấn tượng ngoại hình.</AestheticNose.description>
+  <!-- EN: an aesthetic nose -->
+  <AestheticNose.labelNoun>một chiếc mũi thẩm mỹ</AestheticNose.labelNoun>
+  
+  <!-- EN: aesthetic shaper -->
+  <AestheticShaper.label>bộ định hình thẩm mỹ</AestheticShaper.label>
+  <!-- EN: An installed aesthetic shaper. A sophisticated package of hormonal and mechanite influences shapes the muscles and fat on the body, adding non-functional aesthetic tissue where needed to achieve a desired appearance. This implant can be configured to form various body shapes according to the user's taste - or that of their partner. -->
+  <AestheticShaper.description>Một bộ định hình thẩm mỹ đã được cấy ghép. Tổ hợp tinh vi các tác động hormone và hạt nano giúp định hình cơ bắp và mô mỡ trên cơ thể, bổ sung mô thẩm mỹ phi chức năng vào những chỗ cần thiết để đạt được ngoại hình mong muốn. Mô cấy này có thể được thiết lập để tạo ra nhiều vóc dáng khác nhau theo sở thích của người dùng - hoặc của bạn đời họ.</AestheticShaper.description>
+  <!-- EN: an aesthetic shaper -->
+  <AestheticShaper.labelNoun>một bộ định hình thẩm mỹ</AestheticShaper.labelNoun>
+  
+  <!-- EN: armorskin gland -->
+  <ArmorskinGland.label>tuyến da bọc giáp</ArmorskinGland.label>
+  <!-- EN: An installed armorskin gland. Releases chemicals and nanomachines that toughen the skin and add flexible subdermal keratin plates at strategic points. This makes the user more resistant to damage across their whole body. Unfortunately, these changes make the skin appear leathery, with wrinkles across the whole body and face, which is generally considered ugly. -->
+  <ArmorskinGland.description>Một tuyến da bọc giáp đã được cấy ghép. Tuyến này tiết ra hóa chất và các máy nano làm dai chắc làn da và bổ sung các tấm sừng keratin linh hoạt dưới da tại các vị trí trọng yếu. Điều này giúp người dùng chống chịu sát thương tốt hơn trên toàn bộ cơ thể. Tiếc là những thay đổi này khiến làn da trông sần sùi như da thuộc, đầy nếp nhăn khắp cơ thể và khuôn mặt, vốn thường bị coi là xấu xí.</ArmorskinGland.description>
+  <!-- EN: a armorskin gland -->
+  <ArmorskinGland.labelNoun>một tuyến da bọc giáp</ArmorskinGland.labelNoun>
+  
+  <!-- EN: circadian assistant -->
+  <CircadianAssistant.label>bộ hỗ trợ nhịp sinh học</CircadianAssistant.label>
+  <!-- EN: An installed circadian assistant. Produces chemicals and nanomachines that clear toxin buildup from the brain. -->
+  <CircadianAssistant.description>Một bộ hỗ trợ nhịp sinh học đã được cấy ghép. Sản sinh hóa chất và các máy nano giúp dọn sạch độc tố tích tụ trong não bộ.</CircadianAssistant.description>
+  <!-- EN: a circadian assistant -->
+  <CircadianAssistant.labelNoun>một bộ hỗ trợ nhịp sinh học</CircadianAssistant.labelNoun>
+  
+  <!-- EN: circadian half-cycler -->
+  <CircadianHalfCycler.label>bộ luân phiên nhịp sinh học</CircadianHalfCycler.label>
+  <!-- EN: An installed circadian half-cycler. Isolates half of the brain, allowing the other half to sleep while the user remains outwardly awake. By alternating brain halves, the user never needs to sleep. Unfortunately, two hemispheres are better than one - working with half a brain causes a reduction in consciousness. -->
+  <CircadianHalfCycler.description>Một bộ luân phiên nhịp sinh học đã được cấy ghép. Cô lập một nửa não bộ để nửa kia nghỉ ngơi trong khi người dùng bề ngoài vẫn tỉnh táo. Bằng cách luân phiên hai bán cầu não, người dùng không bao giờ cần ngủ. Tiếc là hai bán cầu vẫn tốt hơn một - làm việc chỉ với nửa bộ não gây suy giảm nhận thức.</CircadianHalfCycler.description>
+  <!-- EN: a circadian half-cycler -->
+  <CircadianHalfCycler.labelNoun>một bộ luân phiên nhịp sinh học</CircadianHalfCycler.labelNoun>
+  
+  <!-- EN: coagulator -->
+  <Coagulator.label>bộ đông máu</Coagulator.label>
+  <!-- EN: An installed coagulator implant. Releases coagulating factors in response to blood loss, reducing bleeding rates significantly. -->
+  <Coagulator.description>Một mô cấy bộ đông máu đã được lắp đặt. Giải phóng các yếu tố đông máu khi cơ thể mất máu, giúp giảm đáng kể tốc độ chảy máu.</Coagulator.description>
+  <!-- EN: a coagulator -->
+  <Coagulator.labelNoun>một bộ đông máu</Coagulator.labelNoun>
+  
+  <!-- EN: sterilizing stomach -->
+  <DetoxifierStomach.label>dạ dày khử trùng</DetoxifierStomach.label>
+  <!-- EN: An installed sterilizing stomach. Allows the user to eat almost anything without ever worrying about food poisoning. -->
+  <DetoxifierStomach.description>Một dạ dày khử trùng đã được cấy ghép. Cho phép người dùng ăn hầu như mọi thứ mà không bao giờ phải lo bị ngộ độc thực phẩm.</DetoxifierStomach.description>
+  <!-- EN: a sterilizing stomach -->
+  <DetoxifierStomach.labelNoun>một dạ dày khử trùng</DetoxifierStomach.labelNoun>
+  
+  <!-- EN: gastro-analyzer -->
+  <GastroAnalyzer.label>máy phân tích hương vị</GastroAnalyzer.label>
+  <!-- EN: An installed gastro-analyzer. Enhances the sense of smell, with a focus towards food-related smells. A multi-layered ultrafine absorption mesh detects compounds in the air. A microprocessor formats the readings into an olfactory nerve signal to send to the brain through a nerve-link interface. The result is that the user can smell foods with a depth, richness, and precision unknown among unenhanced humans, allowing them to cook more effectively. The whole unit is small enough to be installed in the nose without affecting the user's appearance. -->
+  <GastroAnalyzer.description>Một máy phân tích hương vị đã được cấy ghép. Tăng cường khứu giác, tập trung vào các mùi hương liên quan đến thực phẩm. Lớp lưới hấp thụ siêu mịn đa tầng phát hiện các hợp chất trong không khí. Bộ vi xử lý định dạng dữ liệu thành tín hiệu thần kinh khứu giác để truyền lên não qua giao diện liên kết thần kinh. Kết quả là người dùng có thể ngửi thấy thức ăn với chiều sâu, độ phong phú và độ chính xác mà người thường không thể đạt tới, giúp họ nấu ăn hiệu quả hơn. Toàn bộ thiết bị đủ nhỏ để cấy vào trong mũi mà không ảnh hưởng đến ngoại hình của người dùng.</GastroAnalyzer.description>
+  <!-- EN: a gastro-analyzer -->
+  <GastroAnalyzer.labelNoun>một máy phân tích hương vị</GastroAnalyzer.labelNoun>
+  
+  <!-- EN: healing enhancer -->
+  <HealingEnhancer.label>bộ tăng cường hồi phục</HealingEnhancer.label>
+  <!-- EN: An installed healing enhancer implant. Releases nanomachines and healing factors that speed up wound healing. This implant only helps with physical wounds, and does nothing to combat disease or other health problems. -->
+  <HealingEnhancer.description>Một mô cấy bộ tăng cường hồi phục đã được lắp đặt. Giải phóng các máy nano và yếu tố chữa lành giúp đẩy nhanh tốc độ hồi phục vết thương. Mô cấy này chỉ hỗ trợ các vết thương vật lý và không có tác dụng chống lại bệnh tật hay các vấn đề sức khỏe khác.</HealingEnhancer.description>
+  <!-- EN: a healing enhancer -->
+  <HealingEnhancer.labelNoun>một bộ tăng cường hồi phục</HealingEnhancer.labelNoun>
+  
+  <!-- EN: immunoenhancer -->
+  <Immunoenhancer.label>bộ tăng cường miễn dịch</Immunoenhancer.label>
+  <!-- EN: An installed immunoenhancer. An analysis computer which inspects the bloodstream, classifies pathogens, and rapidly prompts the body's natural immune system to respond to them faster than it could alone. This speeds immunity gain significantly. -->
+  <Immunoenhancer.description>Một bộ tăng cường miễn dịch đã được cấy ghép. Đây là một máy tính phân tích kiểm tra dòng máu, phân loại mầm bệnh và nhanh chóng kích thích hệ miễn dịch tự nhiên của cơ thể phản ứng nhanh hơn so với khi tự hoạt động một mình. Điều này đẩy nhanh đáng kể tốc độ hình thành miễn dịch.</Immunoenhancer.description>
+  <!-- EN: an immunoenhancer -->
+  <Immunoenhancer.labelNoun>một bộ tăng cường miễn dịch</Immunoenhancer.labelNoun>
+  
+  <!-- EN: learning assistant -->
+  <LearningAssistant.label>bộ hỗ trợ học tập</LearningAssistant.label>
+  <!-- EN: An installed learning assistant. A sensory recording system that replays important experiences during sleep, strengthening the formation of new memories. -->
+  <LearningAssistant.description>Một bộ hỗ trợ học tập đã được cấy ghép. Hệ thống ghi nhận giác quan phát lại những trải nghiệm quan trọng trong lúc ngủ, củng cố quá trình hình thành ký ức mới.</LearningAssistant.description>
+  <!-- EN: a learning assistant -->
+  <LearningAssistant.labelNoun>một bộ hỗ trợ học tập</LearningAssistant.labelNoun>
+  
+  <!-- EN: love enhancer -->
+  <LoveEnhancer.label>bộ tăng cường ân ái</LoveEnhancer.label>
+  <!-- EN: An installed love enhancer. Makes physical and chemical changes to the body which enhance the experience of lovin' for both partners - both physically and psychologically. The implant unit can adapt to enhance both men and women upon being implanted. -->
+  <LoveEnhancer.description>Một bộ tăng cường ân ái đã được cấy ghép. Tạo ra những biến đổi thể chất và hóa học trong cơ thể giúp nâng cao trải nghiệm ân ái cho cả hai phía - cả về mặt thể xác lẫn tâm lý. Thiết bị cấy ghép có thể tự điều chỉnh để phù hợp cho cả nam và nữ ngay khi được cấy vào.</LoveEnhancer.description>
+  <!-- EN: a love enhancer -->
+  <LoveEnhancer.labelNoun>một bộ tăng cường ân ái</LoveEnhancer.labelNoun>
+  
+  <!-- EN: neurocalculator -->
+  <Neurocalculator.label>máy tính thần kinh</Neurocalculator.label>
+  <!-- EN: An installed neurocalculator. A non-intelligent microcomputer controlled by a visual/tactile neural interface. It assists with memory and calculation, like a calculator and notepad embedded in the brain. -->
+  <Neurocalculator.description>Một máy tính thần kinh đã được cấy ghép. Một siêu vi tính phi tri giác được điều khiển qua giao diện thần kinh thị giác/xúc giác. Nó hỗ trợ trí nhớ và tính toán, giống như một chiếc máy tính bỏ túi và sổ ghi chép được nhúng thẳng vào trong não.</Neurocalculator.description>
+  <!-- EN: a neurocalculator -->
+  <Neurocalculator.labelNoun>một máy tính thần kinh</Neurocalculator.labelNoun>
+  
+  <!-- EN: nuclear stomach -->
+  <NuclearStomach.label>dạ dày hạt nhân</NuclearStomach.label>
+  <!-- EN: An installed nuclear stomach. A micro-nuclear reactor combined with complex chemical synthesis replaces the body's need for food energy. Food is required only to replace matter lost from the body, reducing the user's intake needs significantly. This artificial stomach cannot get food poisoning. However, there is little room to shield the reactor, so the radiation increases the risk of cancer. -->
+  <NuclearStomach.description>Một dạ dày hạt nhân đã được cấy ghép. Lò phản ứng hạt nhân siêu nhỏ kết hợp với quá trình tổng hợp hóa học phức tạp thay thế nhu cầu năng lượng từ thức ăn của cơ thể. Thức ăn chỉ còn cần thiết để bù đắp vật chất thất thoát khỏi cơ thể, làm giảm đáng kể lượng thức ăn tiêu thụ của người dùng. Chiếc dạ dày nhân tạo này không thể bị ngộ độc thực phẩm. Tuy nhiên, không gian để che chắn lò phản ứng rất hạn chế, nên bức xạ từ nó làm tăng nguy cơ ung thư.</NuclearStomach.description>
+  <!-- EN: a nuclear stomach -->
+  <NuclearStomach.labelNoun>một dạ dày hạt nhân</NuclearStomach.labelNoun>
+  
+  <!-- EN: reprocessor stomach -->
+  <ReprocessorStomach.label>dạ dày tái xử lý</ReprocessorStomach.label>
+  <!-- EN: An installed reprocessor stomach. Includes an advanced chemical processing system breaks down nutrients the body could normally never use, leading to increased efficiency. -->
+  <ReprocessorStomach.description>Một dạ dày tái xử lý đã được cấy ghép. Thiết bị tích hợp hệ thống xử lý hóa học tiên tiến giúp phân giải các dưỡng chất mà cơ thể bình thường không bao giờ hấp thụ được, mang lại hiệu quả tiêu hóa cao hơn.</ReprocessorStomach.description>
+  <!-- EN: a reprocessor stomach -->
+  <ReprocessorStomach.labelNoun>một dạ dày tái xử lý</ReprocessorStomach.labelNoun>
+  
+  <!-- EN: stoneskin gland -->
+  <StoneskinGland.label>tuyến da hóa đá</StoneskinGland.label>
+  <!-- EN: An installed stoneskin gland. Releases chemical and nanomachines that transform the user's skin into a built-in suit of armor. The whole epidermis thickens and hardens to resist burns, while jointed exterior keratin plates form everywhere they can - including the head and face. While it's very difficult to physically hurt someone using this implant, the plates and hard skin significantly reduces the user's physical attractiveness. -->
+  <StoneskinGland.description>Một tuyến da hóa đá đã được cấy ghép. Giải phóng hóa chất và các máy nano biến làn da của người dùng thành một bộ áo giáp tích hợp sẵn. Toàn bộ lớp biểu bì dày lên và cứng lại để chống bỏng, trong khi các tấm sừng keratin có khớp nối bên ngoài hình thành ở mọi nơi có thể - kể cả trên đầu và khuôn mặt. Dù rất khó để gây thương tích vật lý cho người mang mô cấy này, các tấm sừng và lớp da thô cứng làm giảm đáng kể sức hấp dẫn ngoại hình của người dùng.</StoneskinGland.description>
+  <!-- EN: a stoneskin gland -->
+  <StoneskinGland.labelNoun>một tuyến da hóa đá</StoneskinGland.labelNoun>
+  
+  <!-- EN: toughskin gland -->
+  <ToughskinGland.label>tuyến da cường hóa</ToughskinGland.label>
+  <!-- EN: An installed toughskin gland. Releases chemicals and nanomachines that toughen the skin, making it somewhat more resistant to damage. While it doesn't add as much protection as some other skin-hardening glands, the toughskin gland has the advantage of not noticeably altering the user's appearance. -->
+  <ToughskinGland.description>Một tuyến da cường hóa đã được cấy ghép. Giải phóng hóa chất và các máy nano làm làn da dai chắc hơn, giúp tăng nhẹ khả năng chống chịu sát thương. Dù không mang lại nhiều lớp bảo vệ như một số tuyến làm cứng da khác, tuyến da cường hóa có ưu điểm là không làm thay đổi đáng kể ngoại hình của người dùng.</ToughskinGland.description>
+  <!-- EN: a toughskin gland -->
+  <ToughskinGland.labelNoun>một tuyến da cường hóa</ToughskinGland.labelNoun>
+  
+</LanguageData>

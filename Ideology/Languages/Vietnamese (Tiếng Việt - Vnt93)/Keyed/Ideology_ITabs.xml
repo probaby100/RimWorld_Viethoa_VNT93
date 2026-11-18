@@ -1,0 +1,98 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+<!-- Character -->
+  <!-- EN: Overrides some precepts related to -->
+  <OverridesSomePrecepts>Ghi đè một số quy định tín ngưỡng liên quan đến</OverridesSomePrecepts>
+  <!-- EN: Agrees with memes -->
+  <AgreeableMemes>Phù hợp với hạt nhân tư tưởng</AgreeableMemes>
+  <!-- EN: Conflicts with memes -->
+  <DisagreeableMemes>Xung đột với hạt nhân tư tưởng</DisagreeableMemes>
+
+  <!-- ITab titles -->
+  <!-- EN: Slave -->
+  <TabSlave>Nô lệ</TabSlave>
+  <!-- EN: The faction goodwill you will gain if you release a slave. This is affected by the slaves's physical and mental health. -->
+  <SlaveReleaseRelationGainsDesc>Thiện cảm phe phái mà bạn sẽ nhận được nếu trả tự do cho một nô lệ. Giá trị này chịu ảnh hưởng bởi sức khỏe thể chất và tinh thần của nô lệ đó.</SlaveReleaseRelationGainsDesc>
+  <!-- EN: Relations gain on release -->
+  <SlaveReleasePotentialRelationGains>Thiện cảm nhận được khi thả</SlaveReleasePotentialRelationGains>
+  <!-- EN: Slave rebellion interval -->
+  <SlaveRebellionMTBDays>Chu kỳ nô lệ nổi dậy</SlaveRebellionMTBDays>
+  <!-- EN: The average number of days between slave rebellion attempts. Only time awake is counted. This is affected by suppression, mood, health, proximity to weapons, the number of slaves on the map, and the presence of colonists on the map. -->
+  <SlaveRebellionMTBDaysDescription>Số ngày trung bình giữa các lần nô lệ tìm cách nổi dậy. Chỉ tính thời gian còn thức. Giá trị này chịu ảnh hưởng bởi mức đàn áp, tâm trạng, sức khỏe, khoảng cách tới vũ khí, số lượng nô lệ trên bản đồ và sự hiện diện của dân thuộc địa trên bản đồ.</SlaveRebellionMTBDaysDescription>
+
+  <!-- Slave tab -->
+  <!-- EN: Suppression -->
+  <Suppression>Mức Đàn Áp</Suppression>
+  <!-- EN: Suppression is the psychological effect of fear and control on a slave. If suppression is low, slaves are more likely to rebel. -->
+  <SuppressionDesc>Mức đàn áp là tác động tâm lý của nỗi sợ hãi và sự kiểm soát lên một nô lệ. Nếu mức đàn áp thấp, nô lệ sẽ dễ nổi dậy hơn.</SuppressionDesc>
+  <!-- EN: Suppression fall rate -->
+  <SuppressionFallRate>Tốc độ tụt mức đàn áp</SuppressionFallRate>
+  <!-- EN: Suppression falls over time depending on its current level:\n\n- {1}+ suppression: {0} per day\n- {4}-{3} suppression: {2} per day\n- {6}- suppression: {5} per day\n\nApparel and terror can also affect the suppression fall rate. This slave's fall rate calculation is -->
+  <SuppressionFallRateDesc>Mức đàn áp giảm dần theo thời gian tùy thuộc vào mức hiện tại:\n\n- {1}+ mức đàn áp: {0} mỗi ngày\n- {4}-{3} mức đàn áp: {2} mỗi ngày\n- {6}- mức đàn áp: {5} mỗi ngày\n\nTrang phục và mức độ kinh sợ cũng có thể ảnh hưởng đến tốc độ tụt mức đàn áp. Phép tính tốc độ tụt của nô lệ này là</SuppressionFallRateDesc>
+  <!-- EN: Cannot emancipate -->
+  <CannotEmancipate>Không thể giải phóng</CannotEmancipate>
+  <!-- EN: Cannot imprison -->
+  <CannotImprison>Không thể giam giữ</CannotImprison>
+  <!-- EN: Current suppression -->
+  <CurrentSuppression>Mức đàn áp hiện tại</CurrentSuppression>
+  <!-- EN: Terror -->
+  <Terror>Mức độ kinh sợ</Terror>
+  <!-- EN: Terror is a way to keep slaves suppressed. It rises when the slave spends time near terrifying things like terror sculptures. A slave can only be affected by three terror sources at a time.\n\nWhile terror is high, suppression falls slower as follows -->
+  <TerrorDescription>Kinh sợ là một cách để giữ cho nô lệ luôn bị khuất phục. Nó tăng lên khi nô lệ ở gần những thứ đáng sợ như tượng kinh dị. Một nô lệ chỉ có thể chịu ảnh hưởng từ tối đa ba nguồn kinh sợ cùng lúc.\n\nKhi mức độ kinh sợ cao, mức đàn áp sẽ tụt chậm hơn như sau</TerrorDescription>
+  <!-- EN: Recent terrifying observations -->
+  <TerrorCurrentThoughts>Những cảnh tượng kinh hoàng gần đây</TerrorCurrentThoughts>
+
+  <!-- EN: Base interval -->
+  <SuppressionBaseInterval>Chu kỳ cơ bản</SuppressionBaseInterval>
+  <!-- EN: Moving capacity -->
+  <SuppressionMovingCapacityFactor>Khả năng Di Chuyển</SuppressionMovingCapacityFactor>
+  <!-- EN: Suppression -->
+  <SuppressionFactor>Mức Đàn Áp</SuppressionFactor>
+  <!-- EN: Mood -->
+  <SuppressionMoodFactor>Tâm Trạng</SuppressionMoodFactor>
+  <!-- EN: Slave count -->
+  <SuppressionSlaveCountFactor>Số lượng nô lệ</SuppressionSlaveCountFactor>
+  <!-- EN: Escape route -->
+  <SuppressionEscapeFactor>Lối trốn thoát</SuppressionEscapeFactor>
+  <!-- EN: Weapon proximity -->
+  <SuppressionWeaponProximityFactor>Vũ khí gần kề</SuppressionWeaponProximityFactor>
+  <!-- EN: Final interval -->
+  <SuppressionFinalInterval>Chu kỳ cuối cùng</SuppressionFinalInterval>
+  <!-- EN: Unattended -->
+  <SuppressionUnattendedByColonists>Không người canh giữ</SuppressionUnattendedByColonists>
+  <!-- EN: At least one of the {0} slaves on this map is expected rebel on average every {1}. -->
+  <SuppressionRebellionAnySlave>Dự kiến trung bình cứ mỗi {1} sẽ có ít nhất một trong số {0} nô lệ trên bản đồ này nổi dậy.</SuppressionRebellionAnySlave>
+
+  <!-- EN: Will -->
+  <WillLevel>Ý chí phản kháng</WillLevel>
+  <!-- EN: How much the prisoner is determined not to submit. When this reaches zero, they can be enslaved. -->
+  <WillLevelDesc>Mức độ kiên quyết không chịu khuất phục của tù nhân. Khi giá trị này về bằng không, họ có thể bị bắt làm nô lệ.</WillLevelDesc>
+  <!-- EN: {0} base will -->
+  <WillFromPawnKind>Ý chí phản kháng cơ bản {0}</WillFromPawnKind>
+  <!-- EN: Target ideoligion -->
+  <IdeoConversionTarget>Hệ tư tưởng mục tiêu</IdeoConversionTarget>
+  <!-- EN: The ideoligion your wardens will attempt to convert this prisoner to. -->
+  <IdeoConversionTargetDesc>Hệ tư tưởng tín ngưỡng mà cai ngục của bạn sẽ tìm cách cải đạo tù nhân này theo.</IdeoConversionTargetDesc>
+
+  <!-- Social -->
+  <!-- EN: Change per day due to mood -->
+  <CertaintyChangePerDay>Thay đổi mỗi ngày do tâm trạng</CertaintyChangePerDay>
+  <!-- EN: Change rate based on mood -->
+  <MoodChangeRate>Tốc độ thay đổi theo tâm trạng</MoodChangeRate>
+  <!-- EN: {PAWN_nameDef}'s certainty in {IDEO_name} -->
+  <CertaintyInIdeo>Độ vững tin của {PAWN_nameDef} vào {IDEO_name}</CertaintyInIdeo>
+  <!-- EN: A special status this person holds in their ideoligion. If you change or take away this role, they will become unhappy. -->
+  <RoleDesc>Một địa vị đặc biệt mà người này nắm giữ trong hệ tư tưởng tín ngưỡng của họ. Nếu bạn thay đổi hoặc tước bỏ vai trò này, họ sẽ trở nên bất mãn.</RoleDesc>
+  <!-- EN: Changing roles requires a role change ritual. Select any ritual spot or altar and press 'Begin role change'. -->
+  <RoleAssignmentTip>Thay đổi vai trò đòi hỏi một nghi lễ đổi vai trò. Hãy chọn bất kỳ điểm hành lễ hoặc bàn thờ nào và nhấn 'Bắt đầu đổi vai trò'.</RoleAssignmentTip>
+  <!-- EN: Conversion attempts will be weaker because of trait/meme agreement -->
+  <ConversionWeakerDueToTraitAgreements>Nỗ lực cải đạo sẽ yếu hơn do sự tương đồng giữa tính cách và hạt nhân tư tưởng</ConversionWeakerDueToTraitAgreements>
+  <!-- EN: Conversion attempts will be stronger because of trait/meme conflict -->
+  <ConversionStrongerDueToTraitAgreements>Nỗ lực cải đạo sẽ mạnh hơn do sự xung đột giữa tính cách và hạt nhân tư tưởng</ConversionStrongerDueToTraitAgreements>
+
+  <!-- EN: Cut -->
+  <Cut>Rạch da</Cut>
+  <!-- EN: Cut both eyes -->
+  <CutBothEyes>Rạch cả hai mắt</CutBothEyes>
+
+</LanguageData>

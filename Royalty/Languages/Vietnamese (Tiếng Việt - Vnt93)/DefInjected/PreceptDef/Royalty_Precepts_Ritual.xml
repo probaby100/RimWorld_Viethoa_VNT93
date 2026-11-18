@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+<!-- EN: anima tree linking -->
+  <AnimaTreeLinking.label>liên kết cây tâm linh Anima</AnimaTreeLinking.label>
+  <!-- EN: One person will link with an anima tree. The linker will meditate in front of the anima tree, forming a psychic link. Others gather in a circle to watch and add psychic strength to the ritual. -->
+  <AnimaTreeLinking.description>Một người sẽ liên kết với cây tâm linh Anima. Người liên kết sẽ ngồi thiền trước cây tâm linh Anima để tạo thành một liên kết tâm linh. Những người khác đứng thành vòng tròn quan sát và tiếp thêm sức mạnh tâm linh cho nghi lễ.</AnimaTreeLinking.description>
+
+  <!-- EN: throne speech -->
+  <ThroneSpeech.label>diễn văn từ ngai vàng</ThroneSpeech.label>
+  <!-- EN: Initiate a speech from the throne. {ORGANIZER_labelShort} will go to {ORGANIZER_possessive} throne and call all colonists to listen to a speech there. If all goes well, listeners will feel inspired, and gain respect for {ORGANIZER_labelShort}. If it goes poorly, the speech will do social damage. The outcome depends on {ORGANIZER_labelShort}'s social abilities. -->
+  <ThroneSpeech.description>Phát động một bài diễn văn từ ngai vàng. {ORGANIZER_labelShort} sẽ bước tới ngai vàng {ORGANIZER_possessive} và triệu tập tất cả dân thuộc địa đến đó để lắng nghe. Nếu mọi việc suôn sẻ, người nghe sẽ cảm thấy được truyền cảm hứng và thêm phần kính trọng {ORGANIZER_labelShort}. Nếu diễn ra tệ hại, bài phát biểu sẽ gây tổn hại đến quan hệ xã hội. Kết quả phụ thuộc vào năng lực giao tiếp của {ORGANIZER_labelShort}.</ThroneSpeech.description>
+  
+</LanguageData>

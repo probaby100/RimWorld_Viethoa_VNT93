@@ -1,0 +1,331 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+<!-- EN: Click to jump to problem -->
+  <ClickToJumpToProblem>Nhấp để chuyển tới vị trí sự cố</ClickToJumpToProblem>
+
+  <!-- EN: Minor break risk -->
+  <BreakRiskMinor>Nguy cơ suy sụp nhẹ</BreakRiskMinor>
+  <!-- EN: Major break risk -->
+  <BreakRiskMajor>Nguy cơ suy sụp nặng</BreakRiskMajor>
+  <!-- EN: Extreme break risk -->
+  <BreakRiskExtreme>Nguy cơ suy sụp cực độ</BreakRiskExtreme>
+  <!-- EN: These colonists are in a poor mood and may have a minor mental break at any time:\n{0} -->
+  <BreakRiskMinorDesc>Những dân thuộc địa này đang có tâm trạng kém và có thể bị suy sụp tinh thần nhẹ bất cứ lúc nào:\n{0}</BreakRiskMinorDesc>
+  <!-- EN: These colonists are in a very poor mood and may have a major mental break at any time:\n{0} -->
+  <BreakRiskMajorDesc>Những dân thuộc địa này đang có tâm trạng rất tệ và có thể bị suy sụp tinh thần nặng bất cứ lúc nào:\n{0}</BreakRiskMajorDesc>
+  <!-- EN: These colonists are critically stressed and may have an extreme (and possibly violent) mental break at any moment:\n{0} -->
+  <BreakRiskExtremeDesc>Những dân thuộc địa này đang căng thẳng đến mức báo động và có thể bị suy sụp tinh thần cực độ (và có thể bạo lực) bất cứ lúc nào:\n{0}</BreakRiskExtremeDesc>
+  <!-- EN: Check these colonists' Needs tab to see what's bothering them.\n\nTo make colonists feel better, you can do things like make them fancy meals, give them more recreation hours per day and nicer recreation objects, place them in beautiful environments, have them drink and smoke, and much more. -->
+  <BreakRiskDescEnding>Hãy kiểm tra thẻ Nhu Cầu của những dân thuộc địa này để xem điều gì đang làm họ phiền lòng.\n\nĐể cải thiện tâm trạng cho dân thuộc địa, bạn có thể làm những việc như nấu cho họ bữa ăn ngon hơn, tăng giờ giải trí mỗi ngày và bố trí đồ giải trí đẹp hơn, đặt họ trong môi trường mỹ quan đẹp, cho họ uống rượu hút thuốc, và nhiều cách khác nữa.</BreakRiskDescEnding>
+
+  <!-- EN: Colonist needs rescue -->
+  <ColonistNeedsRescue>Dân thuộc địa cần giải cứu</ColonistNeedsRescue>
+  <!-- EN: Colonists need rescue -->
+  <ColonistsNeedRescue>Nhiều dân thuộc địa cần giải cứu</ColonistsNeedRescue>
+  <!-- EN: These colonists are incapacitated on the ground:\n{0}\nSend another colonist to rescue them and carry them back to bed.\n\n(To rescue, select another colonist, then right click on the victim and select Rescue.) -->
+  <ColonistsNeedRescueDesc>Những dân thuộc địa này đang bất tỉnh nằm trên mặt đất:\n{0}\nHãy cử một dân thuộc địa khác đến giải cứu và bế họ về giường.\n\n(Để giải cứu, hãy chọn một dân thuộc địa khác, nhấp chuột phải vào nạn nhân rồi chọn Giải Cứu.)</ColonistsNeedRescueDesc>
+  <!-- EN: These colonists are incapacitated on the ground:\n{0}\n\nSend another colonist to rescue them and carry them back to bed.\n\n(To rescue, select another colonist, then press the left trigger button on the victim and select Rescue.) -->
+  <ColonistsNeedRescueDescController>Những dân thuộc địa này đang bất tỉnh nằm trên mặt đất:\n{0}\n\nHãy cử một dân thuộc địa khác đến giải cứu và bế họ về giường.\n\n(Để giải cứu, hãy chọn một dân thuộc địa khác, nhấn nút cò trái vào nạn nhân rồi chọn Giải Cứu.)</ColonistsNeedRescueDescController>
+
+  <!-- EN: Need defenses -->
+  <NeedDefenses>Thiếu công trình phòng thủ</NeedDefenses>
+  <!-- EN: You've been here some time and have probably been seen. Pirate raids will start soon.\n\nYou should prepare defenses, like sandbags or traps. -->
+  <NeedDefensesDesc>Bạn đã ở đây một thời gian và có lẽ đã bị phát hiện. Các đợt tập kích của cướp biển sẽ sớm bắt đầu.\n\nBạn nên chuẩn bị công trình phòng thủ, chẳng hạn như bao cát hoặc bẫy.</NeedDefensesDesc>
+
+  <!-- EN: Need doctor -->
+  <NeedDoctor>Thiếu bác sĩ</NeedDoctor>
+  <!-- EN: These colonists need medical care, but you have no healthy colonists assigned as doctors.\n{0}\n\nAssign a healthy colonist to the Doctor work type. If left untreated, wounds may never heal properly and may become permanent. -->
+  <NeedDoctorDesc>Những dân thuộc địa này cần được chăm sóc y tế, nhưng bạn không có dân thuộc địa khỏe mạnh nào được phân công làm bác sĩ.\n{0}\n\nHãy giao công việc Bác Sĩ cho một dân thuộc địa khỏe mạnh. Nếu không được điều trị, vết thương có thể không bao giờ lành hẳn và trở thành tật vĩnh viễn.</NeedDoctorDesc>
+
+  <!-- EN: Need miner -->
+  <NeedMiner>Thiếu thợ mỏ</NeedMiner>
+  <!-- EN: You have designated some rocks to be mined, but no colonist has the Mining work type.\n\nAssign a colonist the Mining work type. -->
+  <NeedMinerDesc>Bạn đã chỉ định khai thác một số khối đá, nhưng chưa có dân thuộc địa nào được giao công việc Khai Mỏ.\n\nHãy giao công việc Khai Mỏ cho một dân thuộc địa.</NeedMinerDesc>
+
+  <!-- EN: Need warden -->
+  <NeedWarden>Thiếu cai ngục</NeedWarden>
+  <!-- EN: You have a prisoner, but no colonist has the Warden work type.\n\nAssign a colonist the Warden work type. -->
+  <NeedWardenDesc>Bạn đang giữ một tù nhân, nhưng chưa có dân thuộc địa nào được giao công việc Cai Ngục.\n\nHãy giao công việc Cai Ngục cho một dân thuộc địa.</NeedWardenDesc>
+
+  <!-- EN: Low food -->
+  <LowFood>Thiếu lương thực</LowFood>
+  <!-- EN: You are dangerously low on food.\n\n    Full bars worth of food in storage: {0}\n    Colonists and prisoners getting food: {1}\n    Days worth of food in storage: {2}\n\nGrow, buy, find, or kill some food. -->
+  <LowFoodDesc>Lương thực của bạn đang cạn kiệt ở mức báo động.\n\n    Số khẩu phần ăn đầy đủ trong kho: {0}\n    Số dân thuộc địa và tù nhân đang tiêu thụ thức ăn: {1}\n    Số ngày lương thực dự trữ còn lại: {2}\n\nHãy trồng trọt, mua, tìm kiếm hoặc săn bắt để kiếm thêm thức ăn.</LowFoodDesc>
+
+  <!-- EN: Low medicine -->
+  <LowMedicine>Thiếu thuốc y tế</LowMedicine>
+  <!-- EN: You only have {0} medications left in storage.\n\nBuy more medicine from traders. -->
+  <LowMedicineDesc>Bạn chỉ còn {0} đơn vị thuốc y tế trong kho.\n\nHãy mua thêm thuốc y tế từ các thương nhân.</LowMedicineDesc>
+  <!-- EN: You have no medicine left in storage.\n\nBuy more medicine from traders. -->
+  <NoMedicineDesc>Bạn không còn thuốc y tế nào trong kho.\n\nHãy mua thêm thuốc y tế từ các thương nhân.</NoMedicineDesc>
+  
+  <!-- EN: Need colonist beds -->
+  <NeedColonistBeds>Thiếu giường cho dân thuộc địa</NeedColonistBeds>
+  <!-- EN: You have more colonists than you have colonist beds. Someone will lack a place to sleep.\n\nEither make more beds, or change a prisoner bed to a colonist bed.\n\nIf you have no resources, sleeping spots are free and can be placed instantly. -->
+  <NeedColonistBedsDesc>Số dân thuộc địa của bạn nhiều hơn số giường dành cho dân thuộc địa. Sẽ có người không có chỗ ngủ.\n\nHãy đóng thêm giường, hoặc chuyển một giường tù nhân thành giường cho dân thuộc địa.\n\nNếu không có tài nguyên, chỗ ngủ tạm miễn phí và có thể đặt ngay lập tức.</NeedColonistBedsDesc>
+  
+  <!-- EN: Colonist left unburied -->
+  <AlertColonistLeftUnburied>Dân thuộc địa chưa được chôn cất</AlertColonistLeftUnburied>
+  <!-- EN: A colonist is left unburied.\n\nThis may negatively affect your colonists' mood. -->
+  <AlertColonistLeftUnburiedDesc>Một dân thuộc địa đã chết vẫn chưa được chôn cất.\n\nĐiều này có thể ảnh hưởng xấu tới tâm trạng của các dân thuộc địa khác.</AlertColonistLeftUnburiedDesc>
+
+  <!-- EN: Tattered apparel -->
+  <AlertTatteredApparel>Quần áo rách nát</AlertTatteredApparel>
+  <!-- EN: These colonists are wearing tattered apparel, which is making them sad:\n{0}\n\nGet them some apparel that isn't so badly damaged.\n\nYou can tailor apparel at a crafting spot or tailoring table, or buy it from traders. -->
+  <AlertTatteredApparelDesc>Những dân thuộc địa này đang mặc quần áo rách nát, khiến họ buồn bã:\n{0}\n\nHãy kiếm cho họ quần áo không bị hư hỏng nặng như vậy.\n\nBạn có thể may quần áo tại điểm chế tác hoặc bàn may, hoặc mua từ thương nhân.</AlertTatteredApparelDesc>
+
+  <!-- EN: Unhappy nudity -->
+  <AlertUnhappyNudity>Khó chịu vì trần truồng</AlertUnhappyNudity>
+  <!-- EN: These colonists are nude and not happy about it:\n{0}\n\nGet them some clothes.\n\nYou can tailor apparel at a crafting spot or tailoring table, or buy it from traders. -->
+  <AlertUnhappyNudityDesc>Những dân thuộc địa này đang không mặc đồ và không vui về điều đó:\n{0}\n\nHãy kiếm quần áo cho họ.\n\nBạn có thể may quần áo tại điểm chế tác hoặc bàn may, hoặc mua từ thương nhân.</AlertUnhappyNudityDesc>
+
+  <!-- EN: Starvation -->
+  <Starvation>Đói lả</Starvation>
+  <!-- EN: These colonists are starving:\n{0}\n\nGet them some food. -->
+  <StarvationDesc>Những dân thuộc địa này đang chết đói:\n{0}\n\nHãy kiếm thức ăn cho họ.</StarvationDesc>
+
+  <!-- EN: Animal starvation -->
+  <StarvationAnimals>Vật nuôi đói lả</StarvationAnimals>
+  <!-- EN: These colony animals are starving:\n{0}\n\nGet them some food. -->
+  <StarvationAnimalsDesc>Những con vật nuôi trong thuộc địa này đang chết đói:\n{0}\n\nHãy kiếm thức ăn cho chúng.</StarvationAnimalsDesc>
+
+  <!-- EN: Exhaustion -->
+  <Exhaustion>Kiệt sức</Exhaustion>
+  <!-- EN: These colonists are exhausted and need rest:\n{0}\n\nGet them some rest. They'll need a bed marked for colonist use. Also, make sure they're not drafted. -->
+  <ExhaustionDesc>Những dân thuộc địa này đang kiệt sức và cần nghỉ ngơi:\n{0}\n\nHãy cho họ nghỉ ngơi. Họ sẽ cần một chiếc giường được chỉ định cho dân thuộc địa sử dụng. Ngoài ra, hãy đảm bảo họ không đang Dàn Trận.</ExhaustionDesc>
+
+  <!-- EN: Need food hopper -->
+  <NeedFoodHopper>Thiếu phễu nạp liệu</NeedFoodHopper>
+  <!-- EN: You have a nutrient dispenser with no hopper next to it.\n\nTo work, paste dispensers must draw from an adjacent hopper filled with raw food.\n\nBuild a hopper adjacent to the dispenser. -->
+  <NeedFoodHopperDesc>Bạn có một máy ép súp dinh dưỡng nhưng chưa có phễu nạp liệu đặt cạnh.\n\nĐể hoạt động, máy ép súp phải lấy nguyên liệu từ một phễu nạp liệu đặt sát bên chứa đầy thực phẩm thô.\n\nHãy xây một phễu nạp liệu ngay cạnh máy ép.</NeedFoodHopperDesc>
+<!-- EN: Need meal source -->
+  <NeedMealSource>Thiếu nguồn chế biến thức ăn</NeedMealSource>
+  <!-- EN: You have no way of preparing proper meals from raw food.\n\nBuild a stove, campfire, or nutrient dispenser.\n\n(It cannot be in a prison cell, otherwise colonists cannot use it.) -->
+  <NeedMealSourceDesc>Bạn chưa có phương tiện để chế biến bữa ăn tử tế từ thực phẩm thô.\n\nHãy xây bếp nấu, lửa trại hoặc máy ép súp dinh dưỡng.\n\n(Không thể đặt trong phòng giam, nếu không dân thuộc địa sẽ không sử dụng được.)</NeedMealSourceDesc>
+
+  <!-- EN: Need recreation variety -->
+  <NeedJoySource>Thiếu đa dạng giải trí</NeedJoySource>
+  <!-- EN: There are only {0} different recreation types available in {1}, but at the current expectations level ({2}), colonists need {3} different kinds of recreation to remain satisfied. Provide recreation variety supplying a new, different kind of recreation.\n\n{4}\n\n{5}\n\nNote: You can check the recreation type of any item in its stats page, accessible with the 'i' button. -->
+  <NeedJoySourceDesc>Hiện chỉ có {0} loại hình giải trí khác nhau tại {1}, nhưng ở mức kỳ vọng hiện tại ({2}), dân thuộc địa cần {3} loại hình giải trí khác nhau để giữ hài lòng. Hãy đa dạng hóa giải trí bằng cách bổ sung một loại hình giải trí mới khác biệt.\n\n{4}\n\n{5}\n\nLưu ý: Bạn có thể kiểm tra loại hình giải trí của bất kỳ vật phẩm nào trong trang chỉ số, mở bằng nút 'i'.</NeedJoySourceDesc>
+  <!-- EN: Available recreation types -->
+  <AvailableRecreationTypes>Các loại hình giải trí hiện có</AvailableRecreationTypes>
+  <!-- EN: Missing recreation types -->
+  <MissingRecreationTypes>Các loại hình giải trí còn thiếu</MissingRecreationTypes>
+  <!-- EN: At current expectations ({0}), each tolerance falls by {1} per day awake. Having {2} recreation types is recommended. -->
+  <CurrentExpectationsAndRecreation>Ở mức kỳ vọng hiện tại ({0}), độ nhàm chán của mỗi loại giảm {1} mỗi ngày khi thức. Khuyến nghị có {2} loại hình giải trí.</CurrentExpectationsAndRecreation>
+  <!-- EN: bored -->
+  <bored>chán ngấy</bored>
+
+  <!-- EN: Boredom -->
+  <Boredom>Chán nản</Boredom>
+  <!-- EN: These people are either in need of recreation or are assigned to recreation, but are bored of every available source of recreation:\n\n{0}\n\nGet them some more recreation variety.\n\nCurrently available recreation types for {PAWN_labelShort}:\n{2} -->
+  <BoredomDesc>Những người này đang cần giải trí hoặc được xếp lịch giải trí, nhưng đã chán ngấy mọi nguồn giải trí hiện có:\n\n{0}\n\nHãy đa dạng hóa thêm loại hình giải trí cho họ.\n\nCác loại hình giải trí hiện khả dụng cho {PAWN_labelShort}:\n{2}</BoredomDesc>
+
+  <!-- EN: Need batteries -->
+  <NeedBatteries>Thiếu ắc quy</NeedBatteries>
+  <!-- EN: You have a solar or wind generator, but no batteries. You'll lose power every time the sun goes down or the wind calms. -->
+  <NeedBatteriesDesc>Bạn có máy phát điện mặt trời hoặc tuabin gió, nhưng chưa có ắc quy. Bạn sẽ mất điện mỗi khi mặt trời lặn hoặc trời lặng gió.</NeedBatteriesDesc>
+  <!-- EN: Build a battery or two to guarantee sustained power. -->
+  <NeedBatteriesResearchedDesc>Hãy xây một hoặc hai bộ ắc quy để đảm bảo nguồn điện liên tục.</NeedBatteriesResearchedDesc>
+  <!-- EN: Research batteries and build a couple to guarantee sustained power. -->
+  <NeedBatteriesNotResearchedDesc>Hãy nghiên cứu ắc quy và xây vài bộ để đảm bảo nguồn điện liên tục.</NeedBatteriesNotResearchedDesc>
+
+  <!-- EN: Brawler has ranged weapon -->
+  <BrawlerHasRangedWeapon>Đấu sĩ cận chiến cầm vũ khí tầm xa</BrawlerHasRangedWeapon>
+  <!-- EN: One of your colonists has the Brawler personality trait, but is carrying a ranged weapon. This will make them very unhappy. -->
+  <BrawlerHasRangedWeaponDesc>Một dân thuộc địa của bạn có tính cách đấu sĩ cận chiến nhưng lại mang vũ khí tầm xa. Điều này sẽ khiến họ rất khó chịu.</BrawlerHasRangedWeaponDesc>
+
+  <!-- EN: Shield user has ranged weapon -->
+  <ShieldUserHasRangedWeapon>Người đeo lá chắn cầm vũ khí tầm xa</ShieldUserHasRangedWeapon>
+  <!-- EN: One of your colonists has a shield belt and is carrying a ranged weapon. They will not be able to fire their weapon through the shield (except at targets who are already touching them). -->
+  <ShieldUserHasRangedWeaponDesc>Một dân thuộc địa của bạn đang đeo đai lá chắn năng lượng và cầm vũ khí tầm xa. Họ sẽ không thể bắn xuyên qua lớp lá chắn (ngoại trừ mục tiêu đang áp sát chạm vào họ).</ShieldUserHasRangedWeaponDesc>
+
+  <!-- EN: Need research project -->
+  <NeedResearchProject>Chưa chọn dự án nghiên cứu</NeedResearchProject>
+  <!-- EN: You have the equipment to do research but have not selected a project.\n\n(Click to open the research menu.) -->
+  <NeedResearchProjectDesc>Bạn đã có thiết bị nghiên cứu nhưng chưa chọn dự án nào.\n\n(Nhấp để mở menu nghiên cứu.)</NeedResearchProjectDesc>
+
+  <!-- EN: 1 colonist idle -->
+  <ColonistIdle>1 dân thuộc địa nhàn rỗi</ColonistIdle>
+  <!-- EN: {0} colonists idle -->
+  <ColonistsIdle>{0} dân thuộc địa nhàn rỗi</ColonistsIdle>
+  <!-- EN: These colonists are wandering idly:\n{0}\n\nYou should probably find them something productive to do. -->
+  <ColonistsIdleDesc>Những dân thuộc địa này đang đi lang thang không có việc làm:\n{0}\n\nCó lẽ bạn nên tìm cho họ việc gì đó có ích để làm.</ColonistsIdleDesc>
+  
+  <!-- EN: Caravan idle -->
+  <CaravanIdle>Đoàn lữ hành đang chờ</CaravanIdle>
+  <!-- EN: These caravans are waiting for you to set their next destination:\n{0} -->
+  <CaravanIdleDesc>Những đoàn lữ hành này đang chờ bạn đặt điểm đến tiếp theo:\n{0}</CaravanIdleDesc>
+
+  <!-- EN: Medical treatment needed -->
+  <ColonistNeedsTreatment>Cần điều trị y tế</ColonistNeedsTreatment>
+  <!-- EN: These people need medical treatment. Without it, they may die of their wounds, or their wounds may become permanent.\n{0}\n\nTreat them by sending them to a medical bed.\n\n(First, assign a medical bed by selecting it and toggling it into a medical bed. Then, select the wounded person and right-click on the medical bed to make them a patient.) -->
+  <ColonistNeedsTreatmentDesc>Những người này cần được điều trị y tế. Nếu không, họ có thể chết vì vết thương, hoặc vết thương sẽ để lại tật vĩnh viễn.\n{0}\n\nHãy điều trị bằng cách đưa họ tới giường y tế.\n\n(Trước tiên, chọn một chiếc giường và bật chế độ giường y tế. Sau đó, chọn người bị thương rồi nhấp chuột phải vào giường y tế để đưa họ vào nằm điều trị.)</ColonistNeedsTreatmentDesc>
+  <!-- EN: These people need medical treatment. Without it, they may die of their wounds, or their wounds may become permanent.\n{0}\n\nTreat them by sending them to a medical bed.\n\n(First, assign a medical bed by selecting it and toggling it into a medical bed. Then, select the wounded person and press the left trigger button on the medical bed to make them a patient.) -->
+  <ColonistNeedsTreatmentDescController>Những người này cần được điều trị y tế. Nếu không, họ có thể chết vì vết thương, hoặc vết thương sẽ để lại tật vĩnh viễn.\n{0}\n\nHãy điều trị bằng cách đưa họ tới giường y tế.\n\n(Trước tiên, chọn một chiếc giường và bật chế độ giường y tế. Sau đó, chọn người bị thương rồi nhấn nút cò trái vào giường y tế để đưa họ vào nằm điều trị.)</ColonistNeedsTreatmentDescController>
+
+  <!-- EN: Hypothermia -->
+  <AlertHypothermia>Hạ thân nhiệt</AlertHypothermia>
+  <!-- EN: These colonists are suffering from hypothermia:\n{0}\n\nMake sure their clothing is appropriate for the season and that indoor spaces are properly heated. -->
+  <AlertHypothermiaDesc>Những dân thuộc địa này đang bị hạ thân nhiệt:\n{0}\n\nHãy đảm bảo quần áo của họ phù hợp với thời tiết hiện tại và không gian trong nhà được sưởi ấm đầy đủ.</AlertHypothermiaDesc>
+  
+  <!-- EN: {0} patients await medical operation -->
+  <PatientsAwaitingMedicalOperation>{0} bệnh nhân đang chờ phẫu thuật</PatientsAwaitingMedicalOperation>
+  <!-- EN: These patients await medical operation:\n{0}\n\nMake sure you have all necessary medical tools and a free doctor available. -->
+  <PatientsAwaitingMedicalOperationDesc>Những bệnh nhân này đang chờ phẫu thuật:\n{0}\n\nHãy đảm bảo bạn có đủ dụng cụ y tế cần thiết và một bác sĩ rảnh tay.</PatientsAwaitingMedicalOperationDesc>
+
+  <!-- EN: Fire! -->
+  <FireInHomeArea>Có cháy!</FireInHomeArea>
+  <!-- EN: There is a fire in the home area. -->
+  <FireInHomeAreaDesc>Đang có cháy trong vùng cư trú.</FireInHomeAreaDesc>
+
+  <!-- EN: Medical emergency -->
+  <PawnsWithLifeThreateningDisease>Khẩn cấp y tế</PawnsWithLifeThreateningDisease>
+  <!-- EN: People are at risk of death because of severe illness:\n{0}\n\nMake sure that they get the best medical care possible. -->
+  <PawnsWithLifeThreateningDiseaseDesc>Có người đang nguy hiểm tính mạng vì bệnh nặng:\n{0}\n\nHãy đảm bảo họ được chăm sóc y tế tốt nhất có thể.</PawnsWithLifeThreateningDiseaseDesc>
+  <!-- EN: People are at risk for death because of severe illness:\n{0}\n\nIf possible, consider amputating or replacing infected limbs in order to keep colonists alive. -->
+  <PawnsWithLifeThreateningDiseaseAmputationDesc>Có người đang nguy hiểm tính mạng vì bệnh nặng:\n{0}\n\nNếu có thể, hãy cân nhắc cắt bỏ hoặc thay thế chi bị nhiễm trùng để giữ mạng cho dân thuộc địa.</PawnsWithLifeThreateningDiseaseAmputationDesc>
+
+  <!-- EN: Billiards needs space -->
+  <BilliardsNeedsSpace>Bàn bi-a thiếu khoảng trống</BilliardsNeedsSpace>
+  <!-- EN: One of your billiards table is adjacent to an obstruction that will prevent colonists from using it.\n\nA billiards table needs clear space around it on all sides to be usable. -->
+  <BilliardsNeedsSpaceDesc>Một chiếc bàn bi-a của bạn đang nằm sát vật cản khiến dân thuộc địa không thể sử dụng.\n\nBàn bi-a cần khoảng trống thông thoáng ở mọi phía xung quanh để sử dụng được.</BilliardsNeedsSpaceDesc>
+
+  <!-- EN: Chess table needs chairs -->
+  <ChessTablesNeedChairs>Bàn cờ vua cần ghế</ChessTablesNeedChairs>
+  <!-- EN: One of your chess tables does not have any adjacent chairs.\n\nBuild adjacent chairs or stools to allow your colonists to use the chess table. Up to two people can use a chess table at once. -->
+  <ChessTablesNeedChairsDesc>Một chiếc bàn cờ vua của bạn chưa có ghế đặt kề bên.\n\nHãy xây ghế hoặc ghế đẩu cạnh bàn để dân thuộc địa có thể dùng bàn cờ vua. Tối đa hai người có thể chơi cùng lúc ở một bàn cờ vua.</ChessTablesNeedChairsDesc>
+<!-- EN: Poker table needs chairs -->
+  <PokerTablesNeedChairs>Bàn bài poker cần ghế</PokerTablesNeedChairs>
+  <!-- EN: One of your poker tables does not have any adjacent chairs.\n\nBuild adjacent chairs or stools to allow your colonists to use the poker table. Up to eight people can use a poker table at once. -->
+  <PokerTablesNeedChairsDesc>Một chiếc bàn bài poker của bạn chưa có ghế đặt kề bên.\n\nHãy xây ghế hoặc ghế đẩu cạnh bàn để dân thuộc địa có thể dùng bàn bài poker. Tối đa tám người có thể chơi cùng lúc ở một bàn bài poker.</PokerTablesNeedChairsDesc>
+
+  <!-- EN: Hunter has shield and ranged weapon -->
+  <HunterHasShieldAndRangedWeapon>Thợ săn đeo lá chắn và cầm vũ khí tầm xa</HunterHasShieldAndRangedWeapon>
+  <!-- EN: One of your hunters is using a ranged weapon and wearing a shield belt which prevents shooting at range.\n\nThey won't be able to hunt unless the shield is removed. -->
+  <HunterHasShieldAndRangedWeaponDesc>Một thợ săn của bạn đang cầm vũ khí tầm xa và đeo đai lá chắn năng lượng, thứ sẽ chặn khả năng bắn từ xa.\n\nHọ sẽ không thể đi săn trừ khi tháo lá chắn ra.</HunterHasShieldAndRangedWeaponDesc>
+
+  <!-- EN: Need warm clothes -->
+  <NeedWarmClothes>Thiếu quần áo ấm</NeedWarmClothes>
+  <!-- EN: At least {0} of your colonists will lack warm clothes when the cold season comes. -->
+  <NeedWarmClothesDesc1>Ít nhất {0} dân thuộc địa của bạn sẽ thiếu quần áo ấm khi mùa lạnh đến.</NeedWarmClothesDesc1>
+  <!-- EN: All of your colonists will lack warm clothes when the cold season comes. -->
+  <NeedWarmClothesDesc1All>Tất cả dân thuộc địa của bạn đều sẽ thiếu quần áo ấm khi mùa lạnh đến.</NeedWarmClothesDesc1All>
+  <!-- EN: The outdoor temperature is going to reach {0}.\n\nYou can tailor warm clothes at the tailoring bench, or buy them from traders. -->
+  <NeedWarmClothesDesc2>Nhiệt độ ngoài trời sắp xuống tới {0}.\n\nBạn có thể may quần áo ấm tại bàn may, hoặc mua từ thương nhân.</NeedWarmClothesDesc2>
+
+  <!-- EN: Immobile caravan -->
+  <ImmobileCaravan>Đoàn lữ hành bị kẹt</ImmobileCaravan>
+  <!-- EN: One of your caravans is immobile because it carries too much.\n\nYou can make the caravan mobile again by abandoning some items in the ITEMS tab. -->
+  <ImmobileCaravanDesc>Một đoàn lữ hành của bạn không thể di chuyển vì mang quá nặng.\n\nBạn có thể giúp đoàn lữ hành đi tiếp bằng cách vứt bỏ bớt đồ đạc trong thẻ VẬT PHẨM.</ImmobileCaravanDesc>
+
+  <!-- EN: Building unusable due to roof -->
+  <BuildingCantBeUsedRoofed>Công trình bị vướng mái che</BuildingCantBeUsedRoofed>
+  <!-- EN: One or more of your buildings can only be used if not roofed, but there is a roof over it. The building(s) won't be usable until you remove the roof. -->
+  <BuildingCantBeUsedRoofedDesc>Một hoặc nhiều công trình của bạn chỉ hoạt động được khi không có mái che, nhưng phía trên lại đang lợp mái. Công trình sẽ không thể sử dụng cho tới khi bạn tháo dỡ phần mái đó.</BuildingCantBeUsedRoofedDesc>
+
+  <!-- EN: Heatstroke -->
+  <AlertHeatstroke>Sốc nhiệt</AlertHeatstroke>
+  <!-- EN: The following people are suffering from heatstroke:\n{0}\n\nGet them to a cooler area. You can cool down rooms with passive coolers or electrical coolers. Deep underground spaces are also naturally cool, if separated from the outdoors by a door. -->
+  <AlertHeatstrokeDesc>Những người sau đây đang bị sốc nhiệt:\n{0}\n\nHãy đưa họ tới nơi mát mẻ hơn. Bạn có thể làm mát phòng bằng bình làm mát bay hơi hoặc máy làm mát chạy điện. Các khu vực sâu dưới lòng đất cũng mát mẻ tự nhiên nếu được ngăn cách với bên ngoài bằng cửa.</AlertHeatstrokeDesc>
+
+  <!-- EN: Guest unhappy -->
+  <QuestPartMoodBelowThreshold>Khách không vui</QuestPartMoodBelowThreshold>
+  <!-- EN: The quest {0} requires you to keep this person in a good mood. However, their mood is poor. Take some action to make them feel better:\n{1} -->
+  <QuestPartMoodBelowThresholdDesc>Nhiệm vụ {0} yêu cầu bạn giữ cho người này có tâm trạng tốt. Tuy nhiên, tâm trạng của họ đang rất tệ. Hãy hành động để giúp họ cảm thấy khá hơn:\n{1}</QuestPartMoodBelowThresholdDesc>
+  
+  <!-- EN: Shuttle leaving in {0} -->
+  <QuestPartShuttleLeaveDelay>Tàu con thoi rời đi sau {0}</QuestPartShuttleLeaveDelay>
+  <!-- EN: The shuttle will leave in {1}. The quest {0} requires you to load the following people or items onto the shuttle before it leaves:\n{2} -->
+  <QuestPartShuttleLeaveDelayDesc>Tàu con thoi sẽ rời đi sau {1}. Nhiệm vụ {0} yêu cầu bạn đưa những người hoặc vật phẩm sau lên tàu trước khi tàu cất cánh:\n{2}</QuestPartShuttleLeaveDelayDesc>
+  <!-- EN: The shuttle will leave in {0}. -->
+  <QuestPartShuttleLeaveDelayDescHidden>Tàu con thoi sẽ rời đi sau {0}.</QuestPartShuttleLeaveDelayDescHidden>
+
+  <!-- EN: Shuttle arriving in {0} -->
+  <QuestPartShuttleArriveDelay>Tàu con thoi đến sau {0}</QuestPartShuttleArriveDelay>
+  <!-- EN: A shuttle will arrive in {1}. The quest {0} requires you to load the following people or items onto the shuttle before it leaves:\n{2} -->
+  <QuestPartShuttleArriveDelayDesc>Một tàu con thoi sẽ đáp xuống sau {1}. Nhiệm vụ {0} yêu cầu bạn đưa những người hoặc vật phẩm sau lên tàu trước khi tàu rời đi:\n{2}</QuestPartShuttleArriveDelayDesc>
+  <!-- EN: A shuttle will arrive in {0}. -->
+  <QuestPartShuttleArriveDelayDescHidden>Một tàu con thoi sẽ đáp xuống sau {0}.</QuestPartShuttleArriveDelayDescHidden>
+
+  <!-- EN: Monument will be destroyed -->
+  <DisallowedBuildingInsideMonument>Đài tưởng niệm sắp bị phá hủy</DisallowedBuildingInsideMonument>
+  <!-- EN: You've built a disallowed building inside one of your monuments. The monument will be considered destroyed in {0}. -->
+  <DisallowedBuildingInsideMonumentDesc>Bạn đã xây một công trình không được phép bên trong một đài tưởng niệm. Đài tưởng niệm này sẽ bị tính là đã phá hủy sau {0}.</DisallowedBuildingInsideMonumentDesc>
+
+  <!-- EN: Countdown activator {0} -->
+  <ActivatorCountdown>Bộ kích hoạt đếm ngược {0}</ActivatorCountdown>
+  <!-- EN: There is a countdown activator ticking down, preparing to awaken nearby mechanoids. -->
+  <ActivatorCountdownDesc>Có một bộ kích hoạt đếm ngược đang chạy, chuẩn bị đánh thức các cơ giới gần đó.</ActivatorCountdownDesc>
+  <!-- EN: {0} countdown activators -->
+  <ActivatorCountdownMultiple>{0} bộ kích hoạt đếm ngược</ActivatorCountdownMultiple>
+  <!-- EN: There are {0} countdown activators ticking down, preparing to awaken nearby mechanoids. -->
+  <ActivatorCountdownDescMultiple>Có {0} bộ kích hoạt đếm ngược đang chạy, chuẩn bị đánh thức các cơ giới gần đó.</ActivatorCountdownDescMultiple>
+
+  <!-- EN: Quest expires in {0} -->
+  <QuestExpiresSoon>Nhiệm vụ hết hạn sau {0}</QuestExpiresSoon>
+  <!-- EN: The quest '{0}' will expire in {1}. -->
+  <QuestExpiresSoonDesc>Nhiệm vụ '{0}' sẽ hết hạn sau {1}.</QuestExpiresSoonDesc>
+
+  <!-- EN: Animal filth -->
+  <AlertAnimalFilth>Chất bẩn từ động vật</AlertAnimalFilth>
+  <!-- EN: A filth-producing animal is indoors on a clean floor.\n\nAnimals produce a very large amount of filth when moving around on normal floors. Keep filth-producing animals outdoors, or on straw matting where they will produce far less filth.\n\nYou can check an animal's filth production rate in its stats by clicking the 'i' button.\n\nThese animals are the problem:\n{0} -->
+  <AlertAnimalFilthDesc>Có động vật gây bẩn đang đi lại trong nhà trên nền sạch.\n\nĐộng vật thải ra lượng chất bẩn rất lớn khi di chuyển trên sàn thông thường. Hãy giữ các loài gây bẩn ở ngoài trời, hoặc trên thảm rơm nơi chúng tạo ra ít chất bẩn hơn nhiều.\n\nBạn có thể kiểm tra mức độ gây bẩn của động vật trong phần chỉ số bằng cách nhấp nút 'i'.\n\nNhững con vật gây rắc rối:\n{0}</AlertAnimalFilthDesc>
+
+  <!-- EN: Pen needed -->
+  <AlertAnimalPenNeeded>Cần chuồng thú</AlertAnimalPenNeeded>
+  <!-- EN: Some of your tame animals are roamers. If not kept in a pen or roped to a caravan hitching spot, they will wander away. -->
+  <AlertAnimalPenNeededDesc>Một số vật nuôi đã thuần hóa của bạn thuộc loài hay đi lang thang. Nếu không nhốt trong chuồng thú hoặc buộc vào cọc buộc đoàn lữ hành, chúng sẽ bỏ đi mất.</AlertAnimalPenNeededDesc>
+  <!-- EN: You do not have any handlers to take animals to a pen.\n\nAssign a colonist to the Handling work type. -->
+  <AlertAnimalPenNeededNoHandlers>Bạn không có người thuần thú nào để dẫn vật nuôi vào chuồng.\n\nHãy giao công việc Thuần Thú cho một dân thuộc địa.</AlertAnimalPenNeededNoHandlers>
+  <!-- EN: Create an animal pen by building a pen marker inside a fenced, barricaded, or walled area. Select the pen marker to see which animals it accepts and how many its pen can support.\n\nYour animal handlers will bring animals to their assigned pen automatically.\n\nA pen needs a door or gate to admit animals. -->
+  <AlertAnimalPenNeededDescExplanation>Hãy tạo chuồng thú bằng cách dựng biển đánh dấu chuồng thú bên trong khu vực được quây kín bằng hàng rào, rào chắn hoặc tường. Chọn biển đánh dấu chuồng thú để xem chuồng tiếp nhận những loài nào và nuôi được tối đa bao nhiêu con.\n\nNgười thuần thú của bạn sẽ tự động dẫn vật nuôi vào đúng chuồng được chỉ định.\n\nChuồng thú cần có cửa hoặc cổng rào để đưa vật nuôi vào.</AlertAnimalPenNeededDescExplanation>
+  
+  <!-- EN: Pen not enclosed -->
+  <AlertAnimalPenNotEnclosed>Chuồng thú chưa khép kín</AlertAnimalPenNotEnclosed>
+  <!-- EN: An animal pen marker is not enclosed.\n\nEnclose the pen using fences, barricades, gates, walls, or doors to prevent animals from wandering out.\n\nIf you have only unenclosed pen markers, your handlers can still lead wandering animals back home - but this must be repeated from time to time when the animals wander away once again. -->
+  <AlertAnimalPenNotEnclosedDesc>Có một biển đánh dấu chuồng thú chưa được quây kín.\n\nHãy quây kín chuồng bằng hàng rào, rào chắn, cổng rào, tường hoặc cửa để ngăn vật nuôi đi lạc ra ngoài.\n\nNếu bạn chỉ có biển đánh dấu chuồng thú chưa khép kín, người thuần thú vẫn có thể dẫn vật nuôi đi lạc quay về — nhưng việc này sẽ phải lặp đi lặp lại mỗi khi chúng lại bỏ đi.</AlertAnimalPenNotEnclosedDesc>
+
+  <!-- EN: {ANIMAL_labelShort} in animal pen -->
+  <AlertPredatorInAnimalPen>{ANIMAL_labelShort} lọt vào chuồng thú</AlertPredatorInAnimalPen>
+  <!-- EN: A predatory {ANIMAL_labelShort} has wandered into an animal pen.\n\nIt may decide to hunt your animals.\n\nYou can kill it, or wait and hope it leaves. -->
+  <AlertPredatorInAnimalPenDesc>Thú săn mồi {ANIMAL_labelShort} đã đi lạc vào chuồng thú.\n\nNó có thể sẽ săn giết vật nuôi của bạn.\n\nBạn có thể tiêu diệt nó, hoặc chờ đợi và hy vọng nó tự rời đi.</AlertPredatorInAnimalPenDesc>
+
+  <!-- EN: Animal wandering away -->
+  <AlertAnimalIsRoaming>Vật nuôi đang bỏ đi</AlertAnimalIsRoaming>
+<!-- EN: Some of your tame animals are roamers and have started to wander. If they reach the edge of the map, they will eventually leave.\n\nIf you have an enclosed animal pen, your animal handlers can bring the animal back. Animals in an animal pen will not roam.\n\nThe following animals are roaming:\n{0} -->
+  <AlertAnimalIsRoamingDesc>Một số vật nuôi đã thuần hóa của bạn thuộc loài hay đi lang thang và bắt đầu bỏ đi. Nếu ra tới rìa bản đồ, cuối cùng chúng sẽ rời đi hẳn.\n\nNếu bạn có một chuồng thú khép kín, người thuần thú có thể dẫn vật nuôi quay về. Vật nuôi trong chuồng thú sẽ không đi lang thang.\n\nNhững con vật sau đây đang bỏ đi:\n{0}</AlertAnimalIsRoamingDesc>
+
+  <!-- EN: Hungry pen animals -->
+  <AlertPennedAnimalHungry>Vật nuôi trong chuồng bị đói</AlertPennedAnimalHungry>
+  <!-- EN: Some of your penned animals are hungry.\n\nSelect a pen marker and use the Food tab to see more detail.\n\nGrass-eating animals may need a larger pen to provide enough grass. Other animals may need to be supplied with haygrass or similar food using a stockpile.\n\nThe following penned animals are hungry:\n{0} -->
+  <AlertPennedAnimalHungryDesc>Một số vật nuôi trong chuồng của bạn đang bị đói.\n\nHãy chọn biển đánh dấu chuồng thú và mở thẻ Thức Ăn để xem chi tiết.\n\nCác loài ăn cỏ có thể cần chuồng rộng hơn để có đủ cỏ mọc. Các loài khác có thể cần được cấp cỏ khô hoặc thức ăn tương tự qua bãi chứa đồ.\n\nNhững vật nuôi trong chuồng sau đây đang đói:\n{0}</AlertPennedAnimalHungryDesc>
+
+  <!-- EN: Hungry hitched animal -->
+  <AlertHitchedAnimalHungryNoFood>Vật nuôi bị buộc dây đang đói</AlertHitchedAnimalHungryNoFood>
+  <!-- EN: Some animals tied to hitching spots are hungry. There may not be any suitable food within their reach.\n\nBring them food, or remove the hitching spot so they can find food on their own.\n\nThe following hitched animals are hungry:\n{0} -->
+  <AlertHitchedAnimalHungryNoFoodDesc>Một số vật nuôi đang buộc ở cọc buộc bị đói. Có thể không có thức ăn phù hợp nào trong tầm với của chúng.\n\nHãy mang thức ăn tới cho chúng, hoặc gỡ bỏ cọc buộc để chúng tự đi kiếm ăn.\n\nNhững vật nuôi bị buộc dây sau đây đang đói:\n{0}</AlertHitchedAnimalHungryNoFoodDesc>
+
+  <!-- EN: Raids arriving in {0} -->
+  <AlertTimedRaidsArrivingIn>Đợt tập kích kéo đến sau {0}</AlertTimedRaidsArrivingIn>
+  <!-- EN: Enemies have been attracted to the following sites and will start arriving in force soon.\n\n{0} -->
+  <AlertTimedRaidsArrivingInDesc>Kẻ thù đã bị thu hút tới các địa điểm sau đây và sẽ sớm kéo quân ồ ạt tới nơi.\n\n{0}</AlertTimedRaidsArrivingInDesc>
+  <!-- EN: Arriving at {0} in {1} -->
+  <AlertTimedRaidsArrivingAt>Tới {0} sau {1}</AlertTimedRaidsArrivingAt>
+
+  <!-- EN: Faction will become hostile if you stay -->
+  <FactionWillBecomeHostileIfNotLeavingWithin>Phe phái sẽ trở nên thù địch nếu bạn ở lại</FactionWillBecomeHostileIfNotLeavingWithin>
+  <!-- EN: These factions will become hostile if you stay for longer at their settlement or outpost:\n{0} -->
+  <FactionWillBecomeHostileIfNotLeavingWithinDesc>Những phe phái này sẽ trở nên thù địch nếu bạn nán lại lâu hơn tại khu định cư hoặc tiền đồn của họ:\n{0}</FactionWillBecomeHostileIfNotLeavingWithinDesc>
+
+  <!-- EN: {0} trees dying -->
+  <AlertMinifiedTreeAboutToDie>{0} cây sắp chết</AlertMinifiedTreeAboutToDie>
+  <!-- EN: {0} extracted trees are going to die is less than a day. This will make some colonists unhappy because of their beliefs.\n\nYou can prevent this by replanting these trees. -->
+  <AlertMinifiedTreeAboutToDieDesc>{0} cây đã bứng sắp chết trong chưa đầy một ngày. Điều này sẽ khiến một số dân thuộc địa không vui vì tín ngưỡng của họ.\n\nBạn có thể ngăn việc này bằng cách trồng lại những cây này.</AlertMinifiedTreeAboutToDieDesc>
+
+  <!-- EN: Need research bench -->
+  <NeedResearchBench>Cần bàn nghiên cứu</NeedResearchBench>
+  <!-- EN: You have an active research project '{0}'. This project requires you to build {1}. -->
+  <NeedResearchBenchDesc>Bạn đang kích hoạt dự án nghiên cứu '{0}'. Dự án này yêu cầu bạn xây dựng {1}.</NeedResearchBenchDesc>
+  
+</LanguageData>

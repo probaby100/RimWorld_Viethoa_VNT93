@@ -1,0 +1,246 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+<!-- EN: Mad {ANIMAL_labelShort} -->
+  <LetterLabelAnimalInsanitySingle>{ANIMAL_labelShort} nổi điên</LetterLabelAnimalInsanitySingle>
+  <!-- EN: A local {ANIMAL_label} has gone mad. It will attack everyone it sees. -->
+  <AnimalInsanitySingle>Con {ANIMAL_label} trong vùng đã nổi điên. Nó sẽ tấn công bất kỳ ai mà nó nhìn thấy.</AnimalInsanitySingle>
+  <!-- EN: Mad {0} -->
+  <LetterLabelAnimalInsanityMultiple>Bầy {0} nổi điên</LetterLabelAnimalInsanityMultiple>
+  <!-- EN: Some sort of psychic wave has swept over the landscape. Your colonists are okay, but...\n\nIt seems many of the {0} in the area have been driven insane. -->
+  <AnimalInsanityMultiple>Một luồng sóng tâm linh kỳ lạ vừa quét qua vùng này. Các dân thuộc địa của bạn đều ổn, nhưng...\n\nCó vẻ nhiều con {0} trong khu vực đã bị ép phát điên.</AnimalInsanityMultiple>
+
+  <!-- EN: Blight: {PLANTDEF_labelPlural} -->
+  <LetterLabelCropBlight>Bệnh rụi cây: {PLANTDEF_labelPlural}</LetterLabelCropBlight>
+  <!-- EN: Blight has been discovered on the {PLANTDEF_labelPlural}!
+\nYou should cut or burn the affected plants before the blight spreads. -->
+  <LetterCropBlight>Đã phát hiện bệnh rụi cây trên {PLANTDEF_labelPlural}!\nBạn nên chặt bỏ hoặc đốt sạch số cây bị nhiễm trước khi bệnh lây lan.</LetterCropBlight>
+
+  <!-- EN: Miracle -->
+  <LetterLabelMiracleHeal>Kỳ tích</LetterLabelMiracleHeal>
+  <!-- EN: {0} has experienced a miraculous recovery! -->
+  <MiracleHeal>{0} đã bình phục một cách kỳ diệu!</MiracleHeal>
+
+  <!-- Enemy raids -->
+  <!-- EN: One of the {LEADER_factionPawnsPlural} - {LEADER_labelShort}, is the leader of the faction. -->
+  <EnemyRaidLeaderPresent>Một trong số {LEADER_factionPawnsPlural} - {LEADER_labelShort}, chính là thủ lĩnh của phe đó.</EnemyRaidLeaderPresent>
+
+  <!-- Friendly raids -->
+  <!-- EN: One of the {LEADER_factionPawnsPlural} - {LEADER_labelShort}, is the leader of the faction. -->
+  <FriendlyRaidLeaderPresent>Một trong số {LEADER_factionPawnsPlural} - {LEADER_labelShort}, chính là thủ lĩnh của phe đó.</FriendlyRaidLeaderPresent>
+
+  <!-- EN: Transport pod crash -->
+  <LetterLabelRefugeePodCrash>Vụ rơi kén vận tải</LetterLabelRefugeePodCrash>
+  <!-- EN: {PAWN_titleIndef} named {PAWN_nameDef} is crashing in a transport pod nearby. If {PAWN_pronoun} survives the impact, {PAWN_pronoun} will be badly wounded. -->
+  <RefugeePodCrash>{PAWN_titleIndef} tên {PAWN_nameDef} đang rơi xuống gần đây trong một kén vận tải phóng đi. Nếu {PAWN_pronoun} sống sót sau cú va chạm, {PAWN_pronoun} sẽ bị thương nặng.</RefugeePodCrash>
+  <!-- EN: {PAWN_nameDef} is a child of {AGE}. -->
+  <RefugeePodCrash_Child>{PAWN_nameDef} là một đứa trẻ ở độ tuổi {AGE}.</RefugeePodCrash_Child>
+  <!-- EN: {PAWN_nameDef} is not affiliated with any faction. You can rescue {PAWN_objective} and hope {PAWN_pronoun} joins freely, or capture {PAWN_objective} for recruitment or slavery purposes. -->
+  <RefugeePodCrash_Factionless>{PAWN_nameDef} không thuộc bất kỳ phe phái nào. Bạn có thể giải cứu {PAWN_objective} và hy vọng {PAWN_pronoun} tự nguyện gia nhập, hoặc bắt giữ {PAWN_objective} để chiêu mộ hay bắt làm nô lệ.</RefugeePodCrash_Factionless>
+  <!-- EN: {PAWN_nameDef} is from your enemy {PAWN_factionName}. You can capture {PAWN_objective} for recruitment or slavery purposes. -->
+  <RefugeePodCrash_Hostile>{PAWN_nameDef} đến từ phe thù địch {PAWN_factionName} của bạn. Bạn có thể bắt giữ {PAWN_objective} để chiêu mộ hoặc bắt làm nô lệ.</RefugeePodCrash_Hostile>
+  <!-- EN: {PAWN_nameDef} is from {PAWN_factionName}. If {PAWN_pronoun} returns home safely, {PAWN_pronoun} will spread goodwill between your factions.\n\nYou can also capture {PAWN_objective} for recruitment or slavery purposes, but this will anger {PAWN_possessive} faction. -->
+  <RefugeePodCrash_NonHostile>{PAWN_nameDef} đến từ {PAWN_factionName}. Nếu {PAWN_pronoun} trở về nhà an toàn, {PAWN_pronoun} sẽ lan tỏa thiện chí giữa hai phe.\n\nBạn cũng có thể bắt giữ {PAWN_objective} để chiêu mộ hoặc bắt làm nô lệ, nhưng điều này sẽ chọc giận phe {PAWN_possessive}.</RefugeePodCrash_NonHostile>
+
+  <!-- EN: Wanderer joins: {PAWN_nameDef} -->
+  <LetterLabelWandererJoins>Người lang thang gia nhập: {PAWN_nameDef}</LetterLabelWandererJoins>
+  <!-- EN: A {PAWN_title} named {PAWN_nameDef} has arrived and wants to join the colony.\n\n[PAWN_pronoun] is willing to contribute, but will not leave voluntarily, claiming to have nowhere else to go. You can choose to turn {PAWN_objective} down and send {PAWN_objective} away. However, your colonists will be disturbed at sending someone away in need. -->
+  <LetterWandererJoins>{PAWN_title} tên {PAWN_nameDef} vừa đến và muốn gia nhập thuộc địa.\n\n[PAWN_pronoun] sẵn lòng đóng góp công sức, nhưng sẽ không tự ý rời đi vì cho rằng mình chẳng còn nơi nào khác để tới. Bạn có thể chọn từ chối {PAWN_objective} và đuổi {PAWN_objective} đi. Tuy nhiên, các dân thuộc địa của bạn sẽ cảm thấy áy náy khi phải xua đuổi một người đang cần giúp đỡ.</LetterWandererJoins>
+
+  <!-- EN: Cargo pods -->
+  <LetterLabelCargoPodCrash>Kén hàng tiếp tế</LetterLabelCargoPodCrash>
+  <!-- EN: You have detected a cluster of cargo pods crashing nearby.\n\nPerhaps you'll find something useful in the wreckage. -->
+  <CargoPodCrash>Bạn phát hiện một cụm kén hàng tiếp tế vừa rơi xuống gần đây.\n\nCó lẽ bạn sẽ tìm thấy thứ gì đó hữu ích trong đống đổ nát.</CargoPodCrash>
+
+  <!-- EN: an electrical conduit -->
+  <AnElectricalConduit>một đường dây điện</AnElectricalConduit>
+  <!-- EN: A fault in {0} has caused a short circuit. -->
+  <ShortCircuit>Sự cố ở {0} đã gây ra chập điện.</ShortCircuit>
+  <!-- EN: A fault in {0} has caused a short circuit which started a fire. -->
+  <ShortCircuitStartedFire>Sự cố ở {0} đã gây ra chập điện và làm bùng phát hỏa hoạn.</ShortCircuitStartedFire>
+  <!-- EN: All {0} Wd of energy in the connected batteries has been discharged in an electrical explosion. -->
+  <ShortCircuitDischargedEnergy>Toàn bộ {0} Wd điện năng trong các ắc-quy được nối mạch đã phóng ra trong một vụ nổ điện.</ShortCircuitDischargedEnergy>
+  <!-- EN: This large amount of power has created an explosion of considerable size. -->
+  <ShortCircuitWasLarge>Lượng điện năng lớn này đã tạo ra một vụ nổ có quy mô đáng kể.</ShortCircuitWasLarge>
+  <!-- EN: That really is a huge explosion. Wow. -->
+  <ShortCircuitWasHuge>Đó thực sự là một vụ nổ kinh hoàng. Chà.</ShortCircuitWasHuge>
+
+  <!-- EN: A trade ship is passing nearby.\n\nThey are known as {0}. They are a {1}.\n\n{2} -->
+  <TraderArrival>Một tàu giao thương đang đi ngang qua gần đây.\n\nHọ được biết đến với tên gọi {0}. Họ là {1}.\n\n{2}</TraderArrival>
+  <!-- EN: They're affiliated with {FACTION_name}. -->
+  <TraderArrivalFromFaction>Họ có liên kết với {FACTION_name}.</TraderArrivalFromFaction>
+  <!-- EN: They are not affiliated with any faction. -->
+  <TraderArrivalNoFaction>Họ không thuộc bất kỳ phe phái nào.</TraderArrivalNoFaction>
+
+  <!-- EN: A {PAWN_title} from {1} is passing by. {PAWN_pronoun} is named {PAWN_nameFull}. -->
+  <SingleTravelerPassing>{PAWN_title} đến từ {1} đang đi ngang qua. Tên của {PAWN_pronoun} là {PAWN_nameFull}.</SingleTravelerPassing>
+  <!-- EN: A group of travelers from {0} are passing by. -->
+  <GroupTravelersPassing>Một nhóm lữ khách đến từ {0} đang đi ngang qua.</GroupTravelersPassing>
+
+  <!-- EN: Visitor -->
+  <LetterLabelSingleVisitorArrives>Khách ghé thăm</LetterLabelSingleVisitorArrives>
+  <!-- EN: {PAWN_titleIndef} from {1} is visiting the colony.\n\n{PAWN_pronoun} is named {PAWN_nameFull}.{3}{4} -->
+  <SingleVisitorArrives>{PAWN_titleIndef} đến từ {1} đang ghé thăm thuộc địa.\n\nTên của {PAWN_pronoun} là {PAWN_nameFull}.{3}{4}</SingleVisitorArrives>
+  <!-- EN: {PAWN_pronoun} seems to have a few items to trade. -->
+  <SingleVisitorArrivesTraderInfo>Có vẻ {PAWN_pronoun} mang theo vài món hàng để giao thương.</SingleVisitorArrivesTraderInfo>
+  <!-- EN: {PAWN_pronoun} is the leader of the faction. -->
+  <SingleVisitorArrivesLeaderInfo>Chính {PAWN_pronoun} là thủ lĩnh của phe đó.</SingleVisitorArrivesLeaderInfo>
+  <!-- EN: Visitors -->
+  <LetterLabelGroupVisitorsArrive>Đoàn khách ghé thăm</LetterLabelGroupVisitorsArrive>
+  <!-- EN: A group from {0} are visiting the colony.{1}{2} -->
+  <GroupVisitorsArrive>Một nhóm người từ {0} đang ghé thăm thuộc địa.{1}{2}</GroupVisitorsArrive>
+  <!-- EN: They seem to have a few items to trade. -->
+  <GroupVisitorsArriveTraderInfo>Họ có vẻ mang theo vài món hàng để giao thương.</GroupVisitorsArriveTraderInfo>
+  <!-- EN: One of the visitors - {1_labelShort}, is the leader of the faction. -->
+  <GroupVisitorsArriveLeaderInfo>Một trong số các vị khách - {1_labelShort}, chính là thủ lĩnh của phe đó.</GroupVisitorsArriveLeaderInfo>
+  <!-- EN: Visitors from {0} are leaving. -->
+  <VisitorsLeaving>Các vị khách từ {0} đang chuẩn bị rời đi.</VisitorsLeaving>
+
+  <!-- EN: Manhunter pack -->
+  <LetterLabelManhunterPackArrived>Bầy thú săn người</LetterLabelManhunterPackArrived>
+  <!-- EN: A pack of man-hunting {0} have entered the area! Driven insane by the disease known as scaria, they will roam the region, hunting for humanoid flesh.\n\nThey won't attack doors unless they see someone go through the door. Hide inside and you'll be safe. They also won't attack powered-off turrets, so turn your turrets off to save them.\n\nThe {0} will leave the area in one or two days. You can hide and wait them out, or fight them. -->
+  <ManhunterPackArrived>Một bầy {0} săn người đã tiến vào khu vực! Bị đẩy vào cơn cuồng loạn bởi căn bệnh điên Scaria, chúng sẽ lang thang khắp vùng để săn lùng thịt dạng người.\n\nChúng sẽ không tấn công cửa ra vào trừ phi thấy có ai đó đi xuyên qua cửa. Hãy trốn bên trong và bạn sẽ được an toàn. Chúng cũng sẽ không tấn công các tháp pháo đã ngắt điện, vì vậy hãy tắt điện tháp pháo để bảo toàn chúng.\n\nBầy {0} sẽ rời khỏi khu vực sau một hoặc hai ngày. Bạn có thể ẩn nấp chờ chúng bỏ đi, hoặc nghênh chiến.</ManhunterPackArrived>
+<!-- Crashed ship part-->
+  <!-- EN: The {SOURCE_label} has emitted a psychic pulse that has driven nearby animals mad. -->
+  <MessageAnimalInsanityPulse>{SOURCE_label} đã phát ra một xung tâm linh khiến các loài vật gần đó phát điên.</MessageAnimalInsanityPulse>
+  <!-- EN: The crashed ship part has emitted a focused psychic pulse that has driven colonist {0} insane. -->
+  <LetterShipPartDroveColonistInsane>Mảnh tàu rơi đã phát ra một xung tâm linh tập trung khiến dân thuộc địa {0} hóa điên.</LetterShipPartDroveColonistInsane>
+  <!-- EN: Awoke {0} days ago -->
+  <AwokeDaysAgo>Thức tỉnh cách đây {0} ngày</AwokeDaysAgo>
+  <!-- EN: Activated {0} days ago -->
+  <ActivatedDaysAgo>Kích hoạt cách đây {0} ngày</ActivatedDaysAgo>
+  <!-- EN: Opened {0} days ago -->
+  <OpenedDaysAgo>Mở ra cách đây {0} ngày</OpenedDaysAgo>
+  <!-- EN: Psychic drone level: {0} -->
+  <PsychicDroneLevel>Mức nhiễu sóng tâm linh: {0}</PsychicDroneLevel>
+  <!-- EN: Drone intensifies -->
+  <LetterLabelPsychicDroneLevelIncreased>Nhiễu sóng mạnh lên</LetterLabelPsychicDroneLevelIncreased>
+  <!-- EN: The crashed ship part is now emanating a more powerful kind of psychic drone. Every {0} humanlike in the area now feels more disturbed, terrified, and paranoid. -->
+  <LetterPsychicDroneLevelIncreased>Mảnh tàu rơi hiện đang phát ra một loại nhiễu sóng tâm linh mạnh hơn. Mọi cá thể dạng người ({0}) trong khu vực giờ đây cảm thấy bất an, kinh hãi và hoang tưởng nặng nề hơn.</LetterPsychicDroneLevelIncreased>
+  
+  <!-- Agent revealed -->
+  <!-- EN: Agent -->
+  <LetterLabelAgentRevealed>Gián điệp</LetterLabelAgentRevealed>
+  <!-- EN: {0} has been revealed as an agent of your enemy {1}.\n\nThey are attempting to escape now. -->
+  <LetterAgentRevealed>{0} đã bị vạch trần là gián điệp của kẻ thù {1}.\n\nHọ đang tìm cách bỏ trốn ngay lúc này.</LetterAgentRevealed>
+
+  <!-- Beavers -->
+  <!-- EN: Beavers! -->
+  <LetterLabelBeaversArrived>Hải ly!</LetterLabelBeaversArrived>
+  <!-- EN: A group of hungry alphabeavers has just arrived.\n\nTry to eliminate them before they decimate every last source of wood in the region. -->
+  <BeaversArrived>Một đàn hải ly alpha đói khát vừa mới xuất hiện.\n\nHãy cố gắng tiêu diệt chúng trước khi chúng tàn phá cạn kiệt nguồn gỗ cuối cùng trong vùng.</BeaversArrived>
+  
+  <!-- Self-tame -->
+  <!-- EN: {1_kind} self-tamed -->
+  <LetterLabelAnimalSelfTame>{1_kind} tự thuần hóa</LetterLabelAnimalSelfTame>
+  <!-- EN: {0} has become tame. -->
+  <LetterAnimalSelfTame>{0} đã trở nên thuần phục.</LetterAnimalSelfTame>
+  <!-- EN: {0} has become tame. It is now designated {ANIMAL_nameFull}. -->
+  <LetterAnimalSelfTameAndNameNumerical>{0} đã trở nên thuần phục. Giờ nó được định danh là {ANIMAL_nameFull}.</LetterAnimalSelfTameAndNameNumerical>
+  <!-- EN: {0} has become tame. Colonists have decided to name it {ANIMAL_nameFull}. -->
+  <LetterAnimalSelfTameAndName>{0} đã trở nên thuần phục. Các dân thuộc địa quyết định đặt tên cho nó là {ANIMAL_nameFull}.</LetterAnimalSelfTameAndName>
+
+  <!-- Farm animals wander in -->
+  <!-- EN: {0} join -->
+  <LetterLabelFarmAnimalsWanderIn>{0} gia nhập</LetterLabelFarmAnimalsWanderIn>
+  <!-- EN: A group of {0}, abandoned or lost, have wandered into the area.\n\nThey seem accustomed to human contact and are joining the colony. -->
+  <LetterFarmAnimalsWanderIn>Một đàn {0}, bị bỏ rơi hoặc đi lạc, đã lang thang vào khu vực.\n\nChúng có vẻ đã quen tiếp xúc với con người và sẽ gia nhập thuộc địa.</LetterFarmAnimalsWanderIn>
+  
+  <!-- Thrumbo passes -->
+  <!-- EN: Rare thrumbos -->
+  <LetterLabelThrumboPasses>Đàn Thrumbo quý hiếm</LetterLabelThrumboPasses>
+  <!-- EN: A small herd of thrumbos have wandered into the area.\n\nPeaceful by nature, these rare creatures are extremely dangerous when confronted. Some traders are willing to pay a lot of money for their precious leather and horn.\n\nThrumbos will leave the area in a few days. -->
+  <LetterThrumboPasses>Một bầy nhỏ Thrumbo vừa đi lạc vào khu vực.\n\nVốn hiền lành theo bản tính, nhưng sinh vật quý hiếm này lại cực kỳ nguy hiểm khi bị chạm trán. Một số thương nhân sẵn sàng trả rất nhiều tiền cho lớp da và chiếc sừng quý giá của chúng.\n\nBầy Thrumbo sẽ rời khỏi khu vực sau vài ngày.</LetterThrumboPasses>
+  
+  <!-- Trader caravan -->
+  <!-- EN: {1} from {0} -->
+  <LetterLabelTraderCaravanArrival>{1} từ {0}</LetterLabelTraderCaravanArrival>
+  <!-- EN: A caravan from {0} is approaching. They are a {1}. -->
+  <LetterTraderCaravanArrival>Một đoàn lữ hành từ {0} đang tiến lại gần. Họ là {1}.</LetterTraderCaravanArrival>
+  <!-- EN: They will hang around the colony for some time before leaving. You can attack them - but this will anger their faction! -->
+  <LetterCaravanArrivalCommonWarning>Họ sẽ nán lại quanh thuộc địa một thời gian trước khi rời đi. Bạn có thể tấn công họ - nhưng việc này sẽ chọc giận phe phái của họ!</LetterCaravanArrivalCommonWarning>
+    
+  <!-- Ransom demand -->
+  <!-- EN: Ransom demand at {0} -->
+  <RansomDemandTitle>Yêu cầu tiền chuộc tại {0}</RansomDemandTitle>
+  <!-- EN: {1} contacts you on radio. They are holding former colonist {PAWN_labelShort} for ransom.\n\nThey're willing to release {PAWN_objective} back to you in exchange for {2} silver. -->
+  <RansomDemand>{1} liên lạc với bạn qua sóng vô tuyến. Họ đang bắt giữ cựu dân thuộc địa {PAWN_labelShort} để đòi tiền chuộc.\n\nHọ sẵn sàng thả {PAWN_objective} trở về với bạn để đổi lấy {2} bạc.</RansomDemand>
+  <!-- EN: Accept -->
+  <RansomDemand_Accept>Chấp nhận</RansomDemand_Accept>
+  <!-- EN: Reject -->
+  <RansomDemand_Reject>Từ chối</RansomDemand_Reject>
+  
+  <!-- Journey-related -->
+  <!-- EN: Ship found -->
+  <EscapeShipFoundLabel>Đã tìm thấy phi thuyền</EscapeShipFoundLabel>
+  <!-- EN: You've reached the coordinates sent by (*Name)Charlon Whitestone(/Name) and discovered the hidden starship.\n\nThe ship's reactor is still in deep hibernation mode, so it can't fly yet. You can start it up by interacting with the computer core.\n\n(*Name)Charlon Whitestone(/Name) warns you that the startup process will take about 15 days, and the energy signature will be detectable from a long distance away. This sort of energy signature indicates interstellar flight capability, and will attract gangs of desperate raiders and swarms of deadly mechanoids.\n\nYou will be assaulted with an intensity you've never seen. Make sure your defenses are prepared first. -->
+  <EscapeShipFound>Bạn đã tới được tọa độ do (*Name)Charlon Whitestone(/Name) gửi và phát hiện ra con tàu vũ trụ ẩn giấu.\n\nLò phản ứng của con tàu vẫn đang ở chế độ ngủ đông sâu nên chưa thể cất cánh. Bạn có thể khởi động nó bằng cách tương tác với lõi máy tính.\n\n(*Name)Charlon Whitestone(/Name) cảnh báo rằng quá trình khởi động sẽ mất khoảng 15 ngày, và dấu hiệu năng lượng phát ra sẽ bị phát hiện từ khoảng cách rất xa. Loại dấu hiệu năng lượng này chứng tỏ khả năng du hành liên sao, và sẽ thu hút các băng nhóm cướp bóc liều mạng cùng từng bầy cơ giới chết chóc.\n\nBạn sẽ bị tấn công với cường độ dữ dội chưa từng thấy. Hãy bảo đảm công tác phòng thủ đã được chuẩn bị sẵn sàng trước.</EscapeShipFound>
+  <!-- EN: You've reached the coordinates sent by (*Name)Charlon Whitestone(/Name) and discovered the hidden starship.\n\nThe ship's reactor is still in deep hibernation mode, so it can't fly yet. You can start it up by interacting with the computer core.\n\n(*Name)Charlon Whitestone(/Name) warns you that the startup process will take about 15 days. -->
+  <EscapeShipFoundPeaceful>Bạn đã tới được tọa độ do (*Name)Charlon Whitestone(/Name) gửi và phát hiện ra con tàu vũ trụ ẩn giấu.\n\nLò phản ứng của con tàu vẫn đang ở chế độ ngủ đông sâu nên chưa thể cất cánh. Bạn có thể khởi động nó bằng cách tương tác với lõi máy tính.\n\n(*Name)Charlon Whitestone(/Name) cảnh báo rằng quá trình khởi động sẽ mất khoảng 15 ngày.</EscapeShipFoundPeaceful>
+
+  <!-- Caravan meeting -->
+  <!-- EN: Caravan meeting by {0} -->
+  <CaravanMeetingTitle>Gặp gỡ đoàn lữ hành gần {0}</CaravanMeetingTitle>
+  <!-- EN: {0} has met peacefully with a caravan from {1}. The other caravan is composed of:\n\n{2} -->
+  <CaravanMeeting>{0} đã chạm mặt trong hòa bình với một đoàn lữ hành từ {1}. Đoàn lữ hành kia bao gồm:\n\n{2}</CaravanMeeting>
+  <!-- EN: Trade -->
+  <CaravanMeeting_Trade>Giao thương</CaravanMeeting_Trade>
+  <!-- EN: Attack -->
+  <CaravanMeeting_Attack>Tấn công</CaravanMeeting_Attack>
+  <!-- EN: Move on -->
+  <CaravanMeeting_MoveOn>Đi tiếp</CaravanMeeting_MoveOn>
+  <!-- EN: no caravan members capable of trading -->
+  <CaravanMeeting_TradeIncapable>không có thành viên đoàn lữ hành nào đủ khả năng giao thương</CaravanMeeting_TradeIncapable>
+  <!-- EN: need a trader with the title of {0} from {1_name} -->
+  <CaravanMeeting_NoPermit>cần một thương nhân có tước hiệu {0} của {1_name}</CaravanMeeting_NoPermit>
+  
+  <!-- Caravan request -->
+  <!-- EN: Caravan request -->
+  <LetterLabelCaravanRequest>Yêu cầu đoàn lữ hành</LetterLabelCaravanRequest>
+  <!-- EN: A nearby settlement, {0}, contacts you with a special trade request. They would like to purchase:\n\n  {1} (worth {2})\n\nIn return, they offer:\n\n  {3} (worth {4})\n\nThis request expires after: {5}\n\nIf you want to make the trade, send a caravan with the requested supplies. The estimated travel time is {6}. You can review this offer by selecting {0} on the world map. -->
+  <LetterCaravanRequest>Một khu định cư gần đó, {0}, liên hệ với bạn kèm theo một yêu cầu giao thương đặc biệt. Họ muốn thu mua:\n\n  {1} (trị giá {2})\n\nĐổi lại, họ đề nghị:\n\n  {3} (trị giá {4})\n\nYêu cầu này sẽ hết hạn sau: {5}\n\nNếu muốn thực hiện giao dịch, hãy cử một đoàn lữ hành mang theo lượng hàng tiếp tế được yêu cầu. Thời gian di chuyển ước tính là {6}. Bạn có thể xem lại đề nghị này bằng cách chọn {0} trên bản đồ thế giới.</LetterCaravanRequest>
+<!-- EN: Requesting: {0} ({2}) ({1} left) -->
+  <CaravanRequestInfo>Đang yêu cầu: {0} ({2}) (còn {1})</CaravanRequestInfo>
+  <!-- EN: normal quality or better -->
+  <NormalQualityOrBetter>chất lượng thường trở lên</NormalQualityOrBetter>
+  <!-- EN: not tainted -->
+  <NotTainted>không vấy bẩn</NotTainted>
+
+  <!-- Caravan demand -->
+  <!-- EN: Caravan demand by {0} -->
+  <CaravanDemandTitle>Yêu sách chặn cướp đối với {0}</CaravanDemandTitle>
+  <!-- EN: {0} has been ambushed by a group of {2} {4} from {1}. They will attack unless you give them:\n\n{3} -->
+  <CaravanDemand>Một nhóm {2} {4} đến từ {1} đã phục kích {0}. Chúng sẽ tấn công trừ phi bạn giao nộp cho chúng:\n\n{3}</CaravanDemand>
+  <!-- EN: Give and pass -->
+  <CaravanDemand_Give>Giao nộp và đi qua</CaravanDemand_Give>
+  <!-- EN: Refuse and fight -->
+  <CaravanDemand_Fight>Từ chối và chiến đấu</CaravanDemand_Fight>
+
+  <!-- Site no longer hostile -->
+  <!-- EN: Quest no longer available -->
+  <LetterLabelSiteNoLongerHostile>Nhiệm vụ không còn khả dụng</LetterLabelSiteNoLongerHostile>
+  <!-- EN: Quests no longer available -->
+  <LetterLabelSiteNoLongerHostileMulti>Các nhiệm vụ không còn khả dụng</LetterLabelSiteNoLongerHostileMulti>
+  <!-- EN: Because you are no longer hostile with {0}, the {1} site is no longer available. -->
+  <LetterSiteNoLongerHostile>Do bạn không còn thù địch với {0}, địa điểm {1} không còn khả dụng nữa.</LetterSiteNoLongerHostile>
+  <!-- EN: Because you are no longer hostile with {0}, the following sites are no longer available -->
+  <LetterSiteNoLongerHostileMulti>Do bạn không còn thù địch với {0}, các địa điểm sau không còn khả dụng nữa</LetterSiteNoLongerHostileMulti>
+
+  <!-- Quest asker faction hostile -->
+  <!-- EN: Quest failed -->
+  <LetterLabelQuestAskerFactionHostile>Nhiệm vụ thất bại</LetterLabelQuestAskerFactionHostile>
+  <!-- EN: The quest is now incompletable because {FACTION_name} is hostile. -->
+  <LetterQuestAskerFactionHostile>Nhiệm vụ hiện không thể hoàn thành được nữa vì {FACTION_name} đang ở thế thù địch.</LetterQuestAskerFactionHostile>
+
+  <!-- Quest asker captured -->
+  <!-- EN: Quest failed -->
+  <LetterLabelQuestAskerCaptured>Nhiệm vụ thất bại</LetterLabelQuestAskerCaptured>
+  <!-- EN: The quest is now incompletable because {SUBJECT_definite} has been captured. -->
+  <LetterQuestAskerCaptured>Nhiệm vụ hiện không thể hoàn thành được nữa vì {SUBJECT_definite} đã bị bắt giữ.</LetterQuestAskerCaptured>
+
+  <!-- Quest asker died -->
+  <!-- EN: Quest failed -->
+  <LetterLabelQuestAskerDied>Nhiệm vụ thất bại</LetterLabelQuestAskerDied>
+  <!-- EN: The quest is now incompletable because {SUBJECT_definite} has died. -->
+  <LetterQuestAskerDied>Nhiệm vụ hiện không thể hoàn thành được nữa vì {SUBJECT_definite} đã chết.</LetterQuestAskerDied>
+
+</LanguageData>

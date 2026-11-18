@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+<!-- EN: suppress entity activity -->
+  <ActivitySuppression.label>kìm hãm hoạt động thực thể</ActivitySuppression.label>
+  <!-- EN: suppressing -->
+  <ActivitySuppression.gerund>kìm hãm</ActivitySuppression.gerund>
+  <!-- EN: suppress -->
+  <ActivitySuppression.verb>kìm hãm</ActivitySuppression.verb>
+  
+  <!-- EN: make things at bioferrite shaper -->
+  <DoBillsBioferriteShaper.label>chế tạo tại bàn tạo hình sắt sinh học</DoBillsBioferriteShaper.label>
+  <!-- EN: working at -->
+  <DoBillsBioferriteShaper.gerund>làm việc tại</DoBillsBioferriteShaper.gerund>
+  <!-- EN: work at -->
+  <DoBillsBioferriteShaper.verb>làm việc tại</DoBillsBioferriteShaper.verb>
+  
+  <!-- EN: make things at serum lab -->
+  <DoBillsSerumCentrifuge.label>chế tạo tại bàn điều chế huyết thanh</DoBillsSerumCentrifuge.label>
+  <!-- EN: working at -->
+  <DoBillsSerumCentrifuge.gerund>làm việc tại</DoBillsSerumCentrifuge.gerund>
+  <!-- EN: work at -->
+  <DoBillsSerumCentrifuge.verb>làm việc tại</DoBillsSerumCentrifuge.verb>
+  
+  <!-- EN: tend to entities -->
+  <DoctorTendToEntities.label>băng bó cho thực thể</DoctorTendToEntities.label>
+  <!-- EN: tending to -->
+  <DoctorTendToEntities.gerund>băng bó cho</DoctorTendToEntities.gerund>
+  <!-- EN: tend to -->
+  <DoctorTendToEntities.verb>băng bó cho</DoctorTendToEntities.verb>
+  
+  <!-- EN: execute entities -->
+  <ExecuteEntity.label>hành quyết thực thể</ExecuteEntity.label>
+  <!-- EN: executing -->
+  <ExecuteEntity.gerund>hành quyết</ExecuteEntity.gerund>
+  <!-- EN: execute -->
+  <ExecuteEntity.verb>hành quyết</ExecuteEntity.verb>
+  
+  <!-- EN: extract bioferrite from entities -->
+  <ExtractBioferrite.label>trích xuất sắt sinh học từ thực thể</ExtractBioferrite.label>
+  <!-- EN: extracting from -->
+  <ExtractBioferrite.gerund>trích xuất từ</ExtractBioferrite.gerund>
+  <!-- EN: extract from -->
+  <ExtractBioferrite.verb>trích xuất từ</ExtractBioferrite.verb>
+  
+  <!-- EN: interrogate identity -->
+  <InterrogatePrisoner.label>thẩm vấn danh tính</InterrogatePrisoner.label>
+  <!-- EN: interrogating -->
+  <InterrogatePrisoner.gerund>thẩm vấn</InterrogatePrisoner.gerund>
+  <!-- EN: interrogate -->
+  <InterrogatePrisoner.verb>thẩm vấn</InterrogatePrisoner.verb>
+  
+  <!-- EN: release entities -->
+  <ReleaseEntity.label>thả thực thể</ReleaseEntity.label>
+  <!-- EN: releasing -->
+  <ReleaseEntity.gerund>thả</ReleaseEntity.gerund>
+  <!-- EN: release -->
+  <ReleaseEntity.verb>thả</ReleaseEntity.verb>
+  
+  <!-- EN: study -->
+  <StudyInteract.label>nghiên cứu</StudyInteract.label>
+  <!-- EN: studying -->
+  <StudyInteract.gerund>nghiên cứu</StudyInteract.gerund>
+  <!-- EN: study -->
+  <StudyInteract.verb>nghiên cứu</StudyInteract.verb>
+  
+  <!-- EN: take bioferrite out of bioferrite harvester -->
+  <TakeBioferriteOutOfHarvester.label>lấy sắt sinh học ra khỏi máy thu hoạch sắt sinh học</TakeBioferriteOutOfHarvester.label>
+  <!-- EN: taking bioferrite from -->
+  <TakeBioferriteOutOfHarvester.gerund>lấy sắt sinh học từ</TakeBioferriteOutOfHarvester.gerund>
+  <!-- EN: take bioferrite -->
+  <TakeBioferriteOutOfHarvester.verb>lấy sắt sinh học</TakeBioferriteOutOfHarvester.verb>
+  
+  <!-- EN: capture entity -->
+  <TakeEntityToHoldingPlatform.label>bắt giữ thực thể</TakeEntityToHoldingPlatform.label>
+  <!-- EN: capturing -->
+  <TakeEntityToHoldingPlatform.gerund>bắt giữ</TakeEntityToHoldingPlatform.gerund>
+  <!-- EN: capture -->
+  <TakeEntityToHoldingPlatform.verb>bắt giữ</TakeEntityToHoldingPlatform.verb>
+  
+  <!-- EN: transfer entities -->
+  <TransferEntity.label>chuyển thực thể</TransferEntity.label>
+  <!-- EN: transferring -->
+  <TransferEntity.gerund>chuyển</TransferEntity.gerund>
+  <!-- EN: transfer -->
+  <TransferEntity.verb>chuyển</TransferEntity.verb>
+  
+</LanguageData>

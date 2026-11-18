@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+<!-- EN: imperial shuttle -->
+  <TravelingShuttle.label>tàu con thoi đế chế</TravelingShuttle.label>
+  <!-- EN: An imperial shuttle in flight. -->
+  <TravelingShuttle.description>Một chiếc tàu con thoi đế chế đang bay trên không.</TravelingShuttle.description>
+  
+</LanguageData>

@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+<!-- EN: creek -->
+  <Creek.label>suối</Creek.label>
+
+  <!-- EN: huge river -->
+  <HugeRiver.label>sông khổng lồ</HugeRiver.label>
+
+  <!-- EN: large river -->
+  <LargeRiver.label>sông lớn</LargeRiver.label>
+
+  <!-- EN: river -->
+  <River.label>sông</River.label>
+  
+</LanguageData>

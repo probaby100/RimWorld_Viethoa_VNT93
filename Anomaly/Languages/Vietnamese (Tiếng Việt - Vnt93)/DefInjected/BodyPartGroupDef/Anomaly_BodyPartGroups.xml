@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+<!-- EN: left fin -->
+  <LeftFin.label>vây trái</LeftFin.label>
+  <!-- EN: fin -->
+  <LeftFin.labelShort>vây</LeftFin.labelShort>
+  
+  <!-- EN: left flesh club -->
+  <LeftFleshClub.label>chùy thịt trái</LeftFleshClub.label>
+  <!-- EN: flesh club -->
+  <LeftFleshClub.labelShort>chùy thịt</LeftFleshClub.labelShort>
+  
+  <!-- EN: right fin -->
+  <RightFin.label>vây phải</RightFin.label>
+  <!-- EN: fin -->
+  <RightFin.labelShort>vây</RightFin.labelShort>
+  
+  <!-- EN: right flesh club -->
+  <RightFleshClub.label>chùy thịt phải</RightFleshClub.label>
+  <!-- EN: flesh club -->
+  <RightFleshClub.labelShort>chùy thịt</RightFleshClub.labelShort>
+  
+</LanguageData>

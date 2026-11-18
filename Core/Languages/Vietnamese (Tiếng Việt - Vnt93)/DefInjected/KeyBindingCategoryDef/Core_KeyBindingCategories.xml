@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+<!-- EN: architect -->
+  <Architect.label>kiến trúc</Architect.label>
+  <!-- EN: General-use controls for the architect mode menu. -->
+  <Architect.description>Các phím điều khiển chung dùng cho bảng chọn chế độ kiến trúc.</Architect.description>
+
+  <!-- EN: debug menu -->
+  <DebugMenu.label>bảng chọn gỡ lỗi</DebugMenu.label>
+  <!-- EN: Controls used in debug menus. Active in development mode only. -->
+  <DebugMenu.description>Các phím điều khiển dùng trong bảng chọn gỡ lỗi. Chỉ hoạt động ở chế độ nhà phát triển.</DebugMenu.description>
+
+  <!-- EN: developer tools -->
+  <Development.label>công cụ nhà phát triển</Development.label>
+  <!-- EN: Controls for developers and modders. Active in development mode only. -->
+  <Development.description>Các phím điều khiển dành cho nhà phát triển và người làm mod. Chỉ hoạt động ở chế độ nhà phát triển.</Development.description>
+
+  <!-- EN: in-game global -->
+  <Game.label>chung trong trận</Game.label>
+  <!-- EN: Colony mode controls that apply in most situations. -->
+  <Game.description>Các phím điều khiển ở chế độ khu thuộc địa áp dụng trong hầu hết tình huống.</Game.description>
+
+  <!-- EN: camera -->
+  <GameMapCamera.label>máy quay</GameMapCamera.label>
+  <!-- EN: Controls for the camera. -->
+  <GameMapCamera.description>Các phím điều khiển góc nhìn máy quay.</GameMapCamera.description>
+
+  <!-- EN: main tabs -->
+  <MainTabs.label>các thẻ chính</MainTabs.label>
+  <!-- EN: Controls for the main tabs. -->
+  <MainTabs.description>Các phím điều khiển đóng mở các thẻ chính.</MainTabs.description>
+
+  <!-- EN: modifiers -->
+  <Modifiers.label>phím bổ trợ</Modifiers.label>
+  <!-- EN: Controls used to modify other actions. -->
+  <Modifiers.description>Các phím điều khiển dùng để điều chỉnh hành động khác.</Modifiers.description>
+
+  <!-- EN: misc -->
+  <SelectionMisc.label>hỗn hợp</SelectionMisc.label>
+  <!-- EN: Generic controls that are re-used by many items and objects throughout the game. -->
+  <SelectionMisc.description>Các phím điều khiển chung được nhiều vật phẩm và đối tượng tái sử dụng trong suốt trò chơi.</SelectionMisc.description>
+
+  <!-- EN: special -->
+  <SelectionSpecial.label>đặc biệt</SelectionSpecial.label>
+  <!-- EN: Special controls reserved for specific functions on specific objects. -->
+  <SelectionSpecial.description>Các phím điều khiển đặc biệt dành riêng cho những chức năng chuyên biệt trên từng đối tượng cụ thể.</SelectionSpecial.description>
+  
+</LanguageData>

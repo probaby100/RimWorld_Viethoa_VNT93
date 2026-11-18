@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageInfo>
+  <friendlyNameNative>Tiếng Việt (VNT93)</friendlyNameNative>
+  <friendlyNameEnglish>Vietnamese</friendlyNameEnglish>
+  <canBeTiny>true</canBeTiny>
+  <languageWorkerClass>LanguageWorker_Default</languageWorkerClass>
+  <credits>
+    <li Class="CreditRecord_Text">
+      <text>Bản địa hóa Tiếng Việt (Chuẩn v6.0 - Full Core + 5 DLC):</text>
+    </li>
+    <li Class="CreditRecord_Space">
+      <height>10</height>
+    </li>
+    <li Class="CreditRecord_Role">
+      <roleKey>Credit_Translator</roleKey>
+      <creditee>Văn Ngọc Tuyên 'VNT93'</creditee>
+    </li>
+  </credits>
+</LanguageInfo>

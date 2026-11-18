@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+<!-- EN: chinchilla -->
+  <Chinchilla.label>chuột chinchilla</Chinchilla.label>
+  <!-- EN: A small, nimble rodent. Its fur is softer than just about anything in the universe, making it very valuable as a trade good. -->
+  <Chinchilla.description>Một loài gặm nhấm nhỏ bé và nhanh nhẹn. Bộ lông của nó mềm mại hơn hầu hết mọi thứ trong vũ trụ, khiến nó trở thành mặt hàng giao thương rất có giá trị.</Chinchilla.description>
+  <!-- EN: left claw -->
+  <Chinchilla.tools.left_claw.label>vuốt trái</Chinchilla.tools.left_claw.label>
+  <!-- EN: claw -->
+  <Chinchilla.tools.left_claw.labelNoLocation>vuốt</Chinchilla.tools.left_claw.labelNoLocation>
+  <!-- EN: right claw -->
+  <Chinchilla.tools.right_claw.label>vuốt phải</Chinchilla.tools.right_claw.label>
+  <!-- EN: claw -->
+  <Chinchilla.tools.right_claw.labelNoLocation>vuốt</Chinchilla.tools.right_claw.labelNoLocation>
+  <!-- EN: head -->
+  <Chinchilla.tools.head.label>đầu</Chinchilla.tools.head.label>
+  
+  <!-- EN: deer -->
+  <Deer.label>hươu</Deer.label>
+  <!-- EN: A medium-sized herding herbivore which prefers to live in mixed forests and plains. Deer are very quick. -->
+  <Deer.description>Một loài thú ăn cỏ sống bầy đàn cỡ trung ưa sống ở các khu rừng hỗn hợp và đồng bằng. Loài hươu chạy rất nhanh.</Deer.description>
+  <!-- EN: venison -->
+  <Deer.race.meatLabel>thịt hươu</Deer.race.meatLabel>
+  <!-- EN: left hoof -->
+  <Deer.tools.left_hoof.label>guốc trái</Deer.tools.left_hoof.label>
+  <!-- EN: hoof -->
+  <Deer.tools.left_hoof.labelNoLocation>guốc</Deer.tools.left_hoof.labelNoLocation>
+  <!-- EN: right hoof -->
+  <Deer.tools.right_hoof.label>guốc phải</Deer.tools.right_hoof.label>
+  <!-- EN: hoof -->
+  <Deer.tools.right_hoof.labelNoLocation>guốc</Deer.tools.right_hoof.labelNoLocation>
+  <!-- EN: teeth -->
+  <Deer.tools.teeth.label>hàm răng</Deer.tools.teeth.label>
+  <!-- EN: head -->
+  <Deer.tools.head.label>đầu</Deer.tools.head.label>
+  
+  <!-- EN: gazelle -->
+  <Gazelle.label>linh dương gazelle</Gazelle.label>
+  <!-- EN: A small, extremely quick antelope known for its amazingly long leap. -->
+  <Gazelle.description>Một loài linh dương nhỏ, cực kỳ nhanh nhẹn, nổi tiếng với những cú nhảy vọt xa đến kinh ngạc.</Gazelle.description>
+  <!-- EN: left hoof -->
+  <Gazelle.tools.left_hoof.label>guốc trái</Gazelle.tools.left_hoof.label>
+  <!-- EN: hoof -->
+  <Gazelle.tools.left_hoof.labelNoLocation>guốc</Gazelle.tools.left_hoof.labelNoLocation>
+  <!-- EN: right hoof -->
+  <Gazelle.tools.right_hoof.label>guốc phải</Gazelle.tools.right_hoof.label>
+  <!-- EN: hoof -->
+  <Gazelle.tools.right_hoof.labelNoLocation>guốc</Gazelle.tools.right_hoof.labelNoLocation>
+  <!-- EN: head -->
+  <Gazelle.tools.head.label>đầu</Gazelle.tools.head.label>
+  
+  <!-- EN: ibex -->
+  <Ibex.label>dê núi</Ibex.label>
+  <!-- EN: The wild ancestor of the domesticated goat. Ibexes live on marginal territory where most antelopes couldn't survive, eating lichens and sparse mountain plants. They're famous for dextrously hopping across bare cliff faces - and for their violent ramming attack. -->
+  <Ibex.description>Tổ tiên hoang dã của loài dê nhà. Dê núi sống ở những vùng đất khắc nghiệt nơi hầu hết loài linh dương không thể tồn tại, ăn địa y và các loài thực vật vùng núi thưa thớt. Chúng nổi tiếng nhờ khả năng nhảy thoăn thoắt trên những vách đá trơ trụi - và những cú húc đầy bạo lực.</Ibex.description>
+  <!-- EN: left hoof -->
+  <Ibex.tools.left_hoof.label>guốc trái</Ibex.tools.left_hoof.label>
+  <!-- EN: hoof -->
+  <Ibex.tools.left_hoof.labelNoLocation>guốc</Ibex.tools.left_hoof.labelNoLocation>
+  <!-- EN: right hoof -->
+  <Ibex.tools.right_hoof.label>guốc phải</Ibex.tools.right_hoof.label>
+  <!-- EN: hoof -->
+  <Ibex.tools.right_hoof.labelNoLocation>guốc</Ibex.tools.right_hoof.labelNoLocation>
+  <!-- EN: head -->
+  <Ibex.tools.head.label>đầu</Ibex.tools.head.label>
+  
+  <!-- EN: pig -->
+  <Pig.label>lợn</Pig.label>
+  <!-- EN: Pigs were one of the first animals domesticated by humans. They are an efficient source of meat, and are easy to feed because they will eat almost anything. -->
+  <Pig.description>Lợn là một trong những loài vật đầu tiên được con người thuần hóa. Chúng là nguồn cung cấp thịt hiệu quả và rất dễ nuôi vì chúng ăn gần như mọi thứ.</Pig.description>
+  <!-- EN: pork -->
+  <Pig.race.meatLabel>thịt lợn</Pig.race.meatLabel>
+  <!-- EN: head -->
+  <Pig.tools.head.label>đầu</Pig.tools.head.label>
+  
+  <!-- EN: wild boar -->
+  <WildBoar.label>lợn rừng</WildBoar.label>
+  <!-- EN: This hairy omnivore is descended from escaped pigs and evolved for living in the wild.\n\nIts tusks make it a better fighter than its domesticated pig cousins. Unfortunately, it is too unruly to be trained in the most complex tasks. -->
+  <WildBoar.description>Loài ăn tạp nhiều lông này có nguồn gốc từ những con lợn sổng chuồng và đã tiến hóa để sống ngoài tự nhiên.\n\nCặp răng nanh khiến nó chiến đấu giỏi hơn họ hàng lợn nhà của mình. Đáng tiếc là nó quá bất kham nên không thể huấn luyện làm những nhiệm vụ phức tạp nhất.</WildBoar.description>
+  <!-- EN: tusk -->
+  <WildBoar.tools.tusk.label>răng nanh</WildBoar.tools.tusk.label>
+  <!-- EN: head -->
+  <WildBoar.tools.head.label>đầu</WildBoar.tools.head.label>
+  
+</LanguageData>

@@ -1,0 +1,17 @@
+// Kho từ: Danh từ liên minh chính trị (phe bộ lạc)
+// Dùng chung với dân ngoại vi
+liên minh
+quốc gia
+hợp bang
+liên bang
+khối đồng minh
+liên hội
+giao ước
+hiệp ước
+thỏa ước
+liên hiệp
+
+// Dành riêng cho bộ lạc
+thị tộc
+tộc người
+bộ lạc

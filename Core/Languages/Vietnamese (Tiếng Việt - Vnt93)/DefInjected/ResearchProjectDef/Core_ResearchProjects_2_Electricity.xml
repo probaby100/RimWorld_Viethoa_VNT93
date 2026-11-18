@@ -1,0 +1,530 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+<!-- EN: air conditioning -->
+  <AirConditioning.label>điều hòa không khí</AirConditioning.label>
+  <!-- EN: Build coolers to make people comfortable in hot weather, or to construct freezers for storing perishable goods. -->
+  <AirConditioning.description>Xây dựng máy làm lạnh để giúp mọi người thấy dễ chịu khi trời nóng, hoặc dựng phòng đông lạnh để bảo quản hàng hóa dễ hỏng.</AirConditioning.description>
+  <!-- EN:
+    <li>subject->air conditioning</li>
+    <li>subject_story->visited the hottest town on the planet</li>
+    <li>subject_story->worked at the ice caps, in an interstellar warehouse kept near to absolute zero</li>
+    <li>subject_story->learned all about air conditioning and freezers, then returned home</li>
+    <li>subject_gerund->building air conditioning units</li>
+  -->
+  <AirConditioning.generalRules.rulesStrings>
+    <li>subject->điều hòa không khí</li>
+    <li>subject_story->đã ghé thăm thị trấn nóng bức nhất trên hành tinh</li>
+    <li>subject_story->đã làm việc tại vùng chỏm băng, trong một nhà kho liên sao được giữ ở mức nhiệt gần độ không tuyệt đối</li>
+    <li>subject_story->đã học mọi thứ về điều hòa không khí và tủ đông rồi mới trở về quê hương</li>
+    <li>subject_gerund->xây dựng thiết bị điều hòa không khí</li>
+  </AirConditioning.generalRules.rulesStrings>
+  
+  <!-- EN: autodoor -->
+  <Autodoors.label>cửa tự động</Autodoors.label>
+  <!-- EN: Build autodoors which automatically open when someone approaches, without slowing anyone down. -->
+  <Autodoors.description>Xây dựng cửa tự động có khả năng tự mở ra khi có người tiến lại gần, giúp không làm chậm bước chân của bất kỳ ai.</Autodoors.description>
+  <!-- EN:
+    <li>subject->autodoors</li>
+    <li>subject->automatic doors</li>
+    <li>subject_story->was recruited by a robotics security firm, opening the door to a career as an automation tester</li>
+    <li>subject_story->prototyped unique models of autodoors</li>
+    <li>subject_story->worked very hard to ensure the doors made a satisfying 'hiss' when they opened or closed</li>
+    <li>subject_gerund->constructing autodoors</li>
+  -->
+  <Autodoors.generalRules.rulesStrings>
+    <li>subject->cửa tự động</li>
+    <li>subject->cửa đóng mở tự động</li>
+    <li>subject_story->đã được một công ty an ninh người máy tuyển dụng, mở ra cánh cửa sự nghiệp với vai trò kiểm thử viên tự động hóa</li>
+    <li>subject_story->đã chế tạo nguyên mẫu nhiều dòng cửa tự động độc đáo</li>
+    <li>subject_story->đã làm việc hết sức chăm chỉ để đảm bảo cánh cửa phát ra tiếng 'xì' thỏa mãn mỗi khi đóng hoặc mở</li>
+    <li>subject_gerund->xây dựng cửa tự động</li>
+  </Autodoors.generalRules.rulesStrings>
+  
+  <!-- EN: battery -->
+  <Batteries.label>ắc quy</Batteries.label>
+  <!-- EN: Build batteries for storing electricity. -->
+  <Batteries.description>Xây dựng ắc quy để tích trữ điện năng.</Batteries.description>
+  <!-- EN:
+    <li>subject->batteries</li>
+    <li>subject_story->discovered that an acid lake on the leaden shores of a deathworld worked as a natural battery</li>
+    <li>subject_story->was in charge of maintaining the life support if the colony lost power</li>
+    <li>subject_story->worked in the scrapworlds, repairing machines and batteries</li>
+    <li>subject_gerund->building batteries</li>
+  -->
+  <Batteries.generalRules.rulesStrings>
+    <li>subject->ắc quy</li>
+    <li>subject_story->đã phát hiện ra rằng một hồ axit bên bờ biển nhuốm màu chì của một thế giới chết hoạt động như một bình ắc quy tự nhiên</li>
+    <li>subject_story->chịu trách nhiệm duy trì hệ thống hỗ trợ sự sống nếu khu thuộc địa bị mất điện</li>
+    <li>subject_story->đã làm việc ở các thế giới phế liệu để sửa chữa máy móc và ắc quy</li>
+    <li>subject_gerund->xây dựng ắc quy</li>
+  </Batteries.generalRules.rulesStrings>
+  
+  <!-- EN: biofuel refining -->
+  <BiofuelRefining.label>tinh chế nhiên liệu sinh học</BiofuelRefining.label>
+  <!-- EN: Build biofuel refineries to make chemfuel from biological matter like wood or foodstuffs. -->
+  <BiofuelRefining.description>Xây dựng máy tinh chế nhiên liệu sinh học để tạo ra nhiên liệu hóa học từ các vật chất hữu cơ như gỗ hay thực phẩm.</BiofuelRefining.description>
+  <!-- EN:
+    <li>subject->biofuel</li>
+    <li>subject_story->was trapped when a generation ship lost power. [ANYPAWN_pronoun] used [ANYPAWN_possessive] knowledge of refining to turn human remains into biofuel and restart the engines</li>
+    <li>subject_story->used automated biorefineries to begin the long terraforming process on an iceworld</li>
+    <li>subject_story->started a distillery to make moonshine but, realizing it was undrinkable, sold it as chemfuel instead</li>
+    <li>subject_gerund->refining biofuel</li>
+  -->
+  <BiofuelRefining.generalRules.rulesStrings>
+    <li>subject->nhiên liệu sinh học</li>
+    <li>subject_story->đã bị mắc kẹt khi một con tàu thế hệ mất điện. [ANYPAWN_pronoun] đã dùng kiến thức tinh chế [ANYPAWN_possessive] để biến di hài con người thành nhiên liệu sinh học và khởi động lại động cơ</li>
+    <li>subject_story->đã sử dụng các nhà máy tinh chế sinh học tự động để khởi đầu quá trình địa hình hóa dài lâu trên một thế giới băng giá</li>
+    <li>subject_story->đã mở một xưởng chưng cất để nấu rượu lậu nhưng sau khi nhận ra nó không thể uống được, bèn bán nó làm nhiên liệu hóa học thay thế</li>
+    <li>subject_gerund->tinh chế nhiên liệu sinh học</li>
+  </BiofuelRefining.generalRules.rulesStrings>
+  
+  <!-- EN: blowback operation -->
+  <BlowbackOperation.label>cơ chế giật lùi</BlowbackOperation.label>
+  <!-- EN: Craft low-power blowback-operated guns like autopistols and machine pistols. -->
+  <BlowbackOperation.description>Chế tạo các loại súng cỡ nhỏ hoạt động bằng cơ chế giật lùi như súng ngắn tự động và súng ngắn liên thanh.</BlowbackOperation.description>
+  <!-- EN:
+    <li>subject->pistols</li>
+    <li>subject->blowback firearms</li>
+    <li>subject_story->utilized machine pistols in the trench fighting that overtook the planet</li>
+    <li>subject_story->sold low-powered autopistols to law enforcement in the orbitals</li>
+    <li>subject_story->crafted blowback-operated guns for near-sighted conscripts</li>
+    <li>subject_gerund->crafting blowback firearms</li>
+  -->
+  <BlowbackOperation.generalRules.rulesStrings>
+    <li>subject->súng ngắn</li>
+    <li>subject->súng cơ chế giật lùi</li>
+    <li>subject_story->đã sử dụng súng ngắn liên thanh trong cuộc chiến giao thông hào bao trùm khắp hành tinh</li>
+    <li>subject_story->đã bán súng ngắn tự động uy lực thấp cho lực lượng chấp pháp ở các trạm quỹ đạo</li>
+    <li>subject_story->đã chế tạo những khẩu súng cơ chế giật lùi cho những lính nghĩa vụ bị cận thị</li>
+    <li>subject_gerund->chế tạo súng cơ chế giật lùi</li>
+  </BlowbackOperation.generalRules.rulesStrings>
+<!-- EN: advanced lights -->
+  <ColoredLights.label>đèn chiếu sáng nâng cao</ColoredLights.label>
+  <!-- EN: Build powerful outdoors lights. Additionally, customize the color of electric lights and reduce their power consumption by half. This does not affect sun lamps. -->
+  <ColoredLights.description>Xây dựng các loại đèn ngoài trời công suất lớn. Ngoài ra, tùy chỉnh màu sắc của đèn điện và giảm một nửa mức tiêu thụ điện của chúng. Hiệu ứng này không ảnh hưởng đến đèn mặt trời.</ColoredLights.description>
+  <!-- EN:
+    <li>subject->advanced lighting</li>
+    <li>subject_story->installed floodlights all around the prison world's many security perimeters</li>
+    <li>subject_story->made sure that the planet's dark side was well-lit</li>
+    <li>subject_story->moved into running concerts for interstellar troubadours, specializing in controlling the ship's massive lighting rigs</li>
+    <li>subject_gerund->building advanced lights</li>
+  -->
+  <ColoredLights.generalRules.rulesStrings>
+    <li>subject->chiếu sáng nâng cao</li>
+    <li>subject_story->đã lắp đặt đèn pha khắp các vành đai an ninh của thế giới nhà tù</li>
+    <li>subject_story->đã đảm bảo phần tối của hành tinh luôn được chiếu sáng đầy đủ</li>
+    <li>subject_story->đã chuyển sang tổ chức các buổi hòa nhạc cho nghệ sĩ du ca liên sao, chuyên trách điều khiển giàn đèn khổng lồ trên con tàu</li>
+    <li>subject_gerund->xây dựng đèn chiếu sáng nâng cao</li>
+  </ColoredLights.generalRules.rulesStrings>
+  
+  <!-- EN: electricity -->
+  <Electricity.label>điện lực</Electricity.label>
+  <!-- EN: Harness the power of electricity for a hundred different tasks. -->
+  <Electricity.description>Khai thác sức mạnh của điện năng cho hàng trăm công việc khác nhau.</Electricity.description>
+  <!-- EN: Your colony has harnessed the power which outsiders call "electricity". It has the potential to transform every aspect of your people's way of life.\n\nYou have now unlocked the Power tab in the Architect menu from which you may build electric generators, power conduits, and other mechanisms to control this new force. The Power tab also displays the electric grid which connects electric generators and appliances. -->
+  <Electricity.discoveredLetterText>Khu thuộc địa của bạn đã khai thác được nguồn năng lượng mà người ngoài gọi là "điện". Nó có tiềm năng biến đổi mọi khía cạnh trong lối sống của người dân.\n\nHiện tại bạn đã mở khóa thẻ Điện Năng trong bảng Kiến Trúc, nơi bạn có thể xây dựng máy phát điện, đường dây dẫn điện và các thiết bị khác để kiểm soát nguồn sức mạnh mới mẻ này. Thẻ Điện Năng cũng hiển thị mạng lưới điện kết nối các máy phát điện với những thiết bị tiêu thụ điện.</Electricity.discoveredLetterText>
+  <!-- EN: About: Electricity -->
+  <Electricity.discoveredLetterTitle>Giới thiệu: Điện lực</Electricity.discoveredLetterTitle>
+  <!-- EN:
+    <li>subject->electricity</li>
+    <li>subject_story->was struck by lighting and became determined to harness it</li>
+    <li>subject_story->created the first generator and lightbulb on a medieval world</li>
+    <li>subject_story->was executed on a feudal world for the blasphemy of creating light</li>
+    <li>subject_gerund->harnessing electricity</li>
+  -->
+  <Electricity.generalRules.rulesStrings>
+    <li>subject->điện lực</li>
+    <li>subject_story->đã bị sét đánh trúng và quyết tâm chế ngự nó</li>
+    <li>subject_story->đã chế tạo ra máy phát điện và bóng đèn đầu tiên trên một thế giới thời trung cổ</li>
+    <li>subject_story->đã bị hành quyết trên một thế giới phong kiến vì tội báng bổ khi tạo ra ánh sáng</li>
+    <li>subject_gerund->khai thác điện năng</li>
+  </Electricity.generalRules.rulesStrings>
+  
+  <!-- EN: firefoam -->
+  <Firefoam.label>bọt chữa cháy</Firefoam.label>
+  <!-- EN: Construct firefoam poppers, automatic fire-safety devices which spread fire-retardant foam in response to encroaching flames. -->
+  <Firefoam.description>Chế tạo thiết bị phun bọt chữa cháy, loại thiết bị an toàn phòng cháy tự động phun ra lớp bọt chống cháy khi phát hiện ngọn lửa lan đến gần.</Firefoam.description>
+  <!-- EN:
+    <li>subject->firefoam poppers</li>
+    <li>subject->fire safety devices</li>
+    <li>subject_story->headed up an agency promulgating fire safety to the whole population</li>
+    <li>subject_story->became a firefighter</li>
+    <li>subject_story->was saved by the poppers when an oil fire spiraled out of control</li>
+    <li>subject_gerund->constructing firefoam poppers</li>
+    <li>subject_gerund->suppressing fires with poppers</li>
+  -->
+  <Firefoam.generalRules.rulesStrings>
+    <li>subject->thiết bị phun bọt chữa cháy</li>
+    <li>subject->thiết bị an toàn phòng cháy</li>
+    <li>subject_story->đã đứng đầu một cơ quan tuyên truyền an toàn phòng cháy chữa cháy cho toàn thể cư dân</li>
+    <li>subject_story->đã trở thành một lính cứu hỏa</li>
+    <li>subject_story->đã được các thiết bị phun bọt cứu mạng khi một đám cháy dầu vượt khỏi tầm kiểm soát</li>
+    <li>subject_gerund->chế tạo thiết bị phun bọt chữa cháy</li>
+    <li>subject_gerund->dập lửa bằng thiết bị phun bọt</li>
+  </Firefoam.generalRules.rulesStrings>
+  
+  <!-- EN: flak armor -->
+  <FlakArmor.label>giáp chống mảnh</FlakArmor.label>
+  <!-- EN: Craft clothing with metal armor sewn in to resist bullets and explosions. This weighty armor slows movement slightly. -->
+  <FlakArmor.description>Chế tạo trang phục có khâu giáp kim loại bên trong để chống đạn và vụ nổ. Bộ giáp nặng này làm chậm nhẹ tốc độ di chuyển.</FlakArmor.description>
+  <!-- EN:
+    <li>subject->flak armor</li>
+    <li>subject_story->supplied flak armor to the militias that ran the cities</li>
+    <li>subject_story->learned to sew metal plates into clothing, to protect kin from the roving gangs</li>
+    <li>subject_story->survived a rifle bullet thanks to the metal plate sewn into the breast pocket</li>
+    <li>subject_gerund->crafting flak armor</li>
+  -->
+  <FlakArmor.generalRules.rulesStrings>
+    <li>subject->giáp chống mảnh</li>
+    <li>subject_story->đã cung cấp giáp chống mảnh cho các lực lượng dân quân điều hành những thành phố</li>
+    <li>subject_story->đã học cách khâu các tấm kim loại vào quần áo để bảo vệ người thân khỏi các băng đảng lưu động</li>
+    <li>subject_story->đã sống sót sau phát đạn súng trường nhờ tấm kim loại khâu bên trong túi áo ngực</li>
+    <li>subject_gerund->chế tác giáp chống mảnh</li>
+  </FlakArmor.generalRules.rulesStrings>
+<!-- EN: foam turret -->
+  <FoamTurret.label>ụ phun bọt chữa cháy</FoamTurret.label>
+  <!-- EN: Produce a turret which can be activated to spray fire-extinguishing foam. -->
+  <FoamTurret.description>Chế tạo một ụ máy có thể kích hoạt để phun ra bọt dập lửa.</FoamTurret.description>
+  <!-- EN:
+    <li>subject->foam turrets</li>
+    <li>subject->fire suppression turrets</li>
+    <li>subject_story->redesigned gun turrets to put out fires, not create them</li>
+    <li>subject_story->incorporated heat sensors and foam ejectors into a standard turret chassis</li>
+    <li>subject_story->was praised after installing cheap foam turrets in public areas and saving many lives</li>
+    <li>subject_gerund->constructing fire suppression turrets</li>
+    <li>subject_gerund->suppressing fires with turrets</li>
+  -->
+  <FoamTurret.generalRules.rulesStrings>
+    <li>subject->ụ phun bọt chữa cháy</li>
+    <li>subject->ụ dập lửa</li>
+    <li>subject_story->đã thiết kế lại các ụ súng để dập lửa chứ không phải gây ra hỏa hoạn</li>
+    <li>subject_story->đã tích hợp cảm biến nhiệt và vòi phun bọt vào khung bệ của một ụ súng tiêu chuẩn</li>
+    <li>subject_story->đã được ca ngợi sau khi lắp đặt những ụ phun bọt giá rẻ tại các khu vực công cộng và cứu sống nhiều người</li>
+    <li>subject_gerund->chế tạo ụ dập lửa</li>
+    <li>subject_gerund->dập lửa bằng ụ phun</li>
+  </FoamTurret.generalRules.rulesStrings>
+  
+  <!-- EN: gas operation -->
+  <GasOperation.label>cơ chế trích khí</GasOperation.label>
+  <!-- EN: Craft high-power guns like chain shotguns, LMGs, and heavy SMGs. -->
+  <GasOperation.description>Chế tạo các loại súng uy lực cao như súng hoa cải liên thanh, súng máy nhẹ và tiểu liên hạng nặng.</GasOperation.description>
+  <!-- EN:
+    <li>subject->heavy weaponry</li>
+    <li>subject->high-power firearms</li>
+    <li>subject_story->equipped the special weapons squads of the tyrant's guard with light machine guns</li>
+    <li>subject_story->supplied several planetary armies with heavy firearms</li>
+    <li>subject_story->designed new types of high-power gun, still known today</li>
+    <li>subject_gerund->crafting heavy firearms</li>
+  -->
+  <GasOperation.generalRules.rulesStrings>
+    <li>subject->vũ khí hạng nặng</li>
+    <li>subject->súng uy lực cao</li>
+    <li>subject_story->đã trang bị súng máy nhẹ cho các tiểu đội vũ khí đặc biệt thuộc đội cận vệ của tên bạo chúa</li>
+    <li>subject_story->đã cung cấp hỏa khí hạng nặng cho nhiều đạo quân hành tinh</li>
+    <li>subject_story->đã thiết kế các mẫu súng uy lực cao đời mới vẫn còn nổi danh đến tận ngày nay</li>
+    <li>subject_gerund->chế tạo hỏa khí hạng nặng</li>
+  </GasOperation.generalRules.rulesStrings>
+  
+  <!-- EN: geothermal power -->
+  <GeothermalPower.label>năng lượng địa nhiệt</GeothermalPower.label>
+  <!-- EN: Build geothermal power plants on top of steam geysers, for uninterrupted power. -->
+  <GeothermalPower.description>Xây dựng các nhà máy điện địa nhiệt bên trên những mạch phun hơi nước để có nguồn điện liên tục không gián đoạn.</GeothermalPower.description>
+  <!-- EN:
+    <li>subject->geothermal power</li>
+    <li>subject_story->studied steam power and established geothermal plants throughout the region</li>
+    <li>subject_story->tapped the power of a dormant volcano to power the local grid</li>
+    <li>subject_story->argued with the local population who wanted to preserve the scenic geysers, not use them for power</li>
+    <li>subject_gerund->tapping geothermal energy</li>
+    <li>subject_gerund->building geothermal power plants</li>
+  -->
+  <GeothermalPower.generalRules.rulesStrings>
+    <li>subject->năng lượng địa nhiệt</li>
+    <li>subject_story->đã nghiên cứu năng lượng hơi nước và xây dựng các nhà máy địa nhiệt khắp vùng</li>
+    <li>subject_story->đã khai thác nguồn năng lượng của một ngọn núi lửa đang ngủ yên để cấp điện cho mạng lưới địa phương</li>
+    <li>subject_story->đã tranh cãi với cư dân bản địa, những người muốn bảo tồn cảnh quan các mạch phun hơi nước chứ không muốn dùng chúng để phát điện</li>
+    <li>subject_gerund->khai thác năng lượng địa nhiệt</li>
+    <li>subject_gerund->xây dựng nhà máy điện địa nhiệt</li>
+  </GeothermalPower.generalRules.rulesStrings>
+  
+  <!-- EN: gunsmithing -->
+  <Gunsmithing.label>chế tạo súng</Gunsmithing.label>
+  <!-- EN: Craft simple manually-operated guns like revolvers, pump shotguns, bolt-action rifles, and incendiary launchers. -->
+  <Gunsmithing.description>Chế tạo các loại súng nạp đạn thủ công đơn giản như súng lục ổ quay, súng hoa cải nạp tay, súng trường khóa nòng và súng phóng đạn cháy.</Gunsmithing.description>
+  <!-- EN:
+    <li>subject->simple firearms</li>
+    <li>subject_story->built a unique 12-shot revolver and won shoot-out after shoot-out</li>
+    <li>subject_story->specialized in simple gunsmithing, providing shotguns and rifles for hunters</li>
+    <li>subject_story->set up as a gunsmith, achieving fame across the sector</li>
+    <li>subject_gerund->gunsmithing</li>
+    <li>subject_gerund->crafting firearms</li>
+  -->
+  <Gunsmithing.generalRules.rulesStrings>
+    <li>subject->súng đơn giản</li>
+    <li>subject_story->đã chế tạo một khẩu súng lục ổ quay 12 viên độc nhất vô nhị và giành hết chiến thắng này đến chiến thắng khác trong các cuộc đấu súng</li>
+    <li>subject_story->đã chuyên tâm vào nghề chế tạo súng đơn giản, cung cấp súng hoa cải và súng trường cho các thợ săn</li>
+    <li>subject_story->đã mở xưởng hành nghề thợ súng, tạo dựng danh tiếng vang dội khắp khu vực không gian</li>
+    <li>subject_gerund->chế tạo súng đạn</li>
+    <li>subject_gerund->chế tạo hỏa khí</li>
+  </Gunsmithing.generalRules.rulesStrings>
+<!-- EN: gun turrets -->
+  <GunTurrets.label>tháp pháo súng máy</GunTurrets.label>
+  <!-- EN: Produce simple automated gun turrets. -->
+  <GunTurrets.description>Chế tạo những tháp pháo súng máy tự động đơn giản.</GunTurrets.description>
+  <!-- EN:
+    <li>subject->gun turrets</li>
+    <li>subject_story->worked on AI routines, to enable gun turrets to identify friends and foes</li>
+    <li>subject_story->designed a modular gun turret holster, capable of taking any weapon type</li>
+    <li>subject_story->disabled the enemy's turrets remotely, before leading the charge</li>
+    <li>subject_gerund->constructing automated gun turrets</li>
+  -->
+  <GunTurrets.generalRules.rulesStrings>
+    <li>subject->tháp pháo súng máy</li>
+    <li>subject_story->đã nghiên cứu các thuật toán AI để giúp tháp pháo súng máy phân biệt được bạn và thù</li>
+    <li>subject_story->đã thiết kế một giá gắn tháp pháo súng máy dạng mô-đun có thể lắp mọi loại vũ khí</li>
+    <li>subject_story->đã vô hiệu hóa từ xa các tháp pháo của kẻ địch trước khi dẫn đầu đợt xung phong</li>
+    <li>subject_gerund->chế tạo tháp pháo súng máy tự động</li>
+  </GunTurrets.generalRules.rulesStrings>
+  
+  <!-- EN: hydroponics -->
+  <Hydroponics.label>thủy canh</Hydroponics.label>
+  <!-- EN: Build hydroponics basins to rapidly grow crops indoors regardless of the terrain or weather outside. -->
+  <Hydroponics.description>Xây dựng bồn thủy canh để nhanh chóng trồng cây lương thực trong nhà bất chấp địa hình hay thời tiết bên ngoài.</Hydroponics.description>
+  <!-- EN:
+    <li>subject->hydroponics</li>
+    <li>subject_story->joined a generation ship crew as their crop specialist</li>
+    <li>subject_story->established a hydroponics facility to feed the hungry</li>
+    <li>subject_story->traveled around, teaching artificial plant growth to new colonists</li>
+    <li>subject_gerund->building hydroponics</li>
+    <li>subject_gerund->growing plants indoors</li>
+  -->
+  <Hydroponics.generalRules.rulesStrings>
+    <li>subject->thủy canh</li>
+    <li>subject_story->đã gia nhập thủy thủ đoàn của một con tàu thế hệ với vai trò chuyên gia cây trồng</li>
+    <li>subject_story->đã xây dựng một cơ sở thủy canh để nuôi sống những người đói khát</li>
+    <li>subject_story->đã đi khắp nơi để giảng dạy kỹ thuật trồng cây nhân tạo cho những dân thuộc địa mới</li>
+    <li>subject_gerund->xây dựng bồn thủy canh</li>
+    <li>subject_gerund->trồng cây trong nhà</li>
+  </Hydroponics.generalRules.rulesStrings>
+  
+  <!-- EN: IEDs -->
+  <IEDs.label>Bẫy Nổ Tự Chế IED</IEDs.label>
+  <!-- EN: Build improvised traps from any kind of mortar shell. -->
+  <IEDs.description>Chế tạo những cái bẫy nổ tự chế từ bất kỳ loại đạn cối nào.</IEDs.description>
+  <!-- EN:
+    <li>subject->improvised explosive traps</li>
+    <li>subject_story->disarmed the leftover shells of the war, sending them onto the new frontline as mines</li>
+    <li>subject_story->came under mortar fire, only surviving by crafting traps from the enemy's many dud shells</li>
+    <li>subject_story->advocated for the rights of small settlements, where unexploded munitions were a constant peril</li>
+    <li>subject_gerund->crafting improvised explosive traps</li>
+  -->
+  <IEDs.generalRules.rulesStrings>
+    <li>subject->bẫy nổ tự chế</li>
+    <li>subject_story->đã tháo ngòi những quả đạn còn sót lại sau chiến tranh và đưa chúng ra tiền tuyến mới làm mìn gài</li>
+    <li>subject_story->đã hứng chịu hỏa lực pháo cối và chỉ sống sót nhờ chế tạo bẫy từ vô số quả đạn xịt của kẻ địch</li>
+    <li>subject_story->đã đứng lên bảo vệ quyền lợi cho các khu định cư nhỏ, nơi đạn dược chưa nổ luôn là mối hiểm họa thường trực</li>
+    <li>subject_gerund->chế tạo bẫy nổ tự chế</li>
+  </IEDs.generalRules.rulesStrings>
+  
+  <!-- EN: machining -->
+  <Machining.label>gia công cơ khí</Machining.label>
+  <!-- EN: Build machining tables to craft guns, grenades, flak armor, and to shred dead mechanoids for resources. -->
+  <Machining.description>Xây dựng bàn gia công cơ khí để chế tạo súng, lựu đạn, giáp chống mảnh và tháo rã xác cỗ máy cơ giới lấy tài nguyên.</Machining.description>
+  <!-- EN:
+    <li>subject->machining</li>
+    <li>subject_story->gathered the remains of dead mechanoids and shredded them for resources</li>
+    <li>subject_story->quietly built an arsenal of self-made weapons in the basement of a suburban home</li>
+    <li>subject_story->built machining tables for many gunsmiths, despite being a pacifist</li>
+    <li>subject_gerund->building machining equipment</li>
+    <li>subject_gerund->machining</li>
+  -->
+  <Machining.generalRules.rulesStrings>
+    <li>subject->gia công cơ khí</li>
+    <li>subject_story->đã thu gom xác những cỗ máy cơ giới bị phá hủy rồi nghiền rã chúng để lấy tài nguyên</li>
+    <li>subject_story->đã âm thầm dựng lên cả một kho vũ khí tự chế dưới tầng hầm của một ngôi nhà vùng ngoại ô</li>
+    <li>subject_story->đã chế tạo bàn gia công cơ khí cho nhiều thợ súng dù bản thân là người theo chủ nghĩa hòa bình</li>
+    <li>subject_gerund->chế tạo thiết bị gia công cơ khí</li>
+    <li>subject_gerund->gia công cơ khí</li>
+  </Machining.generalRules.rulesStrings>
+<!-- EN: mortars -->
+  <Mortars.label>súng cối</Mortars.label>
+  <!-- EN: Build mortars which can lob shells long distances - even over walls. -->
+  <Mortars.description>Xây dựng súng cối có khả năng bắn đạn đi rất xa - thậm chí vượt qua cả tường thành.</Mortars.description>
+  <!-- EN:
+    <li>subject->artillery</li>
+    <li>subject->mortars</li>
+    <li>subject_story->was instrumental in the glasshouse siege that overthrew the town council</li>
+    <li>subject_story->developed a collapsible, lightweight mortar tube for the local police</li>
+    <li>subject_story->demolished the many derelict buildings from a distance, with explosive shells</li>
+    <li>subject_gerund->crafting mortars</li>
+    <li>subject_gerund->constructing simple artillery</li>
+  -->
+  <Mortars.generalRules.rulesStrings>
+    <li>subject->pháo binh</li>
+    <li>subject->súng cối</li>
+    <li>subject_story->đã đóng vai trò then chốt trong cuộc vây hãm nhà kính lật đổ hội đồng thị trấn</li>
+    <li>subject_story->đã phát triển một loại nòng súng cối nhẹ có thể gấp gọn cho cảnh sát địa phương</li>
+    <li>subject_story->đã phá hủy vô số công trình bỏ hoang từ khoảng cách xa bằng đạn nổ</li>
+    <li>subject_gerund->chế tạo súng cối</li>
+    <li>subject_gerund->xây dựng pháo đơn giản</li>
+  </Mortars.generalRules.rulesStrings>
+  
+  <!-- EN: nutrient paste -->
+  <NutrientPaste.label>súp dinh dưỡng nghiền</NutrientPaste.label>
+  <!-- EN: Build nutrient paste dispensers which efficiently produce edible meals from raw nutritive feedstocks, while requiring no labor at all. -->
+  <NutrientPaste.description>Xây dựng máy ép súp dinh dưỡng giúp chế biến hiệu quả các bữa ăn ăn được từ nguồn nguyên liệu thô giàu dinh dưỡng mà hoàn toàn không tốn sức lao động.</NutrientPaste.description>
+  <!-- EN:
+    <li>subject->nutrient paste</li>
+    <li>subject_story->worked in a factory canteen and devised nutrient paste as a way to avoid all labor</li>
+    <li>subject_story->lost [ANYPAWN_possessive] taste of smell to disease, so devised a cheap, flavorless nutrient paste</li>
+    <li>subject_story->advocated for the recycling of all organic matter into nutrient paste, even corpses</li>
+    <li>subject_gerund->building nutrient paste dispensers</li>
+  -->
+  <NutrientPaste.generalRules.rulesStrings>
+    <li>subject->súp dinh dưỡng nghiền</li>
+    <li>subject_story->đã làm việc trong căng-tin của một nhà máy và sáng chế ra súp dinh dưỡng nghiền như một cách để trốn tránh mọi công việc nặng nhọc</li>
+    <li>subject_story->đã mất đi khứu giác [ANYPAWN_possessive] do bệnh tật, nên đã chế ra một loại súp dinh dưỡng nghiền rẻ tiền và không mùi vị</li>
+    <li>subject_story->đã ủng hộ việc tái chế toàn bộ chất hữu cơ thành súp dinh dưỡng nghiền, kể cả xác chết</li>
+    <li>subject_gerund->xây dựng máy ép súp dinh dưỡng</li>
+  </NutrientPaste.generalRules.rulesStrings>
+  
+  <!-- EN: packaged survival meal -->
+  <PackagedSurvivalMeal.label>khẩu phần sinh tồn đóng gói</PackagedSurvivalMeal.label>
+  <!-- EN: Produce packaged survival meals which never go bad. Great for traveling. -->
+  <PackagedSurvivalMeal.description>Sản xuất khẩu phần sinh tồn đóng gói không bao giờ bị hỏng. Rất tuyệt vời cho những chuyến đi xa.</PackagedSurvivalMeal.description>
+  <!-- EN:
+    <li>subject->packaged survival meals</li>
+    <li>subject->non-perishable food</li>
+    <li>subject_story-> knew, when disaster struck, there were enough packaged meals to survive until rescuers arrived</li>
+    <li>subject_story->established a social kitchen, which donated survival meals to all outgoing vessels</li>
+    <li>subject_story->discovered survival meals in the mountains that were hundreds of years old</li>
+    <li>subject_gerund->preparing survival meals</li>
+  -->
+  <PackagedSurvivalMeal.generalRules.rulesStrings>
+    <li>subject->khẩu phần sinh tồn đóng gói</li>
+    <li>subject->thực phẩm không hư hỏng</li>
+    <li>subject_story->đã biết trước khi thảm họa ập đến rằng vẫn có đủ khẩu phần đóng gói để cầm cự cho tới khi lực lượng cứu hộ tới nơi</li>
+    <li>subject_story->đã lập ra một bếp ăn xã hội chuyên tặng khẩu phần sinh tồn cho mọi con tàu chuẩn bị ra khơi</li>
+    <li>subject_story->đã phát hiện trên núi những khẩu phần sinh tồn có niên đại hàng trăm năm tuổi</li>
+    <li>subject_gerund->chuẩn bị khẩu phần sinh tồn</li>
+  </PackagedSurvivalMeal.generalRules.rulesStrings>
+  
+  <!-- EN: prosthetics -->
+  <Prosthetics.label>bộ phận giả</Prosthetics.label>
+  <!-- EN: Build inexpensive prosthetic body parts to replace lost limbs. Requires a skilled doctor to attach. -->
+  <Prosthetics.description>Chế tạo những bộ phận cơ thể giả giá rẻ để thay thế cho tay chân bị mất. Cần một bác sĩ lành nghề để lắp ghép.</Prosthetics.description>
+  <!-- EN:
+    <li>subject->prosthesis</li>
+    <li>subject_story->had a limb replaced with a prosthetic, to show how easy it was</li>
+    <li>subject_story->opened a prosthetics clinic</li>
+    <li>subject_story->began crafting bespoke fake limbs for the many war veterans in the area</li>
+    <li>subject_gerund->crafting prosthetics</li>
+  -->
+  <Prosthetics.generalRules.rulesStrings>
+    <li>subject->chi giả</li>
+    <li>subject_story->đã thay một bên tay chân của mình bằng bộ phận giả để chứng minh việc đó dễ dàng đến nhường nào</li>
+    <li>subject_story->đã mở một phòng khám lắp ghép bộ phận giả</li>
+    <li>subject_story->đã bắt đầu chế tác tay chân giả đặt làm riêng cho rất nhiều cựu binh chiến tranh trong vùng</li>
+    <li>subject_gerund->chế tác bộ phận giả</li>
+  </Prosthetics.generalRules.rulesStrings>
+<!-- EN: smokepop packs -->
+  <SmokepopBelt.label>ba lô tạo khói</SmokepopBelt.label>
+  <!-- EN: Build smokepop packs which allow the wearer to deploy a defensive smokescreen. -->
+  <SmokepopBelt.description>Chế tạo ba lô tạo khói cho phép người mặc kích hoạt một màn khói phòng thủ.</SmokepopBelt.description>
+  <!-- EN:
+    <li>subject->smokescreen</li>
+    <li>subject_story->worked as a hauler for bands, using smokepops for special effects</li>
+    <li>subject_story->established a defensive smokepop perimeter around the local towns, to keep the wildlife back</li>
+    <li>subject_story->used smokepop packs to train new firefighters, without the peril of actual fire</li>
+    <li>subject_gerund->building smokepop packs</li>
+    <li>subject_gerund->deploying smokescreens</li>
+  -->
+  <SmokepopBelt.generalRules.rulesStrings>
+    <li>subject->màn khói</li>
+    <li>subject_story->đã làm công việc khuân vác cho các ban nhạc và dùng thiết bị tạo khói làm hiệu ứng đặc biệt</li>
+    <li>subject_story->đã thiết lập một vành đai tạo khói phòng thủ quanh các thị trấn địa phương để ngăn động vật hoang dã lại gần</li>
+    <li>subject_story->đã dùng ba lô tạo khói để huấn luyện lính cứu hỏa mới mà không gặp nguy hiểm từ lửa thật</li>
+    <li>subject_gerund->chế tạo ba lô tạo khói</li>
+    <li>subject_gerund->triển khai màn khói</li>
+  </SmokepopBelt.generalRules.rulesStrings>
+  
+  <!-- EN: solar panel -->
+  <SolarPanels.label>tấm pin mặt trời</SolarPanels.label>
+  <!-- EN: Build solar panels for electricity generation. -->
+  <SolarPanels.description>Xây dựng các tấm pin mặt trời để phát điện.</SolarPanels.description>
+  <!-- EN:
+    <li>subject->solar panels</li>
+    <li>subject->solar energy</li>
+    <li>subject_story->established a multi-spectrum solar farm</li>
+    <li>subject_story->studied ways of maximizing the percentage of solar energy captured</li>
+    <li>subject_story->left on a sundiver to see a fly-by of a star's photosphere</li>
+    <li>subject_gerund->building solar panels</li>
+  -->
+  <SolarPanels.generalRules.rulesStrings>
+    <li>subject->tấm pin mặt trời</li>
+    <li>subject->năng lượng mặt trời</li>
+    <li>subject_story->đã xây dựng một trang trại năng lượng mặt trời đa quang phổ</li>
+    <li>subject_story->đã nghiên cứu các cách thức tối đa hóa tỷ lệ thu nhận năng lượng mặt trời</li>
+    <li>subject_story->đã khởi hành trên một con tàu thám hiểm mặt trời để chứng kiến chuyến bay sượt qua tầng quang cầu của một ngôi sao</li>
+    <li>subject_gerund->xây dựng tấm pin mặt trời</li>
+  </SolarPanels.generalRules.rulesStrings>
+  
+  <!-- EN: sterile materials -->
+  <SterileMaterials.label>vật liệu vô trùng</SterileMaterials.label>
+  <!-- EN: Construct sterile tiles to make cleanrooms for safer and more effective medical treatment, research, and cooking. -->
+  <SterileMaterials.description>Lát gạch vô trùng để tạo ra các phòng sạch giúp việc điều trị y tế, nghiên cứu và nấu nướng trở nên an toàn và hiệu quả hơn.</SterileMaterials.description>
+  <!-- EN:
+    <li>subject->sterile surfaces</li>
+    <li>subject_story->prevented many deaths by insisting on effective, consistent sterilization of all equipment</li>
+    <li>subject_story->started a kibble kitchen which, uniquely for the system, was known to be free of food poisoning</li>
+    <li>subject_story->established a decorative tile factory, with a sideline in medical equipment and sterile tiles</li>
+    <li>subject_gerund->sterilizing surfaces</li>
+    <li>subject_gerund->constructing sterilized surfaces</li>
+  -->
+  <SterileMaterials.generalRules.rulesStrings>
+    <li>subject->bề mặt vô trùng</li>
+    <li>subject_story->đã ngăn chặn nhiều ca thiệt mạng nhờ kiên quyết khử trùng hiệu quả và đồng bộ toàn bộ trang thiết bị</li>
+    <li>subject_story->đã mở một xưởng bếp làm thức ăn gia súc độc nhất vô nhị trong hệ sao, nổi tiếng là hoàn toàn không bao giờ gây ngộ độc thực phẩm</li>
+    <li>subject_story->đã thành lập một nhà máy gạch trang trí, đồng thời kinh doanh thêm thiết bị y tế và gạch vô trùng</li>
+    <li>subject_gerund->khử trùng bề mặt</li>
+    <li>subject_gerund->xây dựng bề mặt vô trùng</li>
+  </SterileMaterials.generalRules.rulesStrings>
+  
+  <!-- EN: tube television -->
+  <TubeTelevision.label>ti vi bóng đèn hình</TubeTelevision.label>
+  <!-- EN: Produce tube televisions for recreational watching. -->
+  <TubeTelevision.description>Chế tạo ti vi bóng đèn hình để xem giải trí.</TubeTelevision.description>
+  <!-- EN:
+    <li>subject->tube televisions</li>
+    <li>subject_story->designed a faux-retro television set that could pick up interstellar signals</li>
+    <li>subject_story->moved into broadcasting, producing programmes just for the archaic tube televisions</li>
+    <li>subject_story->ensured that everyone knew the dangers of cathode ray tubes</li>
+    <li>subject_gerund->producing tube televisions</li>
+  -->
+  <TubeTelevision.generalRules.rulesStrings>
+    <li>subject->ti vi bóng đèn hình</li>
+    <li>subject_story->đã thiết kế một chiếc máy thu hình giả cổ điển có khả năng bắt được tín hiệu liên sao</li>
+    <li>subject_story->đã chuyển sang ngành phát thanh truyền hình, chuyên sản xuất chương trình riêng cho những chiếc ti vi bóng đèn hình cổ lỗ</li>
+    <li>subject_story->đã đảm bảo mọi người đều biết rõ những mối nguy hiểm của ống tia âm cực</li>
+    <li>subject_gerund->sản xuất ti vi bóng đèn hình</li>
+  </TubeTelevision.generalRules.rulesStrings>
+  
+  <!-- EN: watermill generator -->
+  <WatermillGenerator.label>máy phát điện guồng nước</WatermillGenerator.label>
+  <!-- EN: Build watermill generators on rivers to generate a steady supply of power. -->
+  <WatermillGenerator.description>Xây dựng máy phát điện guồng nước trên các dòng sông để tạo ra nguồn cung cấp điện ổn định.</WatermillGenerator.description>
+  <!-- EN:
+    <li>subject->watermill generators</li>
+    <li>subject_story->watched twigs and leaves get pulled downstream and envisioned the power there</li>
+    <li>subject_story->hooked cabling up to an ancient flour mill on a feudalworld</li>
+    <li>subject_story->beached a paddle steamer on a ruinworld's shores and converted it into a watermill</li>
+    <li>subject_gerund->watermill generators</li>
+  -->
+  <WatermillGenerator.generalRules.rulesStrings>
+    <li>subject->máy phát điện guồng nước</li>
+    <li>subject_story->đã ngắm nhìn cành cây và lá rụng bị cuốn trôi xuôi dòng rồi hình dung ra nguồn điện tiềm ẩn tại đó</li>
+    <li>subject_story->đã đấu nối dây cáp điện vào một cối xay bột cổ xưa trên một thế giới phong kiến</li>
+    <li>subject_story->đã cho một con tàu hơi nước bánh guồng mắc cạn lên bờ biển của một thế giới đổ nát và cải tạo nó thành một guồng nước</li>
+    <li>subject_gerund->máy phát điện guồng nước</li>
+  </WatermillGenerator.generalRules.rulesStrings>
+  
+</LanguageData>

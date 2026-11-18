@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+<!-- EN: psychic insanity lance -->
+  <Apparel_PsychicInsanityLance.label>thương điên loạn tâm linh</Apparel_PsychicInsanityLance.label>
+  <!-- EN: A limited-use psychic effector. It overwhelms the target's mind with terrifying perceptual distortions, driving them into a berserk state. There is a risk of brain damage. It has a long range, but requires line of sight. -->
+  <Apparel_PsychicInsanityLance.description>Một thiết bị tác động tâm linh giới hạn số lần dùng. Nó áp đảo tâm trí mục tiêu bằng những biến dạng nhận thức kinh hoàng, đẩy họ vào trạng thái cuồng loạn. Có nguy cơ gây tổn thương não. Nó có tầm bắn xa, nhưng đòi hỏi đường ngắm trực diện.</Apparel_PsychicInsanityLance.description>
+  <!-- EN: charge -->
+  <Apparel_PsychicInsanityLance.comps.CompApparelReloadable.chargeNoun>lượt nạp</Apparel_PsychicInsanityLance.comps.CompApparelReloadable.chargeNoun>
+  <!-- EN: on cooldown -->
+  <Apparel_PsychicInsanityLance.comps.CompApparelReloadable.cooldownGerund>đang hồi chiêu</Apparel_PsychicInsanityLance.comps.CompApparelReloadable.cooldownGerund>
+  <!-- EN: psychic insanity lance -->
+  <Apparel_PsychicInsanityLance.verbs.psychic_insanity_lance.label>thương điên loạn tâm linh</Apparel_PsychicInsanityLance.verbs.psychic_insanity_lance.label>
+  <!-- EN: psychic insanity immune -->
+  <Apparel_PsychicInsanityLance.verbs.psychic_insanity_lance.invalidTargetPawn>miễn nhiễm điên loạn tâm linh</Apparel_PsychicInsanityLance.verbs.psychic_insanity_lance.invalidTargetPawn>
+
+  <!-- EN: psychic shock lance -->
+  <Apparel_PsychicShockLance.label>thương sốc tâm linh</Apparel_PsychicShockLance.label>
+  <!-- EN: A limited-use psychic effector. It shocks the target's mind with chaotic images, blocking coherent perception and dropping them into a state of psychic shock. There is a risk of brain damage. It has a long range, but requires line of sight. -->
+  <Apparel_PsychicShockLance.description>Một thiết bị tác động tâm linh giới hạn số lần dùng. Nó gây chấn động tâm trí mục tiêu bằng những hình ảnh hỗn loạn, chặn đứng nhận thức mạch lạc và đánh gục họ vào trạng thái sốc tâm linh. Có nguy cơ gây tổn thương não. Nó có tầm bắn xa, nhưng đòi hỏi đường ngắm trực diện.</Apparel_PsychicShockLance.description>
+  <!-- EN: charge -->
+  <Apparel_PsychicShockLance.comps.CompApparelReloadable.chargeNoun>lượt nạp</Apparel_PsychicShockLance.comps.CompApparelReloadable.chargeNoun>
+  <!-- EN: on cooldown -->
+  <Apparel_PsychicShockLance.comps.CompApparelReloadable.cooldownGerund>đang hồi chiêu</Apparel_PsychicShockLance.comps.CompApparelReloadable.cooldownGerund>
+  <!-- EN: psychic shock lance -->
+  <Apparel_PsychicShockLance.verbs.psychic_shock_lance.label>thương sốc tâm linh</Apparel_PsychicShockLance.verbs.psychic_shock_lance.label>
+  <!-- EN: psychic shock immune -->
+  <Apparel_PsychicShockLance.verbs.psychic_shock_lance.invalidTargetPawn>miễn nhiễm sốc tâm linh</Apparel_PsychicShockLance.verbs.psychic_shock_lance.invalidTargetPawn>
+  
+</LanguageData>

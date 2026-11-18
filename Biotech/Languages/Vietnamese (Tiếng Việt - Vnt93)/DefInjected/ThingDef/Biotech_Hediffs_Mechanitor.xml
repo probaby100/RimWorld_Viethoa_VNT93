@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+<!-- EN: control sublink (standard) -->
+  <ControlSublink.label>liên kết phụ điều khiển (tiêu chuẩn)</ControlSublink.label>
+  <!-- EN: A neural implant which gives a mechanitor an additional control group. Additionally, the sublink slightly increases the work speed of any mechanoids controlled by the mechanitor.\n\nThis standard-tier sublink can only increase the control group count up to 3. To go higher, a higher-tier sublink implant must be used.\n\nIt can be self-installed without surgery.\n\nThis implant can be installed up to 3 times to increase its effect. -->
+  <ControlSublink.description>Một bộ cấy ghép thần kinh mang lại cho người điều khiển robot cơ giới thêm một nhóm điều khiển. Ngoài ra, liên kết phụ còn tăng nhẹ tốc độ làm việc của bất kỳ robot cơ giới nào do người điều khiển robot cơ giới kiểm soát.\n\nLiên kết phụ cấp tiêu chuẩn này chỉ có thể tăng số lượng nhóm điều khiển lên tối đa 3. Để nâng cao hơn nữa, phải sử dụng bộ cấy ghép liên kết phụ cấp cao hơn.\n\nNó có thể tự lắp đặt mà không cần phẫu thuật.\n\nBộ cấy ghép này có thể được lắp đặt tối đa 3 lần để tăng hiệu quả.</ControlSublink.description>
+  <!-- EN: Implant sublink -->
+  <ControlSublink.comps.CompUsableImplant.useLabel>Cấy liên kết phụ</ControlSublink.comps.CompUsableImplant.useLabel>
+  
+  <!-- EN: control sublink (high) -->
+  <ControlSublinkHigh.label>liên kết phụ điều khiển (cao cấp)</ControlSublinkHigh.label>
+  <!-- EN: A neural implant which gives a mechanitor an additional control group. Additionally, the sublink slightly increases the work speed of any mechanoids controlled by the mechanitor.\n\nThis high-tier implant can increase the control group count up to 6.\n\nIt can be self-installed without surgery.\n\nThis implant can be installed up to 3 times to increase its effect. -->
+  <ControlSublinkHigh.description>Một bộ cấy ghép thần kinh mang lại cho người điều khiển robot cơ giới thêm một nhóm điều khiển. Ngoài ra, liên kết phụ còn tăng nhẹ tốc độ làm việc của bất kỳ robot cơ giới nào do người điều khiển robot cơ giới kiểm soát.\n\nBộ cấy ghép cấp cao này có thể tăng số lượng nhóm điều khiển lên tối đa 6.\n\nNó có thể tự lắp đặt mà không cần phẫu thuật.\n\nBộ cấy ghép này có thể được lắp đặt tối đa 3 lần để tăng hiệu quả.</ControlSublinkHigh.description>
+  <!-- EN: Implant high sublink -->
+  <ControlSublinkHigh.comps.CompUsableImplant.useLabel>Cấy liên kết phụ cao cấp</ControlSublinkHigh.comps.CompUsableImplant.useLabel>
+  
+  <!-- EN: mech gestation processor -->
+  <MechFormfeeder.label>bộ xử lý nuôi cấy cơ giới</MechFormfeeder.label>
+  <!-- EN: An implant which increases the speed at which a mechanitor can produce mechs in a mech gestator. The processor optimizes the behavior of the mechanites in the mech forming tank.\n\nThis implant can be self-installed in the same way as the mechlink.\n\nThis implant can be installed up to 6 times to increase its effect. -->
+  <MechFormfeeder.description>Một bộ cấy ghép giúp tăng tốc độ tạo ra robot cơ giới của người điều khiển robot cơ giới trong bồn nuôi cấy cơ giới. Bộ xử lý này tối ưu hóa hoạt động của các hạt nano cơ giới bên trong bồn định hình.\n\nBộ cấy ghép này có thể tự lắp đặt theo cách tương tự như chip liên kết cơ giới.\n\nBộ cấy ghép này có thể được lắp đặt tối đa 6 lần để tăng hiệu quả.</MechFormfeeder.description>
+  <!-- EN: Implant {0_label} -->
+  <MechFormfeeder.comps.CompUsableImplant.useLabel>Cấy {0_label}</MechFormfeeder.comps.CompUsableImplant.useLabel>
+  
+  <!-- EN: mechlink -->
+  <Mechlink.label>chip liên kết cơ giới</Mechlink.label>
+  <!-- EN: A bionic implant that allows direct control of mechanoids. Mechlinks are used by soldiers to control war mechs, and by workers to control labor mechs. A person with a mechlink is known as a mechanitor.\n\nMechlinks are self-installable. Pressed into the back of the throat, the unit injects itself through the flesh to clamp inside the base of the skull where it meets the spinal cord. There, it threads a web of ultrafine wires throughout nearby neuronal tissue to make the direct mental link between the user and the mechanoid control band.\n\nMechlinks are not simply devices for sending radio signals to mechanoids, because mechanoids are not merely robots. In addition to traditional computers, mechanoids have a dim psychic presence, so fluently controlling them requires a psychic connection. By linking mechanitor and mechanoid both psychically and electromagnetically, the mechlink permits deeper control than screen-and-button interfaces.\n\nSince the mechlink interlaces deep within the brain tissue, it can only be removed after death.\n\nNote: A mechanitor must be capable of smithing work to gestate mechanoids. -->
+  <Mechlink.description>Một bộ cấy ghép cơ sinh học cho phép điều khiển trực tiếp các thực thể cơ giới. Chip liên kết cơ giới được binh sĩ dùng để điều khiển robot chiến đấu và được công nhân dùng để điều khiển robot lao động. Người được lắp chip liên kết cơ giới được gọi là người điều khiển robot cơ giới.\n\nChip liên kết cơ giới có thể tự lắp đặt. Khi ấn sâu vào thành họng, thiết bị tự đâm xuyên qua mô thịt để bám chặt vào đáy hộp sọ nơi tiếp giáp với tủy sống. Tại đó, nó đan một mạng lưới dây siêu mảnh xuyên khắp mô thần kinh lân cận để thiết lập liên kết tâm trí trực tiếp giữa người dùng và dải băng điều khiển thực thể cơ giới.\n\nChip liên kết cơ giới không đơn thuần là thiết bị phát tín hiệu vô tuyến tới thực thể cơ giới, bởi thực thể cơ giới không chỉ là những cỗ máy đơn thuần. Bên cạnh máy tính truyền thống, thực thể cơ giới còn có một sự hiện diện tâm linh mờ nhạt, nên để điều khiển chúng thuần thục đòi hỏi phải có kết nối tâm linh. Bằng cách liên kết người điều khiển với thực thể cơ giới cả về mặt tâm linh lẫn điện từ, chip liên kết cơ giới cho phép điều khiển sâu sắc hơn nhiều so với giao diện màn hình và nút bấm.\n\nDo đan xen sâu vào trong mô não, chip liên kết cơ giới chỉ có thể được tháo ra sau khi người dùng đã chết.\n\nLưu ý: Người điều khiển robot cơ giới phải có khả năng làm công việc Rèn Đúc mới có thể nuôi cấy thực thể cơ giới.</Mechlink.description>
+  <!-- EN: Install {0_label} to become mechanitor -->
+  <Mechlink.comps.CompUsableImplant.useLabel>Cấy {0_label} để trở thành người điều khiển robot cơ giới</Mechlink.comps.CompUsableImplant.useLabel>
+  
+  <!-- EN: remote repairer -->
+  <RemoteRepairer.label>bộ sửa chữa từ xa</RemoteRepairer.label>
+  <!-- EN: A mechlink upgrade which allows the mechanitor to repair mechs from a distance. The user links with the mechanoid and uses their own brain to psychically guide its self-repair mechanites.\n\nThis implant can be self-installed without surgery.\n\nThis implant can be installed up to 3 times to increase its range. -->
+  <RemoteRepairer.description>Một bản nâng cấp của chip liên kết cơ giới cho phép người điều khiển robot cơ giới sửa chữa robot cơ giới từ xa. Người dùng kết nối với thực thể cơ giới và dùng chính não bộ của mình để điều hướng bằng tâm linh các hạt nano cơ giới tự sửa chữa bên trong nó.\n\nBộ cấy ghép này có thể tự lắp đặt mà không cần phẫu thuật.\n\nBộ cấy ghép này có thể được lắp đặt tối đa 3 lần để tăng tầm hoạt động.</RemoteRepairer.description>
+  <!-- EN: Implant {0_label} -->
+  <RemoteRepairer.comps.CompUsableImplant.useLabel>Cấy {0_label}</RemoteRepairer.comps.CompUsableImplant.useLabel>
+  
+  <!-- EN: remote shielder -->
+  <RemoteShielder.label>bộ tạo khiên từ xa</RemoteShielder.label>
+  <!-- EN: An implant which allows the mechanitor to place a personal defense shield on a mech. The mechanitor must continuously focus on the mech in order to maintain the shield.\n\nPlacing a shield at a distance requires a substantial amount of focused energy. It can be used to save a mech at a critical moment.\n\nThis implant can be self-installed in the same way as the mechlink.\n\nThis implant can be installed up to 3 times to increase its range and shield energy. -->
+  <RemoteShielder.description>Một bộ cấy ghép cho phép người điều khiển robot cơ giới đặt một tấm khiên phòng hộ cá nhân lên một robot cơ giới. Người điều khiển robot cơ giới phải tập trung liên tục vào robot cơ giới đó để duy trì lá khiên.\n\nĐặt lá khiên từ xa đòi hỏi một lượng lớn năng lượng tập trung. Nó có thể dùng để cứu một robot cơ giới vào thời khắc nguy cấp.\n\nBộ cấy ghép này có thể tự lắp đặt theo cách tương tự như chip liên kết cơ giới.\n\nBộ cấy ghép này có thể được lắp đặt tối đa 3 lần để tăng tầm hoạt động và năng lượng khiên.</RemoteShielder.description>
+  <!-- EN: Implant {0_label} -->
+  <RemoteShielder.comps.CompUsableImplant.useLabel>Cấy {0_label}</RemoteShielder.comps.CompUsableImplant.useLabel>
+  
+  <!-- EN: repair probe -->
+  <RepairProbe.label>đầu dò sửa chữa</RepairProbe.label>
+  <!-- EN: An implant which increases the speed at which a mechanitor can repair a mechanoid. This does not affect the overall energy needed to repair a mechanoid.\n\nThe implant allows the mechanitor to plug directly into a mechanoid while they are repairing it. This allows them to more quickly understand the mech's injuries, and better-direct the mech's self-repair mechanites to assist with the repair.\n\nThis implant can be self-installed in the same way as the mechlink.\n\nThis implant can be installed up to 6 times to increase its effect. -->
+  <RepairProbe.description>Một bộ cấy ghép giúp tăng tốc độ sửa chữa thực thể cơ giới của người điều khiển robot cơ giới. Điều này không làm thay đổi tổng lượng năng lượng cần thiết để sửa chữa một thực thể cơ giới.\n\nBộ cấy ghép cho phép người điều khiển robot cơ giới cắm kết nối trực tiếp vào một thực thể cơ giới trong lúc sửa chữa. Điều này giúp họ nhanh chóng nắm bắt các hư hỏng của nó, đồng thời điều hướng hiệu quả hơn các hạt nano cơ giới tự sửa chữa để hỗ trợ quá trình sửa chữa.\n\nBộ cấy ghép này có thể tự lắp đặt theo cách tương tự như chip liên kết cơ giới.\n\nBộ cấy ghép này có thể được lắp đặt tối đa 6 lần để tăng hiệu quả.</RepairProbe.description>
+  <!-- EN: Implant {0_label} -->
+  <RepairProbe.comps.CompUsableImplant.useLabel>Cấy {0_label}</RepairProbe.comps.CompUsableImplant.useLabel>
+  
+</LanguageData>

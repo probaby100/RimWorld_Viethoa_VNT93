@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+<!-- EN: vacsuit helmet -->
+  <Apparel_VacsuitHelmet.label>mũ bảo hộ chân không</Apparel_VacsuitHelmet.label>
+  <!-- EN: A helmet that efficiently recycles the user's oxygen, allowing them to breathe in the vacuum of space for hours at a time. The process isn't perfectly efficient, so the user must periodically return to a pressurized environment. -->
+  <Apparel_VacsuitHelmet.description>Một chiếc mũ bảo hộ giúp tái chế oxy hiệu quả cho người mặc, cho phép họ hít thở liên tục trong môi trường chân không ngoài vũ trụ suốt nhiều giờ liền. Quá trình này không đạt hiệu suất tuyệt đối, nên người dùng vẫn phải định kỳ quay trở lại môi trường có điều áp.</Apparel_VacsuitHelmet.description>
+  
+</LanguageData>

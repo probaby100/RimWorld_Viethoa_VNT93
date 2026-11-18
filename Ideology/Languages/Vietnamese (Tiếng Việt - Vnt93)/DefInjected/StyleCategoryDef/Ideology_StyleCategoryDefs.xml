@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+<!-- EN: animalist -->
+  <Animalist.label>linh thú</Animalist.label>
+
+  <!-- EN: Buddhist -->
+  <Buddhist.label>Phật giáo</Buddhist.label>
+
+  <!-- EN: Christian -->
+  <Christian.label>Cơ Đốc giáo</Christian.label>
+
+  <!-- EN: Hindu -->
+  <Hindu.label>Ấn Độ giáo</Hindu.label>
+
+  <!-- EN: Islamic -->
+  <Islamic.label>Hồi giáo</Islamic.label>
+
+  <!-- EN: morbid -->
+  <Morbid.label>u ám</Morbid.label>
+
+  <!-- EN: rustic -->
+  <Rustic.label>mộc mạc</Rustic.label>
+
+  <!-- EN: spikecore -->
+  <Spikecore.label>gai nhọn</Spikecore.label>
+
+  <!-- EN: techist -->
+  <Techist.label>công nghệ</Techist.label>
+
+  <!-- EN: totemic -->
+  <Totemic.label>vật tổ</Totemic.label>
+  
+</LanguageData>

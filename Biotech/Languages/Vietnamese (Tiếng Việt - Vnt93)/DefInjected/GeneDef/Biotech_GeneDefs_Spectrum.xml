@@ -1,0 +1,645 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+<!-- EN: aggressive -->
+  <Aggression_Aggressive.label>hung hăng</Aggression_Aggressive.label>
+  <!-- EN: Carriers of this gene are quick to anger. They are twice as likely to start social fights. When they have mental breaks, they are twice as likely to choose an aggressive kind of break. -->
+  <Aggression_Aggressive.description>Người mang gen này rất dễ nổi nóng. Họ có nguy cơ khơi mào ẩu đả nội bộ cao gấp đôi bình thường. Khi bị suy sụp tinh thần, họ cũng có khả năng chọn kiểu bộc phát bạo lực cao gấp đôi.</Aggression_Aggressive.description>
+  <!-- EN: aggro -->
+  <Aggression_Aggressive.symbolPack.prefixSymbols.0.symbol>hung hãn</Aggression_Aggressive.symbolPack.prefixSymbols.0.symbol>
+  <!-- EN: hate -->
+  <Aggression_Aggressive.symbolPack.prefixSymbols.1.symbol>thù ghét</Aggression_Aggressive.symbolPack.prefixSymbols.1.symbol>
+  <!-- EN: fight -->
+  <Aggression_Aggressive.symbolPack.prefixSymbols.2.symbol>hiếu chiến</Aggression_Aggressive.symbolPack.prefixSymbols.2.symbol>
+  <!-- EN: destro -->
+  <Aggression_Aggressive.symbolPack.prefixSymbols.3.symbol>hủy diệt</Aggression_Aggressive.symbolPack.prefixSymbols.3.symbol>
+  <!-- EN: barb -->
+  <Aggression_Aggressive.symbolPack.prefixSymbols.4.symbol>man rợ</Aggression_Aggressive.symbolPack.prefixSymbols.4.symbol>
+  <!-- EN: fighter -->
+  <Aggression_Aggressive.symbolPack.suffixSymbols.0.symbol>đấu sĩ</Aggression_Aggressive.symbolPack.suffixSymbols.0.symbol>
+  
+  <!-- EN: dead calm -->
+  <Aggression_DeadCalm.label>bình tĩnh tuyệt đối</Aggression_DeadCalm.label>
+  <!-- EN: Carriers of this gene feel calm in every situation and have a very placid demeanor. They will never start social fights or have aggressive mental breaks. -->
+  <Aggression_DeadCalm.description>Người mang gen này luôn giữ được sự bình tĩnh trong mọi tình huống và có phong thái vô cùng điềm đạm. Họ sẽ không bao giờ khơi mào ẩu đả nội bộ hay có những cơn suy sụp tinh thần bạo lực.</Aggression_DeadCalm.description>
+  <!-- EN: calm -->
+  <Aggression_DeadCalm.labelShortAdj>bình tĩnh</Aggression_DeadCalm.labelShortAdj>
+  <!-- EN: still -->
+  <Aggression_DeadCalm.symbolPack.prefixSymbols.0.symbol>điềm tĩnh</Aggression_DeadCalm.symbolPack.prefixSymbols.0.symbol>
+  <!-- EN: seren -->
+  <Aggression_DeadCalm.symbolPack.prefixSymbols.1.symbol>thanh thản</Aggression_DeadCalm.symbolPack.prefixSymbols.1.symbol>
+  <!-- EN: tranqu -->
+  <Aggression_DeadCalm.symbolPack.prefixSymbols.2.symbol>tĩnh tâm</Aggression_DeadCalm.symbolPack.prefixSymbols.2.symbol>
+  <!-- EN: hush -->
+  <Aggression_DeadCalm.symbolPack.prefixSymbols.3.symbol>êm ắng</Aggression_DeadCalm.symbolPack.prefixSymbols.3.symbol>
+  
+  <!-- EN: hyper-aggressive -->
+  <Aggression_HyperAggressive.label>cực kỳ hung hăng</Aggression_HyperAggressive.label>
+  <!-- EN: Carriers of this gene are hormonally high-strung and very aggressive. They are three times as likely to start social fights. Any mental break they have will be of an aggressive type. -->
+  <Aggression_HyperAggressive.description>Người mang gen này có nội tiết tố cực kỳ căng thẳng và rất hung hãn. Họ có nguy cơ khơi mào ẩu đả nội bộ cao gấp ba bình thường. Bất kỳ cơn suy sụp tinh thần nào của họ cũng đều thuộc dạng bạo lực.</Aggression_HyperAggressive.description>
+  <!-- EN: aggro -->
+  <Aggression_HyperAggressive.symbolPack.prefixSymbols.0.symbol>hung hãn</Aggression_HyperAggressive.symbolPack.prefixSymbols.0.symbol>
+  <!-- EN: hate -->
+  <Aggression_HyperAggressive.symbolPack.prefixSymbols.1.symbol>thù hận</Aggression_HyperAggressive.symbolPack.prefixSymbols.1.symbol>
+  <!-- EN: fight -->
+  <Aggression_HyperAggressive.symbolPack.prefixSymbols.2.symbol>hiếu chiến</Aggression_HyperAggressive.symbolPack.prefixSymbols.2.symbol>
+  <!-- EN: destro -->
+  <Aggression_HyperAggressive.symbolPack.prefixSymbols.3.symbol>tàn phá</Aggression_HyperAggressive.symbolPack.prefixSymbols.3.symbol>
+  <!-- EN: barb -->
+  <Aggression_HyperAggressive.symbolPack.prefixSymbols.4.symbol>man rợ</Aggression_HyperAggressive.symbolPack.prefixSymbols.4.symbol>
+  <!-- EN: fighter -->
+  <Aggression_HyperAggressive.symbolPack.suffixSymbols.0.symbol>chiến binh</Aggression_HyperAggressive.symbolPack.suffixSymbols.0.symbol>
+  
+  <!-- EN: very attractive -->
+  <Beauty_Beautiful.label>rất cuốn hút</Beauty_Beautiful.label>
+  <!-- EN: Carriers of this gene have remarkably precise and symmetrical faces. Their features are distinctive and strong without being exaggerated, and their skin is nearly perfect. They are generally seen as beautiful. -->
+  <Beauty_Beautiful.description>Người mang gen này sở hữu khuôn mặt cân đối và sắc nét đến đáng kinh ngạc. Các đường nét của họ nổi bật và rõ ràng mà không hề thô kệch, còn làn da thì gần như hoàn hảo. Nhìn chung, mọi người đều thấy họ xinh đẹp.</Beauty_Beautiful.description>
+  <!-- EN: charm -->
+  <Beauty_Beautiful.symbolPack.prefixSymbols.0.symbol>quyến rũ</Beauty_Beautiful.symbolPack.prefixSymbols.0.symbol>
+  <!-- EN: ele -->
+  <Beauty_Beautiful.symbolPack.prefixSymbols.1.symbol>thanh lịch</Beauty_Beautiful.symbolPack.prefixSymbols.1.symbol>
+  <!-- EN: grace -->
+  <Beauty_Beautiful.symbolPack.prefixSymbols.2.symbol>duyên dáng</Beauty_Beautiful.symbolPack.prefixSymbols.2.symbol>
+  <!-- EN: neat -->
+  <Beauty_Beautiful.symbolPack.prefixSymbols.3.symbol>thanh tú</Beauty_Beautiful.symbolPack.prefixSymbols.3.symbol>
+  <!-- EN: cute -->
+  <Beauty_Beautiful.symbolPack.prefixSymbols.4.symbol>dễ thương</Beauty_Beautiful.symbolPack.prefixSymbols.4.symbol>
+  <!-- EN: beauti -->
+  <Beauty_Beautiful.symbolPack.prefixSymbols.5.symbol>xinh đẹp</Beauty_Beautiful.symbolPack.prefixSymbols.5.symbol>
+  <!-- EN: smooth -->
+  <Beauty_Beautiful.symbolPack.prefixSymbols.6.symbol>mịn màng</Beauty_Beautiful.symbolPack.prefixSymbols.6.symbol>
+  
+  <!-- EN: attractive -->
+  <Beauty_Pretty.label>cuốn hút</Beauty_Pretty.label>
+  <!-- EN: Carriers of this gene have unusually symmetrical, balanced facial features and extra-clear skin which gives them a pleasing appearance. -->
+  <Beauty_Pretty.description>Người mang gen này có các đường nét khuôn mặt cân đối hài hòa bất thường cùng làn da vô cùng mịn sạch, mang lại cho họ vẻ ngoài đầy thiện cảm.</Beauty_Pretty.description>
+  <!-- EN: charm -->
+  <Beauty_Pretty.symbolPack.prefixSymbols.0.symbol>quyến rũ</Beauty_Pretty.symbolPack.prefixSymbols.0.symbol>
+  <!-- EN: ele -->
+  <Beauty_Pretty.symbolPack.prefixSymbols.1.symbol>thanh lịch</Beauty_Pretty.symbolPack.prefixSymbols.1.symbol>
+  <!-- EN: grace -->
+  <Beauty_Pretty.symbolPack.prefixSymbols.2.symbol>duyên dáng</Beauty_Pretty.symbolPack.prefixSymbols.2.symbol>
+  <!-- EN: neat -->
+  <Beauty_Pretty.symbolPack.prefixSymbols.3.symbol>thanh tú</Beauty_Pretty.symbolPack.prefixSymbols.3.symbol>
+  <!-- EN: cute -->
+  <Beauty_Pretty.symbolPack.prefixSymbols.4.symbol>dễ thương</Beauty_Pretty.symbolPack.prefixSymbols.4.symbol>
+  
+  <!-- EN: unattractive -->
+  <Beauty_Ugly.label>kém thu hút</Beauty_Ugly.label>
+  <!-- EN: Carriers of this gene have exaggerated facial features and poor skin that are generally considered ugly. -->
+  <Beauty_Ugly.description>Người mang gen này có các đường nét khuôn mặt thô lệch quá mức và làn da xấu, nhìn chung thường bị coi là xấu xí.</Beauty_Ugly.description>
+  <!-- EN: ug -->
+  <Beauty_Ugly.symbolPack.prefixSymbols.0.symbol>xấu xí</Beauty_Ugly.symbolPack.prefixSymbols.0.symbol>
+<!-- EN: very unattractive -->
+  <Beauty_VeryUgly.label>rất kém thu hút</Beauty_VeryUgly.label>
+  <!-- EN: Carriers of this gene have misshapen, asymmetrical facial structures and blotchy skin. They're hard to look at. -->
+  <Beauty_VeryUgly.description>Người mang gen này có cấu trúc khuôn mặt biến dạng, mất cân đối và làn da loang lổ. Rất khó để nhìn thẳng vào mặt họ.</Beauty_VeryUgly.description>
+  <!-- EN: hideous -->
+  <Beauty_VeryUgly.labelShortAdj>xấu kinh dị</Beauty_VeryUgly.labelShortAdj>
+  <!-- EN: gris -->
+  <Beauty_VeryUgly.symbolPack.prefixSymbols.0.symbol>rùng rợn</Beauty_VeryUgly.symbolPack.prefixSymbols.0.symbol>
+  <!-- EN: hideo -->
+  <Beauty_VeryUgly.symbolPack.prefixSymbols.1.symbol>quái dị</Beauty_VeryUgly.symbolPack.prefixSymbols.1.symbol>
+  <!-- EN: grote -->
+  <Beauty_VeryUgly.symbolPack.prefixSymbols.2.symbol>dị hợm</Beauty_VeryUgly.symbolPack.prefixSymbols.2.symbol>
+  <!-- EN: horri -->
+  <Beauty_VeryUgly.symbolPack.prefixSymbols.3.symbol>kinh tởm</Beauty_VeryUgly.symbolPack.prefixSymbols.3.symbol>
+  <!-- EN: freak -->
+  <Beauty_VeryUgly.symbolPack.prefixSymbols.4.symbol>quái thai</Beauty_VeryUgly.symbolPack.prefixSymbols.4.symbol>
+  <!-- EN: foul -->
+  <Beauty_VeryUgly.symbolPack.prefixSymbols.5.symbol>ghê tởm</Beauty_VeryUgly.symbolPack.prefixSymbols.5.symbol>
+  <!-- EN: gross -->
+  <Beauty_VeryUgly.symbolPack.prefixSymbols.6.symbol>gớm ghiếc</Beauty_VeryUgly.symbolPack.prefixSymbols.6.symbol>
+  
+  <!-- EN: delicate -->
+  <Delicate.label>mỏng manh</Delicate.label>
+  <!-- EN: Carriers of this gene take greater injuries than others from the same damage. They have thin, brittle bones and less binding molecules in joints and flesh. -->
+  <Delicate.description>Người mang gen này chịu thương tích nặng hơn người khác trước cùng một lượng sát thương. Họ có xương mảnh và giòn, cùng ít phân tử liên kết hơn ở khớp và mô thịt.</Delicate.description>
+  <!-- EN: frail -->
+  <Delicate.symbolPack.prefixSymbols.0.symbol>yếu ớt</Delicate.symbolPack.prefixSymbols.0.symbol>
+  <!-- EN: thin -->
+  <Delicate.symbolPack.prefixSymbols.1.symbol>mỏng mảnh</Delicate.symbolPack.prefixSymbols.1.symbol>
+  <!-- EN: deli -->
+  <Delicate.symbolPack.prefixSymbols.2.symbol>yếu đuối</Delicate.symbolPack.prefixSymbols.2.symbol>
+  <!-- EN: snap -->
+  <Delicate.symbolPack.prefixSymbols.3.symbol>dễ gãy</Delicate.symbolPack.prefixSymbols.3.symbol>
+  <!-- EN: ail -->
+  <Delicate.symbolPack.prefixSymbols.4.symbol>ốm yếu</Delicate.symbolPack.prefixSymbols.4.symbol>
+  <!-- EN: feeb -->
+  <Delicate.symbolPack.prefixSymbols.5.symbol>suy nhược</Delicate.symbolPack.prefixSymbols.5.symbol>
+  <!-- EN: fragi -->
+  <Delicate.symbolPack.prefixSymbols.6.symbol>dễ vỡ</Delicate.symbolPack.prefixSymbols.6.symbol>
+  
+  <!-- EN: quick study -->
+  <Learning_Fast.label>tiếp thu nhanh</Learning_Fast.label>
+  <!-- EN: Carriers of this gene have excellent memories and grasp new ideas quickly. They learn faster than others. -->
+  <Learning_Fast.description>Người mang gen này có trí nhớ xuất sắc và nắm bắt ý tưởng mới rất nhanh. Họ học hỏi nhanh hơn người khác.</Learning_Fast.description>
+  <!-- EN: brain -->
+  <Learning_Fast.symbolPack.prefixSymbols.0.symbol>thần đồng</Learning_Fast.symbolPack.prefixSymbols.0.symbol>
+  <!-- EN: nerd -->
+  <Learning_Fast.symbolPack.prefixSymbols.1.symbol>mọt sách</Learning_Fast.symbolPack.prefixSymbols.1.symbol>
+  <!-- EN: smart -->
+  <Learning_Fast.symbolPack.prefixSymbols.2.symbol>thông minh</Learning_Fast.symbolPack.prefixSymbols.2.symbol>
+  <!-- EN: corti -->
+  <Learning_Fast.symbolPack.prefixSymbols.3.symbol>vỏ não</Learning_Fast.symbolPack.prefixSymbols.3.symbol>
+  <!-- EN: neuro -->
+  <Learning_Fast.symbolPack.prefixSymbols.4.symbol>trí não</Learning_Fast.symbolPack.prefixSymbols.4.symbol>
+  <!-- EN: mnemo -->
+  <Learning_Fast.symbolPack.prefixSymbols.5.symbol>siêu trí nhớ</Learning_Fast.symbolPack.prefixSymbols.5.symbol>
+  <!-- EN: nerd -->
+  <Learning_Fast.symbolPack.suffixSymbols.0.symbol>mọt sách</Learning_Fast.symbolPack.suffixSymbols.0.symbol>
+  <!-- EN: brain -->
+  <Learning_Fast.symbolPack.suffixSymbols.1.symbol>bộ óc</Learning_Fast.symbolPack.suffixSymbols.1.symbol>
+  
+  <!-- EN: slow study -->
+  <Learning_Slow.label>tiếp thu chậm</Learning_Slow.label>
+  <!-- EN: Carriers of this gene have deficient long-term memories and don't understand new ideas quickly. They are slow at learning new skills and knowledge. -->
+  <Learning_Slow.description>Người mang gen này có trí nhớ dài hạn kém và không hiểu nhanh được các ý tưởng mới. Họ học kỹ năng và kiến thức mới rất chậm.</Learning_Slow.description>
+  <!-- EN: thag -->
+  <Learning_Slow.symbolPack.prefixSymbols.0.symbol>đần độn</Learning_Slow.symbolPack.prefixSymbols.0.symbol>
+  <!-- EN: grunt -->
+  <Learning_Slow.symbolPack.prefixSymbols.1.symbol>cục mịch</Learning_Slow.symbolPack.prefixSymbols.1.symbol>
+  <!-- EN: slow -->
+  <Learning_Slow.symbolPack.prefixSymbols.2.symbol>chậm tiêu</Learning_Slow.symbolPack.prefixSymbols.2.symbol>
+  <!-- EN: dull -->
+  <Learning_Slow.symbolPack.prefixSymbols.3.symbol>tối dạ</Learning_Slow.symbolPack.prefixSymbols.3.symbol>
+  <!-- EN: dumb -->
+  <Learning_Slow.symbolPack.prefixSymbols.4.symbol>khờ khạo</Learning_Slow.symbolPack.prefixSymbols.4.symbol>
+  <!-- EN: grunt -->
+  <Learning_Slow.symbolPack.suffixSymbols.0.symbol>đầu đất</Learning_Slow.symbolPack.suffixSymbols.0.symbol>
+  
+  <!-- EN: high libido -->
+  <Libido_High.label>ham muốn cao</Libido_High.label>
+  <!-- EN: Carriers of this gene are more likely to engage in lovin' with their partner. -->
+  <Libido_High.description>Người mang gen này dễ phát sinh chuyện ân ái với bạn đời của mình hơn.</Libido_High.description>
+  <!-- EN: Increases the chance of lovin'. -->
+  <Libido_High.customEffectDescriptions.0>Tăng cơ hội ân ái.</Libido_High.customEffectDescriptions.0>
+  
+  <!-- EN: low libido -->
+  <Libido_Low.label>ham muốn thấp</Libido_Low.label>
+  <!-- EN: Carriers of this gene are less likely to engage in lovin' with their partner. -->
+  <Libido_Low.description>Người mang gen này ít có xu hướng tham gia vào chuyện ân ái với bạn đời của mình hơn.</Libido_Low.description>
+  <!-- EN: Decreases the chance of lovin'. -->
+  <Libido_Low.customEffectDescriptions.0>Giảm cơ hội ân ái.</Libido_Low.customEffectDescriptions.0>
+<!-- EN: low sleep -->
+  <LowSleep.label>ít ngủ</LowSleep.label>
+  <!-- EN: Carriers of this gene get tired less quickly than others. -->
+  <LowSleep.description>Người mang gen này ít bị mệt mỏi nhanh như người khác.</LowSleep.description>
+  <!-- EN: wake -->
+  <LowSleep.symbolPack.prefixSymbols.0.symbol>thức giấc</LowSleep.symbolPack.prefixSymbols.0.symbol>
+  <!-- EN: night -->
+  <LowSleep.symbolPack.prefixSymbols.1.symbol>thức đêm</LowSleep.symbolPack.prefixSymbols.1.symbol>
+  
+  <!-- EN: heat super-tolerant -->
+  <MaxTemp_LargeIncrease.label>siêu chịu nóng</MaxTemp_LargeIncrease.label>
+  <!-- EN: Carriers of this gene are more comfortable in warm temperatures. -->
+  <MaxTemp_LargeIncrease.description>Người mang gen này cảm thấy thoải mái hơn ở nhiệt độ ấm nóng.</MaxTemp_LargeIncrease.description>
+  <!-- EN: hot -->
+  <MaxTemp_LargeIncrease.labelShortAdj>chịu nóng</MaxTemp_LargeIncrease.labelShortAdj>
+  <!-- EN: hot -->
+  <MaxTemp_LargeIncrease.symbolPack.prefixSymbols.0.symbol>nóng bỏng</MaxTemp_LargeIncrease.symbolPack.prefixSymbols.0.symbol>
+  <!-- EN: heat -->
+  <MaxTemp_LargeIncrease.symbolPack.prefixSymbols.1.symbol>sức nóng</MaxTemp_LargeIncrease.symbolPack.prefixSymbols.1.symbol>
+  <!-- EN: sun -->
+  <MaxTemp_LargeIncrease.symbolPack.prefixSymbols.2.symbol>nắng gắt</MaxTemp_LargeIncrease.symbolPack.prefixSymbols.2.symbol>
+  <!-- EN: sweat -->
+  <MaxTemp_LargeIncrease.symbolPack.prefixSymbols.3.symbol>đổ mồ hôi</MaxTemp_LargeIncrease.symbolPack.prefixSymbols.3.symbol>
+  <!-- EN: bake -->
+  <MaxTemp_LargeIncrease.symbolPack.prefixSymbols.4.symbol>thiêu đốt</MaxTemp_LargeIncrease.symbolPack.prefixSymbols.4.symbol>
+  
+  <!-- EN: heat weakness -->
+  <MaxTemp_SmallDecrease.label>kém chịu nóng</MaxTemp_SmallDecrease.label>
+  <!-- EN: Carriers of this gene are slightly less comfortable in warm temperatures. -->
+  <MaxTemp_SmallDecrease.description>Người mang gen này cảm thấy hơi kém thoải mái hơn ở nhiệt độ ấm nóng.</MaxTemp_SmallDecrease.description>
+  <!-- EN: cool -->
+  <MaxTemp_SmallDecrease.labelShortAdj>ưa mát</MaxTemp_SmallDecrease.labelShortAdj>
+  <!-- EN: cold -->
+  <MaxTemp_SmallDecrease.symbolPack.prefixSymbols.0.symbol>giá lạnh</MaxTemp_SmallDecrease.symbolPack.prefixSymbols.0.symbol>
+  <!-- EN: cool -->
+  <MaxTemp_SmallDecrease.symbolPack.prefixSymbols.1.symbol>mát mẻ</MaxTemp_SmallDecrease.symbolPack.prefixSymbols.1.symbol>
+  
+  <!-- EN: heat tolerant -->
+  <MaxTemp_SmallIncrease.label>chịu nóng</MaxTemp_SmallIncrease.label>
+  <!-- EN: Carriers of this gene are slightly more comfortable in warm temperatures. -->
+  <MaxTemp_SmallIncrease.description>Người mang gen này cảm thấy hơi thoải mái hơn ở nhiệt độ ấm nóng.</MaxTemp_SmallIncrease.description>
+  <!-- EN: warm -->
+  <MaxTemp_SmallIncrease.labelShortAdj>ưa ấm</MaxTemp_SmallIncrease.labelShortAdj>
+  <!-- EN: warm -->
+  <MaxTemp_SmallIncrease.symbolPack.prefixSymbols.0.symbol>ấm áp</MaxTemp_SmallIncrease.symbolPack.prefixSymbols.0.symbol>
+  
+  <!-- EN: strong melee damage -->
+  <MeleeDamage_Strong.label>sát thương cận chiến mạnh</MeleeDamage_Strong.label>
+  <!-- EN: Carriers of this gene do more damage in close-quarters combat. Extra-strong fast-twitch muscle fibers make their strikes accurate and powerful. -->
+  <MeleeDamage_Strong.description>Người mang gen này gây nhiều sát thương hơn trong giao tranh cận chiến. Các sợi cơ co giật nhanh cực khỏe giúp đòn đánh của họ chuẩn xác và uy lực.</MeleeDamage_Strong.description>
+  <!-- EN: strong -->
+  <MeleeDamage_Strong.labelShortAdj>mạnh mẽ</MeleeDamage_Strong.labelShortAdj>
+  <!-- EN: bash -->
+  <MeleeDamage_Strong.symbolPack.prefixSymbols.0.symbol>giáng mạnh</MeleeDamage_Strong.symbolPack.prefixSymbols.0.symbol>
+  <!-- EN: strong -->
+  <MeleeDamage_Strong.symbolPack.prefixSymbols.1.symbol>cường tráng</MeleeDamage_Strong.symbolPack.prefixSymbols.1.symbol>
+  <!-- EN: strike -->
+  <MeleeDamage_Strong.symbolPack.prefixSymbols.2.symbol>tấn công</MeleeDamage_Strong.symbolPack.prefixSymbols.2.symbol>
+  <!-- EN: hercu -->
+  <MeleeDamage_Strong.symbolPack.prefixSymbols.3.symbol>lực sĩ</MeleeDamage_Strong.symbolPack.prefixSymbols.3.symbol>
+  <!-- EN: achillo -->
+  <MeleeDamage_Strong.symbolPack.prefixSymbols.4.symbol>chiến thần</MeleeDamage_Strong.symbolPack.prefixSymbols.4.symbol>
+  <!-- EN: basher -->
+  <MeleeDamage_Strong.symbolPack.wholeNameSymbols.0.symbol>kẻ giáng đòn</MeleeDamage_Strong.symbolPack.wholeNameSymbols.0.symbol>
+  <!-- EN: striker -->
+  <MeleeDamage_Strong.symbolPack.wholeNameSymbols.1.symbol>kẻ tấn công</MeleeDamage_Strong.symbolPack.wholeNameSymbols.1.symbol>
+  
+  <!-- EN: weak melee damage -->
+  <MeleeDamage_Weak.label>sát thương cận chiến yếu</MeleeDamage_Weak.label>
+  <!-- EN: Carriers of this gene do less damage in close-quarters combat. Weak fast-twitch muscle fibers make their strikes shaky and weak. -->
+  <MeleeDamage_Weak.description>Người mang gen này gây ít sát thương hơn trong giao tranh cận chiến. Các sợi cơ co giật nhanh yếu ớt khiến đòn đánh của họ run rẩy và thiếu lực.</MeleeDamage_Weak.description>
+  <!-- EN: weak -->
+  <MeleeDamage_Weak.labelShortAdj>yếu ớt</MeleeDamage_Weak.labelShortAdj>
+  <!-- EN: puno -->
+  <MeleeDamage_Weak.symbolPack.prefixSymbols.0.symbol>nhỏ yếu</MeleeDamage_Weak.symbolPack.prefixSymbols.0.symbol>
+  <!-- EN: weak -->
+  <MeleeDamage_Weak.symbolPack.prefixSymbols.1.symbol>yếu đuối</MeleeDamage_Weak.symbolPack.prefixSymbols.1.symbol>
+  <!-- EN: poke -->
+  <MeleeDamage_Weak.symbolPack.prefixSymbols.2.symbol>chọc nhẹ</MeleeDamage_Weak.symbolPack.prefixSymbols.2.symbol>
+  <!-- EN: flab -->
+  <MeleeDamage_Weak.symbolPack.prefixSymbols.3.symbol>nhão nhẹt</MeleeDamage_Weak.symbolPack.prefixSymbols.3.symbol>
+  <!-- EN: anemo -->
+  <MeleeDamage_Weak.symbolPack.prefixSymbols.4.symbol>xanh xao</MeleeDamage_Weak.symbolPack.prefixSymbols.4.symbol>
+  
+  <!-- EN: cold super-tolerant -->
+  <MinTemp_LargeDecrease.label>siêu chịu lạnh</MinTemp_LargeDecrease.label>
+  <!-- EN: Carriers of this gene are much more comfortable in cold temperatures. -->
+  <MinTemp_LargeDecrease.description>Người mang gen này cảm thấy thoải mái hơn nhiều ở nhiệt độ lạnh giá.</MinTemp_LargeDecrease.description>
+  <!-- EN: cold -->
+  <MinTemp_LargeDecrease.labelShortAdj>lạnh giá</MinTemp_LargeDecrease.labelShortAdj>
+  <!-- EN: ice -->
+  <MinTemp_LargeDecrease.symbolPack.prefixSymbols.0.symbol>băng giá</MinTemp_LargeDecrease.symbolPack.prefixSymbols.0.symbol>
+<!-- EN: cold tolerant -->
+  <MinTemp_SmallDecrease.label>chịu lạnh</MinTemp_SmallDecrease.label>
+  <!-- EN: Carriers of this gene are slightly more comfortable in cold temperatures. -->
+  <MinTemp_SmallDecrease.description>Người mang gen này cảm thấy hơi thoải mái hơn ở nhiệt độ lạnh giá.</MinTemp_SmallDecrease.description>
+  <!-- EN: cool -->
+  <MinTemp_SmallDecrease.labelShortAdj>ưa lạnh</MinTemp_SmallDecrease.labelShortAdj>
+  <!-- EN: cold -->
+  <MinTemp_SmallDecrease.symbolPack.prefixSymbols.0.symbol>giá lạnh</MinTemp_SmallDecrease.symbolPack.prefixSymbols.0.symbol>
+  <!-- EN: cool -->
+  <MinTemp_SmallDecrease.symbolPack.prefixSymbols.1.symbol>mát lạnh</MinTemp_SmallDecrease.symbolPack.prefixSymbols.1.symbol>
+  
+  <!-- EN: cold weakness -->
+  <MinTemp_SmallIncrease.label>kém chịu lạnh</MinTemp_SmallIncrease.label>
+  <!-- EN: Carriers of this gene are slightly less comfortable in cold temperatures. -->
+  <MinTemp_SmallIncrease.description>Người mang gen này cảm thấy hơi kém thoải mái hơn ở nhiệt độ lạnh giá.</MinTemp_SmallIncrease.description>
+  <!-- EN: warm -->
+  <MinTemp_SmallIncrease.labelShortAdj>ưa ấm</MinTemp_SmallIncrease.labelShortAdj>
+  <!-- EN: warm -->
+  <MinTemp_SmallIncrease.symbolPack.prefixSymbols.0.symbol>ấm áp</MinTemp_SmallIncrease.symbolPack.prefixSymbols.0.symbol>
+  
+  <!-- EN: very unhappy -->
+  <Mood_Depressive.label>rất phiền muộn</Mood_Depressive.label>
+  <!-- EN: Carriers of this gene are highly predisposed to negative emotion. They'll see the bad in every situation and have a much lower mood than others. -->
+  <Mood_Depressive.description>Người mang gen này rất dễ nảy sinh cảm xúc tiêu cực. Họ sẽ nhìn thấy mặt xấu trong mọi tình huống và có tâm trạng thấp hơn nhiều so với người khác.</Mood_Depressive.description>
+  <!-- EN: sad -->
+  <Mood_Depressive.symbolPack.prefixSymbols.0.symbol>u sầu</Mood_Depressive.symbolPack.prefixSymbols.0.symbol>
+  <!-- EN: gray -->
+  <Mood_Depressive.symbolPack.prefixSymbols.1.symbol>xám xịt</Mood_Depressive.symbolPack.prefixSymbols.1.symbol>
+  <!-- EN: rain -->
+  <Mood_Depressive.symbolPack.prefixSymbols.2.symbol>mưa rào</Mood_Depressive.symbolPack.prefixSymbols.2.symbol>
+  <!-- EN: lachry -->
+  <Mood_Depressive.symbolPack.prefixSymbols.3.symbol>rơi lệ</Mood_Depressive.symbolPack.prefixSymbols.3.symbol>
+  
+  <!-- EN: happy -->
+  <Mood_Optimist.label>vui vẻ</Mood_Optimist.label>
+  <!-- EN: Carriers of this gene are predisposed to optimistic feelings. They'll have higher mood than others. -->
+  <Mood_Optimist.description>Người mang gen này dễ nảy sinh cảm xúc lạc quan. Họ sẽ có tâm trạng cao hơn người khác.</Mood_Optimist.description>
+  <!-- EN: bright -->
+  <Mood_Optimist.symbolPack.prefixSymbols.0.symbol>tươi sáng</Mood_Optimist.symbolPack.prefixSymbols.0.symbol>
+  <!-- EN: sun -->
+  <Mood_Optimist.symbolPack.prefixSymbols.1.symbol>nắng ấm</Mood_Optimist.symbolPack.prefixSymbols.1.symbol>
+  <!-- EN: light -->
+  <Mood_Optimist.symbolPack.prefixSymbols.2.symbol>rạng rỡ</Mood_Optimist.symbolPack.prefixSymbols.2.symbol>
+  <!-- EN: cheer -->
+  <Mood_Optimist.symbolPack.prefixSymbols.3.symbol>vui tươi</Mood_Optimist.symbolPack.prefixSymbols.3.symbol>
+  <!-- EN: glad -->
+  <Mood_Optimist.symbolPack.prefixSymbols.4.symbol>hân hoan</Mood_Optimist.symbolPack.prefixSymbols.4.symbol>
+  <!-- EN: up -->
+  <Mood_Optimist.symbolPack.prefixSymbols.5.symbol>phấn chấn</Mood_Optimist.symbolPack.prefixSymbols.5.symbol>
+  <!-- EN: bright -->
+  <Mood_Optimist.symbolPack.suffixSymbols.0.symbol>tỏa sáng</Mood_Optimist.symbolPack.suffixSymbols.0.symbol>
+  
+  <!-- EN: unhappy -->
+  <Mood_Pessimist.label>phiền muộn</Mood_Pessimist.label>
+  <!-- EN: Carriers of this gene are predisposed to pessimistic perceptions. They'll tend to interpret things negatively and have lower mood than others. -->
+  <Mood_Pessimist.description>Người mang gen này dễ có góc nhìn bi quan. Họ thường diễn giải mọi việc theo hướng tiêu cực và có tâm trạng thấp hơn người khác.</Mood_Pessimist.description>
+  <!-- EN: sad -->
+  <Mood_Pessimist.symbolPack.prefixSymbols.0.symbol>u sầu</Mood_Pessimist.symbolPack.prefixSymbols.0.symbol>
+  <!-- EN: gray -->
+  <Mood_Pessimist.symbolPack.prefixSymbols.1.symbol>xám xịt</Mood_Pessimist.symbolPack.prefixSymbols.1.symbol>
+  <!-- EN: rain -->
+  <Mood_Pessimist.symbolPack.prefixSymbols.2.symbol>mưa rào</Mood_Pessimist.symbolPack.prefixSymbols.2.symbol>
+  <!-- EN: lachry -->
+  <Mood_Pessimist.symbolPack.prefixSymbols.3.symbol>rơi lệ</Mood_Pessimist.symbolPack.prefixSymbols.3.symbol>
+  
+  <!-- EN: very happy -->
+  <Mood_Sanguine.label>rất vui vẻ</Mood_Sanguine.label>
+  <!-- EN: Carriers of this gene are highly predisposed to optimism and not at all inclined to think negatively. They'll have much higher mood than others. -->
+  <Mood_Sanguine.description>Người mang gen này có xu hướng rất lạc quan và hoàn toàn không thiên về suy nghĩ tiêu cực. Họ sẽ có tâm trạng cao hơn nhiều so với người khác.</Mood_Sanguine.description>
+  <!-- EN: bright -->
+  <Mood_Sanguine.symbolPack.prefixSymbols.0.symbol>tươi sáng</Mood_Sanguine.symbolPack.prefixSymbols.0.symbol>
+  <!-- EN: sun -->
+  <Mood_Sanguine.symbolPack.prefixSymbols.1.symbol>nắng ấm</Mood_Sanguine.symbolPack.prefixSymbols.1.symbol>
+  <!-- EN: light -->
+  <Mood_Sanguine.symbolPack.prefixSymbols.2.symbol>rạng rỡ</Mood_Sanguine.symbolPack.prefixSymbols.2.symbol>
+  <!-- EN: cheer -->
+  <Mood_Sanguine.symbolPack.prefixSymbols.3.symbol>vui tươi</Mood_Sanguine.symbolPack.prefixSymbols.3.symbol>
+  <!-- EN: glad -->
+  <Mood_Sanguine.symbolPack.prefixSymbols.4.symbol>hân hoan</Mood_Sanguine.symbolPack.prefixSymbols.4.symbol>
+  <!-- EN: up -->
+  <Mood_Sanguine.symbolPack.prefixSymbols.5.symbol>phấn chấn</Mood_Sanguine.symbolPack.prefixSymbols.5.symbol>
+  <!-- EN: bright -->
+  <Mood_Sanguine.symbolPack.suffixSymbols.0.symbol>tỏa sáng</Mood_Sanguine.symbolPack.suffixSymbols.0.symbol>
+<!-- EN: fast runner -->
+  <MoveSpeed_Quick.label>chạy nhanh</MoveSpeed_Quick.label>
+  <!-- EN: Carriers of this gene move more quickly than normal. -->
+  <MoveSpeed_Quick.description>Người mang gen này di chuyển nhanh hơn bình thường.</MoveSpeed_Quick.description>
+  <!-- EN: quick -->
+  <MoveSpeed_Quick.labelShortAdj>nhanh nhẹn</MoveSpeed_Quick.labelShortAdj>
+  <!-- EN: speed -->
+  <MoveSpeed_Quick.symbolPack.prefixSymbols.0.symbol>tốc độ</MoveSpeed_Quick.symbolPack.prefixSymbols.0.symbol>
+  <!-- EN: fast -->
+  <MoveSpeed_Quick.symbolPack.prefixSymbols.1.symbol>nhanh</MoveSpeed_Quick.symbolPack.prefixSymbols.1.symbol>
+  <!-- EN: quick -->
+  <MoveSpeed_Quick.symbolPack.prefixSymbols.2.symbol>mau lẹ</MoveSpeed_Quick.symbolPack.prefixSymbols.2.symbol>
+  <!-- EN: agi -->
+  <MoveSpeed_Quick.symbolPack.prefixSymbols.3.symbol>thoăn thoắt</MoveSpeed_Quick.symbolPack.prefixSymbols.3.symbol>
+  <!-- EN: nimb -->
+  <MoveSpeed_Quick.symbolPack.prefixSymbols.4.symbol>nhanh nhẹn</MoveSpeed_Quick.symbolPack.prefixSymbols.4.symbol>
+  <!-- EN: swift -->
+  <MoveSpeed_Quick.symbolPack.prefixSymbols.5.symbol>thần tốc</MoveSpeed_Quick.symbolPack.prefixSymbols.5.symbol>
+  <!-- EN: flash -->
+  <MoveSpeed_Quick.symbolPack.prefixSymbols.6.symbol>tia chớp</MoveSpeed_Quick.symbolPack.prefixSymbols.6.symbol>
+  <!-- EN: flash -->
+  <MoveSpeed_Quick.symbolPack.suffixSymbols.0.symbol>tia chớp</MoveSpeed_Quick.symbolPack.suffixSymbols.0.symbol>
+  <!-- EN: runner -->
+  <MoveSpeed_Quick.symbolPack.suffixSymbols.1.symbol>chạy bộ</MoveSpeed_Quick.symbolPack.suffixSymbols.1.symbol>
+  <!-- EN: sprinter -->
+  <MoveSpeed_Quick.symbolPack.suffixSymbols.2.symbol>chạy nước rút</MoveSpeed_Quick.symbolPack.suffixSymbols.2.symbol>
+  <!-- EN: speeder -->
+  <MoveSpeed_Quick.symbolPack.wholeNameSymbols.0.symbol>kẻ chạy nhanh</MoveSpeed_Quick.symbolPack.wholeNameSymbols.0.symbol>
+  
+  <!-- EN: slow runner -->
+  <MoveSpeed_Slow.label>chạy chậm</MoveSpeed_Slow.label>
+  <!-- EN: Carriers of this gene move more slowly than normal. -->
+  <MoveSpeed_Slow.description>Người mang gen này di chuyển chậm hơn bình thường.</MoveSpeed_Slow.description>
+  <!-- EN: slow -->
+  <MoveSpeed_Slow.labelShortAdj>chậm chạp</MoveSpeed_Slow.labelShortAdj>
+  <!-- EN: slow -->
+  <MoveSpeed_Slow.symbolPack.prefixSymbols.0.symbol>chậm</MoveSpeed_Slow.symbolPack.prefixSymbols.0.symbol>
+  <!-- EN: plod -->
+  <MoveSpeed_Slow.symbolPack.prefixSymbols.1.symbol>lê bước</MoveSpeed_Slow.symbolPack.prefixSymbols.1.symbol>
+  <!-- EN: grado -->
+  <MoveSpeed_Slow.symbolPack.prefixSymbols.2.symbol>chậm rì</MoveSpeed_Slow.symbolPack.prefixSymbols.2.symbol>
+  <!-- EN: letho -->
+  <MoveSpeed_Slow.symbolPack.prefixSymbols.3.symbol>lờ đờ</MoveSpeed_Slow.symbolPack.prefixSymbols.3.symbol>
+  <!-- EN: slug -->
+  <MoveSpeed_Slow.symbolPack.prefixSymbols.4.symbol>sên chậm</MoveSpeed_Slow.symbolPack.prefixSymbols.4.symbol>
+  <!-- EN: slack -->
+  <MoveSpeed_Slow.symbolPack.prefixSymbols.5.symbol>lề mề</MoveSpeed_Slow.symbolPack.prefixSymbols.5.symbol>
+  <!-- EN: slug -->
+  <MoveSpeed_Slow.symbolPack.suffixSymbols.0.symbol>ốc sên</MoveSpeed_Slow.symbolPack.suffixSymbols.0.symbol>
+  <!-- EN: plodder -->
+  <MoveSpeed_Slow.symbolPack.suffixSymbols.1.symbol>kẻ lê bước</MoveSpeed_Slow.symbolPack.suffixSymbols.1.symbol>
+  
+  <!-- EN: very fast runner -->
+  <MoveSpeed_VeryQuick.label>chạy cực nhanh</MoveSpeed_VeryQuick.label>
+  <!-- EN: Carriers of this gene move much more quickly than normal. -->
+  <MoveSpeed_VeryQuick.description>Người mang gen này di chuyển nhanh hơn rất nhiều so với bình thường.</MoveSpeed_VeryQuick.description>
+  <!-- EN: fast -->
+  <MoveSpeed_VeryQuick.labelShortAdj>siêu nhanh</MoveSpeed_VeryQuick.labelShortAdj>
+  <!-- EN: speed -->
+  <MoveSpeed_VeryQuick.symbolPack.prefixSymbols.0.symbol>tốc độ</MoveSpeed_VeryQuick.symbolPack.prefixSymbols.0.symbol>
+  <!-- EN: fast -->
+  <MoveSpeed_VeryQuick.symbolPack.prefixSymbols.1.symbol>nhanh</MoveSpeed_VeryQuick.symbolPack.prefixSymbols.1.symbol>
+  <!-- EN: quick -->
+  <MoveSpeed_VeryQuick.symbolPack.prefixSymbols.2.symbol>mau lẹ</MoveSpeed_VeryQuick.symbolPack.prefixSymbols.2.symbol>
+  <!-- EN: agi -->
+  <MoveSpeed_VeryQuick.symbolPack.prefixSymbols.3.symbol>thoăn thoắt</MoveSpeed_VeryQuick.symbolPack.prefixSymbols.3.symbol>
+  <!-- EN: nimb -->
+  <MoveSpeed_VeryQuick.symbolPack.prefixSymbols.4.symbol>nhanh nhẹn</MoveSpeed_VeryQuick.symbolPack.prefixSymbols.4.symbol>
+  <!-- EN: swift -->
+  <MoveSpeed_VeryQuick.symbolPack.prefixSymbols.5.symbol>thần tốc</MoveSpeed_VeryQuick.symbolPack.prefixSymbols.5.symbol>
+  <!-- EN: flash -->
+  <MoveSpeed_VeryQuick.symbolPack.prefixSymbols.6.symbol>tia chớp</MoveSpeed_VeryQuick.symbolPack.prefixSymbols.6.symbol>
+  <!-- EN: flash -->
+  <MoveSpeed_VeryQuick.symbolPack.suffixSymbols.0.symbol>tia chớp</MoveSpeed_VeryQuick.symbolPack.suffixSymbols.0.symbol>
+  <!-- EN: runner -->
+  <MoveSpeed_VeryQuick.symbolPack.suffixSymbols.1.symbol>chạy bộ</MoveSpeed_VeryQuick.symbolPack.suffixSymbols.1.symbol>
+  <!-- EN: sprinter -->
+  <MoveSpeed_VeryQuick.symbolPack.suffixSymbols.2.symbol>chạy nước rút</MoveSpeed_VeryQuick.symbolPack.suffixSymbols.2.symbol>
+  <!-- EN: speeder -->
+  <MoveSpeed_VeryQuick.symbolPack.wholeNameSymbols.0.symbol>kẻ chạy cực nhanh</MoveSpeed_VeryQuick.symbolPack.wholeNameSymbols.0.symbol>
+  
+  <!-- EN: never sleep -->
+  <Neversleep.label>không cần ngủ</Neversleep.label>
+  <!-- EN: Carriers of this gene have a unique metabolic process which allows clusters of neurons to sleep while the rest of the brain stays awake. They never need to sleep. -->
+  <Neversleep.description>Người mang gen này có một quá trình trao đổi chất độc đáo cho phép từng cụm tế bào thần kinh thay phiên nhau ngủ trong khi phần não còn lại vẫn tỉnh táo. Họ không bao giờ cần phải ngủ.</Neversleep.description>
+  <!-- EN: wake -->
+  <Neversleep.symbolPack.prefixSymbols.0.symbol>tỉnh táo</Neversleep.symbolPack.prefixSymbols.0.symbol>
+  <!-- EN: night -->
+  <Neversleep.symbolPack.prefixSymbols.1.symbol>thức đêm</Neversleep.symbolPack.prefixSymbols.1.symbol>
+<!-- EN: extra pain -->
+  <Pain_Extra.label>tăng cảm giác đau</Pain_Extra.label>
+  <!-- EN: Carriers of this gene feel more pain than others given the same injuries. Neuron activity in the brain's nociception center is amplified, so pain feels extra-intense and fiery. This can be protective, but overall it's considered a negative and makes it hard to push through difficult situations. -->
+  <Pain_Extra.description>Người mang gen này cảm thấy đau đớn hơn những người khác trước cùng một vết thương. Hoạt động thần kinh ở trung khu tiếp nhận cảm giác đau của não được khuếch đại, khiến cơn đau trở nên dữ dội và bỏng rát hơn hẳn. Điều này có thể mang tính phòng vệ, nhưng nhìn chung được coi là bất lợi và khiến họ khó gượng qua các tình huống hiểm nghèo.</Pain_Extra.description>
+  <!-- EN: wimpy -->
+  <Pain_Extra.labelShortAdj>nhát đòn</Pain_Extra.labelShortAdj>
+  <!-- EN: wimpo -->
+  <Pain_Extra.symbolPack.prefixSymbols.0.symbol>yếu đuối</Pain_Extra.symbolPack.prefixSymbols.0.symbol>
+  <!-- EN: whino -->
+  <Pain_Extra.symbolPack.prefixSymbols.1.symbol>than vãn</Pain_Extra.symbolPack.prefixSymbols.1.symbol>
+  <!-- EN: cowar -->
+  <Pain_Extra.symbolPack.prefixSymbols.2.symbol>hèn nhát</Pain_Extra.symbolPack.prefixSymbols.2.symbol>
+  <!-- EN: cry -->
+  <Pain_Extra.symbolPack.prefixSymbols.3.symbol>khóc lóc</Pain_Extra.symbolPack.prefixSymbols.3.symbol>
+  <!-- EN: whiner -->
+  <Pain_Extra.symbolPack.suffixSymbols.0.symbol>kẻ rên rỉ</Pain_Extra.symbolPack.suffixSymbols.0.symbol>
+  <!-- EN: wimp -->
+  <Pain_Extra.symbolPack.suffixSymbols.1.symbol>kẻ nhát đòn</Pain_Extra.symbolPack.suffixSymbols.1.symbol>
+  
+  <!-- EN: reduced pain -->
+  <Pain_Reduced.label>giảm cảm giác đau</Pain_Reduced.label>
+  <!-- EN: Carriers of this gene feel half as much pain compared to a baseliner. Reduced neuron activity in the brain's nociception centers makes pain dull and faint. This can be advantageous sometimes, and dangerous other times. -->
+  <Pain_Reduced.description>Người mang gen này chỉ cảm thấy một nửa cơn đau so với người thuần chủng. Hoạt động thần kinh suy giảm ở các trung khu tiếp nhận cảm giác đau trong não khiến cơn đau trở nên âm ỉ và mờ nhạt. Điều này đôi khi là lợi thế, nhưng lúc khác lại rất nguy hiểm.</Pain_Reduced.description>
+  <!-- EN: pain-dull -->
+  <Pain_Reduced.labelShortAdj>lỳ đòn</Pain_Reduced.labelShortAdj>
+  <!-- EN: dull -->
+  <Pain_Reduced.symbolPack.prefixSymbols.0.symbol>đờ đẫn</Pain_Reduced.symbolPack.prefixSymbols.0.symbol>
+  <!-- EN: daze -->
+  <Pain_Reduced.symbolPack.prefixSymbols.1.symbol>tê dại</Pain_Reduced.symbolPack.prefixSymbols.1.symbol>
+  <!-- EN: tough -->
+  <Pain_Reduced.symbolPack.prefixSymbols.2.symbol>lỳ lợm</Pain_Reduced.symbolPack.prefixSymbols.2.symbol>
+  
+  <!-- EN: psychically deaf -->
+  <PsychicAbility_Deaf.label>điếc tâm linh</PsychicAbility_Deaf.label>
+  <!-- EN: Carriers of this gene are deaf to all psychic energy and influence outside their own minds. They cannot be affected by psychic influence, nor can they ever wield psychic power. -->
+  <PsychicAbility_Deaf.description>Người mang gen này miễn nhiễm hoàn toàn với mọi năng lượng và tác động tâm linh bên ngoài tâm trí họ. Họ không thể bị ảnh hưởng bởi tác động tâm linh, cũng như không bao giờ có thể sử dụng năng lực tâm linh.</PsychicAbility_Deaf.description>
+  <!-- EN: psy-deaf -->
+  <PsychicAbility_Deaf.labelShortAdj>điếc tâm linh</PsychicAbility_Deaf.labelShortAdj>
+  <!-- EN: deaf -->
+  <PsychicAbility_Deaf.symbolPack.prefixSymbols.0.symbol>điếc lác</PsychicAbility_Deaf.symbolPack.prefixSymbols.0.symbol>
+  <!-- EN: blank -->
+  <PsychicAbility_Deaf.symbolPack.prefixSymbols.1.symbol>trống rỗng</PsychicAbility_Deaf.symbolPack.prefixSymbols.1.symbol>
+  <!-- EN: null -->
+  <PsychicAbility_Deaf.symbolPack.prefixSymbols.2.symbol>vô hiệu</PsychicAbility_Deaf.symbolPack.prefixSymbols.2.symbol>
+  <!-- EN: vac -->
+  <PsychicAbility_Deaf.symbolPack.prefixSymbols.3.symbol>chân không</PsychicAbility_Deaf.symbolPack.prefixSymbols.3.symbol>
+  <!-- EN: void -->
+  <PsychicAbility_Deaf.symbolPack.prefixSymbols.4.symbol>hư không</PsychicAbility_Deaf.symbolPack.prefixSymbols.4.symbol>
+  <!-- EN: nego -->
+  <PsychicAbility_Deaf.symbolPack.prefixSymbols.5.symbol>triệt tiêu</PsychicAbility_Deaf.symbolPack.prefixSymbols.5.symbol>
+  <!-- EN: nullo -->
+  <PsychicAbility_Deaf.symbolPack.prefixSymbols.6.symbol>kẻ vô cảm tâm linh</PsychicAbility_Deaf.symbolPack.prefixSymbols.6.symbol>
+  
+  <!-- EN: psychically dull -->
+  <PsychicAbility_Dull.label>trơ lỳ tâm linh</PsychicAbility_Dull.label>
+  <!-- EN: Carriers of this gene are less psychically-sensitive than others. -->
+  <PsychicAbility_Dull.description>Người mang gen này kém nhạy cảm với tâm linh hơn người khác.</PsychicAbility_Dull.description>
+  <!-- EN: psy-dull -->
+  <PsychicAbility_Dull.labelShortAdj>trơ tâm linh</PsychicAbility_Dull.labelShortAdj>
+  <!-- EN: dull -->
+  <PsychicAbility_Dull.symbolPack.prefixSymbols.0.symbol>trơ lỳ</PsychicAbility_Dull.symbolPack.prefixSymbols.0.symbol>
+  <!-- EN: flat -->
+  <PsychicAbility_Dull.symbolPack.prefixSymbols.1.symbol>phẳng lặng</PsychicAbility_Dull.symbolPack.prefixSymbols.1.symbol>
+  
+  <!-- EN: psy-sensitive -->
+  <PsychicAbility_Enhanced.label>nhạy cảm tâm linh</PsychicAbility_Enhanced.label>
+  <!-- EN: Carriers of this gene are more psychically-sensitive than average. -->
+  <PsychicAbility_Enhanced.description>Người mang gen này nhạy cảm với tâm linh hơn mức trung bình.</PsychicAbility_Enhanced.description>
+  <!-- EN: psy-enhanced -->
+  <PsychicAbility_Enhanced.labelShortAdj>tăng cảm tâm linh</PsychicAbility_Enhanced.labelShortAdj>
+  <!-- EN: psy -->
+  <PsychicAbility_Enhanced.symbolPack.prefixSymbols.0.symbol>tâm linh</PsychicAbility_Enhanced.symbolPack.prefixSymbols.0.symbol>
+  <!-- EN: senso -->
+  <PsychicAbility_Enhanced.symbolPack.prefixSymbols.1.symbol>thần giao</PsychicAbility_Enhanced.symbolPack.prefixSymbols.1.symbol>
+  <!-- EN: sensi -->
+  <PsychicAbility_Enhanced.symbolPack.prefixSymbols.2.symbol>nhạy bén</PsychicAbility_Enhanced.symbolPack.prefixSymbols.2.symbol>
+  
+  <!-- EN: super psy-sensitive -->
+  <PsychicAbility_Extreme.label>siêu nhạy cảm tâm linh</PsychicAbility_Extreme.label>
+  <!-- EN: Carriers of this gene are much more psychically-sensitive than most. -->
+  <PsychicAbility_Extreme.description>Người mang gen này nhạy cảm với tâm linh hơn hẳn phần đông mọi người.</PsychicAbility_Extreme.description>
+  <!-- EN: psy-extreme -->
+  <PsychicAbility_Extreme.labelShortAdj>cực nhạy tâm linh</PsychicAbility_Extreme.labelShortAdj>
+  <!-- EN: psy -->
+  <PsychicAbility_Extreme.symbolPack.prefixSymbols.0.symbol>tâm linh</PsychicAbility_Extreme.symbolPack.prefixSymbols.0.symbol>
+  <!-- EN: senso -->
+  <PsychicAbility_Extreme.symbolPack.prefixSymbols.1.symbol>thần giao</PsychicAbility_Extreme.symbolPack.prefixSymbols.1.symbol>
+  <!-- EN: sensi -->
+  <PsychicAbility_Extreme.symbolPack.prefixSymbols.2.symbol>siêu nhạy</PsychicAbility_Extreme.symbolPack.prefixSymbols.2.symbol>
+<!-- EN: robust -->
+  <Robust.label>cứng cáp</Robust.label>
+  <!-- EN: Carriers of this gene take less injuries than others from the same damage. They have thickened, densified bones, nearly-solid ribcages, and strengthened binding factors in joints and flesh. -->
+  <Robust.description>Người mang gen này chịu ít thương tích hơn người khác trước cùng một lượng sát thương. Họ có bộ xương dày đặc, lồng ngực gần như đặc khít cùng các yếu tố liên kết được tăng cường độ bền ở khớp và mô thịt.</Robust.description>
+  <!-- EN: tough -->
+  <Robust.symbolPack.prefixSymbols.0.symbol>cứng cỏi</Robust.symbolPack.prefixSymbols.0.symbol>
+  <!-- EN: stout -->
+  <Robust.symbolPack.prefixSymbols.1.symbol>vạm vỡ</Robust.symbolPack.prefixSymbols.1.symbol>
+  <!-- EN: rough -->
+  <Robust.symbolPack.prefixSymbols.2.symbol>gồ ghề</Robust.symbolPack.prefixSymbols.2.symbol>
+  <!-- EN: lump -->
+  <Robust.symbolPack.prefixSymbols.3.symbol>đồ sộ</Robust.symbolPack.prefixSymbols.3.symbol>
+  <!-- EN: bruise -->
+  <Robust.symbolPack.prefixSymbols.4.symbol>thâm dập</Robust.symbolPack.prefixSymbols.4.symbol>
+  <!-- EN: stiff -->
+  <Robust.symbolPack.prefixSymbols.5.symbol>cứng rắn</Robust.symbolPack.prefixSymbols.5.symbol>
+  <!-- EN: hard -->
+  <Robust.symbolPack.prefixSymbols.6.symbol>rắn chắc</Robust.symbolPack.prefixSymbols.6.symbol>
+  <!-- EN: vigo -->
+  <Robust.symbolPack.prefixSymbols.7.symbol>sung mãn</Robust.symbolPack.prefixSymbols.7.symbol>
+  
+  <!-- EN: sleepy -->
+  <Sleepy.label>hay buồn ngủ</Sleepy.label>
+  <!-- EN: Carriers of this gene get tired somewhat faster than others. -->
+  <Sleepy.description>Người mang gen này mệt mỏi hơi nhanh hơn so với người khác.</Sleepy.description>
+  <!-- EN: sleep -->
+  <Sleepy.symbolPack.prefixSymbols.0.symbol>ngủ gật</Sleepy.symbolPack.prefixSymbols.0.symbol>
+  <!-- EN: bed -->
+  <Sleepy.symbolPack.prefixSymbols.1.symbol>nằm giường</Sleepy.symbolPack.prefixSymbols.1.symbol>
+  <!-- EN: somno -->
+  <Sleepy.symbolPack.prefixSymbols.2.symbol>buồn ngủ</Sleepy.symbolPack.prefixSymbols.2.symbol>
+  <!-- EN: loaf -->
+  <Sleepy.symbolPack.suffixSymbols.0.symbol>kẻ nằm ườn</Sleepy.symbolPack.suffixSymbols.0.symbol>
+  
+  <!-- EN: tox resistance -->
+  <ToxResist_Partial.label>kháng độc tố</ToxResist_Partial.label>
+  <!-- EN: Carriers of this gene are resistant to toxic buildup from any source. This includes pollution, toxic fallout, tox gas, and direct attacks with venom or injected poison. They'll gain half the amount of toxic buildup compared to others.\n\nCellular filters in the lung and skin reduce the dose of toxins entering the bloodstream. -->
+  <ToxResist_Partial.description>Người mang gen này có sức đề kháng với tích tụ độc tố từ mọi nguồn. Điều này bao gồm ô nhiễm, bụi phóng xạ độc, khí độc và các đòn tấn công trực tiếp bằng nọc độc hay chất độc tiêm vào người. Lượng tích tụ độc tố của họ chỉ bằng một nửa so với người khác.\n\nCác bộ lọc tế bào ở phổi và da làm giảm liều lượng độc tố xâm nhập vào máu.</ToxResist_Partial.description>
+  <!-- EN: tox-resistant -->
+  <ToxResist_Partial.labelShortAdj>kháng độc</ToxResist_Partial.labelShortAdj>
+  <!-- EN: tox -->
+  <ToxResist_Partial.symbolPack.prefixSymbols.0.symbol>kháng độc</ToxResist_Partial.symbolPack.prefixSymbols.0.symbol>
+  
+  <!-- EN: tox immunity -->
+  <ToxResist_Total.label>miễn nhiễm độc tố</ToxResist_Total.label>
+  <!-- EN: Carriers of this gene are totally immune to toxic buildup from all sources including polluted terrain, toxic fallout, tox gas, and direct attacks with venom or injected poison. They are also not bothered by acidic smog.\n\nThe carrier's biochemical pathways are modified to route around interference from nearly all known toxins. Along with enhancements to the kidneys and liver, this keeps carriers comfortable in even the most toxic of environments. -->
+  <ToxResist_Total.description>Người mang gen này hoàn toàn miễn nhiễm với tích tụ độc tố từ mọi nguồn bao gồm địa hình ô nhiễm, bụi phóng xạ độc, khí độc và các đòn tấn công trực tiếp bằng nọc độc hay chất độc tiêm vào người. Họ cũng không bị sương mù axit quấy nhiễu.\n\nCác cơ chế sinh hóa của người mang gen được điều chỉnh để né tránh sự can thiệp từ gần như mọi loại độc tố đã biết. Cùng với sự cường hóa ở thận và gan, điều này giúp họ luôn thoải mái ngay cả trong những môi trường độc hại nhất.</ToxResist_Total.description>
+  <!-- EN: Tox gas immunity -->
+  <ToxResist_Total.customEffectDescriptions.0>Miễn nhiễm khí độc</ToxResist_Total.customEffectDescriptions.0>
+  <!-- EN: tox-immune -->
+  <ToxResist_Total.labelShortAdj>miễn nhiễm độc</ToxResist_Total.labelShortAdj>
+  <!-- EN: tox -->
+  <ToxResist_Total.symbolPack.prefixSymbols.0.symbol>miễn độc</ToxResist_Total.symbolPack.prefixSymbols.0.symbol>
+  
+  <!-- EN: intense UV sensitivity -->
+  <UVSensitivity_Intense.label>nhạy cảm tia cực tím nặng</UVSensitivity_Intense.label>
+  <!-- EN: Carriers of this gene have biological compounds in their skin that react dangerously to UV radiation. They are intensely sensitive to sunlight. -->
+  <UVSensitivity_Intense.description>Người mang gen này có các hợp chất sinh học trong da phản ứng nguy hiểm với bức xạ cực tím. Họ vô cùng nhạy cảm với ánh nắng mặt trời.</UVSensitivity_Intense.description>
+  <!-- EN: UV-vulnerable -->
+  <UVSensitivity_Intense.labelShortAdj>sợ tia cực tím</UVSensitivity_Intense.labelShortAdj>
+  <!-- EN: dark -->
+  <UVSensitivity_Intense.symbolPack.prefixSymbols.0.symbol>bóng tối</UVSensitivity_Intense.symbolPack.prefixSymbols.0.symbol>
+  <!-- EN: tunnel -->
+  <UVSensitivity_Intense.symbolPack.prefixSymbols.1.symbol>đường hầm</UVSensitivity_Intense.symbolPack.prefixSymbols.1.symbol>
+  <!-- EN: under -->
+  <UVSensitivity_Intense.symbolPack.prefixSymbols.2.symbol>lòng đất</UVSensitivity_Intense.symbolPack.prefixSymbols.2.symbol>
+  <!-- EN: cave -->
+  <UVSensitivity_Intense.symbolPack.prefixSymbols.3.symbol>hang động</UVSensitivity_Intense.symbolPack.prefixSymbols.3.symbol>
+  <!-- EN: crypt -->
+  <UVSensitivity_Intense.symbolPack.prefixSymbols.4.symbol>hầm mộ</UVSensitivity_Intense.symbolPack.prefixSymbols.4.symbol>
+  <!-- EN: dim -->
+  <UVSensitivity_Intense.symbolPack.prefixSymbols.5.symbol>tối mờ</UVSensitivity_Intense.symbolPack.prefixSymbols.5.symbol>
+  <!-- EN: night -->
+  <UVSensitivity_Intense.symbolPack.prefixSymbols.6.symbol>màn đêm</UVSensitivity_Intense.symbolPack.prefixSymbols.6.symbol>
+  
+  <!-- EN: mild UV sensitivity -->
+  <UVSensitivity_Mild.label>nhạy cảm tia cực tím nhẹ</UVSensitivity_Mild.label>
+  <!-- EN: Carriers of this gene have biological compounds in their skin that react painfully to UV radiation. They are unusually sensitive to sunlight. -->
+  <UVSensitivity_Mild.description>Người mang gen này có các hợp chất sinh học trong da phản ứng đau rát với bức xạ cực tím. Họ nhạy cảm bất thường với ánh nắng mặt trời.</UVSensitivity_Mild.description>
+  <!-- EN: UV-sensitive -->
+  <UVSensitivity_Mild.labelShortAdj>nhạy tia cực tím</UVSensitivity_Mild.labelShortAdj>
+  <!-- EN: dark -->
+  <UVSensitivity_Mild.symbolPack.prefixSymbols.0.symbol>bóng tối</UVSensitivity_Mild.symbolPack.prefixSymbols.0.symbol>
+  <!-- EN: tunnel -->
+  <UVSensitivity_Mild.symbolPack.prefixSymbols.1.symbol>đường hầm</UVSensitivity_Mild.symbolPack.prefixSymbols.1.symbol>
+  <!-- EN: under -->
+  <UVSensitivity_Mild.symbolPack.prefixSymbols.2.symbol>lòng đất</UVSensitivity_Mild.symbolPack.prefixSymbols.2.symbol>
+  <!-- EN: cave -->
+  <UVSensitivity_Mild.symbolPack.prefixSymbols.3.symbol>hang động</UVSensitivity_Mild.symbolPack.prefixSymbols.3.symbol>
+  <!-- EN: crypt -->
+  <UVSensitivity_Mild.symbolPack.prefixSymbols.4.symbol>hầm mộ</UVSensitivity_Mild.symbolPack.prefixSymbols.4.symbol>
+  <!-- EN: dim -->
+  <UVSensitivity_Mild.symbolPack.prefixSymbols.5.symbol>tối mờ</UVSensitivity_Mild.symbolPack.prefixSymbols.5.symbol>
+  <!-- EN: night -->
+  <UVSensitivity_Mild.symbolPack.prefixSymbols.6.symbol>màn đêm</UVSensitivity_Mild.symbolPack.prefixSymbols.6.symbol>
+  
+  <!-- EN: very sleepy -->
+  <VerySleepy.label>rất hay buồn ngủ</VerySleepy.label>
+  <!-- EN: Carriers of this gene get tired much faster than others. -->
+  <VerySleepy.description>Người mang gen này mệt mỏi nhanh hơn rất nhiều so với người khác.</VerySleepy.description>
+  <!-- EN: sleep -->
+  <VerySleepy.symbolPack.prefixSymbols.0.symbol>ngủ gật</VerySleepy.symbolPack.prefixSymbols.0.symbol>
+  <!-- EN: bed -->
+  <VerySleepy.symbolPack.prefixSymbols.1.symbol>nằm giường</VerySleepy.symbolPack.prefixSymbols.1.symbol>
+  <!-- EN: somno -->
+  <VerySleepy.symbolPack.prefixSymbols.2.symbol>buồn ngủ</VerySleepy.symbolPack.prefixSymbols.2.symbol>
+  <!-- EN: loaf -->
+  <VerySleepy.symbolPack.suffixSymbols.0.symbol>kẻ nằm ườn</VerySleepy.symbolPack.suffixSymbols.0.symbol>
+  
+</LanguageData>

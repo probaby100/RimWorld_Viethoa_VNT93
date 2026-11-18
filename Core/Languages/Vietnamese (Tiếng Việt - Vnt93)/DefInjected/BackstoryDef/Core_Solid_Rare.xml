@@ -1,0 +1,129 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+<!-- EN: [PAWN_nameDef] spent almost all of [PAWN_possessive] time indoors, away from other humans. To survive, [PAWN_pronoun] trained and sold messenger rats. -->
+  <CynapseCustomAdulthood.description>[PAWN_nameDef] dành gần như toàn bộ thời gian [PAWN_possessive] ở trong nhà, tránh xa loài người. Để sinh tồn, [PAWN_pronoun] huấn luyện rồi đem bán những con chuột đưa thư.</CynapseCustomAdulthood.description>
+  <!-- EN: hermit -->
+  <CynapseCustomAdulthood.title>ẩn sĩ</CynapseCustomAdulthood.title>
+  <!-- EN: hermit -->
+  <CynapseCustomAdulthood.titleShort>ẩn sĩ</CynapseCustomAdulthood.titleShort>
+  
+  <!-- EN: [PAWN_nameDef] spent most of [PAWN_possessive] time disassembling and reassembling electronic devices in order to figure out how they function. [PAWN_nameDef] became so preoccupied with [PAWN_possessive] tinkering that [PAWN_pronoun] forgot to develop social relationships with other humans. -->
+  <CynapseCustomChildhood.description>[PAWN_nameDef] dành phần lớn thời gian [PAWN_possessive] để tháo tung rồi lắp lại các thiết bị điện tử nhằm tìm hiểu cách chúng vận hành. [PAWN_nameDef] mải mê công việc mày mò [PAWN_possessive] đến mức [PAWN_pronoun] quên mất cả việc xây dựng các mối quan hệ giao tiếp với những người khác.</CynapseCustomChildhood.description>
+  <!-- EN: tinkerer -->
+  <CynapseCustomChildhood.title>thợ sửa vặt</CynapseCustomChildhood.title>
+  <!-- EN: tinkerer -->
+  <CynapseCustomChildhood.titleShort>thợ sửa vặt</CynapseCustomChildhood.titleShort>
+  
+  <!-- EN: [PAWN_nameDef] spent all [PAWN_possessive] time running tabletop role-playing games as a way to connect socially with others. The game changed every year, and other players always loved [PAWN_possessive] worldbuilding and stories. -->
+  <FeyCustomAdulthood.description>[PAWN_nameDef] dành toàn bộ thời gian [PAWN_possessive] để điều hành các trò chơi nhập vai trên bàn như một cách kết nối giao tiếp với người khác. Trò chơi thay đổi qua từng năm, và những người chơi khác luôn say mê cách xây dựng thế giới cùng cốt truyện [PAWN_possessive].</FeyCustomAdulthood.description>
+  <!-- EN: game master -->
+  <FeyCustomAdulthood.title>quản trò</FeyCustomAdulthood.title>
+  <!-- EN: game master -->
+  <FeyCustomAdulthood.titleShort>quản trò</FeyCustomAdulthood.titleShort>
+  
+  <!-- EN: Growing up sheltered in an urbworld archology, [PAWN_nameDef] distracted [PAWN_objective]self by playing wargames and painting miniatures. While [PAWN_pronoun] was never very good at the game itself, it helped to connect [PAWN_objective] with others. -->
+  <FeyCustomChildhood.description>Lớn lên trong sự bao bọc ở một khu phức hợp sinh thái trên thế giới đô thị đặc, [PAWN_nameDef] tự khuây khỏa bản thân [PAWN_objective] bằng cách chơi trò mô phỏng chiến trận và sơn mô hình thu nhỏ. Dù [PAWN_pronoun] chưa bao giờ thực sự giỏi ở trò chơi đó, nhưng nó đã giúp kết nối [PAWN_objective] với mọi người.</FeyCustomChildhood.description>
+  <!-- EN: wargame fanatic -->
+  <FeyCustomChildhood.title>người cuồng chiến trận mô hình</FeyCustomChildhood.title>
+  <!-- EN: wargame fanatic -->
+  <FeyCustomChildhood.titleShort>cuồng chiến trận</FeyCustomChildhood.titleShort>
+  
+  <!-- EN: [PAWN_nameDef] was a hobbyist game developer who lived in an endless cycle of unfinished projects and lofty ideas. -->
+  <JoeCustomAdulthood.description>[PAWN_nameDef] là một nhà phát triển trò chơi nghiệp dư sống trong vòng lặp bất tận của những dự án dang dở và các ý tưởng cao xa.</JoeCustomAdulthood.description>
+  <!-- EN: game developer -->
+  <JoeCustomAdulthood.title>nhà phát triển trò chơi</JoeCustomAdulthood.title>
+  <!-- EN: game dev -->
+  <JoeCustomAdulthood.titleShort>phát triển trò chơi</JoeCustomAdulthood.titleShort>
+  
+  <!-- EN: [PAWN_nameDef] was born into a family of musicians. When hard times came, [PAWN_pronoun] was forced to play the drum in a traveling band. -->
+  <JoeCustomChildhood.description>[PAWN_nameDef] sinh ra trong một gia đình nhạc sĩ. Khi thời buổi khó khăn ập đến, [PAWN_pronoun] bị buộc phải đánh trống trong một ban nhạc lưu diễn.</JoeCustomChildhood.description>
+  <!-- EN: drummer -->
+  <JoeCustomChildhood.title>tay trống</JoeCustomChildhood.title>
+  <!-- EN: drummer -->
+  <JoeCustomChildhood.titleShort>tay trống</JoeCustomChildhood.titleShort>
+  
+  <!-- EN: [PAWN_nameDef] worked on a peaceful glitterworld developing hyper-realistic war crime simulation software. -->
+  <LiamCustomAdulthood.description>[PAWN_nameDef] làm việc trên một thế giới hào nhoáng thanh bình, chuyên phát triển phần mềm mô phỏng tội ác chiến tranh siêu chân thực.</LiamCustomAdulthood.description>
+  <!-- EN: simulation developer -->
+  <LiamCustomAdulthood.title>nhà phát triển mô phỏng</LiamCustomAdulthood.title>
+  <!-- EN: sim dev -->
+  <LiamCustomAdulthood.titleShort>phát triển mô phỏng</LiamCustomAdulthood.titleShort>
+  
+  <!-- EN: Born and raised on a glitterworld, [PAWN_nameDef] was obsessed with simulation software. [PAWN_pronoun] spent far too much time plugged in. -->
+  <LiamCustomChildhood.description>Sinh ra và lớn lên trên một thế giới hào nhoáng, [PAWN_nameDef] bị ám ảnh bởi phần mềm mô phỏng. [PAWN_pronoun] dành quá nhiều thời gian kết nối chìm đắm vào trong đó.</LiamCustomChildhood.description>
+  <!-- EN: sim addict -->
+  <LiamCustomChildhood.title>kẻ nghiện mô phỏng</LiamCustomChildhood.title>
+  <!-- EN: sim addict -->
+  <LiamCustomChildhood.titleShort>nghiện mô phỏng</LiamCustomChildhood.titleShort>
+  
+  <!-- EN: After being laid off by an interplanetary megacorp, [PAWN_nameDef] spent several years disillusioned and fighting alcohol addiction.\n\n[PAWN_pronoun] ended up busking aboard a space freighter, playing a beaten-up guitar and entertaining the crew with blues and folk songs from the distant past. -->
+  <MateCustomAdulthood.description>Sau khi bị một siêu tập đoàn liên hành tinh sa thải, [PAWN_nameDef] trải qua nhiều năm vỡ mộng và vật lộn với chứng nghiện rượu.\n\nCuối cùng, [PAWN_pronoun] đi hát rong trên một con tàu chở hàng vũ trụ, gảy cây đàn ghi-ta tả tơi để mua vui cho thủy thủ đoàn bằng những khúc nhạc blu và dân ca từ quá khứ xa xôi.</MateCustomAdulthood.description>
+  <!-- EN: busker -->
+  <MateCustomAdulthood.title>nghệ sĩ hát rong</MateCustomAdulthood.title>
+  <!-- EN: busker -->
+  <MateCustomAdulthood.titleShort>hát rong</MateCustomAdulthood.titleShort>
+  
+  <!-- EN: [PAWN_nameDef] spent most of [PAWN_possessive] childhood dreaming of becoming a famous artist who could impress people with [PAWN_possessive] creations. -->
+  <MateCustomChildhood.description>[PAWN_nameDef] dành phần lớn tuổi thơ [PAWN_possessive] mơ ước trở thành một nghệ sĩ lừng danh có thể khiến mọi người thán phục trước những sáng tác [PAWN_possessive].</MateCustomChildhood.description>
+  <!-- EN: curious kid -->
+  <MateCustomChildhood.title>đứa trẻ tò mò</MateCustomChildhood.title>
+  <!-- EN: curious kid -->
+  <MateCustomChildhood.titleShort>trẻ tò mò</MateCustomChildhood.titleShort>
+  
+  <!-- EN: [PAWN_nameDef] carved living spaces and mined minerals from the sides of hills and mountains. [PAWN_pronoun] learned to feel at home picking through rock and shoring up cave walls. -->
+  <NathanCustomAdulthood.description>[PAWN_nameDef] đục khoét không gian sinh hoạt và khai thác khoáng sản từ sườn đồi và vách núi. [PAWN_pronoun] dần cảm thấy thân thuộc như ở nhà khi cuốc đá và gia cố những bức tường hang động.</NathanCustomAdulthood.description>
+  <!-- EN: digger -->
+  <NathanCustomAdulthood.title>thợ đào hầm</NathanCustomAdulthood.title>
+  <!-- EN: digger -->
+  <NathanCustomAdulthood.titleShort>thợ đào</NathanCustomAdulthood.titleShort>
+  
+  <!-- EN: [PAWN_nameDef] grew up in a large and intricate cave complex that extended deep into a mountainside. [PAWN_pronoun] helped the adults maintain and improve the deep caves. -->
+  <NathanCustomChildhood.description>[PAWN_nameDef] lớn lên trong một quần thể hang động rộng lớn và chằng chịt ăn sâu vào sườn núi. [PAWN_pronoun] phụ giúp người lớn bảo trì và mở rộng những hang sâu ấy.</NathanCustomChildhood.description>
+  <!-- EN: cave child -->
+  <NathanCustomChildhood.title>đứa trẻ hang động</NathanCustomChildhood.title>
+  <!-- EN: cave child -->
+  <NathanCustomChildhood.titleShort>trẻ hang động</NathanCustomChildhood.titleShort>
+  
+  <!-- EN: [PAWN_nameDef] designed combat modifications for frontline soldiers.\n\nOne night, in a nightmare, [PAWN_nameDef] was confronted by all the men and women killed by [PAWN_possessive] work. [PAWN_pronoun] decided to travel to the rimworlds and use [PAWN_possessive] skills for good. -->
+  <OskarCustomAdulthood.description>[PAWN_nameDef] từng thiết kế các bản độ chiến đấu cho binh lính ngoài tiền tuyến.\n\nMột đêm nọ trong cơn ác mộng, [PAWN_nameDef] đối diện với tất cả những người đàn ông và phụ nữ đã bỏ mạng vì sản phẩm [PAWN_possessive]. [PAWN_pronoun] quyết định lên đường đến các hành tinh vùng rìa và sử dụng kỹ năng [PAWN_possessive] cho việc thiện.</OskarCustomAdulthood.description>
+  <!-- EN: mod designer -->
+  <OskarCustomAdulthood.title>nhà thiết kế mod</OskarCustomAdulthood.title>
+  <!-- EN: modder -->
+  <OskarCustomAdulthood.titleShort>người làm mod</OskarCustomAdulthood.titleShort>
+  
+  <!-- EN: [PAWN_nameDef] was born on the dark edge of a tidally-locked urbworld. After an argument, [PAWN_possessive] father sold [PAWN_objective] to a local district lord as a slave artist.\n\nForced to create art or be punished, [PAWN_pronoun] withdrew and became unable to form relations with others. -->
+  <OskarCustomChildhood.description>[PAWN_nameDef] sinh ra nơi rìa tối của một thế giới đô thị đặc bị khóa thủy triều. Sau một cuộc cãi vã, cha [PAWN_possessive] đã bán [PAWN_objective] cho một lãnh chúa khu vực làm nô lệ họa sĩ.\n\nBị ép phải sáng tác nghệ thuật nếu không muốn chịu đòn phạt, [PAWN_pronoun] thu mình lại và không còn khả năng gắn kết với người khác.</OskarCustomChildhood.description>
+  <!-- EN: art slave -->
+  <OskarCustomChildhood.title>nô lệ nghệ thuật</OskarCustomChildhood.title>
+  <!-- EN: artist -->
+  <OskarCustomChildhood.titleShort>nghệ sĩ</OskarCustomChildhood.titleShort>
+  
+  <!-- EN: [PAWN_nameDef] was an independent game developer.\n\nAfter an early success, [PAWN_possessive] career quickly degenerated into a circus of misguided ideas, deals gone wrong, and desperate, failed PR stunts. -->
+  <TynanCustomAdulthood.description>[PAWN_nameDef] từng là một nhà phát triển trò chơi độc lập.\n\nSau thành công bước đầu, sự nghiệp [PAWN_possessive] nhanh chóng trượt dốc thành một gánh xiếc của những ý tưởng sai lầm, những thương vụ đổ bể và các chiêu trò quảng bá công chúng tuyệt vọng mà thất bại.</TynanCustomAdulthood.description>
+  <!-- EN: game developer -->
+  <TynanCustomAdulthood.title>nhà phát triển trò chơi</TynanCustomAdulthood.title>
+  <!-- EN: game dev -->
+  <TynanCustomAdulthood.titleShort>phát triển trò chơi</TynanCustomAdulthood.titleShort>
+  
+  <!-- EN: [PAWN_nameDef] spent his childhood selling knockoff cigarettes to 15-year-olds. The cigarettes were often full of grass clippings. -->
+  <TynanCustomChildhood.description>[PAWN_nameDef] trải qua tuổi thơ của mình bằng nghề bán thuốc lá nhái cho đám thiếu niên 15 tuổi. Những điếu thuốc ấy thường nhồi đầy vụn cỏ cắt.</TynanCustomChildhood.description>
+  <!-- EN: punk -->
+  <TynanCustomChildhood.title>kẻ ngổ ngáo</TynanCustomChildhood.title>
+  <!-- EN: punk -->
+  <TynanCustomChildhood.titleShort>kẻ ngổ ngáo</TynanCustomChildhood.titleShort>
+  
+  <!-- EN: [PAWN_nameDef] designed elaborate entertainment mazes for the glitterworld elite. Even now, [PAWN_pronoun] thinks of little else. -->
+  <WillCustomAdulthood.description>[PAWN_nameDef] chuyên thiết kế những mê cung giải trí công phu cho giới tinh hoa trên thế giới hào nhoáng. Ngay cả bây giờ, [PAWN_pronoun] cũng chẳng nghĩ được mấy đến chuyện gì khác.</WillCustomAdulthood.description>
+  <!-- EN: labyrinth maker -->
+  <WillCustomAdulthood.title>người dựng mê cung</WillCustomAdulthood.title>
+  <!-- EN: labyrinth maker -->
+  <WillCustomAdulthood.titleShort>người dựng mê cung</WillCustomAdulthood.titleShort>
+  
+  <!-- EN: [PAWN_nameDef] grew up in a research camp on a deadworld. [PAWN_possessive] parents were astrobiologists studying mysterious labyrinthine formations beneath the planet's crust. [PAWN_pronoun] spent most of his time wandering those tunnels, wondering what otherworldly entity could have created them. -->
+  <WillCustomChildhood.description>[PAWN_nameDef] lớn lên trong một trại nghiên cứu trên một thế giới chết. Cha mẹ [PAWN_possessive] là những nhà sinh vật học thiên thể nghiên cứu các cấu trúc mê cung bí ẩn bên dưới lớp vỏ hành tinh. [PAWN_pronoun] dành phần lớn thời gian lang thang trong những đường hầm ấy, tự hỏi thực thể ngoài thế giới nào đã có thể tạo ra chúng.</WillCustomChildhood.description>
+  <!-- EN: maze child -->
+  <WillCustomChildhood.title>đứa trẻ mê cung</WillCustomChildhood.title>
+  <!-- EN: maze child -->
+  <WillCustomChildhood.titleShort>trẻ mê cung</WillCustomChildhood.titleShort>
+  
+</LanguageData>

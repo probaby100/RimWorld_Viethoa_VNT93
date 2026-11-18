@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+<!-- EN: call drop pods -->
+  <CallDropPods.label>gọi khoang đổ bộ</CallDropPods.label>
+  <!-- EN: Summon drop pods that you can use to travel to another location. -->
+  <CallDropPods.description>Triệu hồi các khoang đổ bộ mà bạn có thể dùng để di chuyển tới một địa điểm khác.</CallDropPods.description>
+  
+  <!-- EN: call mechanoids -->
+  <CallMechanoids.label>triệu hồi robot cơ giới</CallMechanoids.label>
+  <!-- EN: Summon hostile mechanoids to a location using drop pods. They will attack all nearby humans - friend or foe. -->
+  <CallMechanoids.description>Triệu hồi các robot cơ giới thù địch tới một vị trí bằng khoang đổ bộ. Chúng sẽ tấn công tất cả con người ở gần — bất kể bạn hay thù.</CallMechanoids.description>
+  
+  <!-- EN: deactivate mechanoid -->
+  <DeactivateMechanoid.label>vô hiệu hóa robot cơ giới</DeactivateMechanoid.label>
+  <!-- EN: Permanently disable a hostile mechanoid. -->
+  <DeactivateMechanoid.description>Vô hiệu hóa vĩnh viễn một robot cơ giới thù địch.</DeactivateMechanoid.description>
+  
+  <!-- EN: egg spew -->
+  <EggSpew.label>phun túi trứng</EggSpew.label>
+  <!-- EN: Launch an egg sac and a spray of acidic sludge at the target area. The sludge will stick to targets and burn them. -->
+  <EggSpew.description>Phóng một túi trứng kèm tia bùn axit vào khu vực mục tiêu. Bùn axit sẽ bám dính vào mục tiêu và gây bỏng.</EggSpew.description>
+  
+  <!-- EN: sludge spew -->
+  <SludgeSpew.label>phun bùn axit</SludgeSpew.label>
+  <!-- EN: Spray an acidic sludge all over the target area. The sludge will stick to targets and burn them. -->
+  <SludgeSpew.description>Phun phủ bùn axit khắp khu vực mục tiêu. Bùn axit sẽ bám dính vào mục tiêu và gây bỏng.</SludgeSpew.description>
+  
+  <!-- EN: terror roar -->
+  <TerrorRoar.label>tiếng gầm kinh hoàng</TerrorRoar.label>
+  <!-- EN: Release a terrifying roar which has a chance to send nearby hostile humans and animals fleeing in terror. -->
+  <TerrorRoar.description>Phát ra một tiếng gầm kinh hoàng có tỉ lệ khiến con người và động vật thù địch ở gần hoảng loạn bỏ chạy.</TerrorRoar.description>
+  
+  <!-- EN: thrumbo roar -->
+  <ThrumboRoar.label>tiếng gầm Thrumbo</ThrumboRoar.label>
+  <!-- EN: Release a powerful roar which has a chance to cause hostile humans and animals to tremble in fear, reducing their movement speed and manipulation. -->
+  <ThrumboRoar.description>Phát ra một tiếng gầm uy lực có tỉ lệ khiến con người và động vật thù địch run rẩy vì sợ hãi, làm giảm tốc độ di chuyển và khả năng thao tác tay của chúng.</ThrumboRoar.description>
+  
+  <!-- EN: war trumpet -->
+  <WarTrumpet.label>tiếng rống xung trận</WarTrumpet.label>
+  <!-- EN: Release a powerful roar which has a chance to cause hostile humans and animals to tremble in fear, reducing their movement speed and manipulation. -->
+  <WarTrumpet.description>Phát ra một tiếng gầm uy lực có tỉ lệ khiến con người và động vật thù địch run rẩy vì sợ hãi, làm giảm tốc độ di chuyển và khả năng thao tác tay của chúng.</WarTrumpet.description>
+  
+</LanguageData>

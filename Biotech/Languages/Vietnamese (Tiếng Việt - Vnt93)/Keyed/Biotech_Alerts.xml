@@ -1,0 +1,122 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+<!-- EN: Uncontrolled mechs -->
+  <AlertMechLacksOverseer>Robot cơ giới mất kiểm soát</AlertMechLacksOverseer>
+  <!-- EN: One or more of your mechanoids is not controlled. Connect your mechanoids to a mechanitor with sufficient bandwidth to control them.\n\nIf left uncontrolled for more than a day, a mechanoid could go feral. When this happens they will join {0} and become hostile to you. If one mechanoid goes feral, it will bring other nearby mechanoids with it.\n\nFeral mechanoids cannot be resurrected at a gestator when killed. -->
+  <AlertMechLacksOverseerDesc>Một hoặc nhiều robot cơ giới của bạn đang không có người kiểm soát. Hãy kết nối chúng với một người điều khiển robot cơ giới có đủ băng thông cơ giới để điều khiển.\n\nNếu bị bỏ mặc không kiểm soát quá một ngày, robot cơ giới có thể hóa hoang dã. Khi chuyện đó xảy ra, chúng sẽ gia nhập {0} và trở nên thù địch với bạn. Nếu một robot cơ giới hóa hoang dã, nó sẽ kéo theo các robot cơ giới khác ở gần đó.\n\nRobot cơ giới hoang dã sẽ không thể hồi sinh tại bồn nuôi cấy cơ giới khi bị tiêu diệt.</AlertMechLacksOverseerDesc>
+  <!-- EN: The following mechanoids are uncontrolled -->
+  <AlertMechLacksOverseerUncontrolled>Những robot cơ giới sau đang mất kiểm soát</AlertMechLacksOverseerUncontrolled>
+  <!-- EN: The following mechanoids are uncontrolled and could go feral at any moment -->
+  <AlertMechLacksOverseerMayGoFeral>Những robot cơ giới sau đang mất kiểm soát và có thể hóa hoang dã bất cứ lúc nào</AlertMechLacksOverseerMayGoFeral>
+
+  <!-- EN: {0} is low on resources -->
+  <AlertWarqueenHasLowResources>{0} sắp cạn tài nguyên</AlertWarqueenHasLowResources>
+  <!-- EN: One or more {0} are low on resources. They will be unable to produce mechs on command if they run out of resources. -->
+  <AlertWarqueenHasLowResourcesDesc>Một hoặc nhiều {0} đang cạn dần tài nguyên. Chúng sẽ không thể sản xuất thêm robot cơ giới theo lệnh nếu cạn sạch tài nguyên.</AlertWarqueenHasLowResourcesDesc>
+
+  <!-- EN: {PAWN} needs deathrest -->
+  <AlertLowDeathrestPawn>{PAWN} cần Ngủ Đông Hồi Huyết</AlertLowDeathrestPawn>
+  <!-- EN: {NUMCULPRITS} colonists need deathrest -->
+  <AlertLowDeathrestPawns>{NUMCULPRITS} dân thuộc địa cần Ngủ Đông Hồi Huyết</AlertLowDeathrestPawns>
+  <!-- EN: A colonist has not deathrested for a long time. If they go too long without deathrest, they will suffer from deathrest exhaustion.\n\nTo deathrest, select the colonist then right-click on their assigned bed or deathrest casket.\n\nThese people need deathrest:\n{CULPRITS} -->
+  <AlertLowDeathrestDesc>Một dân thuộc địa đã lâu không Ngủ Đông Hồi Huyết. Nếu để quá lâu mà không Ngủ Đông Hồi Huyết, họ sẽ bị kiệt sức do thiếu Ngủ Đông Hồi Huyết.\n\nĐể Ngủ Đông Hồi Huyết, hãy chọn dân thuộc địa đó rồi nhấp chuột phải vào giường đã chỉ định hoặc quan tài Ngủ Đông Hồi Huyết của họ.\n\nNhững người sau cần Ngủ Đông Hồi Huyết:\n{CULPRITS}</AlertLowDeathrestDesc>
+
+  <!-- EN: Low hemogen -->
+  <AlertLowHemogen>Thiếu Tinh Chất Máu</AlertLowHemogen>
+  <!-- EN: A colonist has low hemogen. At zero hemogen, they will develop a painful hemogen craving.\n\nFeed them hemogen packs to prevent this. You can obtain hemogen packs using the 'extract hemogen pack' medical operation on a non-hemogenic human.\n\nThe following colonists have low hemogen -->
+  <AlertLowHemogenDesc>Một dân thuộc địa đang thiếu Tinh Chất Máu. Khi lượng tinh chất máu về bằng không, họ sẽ phát sinh cơn thèm tinh chất máu đầy đau đớn.\n\nHãy cho họ dùng các túi tinh chất máu để ngăn điều này. Bạn có thể thu được túi tinh chất máu bằng phẫu thuật y tế 'trích xuất túi tinh chất máu' trên một người không mang gen tinh chất máu.\n\nNhững dân thuộc địa sau đang thiếu Tinh Chất Máu</AlertLowHemogenDesc>
+
+  <!-- EN: Recharger full -->
+  <AlertRechargerFull>Trạm sạc đã đầy</AlertRechargerFull>
+  <!-- EN: Some mech recharger(s) are storing their maximum number of toxic wastepacks. Mechs can't use these chargers until the toxic wastepacks are hauled away.\n\nSelect a colonist and right-click a recharger to unload it. -->
+  <AlertRechargerFullDesc>Một số trạm sạc cơ giới đang chứa lượng túi chất thải độc tối đa. Robot cơ giới không thể dùng các trạm sạc này cho đến khi túi chất thải độc được mang đi.\n\nHãy chọn một dân thuộc địa rồi nhấp chuột phải vào trạm sạc để dỡ bỏ chất thải.</AlertRechargerFullDesc>
+
+  <!-- EN: Need mech rechargers -->
+  <AlertNeedMechChargers>Cần thêm trạm sạc cơ giới</AlertNeedMechChargers>
+  <!-- EN: You don't have rechargers for all your mechanoids. If a mech runs out of energy, it will fall into a dormant self-charging state and will recharge very slowly.\n\nBuild more of the following chargers:\n{0}\n\nNote: Only light mechanoids can use regular mech rechargers. Medium or heavier mechanoids require large mech rechargers. -->
+  <AlertNeedMechChargersDesc>Bạn không có đủ trạm sạc cho toàn bộ robot cơ giới của mình. Nếu một robot cơ giới cạn năng lượng, nó sẽ rơi vào trạng thái tự sạc ngủ đông và hồi năng lượng cực kỳ chậm.\n\nHãy xây thêm các loại trạm sạc sau:\n{0}\n\nLưu ý: Chỉ robot cơ giới hạng nhẹ mới dùng được trạm sạc cơ giới thường. Robot cơ giới hạng trung trở lên đòi hỏi trạm sạc cơ giới cỡ lớn.</AlertNeedMechChargersDesc>
+  <!-- EN: Research basic mechtech or higher to build rechargers. -->
+  <AlertNeedMechChargerBasicMechtech>Hãy nghiên cứu Công Nghệ Cơ Giới Cơ Bản trở lên để xây dựng trạm sạc.</AlertNeedMechChargerBasicMechtech>
+
+  <!-- EN: Reimplantation available -->
+  <AlertReimplantationAvailable>Có thể tái cấy ghép phôi gen</AlertReimplantationAvailable>
+  <!-- EN: {0_nameDef} is waiting to reimplant {0_possessive} xenogerm into one of your colonists. -->
+  <AlertReimplantationAvailableDesc>{0_nameDef} đang chờ để tái cấy ghép phôi gen cấy ghép {0_possessive} vào một trong các dân thuộc địa của bạn.</AlertReimplantationAvailableDesc>
+
+  <!-- EN: Low baby food -->
+  <AlertLowBabyFood>Thiếu thức ăn cho trẻ sơ sinh</AlertLowBabyFood>
+  <!-- EN: You are dangerously low on baby food.\n\n    Babies needing food: {0}\n    Days worth of baby food in storage: {1}\n\nBuy, find or make some baby-edible food. This includes {2}. -->
+  <AlertLowBabyFoodDesc>Lượng thức ăn cho trẻ sơ sinh của bạn đang thiếu hụt nghiêm trọng.\n\n    Số trẻ đang cần ăn: {0}\n    Số ngày dự trữ thức ăn trẻ sơ sinh trong kho: {1}\n\nHãy mua, tìm kiếm hoặc chế biến thêm thực phẩm trẻ sơ sinh ăn được. Điều này bao gồm {2}.</AlertLowBabyFoodDesc>
+  <!-- EN: No baby feeders -->
+  <AlertNoBabyFeeder>Thiếu người cho trẻ sơ sinh ăn</AlertNoBabyFeeder>
+  <!-- EN: No {FACTION_pawnsPlural} are assigned to feed these babies, or they're all downed.\n\nAssign one of your {FACTION_pawnsPlural} to childcare or assign a lactating {FACTION_pawnSingular} to feed these babies with Urgent priority in the babies' feeding tab, and ensure at least one of them is not downed. -->
+  <AlertNoBabyFeederDesc>Không có {FACTION_pawnsPlural} nào được phân công cho những đứa trẻ này ăn, hoặc tất cả họ đều đang gục ngã.\n\nHãy phân công một {FACTION_pawnsPlural} làm công việc Chăm Trẻ hoặc chỉ định một {FACTION_pawnSingular} đang tiết sữa cho những đứa trẻ này bú với mức ưu tiên Khẩn cấp trong thẻ cho ăn của trẻ, đồng thời đảm bảo ít nhất một người trong số họ không bị gục ngã.</AlertNoBabyFeederDesc>
+  <!-- EN: Abandoned baby -->
+  <AlertAbandonedBaby>Trẻ sơ sinh bị bỏ rơi</AlertAbandonedBaby>
+  <!-- EN: There are abandoned babies nearby with no closeby caregivers.  If you don't adopt the babies, they'll probably starve to death.\n\nTo adopt a baby, select it and then select "{0}". -->
+  <AlertAbandonedBabyDesc>Có những trẻ sơ sinh bị bỏ rơi ở gần đây mà không có người chăm sóc bên cạnh.  Nếu bạn không nhận nuôi các bé, nhiều khả năng chúng sẽ chết đói.\n\nĐể nhận nuôi một đứa trẻ, hãy chọn bé rồi chọn "{0}".</AlertAbandonedBabyDesc>
+
+  <!-- EN: No baby food in caravan -->
+  <AlertNoBabyFoodCaravan>Không có thức ăn cho trẻ sơ sinh trong đoàn lữ hành</AlertNoBabyFoodCaravan>
+  <!-- EN: Babies on this caravan have no baby food and no lactating {FACTION_pawnsPlural} are set to feed them. -->
+  <AlertNoBabyFoodCaravanDesc>Trẻ sơ sinh trong đoàn lữ hành này không có thức ăn cho trẻ nhỏ và cũng không có {FACTION_pawnsPlural} đang tiết sữa nào được chỉ định cho bé ăn.</AlertNoBabyFoodCaravanDesc>
+
+  <!-- EN: Toxic buildup -->
+  <AlertToxicBuildup>Tích tụ độc tố</AlertToxicBuildup>
+  <!-- EN: These colonists have serious toxic buildup:\n\n{0}\n\nMove them away from toxic sources.\n\nToxic buildup can be caused by many things including toxic fallout, tox gas, and polluted terrain. -->
+  <AlertToxicBuildupDesc>Những dân thuộc địa sau đang bị tích tụ độc tố nghiêm trọng:\n\n{0}\n\nHãy di chuyển họ ra xa các nguồn độc hại.\n\nTích tụ độc tố có thể do nhiều nguyên nhân gây ra như bụi phóng xạ độc, khí độc và địa hình bị ô nhiễm.</AlertToxicBuildupDesc>
+
+  <!-- EN: Need baby cribs -->
+  <AlertNeedBabyCribs>Cần nôi cho trẻ</AlertNeedBabyCribs>
+  <!-- EN: You have more babies than cribs.\n\nMake more cribs or, if you have no resources to spare, place some baby sleeping spots for free. -->
+  <AlertNeedBabyCribsDesc>Bạn đang có nhiều trẻ sơ sinh hơn số nôi hiện có.\n\nHãy đóng thêm nôi, hoặc nếu không dư dả tài nguyên, bạn có thể đặt miễn phí một vài chỗ ngủ tạm cho trẻ.</AlertNeedBabyCribsDesc>
+  <!-- EN: Need slave cribs -->
+  <AlertNeedSlaveCribs>Cần nôi cho con nô lệ</AlertNeedSlaveCribs>
+  <!-- EN: You have more slave babies than you have cribs marked for slave use.\n\nEither make more cribs or change a colonist crib to a slave crib.\n\nIf you have no resources, baby sleeping spots are free and can be placed instantly. -->
+  <AlertNeedSlaveCribsDesc>Bạn đang có nhiều trẻ sơ sinh là nô lệ hơn số nôi được đánh dấu dành riêng cho nô lệ.\n\nHãy đóng thêm nôi hoặc chuyển một chiếc nôi của dân thuộc địa sang dùng cho nô lệ.\n\nNếu không có tài nguyên, chỗ ngủ tạm cho trẻ là miễn phí và có thể đặt ngay lập tức.</AlertNeedSlaveCribsDesc>
+
+  <!-- EN: Polluted terrain -->
+  <AlertPollutedTerrain>Địa hình bị ô nhiễm</AlertPollutedTerrain>
+  <!-- EN: A person or animal is suffering toxic buildup and is on polluted terrain. Any time someone is on polluted terrain, their toxic buildup will increase over time until they die.\n\nThese people or animals are affected:\n\n{0}\n\nKeep people off polluted terrain, or find a way to protect them from its effects. Certain apparel, implants and gene modifications can protect from toxic buildup. Polluted terrain cannot be covered using a floor, but it can be cleaned by hand and other methods. -->
+  <AlertPollutedTerrainDesc>Một người hoặc động vật đang bị tích tụ độc tố khi đứng trên địa hình bị ô nhiễm. Bất cứ khi nào có ai đó ở trên địa hình bị ô nhiễm, mức tích tụ độc tố của họ sẽ tăng dần theo thời gian cho đến khi chết.\n\nNhững người hoặc động vật sau đang bị ảnh hưởng:\n\n{0}\n\nHãy giữ mọi người tránh xa địa hình bị ô nhiễm, hoặc tìm cách bảo vệ họ khỏi tác hại của nó. Một số trang phục, bộ phận cấy ghép và chỉnh sửa gen có thể giúp chống lại tích tụ độc tố. Không thể lát sàn để che phủ địa hình bị ô nhiễm, nhưng có thể dọn sạch bằng tay hoặc các phương pháp khác.</AlertPollutedTerrainDesc>
+
+  <!-- EN: Mechanoid missing part -->
+  <AlertMechMissingBodyPart>Robot cơ giới thiếu bộ phận</AlertMechMissingBodyPart>
+  <!-- EN: Mechanoids missing parts -->
+  <AlertMechsMissingBodyPart>Nhiều robot cơ giới thiếu bộ phận</AlertMechsMissingBodyPart>
+  <!-- EN: One or more of your mechanoids are missing a body part. A mechanitor can repair lost parts.\n\nThe mechanoids with lost body parts are -->
+  <AlertMechMissingBodyPartDesc>Một hoặc nhiều robot cơ giới của bạn đang bị mất một bộ phận cơ thể. Người điều khiển robot cơ giới có thể sửa chữa những bộ phận bị mất.\n\nNhững robot cơ giới bị mất bộ phận gồm</AlertMechMissingBodyPartDesc>
+
+  <!-- EN: Mechanoid repair needed -->
+  <AlertMechNeedsRepair>Robot cơ giới cần sửa chữa</AlertMechNeedsRepair>
+  <!-- EN: These mechanoids are damaged and need repair -->
+  <AlertMechNeedsRepairDescPrefix>Những robot cơ giới sau bị hư hại và cần được sửa chữa</AlertMechNeedsRepairDescPrefix>
+  <!-- EN: Order a mechanitor to repair them, or select the mech and turn on auto-repair. Repairing a mechanoid requires energy. If a mechanoid's energy is so low it can't move, someone must carry it to a recharger. -->
+  <AlertMechNeedsRepairDesc>Hãy ra lệnh cho một người điều khiển robot cơ giới sửa chữa chúng, hoặc chọn robot cơ giới rồi bật chế độ tự sửa chữa. Sửa chữa robot cơ giới tiêu tốn năng lượng. Nếu năng lượng của robot cơ giới xuống quá thấp đến mức không thể di chuyển, phải có người khiêng nó tới trạm sạc.</AlertMechNeedsRepairDesc>
+
+  <!-- EN: {0} stopped -->
+  <AlertToxifierGeneratorStopped>{0} đã ngừng hoạt động</AlertToxifierGeneratorStopped>
+  <!-- EN: Your {0} is not producing power because it has no nearby fertile terrain to convert.\n\nClean polluted terrain with pollution pumps, or by assigning a pollution removal area. -->
+  <AlertToxifierGeneratorStoppedDesc>{0} của bạn không thể phát điện vì không còn địa hình màu mỡ nào ở gần để chuyển hóa.\n\nHãy làm sạch địa hình bị ô nhiễm bằng máy bơm lọc ô nhiễm, hoặc bằng cách chỉ định một khu vực dọn ô nhiễm.</AlertToxifierGeneratorStoppedDesc>
+
+  <!-- EN: Psychic bond distance -->
+  <AlertPsychicBondedPawnsSeparated>Khoảng cách gắn kết tâm linh</AlertPsychicBondedPawnsSeparated>
+  <!-- EN: Some colonists with psychic bonds have been separated and are feeling negative effects from the distance. To avoid this, people with a psychic bond must be in the same world tile, caravan, or vehicle. Additionally, they must not be in cryptosleep or similar suspended animation.\n\nThe following people are affected -->
+  <AlertPsychicBondedPawnsSeparatedDesc>Một số dân thuộc địa có gắn kết tâm linh đã bị tách rời và đang chịu ảnh hưởng tiêu cực do khoảng cách xa cách. Để tránh điều này, những người có gắn kết tâm linh phải ở cùng một ô bản đồ thế giới, đoàn lữ hành hoặc phương tiện. Ngoài ra, họ không được nằm trong trạng thái ngủ đông hay trạng thái đình chỉ sinh học tương tự.\n\nNhững người sau đang bị ảnh hưởng</AlertPsychicBondedPawnsSeparatedDesc>
+
+  <!-- EN: Gene bank needs power -->
+  <AlertGenebankUnpowered>Ngân hàng gen cần cấp điện</AlertGenebankUnpowered>
+  <!-- EN: A gene bank is unpowered, so the genepacks inside it are slowly deteriorating. Restore power to the gene bank to prevent the genepacks from deteriorating.\n\nOnce the gene bank is powered, it will slowly reverse the deterioration of the genepacks inside it. -->
+  <AlertGenebankUnpoweredDesc>Một ngân hàng gen đang bị mất điện, khiến các gói gen bên trong nó suy thoái dần. Hãy khôi phục nguồn điện cho ngân hàng gen để ngăn các gói gen bị hư hỏng.\n\nKhi ngân hàng gen có điện trở lại, nó sẽ dần đảo ngược quá trình suy thoái của các gói gen bên trong.</AlertGenebankUnpoweredDesc>
+
+  <!-- EN: {0} incoming -->
+  <AlertBossgroupIncoming>{0} đang tiến tới</AlertBossgroupIncoming>
+  <!-- EN: Signaled by your mechanitor, a hostile {0} is approaching with its combat escort. Be prepared, this won't be an easy fight. The hostile mechanoids will arrive in a few hours or days. -->
+  <AlertBossgroupIncomingDesc>Bị thu hút bởi tín hiệu từ người điều khiển robot cơ giới của bạn, một {0} thù địch đang tiến tới cùng đội hộ tống chiến đấu của nó. Hãy chuẩn bị sẵn sàng, đây sẽ không phải một trận chiến dễ dàng. Đám robot cơ giới thù địch sẽ ập tới sau vài giờ hoặc vài ngày nữa.</AlertBossgroupIncomingDesc>
+
+  <!-- EN: Deathrest complete -->
+  <AlertDeathrestComplete>Ngủ Đông Hồi Huyết hoàn tất</AlertDeathrestComplete>
+  <!-- EN: The following people have completed their deathrest and can wake up safely -->
+  <AlertDeathrestCompleteDesc>Những người sau đây đã hoàn tất giấc Ngủ Đông Hồi Huyết và có thể thức dậy an toàn</AlertDeathrestCompleteDesc>
+
+</LanguageData>

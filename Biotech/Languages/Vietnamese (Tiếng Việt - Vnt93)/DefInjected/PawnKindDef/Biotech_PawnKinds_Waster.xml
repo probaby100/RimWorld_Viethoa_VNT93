@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+<!-- EN: waster grenadier -->
+  <Grenadier_Tox.label>lính ném lựu đạn Waster</Grenadier_Tox.label>
+  
+  <!-- EN: elite waster -->
+  <Mercenary_EliteTox.label>chiến binh Waster tinh nhuệ</Mercenary_EliteTox.label>
+  <!-- EN: elite mercenaries -->
+  <Mercenary_EliteTox.labelPlural>lính đánh thuê tinh nhuệ</Mercenary_EliteTox.labelPlural>
+  
+  <!-- EN: waster gunner -->
+  <Mercenary_GunnerTox.label>xạ thủ Waster</Mercenary_GunnerTox.label>
+  
+  <!-- EN: heavy waster -->
+  <Mercenary_HeavyTox.label>lính hạng nặng Waster</Mercenary_HeavyTox.label>
+  
+  <!-- EN: waster slasher -->
+  <Mercenary_SlasherTox.label>đấu sĩ cận chiến Waster</Mercenary_SlasherTox.label>
+  
+  <!-- EN: waster boss -->
+  <PirateBossTox.label>trùm cướp Waster</PirateBossTox.label>
+  <!-- EN: waster bosses -->
+  <PirateBossTox.labelPlural>trùm cướp Waster</PirateBossTox.labelPlural>
+  
+</LanguageData>

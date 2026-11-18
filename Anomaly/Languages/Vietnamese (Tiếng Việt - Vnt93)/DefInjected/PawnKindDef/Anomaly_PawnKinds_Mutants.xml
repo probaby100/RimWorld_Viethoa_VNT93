@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+<!-- EN: ghoul -->
+  <Ghoul.label>quái nhân Ghoul</Ghoul.label>
+  
+  <!-- EN: gorehulk -->
+  <ShamblerGorehulk.label>quái khổng lồ gai máu</ShamblerGorehulk.label>
+  
+  <!-- EN: shambler soldier -->
+  <ShamblerSoldier.label>lính thây ma vật vờ</ShamblerSoldier.label>
+  
+  <!-- EN: shambler swarmer -->
+  <ShamblerSwarmer.label>thây ma vật vờ bầy đàn</ShamblerSwarmer.label>
+  
+</LanguageData>

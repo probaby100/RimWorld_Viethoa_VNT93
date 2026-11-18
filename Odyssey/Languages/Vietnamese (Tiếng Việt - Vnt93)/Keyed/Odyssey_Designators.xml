@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+<!-- Fishing -->
+  <!-- EN: Fishing zone -->
+  <Zone_Fishing>Vùng câu cá</Zone_Fishing>
+  <!-- EN: fishing -->
+  <FishingGroup>câu cá</FishingGroup>
+  <!-- EN: Create an area where your hunters will fish. Must be placed over water containing fish. Larger bodies of water are generally better for fishing. -->
+  <DesignatorFishingZoneDesc>Tạo một khu vực để các thợ săn của bạn câu cá. Phải được đặt trên vùng nước có cá. Những vùng nước lớn hơn thường câu cá tốt hơn.</DesignatorFishingZoneDesc>
+
+  <!-- Override snow clearing => snow and sand clearing -->
+  <!-- EN: Snow and sand removal area -->
+  <DesignatorAreaSnowOrSandClearExpand>Vùng dọn tuyết và cát</DesignatorAreaSnowOrSandClearExpand>
+  <!-- EN: Create an area which colonists will try to keep clear of snow and sand. -->
+  <DesignatorAreaSnowOrSandClearExpandDesc>Tạo một khu vực mà dân thuộc địa sẽ cố gắng giữ sạch tuyết và cát.</DesignatorAreaSnowOrSandClearExpandDesc>
+  <!-- EN: Clear snow and sand removal area -->
+  <DesignatorAreaSnowOrSandClearClear>Xóa vùng dọn tuyết và cát</DesignatorAreaSnowOrSandClearClear>
+  <!-- EN: Removes a snow and sand removal area. Colonists will no longer try to keep this area clear of snow and sand. -->
+  <DesignatorAreaSnowOrSandClearClearDesc>Xóa bỏ vùng dọn tuyết và cát. Dân thuộc địa sẽ không còn cố gắng giữ sạch tuyết và cát ở khu vực này nữa.</DesignatorAreaSnowOrSandClearClearDesc>
+
+  <!-- EN: Remove foundation -->
+  <DesignatorRemoveFoundation>Gỡ bỏ nền móng</DesignatorRemoveFoundation>
+  <!-- EN: Remove bridges or gravship substructure to reveal the terrain underneath. -->
+  <DesignatorRemoveFoundationDesc>Gỡ bỏ cầu hoặc cấu trúc nền tàu phản trọng lực để lộ địa hình bên dưới.</DesignatorRemoveFoundationDesc>
+
+  <!-- EN: Move landing zone -->
+  <DesignatorMoveGravship>Di chuyển vùng hạ cánh</DesignatorMoveGravship>
+  <!-- EN: Reposition the gravship's landing spot. -->
+  <DesignatorMoveGravshipDesc>Đặt lại vị trí điểm hạ cánh của tàu phản trọng lực.</DesignatorMoveGravshipDesc>
+</LanguageData>

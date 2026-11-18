@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+<!-- EN: monosword -->
+  <MeleeWeapon_MonoSword.label>kiếm đơn phân tử</MeleeWeapon_MonoSword.label>
+  <!-- EN: A crystal-metallic longsword infused with mechanites that maintain a mono-molecular cutting edge. It cuts through even thick armor with ease, and its light weight permits fast attacks. -->
+  <MeleeWeapon_MonoSword.description>Một thanh kiếm dài hợp kim tinh thể được truyền các hạt nano giúp duy trì lưỡi cắt đơn phân tử. Nó dễ dàng cắt xuyên qua ngay cả những lớp giáp dày, và trọng lượng nhẹ cho phép tung ra những đòn đánh nhanh.</MeleeWeapon_MonoSword.description>
+  <!-- EN: handle -->
+  <MeleeWeapon_MonoSword.tools.handle.label>chuôi kiếm</MeleeWeapon_MonoSword.tools.handle.label>
+  <!-- EN: point -->
+  <MeleeWeapon_MonoSword.tools.point.label>mũi kiếm</MeleeWeapon_MonoSword.tools.point.label>
+  <!-- EN: edge -->
+  <MeleeWeapon_MonoSword.tools.edge.label>lưỡi kiếm</MeleeWeapon_MonoSword.tools.edge.label>
+  
+  <!-- EN: plasmasword -->
+  <MeleeWeapon_PlasmaSword.label>kiếm plasma</MeleeWeapon_PlasmaSword.label>
+  <!-- EN: A metal-cored sword with a cutting edge. Plasma is wrapped around the core, held in place by an energy field. Targets are both sliced by the metal core, as well as burned or ignited by the plasma sheath. -->
+  <MeleeWeapon_PlasmaSword.description>Một thanh kiếm lõi kim loại có lưỡi sắc bén. Lớp plasma được bao bọc quanh lõi và giữ cố định bằng một trường năng lượng. Mục tiêu vừa bị lõi kim loại chém đứt, vừa bị lớp vỏ plasma thiêu đốt hoặc bắt lửa.</MeleeWeapon_PlasmaSword.description>
+  <!-- EN: handle -->
+  <MeleeWeapon_PlasmaSword.tools.handle.label>chuôi kiếm</MeleeWeapon_PlasmaSword.tools.handle.label>
+  <!-- EN: point -->
+  <MeleeWeapon_PlasmaSword.tools.point.label>mũi kiếm</MeleeWeapon_PlasmaSword.tools.point.label>
+  <!-- EN: edge -->
+  <MeleeWeapon_PlasmaSword.tools.edge.label>lưỡi kiếm</MeleeWeapon_PlasmaSword.tools.edge.label>
+  
+  <!-- EN: zeushammer -->
+  <MeleeWeapon_Zeushammer.label>búa xung điện Zeus</MeleeWeapon_Zeushammer.label>
+  <!-- EN: A warhammer with an embedded EMP capacitor. Upon impact, it blasts the target with an EMP burst in addition to the physical damage. -->
+  <MeleeWeapon_Zeushammer.description>Một cây búa chiến được gắn tụ điện EMP bên trong. Khi va chạm, ngoài sát thương vật lý nó còn giáng vào mục tiêu một luồng xung điện EMP.</MeleeWeapon_Zeushammer.description>
+  <!-- EN: handle -->
+  <MeleeWeapon_Zeushammer.tools.handle.label>cán búa</MeleeWeapon_Zeushammer.tools.handle.label>
+  <!-- EN: head -->
+  <MeleeWeapon_Zeushammer.tools.head.label>đầu búa</MeleeWeapon_Zeushammer.tools.head.label>
+  
+</LanguageData>

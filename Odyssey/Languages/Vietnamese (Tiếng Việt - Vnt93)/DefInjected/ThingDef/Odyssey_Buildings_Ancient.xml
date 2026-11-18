@@ -1,0 +1,291 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+<!-- EN: ancient ammo box -->
+  <AncientAmmoStack.label>hộp đạn cổ đại</AncientAmmoStack.label>
+  <!-- EN: A container of ancient ammunition. It's empty and any remaining rounds are corroded to uselessness. -->
+  <AncientAmmoStack.description>Một thùng chứa đạn dược cổ đại. Nó đã trống rỗng và những viên đạn còn sót lại đều bị ăn mòn đến mức vô dụng.</AncientAmmoStack.description>
+
+  <!-- EN: ancient antenna -->
+  <AncientAntenna.label>ăng-ten cổ đại</AncientAntenna.label>
+  <!-- EN: A rusted antenna used to transmit long-forgotten communications. -->
+  <AncientAntenna.description>Một cây ăng-ten rỉ sét từng được dùng để truyền đi những thông điệp đã bị lãng quên từ lâu.</AncientAntenna.description>
+
+  <!-- EN: ancient armchair -->
+  <AncientArmchair.label>ghế bành cổ đại</AncientArmchair.label>
+  <!-- EN: A faded and torn armchair. It's unusable in its current state. -->
+  <AncientArmchair.description>Một chiếc ghế bành phai màu và rách nát. Hiện tại nó không thể sử dụng được.</AncientArmchair.description>
+
+  <!-- EN: broken autocannon turret -->
+  <AncientAutocannonTurret.label>tháp pháo tự động bị hỏng</AncientAutocannonTurret.label>
+  <!-- EN: An autocannon turret with a shattered barrel. The targeting system is missing and all the components are rusted and bent to uselessness. -->
+  <AncientAutocannonTurret.description>Một tháp pháo tự động có nòng pháo bị vỡ nát. Hệ thống ngắm bắn đã biến mất và mọi linh kiện đều rỉ sét, cong vênh đến mức vô dụng.</AncientAutocannonTurret.description>
+
+  <!-- EN: large concrete barrier -->
+  <AncientBarrierLong.label>rào chắn bê tông lớn</AncientBarrierLong.label>
+  <!-- EN: A concrete barrier used to block the path of vehicles. -->
+  <AncientBarrierLong.description>Một rào chắn bằng bê tông dùng để chặn đường đi của xe cộ.</AncientBarrierLong.description>
+
+  <!-- EN: cracked bathtub -->
+  <AncientBathtub.label>bồn tắm bị nứt</AncientBathtub.label>
+  <!-- EN: A bathtub with deep cracks and rust stains. It's completely unusable. -->
+  <AncientBathtub.description>Một chiếc bồn tắm với những vết nứt sâu và các mảng ố rỉ sét. Nó hoàn toàn không thể sử dụng được.</AncientBathtub.description>
+
+  <!-- EN: old cardboard box -->
+  <AncientCardboardBox.label>thùng các-tông cũ</AncientCardboardBox.label>
+  <!-- EN: An soggy cardboard box filled with old detritus. -->
+  <AncientCardboardBox.description>Một thùng các-tông ẩm nhũn chứa đầy rác rưởi cũ kỹ.</AncientCardboardBox.description>
+
+  <!-- EN: ancient chembarrel -->
+  <AncientChembarrel.label>thùng nhiên liệu hóa học cổ đại</AncientChembarrel.label>
+  <!-- EN: A rusted barrel that once stored chemfuel. It's empty and corroded. -->
+  <AncientChembarrel.description>Một chiếc thùng phuy rỉ sét từng chứa nhiên liệu hóa học. Nó đã trống rỗng và bị ăn mòn.</AncientChembarrel.description>
+
+  <!-- EN: ancient chembarrel pallet -->
+  <AncientChembarrelPallet.label>kiện thùng nhiên liệu hóa học cổ đại</AncientChembarrelPallet.label>
+  <!-- EN: A stack of rusted barrels on a decayed pallet. Any valuable fuel leaked out long ago. -->
+  <AncientChembarrelPallet.description>Một chồng thùng phuy rỉ sét đặt trên tấm kê mục nát. Mọi thứ nhiên liệu giá trị bên trong đều đã rò rỉ ra ngoài từ lâu.</AncientChembarrelPallet.description>
+
+  <!-- EN: ancient chemtruck -->
+  <AncientChemtruck.label>xe chở nhiên liệu hóa học cổ đại</AncientChemtruck.label>
+  <!-- EN: An abandoned chemfuel transport truck. Any usable parts were looted long ago. -->
+  <AncientChemtruck.description>Một chiếc xe tải vận chuyển nhiên liệu hóa học bị bỏ hoang. Mọi bộ phận còn dùng được đều đã bị tháo dỡ lấy đi từ lâu.</AncientChemtruck.description>
+
+  <!-- EN: ancient cold storage -->
+  <AncientColdStorage.label>tủ cấp đông cổ đại</AncientColdStorage.label>
+  <!-- EN: An old refrigeration unit, now rusted shut. Any contents have long since decayed to dust. -->
+  <AncientColdStorage.description>Một thiết bị làm lạnh cũ kỹ, giờ đã rỉ sét kẹt cứng. Bất cứ thứ gì bên trong đều đã phân hủy thành tro bụi từ lâu.</AncientColdStorage.description>
+
+  <!-- EN: ruined crane arm -->
+  <AncientCraneArm.label>tay cần cẩu bị hỏng</AncientCraneArm.label>
+  <!-- EN: A rusted crane arm, twisted and broken. -->
+  <AncientCraneArm.description>Một tay cần cẩu rỉ sét, đã bị vặn xoắn và gãy nát.</AncientCraneArm.description>
+
+  <!-- EN: ruined crane arm -->
+  <AncientCraneArmSmall.label>tay cần cẩu bị hỏng</AncientCraneArmSmall.label>
+  <!-- EN: A smaller chunk of a crane arm, snapped and rusted. -->
+  <AncientCraneArmSmall.description>Một đoạn nhỏ hơn của tay cần cẩu, đã bị gãy lìa và rỉ sét.</AncientCraneArmSmall.description>
+
+  <!-- EN: ruined crane base -->
+  <AncientCraneBase.label>bệ cần cẩu bị hỏng</AncientCraneBase.label>
+  <!-- EN: The base of a large industrial crane. -->
+  <AncientCraneBase.description>Phần bệ đỡ của một cần cẩu công nghiệp cỡ lớn.</AncientCraneBase.description>
+
+  <!-- EN: ruined crane column -->
+  <AncientCraneColumn.label>trụ cần cẩu bị hỏng</AncientCraneColumn.label>
+  <!-- EN: A vertical support column from a ruined crane. It's rusted and no longer stable. -->
+  <AncientCraneColumn.description>Một cột trụ đỡ thẳng đứng của cần cẩu đã bị hư hại. Nó đã rỉ sét và không còn vững chắc nữa.</AncientCraneColumn.description>
+
+  <!-- EN: ancient crate pallet -->
+  <AncientCratePallet.label>kiện thùng hàng cổ đại</AncientCratePallet.label>
+  <!-- EN: A pallet for stacking and transporting crates. The contents have been scavenged long ago. -->
+  <AncientCratePallet.description>Một tấm kê dùng để xếp chồng và vận chuyển thùng hàng. Đồ đạc bên trong đã bị lục lọi lấy đi từ lâu.</AncientCratePallet.description>
+
+  <!-- EN: ancient destroyed console -->
+  <AncientDestroyedConsole.label>bảng điều khiển cổ đại bị phá hủy</AncientDestroyedConsole.label>
+  <!-- EN: A ruined console. It is now completely inoperable. Its usable parts were smashed or looted long ago. -->
+  <AncientDestroyedConsole.description>Một bảng điều khiển đổ nát. Giờ đây nó hoàn toàn không thể vận hành. Các bộ phận dùng được của nó đã bị đập phá hoặc lấy đi từ lâu.</AncientDestroyedConsole.description>
+
+  <!-- EN: ancient destroyed console -->
+  <AncientDestroyedConsoleLarge.label>bảng điều khiển cổ đại bị phá hủy</AncientDestroyedConsoleLarge.label>
+  <!-- EN: A ruined console. It is now completely inoperable. Its usable parts were smashed or looted long ago. -->
+  <AncientDestroyedConsoleLarge.description>Một bảng điều khiển đổ nát. Giờ đây nó hoàn toàn không thể vận hành. Các bộ phận dùng được của nó đã bị đập phá hoặc lấy đi từ lâu.</AncientDestroyedConsoleLarge.description>
+
+  <!-- EN: rusted double bed -->
+  <AncientDoubleBed.label>giường đôi rỉ sét</AncientDoubleBed.label>
+  <!-- EN: A double bed with a sagging, rusted frame. It's better than sleeping on the ground, but just barely. -->
+  <AncientDoubleBed.description>Một chiếc giường đôi với bộ khung trũng xuống và rỉ sét. Tuy vẫn tốt hơn ngủ dưới đất, nhưng cũng chỉ nhỉnh hơn đôi chút.</AncientDoubleBed.description>
+
+  <!-- EN: ancient drill rig -->
+  <AncientDrillPlatform.label>giàn khoan cổ đại</AncientDrillPlatform.label>
+  <!-- EN: A device meant for drilling deep into the earth. Any valuable parts were looted long ago. -->
+  <AncientDrillPlatform.description>Một thiết bị dùng để khoan sâu xuống lòng đất. Mọi bộ phận giá trị đều đã bị tháo dỡ lấy đi từ lâu.</AncientDrillPlatform.description>
+<!-- EN: ancient excavator -->
+  <AncientExcavator.label>máy xúc cổ đại</AncientExcavator.label>
+  <!-- EN: The remains of a mining vehicle. The valuable parts were looted long ago. -->
+  <AncientExcavator.description>Xác của một chiếc xe khai mỏ. Các bộ phận giá trị đều đã bị tháo dỡ lấy đi từ lâu.</AncientExcavator.description>
+
+  <!-- EN: rusted filing cabinet -->
+  <AncientFilingCabinet.label>tủ hồ sơ rỉ sét</AncientFilingCabinet.label>
+  <!-- EN: A corroded filing cabinet. There's nothing useful left inside. -->
+  <AncientFilingCabinet.description>Một chiếc tủ hồ sơ bị ăn mòn. Không còn thứ gì hữu ích sót lại bên trong.</AncientFilingCabinet.description>
+
+  <!-- EN: ruined forklift -->
+  <AncientForklift.label>xe nâng bị hỏng</AncientForklift.label>
+  <!-- EN: A broken forklift, rusted and missing parts. It's far too damaged to be repaired. -->
+  <AncientForklift.description>Một chiếc xe nâng hỏng hóc, rỉ sét và thiếu mất nhiều linh kiện. Nó đã hư hại quá nặng để có thể sửa chữa.</AncientForklift.description>
+
+  <!-- EN: ancient industrial shelf -->
+  <AncientIndustrialShelf.label>kệ công nghiệp cổ đại</AncientIndustrialShelf.label>
+  <!-- EN: An industrial shelf covered in rust. It offers nothing of value. -->
+  <AncientIndustrialShelf.description>Một chiếc kệ công nghiệp phủ đầy rỉ sét. Nó không có gì đáng giá.</AncientIndustrialShelf.description>
+
+  <!-- EN: rusted industrial truck -->
+  <AncientIndustrialTruck.label>xe tải công nghiệp rỉ sét</AncientIndustrialTruck.label>
+  <!-- EN: An industrial truck, heavily rusted and abandoned. The engine is beyond repair. -->
+  <AncientIndustrialTruck.description>Một chiếc xe tải công nghiệp rỉ sét nặng và bị bỏ hoang. Động cơ đã hư hại không thể sửa chữa.</AncientIndustrialTruck.description>
+
+  <!-- EN: rusted lockers -->
+  <AncientLockers.label>tủ khóa rỉ sét</AncientLockers.label>
+  <!-- EN: A set of metal lockers, heavily rusted and bent. They've been thoroughly looted. -->
+  <AncientLockers.description>Một dãy tủ khóa kim loại rỉ sét nặng và móp méo. Chúng đã bị lục lọi sạch sẽ.</AncientLockers.description>
+
+  <!-- EN: ancient container -->
+  <AncientMediumContainer.label>container cổ đại</AncientMediumContainer.label>
+  <!-- EN: A rusted shipping container. It's completely empty. -->
+  <AncientMediumContainer.description>Một thùng container vận chuyển rỉ sét. Nó hoàn toàn trống rỗng.</AncientMediumContainer.description>
+
+  <!-- EN: rusted metal crate -->
+  <AncientMetalCrate.label>thùng kim loại rỉ sét</AncientMetalCrate.label>
+  <!-- EN: A metal crate, now rusted shut. It's empty and worthless. -->
+  <AncientMetalCrate.description>Một chiếc thùng kim loại giờ đã rỉ sét kẹt cứng. Nó trống rỗng và vô giá trị.</AncientMetalCrate.description>
+
+  <!-- EN: ancient military barrier -->
+  <AncientMilitaryBarrier.label>rào chắn quân sự cổ đại</AncientMilitaryBarrier.label>
+  <!-- EN: A concrete barrier once used for military roadblocks. -->
+  <AncientMilitaryBarrier.description>Một rào chắn bê tông từng được dùng để lập chốt chặn đường quân sự.</AncientMilitaryBarrier.description>
+
+  <!-- EN: ancient military generator -->
+  <AncientMilitaryGeneratorSmall.label>máy phát điện quân sự cổ đại</AncientMilitaryGeneratorSmall.label>
+  <!-- EN: A small rusted generator. The fuel tank is empty and the engine is beyond repair. -->
+  <AncientMilitaryGeneratorSmall.description>Một máy phát điện nhỏ bị rỉ sét. Bình nhiên liệu đã cạn và động cơ hư hỏng không thể sửa chữa.</AncientMilitaryGeneratorSmall.description>
+
+  <!-- EN: busted mortar -->
+  <AncientMortar.label>súng cối bị hỏng</AncientMortar.label>
+  <!-- EN: A shattered mortar emplacement. It's smashed and will never work again. -->
+  <AncientMortar.description>Một ụ súng cối đã vỡ nát. Nó bị đập tan tành và sẽ không bao giờ hoạt động trở lại được nữa.</AncientMortar.description>
+
+  <!-- EN: rusted open container -->
+  <AncientOpenContainer.label>container mở nắp rỉ sét</AncientOpenContainer.label>
+  <!-- EN: A rusted shipping container. Its contents are worthless. -->
+  <AncientOpenContainer.description>Một thùng container vận chuyển rỉ sét. Những thứ bên trong chẳng đáng một xu.</AncientOpenContainer.description>
+
+  <!-- EN: ancient pipe -->
+  <AncientPipe.label>đường ống cổ đại</AncientPipe.label>
+  <!-- EN: A segment of old corroded piping. -->
+  <AncientPipe.description>Một đoạn đường ống cũ bị ăn mòn.</AncientPipe.description>
+
+  <!-- EN: ancient plant pot -->
+  <AncientPlantPot.label>chậu cây cổ đại</AncientPlantPot.label>
+  <!-- EN: A large cracked pot with dead soil. Nothing can grow here any more. -->
+  <AncientPlantPot.description>Một chiếc chậu lớn bị nứt chứa đất chết cằn cỗi. Không gì có thể mọc ở đây được nữa.</AncientPlantPot.description>
+
+  <!-- EN: rusted microwave -->
+  <AncientRustedMicrowave.label>lò vi sóng rỉ sét</AncientRustedMicrowave.label>
+  <!-- EN: An ancient microwave covered in rust. It's beyond repair. -->
+  <AncientRustedMicrowave.description>Một chiếc lò vi sóng cổ đại phủ đầy rỉ sét. Nó đã hỏng vượt quá khả năng sửa chữa.</AncientRustedMicrowave.description>
+
+  <!-- EN: ancient shelf -->
+  <AncientShelf.label>kệ đồ cổ đại</AncientShelf.label>
+  <!-- EN: An ancient shelf. It holds nothing of interest. -->
+  <AncientShelf.description>Một chiếc kệ đồ cổ đại. Trên đó chẳng có gì đáng chú ý.</AncientShelf.description>
+
+  <!-- EN: cracked shower -->
+  <AncientShower.label>vòi tắm hoa sen bị nứt</AncientShower.label>
+  <!-- EN: A broken shower stall. The plumbing is corroded and the ceramics are shattered. -->
+  <AncientShower.description>Một buồng tắm đứng bị hư hỏng. Hệ thống ống nước đã ăn mòn và lớp gốm sứ đã vỡ vụn.</AncientShower.description>
+
+  <!-- EN: ancient research bench -->
+  <AncientSimpleResearchBench.label>bàn nghiên cứu cổ đại</AncientSimpleResearchBench.label>
+  <!-- EN: An old, rudimentary research bench with corroded tools and faded notes. Nothing of value remains. -->
+  <AncientSimpleResearchBench.description>Một chiếc bàn nghiên cứu thô sơ cũ kỹ với các dụng cụ bị ăn mòn và những ghi chú phai mờ. Chẳng còn gì giá trị sót lại.</AncientSimpleResearchBench.description>
+
+  <!-- EN: rusted bed -->
+  <AncientSingleBed.label>giường rỉ sét</AncientSingleBed.label>
+  <!-- EN: A single bed frame with rusted metal and a torn mattress. It's better than sleeping on the ground, but just barely. -->
+  <AncientSingleBed.description>Một chiếc giường đơn có khung kim loại rỉ sét và tấm nệm rách nát. Tuy vẫn tốt hơn ngủ dưới đất, nhưng cũng chỉ nhỉnh hơn đôi chút.</AncientSingleBed.description>
+
+  <!-- EN: ancient container -->
+  <AncientSmallContainer.label>container cổ đại</AncientSmallContainer.label>
+  <!-- EN: A rusted shipping container. It's completely empty. -->
+  <AncientSmallContainer.description>Một thùng container vận chuyển rỉ sét. Nó hoàn toàn trống rỗng.</AncientSmallContainer.description>
+<!-- EN: ancient small shelf -->
+  <AncientSmallShelf.label>kệ đồ nhỏ cổ đại</AncientSmallShelf.label>
+  <!-- EN: An ancient shelf. There's nothing useful left on it. -->
+  <AncientSmallShelf.description>Một chiếc kệ đồ cổ đại. Chẳng còn thứ gì hữu ích sót lại trên đó.</AncientSmallShelf.description>
+
+  <!-- EN: ancient brewery -->
+  <AncientTableBrewery.label>bàn ủ bia cổ đại</AncientTableBrewery.label>
+  <!-- EN: A dilapidated brewing table once used for fermentation. The equipment is rusted beyond use. -->
+  <AncientTableBrewery.description>Một chiếc bàn ủ bia xập xệ từng được dùng để lên men. Thiết bị đã rỉ sét đến mức không thể dùng được nữa.</AncientTableBrewery.description>
+
+  <!-- EN: ancient butcher table -->
+  <AncientTableButcher.label>bàn xẻ thịt cổ đại</AncientTableButcher.label>
+  <!-- EN: A broken butcher's table littered with old stains. -->
+  <AncientTableButcher.description>Một chiếc bàn xẻ thịt hư hỏng đầy rẫy những vết ố cũ kỹ.</AncientTableButcher.description>
+
+  <!-- EN: ancient drug lab -->
+  <AncientTableDrugLab.label>bàn bào chế chất kích thích cổ đại</AncientTableDrugLab.label>
+  <!-- EN: A crumbling lab table with shattered glassware. The equipment is useless and contaminated. -->
+  <AncientTableDrugLab.description>Một chiếc bàn thí nghiệm mục nát với dụng cụ thủy tinh vỡ vụn. Trang thiết bị đã vô dụng và bị nhiễm bẩn.</AncientTableDrugLab.description>
+
+  <!-- EN: ancient machining table -->
+  <AncientTableMachining.label>bàn gia công cơ khí cổ đại</AncientTableMachining.label>
+  <!-- EN: A rusted machining table covered in debris. All useful parts have been scavenged. -->
+  <AncientTableMachining.description>Một chiếc bàn gia công cơ khí rỉ sét phủ đầy mảnh vụn. Mọi bộ phận còn dùng được đều đã bị thu nhặt lấy đi.</AncientTableMachining.description>
+
+  <!-- EN: ancient electric smithy -->
+  <AncientTableSmithingElectric.label>lò rèn điện cổ đại</AncientTableSmithingElectric.label>
+  <!-- EN: A ruined electric smithy with frayed wires and scorched surfaces. It's beyond repair. -->
+  <AncientTableSmithingElectric.description>Một lò rèn điện đổ nát với dây điện sờn rách và bề mặt cháy xém. Nó đã hỏng vượt quá khả năng sửa chữa.</AncientTableSmithingElectric.description>
+
+  <!-- EN: ancient fueled smithy -->
+  <AncientTableSmithingFueled.label>lò rèn đun củi cổ đại</AncientTableSmithingFueled.label>
+  <!-- EN: An ancient smithy that once burned fuel for crafting. Now, it's covered in soot and rust. -->
+  <AncientTableSmithingFueled.description>Một lò rèn cổ đại từng đốt nhiên liệu để rèn chế đồ đạc. Giờ đây, nó phủ đầy muội than và rỉ sét.</AncientTableSmithingFueled.description>
+
+  <!-- EN: ancient electric stove -->
+  <AncientTableStoveElectric.label>bếp điện cổ đại</AncientTableStoveElectric.label>
+  <!-- EN: An old electric stove with shattered heating elements. It's far too damaged to use. -->
+  <AncientTableStoveElectric.description>Một chiếc bếp điện cũ kỹ có bộ phận gia nhiệt bị vỡ nát. Nó đã hư hại quá nặng để sử dụng.</AncientTableStoveElectric.description>
+
+  <!-- EN: ancient fueled stove -->
+  <AncientTableStoveFueled.label>bếp đun củi cổ đại</AncientTableStoveFueled.label>
+  <!-- EN: A rusted cooking stove. It's beyond unusable. -->
+  <AncientTableStoveFueled.description>Một chiếc bếp nấu ăn rỉ sét. Nó hỏng đến mức không thể dùng nổi nữa.</AncientTableStoveFueled.description>
+
+  <!-- EN: ancient electric tailor bench -->
+  <AncientTableTailorElectric.label>bàn may điện cổ đại</AncientTableTailorElectric.label>
+  <!-- EN: A ruined tailor's bench with torn fabric and broken tools. It's beyond salvage. -->
+  <AncientTableTailorElectric.description>Một chiếc bàn may đổ nát với vải rách và dụng cụ gãy hỏng. Không còn cứu vãn nổi.</AncientTableTailorElectric.description>
+
+  <!-- EN: ancient hand tailor bench -->
+  <AncientTableTailorHand.label>bàn may thủ công cổ đại</AncientTableTailorHand.label>
+  <!-- EN: A simple tailor's bench with splintered wood and rusted needles. Nothing useful remains. -->
+  <AncientTableTailorHand.description>Một chiếc bàn may đơn sơ với gỗ mục nát và kim khâu rỉ sét. Chẳng còn thứ gì dùng được sót lại.</AncientTableTailorHand.description>
+
+  <!-- EN: ancient tunneler claw -->
+  <AncientTunnelerClaw.label>càng robot đào hầm cổ đại</AncientTunnelerClaw.label>
+  <!-- EN: The claw of an ancient mining mechanoid. All the parts are degraded to uselessness. -->
+  <AncientTunnelerClaw.description>Phần càng của một cơ giới khai mỏ cổ đại. Mọi linh kiện đều đã xuống cấp đến mức vô dụng.</AncientTunnelerClaw.description>
+
+  <!-- EN: ancient tunneler husk -->
+  <AncientTunnelerHusk.label>vỏ xác robot đào hầm cổ đại</AncientTunnelerHusk.label>
+  <!-- EN: The remains of an ancient mining mechanoid. Its complex parts are all degraded to uselessness. -->
+  <AncientTunnelerHusk.description>Phần xác còn sót lại của một cơ giới khai mỏ cổ đại. Các linh kiện phức tạp của nó đều đã xuống cấp đến mức vô dụng.</AncientTunnelerHusk.description>
+
+  <!-- EN: busted television -->
+  <AncientTV.label>tivi bị hỏng</AncientTV.label>
+  <!-- EN: A shattered television set. The screen is broken and the electronics are stripped out. -->
+  <AncientTV.description>Một chiếc tivi vỡ nát. Màn hình đã bể toang và toàn bộ linh kiện điện tử đã bị tháo sạch.</AncientTV.description>
+
+  <!-- EN: broken uranium slug turret -->
+  <AncientUraniumSlugTurret.label>tháp pháo đạn uranium bị hỏng</AncientUraniumSlugTurret.label>
+  <!-- EN: A heavy turret designed to fire uranium slugs. The mechanism is smashed and the ammo is depleted. -->
+  <AncientUraniumSlugTurret.description>Một tháp pháo hạng nặng được thiết kế để bắn đạn uranium. Cơ cấu máy móc đã bị đập nát và đạn dược cũng đã cạn sạch.</AncientUraniumSlugTurret.description>
+
+  <!-- EN: ancient wind turbine -->
+  <AncientWindTurbineBody.label>tua-bin gió cổ đại</AncientWindTurbineBody.label>
+  <!-- EN: A toppled wind turbine with broken blades. It's been scavenged for parts long ago. -->
+  <AncientWindTurbineBody.description>Một chiếc tua-bin gió đổ sập với cánh quạt gãy nát. Nó đã bị tháo lấy linh kiện từ lâu.</AncientWindTurbineBody.description>
+
+  <!-- EN: old wooden crate -->
+  <AncientWoodenCrate.label>thùng gỗ cũ</AncientWoodenCrate.label>
+  <!-- EN: A weathered wooden crate. It's empty, and the wood is brittle. -->
+  <AncientWoodenCrate.description>Một chiếc thùng gỗ dãi dầu sương gió. Bên trong trống rỗng và gỗ đã mục giòn.</AncientWoodenCrate.description>
+
+  <!-- EN: rubble pile -->
+  <RubblePile.label>đống gạch vụn</RubblePile.label>
+  <!-- EN: The crumbled remains of an ancient structure. -->
+  <RubblePile.description>Tàn tích đổ nát của một công trình cổ đại.</RubblePile.description>
+  
+</LanguageData>

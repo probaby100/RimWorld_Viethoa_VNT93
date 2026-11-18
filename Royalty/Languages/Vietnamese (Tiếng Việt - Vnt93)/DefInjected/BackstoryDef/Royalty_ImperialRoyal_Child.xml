@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+<!-- EN: [PAWN_nameDef] grew up in a noble family's manor in the outer country. [PAWN_possessive] early years were full of lessons in horseback riding, politics, and religion.\n\n[PAWN_nameDef] and [PAWN_possessive] friends found many ways to break the rules and have fun in the fields and forests. -->
+  <CountryLordling92.description>[PAWN_nameDef] lớn lên trong dinh thự của một gia tộc quý tộc nơi vùng quê hẻo lánh. Những năm tháng đầu đời [PAWN_possessive] tràn ngập những buổi học cưỡi ngựa, chính trị và tôn giáo.\n\n[PAWN_nameDef] cùng đám bạn [PAWN_possessive] luôn tìm ra đủ trò để phá rào và vui đùa giữa đồng nội và rừng sâu.</CountryLordling92.description>
+  <!-- EN: country lordling -->
+  <CountryLordling92.title>tiểu lãnh chúa miền quê</CountryLordling92.title>
+  <!-- EN: country lady -->
+  <CountryLordling92.titleFemale>tiểu thư miền quê</CountryLordling92.titleFemale>
+  <!-- EN: field lord -->
+  <CountryLordling92.titleShort>tiểu lãnh chúa</CountryLordling92.titleShort>
+  <!-- EN: field lady -->
+  <CountryLordling92.titleShortFemale>tiểu thư đồng quê</CountryLordling92.titleShortFemale>
+  
+  <!-- EN: [PAWN_nameDef]'s parents did not want another heir. Fearing a succession fight, they decided to neutralize [PAWN_objective] early.\n\nThey pampered [PAWN_nameDef] from birth, preventing [PAWN_objective] from developing the grit or knowledge necessary to be a threat to their favored son. [PAWN_nameDef] learned little more than how to manipulate the royal staff to get more food. -->
+  <PamperedLordling37.description>Cha mẹ của [PAWN_nameDef] không muốn có thêm một người thừa kế nào nữa. Lo sợ xảy ra cuộc chiến tranh giành ngôi vị, họ quyết định triệt tiêu khả năng của [PAWN_objective] ngay từ sớm.\n\nHọ nuông chiều [PAWN_nameDef] từ lúc lọt lòng, ngăn không cho [PAWN_objective] rèn giũa bản lĩnh hay tri thức cần thiết để có thể trở thành mối đe dọa đối với cậu con trai cưng của họ. [PAWN_nameDef] chẳng học được gì nhiều ngoài cách sai khiến đám gia nhân hoàng gia để vòi thêm đồ ăn.</PamperedLordling37.description>
+  <!-- EN: pampered lordling -->
+  <PamperedLordling37.title>công tử được nuông chiều</PamperedLordling37.title>
+  <!-- EN: pampered princess -->
+  <PamperedLordling37.titleFemale>tiểu thư được nuông chiều</PamperedLordling37.titleFemale>
+  <!-- EN: pampered -->
+  <PamperedLordling37.titleShort>được nuông chiều</PamperedLordling37.titleShort>
+  
+  <!-- EN: [PAWN_nameDef]'s family held their power base on a grand, ancient starship. Born and raised on the ship, [PAWN_nameDef] learned all about the rigors of shipboard life, and the politics and methods of interstellar battle and orbital invasion.\n\n[PAWN_pronoun] learned to feel most at home with strong walls close on all sides and the gentle hiss of atmosphere regulators. -->
+  <ShipboundLordling12.description>Gia tộc của [PAWN_nameDef] đặt nền móng quyền lực trên một phi thuyền liên sao vĩ đại và cổ xưa. Sinh ra và lớn lên ngay trên con tàu, [PAWN_nameDef] thấm nhuần mọi khắc nghiệt của đời sống trên tàu, cùng những toan tính chính trị và phương thức tác chiến liên sao lẫn đổ bộ từ quỹ đạo.\n\n[PAWN_pronoun] chỉ cảm thấy thực sự như đang ở nhà khi bốn bề là những bức vách kiên cố khép kín cùng tiếng xì nhẹ dịu êm của các bộ điều hòa khí quyển.</ShipboundLordling12.description>
+  <!-- EN: shipbound lordling -->
+  <ShipboundLordling12.title>tiểu lãnh chúa phi thuyền</ShipboundLordling12.title>
+  <!-- EN: shipbound lady -->
+  <ShipboundLordling12.titleFemale>tiểu thư phi thuyền</ShipboundLordling12.titleFemale>
+  <!-- EN: ship lord -->
+  <ShipboundLordling12.titleShort>tiểu chủ tàu</ShipboundLordling12.titleShort>
+  <!-- EN: ship lady -->
+  <ShipboundLordling12.titleShortFemale>tiểu thư tàu</ShipboundLordling12.titleShortFemale>
+  
+  <!-- EN: [PAWN_nameDef]'s noble family did not want [PAWN_objective], but could not afford to be seen directly assassinating [PAWN_objective] either. They attempted to get [PAWN_objective] killed by assigning [PAWN_objective] dangerous training without proper protection at too young an age.\n\nAgainst all odds, [PAWN_nameDef] survived the jousting contests, horsewar matches, riverrun competitions and warzones. In the end, it only made [PAWN_objective] stronger. -->
+  <UnwantedSurvivor67.description>Gia tộc quý tộc của [PAWN_nameDef] không hề mong muốn sự tồn tại của [PAWN_objective], nhưng cũng không thể để thiên hạ thấy họ trực tiếp ám sát [PAWN_objective]. Họ tìm cách đẩy [PAWN_objective] vào chỗ chết bằng việc giao cho [PAWN_objective] những bài huấn luyện hiểm nghèo khi còn quá nhỏ mà chẳng hề có đồ bảo hộ tử tế.\n\nBất chấp mọi hiểm nguy, [PAWN_nameDef] vẫn sống sót qua những cuộc đấu thương trên lưng ngựa, các trận kỵ chiến, những cuộc đua vượt sông dữ và cả vùng chiến sự. Rốt cuộc, tất cả chỉ càng tôi luyện cho [PAWN_objective] mạnh mẽ hơn mà thôi.</UnwantedSurvivor67.description>
+  <!-- EN: unwanted survivor -->
+  <UnwantedSurvivor67.title>kẻ sống sót bị ruồng bỏ</UnwantedSurvivor67.title>
+  <!-- EN: survivor -->
+  <UnwantedSurvivor67.titleShort>sống sót</UnwantedSurvivor67.titleShort>
+  
+  <!-- EN: [PAWN_nameDef] was born to a royal house with a grand manor in a great city. [PAWN_pronoun] spent [PAWN_possessive] youth in lessons on politics.\n\nWhenever [PAWN_pronoun] could, [PAWN_pronoun] would escape with [PAWN_possessive] friends to explore the half-built substructure of the metropolis. -->
+  <UrbanLordling82.description>[PAWN_nameDef] sinh ra trong một gia tộc hoàng gia sở hữu dinh thự tráng lệ giữa một đô thị lớn. [PAWN_pronoun] trải qua tuổi thiếu thời [PAWN_possessive] bên những bài học về chính trị.\n\nBất cứ khi nào [PAWN_pronoun] có dịp, [PAWN_pronoun] lại trốn ra ngoài cùng đám bạn [PAWN_possessive] để khám phá những tầng kết cấu ngầm còn đang xây dở của đại đô thị.</UrbanLordling82.description>
+  <!-- EN: urban lordling -->
+  <UrbanLordling82.title>tiểu lãnh chúa đô thị</UrbanLordling82.title>
+  <!-- EN: urban lady -->
+  <UrbanLordling82.titleFemale>tiểu thư đô thị</UrbanLordling82.titleFemale>
+  <!-- EN: city lord -->
+  <UrbanLordling82.titleShort>tiểu lãnh chúa</UrbanLordling82.titleShort>
+  <!-- EN: city lady -->
+  <UrbanLordling82.titleShortFemale>tiểu thư</UrbanLordling82.titleShortFemale>
+  
+</LanguageData>

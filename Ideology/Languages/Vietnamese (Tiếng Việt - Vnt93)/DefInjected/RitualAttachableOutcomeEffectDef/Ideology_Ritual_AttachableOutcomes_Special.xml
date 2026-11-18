@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+<!-- EN: discover ancient complex -->
+  <DiscoverAncientComplex.label>phát hiện khu phức hợp cổ đại</DiscoverAncientComplex.label>
+  <!-- EN: you will discover the location of an ancient complex nearby. -->
+  <DiscoverAncientComplex.effectDesc>bạn sẽ phát hiện vị trí của một khu phức hợp cổ đại gần đây.</DiscoverAncientComplex.effectDesc>
+  <!-- EN: You've discovered the location of an ancient complex. -->
+  <DiscoverAncientComplex.letterInfoText>Bạn đã phát hiện ra vị trí của một khu phức hợp cổ đại.</DiscoverAncientComplex.letterInfoText>
+
+  <!-- EN: farm animals wander in -->
+  <FarmAnimalsWanderIn.label>gia súc lạc vào khu thuộc địa</FarmAnimalsWanderIn.label>
+  <!-- EN: a group of farm animals will be attracted and join the colony. -->
+  <FarmAnimalsWanderIn.effectDesc>một đàn gia súc sẽ bị thu hút tìm đến và gia nhập khu thuộc địa.</FarmAnimalsWanderIn.effectDesc>
+  <!-- EN: Curious farm animals have wandered in, attracted by the commotion. -->
+  <FarmAnimalsWanderIn.letterInfoText>Một đàn gia súc tò mò đã đi lạc vào khu vực này vì bị thu hút bởi bầu không khí náo nhiệt.</FarmAnimalsWanderIn.letterInfoText>
+
+  <!-- EN: gauranlen pod sprout -->
+  <GauranlenTreePod.label>mầm cây Gauranlen đâm chồi</GauranlenTreePod.label>
+  <!-- EN: a Gauranlen pod will sprout at a random location on the map, if it can. -->
+  <GauranlenTreePod.effectDesc>một bầu mầm cây Gauranlen sẽ đâm chồi tại một vị trí ngẫu nhiên trên bản đồ, nếu điều kiện cho phép.</GauranlenTreePod.effectDesc>
+  <!-- EN: A Gauranlen pod sprouted nearby. -->
+  <GauranlenTreePod.letterInfoText>Một bầu mầm cây Gauranlen vừa đâm chồi gần đây.</GauranlenTreePod.letterInfoText>
+
+  <!-- EN: insect jelly -->
+  <InsectJellyTunnels.label>sữa chúa côn trùng</InsectJellyTunnels.label>
+  <!-- EN: insect jelly deposits will be deposited from underground. -->
+  <InsectJellyTunnels.effectDesc>các ụ sữa chúa côn trùng sẽ trồi lên từ dưới lòng đất.</InsectJellyTunnels.effectDesc>
+  <!-- EN: A giant insect colony underground has deposited some insect jelly. -->
+  <InsectJellyTunnels.letterInfoText>Một tổ côn trùng khổng lồ dưới lòng đất đã đùn lên một lượng sữa chúa côn trùng.</InsectJellyTunnels.letterInfoText>
+
+  <!-- EN: nearby faction goodwill -->
+  <NearbyFactionGoodwill.label>thiện cảm với phe phái lân cận</NearbyFactionGoodwill.label>
+  <!-- EN: you will gain goodwill from the nearest faction base. -->
+  <NearbyFactionGoodwill.effectDesc>bạn sẽ nhận được thiện cảm từ căn cứ phe phái gần nhất.</NearbyFactionGoodwill.effectDesc>
+  <!-- EN: You gained {AMOUNT} goodwill with {FACTION_name}. -->
+  <NearbyFactionGoodwill.letterInfoText>Bạn đã nhận được {AMOUNT} điểm thiện cảm với {FACTION_name}.</NearbyFactionGoodwill.letterInfoText>
+
+  <!-- EN: random recruit -->
+  <RandomRecruit.label>chiêu mộ ngẫu nhiên</RandomRecruit.label>
+  <!-- EN: 50% chance of random recruit of the same ideoligion joining your colony. -->
+  <RandomRecruit.effectDesc>có 50% cơ hội một tân binh ngẫu nhiên cùng hệ tư tưởng tín ngưỡng sẽ gia nhập khu thuộc địa của bạn.</RandomRecruit.effectDesc>
+  <!-- EN: A wanderer has arrived and wants to join your colony. -->
+  <RandomRecruit.letterInfoText>Một lữ khách vừa tìm đến và muốn gia nhập khu thuộc địa của bạn.</RandomRecruit.letterInfoText>
+  
+</LanguageData>

@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+<!-- EN: alchemist -->
+  <Alchemist.label>nhà giả kim</Alchemist.label>
+  <!-- EN: {PAWN_nameDef} claims an extensive knowledge of alchemical practice. {PAWN_pronoun} can, using unknown archotechnological influence, transmute steel into various valuable resources. -->
+  <Alchemist.letterExtra>{PAWN_nameDef} tự nhận có hiểu biết sâu rộng về thuật giả kim. Nhờ tác động từ siêu công nghệ Archotech bí ẩn, {PAWN_pronoun} có thể biến đổi thép thành nhiều loại tài nguyên quý giá khác nhau.</Alchemist.letterExtra>
+  
+  <!-- EN: body mastery -->
+  <BodyMastery.label>làm chủ cơ thể</BodyMastery.label>
+  <!-- EN: {PAWN_nameDef}'s eyes are pure white. Using local folk knowledge, {PAWN_pronoun} has mastered {PAWN_possessive} metabolic and circadian rhythms. At least, that's what {PAWN_pronoun} claims. {PAWN_nameDef} never sleeps and doesn't need to eat, though in {PAWN_possessive} eyes you see a primal hunger. -->
+  <BodyMastery.letterExtra>Đôi mắt của {PAWN_nameDef} trắng dã hoàn toàn. Áp dụng tri thức dân gian địa phương, {PAWN_pronoun} đã làm chủ được quá trình trao đổi chất và nhịp sinh học {PAWN_possessive}. Ít nhất đó là những gì {PAWN_pronoun} tuyên bố. {PAWN_nameDef} không bao giờ ngủ và chẳng cần ăn uống, thế nhưng trong ánh mắt {PAWN_possessive} bạn lại thấy một cơn đói nguyên thủy.</BodyMastery.letterExtra>
+  
+  <!-- EN: death refusal -->
+  <DeathRefusal.label>chống chết</DeathRefusal.label>
+  <!-- EN: As the former subject of a cultist ritual, {PAWN_nameDef} has the ability to defy death. Black archotechnology courses throughout {PAWN_possessive} body, allowing {PAWN_objective} to self-resurrect. When {PAWN_pronoun} does, {PAWN_possessive} flesh rapidly reforms, replacing missing organs and healing wounds. The process is, however, imperfect. -->
+  <DeathRefusal.letterExtra>Từng là vật thí nghiệm của một nghi lễ tà giáo, {PAWN_nameDef} sở hữu khả năng thách thức cái chết. Siêu công nghệ hắc ám Archotech luân chuyển khắp cơ thể {PAWN_possessive}, cho phép {PAWN_objective} tự hồi sinh. Khi {PAWN_pronoun} hồi sinh, da thịt {PAWN_possessive} nhanh chóng tái tạo, thay thế các cơ quan nội tạng bị thiếu và chữa lành vết thương. Tuy nhiên, quá trình này vẫn không hoàn hảo.</DeathRefusal.letterExtra>
+  
+  <!-- EN: fleshcrafter -->
+  <Fleshcrafter.label>kẻ biến đổi da thịt</Fleshcrafter.label>
+  <!-- EN: {PAWN_nameDef} claims to be gifted with the dark art of animating dead flesh. {PAWN_pronoun} can turn corpses into hideous fleshbeasts. -->
+  <Fleshcrafter.letterExtra>{PAWN_nameDef} tự nhận mình được ban cho tà thuật kích hoạt xác thịt đã chết. {PAWN_pronoun} có thể biến các xác chết thành những con quái thú thịt gớm ghiếc.</Fleshcrafter.letterExtra>
+  
+  <!-- EN: joybringer -->
+  <Joybringer.label>người truyền niềm vui</Joybringer.label>
+  <!-- EN: {PAWN_nameDef} is a bringer of joy and serenity whose abilities go beyond mere charisma. {PAWN_pronoun} lifts spirits and inspires others by telling jokes and spreading blissful thoughts. -->
+  <Joybringer.letterExtra>{PAWN_nameDef} là người mang lại niềm vui và sự thanh thản với khả năng vượt xa sức thu hút thông thường. {PAWN_pronoun} vực dậy tinh thần và truyền cảm hứng cho người khác bằng cách kể chuyện cười và lan tỏa những suy nghĩ an vui.</Joybringer.letterExtra>
+  
+  <!-- EN: occultist -->
+  <Occultist.label>học giả huyền bí</Occultist.label>
+  <!-- EN: {PAWN_pronoun} is deeply knowledgeable of all things related to the void. {PAWN_pronoun} can study unnatural phenomena faster than others and will also teach others when {PAWN_pronoun} gets the chance. -->
+  <Occultist.letterExtra>{PAWN_pronoun} hiểu biết sâu sắc về mọi thứ liên quan đến hư không. {PAWN_pronoun} có thể nghiên cứu các hiện tượng dị thường nhanh hơn người khác và cũng sẽ truyền dạy lại cho mọi người mỗi khi {PAWN_pronoun} có cơ hội.</Occultist.letterExtra>
+  
+  <!-- EN: perfect human -->
+  <PerfectHuman.label>con người hoàn hảo</PerfectHuman.label>
+  <!-- EN: {PAWN_nameDef} is skilled in everything to an unnatural degree. Regardless of the subject, {PAWN_pronoun} has mastered it. In addition, {PAWN_possessive} work ethic is remarkable. {PAWN_pronoun} appears to be the perfect worker. -->
+  <PerfectHuman.letterExtra>{PAWN_nameDef} thành thạo mọi việc ở mức độ phi thường. Bất kể lĩnh vực nào, {PAWN_pronoun} đều đã thông thạo. Ngoài ra, tinh thần làm việc {PAWN_possessive} vô cùng đáng nể. {PAWN_pronoun} có vẻ là một người lao động hoàn hảo.</PerfectHuman.letterExtra>
+  
+  <!-- EN: psychic butcher -->
+  <PsychicButcher.label>đồ tể tâm linh</PsychicButcher.label>
+  <!-- EN: Animals are skittish around {PAWN_nameDef}. {PAWN_pronoun} has the unnatural power to deform the flesh of living creatures, causing them to erupt into piles of twisted meat. {PAWN_nameDef} claims to use {PAWN_possessive} gift only to butcher animals - but it's clear {PAWN_pronoun} could just as easily butcher a person. -->
+  <PsychicButcher.letterExtra>Động vật thường tỏ ra hoảng sợ khi ở gần {PAWN_nameDef}. {PAWN_pronoun} sở hữu sức mạnh dị thường có thể làm biến dạng da thịt của sinh vật sống, khiến chúng nổ tung thành những đống thịt vặn vẹo. {PAWN_nameDef} tuyên bố chỉ sử dụng năng lực {PAWN_possessive} để giết mổ động vật — nhưng rõ ràng {PAWN_pronoun} cũng có thể dễ dàng làm thịt một con người theo cách tương tự.</PsychicButcher.letterExtra>
+  
+  <!-- EN: shambler overlord -->
+  <ShamblerOverlord.label>chúa tể thây ma vật vờ</ShamblerOverlord.label>
+  <!-- EN: {PAWN_nameDef}'s body is riddled with corrupt archites. {PAWN_pronoun} can release them at will, creating a cloud of deadlife dust which can reanimate nearby corpses. -->
+  <ShamblerOverlord.letterExtra>Cơ thể {PAWN_nameDef} chứa đầy các hạt nano Archite bị tha hóa. {PAWN_pronoun} có thể giải phóng chúng tùy ý, tạo ra một đám mây bụi gọi xác có khả năng đánh thức các xác chết gần đó.</ShamblerOverlord.letterExtra>
+  
+  <!-- EN: unnatural healing -->
+  <UnnaturalHealing.label>chữa trị dị thường</UnnaturalHealing.label>
+  <!-- EN: {PAWN_pronoun} offers to use {PAWN_possessive} healing power to help you. -->
+  <UnnaturalHealing.letterExtra>{PAWN_pronoun} ngỏ ý sử dụng sức mạnh chữa trị {PAWN_possessive} để giúp đỡ bạn.</UnnaturalHealing.letterExtra>
+  
+</LanguageData>

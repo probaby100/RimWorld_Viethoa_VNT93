@@ -1,0 +1,144 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+<!-- EN: cat -->
+  <Cat.label>mèo</Cat.label>
+  <Cat.labelFemale>mèo cái</Cat.labelFemale>
+  <Cat.labelFemalePlural>mèo cái</Cat.labelFemalePlural>
+  <Cat.labelMale>mèo đực</Cat.labelMale>
+  <Cat.labelMalePlural>mèo đực</Cat.labelMalePlural>
+  <Cat.labelPlural>mèo</Cat.labelPlural>
+  <!-- EN: kitten -->
+  <Cat.lifeStages.kitten.label>mèo non</Cat.lifeStages.kitten.label>
+  <Cat.lifeStages.kitten.labelFemale>mèo non</Cat.lifeStages.kitten.labelFemale>
+  <Cat.lifeStages.kitten.labelFemalePlural>mèo non</Cat.lifeStages.kitten.labelFemalePlural>
+  <Cat.lifeStages.kitten.labelMale>mèo non</Cat.lifeStages.kitten.labelMale>
+  <Cat.lifeStages.kitten.labelMalePlural>mèo non</Cat.lifeStages.kitten.labelMalePlural>
+  <Cat.lifeStages.kitten.labelPlural>mèo non</Cat.lifeStages.kitten.labelPlural>
+  <Cat.lifeStages.1.label>mèo tơ</Cat.lifeStages.1.label>
+  <Cat.lifeStages.1.labelFemale>mèo cái tơ</Cat.lifeStages.1.labelFemale>
+  <Cat.lifeStages.1.labelFemalePlural>mèo cái tơ</Cat.lifeStages.1.labelFemalePlural>
+  <Cat.lifeStages.1.labelMale>mèo đực tơ</Cat.lifeStages.1.labelMale>
+  <Cat.lifeStages.1.labelMalePlural>mèo đực tơ</Cat.lifeStages.1.labelMalePlural>
+  <Cat.lifeStages.1.labelPlural>mèo tơ</Cat.lifeStages.1.labelPlural>
+  <Cat.lifeStages.2.label>mèo</Cat.lifeStages.2.label>
+  <Cat.lifeStages.2.labelFemale>mèo cái</Cat.lifeStages.2.labelFemale>
+  <Cat.lifeStages.2.labelFemalePlural>mèo cái</Cat.lifeStages.2.labelFemalePlural>
+  <Cat.lifeStages.2.labelMale>mèo đực</Cat.lifeStages.2.labelMale>
+  <Cat.lifeStages.2.labelMalePlural>mèo đực</Cat.lifeStages.2.labelMalePlural>
+  <Cat.lifeStages.2.labelPlural>mèo</Cat.lifeStages.2.labelPlural>
+  
+  <!-- EN: guinea pig -->
+  <GuineaPig.label>chuột lang</GuineaPig.label>
+  
+  <!-- EN: husky -->
+  <Husky.label>chó husky</Husky.label>
+  <Husky.labelFemale>chó husky cái</Husky.labelFemale>
+  <Husky.labelFemalePlural>chó husky cái</Husky.labelFemalePlural>
+  <Husky.labelMale>chó husky đực</Husky.labelMale>
+  <Husky.labelMalePlural>chó husky đực</Husky.labelMalePlural>
+  <!-- EN: huskies -->
+  <Husky.labelPlural>chó husky</Husky.labelPlural>
+  <!-- EN: husky puppy -->
+  <Husky.lifeStages.husky_puppy.label>chó husky non</Husky.lifeStages.husky_puppy.label>
+  <Husky.lifeStages.husky_puppy.labelFemale>chó husky non</Husky.lifeStages.husky_puppy.labelFemale>
+  <Husky.lifeStages.husky_puppy.labelFemalePlural>chó husky non</Husky.lifeStages.husky_puppy.labelFemalePlural>
+  <Husky.lifeStages.husky_puppy.labelMale>chó husky non</Husky.lifeStages.husky_puppy.labelMale>
+  <Husky.lifeStages.husky_puppy.labelMalePlural>chó husky non</Husky.lifeStages.husky_puppy.labelMalePlural>
+  <!-- EN: husky puppies -->
+  <Husky.lifeStages.husky_puppy.labelPlural>chó husky non</Husky.lifeStages.husky_puppy.labelPlural>
+  <Husky.lifeStages.1.label>chó husky tơ</Husky.lifeStages.1.label>
+  <Husky.lifeStages.1.labelFemale>chó husky cái tơ</Husky.lifeStages.1.labelFemale>
+  <Husky.lifeStages.1.labelFemalePlural>chó husky cái tơ</Husky.lifeStages.1.labelFemalePlural>
+  <Husky.lifeStages.1.labelMale>chó husky đực tơ</Husky.lifeStages.1.labelMale>
+  <Husky.lifeStages.1.labelMalePlural>chó husky đực tơ</Husky.lifeStages.1.labelMalePlural>
+  <Husky.lifeStages.1.labelPlural>chó husky tơ</Husky.lifeStages.1.labelPlural>
+  <Husky.lifeStages.2.label>chó husky</Husky.lifeStages.2.label>
+  <Husky.lifeStages.2.labelFemale>chó husky cái</Husky.lifeStages.2.labelFemale>
+  <Husky.lifeStages.2.labelFemalePlural>chó husky cái</Husky.lifeStages.2.labelFemalePlural>
+  <Husky.lifeStages.2.labelMale>chó husky đực</Husky.lifeStages.2.labelMale>
+  <Husky.lifeStages.2.labelMalePlural>chó husky đực</Husky.lifeStages.2.labelMalePlural>
+  <Husky.lifeStages.2.labelPlural>chó husky</Husky.lifeStages.2.labelPlural>
+  
+  <!-- EN: labrador retriever -->
+  <LabradorRetriever.label>chó tha mồi labrador</LabradorRetriever.label>
+  <LabradorRetriever.labelFemale>chó tha mồi labrador cái</LabradorRetriever.labelFemale>
+  <LabradorRetriever.labelFemalePlural>chó tha mồi labrador cái</LabradorRetriever.labelFemalePlural>
+  <LabradorRetriever.labelMale>chó tha mồi labrador đực</LabradorRetriever.labelMale>
+  <LabradorRetriever.labelMalePlural>chó tha mồi labrador đực</LabradorRetriever.labelMalePlural>
+  <LabradorRetriever.labelPlural>chó tha mồi labrador</LabradorRetriever.labelPlural>
+  <!-- EN: labrador puppy -->
+  <LabradorRetriever.lifeStages.labrador_puppy.label>chó tha mồi labrador non</LabradorRetriever.lifeStages.labrador_puppy.label>
+  <LabradorRetriever.lifeStages.labrador_puppy.labelFemale>chó tha mồi labrador non</LabradorRetriever.lifeStages.labrador_puppy.labelFemale>
+  <LabradorRetriever.lifeStages.labrador_puppy.labelFemalePlural>chó tha mồi labrador non</LabradorRetriever.lifeStages.labrador_puppy.labelFemalePlural>
+  <LabradorRetriever.lifeStages.labrador_puppy.labelMale>chó tha mồi labrador non</LabradorRetriever.lifeStages.labrador_puppy.labelMale>
+  <LabradorRetriever.lifeStages.labrador_puppy.labelMalePlural>chó tha mồi labrador non</LabradorRetriever.lifeStages.labrador_puppy.labelMalePlural>
+  <!-- EN: labrador puppies -->
+  <LabradorRetriever.lifeStages.labrador_puppy.labelPlural>chó tha mồi labrador non</LabradorRetriever.lifeStages.labrador_puppy.labelPlural>
+  <LabradorRetriever.lifeStages.1.label>chó tha mồi labrador tơ</LabradorRetriever.lifeStages.1.label>
+  <LabradorRetriever.lifeStages.1.labelFemale>chó tha mồi labrador cái tơ</LabradorRetriever.lifeStages.1.labelFemale>
+  <LabradorRetriever.lifeStages.1.labelFemalePlural>chó tha mồi labrador cái tơ</LabradorRetriever.lifeStages.1.labelFemalePlural>
+  <LabradorRetriever.lifeStages.1.labelMale>chó tha mồi labrador đực tơ</LabradorRetriever.lifeStages.1.labelMale>
+  <LabradorRetriever.lifeStages.1.labelMalePlural>chó tha mồi labrador đực tơ</LabradorRetriever.lifeStages.1.labelMalePlural>
+  <LabradorRetriever.lifeStages.1.labelPlural>chó tha mồi labrador tơ</LabradorRetriever.lifeStages.1.labelPlural>
+  <LabradorRetriever.lifeStages.2.label>chó tha mồi labrador</LabradorRetriever.lifeStages.2.label>
+  <LabradorRetriever.lifeStages.2.labelFemale>chó tha mồi labrador cái</LabradorRetriever.lifeStages.2.labelFemale>
+  <LabradorRetriever.lifeStages.2.labelFemalePlural>chó tha mồi labrador cái</LabradorRetriever.lifeStages.2.labelFemalePlural>
+  <LabradorRetriever.lifeStages.2.labelMale>chó tha mồi labrador đực</LabradorRetriever.lifeStages.2.labelMale>
+  <LabradorRetriever.lifeStages.2.labelMalePlural>chó tha mồi labrador đực</LabradorRetriever.lifeStages.2.labelMalePlural>
+  <LabradorRetriever.lifeStages.2.labelPlural>chó tha mồi labrador</LabradorRetriever.lifeStages.2.labelPlural>
+  
+  <!-- EN: monkey -->
+  <Monkey.label>khỉ</Monkey.label>
+  <Monkey.labelFemale>khỉ cái</Monkey.labelFemale>
+  <Monkey.labelFemalePlural>khỉ cái</Monkey.labelFemalePlural>
+  <Monkey.labelMale>khỉ đực</Monkey.labelMale>
+  <Monkey.labelMalePlural>khỉ đực</Monkey.labelMalePlural>
+  <Monkey.labelPlural>khỉ</Monkey.labelPlural>
+  <Monkey.lifeStages.0.label>khỉ non</Monkey.lifeStages.0.label>
+  <Monkey.lifeStages.0.labelFemale>khỉ non</Monkey.lifeStages.0.labelFemale>
+  <Monkey.lifeStages.0.labelFemalePlural>khỉ non</Monkey.lifeStages.0.labelFemalePlural>
+  <Monkey.lifeStages.0.labelMale>khỉ non</Monkey.lifeStages.0.labelMale>
+  <Monkey.lifeStages.0.labelMalePlural>khỉ non</Monkey.lifeStages.0.labelMalePlural>
+  <Monkey.lifeStages.0.labelPlural>khỉ non</Monkey.lifeStages.0.labelPlural>
+  <Monkey.lifeStages.1.label>khỉ tơ</Monkey.lifeStages.1.label>
+  <Monkey.lifeStages.1.labelFemale>khỉ cái tơ</Monkey.lifeStages.1.labelFemale>
+  <Monkey.lifeStages.1.labelFemalePlural>khỉ cái tơ</Monkey.lifeStages.1.labelFemalePlural>
+  <Monkey.lifeStages.1.labelMale>khỉ đực tơ</Monkey.lifeStages.1.labelMale>
+  <Monkey.lifeStages.1.labelMalePlural>khỉ đực tơ</Monkey.lifeStages.1.labelMalePlural>
+  <Monkey.lifeStages.1.labelPlural>khỉ tơ</Monkey.lifeStages.1.labelPlural>
+  <Monkey.lifeStages.2.label>khỉ</Monkey.lifeStages.2.label>
+  <Monkey.lifeStages.2.labelFemale>khỉ cái</Monkey.lifeStages.2.labelFemale>
+  <Monkey.lifeStages.2.labelFemalePlural>khỉ cái</Monkey.lifeStages.2.labelFemalePlural>
+  <Monkey.lifeStages.2.labelMale>khỉ đực</Monkey.lifeStages.2.labelMale>
+  <Monkey.lifeStages.2.labelMalePlural>khỉ đực</Monkey.lifeStages.2.labelMalePlural>
+  <Monkey.lifeStages.2.labelPlural>khỉ</Monkey.lifeStages.2.labelPlural>
+  
+  <!-- EN: yorkshire terrier -->
+  <YorkshireTerrier.label>chó sục yorkshire</YorkshireTerrier.label>
+  <YorkshireTerrier.labelFemale>chó sục yorkshire cái</YorkshireTerrier.labelFemale>
+  <YorkshireTerrier.labelFemalePlural>chó sục yorkshire cái</YorkshireTerrier.labelFemalePlural>
+  <YorkshireTerrier.labelMale>chó sục yorkshire đực</YorkshireTerrier.labelMale>
+  <YorkshireTerrier.labelMalePlural>chó sục yorkshire đực</YorkshireTerrier.labelMalePlural>
+  <YorkshireTerrier.labelPlural>chó sục yorkshire</YorkshireTerrier.labelPlural>
+  <!-- EN: yorkshire terrier puppy -->
+  <YorkshireTerrier.lifeStages.yorkshire_terrier_puppy.label>chó sục yorkshire non</YorkshireTerrier.lifeStages.yorkshire_terrier_puppy.label>
+  <YorkshireTerrier.lifeStages.yorkshire_terrier_puppy.labelFemale>chó sục yorkshire non</YorkshireTerrier.lifeStages.yorkshire_terrier_puppy.labelFemale>
+  <YorkshireTerrier.lifeStages.yorkshire_terrier_puppy.labelFemalePlural>chó sục yorkshire non</YorkshireTerrier.lifeStages.yorkshire_terrier_puppy.labelFemalePlural>
+  <YorkshireTerrier.lifeStages.yorkshire_terrier_puppy.labelMale>chó sục yorkshire non</YorkshireTerrier.lifeStages.yorkshire_terrier_puppy.labelMale>
+  <YorkshireTerrier.lifeStages.yorkshire_terrier_puppy.labelMalePlural>chó sục yorkshire non</YorkshireTerrier.lifeStages.yorkshire_terrier_puppy.labelMalePlural>
+  <!-- EN: yorkshire terrier puppies -->
+  <YorkshireTerrier.lifeStages.yorkshire_terrier_puppy.labelPlural>chó sục yorkshire non</YorkshireTerrier.lifeStages.yorkshire_terrier_puppy.labelPlural>
+  <YorkshireTerrier.lifeStages.1.label>chó sục yorkshire tơ</YorkshireTerrier.lifeStages.1.label>
+  <YorkshireTerrier.lifeStages.1.labelFemale>chó sục yorkshire cái tơ</YorkshireTerrier.lifeStages.1.labelFemale>
+  <YorkshireTerrier.lifeStages.1.labelFemalePlural>chó sục yorkshire cái tơ</YorkshireTerrier.lifeStages.1.labelFemalePlural>
+  <YorkshireTerrier.lifeStages.1.labelMale>chó sục yorkshire đực tơ</YorkshireTerrier.lifeStages.1.labelMale>
+  <YorkshireTerrier.lifeStages.1.labelMalePlural>chó sục yorkshire đực tơ</YorkshireTerrier.lifeStages.1.labelMalePlural>
+  <YorkshireTerrier.lifeStages.1.labelPlural>chó sục yorkshire tơ</YorkshireTerrier.lifeStages.1.labelPlural>
+  <YorkshireTerrier.lifeStages.2.label>chó sục yorkshire</YorkshireTerrier.lifeStages.2.label>
+  <YorkshireTerrier.lifeStages.2.labelFemale>chó sục yorkshire cái</YorkshireTerrier.lifeStages.2.labelFemale>
+  <YorkshireTerrier.lifeStages.2.labelFemalePlural>chó sục yorkshire cái</YorkshireTerrier.lifeStages.2.labelFemalePlural>
+  <YorkshireTerrier.lifeStages.2.labelMale>chó sục yorkshire đực</YorkshireTerrier.lifeStages.2.labelMale>
+  <YorkshireTerrier.lifeStages.2.labelMalePlural>chó sục yorkshire đực</YorkshireTerrier.lifeStages.2.labelMalePlural>
+  <YorkshireTerrier.lifeStages.2.labelPlural>chó sục yorkshire</YorkshireTerrier.lifeStages.2.labelPlural>
+  
+</LanguageData>

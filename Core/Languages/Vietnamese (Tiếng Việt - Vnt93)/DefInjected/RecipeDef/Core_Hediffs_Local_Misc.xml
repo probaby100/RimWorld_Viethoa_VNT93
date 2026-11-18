@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+<!-- EN: cure scaria -->
+  <CureScaria.label>chữa bệnh điên Scaria</CureScaria.label>
+  <!-- EN: This special medical operation cures scaria. -->
+  <CureScaria.description>Ca phẫu thuật y tế đặc biệt này giúp chữa khỏi bệnh điên Scaria.</CureScaria.description>
+  <!-- EN: Curing scaria. -->
+  <CureScaria.jobString>Đang chữa bệnh điên Scaria.</CureScaria.jobString>
+  <!-- EN: {0} has successfully cured {1}'s scaria. -->
+  <CureScaria.successfullyRemovedHediffMessage>{0} đã chữa khỏi thành công bệnh điên Scaria cho {1}.</CureScaria.successfullyRemovedHediffMessage>
+
+  <!-- EN: sterilize -->
+  <Sterilize.label>triệt sản</Sterilize.label>
+  <!-- EN: Sterilize a creature so it can no longer reproduce. -->
+  <Sterilize.description>Triệt sản một sinh vật để nó không thể sinh sản được nữa.</Sterilize.description>
+  <!-- EN: sterilizing TargetA. -->
+  <Sterilize.jobString>đang triệt sản TargetA.</Sterilize.jobString>
+  <!-- EN: {0} has successfully sterilized {1}. -->
+  <Sterilize.successfullyRemovedHediffMessage>{0} đã triệt sản thành công cho {1}.</Sterilize.successfullyRemovedHediffMessage>
+  
+</LanguageData>

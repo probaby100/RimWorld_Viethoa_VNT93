@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+<!-- EN: burned stump -->
+  <BurnedTree.label>gốc cây cháy</BurnedTree.label>
+  <!-- EN: A burned tree stump. It's ugly and yields very little usable wood. -->
+  <BurnedTree.description>Một gốc cây bị cháy đen. Nó trông rất xấu xí và cho rất ít gỗ dùng được.</BurnedTree.description>
+  
+  <!-- EN: chopped stump -->
+  <ChoppedStump.label>gốc cây bị chặt</ChoppedStump.label>
+  <!-- EN: A stump left behind after a tree has been felled. The stump can be extracted but yields very little usable wood. Left outdoors, the stump will deteriorate in time. -->
+  <ChoppedStump.description>Một gốc cây sót lại sau khi cây bị đốn hạ. Có thể nhổ bỏ gốc cây nhưng nó cho rất ít gỗ dùng được. Nếu để ngoài trời, gốc cây sẽ dần mục nát theo thời gian.</ChoppedStump.description>
+  
+  <!-- EN: dye -->
+  <Dye.label>thuốc nhuộm</Dye.label>
+  <!-- EN: Dye extracted from a tinctoria plant. It can be used to change the color of walls, buildings, and more. -->
+  <Dye.description>Thuốc nhuộm chiết xuất từ cây tinctoria. Nó có thể dùng để đổi màu tường, công trình và nhiều thứ khác.</Dye.description>
+  
+  <!-- EN: ambrosia bush -->
+  <Plant_Ambrosia.label>bụi cây Ambrosia</Plant_Ambrosia.label>
+  <!-- EN: A rare wild bush which yields the ambrosia fruit. Ambrosia fruit is delicious and produces a drug-like mood boost. Ambrosia cannot be farmed, which makes wild ambrosia groves very valuable.\n\nIts rarity, beauty, and desirability are why ambrosia was named after the food of the ancient Greek gods. -->
+  <Plant_Ambrosia.description>Một loài cây bụi hoang dã hiếm có cho ra quả Ambrosia. Quả Ambrosia rất thơm ngon và tạo ra tác dụng cải thiện tâm trạng giống như chất kích thích. Không thể canh tác Ambrosia, điều đó khiến những lùm cây Ambrosia mọc hoang trở nên vô cùng giá trị.\n\nSự quý hiếm, vẻ đẹp và sức hấp dẫn của nó là lý do quả Ambrosia được đặt tên theo thức ăn của các vị thần Hy Lạp cổ đại.</Plant_Ambrosia.description>
+  
+  <!-- EN: timbershroom -->
+  <Plant_Timbershroom.label>nấm gỗ</Plant_Timbershroom.label>
+  <!-- EN: A tall brown mushroom with a long stem. When harvested, it yields a wood-like substance. -->
+  <Plant_Timbershroom.description>Một loài nấm màu nâu thân cao với cuống dài. Khi thu hoạch, nó cho ra một loại vật chất giống như gỗ.</Plant_Timbershroom.description>
+  
+  <!-- EN: tinctoria -->
+  <Plant_Tinctoria.label>cây tinctoria</Plant_Tinctoria.label>
+  <!-- EN: A genetically-engineered flower-like crop which secretes a self-altering dye. Tinctoria dye can be coaxed into different colors and used to change the color of walls, buildings, and more. -->
+  <Plant_Tinctoria.description>Một loại cây trồng dạng hoa được biến đổi gen, tiết ra một loại thuốc nhuộm tự biến đổi màu. Thuốc nhuộm từ cây tinctoria có thể được điều chỉnh thành nhiều màu khác nhau và dùng để đổi màu tường, công trình cùng nhiều thứ khác.</Plant_Tinctoria.description>
+  
+  <!-- EN: smashed stump -->
+  <SmashedStump.label>gốc cây bị phá nát</SmashedStump.label>
+  <!-- EN: The remnants of a tree destroyed by damage. It's ugly. The stump can be extracted but yields very little usable wood. Left outdoors, the stump will deteriorate in time. -->
+  <SmashedStump.description>Phần còn sót lại của một cái cây bị phá hủy do sát thương. Nó trông rất xấu xí. Có thể nhổ bỏ gốc cây nhưng nó cho rất ít gỗ dùng được. Nếu để ngoài trời, gốc cây sẽ dần mục nát theo thời gian.</SmashedStump.description>
+  
+</LanguageData>

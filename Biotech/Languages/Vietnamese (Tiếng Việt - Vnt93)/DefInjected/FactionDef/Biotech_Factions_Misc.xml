@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+<!-- EN: rough pig union -->
+  <OutlanderRoughPig.label>liên minh Pigskin hung hãn</OutlanderRoughPig.label>
+  <!-- EN: A loose union of hardy pigskin townships. They're willing to make friends, even with thinsnouts, but they're also ready to toss a bomb and gnaw human gristle when it suits them. Treat them with respect and they'll offer a trotter to an ally in need. Turn against them and the last thing you hear might be a triumphant battle squeal. -->
+  <OutlanderRoughPig.description>Một liên minh lỏng lẻo gồm các thị trấn cứng cỏi của người Pigskin. Họ sẵn lòng kết bạn, kể cả với đám người mũi nhỏ, nhưng cũng sẵn sàng ném bom và gặm sụn người bất cứ khi nào thấy có lợi. Nếu đối xử tôn trọng, họ sẽ chìa bàn tay móng guốc ra giúp đỡ đồng minh lúc hoạn nạn. Còn nếu trở mặt chống lại họ, âm thanh cuối cùng bạn nghe thấy có thể là tiếng rống chiến thắng vang dội.</OutlanderRoughPig.description>
+  <!-- EN: prime councilor -->
+  <OutlanderRoughPig.leaderTitle>thủ lĩnh hội đồng</OutlanderRoughPig.leaderTitle>
+  <!-- EN: {0} from {1} are attacking your {2}. -->
+  <OutlanderRoughPig.messageDefendersAttacking>{0} của {1} đang tấn công {2} của bạn.</OutlanderRoughPig.messageDefendersAttacking>
+  <!-- EN: pigskin -->
+  <OutlanderRoughPig.pawnSingular>người Pigskin</OutlanderRoughPig.pawnSingular>
+  <!-- EN: pigskins -->
+  <OutlanderRoughPig.pawnsPlural>người Pigskin</OutlanderRoughPig.pawnsPlural>
+
+  <!-- EN: waster pirates -->
+  <PirateWaster.label>băng cướp Waster</PirateWaster.label>
+  <!-- EN: A loose collection of violent pirate bands made up primarily of wasters - xenohumans engineered to thrive around toxins and pollution. They have little interest in building, or farming, preferring to take their sustenance from others using violence.\n\nTheir technology level depends mostly on who they've managed to steal from recently. Mostly they carry gunpowder weapons, though some prefer to stab victims at close range. -->
+  <PirateWaster.description>Một tập hợp lỏng lẻo các băng cướp bạo lực với thành phần chủ yếu là người kháng độc Waster — nhóm người biến đổi gen được tạo ra để sinh sôi mạnh mẽ giữa độc tố và ô nhiễm. Chúng chẳng mấy hứng thú với việc xây dựng hay trồng trọt, mà thích dùng bạo lực cướp đoạt nguồn sống từ kẻ khác.\n\nTrình độ công nghệ của chúng phụ thuộc chủ yếu vào việc gần đây chúng cướp phá được của ai. Phần lớn chúng mang theo vũ khí thuốc súng, dù một số tên lại thích áp sát đâm nạn nhân ở cự ly gần.</PirateWaster.description>
+  <!-- EN: boss -->
+  <PirateWaster.leaderTitle>tên trùm</PirateWaster.leaderTitle>
+  <!-- EN: {0} from {1} are attacking your {2}. -->
+  <PirateWaster.messageDefendersAttacking>{0} của {1} đang tấn công {2} của bạn.</PirateWaster.messageDefendersAttacking>
+  <!-- EN: waster -->
+  <PirateWaster.pawnSingular>người Waster</PirateWaster.pawnSingular>
+  <!-- EN: wasters -->
+  <PirateWaster.pawnsPlural>người Waster</PirateWaster.pawnsPlural>
+
+  <!-- EN: yttakin pirates -->
+  <PirateYttakin.label>băng cướp Yttakin</PirateYttakin.label>
+  <!-- EN: A close-knit band of hulking, fur-bodied pirates of the yttakin xenotype. They refuse to deal with outsiders and are quick to call their animal warriors against those who disrespect them - or whose wealth they intend to take.\n\nOriginally engineered to populate the icy planet Yttak, yttakin now pursue their traditional lifestyle on many worlds. -->
+  <PirateYttakin.description>Một băng cướp gắn kết chặt chẽ gồm những chiến binh vạm vỡ đầy lông lá thuộc chủng người Yttakin. Chúng từ chối giao thiệp với người ngoài và sẵn sàng triệu hồi chiến thú tấn công bất kỳ kẻ nào dám coi thường mình — hoặc những kẻ mà chúng nhắm tới để cướp bóc tài sản.\n\nVốn được biến đổi gen để định cư trên hành tinh băng giá Yttak, ngày nay người Yttakin vẫn duy trì lối sống truyền thống của mình trên nhiều thế giới.</PirateYttakin.description>
+  <!-- EN: boss -->
+  <PirateYttakin.leaderTitle>tên trùm</PirateYttakin.leaderTitle>
+  <!-- EN: {0} from {1} are attacking your {2}. -->
+  <PirateYttakin.messageDefendersAttacking>{0} của {1} đang tấn công {2} của bạn.</PirateYttakin.messageDefendersAttacking>
+  <!-- EN: yttakin -->
+  <PirateYttakin.pawnSingular>người Yttakin</PirateYttakin.pawnSingular>
+  <!-- EN: yttakin -->
+  <PirateYttakin.pawnsPlural>người Yttakin</PirateYttakin.pawnsPlural>
+
+  <!-- EN: sanguophages -->
+  <Sanguophages.label>huyết tộc Sanguophage</Sanguophages.label>
+  <!-- EN: A group of ancient sanguophages. -->
+  <Sanguophages.description>Một nhóm huyết tộc Sanguophage cổ xưa.</Sanguophages.description>
+  <!-- EN: leader -->
+  <Sanguophages.leaderTitle>thủ lĩnh</Sanguophages.leaderTitle>
+  <!-- EN: {0} from {1} are attacking your {2}. -->
+  <Sanguophages.messageDefendersAttacking>{0} của {1} đang tấn công {2} của bạn.</Sanguophages.messageDefendersAttacking>
+  <!-- EN: sanguophage -->
+  <Sanguophages.pawnSingular>huyết tộc Sanguophage</Sanguophages.pawnSingular>
+  <!-- EN: sanguophages -->
+  <Sanguophages.pawnsPlural>huyết tộc Sanguophage</Sanguophages.pawnsPlural>
+
+  <!-- EN: fierce neanderthal tribe -->
+  <TribeRoughNeanderthal.label>bộ lạc Neanderthal hung hãn</TribeRoughNeanderthal.label>
+  <!-- EN: An unfriendly, territorial tribe of neanderthals. They are open to peaceful trade, but are otherwise unfriendly and territorial. Warriors from their tribe won't hesitate to bash in the skulls of anyone they deem dangerous. Their numbers, and the extreme amounts of damage they absorb before falling make them serious foes despite their lack of technology and analytical ability.\n\nHaving been on this planet for countless generations, they have no memory of how they got here. They might be the descendants of a neanderthal service caste from a dead civilization, or even the leftovers from some ancient science experiment. -->
+  <TribeRoughNeanderthal.description>Một bộ lạc Neanderthal kém thân thiện và có ý thức lãnh thổ rất cao. Họ vẫn mở cửa giao thương hòa bình, nhưng ngoài ra luôn cảnh giác và bảo vệ lãnh địa gắt gao. Các chiến binh của bộ lạc sẽ không ngần ngại đập nát hộp sọ của bất kỳ ai mà họ cho là nguy hiểm. Quân số đông đảo cùng sức chịu đòn khủng khiếp trước khi gục ngã khiến họ trở thành đối thủ đáng gờm, bất chấp sự thiếu thốn về công nghệ và năng lực phân tích.\n\nĐã sinh sống trên hành tinh này qua vô số thế hệ, họ hoàn toàn không còn ký ức về việc mình đến đây bằng cách nào. Họ có thể là hậu duệ của một tầng lớp lao dịch Neanderthal từ nền văn minh đã diệt vong, hoặc thậm chí là tàn dư từ một thí nghiệm khoa học cổ đại nào đó.</TribeRoughNeanderthal.description>
+  <!-- EN: chief -->
+  <TribeRoughNeanderthal.leaderTitle>tù trưởng</TribeRoughNeanderthal.leaderTitle>
+  <!-- EN: {0} from {1} are attacking your {2}. -->
+  <TribeRoughNeanderthal.messageDefendersAttacking>{0} của {1} đang tấn công {2} của bạn.</TribeRoughNeanderthal.messageDefendersAttacking>
+  <!-- EN: neanderthal -->
+  <TribeRoughNeanderthal.pawnSingular>người Neanderthal</TribeRoughNeanderthal.pawnSingular>
+  <!-- EN: neanderthals -->
+  <TribeRoughNeanderthal.pawnsPlural>người Neanderthal</TribeRoughNeanderthal.pawnsPlural>
+
+  <!-- EN: savage impid tribe -->
+  <TribeSavageImpid.label>bộ lạc Impid man rợ</TribeSavageImpid.label>
+  <!-- EN: A vicious tribe of yellow-skinned, fire-spewing impids. This particular tribe has no intention of coexisting peacefully with anyone else. Their warriors are experts at using their natural speed and flame attacks to burn the towns and children of other peoples.\n\nHaving been here for thousands of years, the origins of this tribe are lost in myth. They might descend from a group of settlers who lost their technology, or an impid community in some long-ruined civilization. -->
+  <TribeSavageImpid.description>Một bộ lạc tàn bạo gồm những kẻ da vàng biết phun lửa thuộc chủng người Impid. Bộ lạc này hoàn toàn không có ý định chung sống hòa bình với bất kỳ ai khác. Chiến binh của chúng rất lão luyện trong việc tận dụng tốc độ thiên bẩm cùng đòn tấn công bằng lửa để thiêu rụi thị trấn và con trẻ của các dân tộc khác.\n\nĐã tồn tại ở đây suốt hàng nghìn năm, nguồn gốc của bộ lạc này đã chìm vào huyền thoại. Chúng có thể là hậu duệ của một nhóm người khai hoang bị mất hết công nghệ, hoặc một cộng đồng người Impid từ nền văn minh đã sụp đổ từ lâu.</TribeSavageImpid.description>
+  <!-- EN: chief -->
+  <TribeSavageImpid.leaderTitle>tù trưởng</TribeSavageImpid.leaderTitle>
+  <!-- EN: {0} from {1} are attacking your {2}. -->
+  <TribeSavageImpid.messageDefendersAttacking>{0} của {1} đang tấn công {2} của bạn.</TribeSavageImpid.messageDefendersAttacking>
+  <!-- EN: imp -->
+  <TribeSavageImpid.pawnSingular>người Impid</TribeSavageImpid.pawnSingular>
+  <!-- EN: imps -->
+  <TribeSavageImpid.pawnsPlural>người Impid</TribeSavageImpid.pawnsPlural>
+  
+</LanguageData>

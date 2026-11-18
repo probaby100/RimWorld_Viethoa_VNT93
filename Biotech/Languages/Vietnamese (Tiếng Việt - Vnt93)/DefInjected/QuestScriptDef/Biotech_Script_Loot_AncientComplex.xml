@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+<!-- EN:
+    <li>questDescription->You've [discoveryDesc] of an ancient complex nearby that contains the remains of a long-dead mechanitor.\n\nMechanitors can create, control, and manipulate mechanoids for work and combat. If you can break into the complex and collect the mechanitor's corpse, you can extract their mechlink and turn one of your own colonists into a mechanitor.\n\nBe warned - these kinds of structures can contain a variety of threats, and your activity at the complex might draw unwanted attention.</li>
+    <li>discoveryDesc(discovered==false)->learned</li>
+    <li>discoveryDesc(discovered==true)->determined the location</li>
+  -->
+  <OpportunitySite_AncientComplex_Mechanitor.questDescriptionRules.rulesStrings>
+    <li>questDescription->Bạn [discoveryDesc] một khu phức hợp cổ đại gần đây có chứa di hài của một người điều khiển robot cơ giới đã qua đời từ lâu.\n\nNgười điều khiển robot cơ giới có thể chế tạo, chỉ huy và vận dụng robot cơ giới để làm việc cũng như chiến đấu. Nếu đột nhập vào khu phức hợp và thu hồi thi thể của người điều khiển robot cơ giới đó, bạn có thể chiết xuất chip liên kết cơ giới của họ để biến một dân thuộc địa của mình thành người điều khiển robot cơ giới.\n\nHãy cảnh giác - những công trình dạng này có thể ẩn chứa nhiều mối đe dọa khác nhau, và hoạt động của bạn tại khu phức hợp có thể thu hút sự chú ý không mong muốn.</li>
+    <li>discoveryDesc(discovered==false)->vừa biết thông tin về</li>
+    <li>discoveryDesc(discovered==true)->đã xác định được vị trí của</li>
+  </OpportunitySite_AncientComplex_Mechanitor.questDescriptionRules.rulesStrings>
+  <!-- EN:
+    <li>questName(p=3)->[complexAdj] mechanitor [complex]</li>
+    <li>questName->mechanitor [complex]</li>
+    <li>complexAdj->secret</li>
+    <li>complexAdj->ancient</li>
+    <li>complexAdj->old</li>
+    <li>complexAdj->hidden</li>
+    <li>complexAdj->dusty</li>
+    <li>complexAdj->dangerous</li>
+    <li>complexAdj->hidden</li>
+    <li>complex->complex</li>
+    <li>complex->lair</li>
+    <li>complex->base</li>
+    <li>complex->compound</li>
+    <li>complex->crypt</li>
+    <li>complex->mechplex</li>
+    <li>complex->mechsite</li>
+  -->
+  <OpportunitySite_AncientComplex_Mechanitor.questNameRules.rulesStrings>
+    <li>questName(p=3)->[complex] [complexAdj] của người điều khiển robot cơ giới</li>
+    <li>questName->[complex] của người điều khiển robot cơ giới</li>
+    <li>complexAdj->bí mật</li>
+    <li>complexAdj->cổ đại</li>
+    <li>complexAdj->cũ kỹ</li>
+    <li>complexAdj->ẩn giấu</li>
+    <li>complexAdj->phủ bụi</li>
+    <li>complexAdj->nguy hiểm</li>
+    <li>complexAdj->kín đáo</li>
+    <li>complex->Khu phức hợp</li>
+    <li>complex->Hang ổ</li>
+    <li>complex->Căn cứ</li>
+    <li>complex->Tổ hợp</li>
+    <li>complex->Hầm mộ</li>
+    <li>complex->Phức hợp cơ giới</li>
+    <li>complex->Cơ sở cơ giới</li>
+  </OpportunitySite_AncientComplex_Mechanitor.questNameRules.rulesStrings>
+  
+</LanguageData>

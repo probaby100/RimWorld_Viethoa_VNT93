@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+<!-- EN: harp -->
+  <Harp.label>đàn hạc</Harp.label>
+  <!-- EN: Craft the harp, a simple stationary musical instrument popular among nobility in some cultures. -->
+  <Harp.description>Chế tạo đàn hạc, một loại nhạc cụ đặt cố định đơn giản được giới quý tộc ở một số nền văn hóa ưa chuộng.</Harp.description>
+  <!-- EN:
+    <li>subject->harps</li>
+    <li>subject->simple string instruments</li>
+    <li>subject_story->trained in the school of music</li>
+    <li>subject_story->constructed a harp from common feral world materials</li>
+    <li>subject_story->performed a harp solo for the Imperial nobility</li>
+    <li>subject_story->practiced glissandos every day</li>
+    <li>subject_story->researched the cultural significance of stringed instrument usage</li>
+    <li>subject_gerund->playing the harp</li>
+  -->
+  <Harp.generalRules.rulesStrings>
+    <li>subject->đàn hạc</li>
+    <li>subject->nhạc cụ dây đơn giản</li>
+    <li>subject_story->từng được đào tạo tại trường âm nhạc</li>
+    <li>subject_story->đã chế tác một cây đàn hạc từ các vật liệu phổ biến trên một thế giới hoang dã</li>
+    <li>subject_story->đã biểu diễn độc tấu đàn hạc cho giới quý tộc Đế Chế thưởng thức</li>
+    <li>subject_story->đã luyện tập kỹ thuật vuốt dây mỗi ngày</li>
+    <li>subject_story->đã nghiên cứu ý nghĩa văn hóa của việc sử dụng nhạc cụ dây</li>
+    <li>subject_gerund->chơi đàn hạc</li>
+  </Harp.generalRules.rulesStrings>
+
+  <!-- EN: harpsichord -->
+  <Harpsichord.label>đàn harpsichord</Harpsichord.label>
+  <!-- EN: Craft the harpsichord, a complex stationary musical instrument. -->
+  <Harpsichord.description>Chế tạo đàn harpsichord, một loại nhạc cụ đặt cố định phức tạp.</Harpsichord.description>
+  <!-- EN:
+    <li>subject->harpsichord</li>
+    <li>subject_story->led a renaissance in the harpsichord in the coreworld systems</li>
+    <li>subject_story->tuned harpsichords for concert use on Glitterworlds</li>
+    <li>subject_story->took up a role as lead harpischordist for the local philharmonic</li>
+    <li>subject_story->constructed dual-keyboard harpsichords focused on harmonics</li>
+    <li>subject_gerund->playing the harpsichord</li>
+  -->
+  <Harpsichord.generalRules.rulesStrings>
+    <li>subject->đàn harpsichord</li>
+    <li>subject_story->đã dẫn dắt phong trào phục hưng đàn harpsichord khắp các hệ sao thế giới lõi</li>
+    <li>subject_story->đã lên dây đàn harpsichord phục vụ các buổi hòa nhạc trên những thế giới hào nhoáng</li>
+    <li>subject_story->đã đảm nhận vai trò nghệ sĩ đàn harpsichord chính cho dàn nhạc giao hưởng địa phương</li>
+    <li>subject_story->đã chế tạo những cây đàn harpsichord hai tầng phím chú trọng vào hòa âm</li>
+    <li>subject_gerund->chơi đàn harpsichord</li>
+  </Harpsichord.generalRules.rulesStrings>
+
+  <!-- EN: piano -->
+  <Piano.label>đàn piano</Piano.label>
+  <!-- EN: Craft the piano, an advanced stationary musical instrument. -->
+  <Piano.description>Chế tạo đàn piano, một loại nhạc cụ đặt cố định tiên tiến.</Piano.description>
+  <!-- EN:
+    <li>subject->piano</li>
+    <li>subject_story->was acquainted with the entire corpus of stringed instruments</li>
+    <li>subject_story->joined a music academy, where the students learned about composers as much as the piano itself</li>
+    <li>subject_story->transported pianos between the coreworlds</li>
+    <li>subject_story->recorded the techniques of several master pianists</li>
+    <li>subject_story->constructed a strange piano</li>
+    <li>subject_gerund->playing the piano</li>
+  -->
+  <Piano.generalRules.rulesStrings>
+    <li>subject->đàn piano</li>
+    <li>subject_story->đã am hiểu trọn vẹn kho tàng nhạc cụ dây</li>
+    <li>subject_story->đã gia nhập một học viện âm nhạc, nơi học viên tìm hiểu về các nhà soạn nhạc nhiều ngang ngửa với bản thân cây đàn piano</li>
+    <li>subject_story->đã vận chuyển đàn piano qua lại giữa các thế giới lõi</li>
+    <li>subject_story->đã ghi chép lại kỹ thuật của nhiều nghệ sĩ piano bậc thầy</li>
+    <li>subject_story->đã chế tạo một cây đàn piano kỳ lạ</li>
+    <li>subject_gerund->chơi đàn piano</li>
+  </Piano.generalRules.rulesStrings>
+  
+</LanguageData>

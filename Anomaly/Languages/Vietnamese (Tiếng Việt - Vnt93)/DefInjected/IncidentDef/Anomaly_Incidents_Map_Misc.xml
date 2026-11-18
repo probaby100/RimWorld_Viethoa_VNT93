@@ -1,0 +1,101 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+<!-- EN: blood rain -->
+  <BloodRain.label>mưa máu cuồng nộ</BloodRain.label>
+  <!-- EN: Blood rain -->
+  <BloodRain.letterLabel>Mưa máu cuồng nộ</BloodRain.letterLabel>
+
+  <!-- EN: creepjoiner join -->
+  <CreepJoinerJoin.label>kẻ lạ mặt kỳ dị gia nhập</CreepJoinerJoin.label>
+
+  <!-- EN: creepjoiner join -->
+  <CreepJoinerJoin_Metalhorror.label>kẻ lạ mặt kỳ dị gia nhập</CreepJoinerJoin_Metalhorror.label>
+
+  <!-- EN: death pall -->
+  <DeathPall.label>sương mù gọi xác</DeathPall.label>
+  <!-- EN: Death pall -->
+  <DeathPall.letterLabel>Sương mù gọi xác</DeathPall.letterLabel>
+
+  <!-- EN: fleshmass heart -->
+  <FleshmassHeart.label>trái tim khối thịt</FleshmassHeart.label>
+  <!-- EN: Something from below -->
+  <FleshmassHeart.letterLabel>Thứ gì đó từ dưới lòng đất</FleshmassHeart.letterLabel>
+  <!-- EN: A small circle of terrain has begun to shift and crack apart. Something is digging up towards the surface. Rhythmic pulsations shake the ground from underneath. -->
+  <FleshmassHeart.letterText>Một khoảnh đất tròn nhỏ bắt đầu chuyển dịch và nứt toác ra. Thứ gì đó đang đào bới trồi lên mặt đất. Những nhịp đập đều đặn làm rung chuyển nền đất từ bên dưới.</FleshmassHeart.letterText>
+
+  <!-- EN: distress signal -->
+  <GiveQuest_DistressCall.label>tín hiệu cầu cứu</GiveQuest_DistressCall.label>
+  <!-- EN: Distress signal -->
+  <GiveQuest_DistressCall.letterLabel>Tín hiệu cầu cứu</GiveQuest_DistressCall.letterLabel>
+
+  <!-- EN: golden cube arrival -->
+  <GoldenCubeArrival.label>khối lập phương vàng xuất hiện</GoldenCubeArrival.label>
+
+  <!-- EN: harbinger tree -->
+  <HarbingerTreeProvoked.label>cây ăn xác</HarbingerTreeProvoked.label>
+  <!-- EN: Harbinger tree sprout -->
+  <HarbingerTreeProvoked.letterLabel>Cây ăn xác đâm chồi</HarbingerTreeProvoked.letterLabel>
+  <!-- EN: A harbinger tree has sprouted nearby. These gnarled trees grow flesh-like coverings, and can feed on corpses and raw meat placed nearby. If well fed, the grove will continue to grow.\n\nIn a tribal myth, these trees are the emissaries of a shapeless god who rules an endless black ocean. The myth ends after the shapeless god reaches up from the water and tears down the sky. -->
+  <HarbingerTreeProvoked.letterText>Một cây ăn xác vừa đâm chồi ở gần đây. Loài cây xù xì gân guốc này mọc lớp vỏ ngoài tựa như thịt sống, và có thể ăn xác chết lẫn thịt sống đặt gần đó. Nếu được nuôi dưỡng đầy đủ, rặng cây sẽ tiếp tục sinh sôi.\n\nTrong một truyền thuyết bộ lạc, những cái cây này là sứ giả của một vị thần vô hình cai quản đại dương đen thẳm vô tận. Truyền thuyết ấy khép lại khi vị thần vô hình trỗi dậy từ mặt nước và xé toạc bầu trời.</HarbingerTreeProvoked.letterText>
+
+  <!-- EN: metalhorror implantation -->
+  <MetalhorrorImplantation.label>ký sinh quái vật kim loại ký sinh</MetalhorrorImplantation.label>
+
+  <!-- EN: mysterious cargo cube -->
+  <MysteriousCargoCube.label>kiện hàng bí ẩn chứa khối lập phương</MysteriousCargoCube.label>
+
+  <!-- EN: mysterious cargo revenant spine -->
+  <MysteriousCargoRevenantSpine.label>kiện hàng bí ẩn chứa xương sống bóng ma thôi miên</MysteriousCargoRevenantSpine.label>
+
+  <!-- EN: mysterious cargo corpse -->
+  <MysteriousCargoUnnaturalCorpse.label>kiện hàng bí ẩn chứa thi thể</MysteriousCargoUnnaturalCorpse.label>
+
+  <!-- EN: nociosphere -->
+  <Nociosphere.label>khối cầu đau đớn</Nociosphere.label>
+  <!-- EN: Nociosphere -->
+  <Nociosphere.letterLabel>Khối cầu đau đớn</Nociosphere.letterLabel>
+  <!-- EN: A strange metallic sphere has appeared. It hurts to be near it.\n\nYou could attack it, though you're not sure how it might defend itself. Or, you could capture it using a holding platform and learn to make use of its power.\n\nIt seems quiet for now, but it is gaining energy over time. You can suppress the sphere when it is captured to a holding platform, reducing its energy. -->
+  <Nociosphere.letterText>Một khối cầu kim loại kỳ lạ vừa xuất hiện. Chỉ cần lại gần nó thôi cũng đủ khiến người ta đau đớn.\n\nBạn có thể tấn công nó, dù chẳng rõ nó sẽ tự vệ bằng cách nào. Hoặc bạn có thể bắt giữ nó bằng bệ giam giữ thực thể rồi tìm cách khai thác sức mạnh của nó.\n\nHiện tại nó có vẻ khá yên ắng, nhưng nó đang tích tụ năng lượng theo thời gian. Bạn có thể trấn áp khối cầu sau khi đã bắt giữ nó lên bệ giam giữ thực thể để làm giảm mức năng lượng của nó.</Nociosphere.letterText>
+
+  <!-- EN: pit gate -->
+  <PitGate.label>cổng vực sâu</PitGate.label>
+  <!-- EN: Pit gate opening -->
+  <PitGate.letterLabel>Cổng vực sâu đang mở ra</PitGate.letterLabel>
+  <!-- EN: A wide piece of terrain has begun sinking into the depths, forming a deepening hole. At this rate, it will deepen out of sight within a day. You can hear inhuman shrieks rising from the depths.\n\nMove buildings and items away from the emergence point. -->
+  <PitGate.letterText>Một khoảng đất rộng đã bắt đầu sụt lún xuống lòng đất, tạo thành một cái hố ngày càng sâu hoắm. Với tốc độ này, chỉ trong vòng một ngày nó sẽ khoét sâu khuất tầm mắt. Bạn có thể nghe thấy những tiếng rít phi nhân vọng lên từ dưới vực sâu.\n\nHãy di dời các công trình và vật phẩm ra khỏi khu vực hố sụt xuất hiện.</PitGate.letterText>
+
+  <!-- EN: revenant emergence -->
+  <RevenantEmergence.label>bóng ma thôi miên xuất hiện</RevenantEmergence.label>
+  <!-- EN: Revenant spine humming -->
+  <RevenantEmergence.letterLabel>Xương sống bóng ma thôi miên phát tiếng ngân</RevenantEmergence.letterLabel>
+  <!-- EN: The revenant spine is becoming more active and emitting an ominous hum. Destroy it or restrain it on a holding platform before it's too late. -->
+  <RevenantEmergence.letterText>Đốt xương sống của bóng ma thôi miên đang trở nên hiếu động hơn và phát ra tiếng ngân rờn rợn đầy điềm gở. Hãy tiêu hủy nó hoặc khống chế nó trên một bệ giam giữ thực thể trước khi quá muộn.</RevenantEmergence.letterText>
+
+  <!-- EN: unnatural corpse arrival -->
+  <UnnaturalCorpseArrival.label>thi thể dị thường xuất hiện</UnnaturalCorpseArrival.label>
+
+  <!-- EN: unnatural darkness -->
+  <UnnaturalDarkness.label>bóng tối dị thường</UnnaturalDarkness.label>
+
+  <!-- EN: warped obelisk -->
+  <WarpedObelisk_Abductor.label>trụ tâm linh biến dạng</WarpedObelisk_Abductor.label>
+  <!-- EN: Warped obelisk -->
+  <WarpedObelisk_Abductor.letterLabel>Trụ tâm linh biến dạng</WarpedObelisk_Abductor.letterLabel>
+  <!-- EN: A mysterious obelisk has crashed nearby.\n\nThe obelisk hums with putrid psychic energy, gradually intensifying as it approaches some dangerous limit. You can send colonists to suppress the obelisk to prevent it from activating.\n\nYou can also mark the obelisk for study to try to learn its purpose and perhaps make use of it.\n\nYou can always attack the obelisk to destroy it, but doing so may unleash unnatural and dangerous phenomena. -->
+  <WarpedObelisk_Abductor.letterText>Một khối trụ tâm linh bí ẩn vừa lao xuống gần đây.\n\nKhối trụ tâm linh ngân vang thứ năng lượng tâm linh thối rữa, dần tăng cường độ khi tiến sát tới một giới hạn nguy hiểm nào đó. Bạn có thể cử dân thuộc địa ra trấn áp khối trụ tâm linh để ngăn nó kích hoạt.\n\nBạn cũng có thể đánh dấu khối trụ tâm linh để nghiên cứu nhằm tìm hiểu mục đích của nó và biết đâu có thể tận dụng nó.\n\nBạn luôn có thể tấn công để phá hủy khối trụ tâm linh, nhưng làm vậy có thể giải phóng ra những hiện tượng dị thường và đầy nguy hiểm.</WarpedObelisk_Abductor.letterText>
+
+  <!-- EN: corrupted obelisk -->
+  <WarpedObelisk_Duplicator.label>trụ tâm linh tha hóa</WarpedObelisk_Duplicator.label>
+  <!-- EN: Corrupted obelisk -->
+  <WarpedObelisk_Duplicator.letterLabel>Trụ tâm linh tha hóa</WarpedObelisk_Duplicator.letterLabel>
+  <!-- EN: A mysterious obelisk has crashed nearby.\n\nThe obelisk hums with putrid psychic energy, gradually intensifying as it approaches some dangerous limit. You can send colonists to suppress the obelisk to prevent it from activating.\n\nYou can also mark the obelisk for study to try to learn its purpose and perhaps make use of it.\n\nYou can always attack the obelisk to destroy it, but doing so may unleash unnatural and dangerous phenomena. -->
+  <WarpedObelisk_Duplicator.letterText>Một khối trụ tâm linh bí ẩn vừa lao xuống gần đây.\n\nKhối trụ tâm linh ngân vang thứ năng lượng tâm linh thối rữa, dần tăng cường độ khi tiến sát tới một giới hạn nguy hiểm nào đó. Bạn có thể cử dân thuộc địa ra trấn áp khối trụ tâm linh để ngăn nó kích hoạt.\n\nBạn cũng có thể đánh dấu khối trụ tâm linh để nghiên cứu nhằm tìm hiểu mục đích của nó và biết đâu có thể tận dụng nó.\n\nBạn luôn có thể tấn công để phá hủy khối trụ tâm linh, nhưng làm vậy có thể giải phóng ra những hiện tượng dị thường và đầy nguy hiểm.</WarpedObelisk_Duplicator.letterText>
+
+  <!-- EN: twisted obelisk -->
+  <WarpedObelisk_Mutator.label>trụ tâm linh vặn xoắn</WarpedObelisk_Mutator.label>
+  <!-- EN: Twisted obelisk -->
+  <WarpedObelisk_Mutator.letterLabel>Trụ tâm linh vặn xoắn</WarpedObelisk_Mutator.letterLabel>
+  <!-- EN: A mysterious obelisk has crashed nearby.\n\nThe obelisk hums with putrid psychic energy, gradually intensifying as it approaches some dangerous limit. You can send colonists to suppress the obelisk to prevent it from activating.\n\nYou can also mark the obelisk for study to try to learn its purpose and perhaps make use of it.\n\nYou can always attack the obelisk to destroy it, but doing so may unleash unnatural and dangerous phenomena. -->
+  <WarpedObelisk_Mutator.letterText>Một khối trụ tâm linh bí ẩn vừa lao xuống gần đây.\n\nKhối trụ tâm linh ngân vang thứ năng lượng tâm linh thối rữa, dần tăng cường độ khi tiến sát tới một giới hạn nguy hiểm nào đó. Bạn có thể cử dân thuộc địa ra trấn áp khối trụ tâm linh để ngăn nó kích hoạt.\n\nBạn cũng có thể đánh dấu khối trụ tâm linh để nghiên cứu nhằm tìm hiểu mục đích của nó và biết đâu có thể tận dụng nó.\n\nBạn luôn có thể tấn công để phá hủy khối trụ tâm linh, nhưng làm vậy có thể giải phóng ra những hiện tượng dị thường và đầy nguy hiểm.</WarpedObelisk_Mutator.letterText>
+  
+</LanguageData>

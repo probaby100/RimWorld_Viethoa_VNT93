@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+<!-- EN: glowforest -->
+  <Glowforest.label>rừng nấm phát quang</Glowforest.label>
+  <!-- EN: Geysers spew out massive sulfur clouds that cast the region into permanent darkness. Huge fungal colonies bloom in the dark, fed by the nutrients that the geysers bring to the surface. These areas are alluring and dangerous. -->
+  <Glowforest.description>Các mạch nước phun tuôn ra những đám mây lưu huỳnh khổng lồ bao phủ cả khu vực trong bóng tối vĩnh cửu. Những quần thể nấm khổng lồ nở rộ giữa màn đêm nhờ nguồn dưỡng chất mà các mạch phun đưa lên mặt đất. Vùng đất này vừa đầy sức hút lại vừa hết sức nguy hiểm.</Glowforest.description>
+  <!-- EN: Large sulfur spouts permanently darken the skies in glowforests, making it hard to grow most crops. -->
+  <Glowforest.settleWarning>Những cột phun lưu huỳnh lớn làm bầu trời nơi rừng nấm phát quang tối sầm vĩnh viễn, khiến hầu hết các loại cây trồng rất khó phát triển.</Glowforest.settleWarning>
+  
+</LanguageData>

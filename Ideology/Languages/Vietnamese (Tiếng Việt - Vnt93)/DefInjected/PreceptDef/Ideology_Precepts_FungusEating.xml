@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+<!-- EN: despised -->
+  <FungusEating_Despised.label>khinh ghét</FungusEating_Despised.label>
+  <!-- EN: That dark-grown fungus food is just disgusting. -->
+  <FungusEating_Despised.description>Thứ thực phẩm nấm mọc trong bóng tối đó thật kinh tởm.</FungusEating_Despised.description>
+
+  <!-- EN: preferred -->
+  <FungusEating_Preferred.label>ưa chuộng</FungusEating_Preferred.label>
+  <!-- EN: Fungus is the right crop to eat. Crops of the light are poisoned by the air and sun. -->
+  <FungusEating_Preferred.description>Nấm là loại cây trồng đúng đắn để ăn. Cây trồng ngoài ánh sáng đã bị không khí và mặt trời đầu độc.</FungusEating_Preferred.description>
+  
+</LanguageData>

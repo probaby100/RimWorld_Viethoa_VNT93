@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+<!-- EN: bluebird -->
+  <Bluebird.label>chim thanh điểu</Bluebird.label>
+  
+  <!-- EN: crow -->
+  <Crow.label>quạ</Crow.label>
+  
+  <!-- EN: flamingo -->
+  <Flamingo.label>hồng hạc</Flamingo.label>
+  
+  <!-- EN: heron -->
+  <Heron.label>chim diệc</Heron.label>
+  
+  <!-- EN: macaw -->
+  <Macaw.label>vẹt đuôi dài</Macaw.label>
+  
+  <!-- EN: peafowl -->
+  <Peacock.label>chim công</Peacock.label>
+  <!-- EN: peahen -->
+  <Peacock.labelFemale>chim công mái</Peacock.labelFemale>
+  <!-- EN: peacock -->
+  <Peacock.labelMale>chim công trống</Peacock.labelMale>
+  
+  <!-- EN: penguin -->
+  <Penguin.label>chim cánh cụt</Penguin.label>
+  
+  <!-- EN: quail -->
+  <Quail.label>chim cút</Quail.label>
+  
+  <!-- EN: sparrow -->
+  <Sparrow.label>chim sẻ</Sparrow.label>
+  
+  <!-- EN: swan -->
+  <Swan.label>thiên nga</Swan.label>
+  
+  <!-- EN: vulture -->
+  <Vulture.label>kền kền</Vulture.label>
+  
+</LanguageData>

@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+<!-- EN:
+    <li>questDescription->A transport pod crashes with a baby</li>
+  -->
+  <RefugeePodCrash_Baby.questDescriptionRules.rulesStrings>
+    <li>questDescription->Một kén vận tải chở theo một em bé rơi xuống</li>
+  </RefugeePodCrash_Baby.questDescriptionRules.rulesStrings>
+  <!-- EN:
+    <li>questName->Transport pod crash</li>
+  -->
+  <RefugeePodCrash_Baby.questNameRules.rulesStrings>
+    <li>questName->Kén vận tải rơi</li>
+  </RefugeePodCrash_Baby.questNameRules.rulesStrings>
+  
+</LanguageData>

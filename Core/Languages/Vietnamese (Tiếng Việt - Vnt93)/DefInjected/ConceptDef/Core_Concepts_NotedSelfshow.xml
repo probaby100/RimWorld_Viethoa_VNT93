@@ -1,0 +1,180 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+<!-- EN: Alerts -->
+  <Alerts.label>Cảnh báo</Alerts.label>
+  <!-- EN: The alerts at the right edge of the screen tell you about issues that need your attention.\n\nKeep an eye on the alerts. -->
+  <Alerts.helpText>Các cảnh báo ở cạnh phải màn hình cho bạn biết những vấn đề cần chú ý.\n\nHãy luôn để mắt tới các cảnh báo này.</Alerts.helpText>
+
+  <!-- EN: Allowed areas -->
+  <AllowedAreas.label>Vùng hoạt động cho phép</AllowedAreas.label>
+  <!-- EN: Colonists and colony animals can be assigned to ALLOWED AREAS. This forbids them from taking destinations outside their allowed area.\n\nThis can be used to, for example, forbid colonists from going outside.\n\nYou can create multiple allowed areas and assign them to different colonists and animals.\n\nCreate, delete, and assign allowed areas in the SCHEDULE tab.\n\nPaint allowed areas onto the map using the EXPAND ALLOWED AREA and CLEAR ALLOWED AREA designators in the Architect tab. -->
+  <AllowedAreas.helpText>Dân thuộc địa và động vật của khu thuộc địa có thể được gán vào các VÙNG HOẠT ĐỘNG CHO PHÉP. Điều này ngăn không cho họ chọn điểm đến nằm ngoài vùng hoạt động của mình.\n\nVí dụ, bạn có thể dùng tính năng này để cấm dân thuộc địa đi ra ngoài.\n\nBạn có thể tạo nhiều vùng hoạt động và gán cho từng dân thuộc địa hay động vật khác nhau.\n\nHãy tạo, xóa và gán vùng hoạt động trong thẻ LỊCH TRÌNH.\n\nHãy vẽ các vùng hoạt động lên bản đồ bằng các công cụ MỞ RỘNG VÙNG HOẠT ĐỘNG và THU HẸP VÙNG HOẠT ĐỘNG trong thẻ Kiến Trúc.</AllowedAreas.helpText>
+
+  <!-- EN: Animal taming -->
+  <AnimalTaming.label>Thuần hóa động vật</AnimalTaming.label>
+  <!-- EN: You can assign colonists to tame a wild animal with the TAME designator.\n\nColonists will offer the animal food and attempt to tame it.\n\nBeware: Some animals can respond violently to failed taming attempts. -->
+  <AnimalTaming.helpText>Bạn có thể phân công dân thuộc địa thuần hóa một động vật hoang dã bằng công cụ THUẦN HÓA.\n\nDân thuộc địa sẽ mang thức ăn cho con vật và tìm cách thuần hóa nó.\n\nCẩn thận: Một số loài động vật có thể phản ứng hung hãn khi việc thuần hóa thất bại.</AnimalTaming.helpText>
+
+  <!-- EN: Animal training -->
+  <AnimalTraining.label>Huấn luyện động vật</AnimalTraining.label>
+  <!-- EN: You can assign a tame animal to be trained in specific skills on its TRAINING tab or on the ANIMALS tab.\n\nAnimals can't be trained continuously; they need time between training sessions. -->
+  <AnimalTraining.helpText>Bạn có thể chỉ định huấn luyện những kỹ năng cụ thể cho một con vật đã thuần hóa trong thẻ HUẤN LUYỆN của nó hoặc trong thẻ ĐỘNG VẬT.\n\nĐộng vật không thể được huấn luyện liên tục; chúng cần thời gian nghỉ giữa các buổi huấn luyện.</AnimalTraining.helpText>
+
+  <!-- EN: Camera dolly -->
+  <CameraDolly.label>Di chuyển góc nhìn</CameraDolly.label>
+  <!-- EN: Move the camera by clicking and dragging the MOUSE BUTTON 3 (middle button) or with the {Key:MapDolly_Up}-{Key:MapDolly_Left}-{Key:MapDolly_Down}-{Key:MapDolly_Right} keys. -->
+  <CameraDolly.helpText>Di chuyển góc nhìn bằng cách nhấn giữ và kéo NÚT CHUỘT 3 (nút chuột giữa) hoặc bằng các phím {Key:MapDolly_Up}-{Key:MapDolly_Left}-{Key:MapDolly_Down}-{Key:MapDolly_Right}.</CameraDolly.helpText>
+  <!-- EN: Move the camera by using the D-pad. -->
+  <CameraDolly.helpTextController>Di chuyển góc nhìn bằng cách sử dụng phím D-pad.</CameraDolly.helpTextController>
+
+  <!-- EN: Camera zoom -->
+  <CameraZoom.label>Thu phóng góc nhìn</CameraZoom.label>
+  <!-- EN: Zoom in and out with the MOUSEWHEEL or the {Key:MapZoom_In} and {Key:MapZoom_Out} keys. -->
+  <CameraZoom.helpText>Phóng to và thu nhỏ bằng CON LĂN CHUỘT hoặc các phím {Key:MapZoom_In} và {Key:MapZoom_Out}.</CameraZoom.helpText>
+  <!-- EN: Zoom in and out with {Key:MapZoom_In} and {Key:MapZoom_Out}. -->
+  <CameraZoom.helpTextController>Phóng to và thu nhỏ bằng {Key:MapZoom_In} và {Key:MapZoom_Out}.</CameraZoom.helpTextController>
+
+  <!-- EN: Clicking messages -->
+  <ClickingMessages.label>Nhấp vào thông báo</ClickingMessages.label>
+  <!-- EN: You can click on the notifications in the top-left of the screen to instantly center the camera on their subject. -->
+  <ClickingMessages.helpText>Bạn có thể nhấp vào các thông báo ở góc trên bên trái màn hình để lập tức đưa góc nhìn vào ngay đối tượng của thông báo đó.</ClickingMessages.helpText>
+
+  <!-- EN: Cover and shooting -->
+  <CoverAndShooting.label>Vật che chắn và bắn súng</CoverAndShooting.label>
+  <!-- EN: The most important thing to do in ranged combat is to use cover.\n\nCover only works if your colonist is touching it, and it is between your colonist and the enemy.\n\nYou can also place colonists behind wall corners. They will lean out to shoot.\n\nMost things can be used as cover, but some things are better than others. Hiding behind a tree is better than nothing, but hiding behind sandbags is better than using a tree. -->
+  <CoverAndShooting.helpText>Điều quan trọng nhất cần làm trong giao tranh tầm xa là tận dụng vật che chắn.\n\nVật che chắn chỉ phát huy tác dụng nếu dân thuộc địa của bạn đứng sát vào nó và nó nằm giữa dân thuộc địa với kẻ địch.\n\nBạn cũng có thể bố trí dân thuộc địa đứng sau các góc tường. Họ sẽ nghiêng người ra để bắn.\n\nHầu hết mọi vật thể đều có thể dùng làm vật che chắn, nhưng hiệu quả giữa chúng khác nhau. Nấp sau một cái cây còn hơn không có gì, nhưng nấp sau bao cát sẽ tốt hơn nhiều so với dùng cây.</CoverAndShooting.helpText>
+
+  <!-- EN: Item deterioration -->
+  <Deterioration.label>Vật phẩm xuống cấp</Deterioration.label>
+  <!-- EN: Items left outdoors will slowly deteriorate.\n\nIf you want to store items long-term, keep them in a roofed room. -->
+  <Deterioration.helpText>Vật phẩm để ngoài trời sẽ dần bị xuống cấp hư hỏng.\n\nNếu muốn bảo quản vật phẩm lâu dài, hãy cất giữ chúng trong một căn phòng có mái che.</Deterioration.helpText>
+
+  <!-- EN: Equipping weapons -->
+  <EquippingWeapons.label>Trang bị vũ khí</EquippingWeapons.label>
+  <!-- EN: Your colonists arrived with some weapons. Equip them!\n\nSelect each colonist and right-click on the weapon you want them to equip. -->
+  <EquippingWeapons.helpText>Dân thuộc địa của bạn mang theo một số vũ khí khi mới tới. Hãy trang bị cho họ!\n\nChọn từng dân thuộc địa rồi nhấp chuột phải vào vũ khí bạn muốn họ trang bị.</EquippingWeapons.helpText>
+  <!-- EN: Your colonists arrived with some weapons. Equip them!\n\nSelect each colonist and press the left trigger on the weapon you want them to equip. -->
+  <EquippingWeapons.helpTextController>Dân thuộc địa của bạn mang theo một số vũ khí khi mới tới. Hãy trang bị cho họ!\n\nChọn từng dân thuộc địa rồi nhấn nút cò trái vào vũ khí bạn muốn họ trang bị.</EquippingWeapons.helpTextController>
+
+  <!-- EN: Fire preparation -->
+  <FirePreparation.label>Phòng chống hỏa hoạn</FirePreparation.label>
+  <!-- EN: Fires can easily burn down a colony. To defeat them, you must prepare before they happen.\n\nThese design elements can help reduce the damage from fires:\n\n1. Instead of constructing one super-building, build separate buildings with spaces in between.\n\n2. Use less flammable materials. Wood is cheap and fast - but very flammable.\n\n3. Build firebreaks to stop wildfires approaching your base. A strip of concrete floor 3 or 4 cells wide will generally stop an advancing fire. -->
+  <FirePreparation.helpText>Hỏa hoạn có thể dễ dàng thiêu rụi cả khu thuộc địa. Để đối phó với lửa dữ, bạn phải chuẩn bị sẵn từ trước khi hỏa hoạn xảy ra.\n\nNhững nguyên tắc thiết kế sau có thể giúp giảm thiểu thiệt hại từ hỏa hoạn:\n\n1. Thay vì xây một siêu công trình khổng lồ, hãy xây các công trình tách rời có khoảng cách ở giữa.\n\n2. Sử dụng vật liệu ít bắt lửa hơn. Gỗ tuy rẻ và thi công nhanh — nhưng lại rất dễ cháy.\n\n3. Xây dải ngăn lửa để chặn cháy rừng lan tới căn cứ của bạn. Một dải sàn bê tông rộng 3 hoặc 4 ô nhìn chung sẽ chặn đứng được đám cháy đang lan tới.</FirePreparation.helpText>
+
+  <!-- EN: Forbid and allow -->
+  <Forbidding.label>Cấm nhặt và cho phép nhặt</Forbidding.label>
+  <!-- EN: Colonists will not interact with items marked FORBIDDEN.\n\nForbidden items have a small red X attached. Select a forbidden item and use the controls at the bottom to ALLOW it. -->
+  <Forbidding.helpText>Dân thuộc địa sẽ không tương tác với những vật phẩm bị đánh dấu CẤM NHẶT.\n\nVật phẩm bị cấm nhặt sẽ có một dấu X nhỏ màu đỏ gắn kèm. Hãy chọn một vật phẩm bị cấm nhặt và dùng các nút điều khiển ở phía dưới để CHO PHÉP NHẶT nó.</Forbidding.helpText>
+
+  <!-- EN: Forbidding doors -->
+  <ForbiddingDoors.label>Cấm qua cửa</ForbiddingDoors.label>
+  <!-- EN: You can FORBID doors so colonists and tame animals won't go through them.\n\nNote that this isn't a door lock. Doors are always locked, so enemies can't pass freely. Forbidding just directs your colonists not to use the door. Colonists who are going crazy might use the door anyway. -->
+  <ForbiddingDoors.helpText>Bạn có thể đánh dấu CẤM đối với cửa để dân thuộc địa và động vật đã thuần hóa không đi xuyên qua chúng.\n\nLưu ý rằng đây không phải là khóa cửa. Cửa luôn mặc định khóa đối với người ngoài, nên kẻ địch không thể tự do đi qua. Việc đánh dấu cấm chỉ chỉ dẫn dân thuộc địa của bạn không sử dụng cánh cửa đó. Những dân thuộc địa đang mất trí vẫn có thể đi qua cửa như thường.</ForbiddingDoors.helpText>
+
+  <!-- EN: Forming caravans -->
+  <FormCaravan.label>Lập đoàn lữ hành</FormCaravan.label>
+  <!-- EN: You can form a caravan to send groups of people traveling across the planet!\n\nIn the WORLD tab, select your home base and click the "form caravan" button. -->
+  <FormCaravan.helpText>Bạn có thể lập đoàn lữ hành để cử các nhóm người du hành khắp hành tinh!\n\nTrong thẻ THẾ GIỚI, hãy chọn căn cứ chính của bạn và nhấp vào nút "lập đoàn lữ hành".</FormCaravan.helpText>
+
+  <!-- EN: Friendly fire safety -->
+  <FriendlyFireSafety.label>An toàn tránh bắn nhầm đồng đội</FriendlyFireSafety.label>
+  <!-- EN: Friendly fire never occurs if the shooter is close to their ally.\n\nFor example, you can safely put a sword-wielding colonist directly in front of a gun-wielding one. The shooter will fire over their friend's shoulder.\n\nThis is a good way to combine ranged and melee fighters. -->
+  <FriendlyFireSafety.helpText>Việc bắn nhầm đồng đội sẽ không bao giờ xảy ra nếu xạ thủ đứng gần đồng minh của mình.\n\nVí dụ, bạn có thể an toàn bố trí một dân thuộc địa cầm kiếm đứng ngay phía trước một người cầm súng. Xạ thủ sẽ bắn qua vai người đồng đội của mình.\n\nĐây là cách rất tốt để phối hợp chiến binh cận chiến và tầm xa.</FriendlyFireSafety.helpText>
+
+  <!-- EN: Getting more traders -->
+  <GettingMoreTraders.label>Thu hút thêm đoàn thương buôn</GettingMoreTraders.label>
+  <!-- EN: More trader caravans will come to visit you if you're allied with more factions.\n\nIf you have no allies, no caravans will ever visit!\n\nYou can also pay allies to send trade caravans by calling them on the comms console. -->
+  <GettingMoreTraders.helpText>Sẽ có nhiều đoàn thương buôn ghé thăm bạn hơn nếu bạn kết đồng minh với nhiều phe phái.\n\nNếu bạn không có đồng minh nào, sẽ chẳng có đoàn lữ hành nào ghé thăm đâu!\n\nBạn cũng có thể trả phí cho các đồng minh để họ cử đoàn thương buôn tới bằng cách gọi cho họ trên bàn liên lạc viễn thông.</GettingMoreTraders.helpText>
+
+  <!-- EN: Growing zones -->
+  <GrowingFood.label>Vùng trồng trọt</GrowingFood.label>
+  <!-- EN: To grow food, place GROWING ZONES using the Architect menu.\n\nThey can only be placed on fertile ground. -->
+  <GrowingFood.helpText>Để trồng lương thực, hãy đặt các VÙNG TRỒNG TRỌT thông qua bảng chọn Kiến Trúc.\n\nChúng chỉ có thể được đặt trên nền đất màu mỡ.</GrowingFood.helpText>
+
+  <!-- EN: History tab -->
+  <HistoryTab.label>Thẻ Lịch sử</HistoryTab.label>
+  <!-- EN: You can see a record of your colony's fortunes over time in the HISTORY tab at the bottom of the screen. -->
+  <HistoryTab.helpText>Bạn có thể xem hồ sơ ghi lại vận mệnh của khu thuộc địa theo thời gian trong thẻ LỊCH SỬ ở phía dưới màn hình.</HistoryTab.helpText>
+<!-- EN: Home area -->
+  <HomeArea.label>Vùng cư trú</HomeArea.label>
+  <!-- EN: The HOME AREA tells your colonists which area to clean and where to extinguish fires.\n\nDefine the HOME AREA with the Zones category under the Architect menu. -->
+  <HomeArea.helpText>VÙNG CƯ TRÚ cho dân thuộc địa biết họ cần dọn dẹp khu vực nào và phải dập lửa ở đâu.\n\nHãy định nghĩa VÙNG CƯ TRÚ bằng danh mục Vùng trong bảng chọn Kiến Trúc.</HomeArea.helpText>
+
+  <!-- EN: Hostility response modes -->
+  <HostilityResponse.label>Chế độ phản ứng khi gặp địch</HostilityResponse.label>
+  <!-- EN: You can configure how colonists should automatically respond to threats like predatory animals.\n\nChoose from FLEE, ATTACK, and IGNORE modes in the ASSIGN menu. -->
+  <HostilityResponse.helpText>Bạn có thể thiết lập cách dân thuộc địa tự động phản ứng trước các mối đe dọa như động vật săn mồi.\n\nHãy chọn giữa các chế độ BỎ CHẠY, TẤN CÔNG và PHỚT LỜ trong bảng chọn CHỈ ĐỊNH.</HostilityResponse.helpText>
+
+  <!-- EN: Info card -->
+  <InfoCard.label>Thẻ thông tin</InfoCard.label>
+  <!-- EN: The info card shows you detailed statistics about any item, person, or construction.\n\nSelect a person or item and open their info card with the 'i' button on the inspect pane. -->
+  <InfoCard.helpText>Thẻ thông tin hiển thị cho bạn các số liệu chi tiết về bất kỳ vật phẩm, con người hay công trình nào.\n\nHãy chọn một người hoặc vật phẩm và mở thẻ thông tin của họ bằng nút 'i' trên bảng kiểm tra.</InfoCard.helpText>
+
+  <!-- EN: Manual work priorities -->
+  <ManualWorkPriorities.label>Ưu tiên công việc thủ công</ManualWorkPriorities.label>
+  <!-- EN: One of the most important parts of RimWorld is choosing good work settings for your colonists.\n\nPoor work settings can leave essential work unfinished for a long time while colonists waste time on unimportant tasks.\n\nTo give more control over what work colonists do, you can use the Manual Priorities mode in the WORK tab.\n\nIn this mode, each colonist has a priority number for each work type. Colonists will do priority 1 work from left to right, then priority 2 work from left to right, and so on.\n\nIntelligent use of these setting is essential for a large, well-automated colony. -->
+  <ManualWorkPriorities.helpText>Một trong những phần quan trọng nhất của RimWorld là chọn thiết lập công việc hợp lý cho dân thuộc địa của bạn.\n\nThiết lập công việc kém có thể khiến những việc thiết yếu bị bỏ dở rất lâu trong khi dân thuộc địa lại lãng phí thời gian vào những việc không quan trọng.\n\nĐể kiểm soát chặt chẽ hơn công việc dân thuộc địa làm, bạn có thể dùng chế độ Ưu tiên thủ công trong thẻ CÔNG VIỆC.\n\nỞ chế độ này, mỗi dân thuộc địa có một con số ưu tiên cho từng loại công việc. Dân thuộc địa sẽ làm các việc có mức ưu tiên 1 từ trái sang phải, rồi đến mức ưu tiên 2 từ trái sang phải, và cứ tiếp tục như vậy.\n\nSử dụng thông minh những thiết lập này là yếu tố thiết yếu cho một khu thuộc địa quy mô lớn và vận hành tự động hiệu quả.</ManualWorkPriorities.helpText>
+
+  <!-- EN: Medical operations -->
+  <MedicalOperations.label>Phẫu thuật y tế</MedicalOperations.label>
+  <!-- EN: To assign a medical operation, like organ harvesting or prosthetics installation, open a colonist's HEALTH tab, then switch to the OPERATIONS sub-tab. -->
+  <MedicalOperations.helpText>Để chỉ định một ca phẫu thuật y tế, chẳng hạn như lấy nội tạng hay cấy ghép bộ phận giả, hãy mở thẻ SỨC KHỎE của dân thuộc địa đó, rồi chuyển sang thẻ phụ PHẪU THUẬT.</MedicalOperations.helpText>
+
+  <!-- EN: Mining -->
+  <Mining.label>Khai Mỏ</Mining.label>
+  <!-- EN: You can designate where to mine by opening the ARCHITECT menu and selecting the ORDERS tab.\n\nSome mineable blocks yield STEEL, GOLD, PLASTEEL, and other useful materials. -->
+  <Mining.helpText>Bạn có thể chỉ định vị trí khai mỏ bằng cách mở bảng chọn KIẾN TRÚC và chọn thẻ LỆNH.\n\nMột số khối đá có thể đào sẽ thu về THÉP, VÀNG, THÉP NHỰA cùng các vật liệu hữu ích khác.</Mining.helpText>
+
+  <!-- EN: Outfits -->
+  <Outfits.label>Trang phục</Outfits.label>
+  <!-- EN: Colonists will automatically try to wear the newest, highest-quality apparel they can.\n\nYou don't need to manually assign each piece of apparel to colonists (though you can, if you wish).\n\nTo assign colonists restrictions on how to dress, open the ASSIGN tab, use the "Manage apparel policies" dialog box to design a new outfit, and then assign the outfit to colonists. -->
+  <Outfits.helpText>Dân thuộc địa sẽ tự động tìm mặc những bộ trang phục mới nhất và có chất lượng cao nhất có thể.\n\nBạn không cần phải chỉ định thủ công từng món trang phục cho dân thuộc địa (dù bạn hoàn toàn có thể làm vậy nếu muốn).\n\nĐể đặt giới hạn ăn mặc cho dân thuộc địa, hãy mở thẻ CHỈ ĐỊNH, sử dụng hộp thoại "Quản lý quy tắc trang phục" để thiết kế một bộ quy tắc mới, rồi gán quy tắc trang phục đó cho dân thuộc địa.</Outfits.helpText>
+
+  <!-- EN: Pausing -->
+  <Pause.label>Tạm dừng</Pause.label>
+  <!-- EN: Hit {Key:TogglePause} to pause or unpause the game.\n\nYou can give orders while paused.\n\nRemember this - if things get hectic, just hit {Key:TogglePause}! -->
+  <Pause.helpText>Nhấn {Key:TogglePause} để tạm dừng hoặc tiếp tục trò chơi.\n\nBạn vẫn có thể ra lệnh khi đang tạm dừng.\n\nHãy nhớ điều này — nếu mọi thứ trở nên rối ren, chỉ cần nhấn {Key:TogglePause}!</Pause.helpText>
+
+  <!-- EN: Shot accuracy tooltip -->
+  <ShotAccuracyTooltip.label>Chú giải độ chính xác phát bắn</ShotAccuracyTooltip.label>
+  <!-- EN: You can see the exact calculations behind the accuracy of any shot.\n\nTo do so, select the shooter, then rest the mouse over the target. The tooltip will show the chance to hit, and a breakdown of the contribution of various to-hit chance multipliers. -->
+  <ShotAccuracyTooltip.helpText>Bạn có thể xem toàn bộ phép tính chính xác đứng sau mỗi phát bắn bất kỳ.\n\nĐể làm vậy, hãy chọn xạ thủ rồi giữ con trỏ chuột lên trên mục tiêu. Bảng chú giải sẽ hiển thị tỷ lệ bắn trúng cùng phân tích mức đóng góp của các hệ số nhân tỷ lệ trúng đích khác nhau.</ShotAccuracyTooltip.helpText>
+
+  <!-- EN: Spoilage and freezers -->
+  <SpoilageAndFreezers.label>Thức ăn ôi thiu và phòng đông lạnh</SpoilageAndFreezers.label>
+  <!-- EN: Most foodstuffs will spoil after a relatively short time.\n\nTo prevent this, you can build a walk-in freezer.\n\nTo build a freezer, construct a closed room, and put one or two coolers into the wall. Set the coolers to a negative target temperature.\n\nFrozen foods won't ever spoil. -->
+  <SpoilageAndFreezers.helpText>Hầu hết các loại thực phẩm sẽ bị ôi thiu sau một khoảng thời gian tương đối ngắn.\n\nĐể ngăn điều này, bạn có thể xây một phòng đông lạnh.\n\nĐể làm phòng đông lạnh, hãy xây một căn phòng kín và lắp một hoặc hai máy làm lạnh lên tường. Chỉnh máy làm lạnh xuống một mức nhiệt độ mục tiêu âm.\n\nThực phẩm đã đông lạnh sẽ không bao giờ bị hỏng.</SpoilageAndFreezers.helpText>
+
+  <!-- EN: Stockpiles -->
+  <Stockpiles.label>Bãi chứa đồ</Stockpiles.label>
+  <!-- EN: Your colonists need somewhere to store items. Designate a STOCKPILE for them to store things.\n\nFind the stockpile in the ZONES section of the ARCHITECT menu in the lower-left. -->
+  <Stockpiles.helpText>Dân thuộc địa của bạn cần một nơi để cất giữ vật phẩm. Hãy chỉ định một BÃI CHỨA ĐỒ để họ cất trữ đồ đạc.\n\nHãy tìm bãi chứa đồ trong mục VÙNG của bảng chọn KIẾN TRÚC ở góc dưới bên trái.</Stockpiles.helpText>
+
+  <!-- EN: Storage tab -->
+  <StorageTab.label>Thẻ Lưu trữ</StorageTab.label>
+  <!-- EN: You can configure stockpiles and storage buildings by selecting them and opening the STORAGE TAB above the bottom-left inspector pane.\n\nIn the storage tab of a stockpile, you can expand categories to allow or deny specific items. Click the triangles to the left of category names.\n\nYou can change the PRIORITY of storage. Colonists will fill higher-priority storage first, and move items from lower to higher priority. -->
+  <StorageTab.helpText>Bạn có thể thiết lập các bãi chứa đồ và công trình lưu trữ bằng cách chọn chúng rồi mở THẺ LƯU TRỮ nằm phía trên bảng kiểm tra ở góc dưới bên trái.\n\nTrong thẻ lưu trữ của một bãi chứa đồ, bạn có thể mở rộng các danh mục để cho phép hoặc từ chối từng vật phẩm cụ thể. Hãy nhấp vào các hình tam giác ở bên trái tên danh mục.\n\nBạn có thể thay đổi MỨC ƯU TIÊN của kho chứa. Dân thuộc địa sẽ chất đầy những kho có mức ưu tiên cao hơn trước, đồng thời chuyển vật phẩm từ nơi có mức ưu tiên thấp sang nơi có mức ưu tiên cao hơn.</StorageTab.helpText>
+
+  <!-- EN: Tile inspector -->
+  <TileInspector.label>Trình kiểm tra ô đất</TileInspector.label>
+  <!-- EN: You can inspect the details of a tile by holding {Key:ShowCellInspector}. This displays the contents of a tile, room information, beauty information, and more. -->
+  <TileInspector.helpText>Bạn có thể kiểm tra chi tiết một ô đất bằng cách nhấn giữ {Key:ShowCellInspector}. Thao tác này sẽ hiển thị các thành phần trên ô đất, thông tin căn phòng, thông tin độ đẹp và nhiều dữ liệu khác.</TileInspector.helpText>
+
+  <!-- EN: Time assignments -->
+  <TimeAssignments.label>Phân công thời gian</TimeAssignments.label>
+  <!-- EN: You can modify what time of day colonists should do different activities using the SCHEDULE tab. -->
+  <TimeAssignments.helpText>Bạn có thể chỉnh sửa khung thời gian trong ngày mà dân thuộc địa nên thực hiện các hoạt động khác nhau thông qua thẻ LỊCH TRÌNH.</TimeAssignments.helpText>
+
+  <!-- EN: Time controls -->
+  <TimeControls.label>Điều khiển thời gian</TimeControls.label>
+  <!-- EN: You can speed up time.\n\nTry controlling time with the {Key:TimeSpeed_Normal}, {Key:TimeSpeed_Fast}, and {Key:TimeSpeed_Superfast} keys, or with the time controls in the bottom right. -->
+  <TimeControls.helpText>Bạn có thể tăng tốc độ thời gian.\n\nHãy thử điều khiển thời gian bằng các phím {Key:TimeSpeed_Normal}, {Key:TimeSpeed_Fast} và {Key:TimeSpeed_Superfast}, hoặc bằng bộ điều khiển thời gian ở góc dưới bên phải.</TimeControls.helpText>
+  <!-- EN: You can speed up time.\n\nTry controlling time with {Key:TimeSpeed_Faster} and {Key:TimeSpeed_Slower}, or with the time controls in the bottom right. -->
+  <TimeControls.helpTextController>Bạn có thể tăng tốc độ thời gian.\n\nHãy thử điều khiển thời gian bằng {Key:TimeSpeed_Faster} và {Key:TimeSpeed_Slower}, hoặc bằng bộ điều khiển thời gian ở góc dưới bên phải.</TimeControls.helpTextController>
+
+  <!-- EN: Work settings -->
+  <WorkTab.label>Thiết lập công việc</WorkTab.label>
+  <!-- EN: You can set each colonist's work settings in the WORK tab at the bottom left of the screen.\n\nThey will always do the highest priority work that they can find.\n\nIf nobody has a certain work type assigned, or if they are busy with higher-priority tasks, it will never get done. -->
+  <WorkTab.helpText>Bạn có thể thiết lập công việc cho từng dân thuộc địa trong thẻ CÔNG VIỆC ở góc dưới bên trái màn hình.\n\nHọ sẽ luôn thực hiện công việc có mức ưu tiên cao nhất mà mình tìm thấy.\n\nNếu không có ai được phân công một loại công việc nào đó, hoặc nếu họ đang bận với những nhiệm vụ có mức ưu tiên cao hơn, công việc đó sẽ không bao giờ được thực hiện.</WorkTab.helpText>
+  
+</LanguageData>

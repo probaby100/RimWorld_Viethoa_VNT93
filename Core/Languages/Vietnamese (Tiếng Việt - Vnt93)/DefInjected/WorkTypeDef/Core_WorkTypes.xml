@@ -1,0 +1,241 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+<Art.label>Điêu Khắc</Art.label>
+  <!-- EN: Create beautiful works of art from raw materials. -->
+  <Art.description>Tạo ra những tác phẩm nghệ thuật tuyệt đẹp từ nguyên liệu thô.</Art.description>
+  <!-- EN: art -->
+  <Art.gerundLabel>điêu khắc</Art.gerundLabel>
+  <!-- EN: art -->
+  <Art.labelShort>điêu khắc</Art.labelShort>
+  <!-- EN: Artist -->
+  <Art.pawnLabel>Nghệ sĩ</Art.pawnLabel>
+  <!-- EN: Do art at -->
+  <Art.verb>Điêu khắc tại</Art.verb>
+  
+  <BasicWorker.label>Việc Cơ Bản</BasicWorker.label>
+  <!-- EN: Unskilled and easy tasks. Release prisoners and flick switches on machines. -->
+  <BasicWorker.description>Những công việc dễ dàng không đòi hỏi kỹ năng. Thả tù nhân và bật tắt công tắc trên máy móc.</BasicWorker.description>
+  <!-- EN: basic tasks -->
+  <BasicWorker.gerundLabel>làm việc cơ bản</BasicWorker.gerundLabel>
+  <!-- EN: basic -->
+  <BasicWorker.labelShort>cơ bản</BasicWorker.labelShort>
+  <!-- EN: Worker -->
+  <BasicWorker.pawnLabel>Nhân công</BasicWorker.pawnLabel>
+  <!-- EN: Deal with -->
+  <BasicWorker.verb>Xử lý</BasicWorker.verb>
+  
+  <Cleaning.label>Dọn Dẹp</Cleaning.label>
+  <!-- EN: Clear snow, pollution and clean the floor in the home area. -->
+  <Cleaning.description>Dọn tuyết, chất ô nhiễm và lau sàn trong vùng cư trú.</Cleaning.description>
+  <!-- EN: cleaning -->
+  <Cleaning.gerundLabel>dọn dẹp</Cleaning.gerundLabel>
+  <!-- EN: clean -->
+  <Cleaning.labelShort>dọn dẹp</Cleaning.labelShort>
+  <!-- EN: Cleaner -->
+  <Cleaning.pawnLabel>Người dọn dẹp</Cleaning.pawnLabel>
+  <!-- EN: Clean -->
+  <Cleaning.verb>Dọn dẹp</Cleaning.verb>
+  
+  <Construction.label>Thi Công</Construction.label>
+  <!-- EN: Build things that you've designated, and fix damaged or broken-down buildings. -->
+  <Construction.description>Xây dựng những công trình bạn đã chỉ định, và sửa chữa các công trình bị hư hại hoặc hỏng hóc.</Construction.description>
+  <!-- EN: constructing -->
+  <Construction.gerundLabel>thi công</Construction.gerundLabel>
+  <!-- EN: construct -->
+  <Construction.labelShort>thi công</Construction.labelShort>
+  <!-- EN: Constructor -->
+  <Construction.pawnLabel>Thợ xây</Construction.pawnLabel>
+  <!-- EN: Construct -->
+  <Construction.verb>Thi công</Construction.verb>
+  
+  <Cooking.label>Nấu Ăn</Cooking.label>
+  <!-- EN: Prepare meals and butcher meat. -->
+  <Cooking.description>Chuẩn bị bữa ăn và xẻ thịt.</Cooking.description>
+  <!-- EN: cooking -->
+  <Cooking.gerundLabel>nấu ăn</Cooking.gerundLabel>
+  <!-- EN: cook -->
+  <Cooking.labelShort>nấu ăn</Cooking.labelShort>
+  <!-- EN: Cook -->
+  <Cooking.pawnLabel>Đầu bếp</Cooking.pawnLabel>
+  <!-- EN: Cook -->
+  <Cooking.verb>Nấu</Cooking.verb>
+  
+  <Crafting.label>Gia Công</Crafting.label>
+  <!-- EN: Do general low-skilled labor at work stations. This includes stonecutting, smelting, and more. -->
+  <Crafting.description>Làm các công việc lao động phổ thông ít đòi hỏi kỹ năng tại bàn làm việc. Việc này bao gồm cắt đá, nung chảy và nhiều việc khác.</Crafting.description>
+  <!-- EN: crafting -->
+  <Crafting.gerundLabel>gia công</Crafting.gerundLabel>
+  <!-- EN: craft -->
+  <Crafting.labelShort>gia công</Crafting.labelShort>
+  <!-- EN: Crafter -->
+  <Crafting.pawnLabel>Thợ gia công</Crafting.pawnLabel>
+  <!-- EN: Craft at -->
+  <Crafting.verb>Gia công tại</Crafting.verb>
+  
+  <Doctor.label>Bác Sĩ</Doctor.label>
+  <!-- EN: Treat the sick, bring them food, cheer them up, and perform assigned surgeries. Doctors will care for both colonists and prisoners. -->
+  <Doctor.description>Điều trị cho người bệnh, mang đồ ăn đến cho họ, khích lệ tinh thần họ và thực hiện các ca phẫu thuật được giao. Bác sĩ sẽ chăm sóc cho cả dân thuộc địa lẫn tù nhân.</Doctor.description>
+  <!-- EN: doctoring -->
+  <Doctor.gerundLabel>chữa trị</Doctor.gerundLabel>
+  <!-- EN: doctor -->
+  <Doctor.labelShort>bác sĩ</Doctor.labelShort>
+  <!-- EN: Doctor -->
+  <Doctor.pawnLabel>Bác sĩ</Doctor.pawnLabel>
+  <!-- EN: Care for -->
+  <Doctor.verb>Chăm sóc</Doctor.verb>
+  
+  <Firefighter.label>Chữa Cháy</Firefighter.label>
+  <!-- EN: Extinguish fires in the colony. -->
+  <Firefighter.description>Dập tắt các đám cháy trong thuộc địa.</Firefighter.description>
+  <!-- EN: firefighting -->
+  <Firefighter.gerundLabel>chữa cháy</Firefighter.gerundLabel>
+  <!-- EN: firefight -->
+  <Firefighter.labelShort>chữa cháy</Firefighter.labelShort>
+  <!-- EN: Firefighter -->
+  <Firefighter.pawnLabel>Lính cứu hỏa</Firefighter.pawnLabel>
+  <!-- EN: Extinguish -->
+  <Firefighter.verb>Dập lửa</Firefighter.verb>
+<Growing.label>Gieo Trồng</Growing.label>
+  <!-- EN: Plant seeds, harvest crops, and forage for wild plants. -->
+  <Growing.description>Gieo hạt, thu hoạch cây trồng và hái lượm thực vật hoang dã.</Growing.description>
+  <!-- EN: growing -->
+  <Growing.gerundLabel>gieo trồng</Growing.gerundLabel>
+  <!-- EN: grow -->
+  <Growing.labelShort>gieo trồng</Growing.labelShort>
+  <!-- EN: Grower -->
+  <Growing.pawnLabel>Người trồng trọt</Growing.pawnLabel>
+  <!-- EN: Grow -->
+  <Growing.verb>Gieo trồng</Growing.verb>
+  
+  <Handling.label>Thuần Thú</Handling.label>
+  <!-- EN: Tame, train, harvest resources from and slaughter animals. -->
+  <Handling.description>Thuần hóa, huấn luyện, thu hoạch tài nguyên từ động vật và giết mổ chúng.</Handling.description>
+  <!-- EN: handling -->
+  <Handling.gerundLabel>thuần thú</Handling.gerundLabel>
+  <!-- EN: handle -->
+  <Handling.labelShort>thuần thú</Handling.labelShort>
+  <!-- EN: Handler -->
+  <Handling.pawnLabel>Người thuần thú</Handling.pawnLabel>
+  <!-- EN: Handle -->
+  <Handling.verb>Thuần thú</Handling.verb>
+  
+  <Hauling.label>Khuân Vác</Hauling.label>
+  <!-- EN: Carry things to where they need to be. -->
+  <Hauling.description>Mang vác đồ vật đến nơi chúng cần tới.</Hauling.description>
+  <!-- EN: hauling -->
+  <Hauling.gerundLabel>khuân vác</Hauling.gerundLabel>
+  <!-- EN: haul -->
+  <Hauling.labelShort>khuân vác</Hauling.labelShort>
+  <!-- EN: Hauler -->
+  <Hauling.pawnLabel>Người khuân vác</Hauling.pawnLabel>
+  <!-- EN: Haul -->
+  <Hauling.verb>Khuân vác</Hauling.verb>
+  
+  <Hunting.label>Săn Bắn</Hunting.label>
+  <!-- EN: Kill animals which are designated to be hunted. -->
+  <Hunting.description>Hạ gục các loài động vật đã được chỉ định săn bắn.</Hunting.description>
+  <!-- EN: hunting -->
+  <Hunting.gerundLabel>săn bắn</Hunting.gerundLabel>
+  <!-- EN: hunt -->
+  <Hunting.labelShort>săn bắn</Hunting.labelShort>
+  <!-- EN: Hunter -->
+  <Hunting.pawnLabel>Thợ săn</Hunting.pawnLabel>
+  <!-- EN: Hunt -->
+  <Hunting.verb>Săn</Hunting.verb>
+  
+  <Mining.label>Đào Mỏ</Mining.label>
+  <!-- EN: Digging and drilling. -->
+  <Mining.description>Đào bới và khoan khai thác.</Mining.description>
+  <!-- EN: mining -->
+  <Mining.gerundLabel>đào mỏ</Mining.gerundLabel>
+  <!-- EN: mine -->
+  <Mining.labelShort>đào mỏ</Mining.labelShort>
+  <!-- EN: Miner -->
+  <Mining.pawnLabel>Thợ mỏ</Mining.pawnLabel>
+  <!-- EN: Mine -->
+  <Mining.verb>Đào</Mining.verb>
+  
+  <Patient.label>Khám Chữa</Patient.label>
+  <!-- EN: Go to a medical bed for treatment if you have an immediately life-threatening health condition. -->
+  <Patient.description>Nằm lên giường y tế để được điều trị nếu bạn gặp tình trạng sức khỏe đe dọa trực tiếp đến tính mạng.</Patient.description>
+  <!-- EN: patienting -->
+  <Patient.gerundLabel>khám chữa</Patient.gerundLabel>
+  <!-- EN: patient -->
+  <Patient.labelShort>khám chữa</Patient.labelShort>
+  <!-- EN: Patient -->
+  <Patient.pawnLabel>Người bệnh</Patient.pawnLabel>
+  <!-- EN: Become patient -->
+  <Patient.verb>Đi khám chữa</Patient.verb>
+  
+  <PatientBedRest.label>Nằm Nghỉ Dưỡng</PatientBedRest.label>
+  <!-- EN: Rest in bed to recuperate from not-immediately-life-threatening medical problems. -->
+  <PatientBedRest.description>Nghỉ ngơi trên giường để hồi phục sau các vấn đề sức khỏe không đe dọa tính mạng ngay lập tức.</PatientBedRest.description>
+  <!-- EN: resting in bed -->
+  <PatientBedRest.gerundLabel>nằm nghỉ dưỡng</PatientBedRest.gerundLabel>
+  <!-- EN: bed rest -->
+  <PatientBedRest.labelShort>nghỉ dưỡng</PatientBedRest.labelShort>
+  <!-- EN: Bed rester -->
+  <PatientBedRest.pawnLabel>Người nghỉ dưỡng</PatientBedRest.pawnLabel>
+  <!-- EN: Become patient -->
+  <PatientBedRest.verb>Nằm nghỉ dưỡng</PatientBedRest.verb>
+  
+  <PlantCutting.label>Đốn Cây</PlantCutting.label>
+  <!-- EN: Cut or harvest plants as designated. -->
+  <PlantCutting.description>Chặt bỏ hoặc thu hoạch thực vật theo chỉ định.</PlantCutting.description>
+  <!-- EN: plant cutting -->
+  <PlantCutting.gerundLabel>đốn cây</PlantCutting.gerundLabel>
+  <!-- EN: plant cut -->
+  <PlantCutting.labelShort>đốn cây</PlantCutting.labelShort>
+  <!-- EN: Plant cutter -->
+  <PlantCutting.pawnLabel>Người đốn cây</PlantCutting.pawnLabel>
+  <!-- EN: Cut -->
+  <PlantCutting.verb>Chặt</PlantCutting.verb>
+<Research.label>Nghiên Cứu</Research.label>
+  <!-- EN: Perform research work. -->
+  <Research.description>Thực hiện công việc nghiên cứu.</Research.description>
+  <!-- EN: researching -->
+  <Research.gerundLabel>nghiên cứu</Research.gerundLabel>
+  <!-- EN: research -->
+  <Research.labelShort>nghiên cứu</Research.labelShort>
+  <!-- EN: Researcher -->
+  <Research.pawnLabel>Nhà nghiên cứu</Research.pawnLabel>
+  <!-- EN: Research at -->
+  <Research.verb>Nghiên cứu tại</Research.verb>
+  
+  <Smithing.label>Rèn Đúc</Smithing.label>
+  <!-- EN: Create weapons and tools from raw materials, either as a blacksmith or by machining. Also repair mechanoids, if the colonist is a mechanitor. -->
+  <Smithing.description>Chế tạo vũ khí và công cụ từ nguyên liệu thô, bằng cách rèn hoặc gia công cơ khí. Cũng sửa chữa robot cơ giới, nếu dân thuộc địa là người điều khiển robot cơ giới.</Smithing.description>
+  <!-- EN: smithing -->
+  <Smithing.gerundLabel>rèn đúc</Smithing.gerundLabel>
+  <!-- EN: smith -->
+  <Smithing.labelShort>rèn đúc</Smithing.labelShort>
+  <!-- EN: Smith -->
+  <Smithing.pawnLabel>Thợ rèn</Smithing.pawnLabel>
+  <!-- EN: Smith at -->
+  <Smithing.verb>Rèn đúc tại</Smithing.verb>
+  
+  <Tailoring.label>May Mặc</Tailoring.label>
+  <!-- EN: Create apparel from raw materials. -->
+  <Tailoring.description>Chế tạo trang phục từ nguyên liệu thô.</Tailoring.description>
+  <!-- EN: tailoring -->
+  <Tailoring.gerundLabel>may mặc</Tailoring.gerundLabel>
+  <!-- EN: tailor -->
+  <Tailoring.labelShort>may mặc</Tailoring.labelShort>
+  <!-- EN: Tailor -->
+  <Tailoring.pawnLabel>Thợ may</Tailoring.pawnLabel>
+  <!-- EN: Tailor at -->
+  <Tailoring.verb>May mặc tại</Tailoring.verb>
+  
+  <Warden.label>Cai Ngục</Warden.label>
+  <!-- EN: Manage, feed, chat with, and recruit prisoners. -->
+  <Warden.description>Quản lý, cho ăn, trò chuyện và chiêu mộ tù nhân.</Warden.description>
+  <!-- EN: wardening -->
+  <Warden.gerundLabel>cai ngục</Warden.gerundLabel>
+  <!-- EN: warden -->
+  <Warden.labelShort>cai ngục</Warden.labelShort>
+  <!-- EN: Warden -->
+  <Warden.pawnLabel>Cai ngục</Warden.pawnLabel>
+  <!-- EN: Handle -->
+  <Warden.verb>Quản lý</Warden.verb>
+  
+</LanguageData>

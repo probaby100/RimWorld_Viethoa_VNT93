@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+<!-- EN: adrenal heart -->
+  <AdrenalHeart.label>tim thượng thận</AdrenalHeart.label>
+  <!-- EN: A modified human heart that can release stress hormones and liquid energy into the bloodstream, allowing a ghoul to move and attack at incredible speeds. -->
+  <AdrenalHeart.description>Một quả tim người được cải tạo có thể giải phóng hormone căng thẳng và năng lượng lỏng vào dòng máu, giúp quái nhân Ghoul di chuyển và tấn công với tốc độ đáng kinh ngạc.</AdrenalHeart.description>
+  
+  <!-- EN: corrosive heart -->
+  <CorrosiveHeart.label>tim axit ăn mòn</CorrosiveHeart.label>
+  <!-- EN: A modified human heart that allows a ghoul to spray corrosive fluid. -->
+  <CorrosiveHeart.description>Một quả tim người được cải tạo giúp quái nhân Ghoul phun ra chất lỏng ăn mòn.</CorrosiveHeart.description>
+  
+  <!-- EN: fleshmass lung -->
+  <FleshmassLung.label>phổi khối thịt</FleshmassLung.label>
+  <!-- EN: A cancerous mass of semi-sentient flesh. The tissue constantly regrows and replaces itself, making it immune to effects like lung rot and asthma.\n\nThe organ has its own neural structures and may become dangerous if removed. -->
+  <FleshmassLung.description>Một khối thịt ung bướu có nhận thức bán phần. Phần mô của nó liên tục tái tạo và tự thay thế, khiến bộ phận này miễn nhiễm với các bệnh như thối phổi và hen suyễn.\n\nCơ quan này có cấu trúc thần kinh riêng và có thể trở nên nguy hiểm nếu bị lấy ra.</FleshmassLung.description>
+  <!-- EN: Fleshmass operation -->
+  <FleshmassLung.comps.HediffComp_FleshbeastEmerge.letterLabel>Phẫu thuật khối thịt</FleshmassLung.comps.HediffComp_FleshbeastEmerge.letterLabel>
+  <!-- EN: Attempting to remove {PAWN_nameDef}'s fleshmass lung has caused the twisting mass of flesh to attack. The fleshmass has detached from {PAWN_nameDef} and transformed into a fleshbeast! -->
+  <FleshmassLung.comps.HediffComp_FleshbeastEmerge.letterText>Quá trình phẫu thuật lấy phổi khối thịt của {PAWN_nameDef} ra ngoài đã kích động khối thịt quằn quại đó tấn công. Khối thịt đã tách khỏi {PAWN_nameDef} và biến thành một con quái thú thịt!</FleshmassLung.comps.HediffComp_FleshbeastEmerge.letterText>
+  <!-- EN: a fleshmass lung -->
+  <FleshmassLung.labelNoun>phổi khối thịt</FleshmassLung.labelNoun>
+  
+  <!-- EN: fleshmass stomach -->
+  <FleshmassStomach.label>dạ dày khối thịt</FleshmassStomach.label>
+  <!-- EN: A cancerous mass of semi-sentient flesh. The harsh acid it produces is painful, but strong enough to prevent most food poisoning.\n\nThe organ has its own neural structures and may become dangerous if removed. -->
+  <FleshmassStomach.description>Một khối thịt ung bướu có nhận thức bán phần. Lượng axit mạnh mà nó tiết ra gây đau đớn, nhưng đủ sức ngăn chặn hầu hết tình trạng ngộ độc thực phẩm.\n\nCơ quan này có cấu trúc thần kinh riêng và có thể trở nên nguy hiểm nếu bị lấy ra.</FleshmassStomach.description>
+  <!-- EN: Fleshmass operation -->
+  <FleshmassStomach.comps.HediffComp_FleshbeastEmerge.letterLabel>Phẫu thuật khối thịt</FleshmassStomach.comps.HediffComp_FleshbeastEmerge.letterLabel>
+  <!-- EN: Attempting to remove {PAWN_nameDef}'s fleshmass stomach has caused the twisting mass of flesh to attack. The fleshmass has detached from {PAWN_nameDef} and transformed into a fleshbeast! -->
+  <FleshmassStomach.comps.HediffComp_FleshbeastEmerge.letterText>Quá trình phẫu thuật lấy dạ dày khối thịt của {PAWN_nameDef} ra ngoài đã kích động khối thịt quằn quại đó tấn công. Khối thịt đã tách khỏi {PAWN_nameDef} và biến thành một con quái thú thịt!</FleshmassStomach.comps.HediffComp_FleshbeastEmerge.letterText>
+  <!-- EN: a fleshmass stomach -->
+  <FleshmassStomach.labelNoun>dạ dày khối thịt</FleshmassStomach.labelNoun>
+  
+  <!-- EN: flesh whip -->
+  <FleshWhip.label>roi thịt</FleshWhip.label>
+  <!-- EN: A fleshy, muscled tentacle with a blade at the end. The flesh whip makes an excellent melee weapon.\n\nIt has its own neural structures and may become dangerous if removed. -->
+  <FleshWhip.description>Một chiếc xúc tu đầy cơ bắp với phần lưỡi dao sắc ở đầu. Roi thịt là một thứ vũ khí cận chiến cực kỳ lợi hại.\n\nBộ phận này có cấu trúc thần kinh riêng và có thể trở nên nguy hiểm nếu bị lấy ra.</FleshWhip.description>
+  <!-- EN: blade -->
+  <FleshWhip.comps.HediffComp_VerbGiver.tools.blade.label>lưỡi dao</FleshWhip.comps.HediffComp_VerbGiver.tools.blade.label>
+  <!-- EN: Fleshmass operation -->
+  <FleshWhip.comps.HediffComp_FleshbeastEmerge.letterLabel>Phẫu thuật khối thịt</FleshWhip.comps.HediffComp_FleshbeastEmerge.letterLabel>
+  <!-- EN: Attempting to remove {PAWN_nameDef}'s flesh whip has caused the twisting mass of flesh to attack. The fleshmass has detached from {PAWN_nameDef} and transformed into a fleshbeast! -->
+  <FleshWhip.comps.HediffComp_FleshbeastEmerge.letterText>Quá trình phẫu thuật lấy roi thịt của {PAWN_nameDef} ra ngoài đã kích động khối thịt quằn quại đó tấn công. Khối thịt đã tách khỏi {PAWN_nameDef} và biến thành một con quái thú thịt!</FleshWhip.comps.HediffComp_FleshbeastEmerge.letterText>
+  <!-- EN: a flesh whip -->
+  <FleshWhip.labelNoun>roi thịt</FleshWhip.labelNoun>
+  
+  <!-- EN: ghoul barbs -->
+  <GhoulBarbs.label>gai quái nhân Ghoul</GhoulBarbs.label>
+  <!-- EN: A number of barbed bioferrite spikes have been surgically attached to this ghoul. -->
+  <GhoulBarbs.description>Một số mũi gai sắt sinh học có ngạnh đã được phẫu thuật gắn lên người quái nhân Ghoul này.</GhoulBarbs.description>
+  <!-- EN: Ghoul spikes -->
+  <GhoulBarbs.renderNodeProperties.0.debugLabel>Gai quái nhân Ghoul</GhoulBarbs.renderNodeProperties.0.debugLabel>
+  <!-- EN: Ghoul spikes -->
+  <GhoulBarbs.renderNodeProperties.1.debugLabel>Gai quái nhân Ghoul</GhoulBarbs.renderNodeProperties.1.debugLabel>
+  
+  <!-- EN: ghoul plating -->
+  <GhoulPlating.label>giáp tấm quái nhân Ghoul</GhoulPlating.label>
+  <!-- EN: A number of large bioferrite plates have been surgically attached to this ghoul. -->
+  <GhoulPlating.description>Một số tấm giáp sắt sinh học lớn đã được phẫu thuật gắn lên người quái nhân Ghoul này.</GhoulPlating.description>
+  <!-- EN: Ghoul plates -->
+  <GhoulPlating.renderNodeProperties.0.debugLabel>Giáp tấm quái nhân Ghoul</GhoulPlating.renderNodeProperties.0.debugLabel>
+  
+  <!-- EN: metalblood heart -->
+  <MetalbloodHeart.label>tim máu kim loại</MetalbloodHeart.label>
+  <!-- EN: A modified human heart that can pump metalblood into the bloodstream, making the ghoul more resistant to damage for a short period of time. Metalblood also makes the ghoul more vulnerable to fire. -->
+  <MetalbloodHeart.description>Một quả tim người được cải tạo có thể bơm máu kim loại vào dòng máu, giúp quái nhân Ghoul chống chịu sát thương tốt hơn trong một khoảng thời gian ngắn. Máu kim loại cũng khiến quái nhân Ghoul dễ bị tổn thương hơn trước lửa.</MetalbloodHeart.description>
+  
+  <!-- EN: revenant vertebrae -->
+  <RevenantVertebrae.label>đốt sống bóng ma thôi miên</RevenantVertebrae.label>
+  <!-- EN: An installed prosthetic that allows the user to temporarily become invisible. The prosthetic is crafted from a modified revenant spine, using archotech shards to restrain the dormant revenant. The user can manipulate the visual centers of those nearby, effectively turning themself invisible for a short time. -->
+  <RevenantVertebrae.description>Một bộ phận cấy ghép giả cho phép người mang tạm thời tàng hình. Bộ phận này được chế tác từ xương sống bóng ma thôi miên cải biến, sử dụng các mảnh Archotech để kiềm chế thực thể đang ngủ yên bên trong. Người mang có thể thao túng trung khu thị giác của những kẻ xung quanh, khiến bản thân gần như vô hình trong chốc lát.</RevenantVertebrae.description>
+  
+  <!-- EN: flesh tentacle -->
+  <Tentacle.label>xúc tu thịt</Tentacle.label>
+  <!-- EN: A fleshy, muscled tentacle resembling a partial transformation into a fleshbeast. The tentacle is excellent at manipulation.\n\nThe flesh tentacle has its own neural structures and may become dangerous if removed. -->
+  <Tentacle.description>Một chiếc xúc tu thịt đầy cơ bắp trông như một phần cơ thể đang biến đổi thành quái thú thịt. Chiếc xúc tu này rất khéo léo trong việc cầm nắm và thao tác.\n\nXúc tu thịt có cấu trúc thần kinh riêng và có thể trở nên nguy hiểm nếu bị lấy ra.</Tentacle.description>
+  <!-- EN: Fleshmass operation -->
+  <Tentacle.comps.HediffComp_FleshbeastEmerge.letterLabel>Phẫu thuật khối thịt</Tentacle.comps.HediffComp_FleshbeastEmerge.letterLabel>
+  <!-- EN: Attempting to remove {PAWN_nameDef}'s tentacle has caused the twisting mass of flesh to attack. The fleshmass has detached from {PAWN_nameDef} and transformed into a fleshbeast! -->
+  <Tentacle.comps.HediffComp_FleshbeastEmerge.letterText>Quá trình phẫu thuật lấy xúc tu của {PAWN_nameDef} ra ngoài đã kích động khối thịt quằn quại đó tấn công. Khối thịt đã tách khỏi {PAWN_nameDef} và biến thành một con quái thú thịt!</Tentacle.comps.HediffComp_FleshbeastEmerge.letterText>
+  <!-- EN: a flesh tentacle -->
+  <Tentacle.labelNoun>xúc tu thịt</Tentacle.labelNoun>
+  
+</LanguageData>

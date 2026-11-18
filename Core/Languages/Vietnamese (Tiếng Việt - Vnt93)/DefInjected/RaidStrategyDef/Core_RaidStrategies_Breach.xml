@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+<!-- EN: They are attacking immediately.\n\nThese raiders intend to breach your walls. They'll determine their own path into your colony and destroy anything in their way. -->
+  <ImmediateAttackBreaching.arrivalTextEnemy>Chúng đang tấn công ngay lập tức.\n\nNhững kẻ tập kích này có ý định phá thủng tường thành của bạn. Chúng sẽ tự vạch đường tiến vào thuộc địa của bạn và phá hủy mọi thứ cản đường.</ImmediateAttackBreaching.arrivalTextEnemy>
+  <!-- EN: They are moving in to help you immediately. -->
+  <ImmediateAttackBreaching.arrivalTextFriendly>Họ đang tiến vào hỗ trợ bạn ngay lập tức.</ImmediateAttackBreaching.arrivalTextFriendly>
+  <!-- EN: Raid -->
+  <ImmediateAttackBreaching.letterLabelEnemy>Cuộc tập kích</ImmediateAttackBreaching.letterLabelEnemy>
+  <!-- EN: Friendlies -->
+  <ImmediateAttackBreaching.letterLabelFriendly>Quân thân thiện</ImmediateAttackBreaching.letterLabelFriendly>
+  
+  <!-- EN: They are attacking immediately.\n\nThese raiders intend to breach your walls. They'll determine their own path into your colony and destroy anything in their way.\n\nWatch out - they appear to be unusually clever with their tactics. They'll avoid your turrets' fields of fire and notice some of your traps. -->
+  <ImmediateAttackBreachingSmart.arrivalTextEnemy>Chúng đang tấn công ngay lập tức.\n\nNhững kẻ tập kích này có ý định phá thủng tường thành của bạn. Chúng sẽ tự vạch đường tiến vào thuộc địa của bạn và phá hủy mọi thứ cản đường.\n\nHãy cẩn thận - chúng tỏ ra khôn ngoan bất thường trong chiến thuật. Chúng sẽ né tránh vùng hỏa lực của các tháp pháo và phát hiện một số bẫy của bạn.</ImmediateAttackBreachingSmart.arrivalTextEnemy>
+  <!-- EN: They are moving in to help you immediately. -->
+  <ImmediateAttackBreachingSmart.arrivalTextFriendly>Họ đang tiến vào hỗ trợ bạn ngay lập tức.</ImmediateAttackBreachingSmart.arrivalTextFriendly>
+  <!-- EN: Raid -->
+  <ImmediateAttackBreachingSmart.letterLabelEnemy>Cuộc tập kích</ImmediateAttackBreachingSmart.letterLabelEnemy>
+  <!-- EN: Friendlies -->
+  <ImmediateAttackBreachingSmart.letterLabelFriendly>Quân thân thiện</ImmediateAttackBreachingSmart.letterLabelFriendly>
+  
+</LanguageData>

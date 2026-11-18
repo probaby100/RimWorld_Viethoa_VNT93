@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+<!-- EN: blood rain frenzy -->
+  <BloodRain.label>mưa máu cuồng nộ</BloodRain.label>
+  <!-- EN: Blood-like fluid falls from the sky. Anyone outside will be driven into a berserk frenzy. -->
+  <BloodRain.description>Thứ chất lỏng tựa như máu rơi xuống từ bầu trời. Bất kỳ ai ở ngoài trời đều sẽ bị đẩy vào cơn điên cuồng loạn.</BloodRain.description>
+  <!-- EN: The blood rain is ending. -->
+  <BloodRain.endMessage>Mưa máu cuồng nộ đang dần tạnh.</BloodRain.endMessage>
+  <!-- EN: Drops of thick blood-like fluid have begun falling from the sky.\n\nAnyone exposed feels a growing anger which strengthens melee attacks but will eventually become a berserk rage. Exposed animals will eventually become manhunters. The intensity of the effect varies between individuals depending on their traits, psychic sensitivity, and random individual factors. -->
+  <BloodRain.letterText>Những giọt chất lỏng đặc sánh tựa như máu đã bắt đầu rơi xuống từ bầu trời.\n\nBất kỳ ai tiếp xúc đều cảm thấy cơn thịnh nộ ngày càng dâng trào giúp tăng sức mạnh đòn cận chiến, nhưng cuối cùng sẽ biến thành cơn cuồng loạn. Động vật tiếp xúc với nó rốt cuộc sẽ hóa điên săn người. Cường độ tác động thay đổi tùy từng cá thể dựa trên đặc điểm tính cách, độ nhạy tâm linh và các yếu tố ngẫu nhiên riêng biệt.</BloodRain.letterText>
+
+  <!-- EN: death pall resurrection -->
+  <DeathPall.label>sương mù gọi xác</DeathPall.label>
+  <!-- EN: The dead will rise! Burn, bury, destroy, or move corpses indoors to prevent them from resurrecting. -->
+  <DeathPall.description>Người chết sẽ trỗi dậy! Hãy đốt, chôn, tiêu hủy hoặc di chuyển xác chết vào trong nhà để ngăn chúng hồi sinh.</DeathPall.description>
+  <!-- EN: A death-gray cloud has descended on the area.\n\nThe cloud is made of microscopic self-powered archites created by some unknown superintelligence. Where they land on dead flesh, they will enter the body and reanimate it to create a twisted imitation of life.\n\nThe dead will rise! Burn, bury, destroy, or move corpses indoors to prevent them from resurrecting. -->
+  <DeathPall.letterText>Một đám mây xám chết chóc đã giáng xuống khu vực này.\n\nĐám mây này được tạo thành từ những hạt nano Archite tự cấp nguồn siêu nhỏ do một siêu trí tuệ bí ẩn nào đó chế tạo ra. Khi đáp xuống xác thịt đã chết, chúng sẽ xâm nhập vào cơ thể và tái kích hoạt nó để tạo thành một hình thái mô phỏng méo mó của sự sống.\n\nNgười chết sẽ trỗi dậy! Hãy đốt, chôn, tiêu hủy hoặc di chuyển xác chết vào trong nhà để ngăn chúng hồi sinh.</DeathPall.letterText>
+
+  <!-- EN: gray pall stench -->
+  <GrayPall.label>mùi hôi màn sương xám</GrayPall.label>
+  <!-- EN: A putrid stench fills the air, making people unhappy. The smell is worse outside. -->
+  <GrayPall.description>Một mùi hôi thối nồng nặc bao trùm không khí, khiến mọi người cảm thấy khó chịu. Mùi sẽ nặng hơn khi ở ngoài trời.</GrayPall.description>
+  <!-- EN: A blanket of gritty fog has descended on this area. It smells somehow ancient and stings the skin. The unnatural grayness of it invokes a sense of dread. -->
+  <GrayPall.letterText>Một lớp sương mù lạo xạo bụi cát đã giáng xuống khu vực này. Nó mang một thứ mùi cổ xưa kỳ lạ và gây châm chích làn da. Sắc xám dị thường của nó khơi dậy cảm giác kinh hãi.</GrayPall.letterText>
+
+  <!-- EN: hate chanting -->
+  <HateChantDrone.label>tụng kinh oán hận</HateChantDrone.label>
+  <!-- EN: Cultists of Horax are performing a psychically tuned chant. The ominous chanting conveys a dark and dreamlike hatred. It makes your head pound and your skin crawl. So long as the drone continues, colonists will be unhappy.\n\nThe chant will continue to grow more powerful as long as the cultists are not stopped. -->
+  <HateChantDrone.description>Các tín đồ giáo phái Horax đang thực hiện một khúc tụng niệm cộng hưởng tâm linh. Tiếng tụng kinh đầy điềm gở ấy truyền tải một nỗi hận thù hắc ám và mộng mị. Nó khiến đầu óc bạn đau nhức từng cơn và da thịt nổi gai ốc. Chừng nào âm thanh rền rĩ này còn tiếp diễn, dân thuộc địa sẽ còn bất mãn.\n\nKhúc tụng kinh sẽ tiếp tục trở nên mạnh mẽ hơn nếu đám tín đồ không bị ngăn chặn.</HateChantDrone.description>
+
+  <!-- EN: unnatural darkness -->
+  <UnnaturalDarkness.label>bóng tối dị thường</UnnaturalDarkness.label>
+  <!-- EN: The world is blanketed by a layer of unnatural darkness. From the inky blackness, one can hear the inhuman groaning of deadly creatures. Stay in the light. -->
+  <UnnaturalDarkness.description>Một màn đêm dị thường đang bao phủ cả thế giới. Từ trong bóng tối đen đặc như mực, tiếng rên rỉ man rợ của những sinh vật chết chóc vọng lại không ngừng. Hãy luôn đứng trong vùng có ánh sáng.</UnnaturalDarkness.description>
+
+  <!-- EN: unnatural heat -->
+  <UnnaturalHeat.label>cái nóng dị thường</UnnaturalHeat.label>
+  <!-- EN: A thermal projection device is agitating gas molecules in the atmosphere, raising outdoor temperatures. -->
+  <UnnaturalHeat.description>Một thiết bị phóng nhiệt đang kích động các phân tử khí trong bầu khí quyển, làm tăng nhiệt độ ngoài trời.</UnnaturalHeat.description>
+  
+</LanguageData>

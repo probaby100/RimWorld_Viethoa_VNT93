@@ -1,0 +1,164 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+<!-- EN: animal bed -->
+  <AnimalBed.label>giường cho động vật</AnimalBed.label>
+  <!-- EN: A soft bed for animals to sleep on. Fits any animal. -->
+  <AnimalBed.description>Một chiếc giường êm ái cho động vật nằm ngủ. Phù hợp với mọi loài động vật.</AnimalBed.description>
+  
+  <!-- EN: animal sleeping box -->
+  <AnimalSleepingBox.label>hộp ngủ cho động vật</AnimalSleepingBox.label>
+  <!-- EN: A small box for animals to sleep in. Fits smaller animals like chickens, cats, or small dogs. -->
+  <AnimalSleepingBox.description>Một chiếc hộp nhỏ cho động vật nằm ngủ. Phù hợp với các loài động vật nhỏ như gà, mèo hoặc chó nhỏ.</AnimalSleepingBox.description>
+  
+  <!-- EN: animal sleeping spot -->
+  <AnimalSleepingSpot.label>chỗ ngủ cho động vật</AnimalSleepingSpot.label>
+  <!-- EN: Designates a spot on the ground where animals should sleep. -->
+  <AnimalSleepingSpot.description>Chỉ định một vị trí trên mặt đất nơi động vật sẽ nằm ngủ.</AnimalSleepingSpot.description>
+  
+  <!-- EN: armchair -->
+  <Armchair.label>ghế bành</Armchair.label>
+  <!-- EN: A large, soft, comfy seat. Great for relaxation. Can be used at tables, work stations, and elsewhere. -->
+  <Armchair.description>Một chiếc ghế lớn, mềm mại và êm ái. Tuyệt vời để thư giãn. Có thể dùng ở bàn ăn, bàn làm việc và nhiều nơi khác.</Armchair.description>
+  
+  <!-- EN: bed -->
+  <Bed.label>giường</Bed.label>
+  <!-- EN: A cozy mattress and sheets on a frame for resting. -->
+  <Bed.description>Một tấm nệm ấm áp và ga trải giường đặt trên khung để nghỉ ngơi.</Bed.description>
+  
+  <!-- EN: bedroll -->
+  <Bedroll.label>túi ngủ</Bedroll.label>
+  <!-- EN: A simple bed that lays on the floor, usually made of cloth or leather, often lined with fur. It is lightweight and can be rolled up for easy transport, but it is not quite as comfortable as a typical bed. Caravans can use bedrolls while traveling for better sleep. -->
+  <Bedroll.description>Một chiếc giường đơn giản trải trên sàn, thường làm từ vải hoặc da và hay được lót lông thú. Nó nhẹ và có thể cuộn lại để dễ dàng vận chuyển, nhưng không êm ái bằng một chiếc giường thông thường. Các đoàn lữ hành có thể dùng túi ngủ trong lúc di chuyển để ngủ ngon hơn.</Bedroll.description>
+  
+  <!-- EN: double bedroll -->
+  <BedrollDouble.label>túi ngủ đôi</BedrollDouble.label>
+  <!-- EN: A simple double-wide bed that lays on the floor, usually made of cloth or leather, often lined with fur. It is lightweight and can be rolled up for easy transport, but it is not quite as comfortable as a typical bed. Caravans can use bedrolls while traveling for better sleep. -->
+  <BedrollDouble.description>Một chiếc giường đơn giản rộng gấp đôi trải trên sàn, thường làm từ vải hoặc da và hay được lót lông thú. Nó nhẹ và có thể cuộn lại để dễ dàng vận chuyển, nhưng không êm ái bằng một chiếc giường thông thường. Các đoàn lữ hành có thể dùng túi ngủ trong lúc di chuyển để ngủ ngon hơn.</BedrollDouble.description>
+  
+  <!-- EN: bookcase -->
+  <Bookcase.label>tủ sách</Bookcase.label>
+  <!-- EN: A wide bookcase for storing and displaying up to ten books. Books stored here will passively enhance academic work done nearby, and increase the beauty of the bookcase. The stored books will never deteriorate. -->
+  <Bookcase.description>Một chiếc tủ sách rộng để cất giữ và trưng bày tối đa mười cuốn sách. Sách cất tại đây sẽ giúp tăng thụ động các công việc học thuật thực hiện ở gần đó, đồng thời làm tăng độ đẹp của tủ sách. Những cuốn sách được cất giữ sẽ không bao giờ bị xuống cấp.</Bookcase.description>
+  
+  <!-- EN: small bookcase -->
+  <BookcaseSmall.label>tủ sách nhỏ</BookcaseSmall.label>
+  <!-- EN: A narrow bookcase for storing and displaying up to five books. Books stored here will passively enhance academic work done nearby, and increase the beauty of the bookcase. The stored books will never deteriorate. -->
+  <BookcaseSmall.description>Một chiếc tủ sách hẹp để cất giữ và trưng bày tối đa năm cuốn sách. Sách cất tại đây sẽ giúp tăng thụ động các công việc học thuật thực hiện ở gần đó, đồng thời làm tăng độ đẹp của tủ sách. Những cuốn sách được cất giữ sẽ không bao giờ bị xuống cấp.</BookcaseSmall.description>
+  
+  <!-- EN: couch -->
+  <Couch.label>ghế sô pha</Couch.label>
+  <!-- EN: A large double-wide seat which is cushioned for maximum comfort. Perfect for a luxurious rec room or a homey reading nook. -->
+  <Couch.description>Một chiếc ghế lớn rộng hai chỗ ngồi được lót đệm để mang lại độ thoải mái tối đa. Hoàn hảo cho một phòng giải trí xa hoa hoặc một góc đọc sách ấm cúng.</Couch.description>
+  
+  <!-- EN: dining chair -->
+  <DiningChair.label>ghế ăn</DiningChair.label>
+  <!-- EN: A comfortable and attractive chair. Can be used at tables, work stations, and elsewhere. -->
+  <DiningChair.description>Một chiếc ghế thoải mái và bắt mắt. Có thể dùng ở bàn ăn, bàn làm việc và nhiều nơi khác.</DiningChair.description>
+  
+  <!-- EN: double bed -->
+  <DoubleBed.label>giường đôi</DoubleBed.label>
+  <!-- EN: A simple double-wide bed that fits two people. -->
+  <DoubleBed.description>Một chiếc giường rộng gấp đôi đơn giản dành cho hai người.</DoubleBed.description>
+  
+  <!-- EN: double sleeping spot -->
+  <DoubleSleepingSpot.label>chỗ ngủ tạm đôi</DoubleSleepingSpot.label>
+  <!-- EN: Designates a spot on the ground where two people should sleep together. Not comfortable. -->
+  <DoubleSleepingSpot.description>Chỉ định một vị trí trên mặt đất nơi hai người sẽ ngủ cùng nhau. Không hề thoải mái.</DoubleSleepingSpot.description>
+  
+  <!-- EN: dresser -->
+  <Dresser.label>tủ ngăn kéo</Dresser.label>
+  <!-- EN: A dresser. Gives a small comfort bonus to all nearby beds. Placing more than one dresser near the same bed has no effect. -->
+  <Dresser.description>Một chiếc tủ ngăn kéo. Mang lại một phần thưởng nhỏ về độ thoải mái cho mọi chiếc giường ở gần đó. Đặt nhiều hơn một tủ ngăn kéo gần cùng một chiếc giường sẽ không có tác dụng cộng dồn.</Dresser.description>
+  
+  <!-- EN: end table -->
+  <EndTable.label>tủ đầu giường</EndTable.label>
+  <!-- EN: A small bedside table which makes nearby beds a little bit more comfortable. Must be placed directly adjacent to the head of the bed. Placing more than one end table near the same bed has no effect. -->
+  <EndTable.description>Một chiếc bàn nhỏ cạnh giường giúp những chiếc giường ở gần trở nên thoải mái hơn một chút. Phải đặt sát ngay phía đầu giường. Đặt nhiều hơn một tủ đầu giường gần cùng một chiếc giường sẽ không có tác dụng cộng dồn.</EndTable.description>
+  
+  <!-- EN: flood light -->
+  <FloodLight.label>đèn pha</FloodLight.label>
+  <!-- EN: A high-intensity light that's good for large outdoor spaces. -->
+  <FloodLight.description>Một loại đèn cường độ sáng cao, rất phù hợp cho những không gian ngoài trời rộng lớn.</FloodLight.description>
+  
+  <!-- EN: hospital bed -->
+  <HospitalBed.label>giường bệnh</HospitalBed.label>
+  <!-- EN: A bed specially designed for use in hospitals. Adjustable for a patient and festooned with built-in equipment, it improves medical outcomes over normal beds. -->
+  <HospitalBed.description>Một chiếc giường được thiết kế chuyên biệt để dùng trong bệnh viện. Có thể điều chỉnh cho bệnh nhân và được trang bị đầy đủ thiết bị tích hợp, nó giúp cải thiện kết quả điều trị y tế so với giường thông thường.</HospitalBed.description>
+  
+  <!-- EN: plant pot -->
+  <PlantPot.label>chậu cây</PlantPot.label>
+  <!-- EN: Plant decorative flowers here to improve the mood of people nearby. -->
+  <PlantPot.description>Trồng hoa trang trí tại đây để cải thiện tâm trạng cho những người ở gần.</PlantPot.description>
+  
+  <!-- EN: royal bed -->
+  <RoyalBed.label>giường hoàng gia</RoyalBed.label>
+  <!-- EN: A luxurious gold-inlaid bed fit for the highborn. Very comfy and beautiful, it is a work of art in itself. Fits two. -->
+  <RoyalBed.description>Một chiếc giường sang trọng khảm vàng xứng tầm bậc quyền quý. Vô cùng êm ái và đẹp mắt, bản thân nó đã là một tác phẩm nghệ thuật. Dành cho hai người.</RoyalBed.description>
+  
+  <!-- EN: shelf -->
+  <Shelf.label>kệ chứa đồ</Shelf.label>
+  <!-- EN: A triple-stack shelf that holds three times as much as empty ground. Items stored inside will never deteriorate and don't affect the beauty of their surroundings.\n\nSince shelf space is limited, shelves cannot hold chunks, buildings, plants and large corpses. -->
+  <Shelf.description>Một chiếc kệ chứa đồ ba tầng có sức chứa gấp ba lần so với mặt đất trống. Vật phẩm cất giữ bên trong sẽ không bao giờ bị xuống cấp và không ảnh hưởng đến độ đẹp của môi trường xung quanh.\n\nVì không gian trên kệ có hạn, kệ chứa đồ không thể đựng các tảng khối, công trình, cây cối và xác chết cỡ lớn.</Shelf.description>
+<!-- EN: small shelf -->
+  <ShelfSmall.label>kệ chứa đồ nhỏ</ShelfSmall.label>
+  <!-- EN: A small triple-stack shelf that holds three times as much as empty ground. Items stored inside will never deteriorate and don't affect the beauty of their surroundings.\n\nSince shelf space is limited, shelves cannot hold chunks, buildings, plants and large corpses. -->
+  <ShelfSmall.description>Một chiếc kệ chứa đồ nhỏ ba tầng có sức chứa gấp ba lần so với mặt đất trống. Vật phẩm cất giữ bên trong sẽ không bao giờ bị xuống cấp và không ảnh hưởng đến độ đẹp của môi trường xung quanh.\n\nVì không gian trên kệ có hạn, kệ chứa đồ không thể đựng các tảng khối, công trình, cây cối và xác chết cỡ lớn.</ShelfSmall.description>
+  
+  <!-- EN: sleeping spot -->
+  <SleepingSpot.label>chỗ ngủ tạm</SleepingSpot.label>
+  <!-- EN: Designates a spot on the ground where people should sleep. Not comfortable. -->
+  <SleepingSpot.description>Chỉ định một vị trí trên mặt đất nơi mọi người sẽ nằm ngủ. Không hề thoải mái.</SleepingSpot.description>
+  
+  <!-- EN: standing lamp -->
+  <StandingLamp.label>đèn đứng</StandingLamp.label>
+  <!-- EN: An electrical standing lamp that lights an area. People need light to move and work at full speed. -->
+  <StandingLamp.description>Một chiếc đèn đứng chạy điện dùng để chiếu sáng một khu vực. Mọi người cần ánh sáng để di chuyển và làm việc với tốc độ tối đa.</StandingLamp.description>
+  
+  <!-- EN: stool -->
+  <Stool.label>ghế đẩu</Stool.label>
+  <!-- EN: A simple platform on which to sit. Not very comfortable, but much better than nothing. Can be used at tables, work stations, and elsewhere. -->
+  <Stool.description>Một bệ ngồi đơn giản. Không thoải mái lắm, nhưng còn hơn là không có gì. Có thể dùng ở bàn ăn, bàn làm việc và nhiều nơi khác.</Stool.description>
+  
+  <!-- EN: sun lamp -->
+  <SunLamp.label>đèn mặt trời</SunLamp.label>
+  <!-- EN: An industrial lamp which lights an area brightly enough to grow crops, but consumes a huge amount of power. Automatically turns itself off at night. -->
+  <SunLamp.description>Một loại đèn công nghiệp chiếu sáng một khu vực đủ mạnh để trồng cây, nhưng tiêu thụ một lượng điện năng khổng lồ. Tự động tắt vào ban đêm.</SunLamp.description>
+  <!-- EN: Off for plant resting period -->
+  <SunLamp.comps.CompSchedule.offMessage>Tắt trong thời gian cây nghỉ ngơi</SunLamp.comps.CompSchedule.offMessage>
+  
+  <!-- EN: table (1x2) -->
+  <Table1x2c.label>bàn (1x2)</Table1x2c.label>
+  <!-- EN: People eat off tables when chairs are placed facing them. -->
+  <Table1x2c.description>Mọi người sẽ ngồi ăn tại bàn khi có ghế đặt hướng về phía bàn.</Table1x2c.description>
+  
+  <!-- EN: table (2x2) -->
+  <Table2x2c.label>bàn (2x2)</Table2x2c.label>
+  <!-- EN: People eat off tables when chairs are placed facing them. -->
+  <Table2x2c.description>Mọi người sẽ ngồi ăn tại bàn khi có ghế đặt hướng về phía bàn.</Table2x2c.description>
+  
+  <!-- EN: table (2x4) -->
+  <Table2x4c.label>bàn (2x4)</Table2x4c.label>
+  <!-- EN: People eat off tables when chairs are placed facing them. -->
+  <Table2x4c.description>Mọi người sẽ ngồi ăn tại bàn khi có ghế đặt hướng về phía bàn.</Table2x4c.description>
+  
+  <!-- EN: table (3x3) -->
+  <Table3x3c.label>bàn (3x3)</Table3x3c.label>
+  <!-- EN: People eat off tables when chairs are placed facing them. -->
+  <Table3x3c.description>Mọi người sẽ ngồi ăn tại bàn khi có ghế đặt hướng về phía bàn.</Table3x3c.description>
+  
+  <!-- EN: torch lamp -->
+  <TorchLamp.label>ngọn đuốc đứng</TorchLamp.label>
+  <!-- EN: A wooden torch for lighting an area. People need light to move and work at full speed. Can be automatically refueled with wood. Produces a small amount of heat. -->
+  <TorchLamp.description>Một ngọn đuốc bằng gỗ để chiếu sáng một khu vực. Mọi người cần ánh sáng để di chuyển và làm việc với tốc độ tối đa. Có thể tự động tiếp nhiên liệu bằng gỗ. Tỏa ra một lượng nhiệt nhỏ.</TorchLamp.description>
+  
+  <!-- EN: wall torch lamp -->
+  <TorchWallLamp.label>ngọn đuốc treo tường</TorchWallLamp.label>
+  <!-- EN: A wall-mounted wooden torch for lighting an area. It is not as bright as a regular torch lamp, but it can be mounted on walls. Produces a small amount of heat. -->
+  <TorchWallLamp.description>Một ngọn đuốc bằng gỗ gắn trên tường để chiếu sáng một khu vực. Không sáng bằng ngọn đuốc đứng thông thường, nhưng có thể gắn lên tường. Tỏa ra một lượng nhiệt nhỏ.</TorchWallLamp.description>
+  
+  <!-- EN: wall lamp -->
+  <WallLamp.label>đèn treo tường</WallLamp.label>
+  <!-- EN: A wall-mounted lamp that lights an area using electricity. It is less powerful than a standing lamp, but can be mounted on walls. -->
+  <WallLamp.description>Một chiếc đèn gắn trên tường sử dụng điện để chiếu sáng một khu vực. Công suất yếu hơn đèn đứng, nhưng có thể gắn lên tường.</WallLamp.description>
+  
+</LanguageData>

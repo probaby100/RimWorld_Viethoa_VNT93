@@ -1,0 +1,128 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+<!-- EN: ageless -->
+  <Ageless.label>không lão hóa</Ageless.label>
+  <!-- EN: Carriers of this gene have archites in the bloodstream which continuously reverse the process of aging. Starting at the age of 13, carriers begin to biologically age slower. By 18, the aging process stops completely. -->
+  <Ageless.description>Người mang gen này có các hạt nano Archite trong mạch máu liên tục đảo ngược quá trình lão hóa. Bắt đầu từ năm 13 tuổi, người mang gen lão hóa sinh học chậm dần lại. Đến năm 18 tuổi, quá trình lão hóa ngừng lại hoàn toàn.</Ageless.description>
+  <!-- EN: god -->
+  <Ageless.symbolPack.prefixSymbols.0.symbol>thần linh</Ageless.symbolPack.prefixSymbols.0.symbol>
+  <!-- EN: deo -->
+  <Ageless.symbolPack.prefixSymbols.1.symbol>thần thánh</Ageless.symbolPack.prefixSymbols.1.symbol>
+  <!-- EN: deu -->
+  <Ageless.symbolPack.prefixSymbols.2.symbol>thánh thần</Ageless.symbolPack.prefixSymbols.2.symbol>
+  <!-- EN: methu -->
+  <Ageless.symbolPack.prefixSymbols.3.symbol>trường sinh</Ageless.symbolPack.prefixSymbols.3.symbol>
+  <!-- EN: god -->
+  <Ageless.symbolPack.suffixSymbols.0.symbol>chi thần</Ageless.symbolPack.suffixSymbols.0.symbol>
+  <!-- EN: deus -->
+  <Ageless.symbolPack.suffixSymbols.1.symbol>thượng thần</Ageless.symbolPack.suffixSymbols.1.symbol>
+  <!-- EN: immortal -->
+  <Ageless.symbolPack.wholeNameSymbols.0.symbol>kẻ bất tử</Ageless.symbolPack.wholeNameSymbols.0.symbol>
+  <!-- EN: methuselah -->
+  <Ageless.symbolPack.wholeNameSymbols.1.symbol>bậc trường sinh</Ageless.symbolPack.wholeNameSymbols.1.symbol>
+  
+  <!-- EN: archite metabolism -->
+  <ArchiteMetabolism.label>trao đổi chất Archite</ArchiteMetabolism.label>
+  <!-- EN: Carriers of this gene have special archites in their cells that facilitate and optimize metabolism. This improves overall genetic and metabolic quality. -->
+  <ArchiteMetabolism.description>Người mang gen này có các hạt nano Archite đặc biệt bên trong tế bào giúp thúc đẩy và tối ưu hóa quá trình trao đổi chất. Điều này giúp nâng cao chất lượng di truyền và trao đổi chất tổng thể.</ArchiteMetabolism.description>
+  <!-- EN: archite-metabolic -->
+  <ArchiteMetabolism.labelShortAdj>trao đổi chất Archite</ArchiteMetabolism.labelShortAdj>
+  
+  <!-- EN: deathless -->
+  <Deathless.label>bất tử</Deathless.label>
+  <!-- EN: Carriers of this gene have archites in the blood which will sustain their life processes no matter what. As long as the brain remains intact, a carrier of this gene will never die. -->
+  <Deathless.description>Người mang gen này có các hạt nano Archite trong máu giúp duy trì các hoạt động sống bằng mọi giá. Miễn là não bộ vẫn còn nguyên vẹn, người mang gen này sẽ không bao giờ chết.</Deathless.description>
+  <!-- EN: Can only die from destruction of brain. -->
+  <Deathless.customEffectDescriptions.0>Chỉ có thể chết khi não bộ bị phá hủy.</Deathless.customEffectDescriptions.0>
+  <!-- EN: god -->
+  <Deathless.symbolPack.prefixSymbols.0.symbol>thần linh</Deathless.symbolPack.prefixSymbols.0.symbol>
+  <!-- EN: deo -->
+  <Deathless.symbolPack.prefixSymbols.1.symbol>thần thánh</Deathless.symbolPack.prefixSymbols.1.symbol>
+  <!-- EN: deu -->
+  <Deathless.symbolPack.prefixSymbols.2.symbol>thánh thần</Deathless.symbolPack.prefixSymbols.2.symbol>
+  <!-- EN: god -->
+  <Deathless.symbolPack.suffixSymbols.0.symbol>chi thần</Deathless.symbolPack.suffixSymbols.0.symbol>
+  <!-- EN: deus -->
+  <Deathless.symbolPack.suffixSymbols.1.symbol>thượng thần</Deathless.symbolPack.suffixSymbols.1.symbol>
+  <!-- EN: immortal -->
+  <Deathless.symbolPack.wholeNameSymbols.0.symbol>kẻ bất diệt</Deathless.symbolPack.wholeNameSymbols.0.symbol>
+  
+  <!-- EN: deathrest -->
+  <Deathrest.label>ngủ đông hồi huyết</Deathrest.label>
+  <!-- EN: Carriers of this gene must periodically regenerate themselves in a special coma called deathrest. Deathrest takes days, but can confer substantial bonuses. Deathrest can be accelerated and its effects enhanced by the use of a variety of special buildings and technologies.\n\nThose who put off deathresting will suffer from deathrest exhaustion. -->
+  <Deathrest.description>Người mang gen này phải định kỳ tự tái tạo bản thân trong một trạng thái hôn mê đặc biệt gọi là Ngủ Đông Hồi Huyết. Ngủ Đông Hồi Huyết kéo dài nhiều ngày, nhưng có thể mang lại những phần thưởng chỉ số đáng kể. Quá trình này có thể được đẩy nhanh và tăng cường hiệu quả nhờ sử dụng nhiều loại công trình và công nghệ đặc biệt.\n\nNhững ai trì hoãn Ngủ Đông Hồi Huyết sẽ bị kiệt sức vì thiếu ngủ đông hồi huyết.</Deathrest.description>
+  <!-- EN: death -->
+  <Deathrest.symbolPack.prefixSymbols.0.symbol>tử giấc</Deathrest.symbolPack.prefixSymbols.0.symbol>
+  <!-- EN: dead -->
+  <Deathrest.symbolPack.prefixSymbols.1.symbol>chết lặng</Deathrest.symbolPack.prefixSymbols.1.symbol>
+  <!-- EN: still -->
+  <Deathrest.symbolPack.prefixSymbols.2.symbol>tĩnh mịch</Deathrest.symbolPack.prefixSymbols.2.symbol>
+  <!-- EN: rester -->
+  <Deathrest.symbolPack.suffixSymbols.0.symbol>người ngủ đông</Deathrest.symbolPack.suffixSymbols.0.symbol>
+  
+  <!-- EN: non-senescent -->
+  <DiseaseFree.label>không mắc bệnh tuổi già</DiseaseFree.label>
+  <!-- EN: Carriers of this gene do not go through senescence in the normal way. They never get chronic age-related diseases like cancer, bad back, cataracts, or dementia. -->
+  <DiseaseFree.description>Người mang gen này không trải qua quá trình suy thoái tuổi già theo cách thông thường. Họ không bao giờ mắc các bệnh mãn tính do tuổi tác như ung thư, đau lưng, đục thủy tinh thể hay sa sút trí tuệ.</DiseaseFree.description>
+  
+  <!-- EN: pyrophobia -->
+  <FireTerror.label>chứng sợ lửa</FireTerror.label>
+  <!-- EN: Carriers of this gene have an intense fear of fire. When fires are close, there is a chance they will have a mental breakdown at any moment. -->
+  <FireTerror.description>Người mang gen này mang nỗi sợ hãi tột độ đối với lửa. Khi có đám cháy ở gần, họ có khả năng lên cơn suy sụp tinh thần bất cứ lúc nào.</FireTerror.description>
+  <!-- EN: May have a mental breakdown when near fires. -->
+  <FireTerror.customEffectDescriptions.0>Có thể suy sụp tinh thần khi ở gần lửa.</FireTerror.customEffectDescriptions.0>
+  <!-- EN: pyrophobic -->
+  <FireTerror.labelShortAdj>sợ lửa</FireTerror.labelShortAdj>
+  
+  <!-- EN: tinderskin -->
+  <FireWeakness.label>da dễ bén lửa</FireWeakness.label>
+  <!-- EN: Carriers have dry, thin skin which burns easily from fire, and their immune systems react very poorly to this kind of threat. Damage from fire is multiplied by 4. -->
+  <FireWeakness.description>Người mang gen này có làn da khô và mỏng rất dễ bắt cháy trước lửa, đồng thời hệ miễn dịch của họ phản ứng rất kém với kiểu thương tổn này. Sát thương từ lửa bị nhân lên 4 lần.</FireWeakness.description>
+  <!-- EN: tinderskin -->
+  <FireWeakness.labelShortAdj>dễ bén lửa</FireWeakness.labelShortAdj>
+  <!-- EN: dry -->
+  <FireWeakness.symbolPack.prefixSymbols.0.symbol>khô cằn</FireWeakness.symbolPack.prefixSymbols.0.symbol>
+  <!-- EN: tinder -->
+  <FireWeakness.symbolPack.prefixSymbols.1.symbol>bùi nhùi</FireWeakness.symbolPack.prefixSymbols.1.symbol>
+  <!-- EN: kindle -->
+  <FireWeakness.symbolPack.prefixSymbols.2.symbol>dễ cháy</FireWeakness.symbolPack.prefixSymbols.2.symbol>
+  
+  <!-- EN: hemogen drain -->
+  <HemogenDrain.label>hao hụt tinh chất máu</HemogenDrain.label>
+  <!-- EN: Carriers lose an additional 8 hemogen per day from biological entropy. -->
+  <HemogenDrain.description>Người mang gen này mất thêm 8 tinh chất máu mỗi ngày do sự phân rã sinh học.</HemogenDrain.description>
+  <!-- EN: draining -->
+  <HemogenDrain.labelShortAdj>hao hụt máu</HemogenDrain.labelShortAdj>
+  <!-- EN: hemogen -->
+  <HemogenDrain.resourceLabel>tinh chất máu</HemogenDrain.resourceLabel>
+  
+  <!-- EN: hemogenic -->
+  <Hemogenic.label>hệ tinh chất máu</Hemogenic.label>
+  <!-- EN: Carriers of this gene have a reserve of biological strength powered by a resource called hemogen. The resource can be gained and spent in various ways, all of which are unlocked by other genes.\n\nCarriers lose 2 hemogen per day from biological entropy. -->
+  <Hemogenic.description>Người mang gen này có nguồn dự trữ sinh lực được vận hành bằng một loại tài nguyên gọi là tinh chất máu. Nguồn tài nguyên này có thể được thu thập và tiêu hao theo nhiều cách khác nhau, tất cả đều được mở khóa thông qua các gen khác.\n\nNgười mang gen này mất 2 tinh chất máu mỗi ngày do sự phân rã sinh học.</Hemogenic.description>
+  <!-- EN: Gives hemogen supply. -->
+  <Hemogenic.customEffectDescriptions.0>Cung cấp nguồn dự trữ tinh chất máu.</Hemogenic.customEffectDescriptions.0>
+  <!-- EN: A reserve of biological strength which can be gained and spent in a variety of ways.\n\nHemogen can be increased by bloodfeeding from a human or consuming hemogen packs. You can obtain hemogen packs using the 'extract hemogen pack' medical operation on a non-hemogenic human.\n\nIf hemogen reaches zero, {PAWN_nameDef} will become very unhappy. -->
+  <Hemogenic.resourceDescription>Một nguồn dự trữ sinh lực có thể được thu thập và tiêu hao theo nhiều cách khác nhau.\n\nLượng tinh chất máu có thể được tăng thêm bằng cách hút máu từ người khác hoặc sử dụng các túi tinh chất máu. Bạn có thể thu được túi tinh chất máu bằng phẫu thuật y tế 'trích xuất túi tinh chất máu' trên một người không mang gen tinh chất máu.\n\nNếu tinh chất máu về mức không, {PAWN_nameDef} sẽ trở nên vô cùng buồn bực.</Hemogenic.resourceDescription>
+  <!-- EN: hemogen -->
+  <Hemogenic.resourceLabel>tinh chất máu</Hemogenic.resourceLabel>
+  <!-- EN: hemo -->
+  <Hemogenic.symbolPack.prefixSymbols.0.symbol>huyết</Hemogenic.symbolPack.prefixSymbols.0.symbol>
+  
+  <!-- EN: perfect immunity -->
+  <PerfectImmunity.label>miễn dịch hoàn hảo</PerfectImmunity.label>
+  <!-- EN: Carriers of this gene have archite-enhanced immune systems which intelligently destroy invaders. They are totally immune to most normal illnesses. -->
+  <PerfectImmunity.description>Người mang gen này có hệ miễn dịch được cường hóa bằng hạt nano Archite giúp tiêu diệt mầm bệnh xâm nhập một cách thông minh. Họ hoàn toàn miễn nhiễm với hầu hết các bệnh thông thường.</PerfectImmunity.description>
+  <!-- EN: perfect-immune -->
+  <PerfectImmunity.labelShortAdj>miễn dịch toàn diện</PerfectImmunity.labelShortAdj>
+  
+  <!-- EN: scarless -->
+  <TotalHealing.label>không để lại sẹo</TotalHealing.label>
+  <!-- EN: Carriers of this gene have a special type of regenerator cell which can heal old wounds and chronic illnesses like bad back. -->
+  <TotalHealing.description>Người mang gen này sở hữu một loại tế bào tái tạo đặc biệt có khả năng chữa lành các vết thương cũ và các bệnh mãn tính như đau lưng.</TotalHealing.description>
+  <!-- EN: Every (*DateTime)15-30 days(/DateTime), one old wound or chronic illness is healed. -->
+  <TotalHealing.customEffectDescriptions.0>Mỗi (*DateTime)15-30 ngày(/DateTime), một vết thương cũ hoặc bệnh mãn tính sẽ được chữa lành.</TotalHealing.customEffectDescriptions.0>
+  <!-- EN: scarless -->
+  <TotalHealing.labelShortAdj>liền sẹo hoàn hảo</TotalHealing.labelShortAdj>
+  
+</LanguageData>

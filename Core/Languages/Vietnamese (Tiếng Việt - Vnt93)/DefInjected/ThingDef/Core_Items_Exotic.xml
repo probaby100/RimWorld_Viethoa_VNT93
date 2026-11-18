@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+<!-- EN: persona core -->
+  <AIPersonaCore.label>lõi nhân cách AI</AIPersonaCore.label>
+  <!-- EN: A hyper-advanced computer core that houses a peak-human-equivalent machine persona. In its isolated state, the core is dormant. Installed in a proper support structure, however, it can become a mind of great power. -->
+  <AIPersonaCore.description>Một lõi máy tính siêu tân tiến chứa đựng nhân cách máy móc tương đương đỉnh cao trí tuệ con người. Ở trạng thái tách biệt, lõi này ngủ yên. Tuy nhiên, khi được lắp vào một cấu trúc hỗ trợ phù hợp, nó có thể trở thành một trí tuệ sở hữu sức mạnh to lớn.</AIPersonaCore.description>
+
+  <!-- EN: elephant tusk -->
+  <ElephantTusk.label>ngà voi</ElephantTusk.label>
+  <!-- EN: An elephant's tusk. It is very durable and valuable. While somewhat unwieldy as a melee weapon, it can still be deadly. -->
+  <ElephantTusk.description>Một chiếc ngà voi. Nó rất bền và có giá trị cao. Dù hơi cồng kềnh khi làm vũ khí cận chiến, nó vẫn có thể gây chết người.</ElephantTusk.description>
+  <!-- EN: point -->
+  <ElephantTusk.tools.point.label>đầu nhọn</ElephantTusk.tools.point.label>
+  <!-- EN: base -->
+  <ElephantTusk.tools.base.label>gốc ngà</ElephantTusk.tools.base.label>
+
+  <!-- EN: healer mech serum -->
+  <MechSerumHealer.label>huyết thanh cơ giới chữa lành</MechSerumHealer.label>
+  <!-- EN: A one-use super-dose of mechanites tuned to heal health conditions. The mechanites will target and heal the single worst health condition affecting someone at any given time. Works even on health conditions that would otherwise be incurable. The mechanites can even transmute themselves into organic matter, forming new limbs or organs as needed. -->
+  <MechSerumHealer.description>Một siêu liều hạt nano cơ giới dùng một lần được tinh chỉnh để chữa lành các tình trạng sức khỏe. Các hạt nano cơ giới sẽ nhắm vào và chữa khỏi một tình trạng sức khỏe nghiêm trọng nhất đang ảnh hưởng đến một người tại thời điểm đó. Có tác dụng ngay cả với những bệnh trạng vốn dĩ vô phương cứu chữa. Các hạt nano cơ giới thậm chí có thể tự biến đổi thành vật chất hữu cơ, tạo nên chân tay hoặc cơ quan mới khi cần thiết.</MechSerumHealer.description>
+  <!-- EN: Use {0_label} -->
+  <MechSerumHealer.comps.CompUsable.useLabel>Sử dụng {0_label}</MechSerumHealer.comps.CompUsable.useLabel>
+
+  <!-- EN: resurrector mech serum -->
+  <MechSerumResurrector.label>huyết thanh cơ giới hồi sinh</MechSerumResurrector.label>
+  <!-- EN: A one-use super-dose of mechanites tuned to resurrect the dead. Administered to a corpse, mechanites repair broken-down tissues and kickstart the body back to life. Unfortunately, the resurrected sometimes come back with brain damage, blindness, or progressive psychosis. Outcomes are better when the mechanites are administered to a fresher body. If a body is preserved, it can even be resurrected long after death.\n\nThe resurrected also experience limited retrograde amnesia, forgetting some recent memories and social interactions. -->
+  <MechSerumResurrector.description>Một siêu liều hạt nano cơ giới dùng một lần được tinh chỉnh để hồi sinh người chết. Khi đưa vào một thi thể, các hạt nano cơ giới sẽ sửa chữa các mô đã phân hủy và khởi động lại sự sống cho cơ thể. Không may là người được hồi sinh đôi khi trở về cùng tổn thương não, mù lòa hoặc chứng loạn thần tiến triển. Kết quả sẽ khả quan hơn khi các hạt nano cơ giới được dùng trên một thi thể còn mới hơn. Nếu thi thể được bảo quản tốt, nó thậm chí có thể được hồi sinh rất lâu sau khi chết.\n\nNgười được hồi sinh cũng sẽ trải qua chứng mất trí nhớ ngược chiều có giới hạn, quên đi một phần ký ức và các mối tương tác xã hội gần đây.</MechSerumResurrector.description>
+  <!-- EN: Use {0_label} -->
+  <MechSerumResurrector.comps.CompUsable.useLabel>Sử dụng {0_label}</MechSerumResurrector.comps.CompUsable.useLabel>
+
+  <!-- EN: techprof subpersona core -->
+  <TechprofSubpersonaCore.label>lõi phó nhân cách công nghệ</TechprofSubpersonaCore.label>
+  <!-- EN: A small AI core housing a low-grade subpersona specialized in teaching technology. When used, the AI will teach you the technology you're currently researching, instantly and for free. Can only be used once. -->
+  <TechprofSubpersonaCore.description>Một lõi AI nhỏ chứa phó nhân cách cấp thấp chuyên về giảng dạy công nghệ. Khi sử dụng, AI sẽ dạy cho bạn công nghệ bạn đang nghiên cứu ngay lập tức và hoàn toàn miễn phí. Chỉ có thể dùng một lần.</TechprofSubpersonaCore.description>
+  <!-- EN: Use {0_label} -->
+  <TechprofSubpersonaCore.comps.CompUsable.useLabel>Sử dụng {0_label}</TechprofSubpersonaCore.comps.CompUsable.useLabel>
+
+  <!-- EN: thrumbo horn -->
+  <ThrumboHorn.label>sừng Thrumbo</ThrumboHorn.label>
+  <!-- EN: A thrumbo's horn. It's razor-sharp, rock-hard, and priceless in most markets. This is a true trophy, as well as a deadly melee weapon. -->
+  <ThrumboHorn.description>Một chiếc sừng của thú Thrumbo. Nó sắc như dao cạo, cứng như đá và vô giá ở hầu hết các khu chợ. Đây là một chiến lợi phẩm thực thụ, đồng thời cũng là một vũ khí cận chiến chết người.</ThrumboHorn.description>
+  <!-- EN: point -->
+  <ThrumboHorn.tools.point.label>đầu nhọn</ThrumboHorn.tools.point.label>
+  <!-- EN: base -->
+  <ThrumboHorn.tools.base.label>gốc sừng</ThrumboHorn.tools.base.label>
+  
+</LanguageData>

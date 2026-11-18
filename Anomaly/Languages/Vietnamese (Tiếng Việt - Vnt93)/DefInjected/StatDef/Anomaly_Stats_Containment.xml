@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+<!-- EN: cold containment bonus -->
+  <ColdContainmentBonus.label>lợi thế giam giữ ở nhiệt độ thấp</ColdContainmentBonus.label>
+  <!-- EN: This entity is less likely to escape if kept in a very cold room. -->
+  <ColdContainmentBonus.description>Thực thể này ít có khả năng trốn thoát hơn nếu được giữ trong một căn phòng rất lạnh.</ColdContainmentBonus.description>
+  
+  <!-- EN: containment strength -->
+  <ContainmentStrength.label>độ kiên cố giam giữ</ContainmentStrength.label>
+  <!-- EN: How securely this can contain an entity. This is improved by stronger walls and doors, more light, fewer other entities in the room, and special containment devices. Some entities are easier to contain in cold temperatures. -->
+  <ContainmentStrength.description>Mức độ an toàn khi giam giữ một thực thể. Chỉ số này được cải thiện nhờ tường và cửa chắc chắn hơn, nhiều ánh sáng hơn, ít thực thể khác trong phòng hơn và các thiết bị giam giữ chuyên dụng. Một số thực thể dễ bị giam giữ hơn ở nhiệt độ lạnh.</ContainmentStrength.description>
+  <!-- EN: containment offset -->
+  <ContainmentStrength.offsetLabel>chỉ số cộng thêm độ giam giữ</ContainmentStrength.offsetLabel>
+  
+  <!-- EN: min containment strength -->
+  <MinimumContainmentStrength.label>độ kiên cố giam giữ tối thiểu</MinimumContainmentStrength.label>
+  <!-- EN: The containment strength needed to contain this entity properly. An entity in a chamber below its minimum containment strength will have a very high chance to escape. -->
+  <MinimumContainmentStrength.description>Độ kiên cố giam giữ cần thiết để giam giữ thực thể này đúng cách. Một thực thể nằm trong buồng giam có độ kiên cố giam giữ thấp hơn mức tối thiểu sẽ có tỷ lệ trốn thoát rất cao.</MinimumContainmentStrength.description>
+  
+</LanguageData>

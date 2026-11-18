@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+<!-- EN: blood filtration -->
+  <BloodFiltration.label>Lọc máu</BloodFiltration.label>
+  <!-- EN: pneumatics -->
+  <BloodFiltration.labelDrones>hệ thống khí nén</BloodFiltration.labelDrones>
+  <!-- EN: fluid reprocessing -->
+  <BloodFiltration.labelMechanoids>tái xử lý chất lỏng</BloodFiltration.labelMechanoids>
+  
+  <!-- EN: blood pumping -->
+  <BloodPumping.label>Bơm máu</BloodPumping.label>
+  <!-- EN: battery integrity -->
+  <BloodPumping.labelDrones>tình trạng pin</BloodPumping.labelDrones>
+  <!-- EN: power generation -->
+  <BloodPumping.labelMechanoids>phát điện</BloodPumping.labelMechanoids>
+  
+  <!-- EN: breathing -->
+  <Breathing.label>hô hấp</Breathing.label>
+  
+  <!-- EN: consciousness -->
+  <Consciousness.label>Ý thức</Consciousness.label>
+  <!-- EN: Sentience -->
+  <Consciousness.labelAnomalyEntity>Tri giác</Consciousness.labelAnomalyEntity>
+  <!-- EN: Performance -->
+  <Consciousness.labelDrones>Hiệu suất</Consciousness.labelDrones>
+  <!-- EN: Data processing -->
+  <Consciousness.labelMechanoids>Xử lý dữ liệu</Consciousness.labelMechanoids>
+  
+  <!-- EN: eating -->
+  <Eating.label>ăn uống</Eating.label>
+  
+  <!-- EN: hearing -->
+  <Hearing.label>thính lực</Hearing.label>
+  
+  <!-- EN: manipulation -->
+  <Manipulation.label>Thao tác tay</Manipulation.label>
+  
+  <!-- EN: digestion -->
+  <Metabolism.label>tiêu hóa</Metabolism.label>
+  
+  <!-- EN: moving -->
+  <Moving.label>Di chuyển</Moving.label>
+  
+  <!-- EN: sight -->
+  <Sight.label>Thị lực</Sight.label>
+  
+  <!-- EN: talking -->
+  <Talking.label>nói chuyện</Talking.label>
+  <!-- EN: Communication -->
+  <Talking.labelMechanoids>Giao tiếp</Talking.labelMechanoids>
+  
+</LanguageData>

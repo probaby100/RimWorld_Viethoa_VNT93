@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+<!-- EN:
+    <li>questName->Laborers</li>
+    <li>questDescription-></li>
+  -->
+  <Permit_CallLaborers.questDescriptionAndNameRules.rulesStrings>
+    <li>questName->Nhân công</li>
+    <li>questDescription-></li>
+  </Permit_CallLaborers.questDescriptionAndNameRules.rulesStrings>
+  <!-- EN: Laborers arrived -->
+  <Permit_CallLaborers.LetterLabelLaborersArrived.slateRef>Nhân công đã đến</Permit_CallLaborers.LetterLabelLaborersArrived.slateRef>
+  <!-- EN: The laborers from [permitFaction_name] have arrived. A shuttle will come to collect them in [laborersDurationDays] days. -->
+  <Permit_CallLaborers.LetterTextLaborersArrived.slateRef>Các nhân công từ [permitFaction_name] đã đến. Một tàu con thoi sẽ tới đón họ sau [laborersDurationDays] ngày.</Permit_CallLaborers.LetterTextLaborersArrived.slateRef>
+  <!-- EN: Should depart on shuttle -->
+  <Permit_CallLaborers.InspectStringDepartShuttle.slateRef>Phải rời đi trên tàu con thoi</Permit_CallLaborers.InspectStringDepartShuttle.slateRef>
+  <!-- EN: Shuttle arrived -->
+  <Permit_CallLaborers.LetterLabelShuttleArrived.slateRef>Tàu con thoi đã đến</Permit_CallLaborers.LetterLabelShuttleArrived.slateRef>
+  <!-- EN: A shuttle has arrived to collect the laborers from [permitFaction_name]. -->
+  <Permit_CallLaborers.LetterTextShuttleArrivedForLaborers.slateRef>Một tàu con thoi đã đến để đón các nhân công từ [permitFaction_name].</Permit_CallLaborers.LetterTextShuttleArrivedForLaborers.slateRef>
+  <!-- EN: Laborer died: {SUBJECT_definite} -->
+  <Permit_CallLaborers.LetterLabelLaborerDied.slateRef>Nhân công thiệt mạng: {SUBJECT_definite}</Permit_CallLaborers.LetterLabelLaborerDied.slateRef>
+  <!-- EN: A laborer sent to you by [permitFaction_name] has died. Your goodwill with [permitFaction_name] has fallen by [goodwillPenaltyPawn]. -->
+  <Permit_CallLaborers.LetterTextLaborerDied.slateRef>Một nhân công được [permitFaction_name] cử tới cho bạn đã thiệt mạng. Điểm hảo cảm của bạn với [permitFaction_name] đã giảm [goodwillPenaltyPawn].</Permit_CallLaborers.LetterTextLaborerDied.slateRef>
+  <!-- EN: Laborer abandoned: {SUBJECT_definite} -->
+  <Permit_CallLaborers.LetterLabelLaborerLeftBehind.slateRef>Nhân công bị bỏ lại: {SUBJECT_definite}</Permit_CallLaborers.LetterLabelLaborerLeftBehind.slateRef>
+  <!-- EN: A laborer sent to you by [permitFaction_name] has been left behind. Any remaining laborers will now leave. -->
+  <Permit_CallLaborers.LetterTextLaborerLeftBehind.slateRef>Một nhân công được [permitFaction_name] cử tới cho bạn đã bị bỏ lại. Tất cả nhân công còn lại giờ sẽ rời đi.</Permit_CallLaborers.LetterTextLaborerLeftBehind.slateRef>
+  
+</LanguageData>

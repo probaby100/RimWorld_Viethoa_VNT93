@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+<!-- EN: denture -->
+  <Denture.label>hàm răng giả</Denture.label>
+  <!-- EN: An installed denture. Allows for some basic functionality like eating and talking. -->
+  <Denture.description>Một hàm răng giả đã được lắp đặt. Giúp phục hồi một số chức năng cơ bản như ăn uống và nói chuyện.</Denture.description>
+  <!-- EN: a denture -->
+  <Denture.labelNoun>một hàm răng giả</Denture.labelNoun>
+  
+  <!-- EN: peg leg -->
+  <PegLeg.label>chân gỗ</PegLeg.label>
+  <!-- EN: An installed peg leg. Allows the user to walk again, albeit not very well. -->
+  <PegLeg.description>Một chiếc chân gỗ đã được lắp đặt. Giúp người dùng có thể đi lại trở lại, dù không được vững vàng cho lắm.</PegLeg.description>
+  <!-- EN: a peg leg -->
+  <PegLeg.labelNoun>một chiếc chân gỗ</PegLeg.labelNoun>
+  
+  <!-- EN: wooden foot -->
+  <WoodenFoot.label>bàn chân gỗ</WoodenFoot.label>
+  <!-- EN: An installed wooden foot. Restores some stability to the user, but without finer motor skills. -->
+  <WoodenFoot.description>Một bàn chân gỗ đã được lắp đặt. Phục hồi phần nào độ thăng bằng cho người dùng, nhưng không có được sự khéo léo trong các cử động tinh tế.</WoodenFoot.description>
+  <!-- EN: a wooden foot -->
+  <WoodenFoot.labelNoun>một bàn chân gỗ</WoodenFoot.labelNoun>
+  
+  <!-- EN: wooden hand -->
+  <WoodenHand.label>bàn tay gỗ</WoodenHand.label>
+  <!-- EN: An installed wooden hand. Better than a stump, but not by much. -->
+  <WoodenHand.description>Một bàn tay gỗ đã được lắp đặt. Tốt hơn là để một mỏm cụt, nhưng cũng chẳng hơn là bao.</WoodenHand.description>
+  <!-- EN: a wooden hand -->
+  <WoodenHand.labelNoun>một bàn tay gỗ</WoodenHand.labelNoun>
+  
+</LanguageData>

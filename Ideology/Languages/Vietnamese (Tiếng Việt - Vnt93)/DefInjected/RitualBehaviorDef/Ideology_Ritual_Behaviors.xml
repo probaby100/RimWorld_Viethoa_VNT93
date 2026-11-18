@@ -1,0 +1,225 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+<!-- EN: target -->
+  <BlindingCeremony.roles.0.label>đối tượng</BlindingCeremony.roles.0.label>
+  <!-- EN: the person to blind -->
+  <BlindingCeremony.roles.0.missingDesc>người thực hiện nghi lễ làm mù</BlindingCeremony.roles.0.missingDesc>
+  <!-- EN: cutter -->
+  <BlindingCeremony.roles.1.label>người cầm dao</BlindingCeremony.roles.1.label>
+  <!-- EN: the person who performs the blinding -->
+  <BlindingCeremony.roles.1.missingDesc>người trực tiếp thực hiện nghi lễ làm mù</BlindingCeremony.roles.1.missingDesc>
+  <!-- EN: Target is not reachable. -->
+  <BlindingCeremony.stages.0.failTriggers.0.desc>Không thể tiếp cận đối tượng.</BlindingCeremony.stages.0.failTriggers.0.desc>
+  <!-- EN: escort asleep -->
+  <BlindingCeremony.stages.0.failTriggers.1.desc>người áp giải đang ngủ</BlindingCeremony.stages.0.failTriggers.1.desc>
+
+  <!-- EN: participate -->
+  <BurnCircle.spectatorGerund>tham dự</BurnCircle.spectatorGerund>
+  <!-- EN: Participants -->
+  <BurnCircle.spectatorsLabel>Người tham dự</BurnCircle.spectatorsLabel>
+
+  <!-- EN: participate -->
+  <CelebrationPartyDanceDrum.spectatorGerund>tham dự</CelebrationPartyDanceDrum.spectatorGerund>
+  <!-- EN: Participants -->
+  <CelebrationPartyDanceDrum.spectatorsLabel>Người tham dự</CelebrationPartyDanceDrum.spectatorsLabel>
+  <!-- EN: Campfire is missing. -->
+  <CelebrationPartyDanceDrum.stages.0.failTriggers.0.desc>Thiếu lửa trại.</CelebrationPartyDanceDrum.stages.0.failTriggers.0.desc>
+  <!-- EN: Campfire is not lit. -->
+  <CelebrationPartyDanceDrum.stages.0.failTriggers.1.desc>Lửa trại chưa được thắp sáng.</CelebrationPartyDanceDrum.stages.0.failTriggers.1.desc>
+  <!-- EN: No drums. -->
+  <CelebrationPartyDanceDrum.stages.0.failTriggers.2.desc>Không có trống.</CelebrationPartyDanceDrum.stages.0.failTriggers.2.desc>
+
+  <!-- EN: participate -->
+  <CelebrationSkyLanterns.spectatorGerund>tham dự</CelebrationSkyLanterns.spectatorGerund>
+  <!-- EN: Participants -->
+  <CelebrationSkyLanterns.spectatorsLabel>Người tham dự</CelebrationSkyLanterns.spectatorsLabel>
+
+  <!-- EN: participate -->
+  <CelebrationTree.spectatorGerund>tham dự</CelebrationTree.spectatorGerund>
+  <!-- EN: Participants -->
+  <CelebrationTree.spectatorsLabel>Người tham dự</CelebrationTree.spectatorsLabel>
+
+  <!-- EN: speaker -->
+  <Conversion.roles.0.label>người thuyết giảng</Conversion.roles.0.label>
+  <!-- EN: convertee -->
+  <Conversion.roles.1.label>người được cải đạo</Conversion.roles.1.label>
+  <!-- EN: Prisoner is not reachable. -->
+  <Conversion.stages.0.failTriggers.0.desc>Không thể tiếp cận tù nhân.</Conversion.stages.0.failTriggers.0.desc>
+  <!-- EN: escort asleep -->
+  <Conversion.stages.0.failTriggers.1.desc>người áp giải đang ngủ</Conversion.stages.0.failTriggers.1.desc>
+
+  <!-- EN: participate -->
+  <DancePartyTech.spectatorGerund>tham dự</DancePartyTech.spectatorGerund>
+  <!-- EN: Participants -->
+  <DancePartyTech.spectatorsLabel>Người tham dự</DancePartyTech.spectatorsLabel>
+  <!-- EN: Lightball is missing. -->
+  <DancePartyTech.stages.0.failTriggers.0.desc>Thiếu quả cầu đèn.</DancePartyTech.stages.0.failTriggers.0.desc>
+  <!-- EN: Lightball is not powered. -->
+  <DancePartyTech.stages.0.failTriggers.1.desc>Quả cầu đèn chưa được cấp điện.</DancePartyTech.stages.0.failTriggers.1.desc>
+  <!-- EN: No powered loudspeakers. -->
+  <DancePartyTech.stages.0.failTriggers.2.desc>Không có loa phóng thanh nào đang được cấp điện.</DancePartyTech.stages.0.failTriggers.2.desc>
+
+  <!-- EN: speaker -->
+  <DateRitual.roles.0.label>người diễn thuyết</DateRitual.roles.0.label>
+  <!-- EN: participate -->
+  <DateRitual.spectatorGerund>tham dự</DateRitual.spectatorGerund>
+  <!-- EN: Participants -->
+  <DateRitual.spectatorsLabel>Người tham dự</DateRitual.spectatorsLabel>
+  <!-- EN: {0}: The speech is over, and the party is beginning. -->
+  <DateRitual.stages.0.postAction.text>{0}: Bài diễn thuyết đã kết thúc, và buổi tiệc đang bắt đầu.</DateRitual.stages.0.postAction.text>
+
+  <!-- EN: executioner -->
+  <Execution.roles.0.label>đao phủ</Execution.roles.0.label>
+  <!-- EN: an executioner -->
+  <Execution.roles.0.missingDesc>một đao phủ</Execution.roles.0.missingDesc>
+  <!-- EN: prisoner -->
+  <Execution.roles.1.label>tù nhân</Execution.roles.1.label>
+  <!-- EN: a prisoner -->
+  <Execution.roles.1.missingDesc>một tù nhân</Execution.roles.1.missingDesc>
+  <!-- EN: Spectators must be willing to watch the execution. -->
+  <Execution.spectatorFilter.description>Khán giả phải sẵn lòng chứng kiến cuộc hành quyết.</Execution.spectatorFilter.description>
+  <!-- EN: Prisoner is not reachable. -->
+  <Execution.stages.0.failTriggers.0.desc>Không thể tiếp cận tù nhân.</Execution.stages.0.failTriggers.0.desc>
+  <!-- EN: escort asleep -->
+  <Execution.stages.0.failTriggers.1.desc>người áp giải đang ngủ</Execution.stages.0.failTriggers.1.desc>
+
+  <!-- EN: participate -->
+  <FeastCannibal.spectatorGerund>tham dự</FeastCannibal.spectatorGerund>
+  <!-- EN: Participants -->
+  <FeastCannibal.spectatorsLabel>Người tham dự</FeastCannibal.spectatorsLabel>
+
+  <!-- EN: speaker -->
+  <Funeral.roles.0.label>người chủ lễ</Funeral.roles.0.label>
+<!-- EN: speaker -->
+  <GladiatorDuel.roles.0.label>người dẫn lễ</GladiatorDuel.roles.0.label>
+  <!-- EN: duelist -->
+  <GladiatorDuel.roles.1.label>đấu sĩ</GladiatorDuel.roles.1.label>
+  <!-- EN: duelists -->
+  <GladiatorDuel.roles.1.categoryLabel>các đấu sĩ</GladiatorDuel.roles.1.categoryLabel>
+  <!-- EN: prisoners / slaves (duelists) -->
+  <GladiatorDuel.roles.1.missingDesc>tù nhân / nô lệ (đấu sĩ)</GladiatorDuel.roles.1.missingDesc>
+  <!-- EN: duelist -->
+  <GladiatorDuel.roles.2.label>đấu sĩ</GladiatorDuel.roles.2.label>
+  <!-- EN: duelists -->
+  <GladiatorDuel.roles.2.categoryLabel>các đấu sĩ</GladiatorDuel.roles.2.categoryLabel>
+  <!-- EN: prisoners / slaves (duelists) -->
+  <GladiatorDuel.roles.2.missingDesc>tù nhân / nô lệ (đấu sĩ)</GladiatorDuel.roles.2.missingDesc>
+  <!-- EN: duelist escort -->
+  <GladiatorDuel.roles.3.label>người áp giải đấu sĩ</GladiatorDuel.roles.3.label>
+  <!-- EN: duelist escorts -->
+  <GladiatorDuel.roles.3.categoryLabel>những người áp giải đấu sĩ</GladiatorDuel.roles.3.categoryLabel>
+  <!-- EN: non-downed colonists capable of hauling -->
+  <GladiatorDuel.roles.3.missingDesc>dân thuộc địa còn đi lại được và có khả năng khuân vác</GladiatorDuel.roles.3.missingDesc>
+  <!-- EN: duelist escort -->
+  <GladiatorDuel.roles.4.label>người áp giải đấu sĩ</GladiatorDuel.roles.4.label>
+  <!-- EN: duelist escorts -->
+  <GladiatorDuel.roles.4.categoryLabel>những người áp giải đấu sĩ</GladiatorDuel.roles.4.categoryLabel>
+  <!-- EN: non-downed colonists capable of hauling -->
+  <GladiatorDuel.roles.4.missingDesc>dân thuộc địa còn đi lại được và có khả năng khuân vác</GladiatorDuel.roles.4.missingDesc>
+  <!-- EN: participate -->
+  <GladiatorDuel.spectatorGerund>tham dự</GladiatorDuel.spectatorGerund>
+  <!-- EN: Spectators -->
+  <GladiatorDuel.spectatorsLabel>Khán giả</GladiatorDuel.spectatorsLabel>
+  <!-- EN: Duelist is not reachable. -->
+  <GladiatorDuel.stages.2.failTriggers.0.desc>Không thể tiếp cận đấu sĩ.</GladiatorDuel.stages.2.failTriggers.0.desc>
+  <!-- EN: escort asleep -->
+  <GladiatorDuel.stages.2.failTriggers.1.desc>người áp giải đang ngủ</GladiatorDuel.stages.2.failTriggers.1.desc>
+  <!-- EN: escort asleep -->
+  <GladiatorDuel.stages.2.failTriggers.2.desc>người áp giải đang ngủ</GladiatorDuel.stages.2.failTriggers.2.desc>
+
+  <!-- EN: {SPEAKER_labelShort} is giving {RITUAL_labelIndef}.\n      \nIf all goes well, listeners will feel inspired, and gain respect for {SPEAKER_labelShort}. If it goes poorly, the speech will do social damage. Positive effects are reduced for non-{IDEOMEMBERS}. -->
+  <LeaderSpeech.letterText>{SPEAKER_labelShort} đang thực hiện buổi {RITUAL_labelIndef}.\n\nNếu mọi chuyện suôn sẻ, người nghe sẽ cảm thấy được truyền cảm hứng và thêm kính trọng {SPEAKER_labelShort}. Nếu diễn ra kém, bài diễn thuyết sẽ gây tổn hại đến quan hệ xã hội. Hiệu ứng tích cực bị giảm đối với những người không phải {IDEOMEMBERS}.</LeaderSpeech.letterText>
+  <!-- EN: {RITUAL_labelCap} -->
+  <LeaderSpeech.letterTitle>{RITUAL_labelCap}</LeaderSpeech.letterTitle>
+  <!-- EN: speaker -->
+  <LeaderSpeech.roles.0.label>người diễn thuyết</LeaderSpeech.roles.0.label>
+
+  <!-- EN: role changer -->
+  <RoleChange.roles.0.label>người chuyển vai trò</RoleChange.roles.0.label>
+  <!-- EN: a role changer -->
+  <RoleChange.roles.0.missingDesc>một người chuyển vai trò</RoleChange.roles.0.missingDesc>
+  <!-- EN: spectate -->
+  <RoleChange.spectatorGerund>theo dõi</RoleChange.spectatorGerund>
+  <!-- EN: Spectators -->
+  <RoleChange.spectatorsLabel>Khán giả</RoleChange.spectatorsLabel>
+
+  <!-- EN: cutter -->
+  <SacrificeAnimal.roles.0.label>người cầm dao</SacrificeAnimal.roles.0.label>
+  <!-- EN: sacrifice -->
+  <SacrificeAnimal.roles.1.label>vật hiến tế</SacrificeAnimal.roles.1.label>
+  <!-- EN: an animal with body size of at least 0.8 -->
+  <SacrificeAnimal.roles.1.missingDesc>một con vật có kích thước cơ thể ít nhất là 0.8</SacrificeAnimal.roles.1.missingDesc>
+  <!-- EN: participate -->
+  <SacrificeAnimal.spectatorGerund>tham dự</SacrificeAnimal.spectatorGerund>
+  <!-- EN: Participants -->
+  <SacrificeAnimal.spectatorsLabel>Người tham dự</SacrificeAnimal.spectatorsLabel>
+  <!-- EN: Animal is not reachable. -->
+  <SacrificeAnimal.stages.0.failTriggers.0.desc>Không thể tiếp cận con vật.</SacrificeAnimal.stages.0.failTriggers.0.desc>
+  <!-- EN: escort asleep -->
+  <SacrificeAnimal.stages.0.failTriggers.1.desc>người áp giải đang ngủ</SacrificeAnimal.stages.0.failTriggers.1.desc>
+  <!-- EN: sacrifice no longer dead -->
+  <SacrificeAnimal.stages.3.failTriggers.0.desc>vật hiến tế không còn ở trạng thái chết</SacrificeAnimal.stages.3.failTriggers.0.desc>
+
+  <!-- EN: cutter -->
+  <SacrificePrisoner.roles.0.label>người cầm dao</SacrificePrisoner.roles.0.label>
+  <!-- EN: sacrifice -->
+  <SacrificePrisoner.roles.1.label>người hiến tế</SacrificePrisoner.roles.1.label>
+  <!-- EN: a prisoner -->
+  <SacrificePrisoner.roles.1.missingDesc>một tù nhân</SacrificePrisoner.roles.1.missingDesc>
+  <!-- EN: participate -->
+  <SacrificePrisoner.spectatorGerund>tham dự</SacrificePrisoner.spectatorGerund>
+  <!-- EN: Participants -->
+  <SacrificePrisoner.spectatorsLabel>Người tham dự</SacrificePrisoner.spectatorsLabel>
+  <!-- EN: Prisoner is not reachable. -->
+  <SacrificePrisoner.stages.0.failTriggers.0.desc>Không thể tiếp cận tù nhân.</SacrificePrisoner.stages.0.failTriggers.0.desc>
+  <!-- EN: escort asleep -->
+  <SacrificePrisoner.stages.0.failTriggers.1.desc>người áp giải đang ngủ</SacrificePrisoner.stages.0.failTriggers.1.desc>
+  <!-- EN: sacrifice no longer dead -->
+  <SacrificePrisoner.stages.3.failTriggers.0.desc>người hiến tế không còn ở trạng thái chết</SacrificePrisoner.stages.3.failTriggers.0.desc>
+
+  <!-- EN: target -->
+  <ScarificationCeremony.roles.0.label>đối tượng</ScarificationCeremony.roles.0.label>
+  <!-- EN: the person to scarify -->
+  <ScarificationCeremony.roles.0.missingDesc>người thực hiện nghi lễ khắc sẹo</ScarificationCeremony.roles.0.missingDesc>
+  <!-- EN: cutter -->
+  <ScarificationCeremony.roles.1.label>người cầm dao</ScarificationCeremony.roles.1.label>
+  <!-- EN: the person who performs the scarification -->
+  <ScarificationCeremony.roles.1.missingDesc>người trực tiếp thực hiện nghi lễ khắc sẹo</ScarificationCeremony.roles.1.missingDesc>
+  <!-- EN: Target is not reachable. -->
+  <ScarificationCeremony.stages.0.failTriggers.0.desc>Không thể tiếp cận đối tượng.</ScarificationCeremony.stages.0.failTriggers.0.desc>
+  <!-- EN: escort asleep -->
+  <ScarificationCeremony.stages.0.failTriggers.1.desc>người áp giải đang ngủ</ScarificationCeremony.stages.0.failTriggers.1.desc>
+<!-- EN: participate -->
+  <SmokeCircle.spectatorGerund>tham dự</SmokeCircle.spectatorGerund>
+  <!-- EN: Participants -->
+  <SmokeCircle.spectatorsLabel>Người tham dự</SmokeCircle.spectatorsLabel>
+
+  <!-- EN: connector -->
+  <TreeConnection.roles.0.label>người kết nối</TreeConnection.roles.0.label>
+  <!-- EN: Only adults can connect to the Gauranlen tree. -->
+  <TreeConnection.roles.0.customChildDisallowMessage>Chỉ người trưởng thành mới có thể kết nối với cây cộng sinh Gauranlen.</TreeConnection.roles.0.customChildDisallowMessage>
+  <!-- EN: spectate -->
+  <TreeConnection.spectatorGerund>theo dõi</TreeConnection.spectatorGerund>
+  <!-- EN: Spectators -->
+  <TreeConnection.spectatorsLabel>Khán giả</TreeConnection.spectatorsLabel>
+
+  <!-- EN: judge -->
+  <Trial.roles.0.label>người xét xử</Trial.roles.0.label>
+  <!-- EN: convict -->
+  <Trial.roles.1.label>bị cáo</Trial.roles.1.label>
+
+  <!-- EN: judge -->
+  <TrialMentalState.roles.0.label>người xét xử</TrialMentalState.roles.0.label>
+  <!-- EN: convict -->
+  <TrialMentalState.roles.1.label>bị cáo</TrialMentalState.roles.1.label>
+
+  <!-- EN: judge -->
+  <TrialPrisoner.roles.0.label>người xét xử</TrialPrisoner.roles.0.label>
+  <!-- EN: convict -->
+  <TrialPrisoner.roles.1.label>bị cáo</TrialPrisoner.roles.1.label>
+  <!-- EN: Convicted prisoner is not reachable. -->
+  <TrialPrisoner.stages.0.failTriggers.0.desc>Không thể tiếp cận tù nhân đang bị xét xử.</TrialPrisoner.stages.0.failTriggers.0.desc>
+  <!-- EN: escort asleep -->
+  <TrialPrisoner.stages.0.failTriggers.1.desc>người áp giải đang ngủ</TrialPrisoner.stages.0.failTriggers.1.desc>
+  
+</LanguageData>

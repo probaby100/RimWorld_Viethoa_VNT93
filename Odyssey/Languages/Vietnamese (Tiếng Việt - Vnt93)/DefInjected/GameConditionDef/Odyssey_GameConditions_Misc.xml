@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+<!-- EN: bioluminescent spores -->
+  <BioluminescentSpores.label>bào tử phát quang sinh học</BioluminescentSpores.label>
+  <!-- EN: Some variety of fungus is blossoming and releasing bioluminescent spores! The spores are strangely beautiful and pose no danger. -->
+  <BioluminescentSpores.description>Một loại nấm nào đó đang nở rộ và giải phóng các bào tử phát quang sinh học! Những bào tử này đẹp một cách kỳ lạ và không gây nguy hiểm gì.</BioluminescentSpores.description>
+  <!-- EN: The bioluminescent spores are subsiding. -->
+  <BioluminescentSpores.endMessage>Các bào tử phát quang sinh học đang dần tan biến.</BioluminescentSpores.endMessage>
+  <!-- EN: Some variety of fungus is blossoming and releasing bioluminescent spores! The spores pose no danger, and the shimmering visuals will brighten the mood of anyone who sees them. -->
+  <BioluminescentSpores.letterText>Một loại nấm nào đó đang nở rộ và giải phóng các bào tử phát quang sinh học! Những bào tử này không gây nguy hiểm, và cảnh tượng lung linh kỳ ảo sẽ giúp tâm trạng của bất kỳ ai nhìn thấy chúng trở nên tươi sáng hơn.</BioluminescentSpores.letterText>
+
+  <!-- EN: darkened skies -->
+  <DarkenedSkies.label>bầu trời tối sầm</DarkenedSkies.label>
+  <!-- EN: Thick black clouds are blocking out the sky and sun. -->
+  <DarkenedSkies.description>Những đám mây đen dày đặc đang che kín bầu trời và ánh mặt trời.</DarkenedSkies.description>
+
+  <!-- EN: deep freeze -->
+  <DeepFreeze.label>băng giá cực sâu</DeepFreeze.label>
+  <!-- EN: An ancient, mysterious device is dramatically lowering temperatures in the area. -->
+  <DeepFreeze.description>Một thiết bị cổ xưa, bí ẩn đang làm nhiệt độ trong khu vực giảm mạnh.</DeepFreeze.description>
+  <!-- EN: The deep freeze is lifting. -->
+  <DeepFreeze.endMessage>Đợt băng giá cực sâu đang tan dần.</DeepFreeze.endMessage>
+
+  <!-- EN: drought -->
+  <Drought.label>hạn hán</Drought.label>
+  <!-- EN: A prolonged period of low rainfall. Plants will grow slower during a drought. -->
+  <Drought.description>Một giai đoạn thiếu mưa kéo dài. Cây cối sẽ phát triển chậm hơn trong thời gian hạn hán.</Drought.description>
+  <!-- EN: The drought is over. -->
+  <Drought.endMessage>Đợt hạn hán đã kết thúc.</Drought.endMessage>
+  <!-- EN: Due to a recent lack of rain, a drought has begun. Outdoor plants will grow significantly slower. -->
+  <Drought.letterText>Do thiếu mưa kéo dài gần đây, một đợt hạn hán đã bắt đầu. Cây trồng ngoài trời sẽ phát triển chậm hơn đáng kể.</Drought.letterText>
+
+  <!-- EN: initial drought conditions -->
+  <DroughtInitial.label>tình trạng hạn hán bước đầu</DroughtInitial.label>
+  <!-- EN: The initial signs of a drought. If it continues, a full drought will occur. -->
+  <DroughtInitial.description>Những dấu hiệu ban đầu của một đợt hạn hán. Nếu tình trạng này tiếp diễn, hạn hán toàn diện sẽ xảy ra.</DroughtInitial.description>
+
+  <!-- EN: gill rot -->
+  <GillRot.label>bệnh thối mang</GillRot.label>
+  <!-- EN: Fish populations are slowly declining due to a parasitic fungus known as gill rot. The fungus is harmless to people. -->
+  <GillRot.description>Quần thể cá đang suy giảm từ từ do một loại nấm ký sinh có tên gọi bệnh thối mang. Loại nấm này vô hại đối với con người.</GillRot.description>
+  <!-- EN: Gill rot is ending. -->
+  <GillRot.endMessage>Bệnh thối mang đang dần chấm dứt.</GillRot.endMessage>
+  <!-- EN: A parasitic fungus called gill rot has appeared among the local fish populations. While harmless to humans, the fungus will cause fish populations to steadily decline for some time.\n\nLow fish populations will make fishing less productive. -->
+  <GillRot.letterText>Một loại nấm ký sinh gọi là bệnh thối mang đã xuất hiện trong các quần thể cá tại địa phương. Dù vô hại đối với con người, loại nấm này sẽ khiến lượng cá suy giảm liên tục trong một khoảng thời gian.\n\nQuần thể cá ít đi sẽ khiến việc câu cá kém năng suất hơn.</GillRot.letterText>
+
+  <!-- EN: heat vent emissions -->
+  <HeatVentHeat.label>khí nóng từ lỗ thông nhiệt</HeatVentHeat.label>
+  <!-- EN: Heat from a nearby underground vent is raising the temperature in the area. -->
+  <HeatVentHeat.description>Hơi nóng từ một lỗ thông hơi dưới lòng đất gần đó đang làm tăng nhiệt độ trong khu vực.</HeatVentHeat.description>
+
+  <!-- EN: lava flow -->
+  <LavaFlow.label>dòng chảy dung nham</LavaFlow.label>
+  <!-- EN: Lava has begun to pour into the area. It will flow over the low-lying volcanic rock, but spare the other terrain. Keep your colonists out of harm's way! -->
+  <LavaFlow.description>Dung nham đã bắt đầu tràn vào khu vực. Nó sẽ chảy tràn qua các vùng đá núi lửa trũng thấp, nhưng chừa lại những địa hình khác. Hãy giữ các dân thuộc địa của bạn tránh xa nơi nguy hiểm!</LavaFlow.description>
+
+  <!-- EN: volcanic ash -->
+  <VolcanicAsh.label>tro bụi núi lửa</VolcanicAsh.label>
+  <!-- EN: Ash from a nearby volcanic eruption is filling the sky. The sun is blocked and the acrid air burns the lungs. The cloud will last several days. -->
+  <VolcanicAsh.description>Tro bụi từ một vụ phun trào núi lửa gần đó đang phủ kín bầu trời. Ánh mặt trời bị che khuất và bầu không khí khét lẹt làm rát bỏng phổi. Đám mây tro sẽ kéo dài vài ngày.</VolcanicAsh.description>
+  <!-- EN: a nearby eruption will send a cloud of ash over [map_definite] for [gameConditionDuration_duration], darkening the sky and making it hard to breathe -->
+  <VolcanicAsh.descriptionFuture>một vụ phun trào gần đó sẽ thổi một đám mây tro bụi qua [map_definite] trong [gameConditionDuration_duration], làm tối sầm bầu trời và gây khó thở</VolcanicAsh.descriptionFuture>
+  <!-- EN: Most of the ash has settled. -->
+  <VolcanicAsh.endMessage>Phần lớn tro bụi đã lắng xuống.</VolcanicAsh.endMessage>
+  <!-- EN: Ash from a nearby volcanic eruption is filling the sky. The sun is blocked and the acrid air burns the lungs. The cloud will last several days. -->
+  <VolcanicAsh.letterText>Tro bụi từ một vụ phun trào núi lửa gần đó đang phủ kín bầu trời. Ánh mặt trời bị che khuất và bầu không khí khét lẹt làm rát bỏng phổi. Đám mây tro sẽ kéo dài vài ngày.</VolcanicAsh.letterText>
+
+  <!-- EN: volcanic debris -->
+  <VolcanicDebris.label>mảnh vụn núi lửa</VolcanicDebris.label>
+  <!-- EN: A nearby volcanic eruption is showering the region with molten lava! -->
+  <VolcanicDebris.description>Một vụ phun trào núi lửa gần đó đang trút cơn mưa dung nham nóng chảy xuống toàn khu vực!</VolcanicDebris.description>
+  <!-- EN: A nearby volcanic eruption is showering the region with molten lava! -->
+  <VolcanicDebris.letterText>Một vụ phun trào núi lửa gần đó đang trút cơn mưa dung nham nóng chảy xuống toàn khu vực!</VolcanicDebris.letterText>
+
+  <!-- EN: windy -->
+  <WindyGameCondition.label>gió mạnh</WindyGameCondition.label>
+  <!-- EN: Winds are much stronger in this area. -->
+  <WindyGameCondition.description>Gió ở khu vực này mạnh hơn nhiều.</WindyGameCondition.description>
+  
+</LanguageData>

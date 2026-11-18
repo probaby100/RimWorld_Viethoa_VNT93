@@ -1,0 +1,19 @@
+// Kho từ: Danh từ loại hình doanh nghiệp
+Công Ty
+Đối Tác
+Tập Đoàn
+Thương Hội
+Công Nghiệp
+Liên Hiệp
+Lữ Hành
+Liên Hành Tinh
+Vận Chuyển
+Công Ty Xuất Khẩu
+Công Ty Nhập Khẩu
+Công Ty Vận Tải
+Công Ty Quá Cảnh
+Chứng Khoán
+Giải Pháp
+Liên Doanh
+Liên Sao
+Dầu Nhờn

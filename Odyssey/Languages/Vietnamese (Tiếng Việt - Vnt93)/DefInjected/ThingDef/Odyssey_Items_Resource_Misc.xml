@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+<!-- EN: gravcore -->
+  <Gravcore.label>lõi phản trọng lực</Gravcore.label>
+  <!-- EN: An ultratech device that generates an unstructured graviton field. It is useless by itself, but it can be used to construct gravtech buildings. -->
+  <Gravcore.description>Một thiết bị công nghệ siêu tối tân tạo ra trường graviton không có cấu trúc. Bản thân nó không có tác dụng gì, nhưng có thể dùng để xây dựng các công trình công nghệ phản trọng lực.</Gravcore.description>
+
+  <!-- EN: gravlite panel -->
+  <GravlitePanel.label>tấm hợp kim phản trọng lực</GravlitePanel.label>
+  <!-- EN: A sheet of advanced polymer used in the construction of gravships. It's lightweight and has a high graviton conductance, making it ideal for gravtech structures.\n\nRequires vacstone blocks, which can be obtained from orbital asteroids. -->
+  <GravlitePanel.description>Một tấm polyme tiên tiến dùng để đóng tàu phản trọng lực. Vật liệu này vừa nhẹ vừa có độ dẫn graviton cao, rất lý tưởng để xây dựng các công trình công nghệ phản trọng lực.\n\nCần gạch đá chân không, loại vật liệu có thể khai thác từ các tiểu hành tinh trên quỹ đạo.</GravlitePanel.description>
+
+  <!-- EN: shuttle engine -->
+  <ShuttleEngine.label>động cơ tàu con thoi</ShuttleEngine.label>
+  <!-- EN: An engine capable of powering a small shuttle. Shuttle engines can only be manufactured in large specialized factories, making them rare on the rim. -->
+  <ShuttleEngine.description>Một động cơ có khả năng cung cấp lực đẩy cho một chiếc tàu con thoi cỡ nhỏ. Động cơ tàu con thoi chỉ có thể được sản xuất tại các nhà máy chuyên dụng quy mô lớn, khiến chúng trở nên hiếm có ở vùng biên giới.</ShuttleEngine.description>
+  
+</LanguageData>

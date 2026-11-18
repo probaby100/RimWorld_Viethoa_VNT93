@@ -1,0 +1,193 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+<!-- EN: assault rifle bullet -->
+  <Bullet_AssaultRifle.label>đạn súng trường tấn công</Bullet_AssaultRifle.label>
+  
+  <!-- EN: autopistol bullet -->
+  <Bullet_Autopistol.label>đạn súng ngắn tự động</Bullet_Autopistol.label>
+  
+  <!-- EN: bolt-action rifle bullet -->
+  <Bullet_BoltActionRifle.label>đạn súng trường khóa nòng</Bullet_BoltActionRifle.label>
+  
+  <!-- EN: EMP launcher shell -->
+  <Bullet_EMPLauncher.label>đạn súng phóng lựu xung điện từ</Bullet_EMPLauncher.label>
+  
+  <!-- EN: heavy SMG bullet -->
+  <Bullet_HeavySMG.label>đạn tiểu liên hạng nặng</Bullet_HeavySMG.label>
+  
+  <!-- EN: incendiary bolt -->
+  <Bullet_IncendiaryLauncher.label>đạn gây cháy</Bullet_IncendiaryLauncher.label>
+  
+  <!-- EN: LMG bullet -->
+  <Bullet_LMG.label>đạn súng máy hạng nhẹ</Bullet_LMG.label>
+  
+  <!-- EN: machine pistol bullet -->
+  <Bullet_MachinePistol.label>đạn súng ngắn liên thanh</Bullet_MachinePistol.label>
+  
+  <!-- EN: minigun bullet -->
+  <Bullet_Minigun.label>đạn súng máy nòng xoay</Bullet_Minigun.label>
+  
+  <!-- EN: revolver bullet -->
+  <Bullet_Revolver.label>đạn súng lục ổ quay</Bullet_Revolver.label>
+  
+  <!-- EN: shotgun blast -->
+  <Bullet_Shotgun.label>chùm đạn hoa cải</Bullet_Shotgun.label>
+  
+  <!-- EN: smoke launcher shell -->
+  <Bullet_SmokeLauncher.label>đạn súng phóng lựu khói</Bullet_SmokeLauncher.label>
+  
+  <!-- EN: sniper rifle bullet -->
+  <Bullet_SniperRifle.label>đạn súng trường bắn tỉa</Bullet_SniperRifle.label>
+  
+  <!-- EN: assault rifle -->
+  <Gun_AssaultRifle.label>súng trường tấn công</Gun_AssaultRifle.label>
+  <!-- EN: A general-purpose gas-operated assault rifle for field or urban combat. It has good range, decent power, and good accuracy. -->
+  <Gun_AssaultRifle.description>Một khẩu súng trường tấn công trích khí đa dụng dùng cho tác chiến dã chiến hoặc đô thị. Khẩu súng có tầm bắn tốt, hỏa lực khá và độ chính xác cao.</Gun_AssaultRifle.description>
+  <!-- EN: stock -->
+  <Gun_AssaultRifle.tools.stock.label>báng súng</Gun_AssaultRifle.tools.stock.label>
+  <!-- EN: barrel -->
+  <Gun_AssaultRifle.tools.barrel.label>nòng súng</Gun_AssaultRifle.tools.barrel.label>
+  <!-- EN: assault rifle -->
+  <Gun_AssaultRifle.verbs.Verb_Shoot.label>súng trường tấn công</Gun_AssaultRifle.verbs.Verb_Shoot.label>
+  
+  <!-- EN: autopistol -->
+  <Gun_Autopistol.label>súng ngắn tự động</Gun_Autopistol.label>
+  <!-- EN: An ancient pattern blowback-operated self-loading pistol. It lacks stopping power and range, but is quick to fire. -->
+  <Gun_Autopistol.description>Một mẫu súng ngắn tự nạp đạn theo cơ chế lùi nòng kiểu cổ. Nó thiếu uy lực triệt hạ và tầm bắn xa, nhưng khai hỏa rất nhanh.</Gun_Autopistol.description>
+  <!-- EN: grip -->
+  <Gun_Autopistol.tools.grip.label>báng cầm</Gun_Autopistol.tools.grip.label>
+  <!-- EN: barrel -->
+  <Gun_Autopistol.tools.barrel.label>nòng súng</Gun_Autopistol.tools.barrel.label>
+  <!-- EN: autopistol -->
+  <Gun_Autopistol.verbs.Verb_Shoot.label>súng ngắn tự động</Gun_Autopistol.verbs.Verb_Shoot.label>
+  
+  <!-- EN: bolt-action rifle -->
+  <Gun_BoltActionRifle.label>súng trường khóa nòng</Gun_BoltActionRifle.label>
+  <!-- EN: An ancient pattern bolt-action rifle. With its long range, and low fire rate, it is unlikely to drive animals to revenge, which makes it a favorite weapon for hunting. -->
+  <Gun_BoltActionRifle.description>Một mẫu súng trường khóa nòng kiểu cổ. Với tầm bắn xa và tốc độ bắn thấp, nó ít có khả năng chọc giận động vật quay lại trả đũa, khiến đây trở thành vũ khí ưa thích để đi săn.</Gun_BoltActionRifle.description>
+  <!-- EN: stock -->
+  <Gun_BoltActionRifle.tools.stock.label>báng súng</Gun_BoltActionRifle.tools.stock.label>
+  <!-- EN: barrel -->
+  <Gun_BoltActionRifle.tools.barrel.label>nòng súng</Gun_BoltActionRifle.tools.barrel.label>
+  <!-- EN: bolt-action rifle -->
+  <Gun_BoltActionRifle.verbs.Verb_Shoot.label>súng trường khóa nòng</Gun_BoltActionRifle.verbs.Verb_Shoot.label>
+  
+  <!-- EN: chain shotgun -->
+  <Gun_ChainShotgun.label>súng hoa cải liên thanh</Gun_ChainShotgun.label>
+  <!-- EN: A magazine-fed fully automatic shotgun. It is even shorter-ranged than a typical shotgun, but is extraordinarily dangerous due to burst fire. -->
+  <Gun_ChainShotgun.description>Một khẩu súng hoa cải tự động hoàn toàn dùng hộp tiếp đạn. Nó có tầm bắn thậm chí còn ngắn hơn súng hoa cải thông thường, nhưng cực kỳ nguy hiểm nhờ khả năng bắn liên hoàn.</Gun_ChainShotgun.description>
+  <!-- EN: stock -->
+  <Gun_ChainShotgun.tools.stock.label>báng súng</Gun_ChainShotgun.tools.stock.label>
+  <!-- EN: barrel -->
+  <Gun_ChainShotgun.tools.barrel.label>nòng súng</Gun_ChainShotgun.tools.barrel.label>
+  <!-- EN: chain shotgun -->
+  <Gun_ChainShotgun.verbs.Verb_Shoot.label>súng hoa cải liên thanh</Gun_ChainShotgun.verbs.Verb_Shoot.label>
+  
+  <!-- EN: EMP launcher -->
+  <Gun_EmpLauncher.label>súng phóng lựu xung điện từ</Gun_EmpLauncher.label>
+  <!-- EN: A wide-barreled EMP shell launcher. The shell will upon impact release a burst of electromagnetic energy, stunning mechanical targets (mechanoids, turrets, mortars) and depleting shields in the area of effect. -->
+  <Gun_EmpLauncher.description>Một khẩu súng nòng rộng bắn đạn xung điện từ. Khi va chạm, quả đạn sẽ giải phóng một luồng năng lượng điện từ, làm choáng các mục tiêu máy móc (các đơn vị cơ giới, tháp pháo, súng cối) và làm cạn kiệt lá chắn trong vùng ảnh hưởng.</Gun_EmpLauncher.description>
+  <!-- EN: stock -->
+  <Gun_EmpLauncher.tools.stock.label>báng súng</Gun_EmpLauncher.tools.stock.label>
+  <!-- EN: barrel -->
+  <Gun_EmpLauncher.tools.barrel.label>nòng súng</Gun_EmpLauncher.tools.barrel.label>
+  <!-- EN: EMP launcher -->
+  <Gun_EmpLauncher.verbs.Verb_Shoot.label>súng phóng lựu xung điện từ</Gun_EmpLauncher.verbs.Verb_Shoot.label>
+<!-- EN: heavy SMG -->
+  <Gun_HeavySMG.label>tiểu liên hạng nặng</Gun_HeavySMG.label>
+  <!-- EN: A compact, wide-caliber slug-thrower. It's got a very short range, but it packs a punch and handles quite well. -->
+  <Gun_HeavySMG.description>Một khẩu súng bắn đạn đầu đặc cỡ nòng lớn, nhỏ gọn. Nó có tầm bắn rất ngắn, nhưng uy lực mạnh và thao tác rất linh hoạt.</Gun_HeavySMG.description>
+  <!-- EN: grip -->
+  <Gun_HeavySMG.tools.grip.label>báng cầm</Gun_HeavySMG.tools.grip.label>
+  <!-- EN: barrel -->
+  <Gun_HeavySMG.tools.barrel.label>nòng súng</Gun_HeavySMG.tools.barrel.label>
+  <!-- EN: heavy SMG -->
+  <Gun_HeavySMG.verbs.Verb_Shoot.label>tiểu liên hạng nặng</Gun_HeavySMG.verbs.Verb_Shoot.label>
+  
+  <!-- EN: incendiary launcher -->
+  <Gun_IncendiaryLauncher.label>súng phóng lựu gây cháy</Gun_IncendiaryLauncher.label>
+  <!-- EN: A wide-barreled incendiary bolt launcher. The bolts create small incendiary explosions on impact, starting fires. -->
+  <Gun_IncendiaryLauncher.description>Một khẩu súng nòng rộng bắn đạn gây cháy. Các đầu đạn sẽ tạo ra những vụ nổ gây cháy nhỏ khi va chạm, khiến lửa bùng phát.</Gun_IncendiaryLauncher.description>
+  <!-- EN: stock -->
+  <Gun_IncendiaryLauncher.tools.stock.label>báng súng</Gun_IncendiaryLauncher.tools.stock.label>
+  <!-- EN: barrel -->
+  <Gun_IncendiaryLauncher.tools.barrel.label>nòng súng</Gun_IncendiaryLauncher.tools.barrel.label>
+  <!-- EN: incendiary launcher -->
+  <Gun_IncendiaryLauncher.verbs.Verb_Shoot.label>súng phóng lựu gây cháy</Gun_IncendiaryLauncher.verbs.Verb_Shoot.label>
+  
+  <!-- EN: LMG -->
+  <Gun_LMG.label>súng máy hạng nhẹ</Gun_LMG.label>
+  <!-- EN: A gas-operated light machine gun. While it is somewhat unwieldy and inaccurate, its long bursts of fire are effective against groups of enemies. -->
+  <Gun_LMG.description>Một khẩu súng máy hạng nhẹ trích khí. Dù hơi cồng kềnh và kém chính xác, những loạt bắn dài của nó rất hiệu quả khi đối đầu với các nhóm kẻ thù.</Gun_LMG.description>
+  <!-- EN: stock -->
+  <Gun_LMG.tools.stock.label>báng súng</Gun_LMG.tools.stock.label>
+  <!-- EN: barrel -->
+  <Gun_LMG.tools.barrel.label>nòng súng</Gun_LMG.tools.barrel.label>
+  <!-- EN: LMG -->
+  <Gun_LMG.verbs.Verb_Shoot.label>súng máy hạng nhẹ</Gun_LMG.verbs.Verb_Shoot.label>
+  
+  <!-- EN: machine pistol -->
+  <Gun_MachinePistol.label>súng ngắn liên thanh</Gun_MachinePistol.label>
+  <!-- EN: A micro-submachine gun. It is short-ranged, but very light in the hands. Its rate of fire tends to make up for its weakness. -->
+  <Gun_MachinePistol.description>Một khẩu tiểu liên siêu nhỏ. Nó có tầm bắn ngắn, nhưng cầm trên tay rất nhẹ. Tốc độ bắn cao giúp bù đắp cho điểm yếu của nó.</Gun_MachinePistol.description>
+  <!-- EN: grip -->
+  <Gun_MachinePistol.tools.grip.label>báng cầm</Gun_MachinePistol.tools.grip.label>
+  <!-- EN: barrel -->
+  <Gun_MachinePistol.tools.barrel.label>nòng súng</Gun_MachinePistol.tools.barrel.label>
+  <!-- EN: machine pistol -->
+  <Gun_MachinePistol.verbs.Verb_Shoot.label>súng ngắn liên thanh</Gun_MachinePistol.verbs.Verb_Shoot.label>
+  
+  <!-- EN: minigun -->
+  <Gun_Minigun.label>súng máy nòng xoay</Gun_Minigun.label>
+  <!-- EN: A multi-barrel machine gun. It's unwieldy, but once it starts firing it fires very fast. Where most self-loading guns are powered by the energy from the gunpowder, the minigun uses an electric motor to rapidly cycle cartridges through the weapon. -->
+  <Gun_Minigun.description>Một khẩu súng máy nhiều nòng. Nó rất cồng kềnh, nhưng một khi đã khai hỏa thì bắn cực nhanh. Trong khi hầu hết các loại súng tự nạp đạn dùng năng lượng từ thuốc súng, súng máy nòng xoay lại dùng mô-tơ điện để quay vòng nạp đạn liên tục với tốc độ cao.</Gun_Minigun.description>
+  <!-- EN: barrels -->
+  <Gun_Minigun.tools.barrels.label>cụm nòng súng</Gun_Minigun.tools.barrels.label>
+  <!-- EN: minigun -->
+  <Gun_Minigun.verbs.Verb_Shoot.label>súng máy nòng xoay</Gun_Minigun.verbs.Verb_Shoot.label>
+  
+  <!-- EN: pump shotgun -->
+  <Gun_PumpShotgun.label>súng hoa cải nạp tay</Gun_PumpShotgun.label>
+  <!-- EN: An ancient design of shotgun that emits a tight-packed spray of pellets. Deadly, but short range. -->
+  <Gun_PumpShotgun.description>Một thiết kế súng hoa cải kiểu cổ bắn ra chùm đạn bi gom chặt. Chết người, nhưng tầm bắn ngắn.</Gun_PumpShotgun.description>
+  <!-- EN: stock -->
+  <Gun_PumpShotgun.tools.stock.label>báng súng</Gun_PumpShotgun.tools.stock.label>
+  <!-- EN: barrel -->
+  <Gun_PumpShotgun.tools.barrel.label>nòng súng</Gun_PumpShotgun.tools.barrel.label>
+  <!-- EN: pump shotgun -->
+  <Gun_PumpShotgun.verbs.Verb_Shoot.label>súng hoa cải nạp tay</Gun_PumpShotgun.verbs.Verb_Shoot.label>
+  
+  <!-- EN: revolver -->
+  <Gun_Revolver.label>súng lục ổ quay</Gun_Revolver.label>
+  <!-- EN: An ancient pattern double-action revolver. It's not very powerful, but has a decent range for a pistol and is quick on the draw. -->
+  <Gun_Revolver.description>Một mẫu súng lục ổ quay hai chế độ cò kiểu cổ. Nó không quá mạnh, nhưng có tầm bắn khá tốt so với một khẩu súng ngắn và rút súng rất nhanh.</Gun_Revolver.description>
+  <!-- EN: grip -->
+  <Gun_Revolver.tools.grip.label>báng cầm</Gun_Revolver.tools.grip.label>
+  <!-- EN: barrel -->
+  <Gun_Revolver.tools.barrel.label>nòng súng</Gun_Revolver.tools.barrel.label>
+  <!-- EN: revolver -->
+  <Gun_Revolver.verbs.Verb_Shoot.label>súng lục ổ quay</Gun_Revolver.verbs.Verb_Shoot.label>
+  
+  <!-- EN: smoke launcher -->
+  <Gun_SmokeLauncher.label>súng phóng lựu khói</Gun_SmokeLauncher.label>
+  <!-- EN: A wide-barreled smoke shell launcher. The shell will upon impact release a cloud of smoke, obscuring incoming shots and preventing turrets from locking on. -->
+  <Gun_SmokeLauncher.description>Một khẩu súng nòng rộng bắn đạn khói. Khi va chạm, quả đạn sẽ tỏa ra một đám mây khói, che khuất các phát bắn lao tới và ngăn tháp pháo khóa mục tiêu.</Gun_SmokeLauncher.description>
+  <!-- EN: stock -->
+  <Gun_SmokeLauncher.tools.stock.label>báng súng</Gun_SmokeLauncher.tools.stock.label>
+  <!-- EN: barrel -->
+  <Gun_SmokeLauncher.tools.barrel.label>nòng súng</Gun_SmokeLauncher.tools.barrel.label>
+  <!-- EN: smoke launcher -->
+  <Gun_SmokeLauncher.verbs.Verb_Shoot.label>súng phóng lựu khói</Gun_SmokeLauncher.verbs.Verb_Shoot.label>
+  
+  <!-- EN: sniper rifle -->
+  <Gun_SniperRifle.label>súng trường bắn tỉa</Gun_SniperRifle.label>
+  <!-- EN: An ancient design of precision sniper rifle. Bolt action. It has an exceptionally long range, great accuracy and good power. Because it's so unwieldy, other weapons outclass it at close range. -->
+  <Gun_SniperRifle.description>Một thiết kế súng trường bắn tỉa chính xác kiểu cổ. Cơ chế khóa nòng. Nó có tầm bắn xa vượt trội, độ chính xác tuyệt vời và uy lực tốt. Vì quá cồng kềnh, các vũ khí khác vượt trội hơn hẳn nó ở cự ly gần.</Gun_SniperRifle.description>
+  <!-- EN: stock -->
+  <Gun_SniperRifle.tools.stock.label>báng súng</Gun_SniperRifle.tools.stock.label>
+  <!-- EN: barrel -->
+  <Gun_SniperRifle.tools.barrel.label>nòng súng</Gun_SniperRifle.tools.barrel.label>
+  <!-- EN: sniper rifle -->
+  <Gun_SniperRifle.verbs.Verb_Shoot.label>súng trường bắn tỉa</Gun_SniperRifle.verbs.Verb_Shoot.label>
+  
+</LanguageData>

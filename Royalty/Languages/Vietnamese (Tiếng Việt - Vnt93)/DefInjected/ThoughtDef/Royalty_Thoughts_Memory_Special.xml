@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+<!-- EN: decree failed -->
+  <DecreeFailed.stages.decree_failed.label>sắc lệnh thất bại</DecreeFailed.stages.decree_failed.label>
+  <!-- EN: My noble authority has not been respected as it should be. -->
+  <DecreeFailed.stages.decree_failed.description>Uy quyền quý tộc của tôi đã không được tôn trọng đúng mực.</DecreeFailed.stages.decree_failed.description>
+  
+  <!-- EN: decree satisfied -->
+  <DecreeMet.stages.decree_satisfied.label>sắc lệnh được đáp ứng</DecreeMet.stages.decree_satisfied.label>
+  <!-- EN: My noble authority has been respected as it should be. -->
+  <DecreeMet.stages.decree_satisfied.description>Uy quyền quý tộc của tôi đã được tôn trọng đúng mực.</DecreeMet.stages.decree_satisfied.description>
+  
+  <!-- EN: disinherited -->
+  <Disinherited.stages.disinherited.label>bị tước quyền thừa kế</Disinherited.stages.disinherited.label>
+  <!-- EN: I was disinherited of my title. Do I need to get medieval on these people? -->
+  <Disinherited.stages.disinherited.description>Tôi đã bị tước bỏ quyền thừa kế tước vị. Chẳng lẽ tôi phải dùng biện pháp tàn bạo với bọn người này sao?</Disinherited.stages.disinherited.description>
+  
+  <!-- EN: neuroquake echo -->
+  <NeuroquakeEcho.stages.neuroquake_echo.label>dư chấn chấn động thần kinh</NeuroquakeEcho.stages.neuroquake_echo.label>
+  <!-- EN: Distant, unfamiliar echoes of terror and grief. It makes me feel nervous and shaky. -->
+  <NeuroquakeEcho.stages.neuroquake_echo.description>Những dư âm kinh hoàng và đau thương xa xôi đầy lạ lẫm. Nó khiến tôi bồn chồn và run rẩy.</NeuroquakeEcho.stages.neuroquake_echo.description>
+  
+</LanguageData>

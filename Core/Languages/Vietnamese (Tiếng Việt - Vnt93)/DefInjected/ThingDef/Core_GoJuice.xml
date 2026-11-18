@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+<!-- EN: go-juice -->
+  <GoJuice.label>Go-juice</GoJuice.label>
+  <!-- EN: A synthetic performance-enhancing drug developed for space marines during the early days of interplanetary warfare. Go-juice blocks pain, increases movement speed, and improves the user's melee and shooting abilities. For psycasters, the drug also instantly increases psyfocus without meditation.\n\nThe military chemists who created it were never able to remove its addictiveness. Some saw this as a downside; others saw it as a benefit. -->
+  <GoJuice.description>Một loại dược chất tăng cường hiệu năng tổng hợp được phát triển cho lính thủy đánh bộ vũ trụ trong những ngày đầu của chiến tranh liên hành tinh. Go-juice ngăn chặn cơn đau, tăng tốc độ di chuyển, đồng thời nâng cao khả năng cận chiến và bắn súng của người dùng. Đối với các nhà tâm linh, dược chất này còn lập tức tăng độ tập trung tâm linh mà không cần thiền.\n\nCác nhà hóa học quân sự tạo ra nó chưa bao giờ loại bỏ được tính gây nghiện của chất này. Một số coi đây là nhược điểm; những người khác lại xem đó là lợi thế.</GoJuice.description>
+  <!-- EN: Inject {0} -->
+  <GoJuice.ingestible.ingestCommandString>Tiêm {0}</GoJuice.ingestible.ingestCommandString>
+  <!-- EN: Injecting {0}. -->
+  <GoJuice.ingestible.ingestReportString>Đang tiêm {0}.</GoJuice.ingestible.ingestReportString>
+  
+</LanguageData>

@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+<!-- EN:
+    <li>damage_source->[source] [attacked]</li>
+    <li>source->something from within the [dark]</li>
+    <li>source->something in the [dark]</li>
+    <li>source->a creature in the [dark]</li>
+    <li>source->an invisible creature</li>
+    <li>source->a shadowy creature</li>
+    <li>source->an invisible foe within the [dark]</li>
+    <li>dark->darkness</li>
+    <li>dark->unnatural darkness</li>
+    <li>dark->inky blackness</li>
+    <li>dark->shadows</li>
+    <li>attacked->attacked</li>
+    <li>attacked->struck</li>
+    <li>attacked->hit</li>
+    <li>damaged_present->wounding</li>
+    <li>damaged_present->injuring</li>
+    <li>destroyed_present->removing</li>
+    <li>destroyed_present->crippling</li>
+    <li>destroyed_present->severing</li>
+  -->
+  <DamageEvent_UnnaturalDarkness.rulePack.rulesStrings>
+    <li>damage_source->[source] [attacked]</li>
+    <li>source->một thứ gì đó từ sâu trong [dark]</li>
+    <li>source->một thứ gì đó giữa [dark]</li>
+    <li>source->một sinh vật ẩn mình trong [dark]</li>
+    <li>source->một sinh vật vô hình</li>
+    <li>source->một sinh vật bóng tối</li>
+    <li>source->một kẻ thù vô hình trong [dark]</li>
+    <li>dark->màn đêm tăm tối</li>
+    <li>dark->bóng tối dị thường</li>
+    <li>dark->bóng đêm đen kịt như mực</li>
+    <li>dark->những khoảng tối u ám</li>
+    <li>attacked->đã tấn công</li>
+    <li>attacked->đã giáng đòn xuống</li>
+    <li>attacked->đã đánh trúng</li>
+    <li>damaged_present->làm bị thương</li>
+    <li>damaged_present->gây thương tích cho</li>
+    <li>destroyed_present->làm mất hẳn</li>
+    <li>destroyed_present->làm tàn phế</li>
+    <li>destroyed_present->cắt đứt lìa</li>
+  </DamageEvent_UnnaturalDarkness.rulePack.rulesStrings>
+  
+</LanguageData>

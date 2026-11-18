@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+<!-- EN: alpha thrumbo horn -->
+  <AlphaThrumboHorn.label>sừng Thrumbo đầu đàn</AlphaThrumboHorn.label>
+  <!-- EN: An alpha thrumbo's horn. It's razor-sharp and priceless in most markets. This is a true trophy, as well as a deadly melee weapon.\n\nThe alpha horn is much lighter than a normal thrumbo horn, making it much faster to wield. -->
+  <AlphaThrumboHorn.description>Một chiếc sừng của thú Thrumbo đầu đàn. Nó sắc như dao cạo và vô giá ở hầu hết các khu chợ. Đây là một chiến lợi phẩm thực thụ, đồng thời cũng là một vũ khí cận chiến chết người.\n\nSừng Thrumbo đầu đàn nhẹ hơn nhiều so với sừng Thrumbo thông thường, giúp vung đánh nhanh hơn đáng kể.</AlphaThrumboHorn.description>
+  <!-- EN: point -->
+  <AlphaThrumboHorn.tools.point.label>đầu nhọn</AlphaThrumboHorn.tools.point.label>
+  <!-- EN: base -->
+  <AlphaThrumboHorn.tools.base.label>gốc sừng</AlphaThrumboHorn.tools.base.label>
+
+  <!-- EN: mastodon tusk -->
+  <MastodonTusk.label>ngà voi răng mấu Mastodon</MastodonTusk.label>
+  <!-- EN: A mastodon's tusk. Traders pay handsomely for samples like this. While somewhat unwieldy as a melee weapon, it still hits quite hard. -->
+  <MastodonTusk.description>Một chiếc ngà của voi răng mấu Mastodon. Thương nhân trả giá rất cao cho những mẫu vật như thế này. Dù hơi cồng kềnh khi làm vũ khí cận chiến, nó vẫn đánh rất mạnh.</MastodonTusk.description>
+  <!-- EN: point -->
+  <MastodonTusk.tools.point.label>đầu nhọn</MastodonTusk.tools.point.label>
+  <!-- EN: base -->
+  <MastodonTusk.tools.base.label>gốc ngà</MastodonTusk.tools.base.label>
+
+  <!-- EN: sentience catalyst -->
+  <SentienceCatalyst.label>chất xúc tác nhận thức</SentienceCatalyst.label>
+  <!-- EN: A single-use dose of mechanites used to enhance neural pathways in animals, permanently increasing their trainability and reducing their wildness.\n\nThe effect does not stack. -->
+  <SentienceCatalyst.description>Một liều hạt nano dùng một lần giúp tăng cường các đường dẫn truyền thần kinh ở động vật, qua đó tăng vĩnh viễn khả năng huấn luyện và giảm bớt tính hoang dã của chúng.\n\nHiệu ứng này không cộng dồn.</SentienceCatalyst.description>
+  <!-- EN: Use {0_label} -->
+  <SentienceCatalyst.comps.CompUsable.useLabel>Sử dụng {0_label}</SentienceCatalyst.comps.CompUsable.useLabel>
+  
+</LanguageData>

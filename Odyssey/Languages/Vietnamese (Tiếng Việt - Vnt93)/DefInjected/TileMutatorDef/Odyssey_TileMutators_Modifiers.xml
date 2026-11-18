@@ -1,0 +1,106 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+<!-- EN: animal habitat -->
+  <AnimalHabitat.label>môi trường sống động vật</AnimalHabitat.label>
+  <!-- EN: A natural habitat for {ANIMALKIND_labelPlural}. They appear in greater numbers here. -->
+  <AnimalHabitat.description>Môi trường sống tự nhiên của loài {ANIMALKIND_labelPlural}. Chúng xuất hiện với số lượng đông đảo hơn tại đây.</AnimalHabitat.description>
+
+  <!-- EN: decreased animal life -->
+  <AnimalLife_Decreased.label>động vật thưa thớt</AnimalLife_Decreased.label>
+  <!-- EN: Animals are less abundant here than normal. -->
+  <AnimalLife_Decreased.description>Động vật ở đây thưa thớt hơn bình thường.</AnimalLife_Decreased.description>
+
+  <!-- EN: increased animal life -->
+  <AnimalLife_Increased.label>động vật dồi dào</AnimalLife_Increased.label>
+  <!-- EN: Animals are more abundant here. -->
+  <AnimalLife_Increased.description>Động vật ở đây phong phú hơn bình thường.</AnimalLife_Increased.description>
+
+  <!-- EN: archean trees -->
+  <ArcheanTrees.label>cây archean</ArcheanTrees.label>
+  <!-- EN: This area contains ancient archean trees. These trees host a special microbial community in their roots which converts nearby terrain into rich soil. Their delicate root system makes it impossible to replant them. -->
+  <ArcheanTrees.description>Khu vực này có những cây Archean cổ đại. Bộ rễ của chúng chứa một quần thể vi sinh vật đặc biệt có khả năng chuyển hóa địa hình xung quanh thành đất màu mỡ. Hệ rễ mỏng manh khiến việc đào bứng đem trồng lại chúng là bất khả thi.</ArcheanTrees.description>
+
+  <!-- EN: dry ground -->
+  <DryGround.label>nền đất khô ráo</DryGround.label>
+  <!-- EN: The ground in this area is drier than normal. There are no small ponds or bodies of water. -->
+  <DryGround.description>Nền đất tại khu vực này khô ráo hơn bình thường. Nơi đây không có các ao nhỏ hay vùng nước nào.</DryGround.description>
+
+  <!-- EN: decreased fish -->
+  <Fish_Decreased.label>cá thưa thớt</Fish_Decreased.label>
+  <!-- EN: This area has fewer fish than normal. -->
+  <Fish_Decreased.description>Khu vực này có ít cá hơn bình thường.</Fish_Decreased.description>
+
+  <!-- EN: increased fish -->
+  <Fish_Increased.label>cá dồi dào</Fish_Increased.label>
+  <!-- EN: This area has more fish than normal. -->
+  <Fish_Increased.description>Khu vực này có nhiều cá hơn bình thường.</Fish_Increased.description>
+
+  <!-- EN: foggy -->
+  <FoggyMutator.label>nhiều sương mù</FoggyMutator.label>
+  <!-- EN: Fog is common in this area. -->
+  <FoggyMutator.description>Sương mù thường xuyên xuất hiện tại khu vực này.</FoggyMutator.description>
+
+  <!-- EN: junkyard -->
+  <Junkyard.label>bãi phế liệu</Junkyard.label>
+  <!-- EN: An old dumping ground for various kinds of junk. -->
+  <Junkyard.description>Một bãi thải cũ chất đầy đủ các loại phế liệu.</Junkyard.description>
+
+  <!-- EN: mineral rich -->
+  <MineralRich.label>giàu khoáng sản</MineralRich.label>
+
+  <!-- EN: obsidian deposits -->
+  <ObsidianDeposits.label>mỏ hắc diện thạch</ObsidianDeposits.label>
+  <!-- EN: This area has deposits of volcanic obsidian, which can be mined for obsidian glass. -->
+  <ObsidianDeposits.description>Khu vực này có các vỉa hắc diện thạch núi lửa, có thể khai thác để thu về thủy tinh hắc diện thạch.</ObsidianDeposits.description>
+
+  <!-- EN: plant grove -->
+  <PlantGrove.label>rặng cây</PlantGrove.label>
+  <!-- EN: This area contains a large number of {0}s. -->
+  <PlantGrove.description>Khu vực này có một số lượng lớn {0}.</PlantGrove.description>
+
+  <!-- EN: decreased plant life -->
+  <PlantLife_Decreased.label>thực vật thưa thớt</PlantLife_Decreased.label>
+  <!-- EN: Plant life is less abundant here. -->
+  <PlantLife_Decreased.description>Thảm thực vật ở đây thưa thớt hơn bình thường.</PlantLife_Decreased.description>
+
+  <!-- EN: increased plant life -->
+  <PlantLife_Increased.label>thực vật dồi dào</PlantLife_Increased.label>
+  <!-- EN: Plant life is more abundant here. -->
+  <PlantLife_Increased.description>Thảm thực vật ở đây phong phú hơn bình thường.</PlantLife_Increased.description>
+
+  <!-- EN: increased pollution -->
+  <Pollution_Increased.label>ô nhiễm nặng</Pollution_Increased.label>
+  <!-- EN: This area is contaminated with toxic pollutants. -->
+  <Pollution_Increased.description>Khu vực này bị nhiễm các chất ô nhiễm độc hại.</Pollution_Increased.description>
+
+  <!-- EN: high geothermal activity -->
+  <SteamGeysers_Increased.label>hoạt động địa nhiệt cao</SteamGeysers_Increased.label>
+  <!-- EN: Steam geysers are more common in this area. -->
+  <SteamGeysers_Increased.description>Các mạch phun hơi nước xuất hiện dày đặc hơn trong khu vực này.</SteamGeysers_Increased.description>
+
+  <!-- EN: sunny -->
+  <SunnyMutator.label>nắng ráo</SunnyMutator.label>
+  <!-- EN: Clear weather is much more common here. -->
+  <SunnyMutator.description>Thời tiết quang đãng xảy ra thường xuyên hơn nhiều tại đây.</SunnyMutator.description>
+
+  <!-- EN: wet climate -->
+  <WetClimate.label>khí hậu ẩm ướt</WetClimate.label>
+  <!-- EN: Precipitation is much more common here. -->
+  <WetClimate.description>Mưa và tuyết rơi xảy ra thường xuyên hơn nhiều tại đây.</WetClimate.description>
+
+  <!-- EN: wild plants -->
+  <WildPlants.label>cây mọc hoang</WildPlants.label>
+  <!-- EN: When warm enough, this area can grow a large number of {0}. -->
+  <WildPlants.description>Khi thời tiết đủ ấm, khu vực này có thể mọc rất nhiều {0}.</WildPlants.description>
+
+  <!-- EN: wild plants -->
+  <WildTropicalPlants.label>cây mọc hoang</WildTropicalPlants.label>
+  <!-- EN: This area can grow a large number of {0}s. -->
+  <WildTropicalPlants.description>Khu vực này có thể mọc rất nhiều {0}.</WildTropicalPlants.description>
+
+  <!-- EN: windy -->
+  <WindyMutator.label>nhiều gió</WindyMutator.label>
+  <!-- EN: Winds are much stronger in this area. -->
+  <WindyMutator.description>Sức gió tại khu vực này mạnh hơn đáng kể.</WindyMutator.description>
+  
+</LanguageData>

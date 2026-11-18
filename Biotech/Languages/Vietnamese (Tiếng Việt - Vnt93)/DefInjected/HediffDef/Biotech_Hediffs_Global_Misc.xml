@@ -1,0 +1,120 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+<!-- EN: infant illness -->
+  <InfantIllness.label>bệnh sơ sinh</InfantIllness.label>
+  <!-- EN: Effects of various birth complications. If the baby can survive for 10 days, they will be strong enough to recover on their own.\n\nThe illness will wax and wane in strength over time, requiring different levels of tending and medicine to recover. -->
+  <InfantIllness.description>Ảnh hưởng từ nhiều biến chứng khi sinh. Nếu em bé có thể sống sót qua 10 ngày, bé sẽ đủ khỏe mạnh để tự hồi phục.\n\nCăn bệnh này sẽ tăng giảm mức độ thất thường theo thời gian, đòi hỏi các mức độ chăm sóc và thuốc men khác nhau để bình phục.</InfantIllness.description>
+  <!-- EN: {PAWN_labelShort}'s infant illness went from {1} to {2}. -->
+  <InfantIllness.comps.HediffComp_RandomizeSeverityPhases.notifyMessage>Bệnh sơ sinh của {PAWN_labelShort} đã chuyển từ {1} sang {2}.</InfantIllness.comps.HediffComp_RandomizeSeverityPhases.notifyMessage>
+  <!-- EN: that are life threatening without exceptional medical care and glitterworld medicine. -->
+  <InfantIllness.comps.HediffComp_RandomizeSeverityPhases.phases.0.descriptionExtra>có thể đe dọa tính mạng nếu không được chăm sóc y tế xuất sắc và dùng thuốc y tế tối tân.</InfantIllness.comps.HediffComp_RandomizeSeverityPhases.phases.0.descriptionExtra>
+  <!-- EN: grave -->
+  <InfantIllness.comps.HediffComp_RandomizeSeverityPhases.phases.0.labelPrefix>nguy kịch</InfantIllness.comps.HediffComp_RandomizeSeverityPhases.phases.0.labelPrefix>
+  <!-- EN: that are life threatening without good medical care and standard medicine. -->
+  <InfantIllness.comps.HediffComp_RandomizeSeverityPhases.phases.1.descriptionExtra>có thể đe dọa tính mạng nếu không được chăm sóc y tế tốt và dùng thuốc y tế công nghiệp.</InfantIllness.comps.HediffComp_RandomizeSeverityPhases.phases.1.descriptionExtra>
+  <!-- EN: bad -->
+  <InfantIllness.comps.HediffComp_RandomizeSeverityPhases.phases.1.labelPrefix>nặng</InfantIllness.comps.HediffComp_RandomizeSeverityPhases.phases.1.labelPrefix>
+  <!-- EN: that can be life threatening without basic medicine and tending. -->
+  <InfantIllness.comps.HediffComp_RandomizeSeverityPhases.phases.2.descriptionExtra>có thể đe dọa tính mạng nếu không có thuốc men cơ bản và sự chăm sóc.</InfantIllness.comps.HediffComp_RandomizeSeverityPhases.phases.2.descriptionExtra>
+  <!-- EN: common -->
+  <InfantIllness.comps.HediffComp_RandomizeSeverityPhases.phases.2.labelPrefix>thông thường</InfantIllness.comps.HediffComp_RandomizeSeverityPhases.phases.2.labelPrefix>
+  <!-- EN: which make the baby slightly ill but, at this rate, they will recover on their own. -->
+  <InfantIllness.comps.HediffComp_RandomizeSeverityPhases.phases.3.descriptionExtra>khiến em bé hơi mệt nhưng với tiến triển này, bé sẽ tự bình phục.</InfantIllness.comps.HediffComp_RandomizeSeverityPhases.phases.3.descriptionExtra>
+  <!-- EN: mild -->
+  <InfantIllness.comps.HediffComp_RandomizeSeverityPhases.phases.3.labelPrefix>nhẹ</InfantIllness.comps.HediffComp_RandomizeSeverityPhases.phases.3.labelPrefix>
+  <!-- EN: Effects of various birth complications -->
+  <InfantIllness.descriptionShort>Ảnh hưởng từ nhiều biến chứng khi sinh</InfantIllness.descriptionShort>
+  <!-- EN: minor -->
+  <InfantIllness.stages.minor.label>nhẹ</InfantIllness.stages.minor.label>
+  <!-- EN: major -->
+  <InfantIllness.stages.major.label>vừa</InfantIllness.stages.major.label>
+  <!-- EN: extreme -->
+  <InfantIllness.stages.extreme-0.label>cực độ</InfantIllness.stages.extreme-0.label>
+  <!-- EN: extreme -->
+  <InfantIllness.stages.extreme-1.label>cực độ</InfantIllness.stages.extreme-1.label>
+  
+  <!-- EN: lactating -->
+  <Lactating.label>đang tiết sữa</Lactating.label>
+  <!-- EN: The condition of being able to breastfeed a baby. The breasts are actively producing and storing milk. The lactating state begins when a mother gives birth, and continues indefinitely as long as she breastfeeds a baby at least once every 10 days.\n\nPeople who are lactating will have a harder time becoming pregnant. -->
+  <Lactating.description>Trạng thái có thể cho em bé bú sữa mẹ. Bầu ngực đang tích cực sản xuất và dự trữ sữa. Trạng thái tiết sữa bắt đầu khi người mẹ sinh con và tiếp tục vô thời hạn miễn là cô ấy cho em bé bú ít nhất một lần sau mỗi 10 ngày.\n\nNhững người đang tiết sữa sẽ khó thụ thai hơn.</Lactating.description>
+  <!-- EN: {0} is no longer lactating due to not breastfeeding for 10 days. -->
+  <Lactating.comps.HediffComp_MessageOnRemoval.message>{0} đã ngừng tiết sữa do không cho con bú trong 10 ngày.</Lactating.comps.HediffComp_MessageOnRemoval.message>
+  <!-- EN: milk fullness {CHARGEFACTOR_percentage} -->
+  <Lactating.comps.HediffComp_Lactating.labelInBrackets>lượng sữa {CHARGEFACTOR_percentage}</Lactating.comps.HediffComp_Lactating.labelInBrackets>
+  <!-- EN: {0} is no longer lactating due to malnutrition. -->
+  <Lactating.comps.HediffComp_RemoveIfOtherHediff.message>{0} đã ngừng tiết sữa do suy dinh dưỡng.</Lactating.comps.HediffComp_RemoveIfOtherHediff.message>
+  
+  <!-- EN: morning sickness -->
+  <MorningSickness.label>ốm nghén</MorningSickness.label>
+  <!-- EN: This is a common side effect of pregnancy, and despite the name isn't limited to mornings. While this is ongoing, the person suffers from nausea, dizziness, and fuzzy thinking. -->
+  <MorningSickness.description>Đây là tác dụng phụ thường gặp khi mang thai và dù tên gọi như vậy nhưng không chỉ xảy ra vào buổi sáng. Trong thời gian này, thai phụ sẽ bị buồn nôn, chóng mặt và suy nghĩ mơ hồ.</MorningSickness.description>
+  
+  <!-- EN: ovum extracted -->
+  <OvumExtracted.label>đã lấy trứng</OvumExtracted.label>
+  <!-- EN: This woman recently underwent an ovum extraction procedure. No more ova can be extracted until some time has passed. -->
+  <OvumExtracted.description>Người phụ nữ này gần đây vừa trải qua thủ thuật lấy trứng. Không thể tiếp tục lấy thêm trứng cho đến khi đủ thời gian hồi phục.</OvumExtracted.description>
+  
+  <!-- EN: pollution stimulus -->
+  <PollutionStimulus.label>kích thích ô nhiễm</PollutionStimulus.label>
+  <!-- EN: This creature has been energized by exposure to pollution.\n\nThe pollution-stimulus response was originally engineered to help giant insects in their role as anti-mechanoid bioweapons. However, the gene has since been used to help people function in polluted areas as well. -->
+  <PollutionStimulus.description>Sinh vật này được tiếp thêm sinh lực nhờ tiếp xúc với môi trường ô nhiễm.\n\nPhản ứng kích thích từ ô nhiễm ban đầu được thiết kế để hỗ trợ côn trùng khổng lồ trong vai trò vũ khí sinh học chống lại cơ giới. Tuy nhiên, về sau gen này cũng được ứng dụng để giúp con người sinh hoạt bình thường ở những khu vực bị ô nhiễm.</PollutionStimulus.description>
+  <!-- EN: This creature has been energized by exposure to pollution. -->
+  <PollutionStimulus.descriptionShort>Sinh vật này được tiếp thêm sinh lực nhờ tiếp xúc với môi trường ô nhiễm.</PollutionStimulus.descriptionShort>
+  <!-- EN: minor -->
+  <PollutionStimulus.stages.minor.label>nhẹ</PollutionStimulus.stages.minor.label>
+  <!-- EN: moderate -->
+  <PollutionStimulus.stages.moderate.label>vừa</PollutionStimulus.stages.moderate.label>
+  <!-- EN: maximum -->
+  <PollutionStimulus.stages.maximum.label>tối đa</PollutionStimulus.stages.maximum.label>
+  
+  <!-- EN: postpartum exhaustion -->
+  <PostpartumExhaustion.label>kiệt sức sau sinh</PostpartumExhaustion.label>
+  <!-- EN: General after-effects of giving birth. This mother needs some time to physically recover. -->
+  <PostpartumExhaustion.description>Những ảnh hưởng thông thường sau khi sinh nở. Người mẹ này cần thời gian để hồi phục thể chất.</PostpartumExhaustion.description>
+  
+  <!-- EN: labor (dilation) -->
+  <PregnancyLabor.label>chuyển dạ (giãn nở)</PregnancyLabor.label>
+  <!-- EN: The condition of being about to give birth. Labor moves through multiple stages with different levels of pain and contractions. Each labor is different, and pain can rise and fall unpredictably over time. Labor ends when the baby is born. -->
+  <PregnancyLabor.description>Trạng thái sắp đến lúc sinh nở. Quá trình chuyển dạ diễn ra qua nhiều giai đoạn với mức độ đau đớn và các cơn co thắt khác nhau. Mỗi ca chuyển dạ đều khác biệt, và cơn đau có thể tăng giảm thất thường theo thời gian. Chuyển dạ kết thúc khi em bé chào đời.</PregnancyLabor.description>
+  <!-- EN: {PAWN_labelShort}'s labor went from {1} to {2}. -->
+  <PregnancyLabor.comps.HediffComp_RandomizeStageWithInterval.notifyMessage>Quá trình chuyển dạ của {PAWN_labelShort} đã chuyển từ {1} sang {2}.</PregnancyLabor.comps.HediffComp_RandomizeStageWithInterval.notifyMessage>
+  <!-- EN: mild -->
+  <PregnancyLabor.stages.mild.label>nhẹ</PregnancyLabor.stages.mild.label>
+  <!-- EN: intense -->
+  <PregnancyLabor.stages.intense.label>dữ dội</PregnancyLabor.stages.intense.label>
+  <!-- EN: debilitating -->
+  <PregnancyLabor.stages.debilitating.label>suy kiệt</PregnancyLabor.stages.debilitating.label>
+  
+  <!-- EN: labor (pushing) -->
+  <PregnancyLaborPushing.label>chuyển dạ (rặn sinh)</PregnancyLaborPushing.label>
+  <!-- EN: The baby is descending the birth canal and the mother has a strong urge to push. The birth is imminent. -->
+  <PregnancyLaborPushing.description>Em bé đang di chuyển xuống ống sinh và người mẹ có cơn thôi thúc rặn sinh rất mạnh. Em bé sắp chào đời đến nơi rồi.</PregnancyLaborPushing.description>
+  
+  <!-- EN: pregnancy mood -->
+  <PregnancyMood.label>tâm trạng thai kỳ</PregnancyMood.label>
+  <!-- EN: This common side effect of pregnancy represents a rising and falling mood caused by unbalanced hormones. -->
+  <PregnancyMood.description>Tác dụng phụ thường gặp này của thai kỳ biểu hiện sự lên xuống thất thường của tâm trạng do mất cân bằng hormone.</PregnancyMood.description>
+  
+  <!-- EN: pregnant -->
+  <PregnantHuman.label>mang thai</PregnantHuman.label>
+  <!-- EN: A baby growing inside a woman, preparing to be born. In humans, pregnancy lasts for 18 days and is divided into 3 trimesters. As the pregnancy grows it will reduce the mother's mobility. For some mothers, pregnancy may induce nausea or mood swings that can be hard to deal with. -->
+  <PregnantHuman.description>Một em bé đang lớn lên trong bụng người mẹ, chuẩn bị chào đời. Ở con người, thai kỳ kéo dài 18 ngày và chia thành 3 tam cá nguyệt. Khi thai lớn dần, khả năng vận động của người mẹ sẽ giảm xuống. Đối với một số người mẹ, việc mang thai có thể gây buồn nôn hoặc thay đổi tâm trạng rất khó chịu.</PregnantHuman.description>
+  <!-- EN: {0_labelShort} pregnant -->
+  <PregnantHuman.comps.HediffComp_MessageAfterTicks.letterLabel>{0_labelShort} mang thai</PregnantHuman.comps.HediffComp_MessageAfterTicks.letterLabel>
+  <!-- EN: {0_labelShort} is pregnant! -->
+  <PregnantHuman.comps.HediffComp_MessageAfterTicks.letterText>{0_labelShort} đã mang thai!</PregnantHuman.comps.HediffComp_MessageAfterTicks.letterText>
+  <!-- EN: pregnancy -->
+  <PregnantHuman.labelNoun>thai kỳ</PregnantHuman.labelNoun>
+  <!-- EN: first trimester -->
+  <PregnantHuman.stages.first_trimester.label>tam cá nguyệt thứ nhất</PregnantHuman.stages.first_trimester.label>
+  <!-- EN: second trimester -->
+  <PregnantHuman.stages.second_trimester.label>tam cá nguyệt thứ hai</PregnantHuman.stages.second_trimester.label>
+  <!-- EN: third trimester -->
+  <PregnantHuman.stages.third_trimester.label>tam cá nguyệt thứ ba</PregnantHuman.stages.third_trimester.label>
+  
+  <!-- EN: stillborn -->
+  <Stillborn.label>thai chết lưu</Stillborn.label>
+  <!-- EN: This baby died due to non-specific complications during pregnancy. -->
+  <Stillborn.description>Em bé này đã chết do những biến chứng không xác định trong quá trình mang thai.</Stillborn.description>
+  
+</LanguageData>

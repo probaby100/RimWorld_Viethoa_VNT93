@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+<!-- EN: no animals -->
+  <Ranching_Central_AnimalMassPerCapita.stages.no_animals.label>không có động vật</Ranching_Central_AnimalMassPerCapita.stages.no_animals.label>
+  <!-- EN: We have no animals at all! It's everything I am against. -->
+  <Ranching_Central_AnimalMassPerCapita.stages.no_animals.description>Chúng ta chẳng có con vật nào cả! Điều này trái ngược hoàn toàn với mọi thứ tôi tin theo.</Ranching_Central_AnimalMassPerCapita.stages.no_animals.description>
+  <!-- EN: scarce animals -->
+  <Ranching_Central_AnimalMassPerCapita.stages.scarce_animals.label>động vật khan hiếm</Ranching_Central_AnimalMassPerCapita.stages.scarce_animals.label>
+  <!-- EN: We have far too few animals in our colony. We are not even close to living the right way. -->
+  <Ranching_Central_AnimalMassPerCapita.stages.scarce_animals.description>Khu thuộc địa của chúng ta có quá ít động vật. Chúng ta còn lâu mới sống đúng đạo.</Ranching_Central_AnimalMassPerCapita.stages.scarce_animals.description>
+  <!-- EN: few animals -->
+  <Ranching_Central_AnimalMassPerCapita.stages.few_animals.label>ít động vật</Ranching_Central_AnimalMassPerCapita.stages.few_animals.label>
+  <!-- EN: We have few animals in our colony. It's not right. -->
+  <Ranching_Central_AnimalMassPerCapita.stages.few_animals.description>Khu thuộc địa của chúng ta có quá ít động vật. Như vậy là không đúng.</Ranching_Central_AnimalMassPerCapita.stages.few_animals.description>
+  <!-- EN: some animals -->
+  <Ranching_Central_AnimalMassPerCapita.stages.some_animals.label>có một số động vật</Ranching_Central_AnimalMassPerCapita.stages.some_animals.label>
+  <!-- EN: It's good to be raising animals here, though more would be even better. -->
+  <Ranching_Central_AnimalMassPerCapita.stages.some_animals.description>Nuôi động vật ở đây thật tốt, dù nhiều hơn nữa thì càng hay.</Ranching_Central_AnimalMassPerCapita.stages.some_animals.description>
+  <!-- EN: lots of animals -->
+  <Ranching_Central_AnimalMassPerCapita.stages.lots_of_animals.label>nhiều động vật</Ranching_Central_AnimalMassPerCapita.stages.lots_of_animals.label>
+  <!-- EN: It's great we're raising lots of animals here, though a few more wouldn't hurt. -->
+  <Ranching_Central_AnimalMassPerCapita.stages.lots_of_animals.description>Thật tuyệt khi chúng ta nuôi rất nhiều động vật ở đây, dù có thêm vài con nữa cũng chẳng sao.</Ranching_Central_AnimalMassPerCapita.stages.lots_of_animals.description>
+  <!-- EN: tons of animals -->
+  <Ranching_Central_AnimalMassPerCapita.stages.tons_of_animals.label>vô số động vật</Ranching_Central_AnimalMassPerCapita.stages.tons_of_animals.label>
+  <!-- EN: Our ranch is thriving. This is the right way to be. -->
+  <Ranching_Central_AnimalMassPerCapita.stages.tons_of_animals.description>Trang trại của chúng ta đang phát triển thịnh vượng. Đây mới là lối sống đúng đắn.</Ranching_Central_AnimalMassPerCapita.stages.tons_of_animals.description>
+  
+  <!-- EN: sowed human food plant -->
+  <Ranching_SowedPlant.stages.sowed_human_food_plant.label>đã gieo trồng cây lương thực cho người</Ranching_SowedPlant.stages.sowed_human_food_plant.label>
+  <!-- EN: I sowed a human food plant. It was wrong - humans should eat animals, and animals should eat nature-made plants. -->
+  <Ranching_SowedPlant.stages.sowed_human_food_plant.description>Tôi đã gieo trồng một loại cây lương thực cho con người. Làm vậy thật sai trái - con người phải ăn thịt động vật, còn động vật mới ăn cây cỏ tự nhiên.</Ranching_SowedPlant.stages.sowed_human_food_plant.description>
+  
+</LanguageData>

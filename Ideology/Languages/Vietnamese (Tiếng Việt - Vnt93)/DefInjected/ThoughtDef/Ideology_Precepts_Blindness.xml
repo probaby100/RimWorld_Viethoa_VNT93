@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+<!-- EN: blinding ceremony -->
+  <BlindingCeremony_Know_Horrible.stages.blinding_ceremony.label>nghi lễ làm mù</BlindingCeremony_Know_Horrible.stages.blinding_ceremony.label>
+  <!-- EN: We blinded someone over ideoligious beliefs! This is wrong! -->
+  <BlindingCeremony_Know_Horrible.stages.blinding_ceremony.description>Chúng ta đã làm mù mắt một người chỉ vì niềm tin tín ngưỡng! Điều này thật sai trái!</BlindingCeremony_Know_Horrible.stages.blinding_ceremony.description>
+  
+  <!-- EN: was blinded -->
+  <BlindingCeremony_Self_Elevated.stages.was_blinded.label>đã được làm mù</BlindingCeremony_Self_Elevated.stages.was_blinded.label>
+  <!-- EN: I was blinded in a righteous ceremony. Finally, I can start learning to see. -->
+  <BlindingCeremony_Self_Elevated.stages.was_blinded.description>Tôi đã được làm mù trong một nghi lễ chính nghĩa. Cuối cùng, tôi cũng có thể bắt đầu học cách nhìn thấu vạn vật.</BlindingCeremony_Self_Elevated.stages.was_blinded.description>
+  
+  <!-- EN: was blinded -->
+  <BlindingCeremony_Self_Respected.stages.was_blinded.label>đã được làm mù</BlindingCeremony_Self_Respected.stages.was_blinded.label>
+  <!-- EN: I was blinded in a righteous ceremony. Finally, I can start learning to see. -->
+  <BlindingCeremony_Self_Respected.stages.was_blinded.description>Tôi đã được làm mù trong một nghi lễ chính nghĩa. Cuối cùng, tôi cũng có thể bắt đầu học cách nhìn thấu vạn vật.</BlindingCeremony_Self_Respected.stages.was_blinded.description>
+  
+  <!-- EN: was blinded -->
+  <BlindingCeremony_Self_Sublime.stages.was_blinded.label>đã được làm mù</BlindingCeremony_Self_Sublime.stages.was_blinded.label>
+  <!-- EN: I was blinded in a righteous ceremony. Finally, I can start learning to see. -->
+  <BlindingCeremony_Self_Sublime.stages.was_blinded.description>Tôi đã được làm mù trong một nghi lễ chính nghĩa. Cuối cùng, tôi cũng có thể bắt đầu học cách nhìn thấu vạn vật.</BlindingCeremony_Self_Sublime.stages.was_blinded.description>
+  
+  <!-- EN: vision blocked -->
+  <Blindness_ArtificialBlind.stages.vision_blocked.label>thị lực bị che khuất</Blindness_ArtificialBlind.stages.vision_blocked.label>
+  <!-- EN: Blocking my vision gives my mind closer access to true reality. It's not as good as a permanent blinding, but it's acceptable. -->
+  <Blindness_ArtificialBlind.stages.vision_blocked.description>Việc che khuất tầm nhìn giúp tâm trí tôi tiếp cận gần hơn với thực tại chân chính. Dù không bằng được sự mù lòa vĩnh viễn, nhưng như vậy cũng chấp nhận được.</Blindness_ArtificialBlind.stages.vision_blocked.description>
+  
+  <!-- EN: blind -->
+  <Blindness_Elevated_Blind.stages.blind.label>mù lòa</Blindness_Elevated_Blind.stages.blind.label>
+  <!-- EN: I can explore a greater awareness through my inability to see. -->
+  <Blindness_Elevated_Blind.stages.blind.description>Tôi có thể khám phá một tầng nhận thức cao hơn nhờ việc không còn nhìn thấy bằng mắt thường.</Blindness_Elevated_Blind.stages.blind.description>
+  
+  <!-- EN: blind -->
+  <Blindness_Elevated_Blind_Social.stages.blind.label>mù lòa</Blindness_Elevated_Blind_Social.stages.blind.label>
+  
+  <!-- EN: half-blind -->
+  <Blindness_Elevated_HalfBlind.stages.halfblind.label>mù nửa phần</Blindness_Elevated_HalfBlind.stages.halfblind.label>
+  <!-- EN: I am on my way to enlightenment through blindness. -->
+  <Blindness_Elevated_HalfBlind.stages.halfblind.description>Tôi đang trên con đường giác ngộ thông qua sự mù lòa.</Blindness_Elevated_HalfBlind.stages.halfblind.description>
+  
+  <!-- EN: half-blind -->
+  <Blindness_Elevated_HalfBlind_Social.stages.halfblind.label>mù nửa phần</Blindness_Elevated_HalfBlind_Social.stages.halfblind.label>
+  
+  <!-- EN: not blind -->
+  <Blindness_Elevated_NonBlind.stages.not_blind.label>chưa bị mù</Blindness_Elevated_NonBlind.stages.not_blind.label>
+  <!-- EN: I wish to be blind so I can connect better with the true reality. Or, at a minimum, I should be blindfolded. -->
+  <Blindness_Elevated_NonBlind.stages.not_blind.description>Tôi ước mình được mù đi để có thể kết nối tốt hơn với thực tại chân chính. Hoặc ít nhất, tôi nên đeo băng bịt mắt.</Blindness_Elevated_NonBlind.stages.not_blind.description>
+  
+  <!-- EN: sighted -->
+  <Blindness_Elevated_NonBlind_Social.stages.sighted.label>sáng mắt</Blindness_Elevated_NonBlind_Social.stages.sighted.label>
+  
+  <!-- EN: blind -->
+  <Blindness_Respected_Blind.stages.blind.label>mù lòa</Blindness_Respected_Blind.stages.blind.label>
+  <!-- EN: Now that my sight is gone, I can see clearly. -->
+  <Blindness_Respected_Blind.stages.blind.description>Giờ đây khi thị lực đã mất đi, tôi lại nhìn thấu mọi sự rõ ràng hơn bao giờ hết.</Blindness_Respected_Blind.stages.blind.description>
+  
+  <!-- EN: blind -->
+  <Blindness_Respected_Blind_Social.stages.blind.label>mù lòa</Blindness_Respected_Blind_Social.stages.blind.label>
+  
+  <!-- EN: sighted -->
+  <Blindness_Respected_NonBlind_Social.stages.sighted.label>sáng mắt</Blindness_Respected_NonBlind_Social.stages.sighted.label>
+  
+  <!-- EN: blind -->
+  <Blindness_Sublime_Blind.stages.blind.label>mù lòa</Blindness_Sublime_Blind.stages.blind.label>
+  <!-- EN: I am free to explore the depths of my mind and the true reality without my sight limiting me. -->
+  <Blindness_Sublime_Blind.stages.blind.description>Tôi được tự do khám phá chiều sâu tâm trí và thực tại chân chính mà không còn bị thị giác giới hạn nữa.</Blindness_Sublime_Blind.stages.blind.description>
+  
+  <!-- EN: blind -->
+  <Blindness_Sublime_Blind_Social.stages.blind.label>mù lòa</Blindness_Sublime_Blind_Social.stages.blind.label>
+  
+  <!-- EN: half-blind -->
+  <Blindness_Sublime_HalfBlind.stages.halfblind.label>mù nửa phần</Blindness_Sublime_HalfBlind.stages.halfblind.label>
+  <!-- EN: I am on the verge of true enlightenment through blindness. -->
+  <Blindness_Sublime_HalfBlind.stages.halfblind.description>Tôi sắp chạm tới sự giác ngộ thực sự thông qua sự mù lòa.</Blindness_Sublime_HalfBlind.stages.halfblind.description>
+  
+  <!-- EN: half-blind -->
+  <Blindness_Sublime_HalfBlind_Social.stages.halfblind.label>mù nửa phần</Blindness_Sublime_HalfBlind_Social.stages.halfblind.label>
+  
+  <!-- EN: not blind -->
+  <Blindness_Sublime_NonBlind.stages.not_blind.label>chưa bị mù</Blindness_Sublime_NonBlind.stages.not_blind.label>
+  <!-- EN: I wish to be blind so much. I need these physical sights gone so I can touch the true reality. At a minimum, I should wear a blindfold. -->
+  <Blindness_Sublime_NonBlind.stages.not_blind.description>Tôi khao khát được mù đi biết nhường nào. Tôi cần xóa bỏ những hình ảnh vật lý này đi để có thể chạm tới thực tại chân chính. Ít nhất, tôi nên đeo một chiếc băng bịt mắt.</Blindness_Sublime_NonBlind.stages.not_blind.description>
+  
+  <!-- EN: sighted -->
+  <Blindness_Sublime_NonBlind_Social.stages.sighted.label>sáng mắt</Blindness_Sublime_NonBlind_Social.stages.sighted.label>
+  
+</LanguageData>

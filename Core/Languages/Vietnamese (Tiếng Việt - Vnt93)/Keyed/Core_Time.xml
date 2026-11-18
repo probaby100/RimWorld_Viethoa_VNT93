@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+<!-- EN: d -->
+  <LetterDay>ng</LetterDay>
+  <!-- EN: h -->
+  <LetterHour>g</LetterHour>
+  <!-- EN: m -->
+  <LetterMinute>p</LetterMinute>
+  <!-- EN: s -->
+  <LetterSecond>gy</LetterSecond>
+  <!-- EN: y -->
+  <LetterYear>n</LetterYear>
+
+  <!-- EN: AM -->
+  <AM>SA</AM>
+  <!-- EN: PM -->
+  <PM>CH</PM>
+
+  <!-- EN: days -->
+  <DaysLower>ngày</DaysLower>
+  <!-- EN: hours -->
+  <HoursLower>giờ</HoursLower>
+  <!-- EN: seconds -->
+  <SecondsLower>giây</SecondsLower>
+
+  <!-- EN: spring -->
+  <SeasonSpring>mùa xuân</SeasonSpring>
+  <!-- EN: summer -->
+  <SeasonSummer>mùa hạ</SeasonSummer>
+  <!-- EN: fall -->
+  <SeasonFall>mùa thu</SeasonFall>
+  <!-- EN: winter -->
+  <SeasonWinter>mùa đông</SeasonWinter>
+  <!-- EN: permanent summer -->
+  <SeasonPermanentSummer>hè quanh năm</SeasonPermanentSummer>
+  <!-- EN: permanent winter -->
+  <SeasonPermanentWinter>đông quanh năm</SeasonPermanentWinter>
+
+  <!-- EN: Aprimay -->
+  <QuadrumAprimay>Aprimay</QuadrumAprimay>
+  <!-- EN: Jugust -->
+  <QuadrumJugust>Jugust</QuadrumJugust>
+  <!-- EN: Septober -->
+  <QuadrumSeptober>Septober</QuadrumSeptober>
+  <!-- EN: Decembary -->
+  <QuadrumDecembary>Decembary</QuadrumDecembary>
+
+  <!-- EN: Apr -->
+  <QuadrumAprimay_Short>Apm</QuadrumAprimay_Short>
+  <!-- EN: Jug -->
+  <QuadrumJugust_Short>Jgs</QuadrumJugust_Short>
+  <!-- EN: Sep -->
+  <QuadrumSeptober_Short>Spt</QuadrumSeptober_Short>
+  <!-- EN: Dec -->
+  <QuadrumDecembary_Short>Dcb</QuadrumDecembary_Short>
+
+  <!-- EN: Born: {0} -->
+  <Born>Ngày sinh: {0}</Born>
+  <!-- EN: Chronological age: {0} years, {1} quadrums, {2} days -->
+  <AgeChronological>Tuổi thực tế: {0} năm, {1} quý, {2} ngày</AgeChronological>
+  <!-- EN: Biological age: {0} years, {1} quadrums, {2} days -->
+  <AgeBiological>Tuổi sinh học: {0} năm, {1} quý, {2} ngày</AgeBiological>
+
+  <!-- EN: 1 year -->
+  <Period1Year>1 năm</Period1Year>
+  <!-- EN: {0} years -->
+  <PeriodYears>{0} năm</PeriodYears>
+  <!-- EN: 1 quadrum -->
+  <Period1Quadrum>1 quý</Period1Quadrum>
+  <!-- EN: {0} quadrums -->
+  <PeriodQuadrums>{0} quý</PeriodQuadrums>
+  <!-- EN: 1 day -->
+  <Period1Day>1 ngày</Period1Day>
+  <!-- EN: {0} days -->
+  <PeriodDays>{0} ngày</PeriodDays>
+  <!-- EN: 1 hour -->
+  <Period1Hour>1 giờ</Period1Hour>
+  <!-- EN: {0} hours -->
+  <PeriodHours>{0} giờ</PeriodHours>
+  <!-- EN: 1 second -->
+  <Period1Second>1 giây</Period1Second>
+  <!-- EN: {0} seconds -->
+  <PeriodSeconds>{0} giây</PeriodSeconds>
+
+  <!-- EN: Started -->
+  <Started>Bắt đầu lúc</Started>
+  <!-- EN: Lasted -->
+  <Lasted>Kéo dài</Lasted>
+  <!-- EN: occurred {0} ago -->
+  <OccurredTimeAgo>xảy ra cách đây {0}</OccurredTimeAgo>
+  <!-- EN: {0} ago -->
+  <TimeAgo>{0} trước</TimeAgo>
+  
+</LanguageData>

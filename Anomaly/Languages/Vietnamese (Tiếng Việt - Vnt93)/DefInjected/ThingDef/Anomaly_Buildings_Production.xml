@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+<!-- EN: bioferrite harvester -->
+  <BioferriteHarvester.label>máy thu hoạch sắt sinh học</BioferriteHarvester.label>
+  <!-- EN: When placed near a holding platform, this device draws biomass from the held entity and converts it to bioferrite. The harvester creates more bioferrite than manual extraction.\n\nLarger entities generally produce more bioferrite. However, for most creatures, the process causes extreme discomfort, making the entity harder to contain.\n\nEach holding platform can only support one harvester; however, each harvester can connect to multiple platforms. -->
+  <BioferriteHarvester.description>Khi được đặt gần bệ giam giữ thực thể, thiết bị này sẽ rút sinh khối từ thực thể đang bị giam giữ và chuyển hóa thành sắt sinh học. Máy thu hoạch tạo ra nhiều sắt sinh học hơn so với việc chiết xuất thủ công.\n\nThực thể càng lớn nhìn chung càng tạo ra nhiều sắt sinh học. Tuy nhiên, đối với phần lớn sinh vật, quá trình này gây ra sự khó chịu cực độ, khiến thực thể khó bị kiềm giữ hơn.\n\nMỗi bệ giam giữ thực thể chỉ có thể hỗ trợ một máy thu hoạch; tuy nhiên, mỗi máy thu hoạch có thể kết nối với nhiều bệ giam giữ thực thể.</BioferriteHarvester.description>
+
+  <!-- EN: bioferrite shaper -->
+  <BioferriteShaper.label>bàn tạo hình sắt sinh học</BioferriteShaper.label>
+  <!-- EN: A work bench used to craft bioferrite products. This bench uses heat and electromagnetic stimulation to temporarily coax bioferrite into a pliable state, allowing a worker to shape it into complex shapes and combine it with other materials. -->
+  <BioferriteShaper.description>Một bàn làm việc dùng để chế tạo các sản phẩm từ sắt sinh học. Chiếc bàn này sử dụng nhiệt lượng và kích thích điện từ để tạm thời đưa sắt sinh học vào trạng thái dẻo mềm, giúp thợ chế tác dễ dàng tạo nên những hình dạng phức tạp và kết hợp nó với các vật liệu khác.</BioferriteShaper.description>
+
+  <!-- EN: serum lab -->
+  <SerumCentrifuge.label>bàn điều chế huyết thanh</SerumCentrifuge.label>
+  <!-- EN: A workbench that uses scavenged archotechnology to create single-use injectable serums. Serums produce diverse and exotic effects through the use of exotic archotech mechanites. -->
+  <SerumCentrifuge.description>Một bàn làm việc sử dụng công nghệ Archotech thu nhặt được để điều chế các loại huyết thanh tiêm dùng một lần. Các loại huyết thanh này tạo ra nhiều hiệu ứng đa dạng và kỳ lạ thông qua việc sử dụng những hạt nano Archotech dị biệt.</SerumCentrifuge.description>
+  
+</LanguageData>

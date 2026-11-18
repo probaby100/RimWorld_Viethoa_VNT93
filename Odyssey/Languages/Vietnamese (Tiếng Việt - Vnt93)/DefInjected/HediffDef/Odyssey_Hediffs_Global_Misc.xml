@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+<!-- EN: grav nausea -->
+  <GravNausea.label>buồn nôn trọng lực</GravNausea.label>
+  <!-- EN: Intense nausea caused by sudden acceleration or deceleration on a gravship. -->
+  <GravNausea.description>Cơn buồn nôn dữ dội do tăng tốc hoặc giảm tốc đột ngột trên tàu phản trọng lực.</GravNausea.description>
+  
+  <!-- EN: thrumbo roar -->
+  <ThrumboRoar.label>tiếng gầm Thrumbo</ThrumboRoar.label>
+  <!-- EN: This creature has been shaken by the powerful roar of a thrumbo. -->
+  <ThrumboRoar.description>Sinh vật này đã bị chấn động bởi tiếng gầm uy lực của thú Thrumbo.</ThrumboRoar.description>
+  
+  <!-- EN: vacuum exposure -->
+  <VacuumExposure.label>phơi nhiễm chân không</VacuumExposure.label>
+  <!-- EN: This creature is suffering a variety of negative effects caused by exposure to the vacuum of space, including hypoxia and decompression sickness. They will soon die unless they can get to a pressurized area. -->
+  <VacuumExposure.description>Sinh vật này đang chịu hàng loạt tác động tiêu cực do phơi nhiễm môi trường chân không ngoài không gian, bao gồm thiếu oxy và bệnh giảm áp. Họ sẽ sớm chết trừ khi kịp vào được một khu vực có áp suất.</VacuumExposure.description>
+  <!-- EN: initial -->
+  <VacuumExposure.stages.initial-0.label>ban đầu</VacuumExposure.stages.initial-0.label>
+  <!-- EN: initial -->
+  <VacuumExposure.stages.initial-1.label>ban đầu</VacuumExposure.stages.initial-1.label>
+  <!-- EN: mild -->
+  <VacuumExposure.stages.mild.label>nhẹ</VacuumExposure.stages.mild.label>
+  <!-- EN: moderate -->
+  <VacuumExposure.stages.moderate.label>vừa</VacuumExposure.stages.moderate.label>
+  <!-- EN: extreme -->
+  <VacuumExposure.stages.extreme.label>cực độ</VacuumExposure.stages.extreme.label>
+  
+  <!-- EN: volcanic ash -->
+  <VolcanicAsh.label>tro bụi núi lửa</VolcanicAsh.label>
+  <!-- EN: Ash from a volcanic eruption. -->
+  <VolcanicAsh.description>Tro bụi từ một vụ phun trào núi lửa.</VolcanicAsh.description>
+  
+  <!-- EN: war trumpet -->
+  <WarTrumpet.label>tiếng rống xung trận</WarTrumpet.label>
+  <!-- EN: This creature has been shaken by the powerful trumpeting of a mighty beast. -->
+  <WarTrumpet.description>Sinh vật này đã bị chấn động bởi tiếng rống đầy uy lực của một mãnh thú khổng lồ.</WarTrumpet.description>
+  
+</LanguageData>

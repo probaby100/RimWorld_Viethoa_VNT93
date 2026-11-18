@@ -1,0 +1,352 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+<!-- EN: Cancel -->
+  <DesignatorCancel>Hủy bỏ</DesignatorCancel>
+  <!-- EN: Cancel designated building, mining, hauling, harvesting, and all other designations. -->
+  <DesignatorCancelDesc>Hủy bỏ lệnh xây dựng, đào mỏ, khuân vác, thu hoạch và mọi chỉ định khác đã đặt.</DesignatorCancelDesc>
+
+  <!-- EN: Cut plants -->
+  <DesignatorCutPlants>Cắt bỏ cây</DesignatorCutPlants>
+  <!-- EN: Marks plants to be cut and destroyed. The plant will be completely removed, and any food or resource yield will be harvested. -->
+  <DesignatorCutPlantsDesc>Đánh dấu cây cần cắt bỏ và tiêu hủy. Cây sẽ bị dọn sạch hoàn toàn, đồng thời thu hoạch mọi thực phẩm hoặc tài nguyên thu được.</DesignatorCutPlantsDesc>
+
+  <!-- EN: Deconstruct -->
+  <DesignatorDeconstruct>Tháo dỡ</DesignatorDeconstruct>
+  <!-- EN: Deconstruct this and reclaim part of its resources. -->
+  <DesignatorDeconstructDesc>Tháo dỡ công trình này và thu hồi lại một phần tài nguyên.</DesignatorDeconstructDesc>
+
+  <!-- EN: Deconstruct conduit -->
+  <DesignatorDeconstructConduit>Tháo dây điện</DesignatorDeconstructConduit>
+  <!-- EN: Deconstruct power conduits and reclaim part of their resources. -->
+  <DesignatorDeconstructConduitDesc>Tháo dỡ dây dẫn điện và thu hồi lại một phần tài nguyên.</DesignatorDeconstructConduitDesc>
+
+  <!-- EN: Uninstall -->
+  <DesignatorUninstall>Gỡ bỏ</DesignatorUninstall>
+  <!-- EN: Uninstall this so it can be moved, sold, or installed somewhere else. -->
+  <DesignatorUninstallDesc>Gỡ đồ vật này ra để có thể di chuyển, đem bán hoặc lắp đặt ở chỗ khác.</DesignatorUninstallDesc>
+
+  <!-- EN: Extract tree -->
+  <DesignatorExtractTree>Bứng cây</DesignatorExtractTree>
+  <!-- EN: Extract this tree while keeping it alive so it can be replanted somewhere else. -->
+  <DesignatorExtractTreeDesc>Bứng cây này lên mà vẫn giữ sống để có thể trồng lại ở nơi khác.</DesignatorExtractTreeDesc>
+
+  <!-- EN: Harvest -->
+  <DesignatorHarvest>Thu hoạch</DesignatorHarvest>
+  <!-- EN: Marks plants to be harvested for their food or other products. -->
+  <DesignatorHarvestDesc>Đánh dấu cây trồng cần thu hoạch để lấy thực phẩm hoặc sản phẩm khác.</DesignatorHarvestDesc>
+
+  <!-- EN: Chop wood -->
+  <DesignatorHarvestWood>Đốn gỗ</DesignatorHarvestWood>
+  <!-- EN: Marks trees to be chopped down for wood. -->
+  <DesignatorHarvestWoodDesc>Đánh dấu cây cối cần đốn hạ để lấy gỗ.</DesignatorHarvestWoodDesc>
+
+  <!-- EN: Haul things -->
+  <DesignatorHaulThings>Khuân vác đồ</DesignatorHaulThings>
+  <!-- EN: Mark rock chunks and other items to be hauled to dumping areas. Not needed for things like food or corpses, which are always haulable. -->
+  <DesignatorHaulThingsDesc>Đánh dấu đá tảng và các vật phẩm khác cần khuân ra bãi chứa. Không cần dùng cho những thứ như thức ăn hay xác chết vì chúng luôn tự động được khuân.</DesignatorHaulThingsDesc>
+  <!-- EN: Can only designate haulable but non-always-hauled things (like rock chunks). -->
+  <MustHaulHaulables>Chỉ có thể chỉ định những vật có thể khuân được nhưng không tự động khuân (như đá tảng).</MustHaulHaulables>
+
+  <!-- EN: Hunt -->
+  <DesignatorHunt>Săn bắn</DesignatorHunt>
+  <!-- EN: Mark animals to be hunted by your hunters.\n\nOnly hunters with suitable ranged weapons will hunt. -->
+  <DesignatorHuntDesc>Đánh dấu động vật để thợ săn của bạn săn bắn.\n\nChỉ những thợ săn trang bị vũ khí tầm xa phù hợp mới đi săn.</DesignatorHuntDesc>
+
+  <!-- EN: Mine -->
+  <DesignatorMine>Đào mỏ</DesignatorMine>
+  <!-- EN: Designate areas of rock to be mined out. -->
+  <DesignatorMineDesc>Chỉ định các khu vực đất đá cần đào.</DesignatorMineDesc>
+
+  <!-- EN: Mine vein -->
+  <DesignatorMineVein>Đào theo mạch</DesignatorMineVein>
+  <!-- EN: Designate an area of rock to be mined. Colonists will continue to mine until all connected rock of the same type has been mined. -->
+  <DesignatorMineVeinDesc>Chỉ định một khu vực đá cần đào. Dân thuộc địa sẽ tiếp tục đào cho đến khi hết toàn bộ khối đá cùng loại nối liền nhau.</DesignatorMineVeinDesc>
+
+  <!-- EN: Smooth surface -->
+  <DesignatorSmoothSurface>Làm nhẵn bề mặt</DesignatorSmoothSurface>
+  <!-- EN: Designate rough stone terrain and walls to be smoothed. -->
+  <DesignatorSmoothSurfaceDesc>Chỉ định nền đá và tường đá thô cần mài nhẵn.</DesignatorSmoothSurfaceDesc>
+  <!-- EN: Smooth walls -->
+  <DesignatorSmoothWalls>Làm nhẵn tường</DesignatorSmoothWalls>
+  <!-- EN: Designate rough stone walls to be smoothed. -->
+  <DesignatorSmoothWallsDesc>Chỉ định tường đá thô cần mài nhẵn.</DesignatorSmoothWallsDesc>
+  <!-- EN: Smooth terrain -->
+  <DesignatorSmoothFloors>Làm nhẵn nền</DesignatorSmoothFloors>
+  <!-- EN: Designate rough stone terrain to be smoothed. -->
+  <DesignatorSmoothFloorsDesc>Chỉ định nền đá thô cần mài nhẵn.</DesignatorSmoothFloorsDesc>
+
+  <!-- EN: Plan -->
+  <DesignatorPlan>Quy hoạch</DesignatorPlan>
+  <!-- EN: Place planning designations. These don't do anything except help you plan future expansions.\n\nRight-click to hide or unhide all planning zones. -->
+  <DesignatorPlanDesc>Đặt dấu quy hoạch. Chúng không có tác dụng gì ngoài việc giúp bạn lên kế hoạch mở rộng về sau.\n\nNhấp chuột phải để ẩn hoặc hiện toàn bộ vùng quy hoạch.</DesignatorPlanDesc>
+
+  <!-- EN: Remove plans -->
+  <DesignatorPlanRemove>Xóa quy hoạch</DesignatorPlanRemove>
+  <!-- EN: Remove planning designations. -->
+  <DesignatorPlanRemoveDesc>Xóa bỏ các dấu quy hoạch.</DesignatorPlanRemoveDesc>
+
+  <!-- EN: Forbid -->
+  <DesignatorForbid>Cấm nhặt</DesignatorForbid>
+  <!-- EN: Mark items as forbidden. Colonists will not be able to interact with the designated items. -->
+  <DesignatorForbidDesc>Đánh dấu vật phẩm là cấm nhặt. Dân thuộc địa sẽ không thể tương tác với những vật phẩm đã đánh dấu.</DesignatorForbidDesc>
+
+  <!-- EN: Allow -->
+  <DesignatorUnforbid>Cho phép nhặt</DesignatorUnforbid>
+  <!-- EN: Mark items as not forbidden. Colonists will be able to interact with the designated items. -->
+  <DesignatorUnforbidDesc>Bỏ đánh dấu cấm nhặt đối với vật phẩm. Dân thuộc địa sẽ có thể tương tác với những vật phẩm đã đánh dấu.</DesignatorUnforbidDesc>
+
+  <!-- EN: Expand home area -->
+  <DesignatorAreaHomeExpand>Mở rộng vùng cư trú</DesignatorAreaHomeExpand>
+  <!-- EN: Colonists will repair buildings, clean floors, and extinguish fires only in the home area. -->
+  <DesignatorAreaHomeExpandDesc>Dân thuộc địa chỉ sửa chữa công trình, lau dọn sàn và dập lửa bên trong vùng cư trú.</DesignatorAreaHomeExpandDesc>
+<!-- EN: Clear home area -->
+  <DesignatorAreaHomeClear>Thu hẹp vùng cư trú</DesignatorAreaHomeClear>
+  <!-- EN: Removes a home area. Colonists will no longer clean, repair, or extinguish fires here. -->
+  <DesignatorAreaHomeClearDesc>Xóa bỏ vùng cư trú. Dân thuộc địa sẽ không còn lau dọn, sửa chữa hay dập lửa tại đây nữa.</DesignatorAreaHomeClearDesc>
+
+  <!-- EN: Build roof area -->
+  <DesignatorAreaBuildRoofExpand>Vùng lợp mái</DesignatorAreaBuildRoofExpand>
+  <!-- EN: Colonists will build roofs in this area. -->
+  <DesignatorAreaBuildRoofExpandDesc>Dân thuộc địa sẽ lợp mái trong khu vực này.</DesignatorAreaBuildRoofExpandDesc>
+
+  <!-- EN: Remove roof area -->
+  <DesignatorAreaNoRoofExpand>Vùng tháo mái</DesignatorAreaNoRoofExpand>
+  <!-- EN: Colonists will remove roofs in this area (except overhead mountain, which cannot be removed). -->
+  <DesignatorAreaNoRoofExpandDesc>Dân thuộc địa sẽ tháo bỏ mái che trong khu vực này (ngoại trừ nóc núi đá không thể tháo dỡ).</DesignatorAreaNoRoofExpandDesc>
+
+  <!-- EN: Ignore roof area -->
+  <DesignatorAreaIgnoreRoofExpand>Vùng bỏ qua mái</DesignatorAreaIgnoreRoofExpand>
+  <!-- EN: Colonists will ignore roofs in this area. -->
+  <DesignatorAreaIgnoreRoofExpandDesc>Dân thuộc địa sẽ bỏ qua mái che trong khu vực này.</DesignatorAreaIgnoreRoofExpandDesc>
+
+  <!-- EN: Snow removal area -->
+  <DesignatorAreaSnowClearExpand>Vùng dọn tuyết</DesignatorAreaSnowClearExpand>
+  <!-- EN: Create an area which colonists will try to keep clear of snow. -->
+  <DesignatorAreaSnowClearExpandDesc>Tạo một khu vực mà dân thuộc địa sẽ cố gắng giữ sạch tuyết.</DesignatorAreaSnowClearExpandDesc>
+  <!-- EN: Clear snow removal area -->
+  <DesignatorAreaSnowClearClear>Xóa vùng dọn tuyết</DesignatorAreaSnowClearClear>
+  <!-- EN: Removes a snow removal area. Colonists will no longer try to keep this area clear of snow. -->
+  <DesignatorAreaSnowClearClearDesc>Xóa bỏ vùng dọn tuyết. Dân thuộc địa sẽ không còn cố gắng dọn sạch tuyết ở khu vực này nữa.</DesignatorAreaSnowClearClearDesc>
+
+  <!-- EN: Expand allowed area -->
+  <DesignatorExpandAreaAllowed>Mở rộng vùng hoạt động</DesignatorExpandAreaAllowed>
+  <!-- EN: Expand an allowed area.\n\nAllowed areas are defined areas you can assign to colonists. Colonists will not accept work or fulfill their needs outside their allowed area. -->
+  <DesignatorExpandAreaAllowedDesc>Mở rộng một vùng hoạt động.\n\nVùng hoạt động là khu vực giới hạn mà bạn có thể gán cho dân thuộc địa. Dân thuộc địa sẽ không nhận việc hoặc đáp ứng nhu cầu của mình bên ngoài vùng hoạt động được chỉ định.</DesignatorExpandAreaAllowedDesc>
+  <!-- EN: Clear allowed area -->
+  <DesignatorClearAreaAllowed>Thu hẹp vùng hoạt động</DesignatorClearAreaAllowed>
+  <!-- EN: Clear cells from an allowed area.\n\nAllowed area are defined areas you can assign to colonists. Colonists will not accept work or fulfill their needs outside their allowed area. -->
+  <DesignatorClearAreaAllowedDesc>Xóa các ô khỏi một vùng hoạt động.\n\nVùng hoạt động là khu vực giới hạn mà bạn có thể gán cho dân thuộc địa. Dân thuộc địa sẽ không nhận việc hoặc đáp ứng nhu cầu của mình bên ngoài vùng hoạt động được chỉ định.</DesignatorClearAreaAllowedDesc>
+  <!-- EN: Manage areas... -->
+  <ManageAreas>Quản lý vùng...</ManageAreas>
+  <!-- EN: Manage auto-slaughter... -->
+  <ManageAutoSlaughter>Quản lý tự động giết mổ...</ManageAutoSlaughter>
+
+  <!-- EN: Create a zone where your colonists will try to grow a certain kind of plant. -->
+  <DesignatorGrowingZoneDesc>Tạo một khu vực nơi dân thuộc địa sẽ cố gắng trồng một loại cây nhất định.</DesignatorGrowingZoneDesc>
+
+  <!-- EN: Create a stockpile where your colonists will store resources.\nThis tool can also expand any existing stockpile. -->
+  <DesignatorZoneCreateStorageResourcesDesc>Tạo một bãi chứa đồ nơi dân thuộc địa sẽ cất giữ tài nguyên.\nCông cụ này cũng có thể mở rộng bất kỳ bãi chứa đồ nào hiện có.</DesignatorZoneCreateStorageResourcesDesc>
+
+  <!-- EN: Create a stockpile where your colonists will store junk.\nThis tool can also expand any existing stockpile. -->
+  <DesignatorZoneCreateStorageDumpingDesc>Tạo một bãi chứa đồ nơi dân thuộc địa sẽ cất giữ phế liệu.\nCông cụ này cũng có thể mở rộng bất kỳ bãi chứa đồ nào hiện có.</DesignatorZoneCreateStorageDumpingDesc>
+
+  <!-- EN: Shrink zones -->
+  <DesignatorZoneDelete>Thu hẹp vùng</DesignatorZoneDelete>
+  <!-- EN: Shrink zone -->
+  <DesignatorZoneDeleteSingular>Thu hẹp vùng</DesignatorZoneDeleteSingular>
+  <!-- EN: Remove zones, like stockpile zones or growing zones. -->
+  <DesignatorZoneDeleteDesc>Xóa bỏ các vùng, chẳng hạn như bãi chứa đồ hoặc vùng trồng trọt.</DesignatorZoneDeleteDesc>
+
+  <!-- EN: Expand zone -->
+  <DesignatorZoneExpand>Mở rộng vùng</DesignatorZoneExpand>
+  
+  <!-- EN: Claim -->
+  <DesignatorClaim>Nhận chủ quyền</DesignatorClaim>
+  <!-- EN: Claim neutral structures for the colony, including ancient ruins and abandoned siege bases. Claimed structures can be repaired and maintained by your colonists. -->
+  <DesignatorClaimDesc>Nhận chủ quyền đối với các công trình trung lập cho thuộc địa, bao gồm tàn tích cổ và căn cứ vây hãm bị bỏ hoang. Các công trình đã nhận chủ quyền có thể được dân thuộc địa sửa chữa và bảo trì.</DesignatorClaimDesc>
+
+  <!-- EN: Remove floor -->
+  <DesignatorRemoveFloor>Gỡ sàn</DesignatorRemoveFloor>
+  <!-- EN: Remove floors to reveal the terrain underneath. -->
+  <DesignatorRemoveFloorDesc>Gỡ bỏ sàn để lộ ra địa hình bên dưới.</DesignatorRemoveFloorDesc>
+
+  <!-- EN: Remove bridge -->
+  <DesignatorRemoveBridge>Tháo cầu</DesignatorRemoveBridge>
+  <!-- EN: Deconstruct bridges to reclaim partial resources. -->
+  <DesignatorRemoveBridgeDesc>Tháo dỡ cầu để thu hồi lại một phần tài nguyên.</DesignatorRemoveBridgeDesc>
+
+  <!-- EN: Strip -->
+  <DesignatorStrip>Lột đồ</DesignatorStrip>
+  <!-- EN: Strip apparel from corpses and the wounded. -->
+  <DesignatorStripDesc>Lột quần áo từ xác chết và người bị thương.</DesignatorStripDesc>
+
+  <!-- EN: Open -->
+  <DesignatorOpen>Mở</DesignatorOpen>
+  <!-- EN: Open containers. -->
+  <DesignatorOpenDesc>Mở các thùng chứa.</DesignatorOpenDesc>
+  
+  <!-- EN: Eject fuel -->
+  <DesignatorEjectFuel>Xả nhiên liệu</DesignatorEjectFuel>
+  <!-- EN: Eject all contained fuel onto the ground. -->
+  <DesignatorEjectFuelDesc>Xả toàn bộ nhiên liệu chứa bên trong xuống mặt đất.</DesignatorEjectFuelDesc>
+
+  <!-- EN: Slaughter -->
+  <DesignatorSlaughter>Giết mổ</DesignatorSlaughter>
+  <!-- EN: Slaughter a tame animal. -->
+  <DesignatorSlaughterDesc>Giết mổ một vật nuôi đã thuần hóa.</DesignatorSlaughterDesc>
+
+  <!-- EN: Tame -->
+  <DesignatorTame>Thuần hóa</DesignatorTame>
+  <!-- EN: Tame a wild animal. -->
+  <DesignatorTameDesc>Thuần hóa một động vật hoang dã.</DesignatorTameDesc>
+<!-- EN: Scaria infected animals can't be tamed. -->
+  <CantTameScaria>Không thể thuần hóa động vật nhiễm bệnh điên Scaria.</CantTameScaria>
+
+  <!-- EN: Release to wild -->
+  <DesignatorReleaseAnimalToWild>Thả về tự nhiên</DesignatorReleaseAnimalToWild>
+  <!-- EN: Release an animal back into the wild. -->
+  <DesignatorReleaseAnimalToWildDesc>Thả một vật nuôi trở về môi trường hoang dã.</DesignatorReleaseAnimalToWildDesc>
+
+  <!-- EN: Study -->
+  <DesignatorStudy>Nghiên cứu</DesignatorStudy>
+  <!-- EN: Study this object to learn more about it. -->
+  <DesignatorStudyDesc>Nghiên cứu vật thể này để tìm hiểu thêm về nó.</DesignatorStudyDesc>
+
+  <!-- EN: Paint building... -->
+  <DesignatorPaintBuilding>Sơn công trình...</DesignatorPaintBuilding>
+  <!-- EN: Designate walls and buildings to be painted using dye from tinctoria plants, which you can grow. Only certain buildings can be painted. -->
+  <DesignatorPaintBuildingDesc>Chỉ định tường và công trình cần sơn bằng thuốc nhuộm từ cây tinctoria mà bạn có thể tự trồng. Chỉ một số công trình nhất định mới sơn được.</DesignatorPaintBuildingDesc>
+  <!-- EN: Paint floor... -->
+  <DesignatorPaintFloor>Sơn sàn...</DesignatorPaintFloor>
+  <!-- EN: Designate floors to be painted using dye from tinctoria plants, which you can grow. Only certain floors can be painted. -->
+  <DesignatorPaintFloorDesc>Chỉ định sàn nhà cần sơn bằng thuốc nhuộm từ cây tinctoria mà bạn có thể tự trồng. Chỉ một số loại sàn nhất định mới sơn được.</DesignatorPaintFloorDesc>
+
+  <!-- EN: Remove paint -->
+  <DesignatorRemovePaint>Tẩy sơn</DesignatorRemovePaint>
+  <!-- EN: Remove paint from walls, buildings, and floors. -->
+  <DesignatorRemovePaintDesc>Tẩy lớp sơn khỏi tường, công trình và sàn nhà.</DesignatorRemovePaintDesc>
+  <!-- EN: Remove floor paint -->
+  <DesignatorRemoveFloorPaint>Tẩy sơn sàn</DesignatorRemoveFloorPaint> 
+  <!-- EN: Remove paint from floors. -->
+  <DesignatorRemoveFloorPaintDesc>Tẩy lớp sơn khỏi sàn nhà.</DesignatorRemoveFloorPaintDesc> 
+  <!-- EN: Paint -->
+  <Paint>Sơn màu</Paint>
+  <!-- EN: Color -->
+  <Color>Màu sắc</Color>
+
+  <!-- EN: Color picker -->
+  <DesignatorEyedropper>Ống hút màu</DesignatorEyedropper>
+  <!-- EN: Grab existing color -->
+  <GrabExistingColor>Lấy màu có sẵn</GrabExistingColor>
+  <!-- EN: Grab a color from an existing building. -->
+  <DesignatorEyeDropperDesc_Paint>Lấy màu từ một công trình có sẵn.</DesignatorEyeDropperDesc_Paint>
+  <!-- EN: Grab a color from an existing carpet. -->
+  <DesignatorEyeDropperDesc_Carpet>Lấy màu từ một tấm thảm có sẵn.</DesignatorEyeDropperDesc_Carpet>
+  <!-- EN: Select a painted building. -->
+  <SelectAPaintedBuilding>Chọn một công trình đã sơn.</SelectAPaintedBuilding>
+  <!-- EN: Select colored carpet. -->
+  <SelectColoredFloor>Chọn thảm có màu.</SelectColoredFloor>
+  <!-- EN: Grab -->
+  <Grab>Lấy màu</Grab>
+  <!-- EN: Grabbed color -->
+  <GrabbedColor>Màu đã lấy</GrabbedColor>
+
+  <!-- EN: Expand plan -->
+  <DesignatorExpandPlan>Mở rộng quy hoạch</DesignatorExpandPlan>
+  <!-- EN: New plan -->
+  <NewPlan>Quy hoạch mới</NewPlan>
+  
+  <!-- EN: Shrink plan -->
+  <DesignatorPlanShrinkSingular>Thu hẹp quy hoạch</DesignatorPlanShrinkSingular>
+  <!-- EN: Remove plans. -->
+  <DesignatorPlanShrinkDesc>Xóa quy hoạch.</DesignatorPlanShrinkDesc>
+
+  <!-- Failure messages -->
+  <!-- EN: Unchosen material -->
+  <UnchosenStuff>Chưa chọn vật liệu</UnchosenStuff>
+  <!-- EN: Too close to map edge. -->
+  <TooCloseToMapEdge>Quá gần mép bản đồ.</TooCloseToMapEdge>
+  <!-- EN: Out of bounds. -->
+  <OutOfBounds>Nằm ngoài giới hạn.</OutOfBounds>
+  <!-- EN: Cannot place in undiscovered areas. -->
+  <CannotPlaceInUndiscovered>Không thể đặt ở khu vực chưa khám phá.</CannotPlaceInUndiscovered>
+  <!-- EN: Interaction spot is blocked by {1_labelShort}. -->
+  <InteractionSpotBlocked>Vị trí thao tác bị {1_labelShort} chắn mất.</InteractionSpotBlocked>
+  <!-- EN: Interaction spot is out of bounds. -->
+  <InteractionSpotOutOfBounds>Vị trí thao tác nằm ngoài giới hạn.</InteractionSpotOutOfBounds>
+  <!-- EN: Interaction spot will be blocked by {1_labelShort}. -->
+  <InteractionSpotWillBeBlocked>Vị trí thao tác sẽ bị {1_labelShort} chắn mất.</InteractionSpotWillBeBlocked>
+  <!-- EN: {0} would block {1}'s interaction spot. -->
+  <WouldBlockInteractionSpot>{0} sẽ chặn vị trí thao tác của {1}.</WouldBlockInteractionSpot>
+  <!-- EN: The terrain here is already {0}. -->
+  <TerrainIsAlready>Địa hình ở đây vốn đã là {0}.</TerrainIsAlready>
+  <!-- EN: There is already foundation here. -->
+  <FoundationAlreadyExists>Ở đây đã có nền móng rồi.</FoundationAlreadyExists>
+  <!-- EN: The existing terrain here cannot be removed. -->
+  <TerrainUnremovable>Địa hình hiện tại ở đây không thể gỡ bỏ.</TerrainUnremovable>
+  <!-- EN: The surface is already marked for smoothing. -->
+  <SurfaceBeingSmoothed>Bề mặt này đã được đánh dấu để làm nhẵn rồi.</SurfaceBeingSmoothed>
+  <!-- EN: Identical thing already exists here. -->
+  <IdenticalThingExists>Đã có vật giống hệt tồn tại ở đây.</IdenticalThingExists>
+  <!-- EN: Identical blueprint already exists here. -->
+  <IdenticalBlueprintExists>Đã có bản thiết kế giống hệt tồn tại ở đây.</IdenticalBlueprintExists>
+  <!-- EN: {0_label} cannot be built on this terrain. -->
+  <TerrainCannotSupport>Không thể xây {0_label} trên địa hình này.</TerrainCannotSupport>
+  <!-- EN: {0_label} requires terrain that supports: {1_label} -->
+  <TerrainCannotSupport_TerrainAffordance>{0_label} yêu cầu địa hình hỗ trợ: {1_label}</TerrainCannotSupport_TerrainAffordance>
+  <!-- EN: {0_label} (when made of {2_label}) requires terrain that supports: {1_label} -->
+  <TerrainCannotSupport_TerrainAffordanceFromStuff>{0_label} (khi làm từ {2_label}) yêu cầu địa hình hỗ trợ: {1_label}</TerrainCannotSupport_TerrainAffordanceFromStuff>
+  <!-- EN: Space already occupied. -->
+  <SpaceAlreadyOccupied>Không gian đã có vật chiếm chỗ.</SpaceAlreadyOccupied>
+<!-- EN: Space being smoothed. -->
+  <SpaceBeingSmoothed>Vị trí này đang được làm nhẵn.</SpaceBeingSmoothed>
+  <!-- EN: Must target a removable floor. -->
+  <TerrainMustBeRemovable>Phải chọn loại sàn có thể gỡ bỏ.</TerrainMustBeRemovable>
+  <!-- EN: The waterwheel must be on moving water. -->
+  <MustBeOnMovingWater>Guồng nước phải đặt trên dòng nước chảy.</MustBeOnMovingWater>
+  <!-- EN: Interaction spot will overlap with the interaction spot of {1_labelShort}. -->
+  <InteractionSpotWillOverlap>Vị trí thao tác sẽ chồng lấn với vị trí thao tác của {1_labelShort}.</InteractionSpotWillOverlap>
+  <!-- EN: Interaction spot overlaps with the interaction spot of {1_labelShort}. -->
+  <InteractionSpotOverlaps>Vị trí thao tác chồng lấn với vị trí thao tác của {1_labelShort}.</InteractionSpotOverlaps>
+  <!-- EN: Cannot place monument over: {0}. -->
+  <CannotPlaceMonumentOver>Không thể đặt đài tưởng niệm lên trên: {0}.</CannotPlaceMonumentOver>
+  <!-- EN: Cannot build on: {0}. -->
+  <CannotPlaceMonumentOnTerrain>Không thể xây trên: {0}.</CannotPlaceMonumentOnTerrain>
+  <!-- EN: Cannot place monument over: {0}. -->
+  <MonumentOverlapsBuilding>Không thể đặt đài tưởng niệm đè lên: {0}.</MonumentOverlapsBuilding>
+  <!-- EN: Monument cannot be placed adjacent to: {0}. -->
+  <MonumentAdjacentToBuilding>Không thể đặt đài tưởng niệm sát cạnh: {0}.</MonumentAdjacentToBuilding>
+  <!-- EN: Cannot be planted here -->
+  <CannotBePlantedHere>Không thể trồng ở đây</CannotBePlantedHere>
+  
+  <!-- Mouse attachments -->
+  <!-- EN: Expand {0} or\nCreate new {1} -->
+  <ExpandOrCreateZone>Mở rộng {0} hoặc\nTạo {1} mới</ExpandOrCreateZone>
+  <!-- EN: Create new {0} -->
+  <CreateNewZone>Tạo {0} mới</CreateNewZone>
+  
+  <!-- EN: Expand {0} or\nCreate new plan -->
+  <ExpandOrCreatePlan>Mở rộng {0} hoặc\nTạo quy hoạch mới</ExpandOrCreatePlan>
+  <!-- EN: Create new plan -->
+  <CreateNewPlan>Tạo quy hoạch mới</CreateNewPlan>
+  
+  <!-- Desc helpers -->
+  <!-- EN: Transmits power -->
+  <TransmitsPower>Truyền tải điện</TransmitsPower>
+  <!-- EN: Construction needed -->
+  <ConstructionNeeded>Cần Xây Dựng</ConstructionNeeded>
+  <!-- EN: None of your {0} have this skill. -->
+  <NoColonistWithSkillTip>Không có {0} nào của bạn có kỹ năng này.</NoColonistWithSkillTip>
+  <!-- EN: {0} needed -->
+  <SkillNeededForConstructing>Cần {0}</SkillNeededForConstructing>
+  <!-- EN: None of your {0} have all skills required. -->
+  <NoColonistWithAllSkillsForConstructing>Không có {0} nào của bạn có đủ toàn bộ kỹ năng yêu cầu.</NoColonistWithAllSkillsForConstructing>
+  <!-- EN: All of your {0} who have this skill are not assigned to {1}. -->
+  <AllColonistsWithSkillHaveDisabledConstructingTip>Tất cả {0} có kỹ năng này của bạn đều chưa được giao việc {1}.</AllColonistsWithSkillHaveDisabledConstructingTip>
+
+  <!-- EN: Extract skull -->
+  <DesignatorExtractSkull>Lấy hộp sọ</DesignatorExtractSkull>
+  <!-- EN: Extract the skull from a corpse. -->
+  <DesignatorExtractSkullDesc>Lấy hộp sọ ra khỏi một xác chết.</DesignatorExtractSkullDesc>
+
+</LanguageData>

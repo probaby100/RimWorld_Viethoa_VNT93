@@ -1,0 +1,96 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+<!-- EN: The remnants of the monolith which linked our world to the void lie broken. The twisted patterns that once writhed across its surface are now motionless. You can study the broken stones to gain further knowledge of the void phenomena. -->
+  <Disrupted.monolithDescription>Phần tàn tích của cột đá từng kết nối thế giới chúng ta với cõi Hư Không giờ nằm tan vỡ. Những hoa văn vặn xoắn từng uốn lượn khắp bề mặt nó nay đã bất động. Bạn có thể nghiên cứu những tảng đá vỡ này để thu thập thêm kiến thức về các hiện tượng Hư Không.</Disrupted.monolithDescription>
+  <!-- EN: collapsed monolith -->
+  <Disrupted.monolithLabel>cột đá sụp đổ</Disrupted.monolithLabel>
+  
+  <!-- EN: Level 4: Awakened -->
+  <Embraced.levelInspectText>Cấp 4: Đã thức tỉnh</Embraced.levelInspectText>
+  <!-- EN: void monolith -->
+  <Embraced.monolithLabel>cột đá Hư Không</Embraced.monolithLabel>
+  
+  <!-- EN: The void has awoken. The gate is open. The darkness of the void rushes into our reality, manifested from a vast mind of endless rage. -->
+  <Gleaming.extraQuestDescription>Cõi Hư Không đã thức tỉnh. Cánh cổng đã mở ra. Bóng tối của Hư Không đang tràn vào thực tại của chúng ta, hiện thân từ một tâm thức mênh mông mang cơn cuồng nộ vô tận.</Gleaming.extraQuestDescription>
+  <!-- EN: Level 4: Awakened -->
+  <Gleaming.levelInspectText>Cấp 4: Đã thức tỉnh</Gleaming.levelInspectText>
+  <!-- EN: void monolith -->
+  <Gleaming.monolithLabel>cột đá Hư Không</Gleaming.monolithLabel>
+  
+  <!-- EN: investigate {0} -->
+  <Inactive.activateFloatMenuText>điều tra {0}</Inactive.activateFloatMenuText>
+  <!-- EN: Send a colonist to investigate the monolith. -->
+  <Inactive.activateGizmoDescription>Cử một dân thuộc địa đến điều tra cột đá.</Inactive.activateGizmoDescription>
+  <!-- EN: investigate -->
+  <Inactive.activateGizmoText>điều tra</Inactive.activateGizmoText>
+  <!-- EN: Send a colonist to investigate the monolith. -->
+  <Inactive.activateQuestText>Cử một dân thuộc địa đến điều tra cột đá.</Inactive.activateQuestText>
+  <!-- EN: Twisting lines carved into the surface form a disturbing pattern. -->
+  <Inactive.levelInspectText>Những đường nét vặn xoắn khắc trên bề mặt tạo thành một hoa văn rợn người.</Inactive.levelInspectText>
+  <!-- EN: Can be investigated now. -->
+  <Inactive.monolithCanBeActivatedText>Hiện có thể điều tra.</Inactive.monolithCanBeActivatedText>
+  <!-- EN: fallen monolith -->
+  <Inactive.monolithLabel>cột đá gãy đổ</Inactive.monolithLabel>
+  <!-- EN: {PAWN_nameDef} has been sent to investigate the monolith. -->
+  <Inactive.pawnSentToActivateMessage>{PAWN_nameDef} đã được cử đi điều tra cột đá.</Inactive.pawnSentToActivateMessage>
+  
+  <!-- EN: Attuning the monolith -->
+  <Stirring.activatableLetterLabel>Đồng điệu cột đá</Stirring.activatableLetterLabel>
+  <!-- EN: You now have sufficient knowledge of void-related phenomena to attune the void monolith and further open its psychic conduit.\n\nThis will draw the attention of more dangerous anomalous entities. -->
+  <Stirring.activatableLetterText>Hiện tại bạn đã có đủ kiến thức về các hiện tượng liên quan đến Hư Không để đồng điệu với cột đá Hư Không và mở rộng hơn nữa kênh dẫn tâm linh của nó.\n\nViệc này sẽ thu hút sự chú ý của những thực thể dị thường nguy hiểm hơn.</Stirring.activatableLetterText>
+  <!-- EN: As the monolith twisted and changed, {PAWN_nameDef} was overcome with a horrifying vision. In an instant, {PAWN_pronoun} understood.\n\nThe monolith is a doorway, just barely cracked open now. Something dark beyond imagination stirs on the other side, seeping into our reality.\n\nTerrified but excited, {PAWN_nameDef} is convinced {PAWN_pronoun} can learn more if given the time to study the monolith.\n\n - Building category unlocked: Anomaly\n - Research tab unlocked: Anomaly\n - Entity codex unlocked\n - You can now study the monolith and other entities to gain Anomaly research.\n\n(*Gray)Note: You can adjust the percentage of major threats that will be Anomaly-related at any point in the storyteller settings.(/Gray) -->
+  <Stirring.activatedLetterText>Khi cột đá vặn xoắn và biến đổi, {PAWN_nameDef} bị choáng ngợp bởi một ảo ảnh kinh hoàng. Chỉ trong tích tắc, {PAWN_pronoun} đã thấu hiểu.\n\nCột đá là một cánh cửa, lúc này chỉ vừa hé mở một khe nhỏ. Một thứ gì đó tối tăm vượt ngoài sức tưởng tượng đang cựa quậy ở phía bên kia, rỉ thấm vào thực tại của chúng ta.\n\nVừa kinh hãi nhưng lại vừa phấn khích, {PAWN_nameDef} tin chắc rằng {PAWN_pronoun} có thể tìm hiểu thêm nếu được dành thời gian nghiên cứu cột đá.\n\n - Đã mở khóa hạng mục xây dựng: Dị thường\n - Đã mở khóa thẻ nghiên cứu: Dị thường\n - Đã mở khóa Sổ Tay Thực Thể Dị Thường\n - Giờ đây bạn có thể nghiên cứu cột đá và các thực thể khác để tích lũy tiến độ nghiên cứu Dị thường.\n\n(*Gray)Lưu ý: Bạn có thể điều chỉnh tỷ lệ phần trăm các mối đe dọa lớn liên quan đến Dị thường vào bất kỳ lúc nào trong phần cài đặt người kể chuyện.(/Gray)</Stirring.activatedLetterText>
+  <!-- EN: attune {0} -->
+  <Stirring.activateFloatMenuText>đồng điệu {0}</Stirring.activateFloatMenuText>
+  <!-- EN: Send a colonist to attune the monolith.\n\nThis will attract new and more dangerous entities. -->
+  <Stirring.activateGizmoDescription>Cử một dân thuộc địa đến đồng điệu với cột đá.\n\nViệc này sẽ thu hút thêm nhiều thực thể mới và nguy hiểm hơn.</Stirring.activateGizmoDescription>
+  <!-- EN: attune -->
+  <Stirring.activateGizmoText>đồng điệu</Stirring.activateGizmoText>
+  <!-- EN: Send a colonist to attune the monolith. -->
+  <Stirring.activateQuestText>Cử một dân thuộc địa đến đồng điệu với cột đá.</Stirring.activateQuestText>
+  <!-- EN: You've activated the monolith. It is a conduit for psychic energy, just barely cracked open now. A mind of incomprehensible horror stirs on the other side, and is now touching our world.\n\nThe monolith seems to be partly active, and there seems to be no way to shut it down. To learn more you must activate it further, which will require some special research. -->
+  <Stirring.extraQuestDescription>Bạn đã kích hoạt cột đá. Nó là một kênh dẫn năng lượng tâm linh, lúc này chỉ vừa hé mở một khe nhỏ. Một tâm thức mang nỗi kinh hoàng không thể lý giải đang cựa quậy ở phía bên kia, và giờ đây đang chạm tới thế giới của chúng ta.\n\nCột đá dường như mới chỉ kích hoạt một phần, và có vẻ như không có cách nào để tắt nó đi. Để tìm hiểu thêm, bạn phải kích hoạt nó sâu hơn nữa, việc này đòi hỏi phải hoàn thành một số dự án nghiên cứu đặc biệt.</Stirring.extraQuestDescription>
+  <!-- EN: Level 1: Intermittent psychic humming -->
+  <Stirring.levelInspectText>Cấp 1: Tiếng ngân tâm linh ngắt quãng</Stirring.levelInspectText>
+  <!-- EN: Can be attuned now. -->
+  <Stirring.monolithCanBeActivatedText>Hiện có thể đồng điệu.</Stirring.monolithCanBeActivatedText>
+  <!-- EN: void monolith -->
+  <Stirring.monolithLabel>cột đá Hư Không</Stirring.monolithLabel>
+  <!-- EN: {PAWN_nameDef} has been sent to attune the monolith. -->
+  <Stirring.pawnSentToActivateMessage>{PAWN_nameDef} đã được cử đi đồng điệu với cột đá.</Stirring.pawnSentToActivateMessage>
+  
+  <!-- EN: The sky darkens and a malevolent hum fills the air. The monolith has begun to awaken. Your actions have attracted the attention of something beyond human understanding.\n\nSoon, structures of the void will begin manifesting into this reality. Activate the arriving void structures to fully awaken the monolith.\n\nThe first wave will appear shortly. Prepare yourself. -->
+  <VoidAwakened.activatedLetterText>Bầu trời tối sầm lại và một tiếng ngân tà ác tràn ngập không trung. Cột đá đã bắt đầu thức tỉnh. Hành động của bạn đã thu hút sự chú ý của một thứ vượt quá tầm hiểu biết của loài người.\n\nChẳng bao lâu nữa, các cấu trúc của Hư Không sẽ bắt đầu hiển hiện vào thực tại này. Hãy kích hoạt những cấu trúc Hư Không vừa giáng xuống để đánh thức hoàn toàn cột đá.\n\nĐợt tấn công đầu tiên sẽ sớm xuất hiện. Hãy chuẩn bị sẵn sàng.</VoidAwakened.activatedLetterText>
+  <!-- EN: The void has awoken. The gate is open. The darkness of the void rushes into our reality, manifested from a vast mind of endless rage. -->
+  <VoidAwakened.extraQuestDescription>Cõi Hư Không đã thức tỉnh. Cánh cổng đã mở ra. Bóng tối của Hư Không đang tràn vào thực tại của chúng ta, hiện thân từ một tâm thức mênh mông mang cơn cuồng nộ vô tận.</VoidAwakened.extraQuestDescription>
+  <!-- EN: Level 3: Awakening -->
+  <VoidAwakened.levelInspectText>Cấp 3: Đang thức tỉnh</VoidAwakened.levelInspectText>
+  <!-- EN: void monolith -->
+  <VoidAwakened.monolithLabel>cột đá Hư Không</VoidAwakened.monolithLabel>
+  
+  <!-- EN: Awakening the monolith -->
+  <Waking.activatableLetterLabel>Đánh thức cột đá</Waking.activatableLetterLabel>
+  <!-- EN: You now have enough knowledge of dark phenomena to fully awaken the void monolith, opening a two-way conduit to the void.\n\nBe warned - once you begin awakening the void monolith, there is no going back. The process will shroud the region in unnatural darkness and manifest waves of horrifying entities.\n\nMake sure your colony is well-lit and well-prepared. -->
+  <Waking.activatableLetterText>Hiện tại bạn đã có đủ kiến thức về các hiện tượng hắc ám để đánh thức hoàn toàn cột đá Hư Không, mở ra một kênh dẫn hai chiều tới cõi Hư Không.\n\nHãy cảnh giác - một khi bạn bắt đầu đánh thức cột đá Hư Không, sẽ không thể quay đầu lại được nữa. Quá trình này sẽ bao phủ cả khu vực trong bóng tối dị thường và làm xuất hiện từng đợt các thực thể kinh hoàng.\n\nHãy đảm bảo khu thuộc địa của bạn được chiếu sáng đầy đủ và chuẩn bị kỹ lưỡng.</Waking.activatableLetterText>
+  <!-- EN: Attuning the monolith caused it to twist and grow once more. As it did, {PAWN_nameDef} caught a glimpse of what lurks beyond. {PAWN_pronoun} understood.\n\nThe monolith is a doorway, opened wider by your actions. On the other side, {PAWN_nameDef} sensed an inhuman intelligence of vast complexity and endless rage. The dark machine god is stirring, and its physical influence will grow.\n\n - New entities are now discoverable. -->
+  <Waking.activatedLetterText>Việc đồng điệu với cột đá khiến nó vặn xoắn và lớn thêm một lần nữa. Ngay lúc đó, {PAWN_nameDef} thoáng thấy được thứ đang ẩn nấp ở phía bên kia. {PAWN_pronoun} đã hiểu ra.\n\nCột đá là một cánh cửa, đang được mở rộng hơn bởi hành động của bạn. Ở phía bên kia, {PAWN_nameDef} cảm nhận được một trí tuệ phi nhân tính với sự phức tạp khôn lường và cơn cuồng nộ vô tận. Vị thần máy móc hắc ám đang cựa quậy, và tầm ảnh hưởng vật chất của nó sẽ ngày càng lớn mạnh.\n\n - Giờ đây đã có thể phát hiện thêm các thực thể mới.</Waking.activatedLetterText>
+  <!-- EN: awaken {0} -->
+  <Waking.activateFloatMenuText>đánh thức {0}</Waking.activateFloatMenuText>
+  <!-- EN: Send a colonist to wake the monolith. The psychic signature will be detectable for hundreds of miles and attract all manner of horrors. Make sure you are prepared.\n\nOnce fully awakened, the monolith will provide a direct link to the void. -->
+  <Waking.activateGizmoDescription>Cử một dân thuộc địa đến đánh thức cột đá. Tín hiệu tâm linh sẽ có thể bị dò thấy từ khoảng cách hàng trăm dặm và thu hút đủ mọi thứ kinh dị. Hãy đảm bảo bạn đã chuẩn bị sẵn sàng.\n\nMột khi được đánh thức hoàn toàn, cột đá sẽ tạo thành cầu nối trực tiếp tới cõi Hư Không.</Waking.activateGizmoDescription>
+  <!-- EN: awaken -->
+  <Waking.activateGizmoText>đánh thức</Waking.activateGizmoText>
+  <!-- EN: Send a colonist to awaken the monolith. -->
+  <Waking.activateQuestText>Cử một dân thuộc địa đến đánh thức cột đá.</Waking.activateQuestText>
+  <!-- EN: The monolith is a conduit to the void where a dark superintelligence processes endless vast dreams of rage and hate. You opened the conduit and it is now partially active. If you activate it further you can find a way to close it - or harness its power. -->
+  <Waking.extraQuestDescription>Cột đá là một kênh dẫn tới cõi Hư Không, nơi một siêu trí tuệ hắc ám đang dệt nên những giấc mơ mênh mông bất tận đầy căm thù và cuồng nộ. Bạn đã mở kênh dẫn và hiện nó đang kích hoạt một phần. Nếu kích hoạt nó sâu hơn, bạn có thể tìm ra cách đóng nó lại - hoặc khai thác sức mạnh của nó.</Waking.extraQuestDescription>
+  <!-- EN: Level 2: Pulsing with psychic energy -->
+  <Waking.levelInspectText>Cấp 2: Đập nhịp năng lượng tâm linh</Waking.levelInspectText>
+  <!-- EN: Can be awakened now. -->
+  <Waking.monolithCanBeActivatedText>Hiện có thể đánh thức.</Waking.monolithCanBeActivatedText>
+  <!-- EN: void monolith -->
+  <Waking.monolithLabel>cột đá Hư Không</Waking.monolithLabel>
+  <!-- EN: {PAWN_nameDef} has been sent to awaken the monolith. -->
+  <Waking.pawnSentToActivateMessage>{PAWN_nameDef} đã được cử đi đánh thức cột đá.</Waking.pawnSentToActivateMessage>
+  
+</LanguageData>

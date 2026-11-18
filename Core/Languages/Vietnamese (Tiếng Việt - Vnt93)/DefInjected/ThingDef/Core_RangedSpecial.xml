@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+<!-- EN: orbital bombardment targeter -->
+  <OrbitalTargeterBombardment.label>máy chỉ thị oanh tạc quỹ đạo</OrbitalTargeterBombardment.label>
+  <!-- EN: An ancient targeting apparatus for an orbital bombardment system. This unit designates a target and transmits the coordinates to a network of satellites, which then bombard the target area with kinetic impactors. This unit has been reprogrammed to accept unauthorized users, but once it is used, the network will detect the incursion and cut off the link permanently. -->
+  <OrbitalTargeterBombardment.description>Một thiết bị chỉ thị mục tiêu cổ đại dành cho hệ thống oanh tạc quỹ đạo. Thiết bị này xác định mục tiêu và truyền tọa độ tới một mạng lưới vệ tinh, sau đó các vệ tinh sẽ dội đầu đạn động năng xuống khu vực mục tiêu. Thiết bị này đã được lập trình lại để chấp nhận người dùng trái phép, nhưng một khi đã sử dụng, mạng lưới sẽ phát hiện sự xâm nhập và ngắt kết nối vĩnh viễn.</OrbitalTargeterBombardment.description>
+  <!-- EN: charge -->
+  <OrbitalTargeterBombardment.comps.CompApparelReloadable.chargeNoun>lượt nạp</OrbitalTargeterBombardment.comps.CompApparelReloadable.chargeNoun>
+  <!-- EN: on cooldown -->
+  <OrbitalTargeterBombardment.comps.CompApparelReloadable.cooldownGerund>đang hồi chiêu</OrbitalTargeterBombardment.comps.CompApparelReloadable.cooldownGerund>
+  <!-- EN: orbital bombardment targeter -->
+  <OrbitalTargeterBombardment.verbs.Verb_Bombardment.label>máy chỉ thị oanh tạc quỹ đạo</OrbitalTargeterBombardment.verbs.Verb_Bombardment.label>
+  
+  <!-- EN: orbital power beam targeter -->
+  <OrbitalTargeterPowerBeam.label>máy chỉ thị chùm tia năng lượng quỹ đạo</OrbitalTargeterPowerBeam.label>
+  <!-- EN: An ancient targeting unit for a network of power-collection satellites. Once aimed at a target, it directs ancient satellites to begin beaming power down in a massive column of electromagnetic energy. This power can safely be collected in a giant absorption dish. Since you have no absorption dish, you'll be aiming it at enemies, at which point the power column will turn the area into a thousand-degree inferno. This will last until the satellites detect the unsafe targeting, shut themselves down, and permanently deactivate the targeter. -->
+  <OrbitalTargeterPowerBeam.description>Một bộ chỉ thị mục tiêu cổ đại cho mạng lưới vệ tinh thu thập năng lượng. Khi nhắm vào một mục tiêu, nó điều hướng các vệ tinh cổ đại bắt đầu chiếu năng lượng xuống dưới dạng một cột năng lượng điện từ khổng lồ. Nguồn năng lượng này có thể được thu hồi an toàn bằng một đĩa hấp thụ khổng lồ. Vì bạn không có đĩa hấp thụ, bạn sẽ chĩa nó vào kẻ thù, khiến cột năng lượng biến khu vực đó thành một lò lửa nghìn độ. Quá trình này sẽ kéo dài cho đến khi các vệ tinh phát hiện việc nhắm bắn không an toàn, tự động tắt nguồn và vô hiệu hóa vĩnh viễn bộ chỉ thị.</OrbitalTargeterPowerBeam.description>
+  <!-- EN: charge -->
+  <OrbitalTargeterPowerBeam.comps.CompApparelReloadable.chargeNoun>lượt nạp</OrbitalTargeterPowerBeam.comps.CompApparelReloadable.chargeNoun>
+  <!-- EN: on cooldown -->
+  <OrbitalTargeterPowerBeam.comps.CompApparelReloadable.cooldownGerund>đang hồi chiêu</OrbitalTargeterPowerBeam.comps.CompApparelReloadable.cooldownGerund>
+  <!-- EN: orbital power beam targeter -->
+  <OrbitalTargeterPowerBeam.verbs.Verb_PowerBeam.label>máy chỉ thị chùm tia năng lượng quỹ đạo</OrbitalTargeterPowerBeam.verbs.Verb_PowerBeam.label>
+  
+  <!-- EN: tornado generator -->
+  <TornadoGenerator.label>máy tạo lốc xoáy</TornadoGenerator.label>
+  <!-- EN: An ancient control unit for a network of weather-control satellites. This device has had certain failsafes bypassed; it is capable of causing a massive air current disturbance, which will generate a tornado at a chosen location. The weather network will detect this unauthorized intrusion and lock out the device after use, but the tornado will be left to spend its energy normally. -->
+  <TornadoGenerator.description>Một bộ điều khiển cổ đại dành cho mạng lưới vệ tinh kiểm soát thời tiết. Thiết bị này đã bị vô hiệu hóa một số cơ chế an toàn; nó có khả năng gây ra nhiễu loạn luồng khí cực lớn, tạo nên một cơn lốc xoáy tại vị trí được chọn. Mạng lưới thời tiết sẽ phát hiện sự xâm nhập trái phép này và khóa thiết bị sau khi sử dụng, nhưng cơn lốc xoáy sẽ tiếp tục tự nhiên cho đến khi cạn kiệt năng lượng.</TornadoGenerator.description>
+  <!-- EN: charge -->
+  <TornadoGenerator.comps.CompApparelReloadable.chargeNoun>lượt nạp</TornadoGenerator.comps.CompApparelReloadable.chargeNoun>
+  <!-- EN: on cooldown -->
+  <TornadoGenerator.comps.CompApparelReloadable.cooldownGerund>đang hồi chiêu</TornadoGenerator.comps.CompApparelReloadable.cooldownGerund>
+  <!-- EN: tornado generator -->
+  <TornadoGenerator.verbs.Verb_Spawn.label>máy tạo lốc xoáy</TornadoGenerator.verbs.Verb_Spawn.label>
+  
+</LanguageData>

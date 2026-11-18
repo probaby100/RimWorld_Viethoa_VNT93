@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+<!-- EN: archotech arm -->
+  <ArchotechArm.label>cánh tay siêu công nghệ Archotech</ArchotechArm.label>
+  <!-- EN: An installed archotech arm. It's strong enough to crush a thick hardwood branch in its hand, and precise enough to write a sonnet on a grain of rice. It looks and feels like natural flesh, but it's harder to damage than plasteel. Even if it is harmed, it repairs itself over time. Its internal workings are a mystery to all human minds. -->
+  <ArchotechArm.description>Một cánh tay siêu công nghệ Archotech đã được cấy ghép. Nó đủ khỏe để bóp nát cả một cành cây gỗ cứng dày trong lòng bàn tay, nhưng cũng đủ tinh tế để viết trọn một bài thơ ngắn lên một hạt gạo. Bề ngoài và cảm giác giống hệt da thịt tự nhiên, nhưng còn bền chắc hơn cả thép nhựa. Ngay cả khi bị hư hại, nó vẫn tự phục hồi theo thời gian. Cơ chế hoạt động bên trong của nó là một bí ẩn đối với toàn thể trí tuệ nhân loại.</ArchotechArm.description>
+  <!-- EN: fist -->
+  <ArchotechArm.comps.HediffComp_VerbGiver.tools.fist.label>nắm đấm</ArchotechArm.comps.HediffComp_VerbGiver.tools.fist.label>
+  <!-- EN: an archotech arm -->
+  <ArchotechArm.labelNoun>một cánh tay siêu công nghệ Archotech</ArchotechArm.labelNoun>
+  
+  <!-- EN: archotech eye -->
+  <ArchotechEye.label>mắt siêu công nghệ Archotech</ArchotechEye.label>
+  <!-- EN: An installed archotech eye. It perceives every type of electromagnetic radiation, including radio waves, infrared, light, x-rays, and gamma rays. Its visual acuity is precise enough to read handwriting from twenty meters away. It can emit various wavelengths of radiation like a flashlight, and has an internal subpersona AI which helps highlight useful visual information. Its internal workings are a mystery to human minds. -->
+  <ArchotechEye.description>Một con mắt siêu công nghệ Archotech đã được cấy ghép. Nó cảm nhận được mọi dải bức xạ điện từ, bao gồm sóng vô tuyến, tia hồng ngoại, ánh sáng khả kiến, tia X và tia gamma. Độ sắc nét thị giác của nó đủ chuẩn xác để đọc chữ viết tay từ khoảng cách hai mươi mét. Nó có thể phát ra nhiều bước sóng bức xạ khác nhau như một chiếc đèn pin, và tích hợp bên trong một AI nhân cách phụ giúp làm nổi bật các thông tin thị giác hữu ích. Cơ chế hoạt động bên trong của nó là một bí ẩn đối với trí tuệ nhân loại.</ArchotechEye.description>
+  <!-- EN: an archotech eye -->
+  <ArchotechEye.labelNoun>một con mắt siêu công nghệ Archotech</ArchotechEye.labelNoun>
+  
+  <!-- EN: archotech leg -->
+  <ArchotechLeg.label>chân siêu công nghệ Archotech</ArchotechLeg.label>
+  <!-- EN: An installed archotech leg. It looks and feels like natural flesh, but a pair of these can move the user as fast as a decent car, and it's harder to damage than plasteel. Even if it is harmed, it repairs itself over time. Its internal workings are a mystery to all human minds. -->
+  <ArchotechLeg.description>Một chiếc chân siêu công nghệ Archotech đã được cấy ghép. Bề ngoài và cảm giác giống hệt da thịt tự nhiên, nhưng một cặp chân như thế này có thể giúp người dùng di chuyển nhanh ngang một chiếc ô tô tốt, và nó còn khó bị hư hại hơn cả thép nhựa. Ngay cả khi bị hư hại, nó vẫn tự phục hồi theo thời gian. Cơ chế hoạt động bên trong của nó là một bí ẩn đối với toàn thể trí tuệ nhân loại.</ArchotechLeg.description>
+  <!-- EN: an archotech leg -->
+  <ArchotechLeg.labelNoun>một chiếc chân siêu công nghệ Archotech</ArchotechLeg.labelNoun>
+  
+</LanguageData>

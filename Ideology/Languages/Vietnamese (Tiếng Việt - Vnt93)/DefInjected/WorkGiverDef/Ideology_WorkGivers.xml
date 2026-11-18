@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+<!-- EN: change dryad types -->
+  <ChangeTreeMode.label>đổi loại Dryad</ChangeTreeMode.label>
+  <!-- EN: changing dryad caste for -->
+  <ChangeTreeMode.gerund>đổi giống Dryad cho</ChangeTreeMode.gerund>
+  <!-- EN: change dryad caste for -->
+  <ChangeTreeMode.verb>đổi giống Dryad cho</ChangeTreeMode.verb>
+  
+  <!-- EN: convert prisoners -->
+  <ConvertPrisoner.label>cải đạo tù nhân</ConvertPrisoner.label>
+  <!-- EN: converting -->
+  <ConvertPrisoner.gerund>cải đạo</ConvertPrisoner.gerund>
+  <!-- EN: convert -->
+  <ConvertPrisoner.verb>cải đạo</ConvertPrisoner.verb>
+  
+  <!-- EN: emancipate slaves -->
+  <EmancipateSlave.label>giải phóng nô lệ</EmancipateSlave.label>
+  <!-- EN: emancipating -->
+  <EmancipateSlave.gerund>giải phóng</EmancipateSlave.gerund>
+  <!-- EN: emancipate -->
+  <EmancipateSlave.verb>giải phóng</EmancipateSlave.verb>
+  
+  <!-- EN: enslave prisoners -->
+  <EnslavePrisoner.label>bắt tù nhân làm nô lệ</EnslavePrisoner.label>
+  <!-- EN: enslaving -->
+  <EnslavePrisoner.gerund>bắt làm nô lệ</EnslavePrisoner.gerund>
+  <!-- EN: enslave -->
+  <EnslavePrisoner.verb>bắt làm nô lệ</EnslavePrisoner.verb>
+  
+  <!-- EN: execute prisoners -->
+  <ExecuteSlave.label>hành quyết tù nhân</ExecuteSlave.label>
+  <!-- EN: executing -->
+  <ExecuteSlave.gerund>hành quyết</ExecuteSlave.gerund>
+  <!-- EN: execute -->
+  <ExecuteSlave.verb>hành quyết</ExecuteSlave.verb>
+  
+  <!-- EN: carry to biosculpter pod -->
+  <HaulToBiosculpterPod.label>đưa vào buồng tái tạo sinh học</HaulToBiosculpterPod.label>
+  <!-- EN: filling -->
+  <HaulToBiosculpterPod.gerund>nạp vào</HaulToBiosculpterPod.gerund>
+  <!-- EN: fill -->
+  <HaulToBiosculpterPod.verb>nạp vào</HaulToBiosculpterPod.verb>
+  
+  <!-- EN: imprison slaves -->
+  <ImprisonSlave.label>bắt giam nô lệ</ImprisonSlave.label>
+  <!-- EN: imprisoning -->
+  <ImprisonSlave.gerund>bắt giam</ImprisonSlave.gerund>
+  <!-- EN: imprison -->
+  <ImprisonSlave.verb>bắt giam</ImprisonSlave.verb>
+  
+  <!-- EN: prune Gauranlen trees -->
+  <PruneGauranlenTree.label>cắt tỉa cây cộng sinh Gauranlen</PruneGauranlenTree.label>
+  <!-- EN: pruning -->
+  <PruneGauranlenTree.gerund>cắt tỉa</PruneGauranlenTree.gerund>
+  <!-- EN: prune -->
+  <PruneGauranlenTree.verb>cắt tỉa</PruneGauranlenTree.verb>
+  
+  <!-- EN: suppress slaves -->
+  <SuppressSlave.label>đàn áp nô lệ</SuppressSlave.label>
+  <!-- EN: suppressing -->
+  <SuppressSlave.gerund>đàn áp</SuppressSlave.gerund>
+  <!-- EN: suppress -->
+  <SuppressSlave.verb>đàn áp</SuppressSlave.verb>
+  
+</LanguageData>

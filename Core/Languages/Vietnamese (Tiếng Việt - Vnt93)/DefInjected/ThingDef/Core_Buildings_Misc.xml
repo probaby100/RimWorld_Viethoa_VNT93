@@ -1,0 +1,140 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+<!-- EN: ancient cryptosleep casket -->
+  <AncientCryptosleepCasket.label>kén ngủ đông cổ đại</AncientCryptosleepCasket.label>
+  <!-- EN: This cryptosleep casket looks like it has been here for a very long time. Who knows what it might contain? -->
+  <AncientCryptosleepCasket.description>Chiếc kén ngủ đông này trông như đã nằm ở đây từ rất lâu rồi. Ai mà biết bên trong nó có thể chứa thứ gì?</AncientCryptosleepCasket.description>
+  
+  <!-- EN: caravan hitching spot -->
+  <CaravanPackingSpot.label>cọc buộc đoàn lữ hành</CaravanPackingSpot.label>
+  <!-- EN: Designates a spot for hitching animals and forming caravans. Colonists will hitch animals here while loading a caravan. You can also use these during encounters away from home to keep animals from wandering. -->
+  <CaravanPackingSpot.description>Chỉ định một vị trí để buộc động vật và lập đoàn lữ hành. Dân thuộc địa sẽ buộc động vật tại đây trong lúc chất hàng cho đoàn lữ hành. Bạn cũng có thể dùng thứ này trong các cuộc chạm trán xa nhà để giữ cho động vật không đi lang thang.</CaravanPackingSpot.description>
+  
+  <!-- EN: cave exit -->
+  <CaveExit.label>lối ra hang động</CaveExit.label>
+  <!-- EN: A rope line which links to the surface above. -->
+  <CaveExit.description>Một đường dây thừng nối lên mặt đất phía trên.</CaveExit.description>
+  
+  <!-- EN: comms console -->
+  <CommsConsole.label>bàn liên lạc viễn thông</CommsConsole.label>
+  <!-- EN: Allows radio contact with other factions and orbital traders. -->
+  <CommsConsole.description>Cho phép liên lạc vô tuyến với các phe phái khác và thương nhân quỹ đạo.</CommsConsole.description>
+  <!-- EN: Summon diabolus threat -->
+  <CommsConsole.comps.CompUsable.useLabel>Triệu hồi mối đe dọa siêu cơ giới Diabolus</CommsConsole.comps.CompUsable.useLabel>
+  
+  <!-- EN: crater -->
+  <CraterLarge.label>hố va chạm</CraterLarge.label>
+  <!-- EN: A small pit formed by a powerful impact or explosion. -->
+  <CraterLarge.description>Một hố nhỏ hình thành từ một vụ va chạm hoặc vụ nổ mạnh.</CraterLarge.description>
+  
+  <!-- EN: crater -->
+  <CraterMedium.label>hố va chạm</CraterMedium.label>
+  <!-- EN: A small pit formed by a powerful impact or explosion. -->
+  <CraterMedium.description>Một hố nhỏ hình thành từ một vụ va chạm hoặc vụ nổ mạnh.</CraterMedium.description>
+  
+  <!-- EN: crater -->
+  <CraterSmall.label>hố va chạm</CraterSmall.label>
+  <!-- EN: A small pit formed by a powerful impact or explosion. -->
+  <CraterSmall.description>Một hố nhỏ hình thành từ một vụ va chạm hoặc vụ nổ mạnh.</CraterSmall.description>
+  
+  <!-- EN: cryptosleep casket -->
+  <CryptosleepCasket.label>kén ngủ đông</CryptosleepCasket.label>
+  <!-- EN: A self-powered sarcophagus designed to keep a person in a state of suspended animation for many years. -->
+  <CryptosleepCasket.description>Một chiếc quách tự cấp nguồn được thiết kế để giữ một người ở trạng thái đình chỉ sinh học trong nhiều năm.</CryptosleepCasket.description>
+  
+  <!-- EN: delayed effecter spawner -->
+  <DelayedEffecterSpawner.label>bộ tạo hiệu ứng trễ</DelayedEffecterSpawner.label>
+  
+  <!-- EN: egg box -->
+  <EggBox.label>hộp đựng trứng</EggBox.label>
+  <!-- EN: A box with soft material made to hold eggs. Egg-laying animals will lay eggs in egg boxes if they can. Your haulers will take all the eggs out only when the box is full, to save time. The box also protects eggs from deteriorating outdoors, though it does not protect from temperature damage. -->
+  <EggBox.description>Một chiếc hộp lót vật liệu mềm dùng để đựng trứng. Các loài động vật đẻ trứng sẽ đẻ vào hộp đựng trứng nếu có thể. Người khuân vác của bạn sẽ chỉ lấy toàn bộ trứng ra khi hộp đã đầy để tiết kiệm thời gian. Hộp cũng bảo vệ trứng khỏi bị xuống cấp khi ở ngoài trời, dù không bảo vệ khỏi hư hại do nhiệt độ.</EggBox.description>
+  
+  <!-- EN: firefoam popper -->
+  <FirefoamPopper.label>thiết bị phun bọt chữa cháy</FirefoamPopper.label>
+  <!-- EN: When it detects fire, this safety device pops and sprays a fire-retardant foam in a circular field around itself. Can also be triggered manually. -->
+  <FirefoamPopper.description>Khi phát hiện lửa, thiết bị an toàn này sẽ bật mở và phun lớp bọt chống cháy theo vùng tròn xung quanh nó. Cũng có thể kích hoạt thủ công.</FirefoamPopper.description>
+  <!-- EN: Trigger {0_label} -->
+  <FirefoamPopper.comps.CompUsable.useLabel>Kích hoạt {0_label}</FirefoamPopper.comps.CompUsable.useLabel>
+  
+  <!-- EN: grave -->
+  <Grave.label>ngôi mộ</Grave.label>
+  <!-- EN: A decent final resting place. Colonists will visit full graves to gain meditative joy. -->
+  <Grave.description>Một nơi yên nghỉ cuối cùng tươm tất. Dân thuộc địa sẽ đến viếng những ngôi mộ có người an táng để tìm niềm vui tĩnh tâm.</Grave.description>
+  
+  <!-- EN: ground-penetrating scanner -->
+  <GroundPenetratingScanner.label>máy quét xuyên đất</GroundPenetratingScanner.label>
+  <!-- EN: A sensor unit used by researchers to search for buried resources. The chance to find a resource depends on the operator's research ability. It consumes a lot of electricity. If you find a buried resource, you'll need to use deep drills to extract it. It doesn't work under a roof. -->
+  <GroundPenetratingScanner.description>Một thiết bị cảm biến được các nhà nghiên cứu sử dụng để tìm kiếm tài nguyên chôn vùi dưới lòng đất. Cơ hội tìm thấy tài nguyên phụ thuộc vào năng lực nghiên cứu của người vận hành. Thiết bị này tiêu thụ rất nhiều điện năng. Nếu bạn tìm thấy một nguồn tài nguyên chôn vùi, bạn sẽ cần sử dụng máy khoan sâu để khai thác. Thiết bị không hoạt động dưới mái che.</GroundPenetratingScanner.description>
+  
+  <!-- EN: long-range mineral scanner -->
+  <LongRangeMineralScanner.label>máy quét khoáng sản tầm xa</LongRangeMineralScanner.label>
+  <!-- EN: A lateral sensor unit used by researchers to detect a specific type of mineral across the planet. The chance to find a resource depends on the operator's research ability. This sensor can be tuned to target a specific resource type. It consumes a lot of electricity. If you find a resource, you'll need to travel to collect it. -->
+  <LongRangeMineralScanner.description>Một thiết bị cảm biến ngang được các nhà nghiên cứu sử dụng để phát hiện một loại khoáng sản cụ thể trên khắp hành tinh. Cơ hội tìm thấy tài nguyên phụ thuộc vào năng lực nghiên cứu của người vận hành. Cảm biến này có thể được tinh chỉnh để nhắm tới một loại tài nguyên cụ thể. Thiết bị này tiêu thụ rất nhiều điện năng. Nếu bạn tìm thấy một nguồn tài nguyên, bạn sẽ cần di chuyển đến đó để thu thập.</LongRangeMineralScanner.description>
+  
+  <!-- EN: marriage spot -->
+  <MarriageSpot.label>điểm tổ chức hôn lễ</MarriageSpot.label>
+  <!-- EN: Designates a spot where marriage ceremonies will take place. Spectators can watch from either side. -->
+  <MarriageSpot.description>Chỉ định một vị trí nơi nghi lễ kết hôn sẽ diễn ra. Người tham dự có thể đứng xem từ cả hai bên.</MarriageSpot.description>
+  
+  <!-- EN: moisture pump -->
+  <MoisturePump.label>máy bơm hút ẩm</MoisturePump.label>
+  <!-- EN: Very slowly equalizes moisture in nearby terrain, converting marshes or shallow water into dry ground, and soft sand into normal sand. Does not affect deep water. -->
+  <MoisturePump.description>Rất chậm rãi cân bằng độ ẩm ở địa hình xung quanh, biến đầm lầy hoặc vùng nước nông thành đất khô, và cát mềm thành cát thường. Không tác động tới vùng nước sâu.</MoisturePump.description>
+  
+  <!-- EN: multi-analyzer -->
+  <MultiAnalyzer.label>máy phân tích đa năng</MultiAnalyzer.label>
+  <!-- EN: Increases research speed when placed near hi-tech research bench and unlocks new research projects. Each research bench can only use one multi-analyzer. -->
+  <MultiAnalyzer.description>Tăng tốc độ nghiên cứu khi đặt gần bàn nghiên cứu công nghệ cao và mở khóa các dự án nghiên cứu mới. Mỗi bàn nghiên cứu chỉ có thể sử dụng một máy phân tích đa năng.</MultiAnalyzer.description>
+  
+  <!-- EN: orbital trade beacon -->
+  <OrbitalTradeBeacon.label>cột tín hiệu giao thương quỹ đạo</OrbitalTradeBeacon.label>
+  <!-- EN: Required for orbital trading. You can only sell goods to orbital traders if they're near an orbital trade beacon. Can be placed indoors. -->
+  <OrbitalTradeBeacon.description>Cần thiết cho việc giao thương quỹ đạo. Bạn chỉ có thể bán hàng hóa cho thương nhân quỹ đạo nếu hàng hóa nằm gần một cột tín hiệu giao thương quỹ đạo. Có thể đặt ở trong nhà.</OrbitalTradeBeacon.description>
+  
+  <!-- EN: party spot -->
+  <PartySpot.label>điểm tổ chức tiệc</PartySpot.label>
+  <!-- EN: Designates a spot for throwing parties. -->
+  <PartySpot.description>Chỉ định một vị trí để tổ chức tiệc tùng.</PartySpot.description>
+  
+  <!-- EN: pen marker -->
+  <PenMarker.label>biển chuồng thú</PenMarker.label>
+  <!-- EN: A post with a sign designating an animal pen. It must be placed in an area enclosed by fences, barricades, walls, and doors. You can assign each pen marker a set of animals to accept, and handlers will bring animals to an appropriate pen. -->
+  <PenMarker.description>Một chiếc cọc gắn biển báo dùng để chỉ định một chuồng thú. Nó phải được đặt trong một khu vực khép kín bởi hàng rào, ụ chắn, tường và cửa. Bạn có thể thiết lập cho mỗi biển chuồng thú danh sách các loài động vật được phép nhận, và người thuần thú sẽ đưa động vật tới chuồng phù hợp.</PenMarker.description>
+  
+  <!-- EN: pod launcher -->
+  <PodLauncher.label>bệ phóng kén vận tải</PodLauncher.label>
+  <!-- EN: A fueling port for launching one transport pod. Pod launchers can launch as a group - but the launchers must be placed adjacent to each other. -->
+  <PodLauncher.description>Một cổng tiếp nhiên liệu để phóng một kén vận tải phóng đi. Các bệ phóng kén có thể phóng theo nhóm - nhưng các bệ phóng phải được đặt sát cạnh nhau.</PodLauncher.description>
+  
+  <!-- EN: sarcophagus -->
+  <Sarcophagus.label>quan tài chạm khắc</Sarcophagus.label>
+  <!-- EN: An ornamented burial receptacle for the honored dead. -->
+  <Sarcophagus.description>Một chiếc quan tài được trang trí công phu dành cho những người đã khuất được tôn kính.</Sarcophagus.description>
+  
+  <!-- EN: grand stele -->
+  <SteleGrand.label>bia tưởng niệm đồ sộ</SteleGrand.label>
+  <!-- EN: A towering slab with extensive engravings on the sides. Steles have been used since ancient times to memorialize individuals, battles, and other important events. -->
+  <SteleGrand.description>Một phiến trụ cao vút với những nét chạm khắc dày đặc ở các mặt bên. Bia tưởng niệm đã được sử dụng từ thời cổ đại để tưởng nhớ các cá nhân, trận chiến và những sự kiện quan trọng khác.</SteleGrand.description>
+  
+  <!-- EN: large stele -->
+  <SteleLarge.label>bia tưởng niệm lớn</SteleLarge.label>
+  <!-- EN: A tall, thick slab with engravings on the sides. Steles have been used since ancient times to memorialize individuals, battles, and other important events. -->
+  <SteleLarge.description>Một phiến trụ cao, dày với những nét chạm khắc ở các mặt bên. Bia tưởng niệm đã được sử dụng từ thời cổ đại để tưởng nhớ các cá nhân, trận chiến và những sự kiện quan trọng khác.</SteleLarge.description>
+  
+  <!-- EN: tool cabinet -->
+  <ToolCabinet.label>tủ dụng cụ</ToolCabinet.label>
+  <!-- EN: Increases work speed when placed near a workbench. One workbench can use up to two tool cabinets. -->
+  <ToolCabinet.description>Tăng tốc độ làm việc khi đặt gần bàn chế tạo. Một bàn chế tạo có thể sử dụng tối đa hai tủ dụng cụ.</ToolCabinet.description>
+  
+  <!-- EN: transport pod -->
+  <TransportPod.label>kén vận tải phóng đi</TransportPod.label>
+  <!-- EN: A launchable cargo pod capable of carrying people, items, or animals. Can be used for sending gifts, transporting people or supplies, surprise attacks, or reinforcing battles. -->
+  <TransportPod.description>Một khoang chở hàng có thể phóng đi, đủ khả năng chở người, vật phẩm hoặc động vật. Có thể dùng để gửi quà, vận chuyển người hoặc nhu yếu phẩm, tập kích bất ngờ hoặc chi viện cho các trận chiến.</TransportPod.description>
+  
+  <!-- EN: vitals monitor -->
+  <VitalsMonitor.label>máy theo dõi sinh hiệu</VitalsMonitor.label>
+  <!-- EN: Increases medical tend quality, surgery success chance, and immunity gain speed when placed directly adjacent to a hospital bed. Only works for hospital beds - normal beds will not benefit. Attaching more than one vitals monitor to the same bed will have no effect. -->
+  <VitalsMonitor.description>Tăng chất lượng chăm sóc y tế, tỷ lệ phẫu thuật thành công và tốc độ tạo miễn dịch khi đặt ngay sát cạnh một chiếc giường bệnh. Chỉ có tác dụng với giường bệnh - giường thông thường sẽ không nhận được lợi ích. Gắn nhiều hơn một máy theo dõi sinh hiệu vào cùng một chiếc giường sẽ không có tác dụng.</VitalsMonitor.description>
+  
+</LanguageData>

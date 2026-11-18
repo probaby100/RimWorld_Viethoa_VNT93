@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+<!-- EN: legionary -->
+  <Mech_Legionary.label>cơ giới khiên chắn</Mech_Legionary.label>
+  <!-- EN: A combat support mechanoid with a wide-range bullet shield and mid-range needle gun. Designed to support other mechanoids, the legionary is vulnerable to anyone who can get inside its shield. -->
+  <Mech_Legionary.description>Một đơn vị cơ giới hỗ trợ chiến đấu trang bị khiên chắn đạn phạm vi rộng và súng bắn kim tầm trung. Được thiết kế để yểm trợ các đơn vị cơ giới khác, cơ giới khiên chắn rất dễ bị tổn thương trước bất kỳ ai lọt vào được bên trong lớp khiên của nó.</Mech_Legionary.description>
+  <!-- EN: left fist -->
+  <Mech_Legionary.tools.left_fist.label>nắm đấm trái</Mech_Legionary.tools.left_fist.label>
+  <!-- EN: fist -->
+  <Mech_Legionary.tools.left_fist.labelNoLocation>nắm đấm</Mech_Legionary.tools.left_fist.labelNoLocation>
+  <!-- EN: right fist -->
+  <Mech_Legionary.tools.right_fist.label>nắm đấm phải</Mech_Legionary.tools.right_fist.label>
+  <!-- EN: fist -->
+  <Mech_Legionary.tools.right_fist.labelNoLocation>nắm đấm</Mech_Legionary.tools.right_fist.labelNoLocation>
+  <!-- EN: head -->
+  <Mech_Legionary.tools.head.label>đầu</Mech_Legionary.tools.head.label>
+
+  <!-- EN: scorcher -->
+  <Mech_Scorcher.label>cơ giới phun lửa</Mech_Scorcher.label>
+  <!-- EN: A close-approach war mechanoid that specializes in incendiary attacks. Its flame burst attack has little reach, but once it closes on a group of defenders it can ignite and disrupt them with blasts of searing flame. -->
+  <Mech_Scorcher.description>Một đơn vị cơ giới chiến tranh chuyên áp sát và thực hiện các đòn tấn công gây cháy. Đòn phun lửa từng đợt của nó có tầm vươn ngắn, nhưng một khi áp sát được một nhóm quân phòng thủ, nó có thể gây cháy và làm rối loạn đội hình đối phương bằng những luồng lửa nóng rát.</Mech_Scorcher.description>
+  <!-- EN: front left leg -->
+  <Mech_Scorcher.tools.front_left_leg.label>chân trước trái</Mech_Scorcher.tools.front_left_leg.label>
+  <!-- EN: leg -->
+  <Mech_Scorcher.tools.front_left_leg.labelNoLocation>chân</Mech_Scorcher.tools.front_left_leg.labelNoLocation>
+  <!-- EN: front right leg -->
+  <Mech_Scorcher.tools.front_right_leg.label>chân trước phải</Mech_Scorcher.tools.front_right_leg.label>
+  <!-- EN: leg -->
+  <Mech_Scorcher.tools.front_right_leg.labelNoLocation>chân</Mech_Scorcher.tools.front_right_leg.labelNoLocation>
+  <!-- EN: head -->
+  <Mech_Scorcher.tools.head.label>đầu</Mech_Scorcher.tools.head.label>
+
+  <!-- EN: tesseron -->
+  <Mech_Tesseron.label>cơ giới tia quét</Mech_Tesseron.label>
+  <!-- EN: A medium-range combat mechanoid. While it is fairly vulnerable to attacks, the tesseron's sweeping beam graser can pierce thick armor and even ignite shielded targets. -->
+  <Mech_Tesseron.description>Một đơn vị cơ giới chiến đấu tầm trung. Dù khá dễ bị tổn thương trước các đòn tấn công, vũ khí tia quét gamma hội tụ của cơ giới tia quét có thể xuyên thủng lớp giáp dày và thậm chí khiến các mục tiêu mang lá chắn bốc cháy.</Mech_Tesseron.description>
+  <!-- EN: left fist -->
+  <Mech_Tesseron.tools.left_fist.label>nắm đấm trái</Mech_Tesseron.tools.left_fist.label>
+  <!-- EN: fist -->
+  <Mech_Tesseron.tools.left_fist.labelNoLocation>nắm đấm</Mech_Tesseron.tools.left_fist.labelNoLocation>
+  <!-- EN: right fist -->
+  <Mech_Tesseron.tools.right_fist.label>nắm đấm phải</Mech_Tesseron.tools.right_fist.label>
+  <!-- EN: fist -->
+  <Mech_Tesseron.tools.right_fist.labelNoLocation>nắm đấm</Mech_Tesseron.tools.right_fist.labelNoLocation>
+  <!-- EN: head -->
+  <Mech_Tesseron.tools.head.label>đầu</Mech_Tesseron.tools.head.label>
+  
+</LanguageData>

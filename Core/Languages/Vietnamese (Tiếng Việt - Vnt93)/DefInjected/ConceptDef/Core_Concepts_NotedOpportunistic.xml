@@ -1,0 +1,120 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+<!-- EN: Animals will attack doors -->
+  <AnimalsDontAttackDoors.label>Động vật sẽ tấn công cửa</AnimalsDontAttackDoors.label>
+  <!-- EN: Manhunting animals will attack doors if they see one of your colonists moving through them. They will also attack inactive turrets. -->
+  <AnimalsDontAttackDoors.helpText>Động vật săn người sẽ tấn công cửa nếu chúng nhìn thấy một dân thuộc địa của bạn đi qua cửa. Chúng cũng sẽ tấn công các tháp pháo đang ngừng hoạt động.</AnimalsDontAttackDoors.helpText>
+
+  <!-- EN: Bills tab -->
+  <BillsTab.label>Thẻ Đơn chế tạo</BillsTab.label>
+  <!-- EN: To make colonists work at a table, select the table and open the Bills tab. Here, you can say what meals to cook, what things to craft, what creatures to butcher. -->
+  <BillsTab.helpText>Để dân thuộc địa làm việc tại một bàn chế tạo, hãy chọn bàn đó và mở thẻ Đơn chế tạo. Tại đây, bạn có thể chỉ định món ăn cần nấu, vật phẩm cần chế tác hay sinh vật cần xẻ thịt.</BillsTab.helpText>
+
+  <!-- EN: books -->
+  <Books.label>sách</Books.label>
+  <!-- EN: Colonists read books for recreation, to gain skills, to unlock research, and more. You can see a specific book's effects by selecting it and opening its 'Details' tab.\n\nTo choose what colonists will read, open the ASSIGN tab and configure READING POLICIES.\n\nStore books in bookcases to passively enhance intellectual and reading work done nearby, and increase the beauty of the bookcase. Bookcases passively increase research speed, XP gained from reading, and recreation gained from reading in the same room. -->
+  <Books.helpText>Dân thuộc địa đọc sách để giải trí, nâng cao kỹ năng, mở khóa nghiên cứu và nhiều lợi ích khác. Bạn có thể xem công dụng của một cuốn sách cụ thể bằng cách chọn nó và mở thẻ 'Chi tiết'.\n\nĐể chọn loại sách mà dân thuộc địa sẽ đọc, hãy mở thẻ CHỈ ĐỊNH và thiết lập QUY TẮC ĐỌC SÁCH.\n\nHãy cất giữ sách trên giá sách để tăng thụ động công việc trí tuệ và việc đọc sách ở gần đó, đồng thời làm tăng độ đẹp của giá sách. Giá sách giúp tăng thụ động tốc độ nghiên cứu, điểm kinh nghiệm nhận được từ việc đọc sách và mức giải trí thu được khi đọc sách trong cùng căn phòng.</Books.helpText>
+
+  <!-- EN: Build orbital trade beacon -->
+  <BuildOrbitalTradeBeacon.label>Xây cột tín hiệu giao thương quỹ đạo</BuildOrbitalTradeBeacon.label>
+  <!-- EN: To send items or silver to orbital traders, you must build an ORBITAL TRADE BEACON and place a stockpile of items near it. -->
+  <BuildOrbitalTradeBeacon.helpText>Để gửi vật phẩm hoặc bạc cho thương nhân quỹ đạo, bạn phải xây dựng một CỘT TÍN HIỆU GIAO THƯƠNG QUỸ ĐẠO và đặt một bãi chứa đồ gồm các vật phẩm ở gần đó.</BuildOrbitalTradeBeacon.helpText>
+
+  <!-- EN: Capturing -->
+  <Capturing.label>Bắt giữ</Capturing.label>
+  <!-- EN: When an enemy is downed on the ground but not dead, you can CAPTURE them.\n\nTo capture, select a colonist, right-click on the incapacitated enemy, and select Capture.\n\nYou'll need an extra bed marked for prisoner use. -->
+  <Capturing.helpText>Khi một kẻ địch bị gục ngã trên mặt đất nhưng chưa chết, bạn có thể BẮT GIỮ chúng.\n\nĐể bắt giữ, hãy chọn một dân thuộc địa, nhấp chuột phải vào kẻ địch đang bất lực đó và chọn Bắt giữ.\n\nBạn sẽ cần một chiếc giường phụ được đánh dấu dành cho tù nhân.</Capturing.helpText>
+  <!-- EN: When an enemy is downed on the ground but not dead, you can CAPTURE them.\n\nTo capture, select a colonist, press the left trigger button on the incapacitated enemy, and select Capture.\n\nYou'll need an extra bed marked for prisoner use. -->
+  <Capturing.helpTextController>Khi một kẻ địch bị gục ngã trên mặt đất nhưng chưa chết, bạn có thể BẮT GIỮ chúng.\n\nĐể bắt giữ, hãy chọn một dân thuộc địa, nhấn nút cò trái vào kẻ địch đang bất lực đó và chọn Bắt giữ.\n\nBạn sẽ cần một chiếc giường phụ được đánh dấu dành cho tù nhân.</Capturing.helpTextController>
+
+  <!-- EN: Door opening speeds -->
+  <DoorOpenSpeed.label>Tốc độ mở cửa</DoorOpenSpeed.label>
+  <!-- EN: Doors open at different speeds depending on what they're made of.\n\nWarning: Stone doors open very slowly. Anyone passing through will be significantly slowed down. -->
+  <DoorOpenSpeed.helpText>Cửa mở với tốc độ khác nhau tùy thuộc vào chất liệu làm nên chúng.\n\nCảnh báo: Cửa đá mở rất chậm. Bất kỳ ai đi qua đều sẽ bị làm chậm đáng kể.</DoorOpenSpeed.helpText>
+
+  <!-- EN: Drafting for combat -->
+  <Drafting.label>Dàn trận để chiến đấu</Drafting.label>
+  <!-- EN: To control colonists directly for combat, Draft them by selecting them and hitting the DRAFT button.\n\nA drafted colonist will do only what you tell them, and can only take combat actions. Those with weapons will use them when possible.\n\nDon't leave colonists Drafted forever - they'll starve and become unhappy. -->
+  <Drafting.helpText>Để trực tiếp điều khiển dân thuộc địa chiến đấu, hãy Dàn trận họ bằng cách chọn họ rồi nhấn nút DÀN TRẬN.\n\nMột dân thuộc địa đang dàn trận sẽ chỉ làm đúng những gì bạn ra lệnh và chỉ có thể thực hiện các hành động chiến đấu. Những người mang vũ khí sẽ tự sử dụng chúng khi có thể.\n\nĐừng để dân thuộc địa ở trạng thái Dàn trận mãi — họ sẽ bị đói và trở nên bất mãn.</Drafting.helpText>
+
+  <!-- EN: Drug addiction -->
+  <DrugAddiction.label>Nghiện chất kích thích</DrugAddiction.label>
+  <!-- EN: You can inspect your colonists' desire to take a drug in their Needs tab.\n\nAs long as their need level is at zero, their addiction changes to a "withdrawal" state which can have various negative side effects.\n\nHowever, after long enough in withdrawal, their addiction will end and the drug need will disappear. -->
+  <DrugAddiction.helpText>Bạn có thể kiểm tra ham muốn sử dụng chất kích thích của dân thuộc địa trong thẻ Nhu Cầu của họ.\n\nKhi mức nhu cầu của họ xuống mức không, cơn nghiện sẽ chuyển sang trạng thái "cai thuốc" có thể gây ra nhiều tác dụng phụ tiêu cực khác nhau.\n\nTuy nhiên, sau một thời gian cai thuốc đủ lâu, cơn nghiện của họ sẽ chấm dứt và nhu cầu chất kích thích đó sẽ biến mất.</DrugAddiction.helpText>
+
+  <!-- EN: Drug burning -->
+  <DrugBurning.label>Tiêu hủy chất kích thích</DrugBurning.label>
+  <!-- EN: Drugs can be useful, but can also lead to harmful addictions.\n\nIf you want to avoid drugs in your colony, you have the option of burning them at a campfire. -->
+  <DrugBurning.helpText>Chất kích thích có thể rất hữu ích, nhưng cũng có thể dẫn đến những cơn nghiện tai hại.\n\nNếu bạn muốn tránh sự hiện diện của chất kích thích trong khu thuộc địa của mình, bạn có lựa chọn đốt bỏ chúng tại lửa trại.</DrugBurning.helpText>
+
+  <!-- EN: Drug policies -->
+  <DrugPolicies.label>Quy tắc chất kích thích</DrugPolicies.label>
+  <!-- EN: You can assign colonists to take specific drugs on a specific schedule. For example, you can make them take infection-blocking drugs regularly, or drink a beer a day to stay happy.\n\nOpen the ASSIGN tab and press the 'Manage drug policies' button. Create a new drug policy. Then, you can assign this policy to colonists.\n\nColonists can still take drugs not in their policy. You can tell them what to do, but they also follow their own desires! -->
+  <DrugPolicies.helpText>Bạn có thể chỉ định dân thuộc địa sử dụng những loại chất kích thích nhất định theo lịch trình cụ thể. Ví dụ, bạn có thể cho họ uống thuốc phòng nhiễm trùng định kỳ, hoặc uống một cốc bia mỗi ngày để giữ tâm trạng vui vẻ.\n\nHãy mở thẻ CHỈ ĐỊNH và nhấn nút 'Quản lý quy tắc chất kích thích'. Tạo một quy tắc chất kích thích mới. Sau đó, bạn có thể áp dụng quy tắc này cho các dân thuộc địa.\n\nDân thuộc địa vẫn có thể tự dùng những chất kích thích không có trong quy tắc của họ. Bạn có thể ra lệnh cho họ làm gì, nhưng họ cũng hành động theo ham muốn riêng của bản thân!</DrugPolicies.helpText>
+
+  <!-- EN: Positioning fighters -->
+  <GroupGotoHereDragging.label>Sắp xếp vị trí chiến binh</GroupGotoHereDragging.label>
+  <!-- EN: Right-click and drag to have your drafted fighters form a line.\n\nSpread out - bunched-up targets are easy to hit! -->
+  <GroupGotoHereDragging.helpText>Nhấp chuột phải và kéo để các chiến binh đang dàn trận của bạn xếp thành một hàng.\n\nHãy dàn đội hình tản ra — các mục tiêu đứng tụm lại rất dễ bị bắn trúng!</GroupGotoHereDragging.helpText>
+  <!-- EN: Hold the left trigger button and drag to have your drafted fighters form a line.\n\nSpread out - bunched-up targets are easy to hit! -->
+  <GroupGotoHereDragging.helpTextController>Nhấn giữ nút cò trái và kéo để các chiến binh đang dàn trận của bạn xếp thành một hàng.\n\nHãy dàn đội hình tản ra — các mục tiêu đứng tụm lại rất dễ bị bắn trúng!</GroupGotoHereDragging.helpTextController>
+
+  <!-- EN: Interacting with traders -->
+  <InteractingWithTraders.label>Tương tác với thương nhân</InteractingWithTraders.label>
+  <!-- EN: You can talk to people with ? over their heads.\n\nSelect a colonist and right-click on the character with ? attached to their head. -->
+  <InteractingWithTraders.helpText>Bạn có thể trò chuyện với những người có dấu ? trên đầu.\n\nHãy chọn một dân thuộc địa rồi nhấp chuột phải vào nhân vật có gắn dấu ? trên đầu.</InteractingWithTraders.helpText>
+  <!-- EN: You can talk to people with ? over their heads.\n\nSelect a colonist and press the left trigger button on the character with ? attached to their head. -->
+  <InteractingWithTraders.helpTextController>Bạn có thể trò chuyện với những người có dấu ? trên đầu.\n\nHãy chọn một dân thuộc địa rồi nhấn nút cò trái vào nhân vật có gắn dấu ? trên đầu.</InteractingWithTraders.helpTextController>
+
+  <!-- EN: Using the comms console -->
+  <OpeningComms.label>Sử dụng bàn liên lạc viễn thông</OpeningComms.label>
+  <!-- EN: To communicate, select a colonist and right-click on the comms console. -->
+  <OpeningComms.helpText>Để liên lạc, hãy chọn một dân thuộc địa rồi nhấp chuột phải vào bàn liên lạc viễn thông.</OpeningComms.helpText>
+  <!-- EN: To communicate, select a colonist and press the left trigger button on the comms console. -->
+  <OpeningComms.helpTextController>Để liên lạc, hãy chọn một dân thuộc địa rồi nhấn nút cò trái vào bàn liên lạc viễn thông.</OpeningComms.helpTextController>
+
+  <!-- EN: Prisoner tab -->
+  <PrisonerTab.label>Thẻ Tù nhân</PrisonerTab.label>
+  <!-- EN: Look in a prisoner's 'Prisoner' tab to set how they'll be treated.\n\nYou can set whether they'll be recruited, ignored, or executed, and what kind of medical care they get. You can set food restrictions for the prisoner in their health tab.\n\nColonists with the Warden work type will interact with the prisoner. -->
+  <PrisonerTab.helpText>Hãy xem trong thẻ 'Tù nhân' của một tù nhân để thiết lập cách họ được đối xử.\n\nBạn có thể thiết lập liệu họ sẽ được chiêu mộ, bỏ mặc hay hành quyết, cũng như chế độ chăm sóc y tế mà họ nhận được. Bạn có thể đặt giới hạn thức ăn cho tù nhân trong thẻ Sức khỏe của họ.\n\nDân thuộc địa làm công việc Cai Ngục sẽ tương tác với tù nhân.</PrisonerTab.helpText>
+
+  <!-- EN: Order queueing -->
+  <QueueOrders.label>Xếp hàng đợi lệnh</QueueOrders.label>
+  <!-- EN: When giving commands to pawns, you can queue up multiple orders by holding "shift". This also works when giving jobs to undrafted pawns. -->
+  <QueueOrders.helpText>Khi giao lệnh cho nhân vật, bạn có thể xếp nhiều lệnh vào hàng đợi bằng cách nhấn giữ phím "shift". Cách này cũng áp dụng được khi giao việc cho những nhân vật chưa dàn trận.</QueueOrders.helpText>
+  <!-- EN: When giving commands to pawns, you can queue up multiple orders by holding {Key:QueueOrder}. This also works when giving jobs to undrafted pawns. -->
+  <QueueOrders.helpTextController>Khi giao lệnh cho nhân vật, bạn có thể xếp nhiều lệnh vào hàng đợi bằng cách nhấn giữ {Key:QueueOrder}. Cách này cũng áp dụng được khi giao việc cho những nhân vật chưa dàn trận.</QueueOrders.helpTextController>
+
+  <!-- EN: Reforming caravans -->
+  <ReformCaravan.label>Tập hợp lại đoàn lữ hành</ReformCaravan.label>
+  <!-- EN: After an encounter, you can easily re-form a caravan by using the RE-FORM CARAVAN command in the World view. -->
+  <ReformCaravan.helpText>Sau một trận chạm trán, bạn có thể dễ dàng tập hợp lại đoàn lữ hành bằng lệnh TẬP HỢP LẠI ĐOÀN LỮ HÀNH trong chế độ xem Bản đồ thế giới.</ReformCaravan.helpText>
+
+  <!-- EN: Rescuing -->
+  <Rescuing.label>Giải cứu</Rescuing.label>
+  <!-- EN: To rescue a wounded person, select a healthy colonist and then right-click on the wounded one.\n\nIf you rescue a non-colonist, they won't necessarily join your colony. They may simply walk away after healing. If you want to guarantee that they join, capture them and recruit them. -->
+  <Rescuing.helpText>Để giải cứu một người bị thương, hãy chọn một dân thuộc địa khỏe mạnh rồi nhấp chuột phải vào người bị thương.\n\nNếu bạn giải cứu một người không thuộc khu thuộc địa, họ chưa chắc sẽ gia nhập khu thuộc địa của bạn. Họ có thể chỉ đơn giản bỏ đi sau khi bình phục. Nếu muốn chắc chắn họ sẽ gia nhập, hãy bắt giữ và chiêu mộ họ.</Rescuing.helpText>
+  <!-- EN: To rescue a wounded person, select a healthy colonist and then press the left trigger button on the wounded one.\n\nIf you rescue a non-colonist, they won't necessarily join your colony. They may simply walk away after healing. If you want to guarantee that they join, capture them and recruit them. -->
+  <Rescuing.helpTextController>Để giải cứu một người bị thương, hãy chọn một dân thuộc địa khỏe mạnh rồi nhấn nút cò trái vào người bị thương.\n\nNếu bạn giải cứu một người không thuộc khu thuộc địa, họ chưa chắc sẽ gia nhập khu thuộc địa của bạn. Họ có thể chỉ đơn giản bỏ đi sau khi bình phục. Nếu muốn chắc chắn họ sẽ gia nhập, hãy bắt giữ và chiêu mộ họ.</Rescuing.helpTextController>
+
+  <!-- EN: Set what plant to grow -->
+  <SetGrowingZonePlant.label>Chọn loại cây cho vùng trồng trọt</SetGrowingZonePlant.label>
+  <!-- EN: You can set what to plant in a growing zone. You can even grow trees!\n\nJust select the growing zone, open the Growing tab, and click the 'plant' button. -->
+  <SetGrowingZonePlant.helpText>Bạn có thể thiết lập loại cây cần trồng trong một vùng trồng trọt. Bạn thậm chí có thể trồng cả cây lấy gỗ!\n\nChỉ cần chọn vùng trồng trọt, mở thẻ Trồng trọt và nhấp vào nút 'loại cây'.</SetGrowingZonePlant.helpText>
+
+  <!-- EN: Shelves -->
+  <Shelves.label>Kệ chứa đồ</Shelves.label>
+  <!-- EN: Shelves store three times as much as empty ground. Items on shelves will also never deteriorate and don't affect the beauty of their surroundings.\n\nYou can link shelves into groups and configure them as one. First, select two or more shelves, then click 'Link storage settings'. -->
+  <Shelves.helpText>Kệ chứa đồ có sức chứa gấp ba lần mặt đất trống. Vật phẩm đặt trên kệ cũng sẽ không bao giờ bị xuống cấp và không ảnh hưởng đến độ đẹp của môi trường xung quanh.\n\nBạn có thể liên kết các kệ chứa đồ thành nhóm và thiết lập chúng như một thể thống nhất. Trước tiên, hãy chọn hai kệ chứa đồ trở lên, rồi nhấp vào 'Liên kết cài đặt'.</Shelves.helpText>
+
+  <!-- EN: Shield belts -->
+  <ShieldBelts.label>Đai lá chắn năng lượng</ShieldBelts.label>
+  <!-- EN: Shield belts stop ranged attacks from coming in or out. They have no effect on melee attacks.\n\nTo fight against shield belts, either concentrate a lot of gunfire on the target, or fight hand-to-hand. -->
+  <ShieldBelts.helpText>Đai lá chắn năng lượng chặn các đòn tấn công tầm xa bắn vào hoặc bắn ra. Chúng không có tác dụng đối với các đòn đánh cận chiến.\n\nĐể đối phó với đai lá chắn năng lượng, hãy tập trung hỏa lực thật mạnh vào mục tiêu hoặc đánh giáp lá cà.</ShieldBelts.helpText>
+
+  <!-- EN: TV for sick people -->
+  <TVForSickPeople.label>Truyền hình cho người bệnh</TVForSickPeople.label>
+  <!-- EN: Sick people can watch TV while laying in bed. -->
+  <TVForSickPeople.helpText>Người bệnh có thể xem truyền hình ngay cả khi đang nằm trên giường.</TVForSickPeople.helpText>
+  
+</LanguageData>

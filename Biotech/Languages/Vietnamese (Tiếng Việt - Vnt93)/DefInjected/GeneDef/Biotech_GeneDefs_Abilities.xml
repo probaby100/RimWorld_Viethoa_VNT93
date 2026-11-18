@@ -1,0 +1,177 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+<!-- EN: acid spray -->
+  <AcidSpray.label>phun axit</AcidSpray.label>
+  <!-- EN: Carriers grow glands in the neck that generate and store a sticky acid substance, along with acid-tolerant tissues in the mouth. They can spew this acid over an area, where it will stick to enemies and burn them. -->
+  <AcidSpray.description>Người mang gen này mọc thêm tuyến ở cổ giúp tạo ra và tích trữ một chất axit đặc dính, cùng với các mô khoang miệng chịu được axit. Họ có thể phun chất axit này lên một khu vực; nó sẽ bám vào kẻ địch và thiêu đốt chúng.</AcidSpray.description>
+  <!-- EN: acid -->
+  <AcidSpray.symbolPack.prefixSymbols.0.symbol>axit</AcidSpray.symbolPack.prefixSymbols.0.symbol>
+  <!-- EN: acer -->
+  <AcidSpray.symbolPack.prefixSymbols.1.symbol>chua gắt</AcidSpray.symbolPack.prefixSymbols.1.symbol>
+  <!-- EN: acri -->
+  <AcidSpray.symbolPack.prefixSymbols.2.symbol>hăng nồng</AcidSpray.symbolPack.prefixSymbols.2.symbol>
+  <!-- EN: oxo -->
+  <AcidSpray.symbolPack.prefixSymbols.3.symbol>ô-xy</AcidSpray.symbolPack.prefixSymbols.3.symbol>
+  <!-- EN: sprayer -->
+  <AcidSpray.symbolPack.suffixSymbols.0.symbol>kẻ phun</AcidSpray.symbolPack.suffixSymbols.0.symbol>
+  <!-- EN: spitter -->
+  <AcidSpray.symbolPack.suffixSymbols.1.symbol>kẻ nhổ dịch</AcidSpray.symbolPack.suffixSymbols.1.symbol>
+  
+  <!-- EN: animal warcall -->
+  <AnimalWarcall.label>tiếng gầm gọi thú</AnimalWarcall.label>
+  <!-- EN: Carriers of this gene can perform an animal warcall, using a powerful bellow and psychic connection to call an animal to fight for them. -->
+  <AnimalWarcall.description>Người mang gen này có thể phát ra tiếng gầm gọi thú, sử dụng tiếng rống uy lực cùng liên kết tâm linh để triệu gọi một con thú đến chiến đấu cho mình.</AnimalWarcall.description>
+  <!-- EN: war -->
+  <AnimalWarcall.symbolPack.prefixSymbols.0.symbol>chiến trận</AnimalWarcall.symbolPack.prefixSymbols.0.symbol>
+  <!-- EN: animal -->
+  <AnimalWarcall.symbolPack.prefixSymbols.1.symbol>mãnh thú</AnimalWarcall.symbolPack.prefixSymbols.1.symbol>
+  <!-- EN: cry -->
+  <AnimalWarcall.symbolPack.prefixSymbols.2.symbol>tiếng hú</AnimalWarcall.symbolPack.prefixSymbols.2.symbol>
+  <!-- EN: caller -->
+  <AnimalWarcall.symbolPack.suffixSymbols.0.symbol>kẻ gọi</AnimalWarcall.symbolPack.suffixSymbols.0.symbol>
+  <!-- EN: crier -->
+  <AnimalWarcall.symbolPack.suffixSymbols.1.symbol>kẻ gầm</AnimalWarcall.symbolPack.suffixSymbols.1.symbol>
+  <!-- EN: hailer -->
+  <AnimalWarcall.symbolPack.suffixSymbols.2.symbol>kẻ hiệu triệu</AnimalWarcall.symbolPack.suffixSymbols.2.symbol>
+  <!-- EN: warcaller -->
+  <AnimalWarcall.symbolPack.wholeNameSymbols.0.symbol>kẻ gầm gọi thú</AnimalWarcall.symbolPack.wholeNameSymbols.0.symbol>
+  
+  <!-- EN: bloodfeeder -->
+  <Bloodfeeder.label>hút máu</Bloodfeeder.label>
+  <!-- EN: Carriers of this gene have small retractable fangs and an organ on the roof of the mouth which can extract hemogen from fresh warm blood. They can bite an unresisting person, suck the blood, and gain hemogen directly. -->
+  <Bloodfeeder.description>Người mang gen này có cặp răng nanh nhỏ thu vào được cùng một cơ quan ở vòm miệng giúp chiết xuất tinh chất máu từ dòng máu ấm tươi mới. Họ có thể cắn người không kháng cự, hút máu và trực tiếp thu nhận tinh chất máu.</Bloodfeeder.description>
+  <!-- EN: hemo -->
+  <Bloodfeeder.symbolPack.prefixSymbols.0.symbol>huyết</Bloodfeeder.symbolPack.prefixSymbols.0.symbol>
+  <!-- EN: blood -->
+  <Bloodfeeder.symbolPack.prefixSymbols.1.symbol>máu</Bloodfeeder.symbolPack.prefixSymbols.1.symbol>
+  <!-- EN: vamp -->
+  <Bloodfeeder.symbolPack.prefixSymbols.2.symbol>uống máu</Bloodfeeder.symbolPack.prefixSymbols.2.symbol>
+  <!-- EN: fang -->
+  <Bloodfeeder.symbolPack.prefixSymbols.3.symbol>nanh</Bloodfeeder.symbolPack.prefixSymbols.3.symbol>
+  <!-- EN: fang -->
+  <Bloodfeeder.symbolPack.suffixSymbols.0.symbol>răng nanh</Bloodfeeder.symbolPack.suffixSymbols.0.symbol>
+  <!-- EN: eater -->
+  <Bloodfeeder.symbolPack.suffixSymbols.1.symbol>kẻ nuốt</Bloodfeeder.symbolPack.suffixSymbols.1.symbol>
+  <!-- EN: ubus -->
+  <Bloodfeeder.symbolPack.suffixSymbols.2.symbol>bóng đêm</Bloodfeeder.symbolPack.suffixSymbols.2.symbol>
+  <!-- EN: bloodfeeder -->
+  <Bloodfeeder.symbolPack.wholeNameSymbols.0.symbol>kẻ hút máu</Bloodfeeder.symbolPack.wholeNameSymbols.0.symbol>
+  
+  <!-- EN: coagulate -->
+  <Coagulate.label>đông máu tức thì</Coagulate.label>
+  <!-- EN: Carriers of this gene have special glands on their hands and wrists, as well as a unique salivary compound that they can use to rapidly tend wounds. -->
+  <Coagulate.description>Người mang gen này có các tuyến đặc biệt ở bàn tay và cổ tay, cùng một hợp chất nước bọt độc đáo giúp họ băng bó vết thương cực kỳ nhanh chóng.</Coagulate.description>
+  <!-- EN: coagulator -->
+  <Coagulate.labelShortAdj>làm đông máu</Coagulate.labelShortAdj>
+  <!-- EN: life -->
+  <Coagulate.symbolPack.suffixSymbols.0.symbol>sinh mệnh</Coagulate.symbolPack.suffixSymbols.0.symbol>
+  <!-- EN: clotter -->
+  <Coagulate.symbolPack.suffixSymbols.1.symbol>kẻ làm đông</Coagulate.symbolPack.suffixSymbols.1.symbol>
+  <!-- EN: tender -->
+  <Coagulate.symbolPack.suffixSymbols.2.symbol>người băng bó</Coagulate.symbolPack.suffixSymbols.2.symbol>
+<!-- EN: fire spew -->
+  <FireSpew.label>phun lửa</FireSpew.label>
+  <!-- EN: Carriers are able to spew flammable bile generated by a special organ in their neck. The bile sticks to anything in a small area and can ignite people, objects, and the ground. -->
+  <FireSpew.description>Người mang gen này có thể phun ra chất dịch mật dễ cháy được tạo bởi một cơ quan đặc biệt ở cổ. Chất dịch này bám dính vào mọi thứ trong một khu vực nhỏ và có thể làm bùng cháy người, đồ vật cũng như mặt đất.</FireSpew.description>
+  <!-- EN: fire -->
+  <FireSpew.symbolPack.prefixSymbols.0.symbol>lửa</FireSpew.symbolPack.prefixSymbols.0.symbol>
+  <!-- EN: flame -->
+  <FireSpew.symbolPack.prefixSymbols.1.symbol>ngọn lửa</FireSpew.symbolPack.prefixSymbols.1.symbol>
+  <!-- EN: pyre -->
+  <FireSpew.symbolPack.prefixSymbols.2.symbol>giàn hỏa</FireSpew.symbolPack.prefixSymbols.2.symbol>
+  <!-- EN: pyro -->
+  <FireSpew.symbolPack.prefixSymbols.3.symbol>hỏa ngục</FireSpew.symbolPack.prefixSymbols.3.symbol>
+  <!-- EN: spark -->
+  <FireSpew.symbolPack.prefixSymbols.4.symbol>tia lửa</FireSpew.symbolPack.prefixSymbols.4.symbol>
+  <!-- EN: ember -->
+  <FireSpew.symbolPack.prefixSymbols.5.symbol>tàn hồng</FireSpew.symbolPack.prefixSymbols.5.symbol>
+  <!-- EN: spew -->
+  <FireSpew.symbolPack.prefixSymbols.6.symbol>phun trào</FireSpew.symbolPack.prefixSymbols.6.symbol>
+  <!-- EN: burn -->
+  <FireSpew.symbolPack.prefixSymbols.7.symbol>thiêu đốt</FireSpew.symbolPack.prefixSymbols.7.symbol>
+  <!-- EN: incendi -->
+  <FireSpew.symbolPack.prefixSymbols.8.symbol>bắt lửa</FireSpew.symbolPack.prefixSymbols.8.symbol>
+  <!-- EN: cinder -->
+  <FireSpew.symbolPack.prefixSymbols.9.symbol>than hồng</FireSpew.symbolPack.prefixSymbols.9.symbol>
+  <!-- EN: ash -->
+  <FireSpew.symbolPack.prefixSymbols.10.symbol>tro tàn</FireSpew.symbolPack.prefixSymbols.10.symbol>
+  <!-- EN: light -->
+  <FireSpew.symbolPack.suffixSymbols.0.symbol>châm lửa</FireSpew.symbolPack.suffixSymbols.0.symbol>
+  <!-- EN: burner -->
+  <FireSpew.symbolPack.suffixSymbols.1.symbol>kẻ đốt</FireSpew.symbolPack.suffixSymbols.1.symbol>
+  <!-- EN: pyro -->
+  <FireSpew.symbolPack.suffixSymbols.2.symbol>hỏa nhân</FireSpew.symbolPack.suffixSymbols.2.symbol>
+  <!-- EN: ash -->
+  <FireSpew.symbolPack.suffixSymbols.3.symbol>hóa tro</FireSpew.symbolPack.suffixSymbols.3.symbol>
+  <!-- EN: burner -->
+  <FireSpew.symbolPack.wholeNameSymbols.0.symbol>kẻ thiêu đốt</FireSpew.symbolPack.wholeNameSymbols.0.symbol>
+  <!-- EN: igniter -->
+  <FireSpew.symbolPack.wholeNameSymbols.1.symbol>kẻ châm hỏa</FireSpew.symbolPack.wholeNameSymbols.1.symbol>
+  
+  <!-- EN: foam spray -->
+  <FoamSpray.label>phun bọt chữa cháy</FoamSpray.label>
+  <!-- EN: Carriers grow glands in the neck that generate and store a fire-retardant foam. They can spew this foam over an area to extinguish fires. -->
+  <FoamSpray.description>Người mang gen này mọc thêm tuyến ở cổ giúp tạo ra và tích trữ một loại bọt chống cháy. Họ có thể phun lớp bọt này lên một khu vực để dập tắt các đám cháy.</FoamSpray.description>
+  <!-- EN: foam -->
+  <FoamSpray.symbolPack.prefixSymbols.0.symbol>bọt</FoamSpray.symbolPack.prefixSymbols.0.symbol>
+  <!-- EN: spit -->
+  <FoamSpray.symbolPack.prefixSymbols.1.symbol>nhổ bọt</FoamSpray.symbolPack.prefixSymbols.1.symbol>
+  <!-- EN: spray -->
+  <FoamSpray.symbolPack.prefixSymbols.2.symbol>xịt bọt</FoamSpray.symbolPack.prefixSymbols.2.symbol>
+  <!-- EN: suds -->
+  <FoamSpray.symbolPack.prefixSymbols.3.symbol>bọt xà phòng</FoamSpray.symbolPack.prefixSymbols.3.symbol>
+  <!-- EN: cream -->
+  <FoamSpray.symbolPack.prefixSymbols.4.symbol>kem bọt</FoamSpray.symbolPack.prefixSymbols.4.symbol>
+  <!-- EN: froth -->
+  <FoamSpray.symbolPack.prefixSymbols.5.symbol>sủi bọt</FoamSpray.symbolPack.prefixSymbols.5.symbol>
+  <!-- EN: foamer -->
+  <FoamSpray.symbolPack.suffixSymbols.0.symbol>kẻ phun bọt</FoamSpray.symbolPack.suffixSymbols.0.symbol>
+  <!-- EN: sud -->
+  <FoamSpray.symbolPack.suffixSymbols.1.symbol>tạo bọt</FoamSpray.symbolPack.suffixSymbols.1.symbol>
+  <!-- EN: foamer -->
+  <FoamSpray.symbolPack.wholeNameSymbols.0.symbol>kẻ phun bọt</FoamSpray.symbolPack.wholeNameSymbols.0.symbol>
+  
+  <!-- EN: longjump legs -->
+  <LongjumpLegs.label>chân bật nhảy xa</LongjumpLegs.label>
+  <!-- EN: Carriers have special hemogen-powered muscle fibers in their legs which allow them to jump great distances. -->
+  <LongjumpLegs.description>Người mang gen này có các sợi cơ đặc biệt vận hành bằng tinh chất máu ở chân, cho phép họ bật nhảy qua những khoảng cách rất xa.</LongjumpLegs.description>
+  <!-- EN: jump -->
+  <LongjumpLegs.symbolPack.prefixSymbols.0.symbol>nhảy</LongjumpLegs.symbolPack.prefixSymbols.0.symbol>
+  <!-- EN: leap -->
+  <LongjumpLegs.symbolPack.prefixSymbols.1.symbol>vọt</LongjumpLegs.symbolPack.prefixSymbols.1.symbol>
+  <!-- EN: vault -->
+  <LongjumpLegs.symbolPack.prefixSymbols.2.symbol>bật cao</LongjumpLegs.symbolPack.prefixSymbols.2.symbol>
+  <!-- EN: long -->
+  <LongjumpLegs.symbolPack.prefixSymbols.3.symbol>chân dài</LongjumpLegs.symbolPack.prefixSymbols.3.symbol>
+  <!-- EN: fly -->
+  <LongjumpLegs.symbolPack.prefixSymbols.4.symbol>phi thân</LongjumpLegs.symbolPack.prefixSymbols.4.symbol>
+  <!-- EN: hop -->
+  <LongjumpLegs.symbolPack.prefixSymbols.5.symbol>nhảy cóc</LongjumpLegs.symbolPack.prefixSymbols.5.symbol>
+  <!-- EN: jumper -->
+  <LongjumpLegs.symbolPack.wholeNameSymbols.0.symbol>kẻ bật nhảy</LongjumpLegs.symbolPack.wholeNameSymbols.0.symbol>
+  <!-- EN: leaper -->
+  <LongjumpLegs.symbolPack.wholeNameSymbols.1.symbol>kẻ nhảy vọt</LongjumpLegs.symbolPack.wholeNameSymbols.1.symbol>
+  <!-- EN: bouncer -->
+  <LongjumpLegs.symbolPack.wholeNameSymbols.2.symbol>người bật nảy</LongjumpLegs.symbolPack.wholeNameSymbols.2.symbol>
+  
+  <!-- EN: piercing spine -->
+  <PiercingSpine.label>gai xuyên phá</PiercingSpine.label>
+  <!-- EN: Carriers grow an opening in their upper chest along with a quiver of keratin spines. Using a hemogen-powered chemical reaction, they can fire these spines at high speed at nearby targets with surprising accuracy. -->
+  <PiercingSpine.description>Người mang gen này mọc một lỗ hở ở phần ngực trên cùng túi chứa đầy các chiếc gai chất sừng. Nhờ phản ứng hóa học sử dụng tinh chất máu, họ có thể bắn những chiếc gai này đi ở tốc độ cao vào các mục tiêu gần đó với độ chính xác đáng kinh ngạc.</PiercingSpine.description>
+  <!-- EN: spine -->
+  <PiercingSpine.symbolPack.prefixSymbols.0.symbol>gai xương</PiercingSpine.symbolPack.prefixSymbols.0.symbol>
+  <!-- EN: thorn -->
+  <PiercingSpine.symbolPack.prefixSymbols.1.symbol>gai nhọn</PiercingSpine.symbolPack.prefixSymbols.1.symbol>
+  <!-- EN: bolt -->
+  <PiercingSpine.symbolPack.prefixSymbols.2.symbol>mũi tên</PiercingSpine.symbolPack.prefixSymbols.2.symbol>
+  <!-- EN: spiner -->
+  <PiercingSpine.symbolPack.wholeNameSymbols.0.symbol>kẻ bắn gai</PiercingSpine.symbolPack.wholeNameSymbols.0.symbol>
+  
+  <!-- EN: gene implanter -->
+  <XenogermReimplanter.label>cấy ghép gen</XenogermReimplanter.label>
+  <!-- EN: Carriers of this gene can implant a copy of their xenogerm into another person through a somewhat gross-looking injector organ. Their own genetic material will then regrow very slowly. If they implant while their genes are regrowing, they will die. Germline genes will be unaffected. -->
+  <XenogermReimplanter.description>Người mang gen này có thể cấy ghép một bản sao phôi gen cấy ghép của mình vào cơ thể người khác thông qua một cơ quan tiêm trông khá ghê rợn. Vật chất di truyền của chính họ sau đó sẽ tái tạo lại rất chậm. Nếu họ tiến hành cấy ghép trong lúc gen vẫn đang tái tạo, họ sẽ chết. Các gen nội sinh dòng mầm sẽ không bị ảnh hưởng.</XenogermReimplanter.description>
+  <!-- EN: reimplanter -->
+  <XenogermReimplanter.labelShortAdj>người tái cấy gen</XenogermReimplanter.labelShortAdj>
+  
+</LanguageData>

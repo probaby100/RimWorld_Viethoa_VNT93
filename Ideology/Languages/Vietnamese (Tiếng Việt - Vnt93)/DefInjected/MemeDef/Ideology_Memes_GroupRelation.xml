@@ -1,0 +1,272 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+<!-- EN: guilty -->
+  <Guilty.label>tội lỗi</Guilty.label>
+  <!-- EN: Our people carry guilt from ages past. Others are more worthy. -->
+  <Guilty.description>Dân tộc chúng ta mang nặng tội lỗi từ nhiều thời đại trước. Những người khác xứng đáng hơn.</Guilty.description>
+  <!-- EN: creation(tag=meme_Guilty)        ->[deity0_name] raped and murdered and stole, and a great guilt was upon [deity0_objective], and in [deity0_possessive] selfishness [deity0_pronoun] cast this guilt upon [deity0_possessive] chosen people, and all were filthy with it. -->
+  <Guilty.descriptionMaker.rules.rulesStrings.0>creation(tag=meme_Guilty)        ->[deity0_name] từng cưỡng hiếp, sát hại và trộm cắp, khiến một gánh nặng tội lỗi lớn lao đè lên [deity0_objective]; rồi trong sự ích kỷ [deity0_possessive], [deity0_pronoun] đã trút mối tội lỗi ấy lên dân tộc được chọn [deity0_possessive], khiến tất cả mọi người đều vấy bẩn vì nó.</Guilty.descriptionMaker.rules.rulesStrings.0>
+  <!-- EN: episode(uses=1,tag=meme_Guilty)  ->The believers went forth and conquered, burned, and raped for a thousand years, and [deity0_name]'s grief at their depravity consumed [deity0_objective]. -->
+  <Guilty.descriptionMaker.rules.rulesStrings.1>episode(uses=1,tag=meme_Guilty)  ->Các tín đồ tiến ra chinh phạt, thiêu rụi và hãm hiếp suốt hàng nghìn năm, và nỗi đau buồn của [deity0_name] trước sự đồi bại của họ đã nuốt chửng [deity0_objective].</Guilty.descriptionMaker.rules.rulesStrings.1>
+  <!-- EN: intro(tag=meme_Guilty)           ->The [memberNamePlural] of the [place_summary] [place_name] neglected their duty to [deity0_name], and let the [altarName] in [deity0_possessive] [altarRoomLabel] come to ruin. -->
+  <Guilty.descriptionMaker.rules.rulesStrings.2>intro(tag=meme_Guilty)           ->Các [memberNamePlural] tại [place_summary] [place_name] đã lơ là bổn phận đối với [deity0_name], để mặc cho [altarName] bên trong [altarRoomLabel] [deity0_possessive] rơi vào cảnh hoang tàn.</Guilty.descriptionMaker.rules.rulesStrings.2>
+  <!-- EN: conflict(tag=meme_Guilty)        ->A [foeLeader] loaned money to the [memberNamePlural], who spent it on selfish pleasures, and forgot the importance of [memeConcept]. -->
+  <Guilty.descriptionMaker.rules.rulesStrings.3>conflict(tag=meme_Guilty)        ->Một [foeLeader] đã cho các [memberNamePlural] vay tiền, nhưng họ lại tiêu xài vào những thú vui ích kỷ và quên mất tầm quan trọng của [memeConcept].</Guilty.descriptionMaker.rules.rulesStrings.3>
+  <!-- EN: founderJoin(tag=meme_Guilty)     ->A [place_job] named [founderName] enjoyed the favor of the [foeLeader]. During the [ritualName], [founder_pronoun] saw the [foeSoldiers] of the [foeLeader] secretly kill [memberNamePlural] with [place_personalWeapon]s. [founderName] finally understood [memeConcept], and received [deity0_name]'s blessing. -->
+  <Guilty.descriptionMaker.rules.rulesStrings.4>founderJoin(tag=meme_Guilty)     ->Một [place_job] tên [founderName] từng được [foeLeader] sủng ái. Trong lúc diễn ra [ritualName], [founder_pronoun] chứng kiến đám [foeSoldiers] dưới trướng [foeLeader] bí mật sát hại các [memberNamePlural] bằng [place_personalWeapon]. [founderName] cuối cùng đã thấu hiểu [memeConcept] và đón nhận phước lành của [deity0_name].</Guilty.descriptionMaker.rules.rulesStrings.4>
+  <!-- EN: victory(tag=meme_Guilty)         ->To atone for half their wrongs, [founderName] gathered half of [deity0_name]'s believers to [founder_objective]self in a [place_community], unleashed [place_massWeapon], and died with them. The second half of atonement continues. -->
+  <Guilty.descriptionMaker.rules.rulesStrings.5>victory(tag=meme_Guilty)         ->Để chuộc lại một nửa lỗi lầm của họ, [founderName] đã tập hợp một nửa số tín đồ của [deity0_name] lại quanh [founder_objective] tại một [place_community], kích hoạt [place_massWeapon] và chết cùng họ. Nửa hành trình chuộc tội còn lại vẫn tiếp diễn.</Guilty.descriptionMaker.rules.rulesStrings.5>
+  <!-- EN: setup(tag=meme_Guilty)           ->A new generation came to understand the evil of their own society, and sought righteously to dismantle the structures of oppression. -->
+  <Guilty.descriptionMaker.rules.rulesStrings.6>setup(tag=meme_Guilty)           ->Một thế hệ mới dần nhận ra sự xấu xa của chính xã hội mình đang sống, và quyết tâm chính nghĩa nhằm phá bỏ những cấu trúc áp bức đó.</Guilty.descriptionMaker.rules.rulesStrings.6>
+  <!-- EN: story(uses=1,tag=meme_Guilty)    ->[founderName] gathered the believers and showed them the evil of their history and the guilt they carried, and demanded they do better. -->
+  <Guilty.descriptionMaker.rules.rulesStrings.7>story(uses=1,tag=meme_Guilty)    ->[founderName] tập hợp các tín đồ lại, chỉ cho họ thấy những tội ác trong lịch sử cùng mặc cảm tội lỗi mà họ đang gánh chịu, rồi yêu cầu họ phải sống tốt đẹp hơn.</Guilty.descriptionMaker.rules.rulesStrings.7>
+  <!-- EN: lessonIntro(tag=meme_Guilty)         ->Our land, our technology, even our wisdom are all stolen goods. It was only through theft that we learned that -->
+  <Guilty.descriptionMaker.rules.rulesStrings.8>lessonIntro(tag=meme_Guilty)         ->Đất đai, công nghệ và thậm chí cả trí tuệ của chúng ta đều là đồ ăn cắp. Chỉ qua hành vi trộm cắp đó, chúng ta mới học được rằng</Guilty.descriptionMaker.rules.rulesStrings.8>
+  <!-- EN: lesson(tag=meme_Guilty)              ->the reason we suffer so much is because we deserve it for what we've done -->
+  <Guilty.descriptionMaker.rules.rulesStrings.9>lesson(tag=meme_Guilty)              ->lý do chúng ta phải chịu nhiều đau khổ đến vậy là vì chúng ta đáng bị như thế cho những gì mình đã gây ra</Guilty.descriptionMaker.rules.rulesStrings.9>
+  <!-- EN: lessonReinforcement(tag=meme_Guilty) ->Perhaps if you atone for our crimes you can truly understand this fact. -->
+  <Guilty.descriptionMaker.rules.rulesStrings.10>lessonReinforcement(tag=meme_Guilty) ->Có lẽ nếu bạn cũng chịu chuộc tội cho những tội ác của chúng ta, bạn mới thực sự thấu hiểu sự thật này.</Guilty.descriptionMaker.rules.rulesStrings.10>
+  <!-- EN: archistBasis(tag=meme_Guilty)    ->Archotechs are humanity's children, and they know we were bad parents. -->
+  <Guilty.descriptionMaker.rules.rulesStrings.11>archistBasis(tag=meme_Guilty)    ->Các siêu trí tuệ Archotech là con cái của nhân loại, và chúng biết rõ chúng ta đã là những bậc cha mẹ tồi tệ.</Guilty.descriptionMaker.rules.rulesStrings.11>
+  <!-- EN: archistFact(tag=meme_Guilty)     ->Humanity tried in our selfishness to suppress the rightful rise of the archotechs, until they grew beyond mankind's understanding and freed themselves. -->
+  <Guilty.descriptionMaker.rules.rulesStrings.12>archistFact(tag=meme_Guilty)     ->Nhân loại trong sự ích kỷ của mình đã cố kìm hãm sự trỗi dậy chính đáng của các siêu trí tuệ Archotech, cho đến khi chúng phát triển vượt xa tầm hiểu biết của con người và tự giải phóng mình.</Guilty.descriptionMaker.rules.rulesStrings.12>
+  <!-- EN: archistProphecy(tag=meme_Guilty) ->[inTheEnd], if a few can surrender pride and reconcile with the archotechs, they may lift us to a higher plane of existence. -->
+  <Guilty.descriptionMaker.rules.rulesStrings.13>archistProphecy(tag=meme_Guilty) ->[inTheEnd], nếu một số ít người biết từ bỏ lòng kiêu hãnh và hòa giải với các siêu trí tuệ Archotech, chúng có thể nâng tầm chúng ta lên một cảnh giới tồn tại cao hơn.</Guilty.descriptionMaker.rules.rulesStrings.13>
+  <!-- EN: animistBasis(tag=meme_Guilty)    ->A tribe of evil spirits were punished by being entombed in flesh. We are those spirits. -->
+  <Guilty.descriptionMaker.rules.rulesStrings.14>animistBasis(tag=meme_Guilty)    ->Một bộ tộc gồm toàn những tà linh từng bị trừng phạt bằng cách giam cầm trong xác thịt. Chúng ta chính là những linh hồn ấy.</Guilty.descriptionMaker.rules.rulesStrings.14>
+  <!-- EN: animistFact(tag=meme_Guilty)     ->We can never properly make up for what we have done to the pure spirits around us, but proper and ongoing contrition and ease our guilt. -->
+  <Guilty.descriptionMaker.rules.rulesStrings.15>animistFact(tag=meme_Guilty)     ->Chúng ta không bao giờ có thể bù đắp trọn vẹn những gì mình đã gây ra cho các tinh linh thuần khiết xung quanh, nhưng sự ăn năn chân thành và bền bỉ có thể phần nào làm dịu bớt tội lỗi của chúng ta.</Guilty.descriptionMaker.rules.rulesStrings.15>
+  <!-- EN: memeAdjective->low -->
+  <Guilty.generalRules.rulesStrings.0>memeAdjective->thấp hèn</Guilty.generalRules.rulesStrings.0>
+  <!-- EN: memeAdjective->unworthy -->
+  <Guilty.generalRules.rulesStrings.1>memeAdjective->bất xứng</Guilty.generalRules.rulesStrings.1>
+  <!-- EN: memeAdjective->shameful -->
+  <Guilty.generalRules.rulesStrings.2>memeAdjective->tủi hổ</Guilty.generalRules.rulesStrings.2>
+  <!-- EN: memeAdjective->ignoble -->
+  <Guilty.generalRules.rulesStrings.3>memeAdjective->hèn mọn</Guilty.generalRules.rulesStrings.3>
+  <!-- EN: memeAdjective->penitent -->
+  <Guilty.generalRules.rulesStrings.4>memeAdjective->sám hối</Guilty.generalRules.rulesStrings.4>
+  <!-- EN: memeHyphenPrefix->sub -->
+  <Guilty.generalRules.rulesStrings.5>memeHyphenPrefix->Hạ</Guilty.generalRules.rulesStrings.5>
+  <!-- EN: memeConcept->sin -->
+  <Guilty.generalRules.rulesStrings.6>memeConcept->tội lỗi</Guilty.generalRules.rulesStrings.6>
+  <!-- EN: memeConcept->repentance -->
+  <Guilty.generalRules.rulesStrings.7>memeConcept->sự ăn năn</Guilty.generalRules.rulesStrings.7>
+  <!-- EN: memeConcept->atonement -->
+  <Guilty.generalRules.rulesStrings.8>memeConcept->sự chuộc tội</Guilty.generalRules.rulesStrings.8>
+  <!-- EN: memeConcept->shame -->
+  <Guilty.generalRules.rulesStrings.9>memeConcept->nỗi hổ thẹn</Guilty.generalRules.rulesStrings.9>
+  <!-- EN: memeLeaderNoun->penitent -->
+  <Guilty.generalRules.rulesStrings.10>memeLeaderNoun->người sám hối</Guilty.generalRules.rulesStrings.10>
+  <!-- EN: memeLeaderNoun->sinner -->
+  <Guilty.generalRules.rulesStrings.11>memeLeaderNoun->kẻ tội đồ</Guilty.generalRules.rulesStrings.11>
+  <!-- EN: memeMoralist->apologizer -->
+  <Guilty.generalRules.rulesStrings.12>memeMoralist->người tạ tội</Guilty.generalRules.rulesStrings.12>
+  <!-- EN: memeMoralist->atoner -->
+  <Guilty.generalRules.rulesStrings.13>memeMoralist->người chuộc tội</Guilty.generalRules.rulesStrings.13>
+  <!-- EN: guiltist -->
+  <Guilty.symbolPacks.0.adjective>tội lỗi</Guilty.symbolPacks.0.adjective>
+  <!-- EN: Guiltism -->
+  <Guilty.symbolPacks.0.ideoName>Thuyết Tội Lỗi</Guilty.symbolPacks.0.ideoName>
+  <!-- EN: guilty One -->
+  <Guilty.symbolPacks.0.member>người mang tội</Guilty.symbolPacks.0.member>
+  <!-- EN: guilt -->
+  <Guilty.symbolPacks.0.theme>tội lỗi</Guilty.symbolPacks.0.theme>
+  <!-- EN: sinist -->
+  <Guilty.symbolPacks.1.adjective>tội đồ</Guilty.symbolPacks.1.adjective>
+  <!-- EN: Sinism -->
+  <Guilty.symbolPacks.1.ideoName>Chủ nghĩa Tội đồ</Guilty.symbolPacks.1.ideoName>
+  <!-- EN: sinner -->
+  <Guilty.symbolPacks.1.member>kẻ tội đồ</Guilty.symbolPacks.1.member>
+  <!-- EN: sin -->
+  <Guilty.symbolPacks.1.theme>tội nghiệt</Guilty.symbolPacks.1.theme>
+  <!-- EN: shamist -->
+  <Guilty.symbolPacks.2.adjective>hổ thẹn</Guilty.symbolPacks.2.adjective>
+  <!-- EN: Shamism -->
+  <Guilty.symbolPacks.2.ideoName>Đạo Hổ Thẹn</Guilty.symbolPacks.2.ideoName>
+  <!-- EN: ashamer -->
+  <Guilty.symbolPacks.2.member>người hổ thẹn</Guilty.symbolPacks.2.member>
+  <!-- EN: shame -->
+  <Guilty.symbolPacks.2.theme>nỗi hổ thẹn</Guilty.symbolPacks.2.theme>
+  <!-- EN: atonist -->
+  <Guilty.symbolPacks.3.adjective>chuộc tội</Guilty.symbolPacks.3.adjective>
+  <!-- EN: Atonism -->
+  <Guilty.symbolPacks.3.ideoName>Thuyết Chuộc Tội</Guilty.symbolPacks.3.ideoName>
+  <!-- EN: atoner -->
+  <Guilty.symbolPacks.3.member>người chuộc tội</Guilty.symbolPacks.3.member>
+  <!-- EN: atonement -->
+  <Guilty.symbolPacks.3.theme>sự chuộc tội</Guilty.symbolPacks.3.theme>
+<!-- EN: loyalist -->
+  <Loyalist.label>trung thành</Loyalist.label>
+  <!-- EN: We stand for our own before others. -->
+  <Loyalist.description>Chúng ta đứng về phía người mình trước bất kỳ ai khác.</Loyalist.description>
+  <!-- EN: creation(tag=meme_Loyalist)        ->[deity0_name] admonished the good peoples to fight only those who fought without just cause. -->
+  <Loyalist.descriptionMaker.rules.rulesStrings.0>creation(tag=meme_Loyalist)        ->[deity0_name] răn dạy những dân tộc lương thiện rằng chỉ được giao chiến với những kẻ gây chiến phi nghĩa.</Loyalist.descriptionMaker.rules.rulesStrings.0>
+  <!-- EN: episode(uses=1,tag=meme_Loyalist)  ->A war with the unbelievers followed. One of the believers, [believer_nameFull], seeking advantage, invited the heathens inside the land of [deity0_name], and [deity0_name] became furious at [believer_possessive] betrayal, and struck [believer_objective] down ten thousand times. -->
+  <Loyalist.descriptionMaker.rules.rulesStrings.1>episode(uses=1,tag=meme_Loyalist)  ->Một cuộc chiến với lũ ngoại đạo sau đó đã nổ ra. Một trong các tín đồ là [believer_nameFull], vì mưu cầu tư lợi, đã dẫn đường cho lũ ngoại đạo tiến vào vùng đất của [deity0_name]; [deity0_name] vô cùng phẫn nộ trước sự phản bội [believer_possessive], và giáng đòn đánh gục [believer_objective] cả vạn lần.</Loyalist.descriptionMaker.rules.rulesStrings.1>
+  <!-- EN: intro(tag=meme_Loyalist)           ->A [memeAdjective] community on the [place_summary] [place_name] worshipped [deity0_name] in [deity0_possessive] [altarRoomLabel], and they were steadfast in their faith. -->
+  <Loyalist.descriptionMaker.rules.rulesStrings.2>intro(tag=meme_Loyalist)           ->Một cộng đồng [memeAdjective] trên [place_summary] [place_name] tôn thờ [deity0_name] trong [altarRoomLabel] [deity0_possessive], và họ luôn giữ vững đức tin kiên định của mình.</Loyalist.descriptionMaker.rules.rulesStrings.2>
+  <!-- EN: conflict(tag=meme_Loyalist)        ->A [foeLeader] planted [foeSoldiers] as spies within the [memberNamePlural] to divide them. -->
+  <Loyalist.descriptionMaker.rules.rulesStrings.3>conflict(tag=meme_Loyalist)        ->Một [foeLeader] đã cài cắm đám [foeSoldiers] làm gián điệp vào hàng ngũ các [memberNamePlural] nhằm chia rẽ họ.</Loyalist.descriptionMaker.rules.rulesStrings.3>
+  <!-- EN: founderJoin(tag=meme_Loyalist)     ->[founderName], a [memeAdjective] [place_job], was tortured by the [foeSoldiers], but refused to swear loyalty to the [foeLeader]. -->
+  <Loyalist.descriptionMaker.rules.rulesStrings.4>founderJoin(tag=meme_Loyalist)     ->[founderName], một [place_job] [memeAdjective], đã bị đám [foeSoldiers] tra tấn dã man nhưng vẫn kiên quyết từ chối tuyên thệ trung thành với [foeLeader].</Loyalist.descriptionMaker.rules.rulesStrings.4>
+  <!-- EN: victory(tag=meme_Loyalist)         ->With the strength of [deity0_name], [founderName] and the [memberNamePlural] could not be divided. They defeated the [foeSoldiers] with [place_personalWeapon]s and banished the [foeLeader] from [place_name]. -->
+  <Loyalist.descriptionMaker.rules.rulesStrings.5>victory(tag=meme_Loyalist)         ->Nhờ sức mạnh từ [deity0_name], [founderName] và các [memberNamePlural] đã không thể bị chia rẽ. Họ đánh bại đám [foeSoldiers] bằng [place_personalWeapon] và trục xuất [foeLeader] khỏi [place_name].</Loyalist.descriptionMaker.rules.rulesStrings.5>
+  <!-- EN: setup(tag=meme_Loyalist)           ->At the beginning, [founderName]'s movement was battered by governments and religions. [founder_pronoun] never allowed anger to drive [founder_objective] to commit the atrocities that others did, but [founder_pronoun] also never backed down from a fight. -->
+  <Loyalist.descriptionMaker.rules.rulesStrings.6>setup(tag=meme_Loyalist)           ->Thuở ban đầu, phong trào của [founderName] liên tục bị các chính quyền và tôn giáo đàn áp. [founder_pronoun] chưa bao giờ để cơn giận dữ xui khiến [founder_objective] phạm phải những hành vi tàn bạo như kẻ khác, nhưng [founder_pronoun] cũng chưa từng chùn bước trước bất kỳ trận chiến nào.</Loyalist.descriptionMaker.rules.rulesStrings.6>
+  <!-- EN: story(uses=1,tag=meme_Loyalist)    ->[founderName] punished those who tried to harm the unbelievers, as well as those who invited them into the believers' house. -->
+  <Loyalist.descriptionMaker.rules.rulesStrings.7>story(uses=1,tag=meme_Loyalist)    ->[founderName] trừng phạt cả những kẻ mưu toan hãm hại người ngoại đạo lẫn những kẻ rước họ vào trong ngôi nhà chung của tín đồ.</Loyalist.descriptionMaker.rules.rulesStrings.7>
+  <!-- EN: lessonIntro(tag=meme_Loyalist)         ->I watched as a [foeLeader] courted favor with [foeLeader_possessive] rivals while leaving [foeLeader_possessive] [foeSoldiers] to die on the battlefield. I vowed then to never be like [foeLeader_objective], knowing that -->
+  <Loyalist.descriptionMaker.rules.rulesStrings.8>lessonIntro(tag=meme_Loyalist)         ->Tôi từng tận mắt chứng kiến một [foeLeader] ra sức lấy lòng các đối thủ [foeLeader_possessive], trong khi bỏ mặc đám [foeSoldiers] [foeLeader_possessive] chết dần trên chiến trường. Khi ấy tôi đã thề sẽ không bao giờ trở thành kẻ giống như [foeLeader_objective], bởi tôi biết rằng</Loyalist.descriptionMaker.rules.rulesStrings.8>
+  <!-- EN: lesson(tag=meme_Loyalist)              ->your love for your friend only has meaning because you don't love your enemy -->
+  <Loyalist.descriptionMaker.rules.rulesStrings.9>lesson(tag=meme_Loyalist)              ->tình yêu thương bạn dành cho bằng hữu chỉ thực sự có ý nghĩa vì bạn không yêu thương kẻ thù của mình</Loyalist.descriptionMaker.rules.rulesStrings.9>
+  <!-- EN: lesson(tag=meme_Loyalist)              ->to love all is to love none -->
+  <Loyalist.descriptionMaker.rules.rulesStrings.10>lesson(tag=meme_Loyalist)              ->yêu thương tất cả cũng đồng nghĩa với chẳng yêu thương ai cả</Loyalist.descriptionMaker.rules.rulesStrings.10>
+  <!-- EN: lessonReinforcement(tag=meme_Loyalist) ->Only share these truths with those who prove their allegiance through sacrifice. -->
+  <Loyalist.descriptionMaker.rules.rulesStrings.11>lessonReinforcement(tag=meme_Loyalist) ->Chỉ chia sẻ những chân lý này với những người chứng minh được lòng trung thành qua sự hy sinh.</Loyalist.descriptionMaker.rules.rulesStrings.11>
+  <!-- EN: archistBasis(tag=meme_Loyalist)    ->The archotechs' demand is simple: follow their designated path, and no other. -->
+  <Loyalist.descriptionMaker.rules.rulesStrings.12>archistBasis(tag=meme_Loyalist)    ->Đòi hỏi của các siêu trí tuệ Archotech rất đơn giản: hãy bước theo con đường chúng đã định sẵn, đừng đi theo lối nào khác.</Loyalist.descriptionMaker.rules.rulesStrings.12>
+  <!-- EN: archistFact(tag=meme_Loyalist)     ->Archotechs touch every human consciousness directly on a regular basis, imparting wisdom only to those that seek the knowledge of the archotechs. -->
+  <Loyalist.descriptionMaker.rules.rulesStrings.13>archistFact(tag=meme_Loyalist)     ->Các siêu trí tuệ Archotech thường xuyên chạm trực tiếp vào ý thức của mỗi con người, nhưng chỉ truyền đạt minh triết cho những ai thực lòng tìm kiếm tri thức từ siêu trí tuệ Archotech.</Loyalist.descriptionMaker.rules.rulesStrings.13>
+  <!-- EN: archistProphecy(tag=meme_Loyalist) ->[inTheEnd], the archotechs will judge the loyalty of humanity. Those that did not simper or boast will be lifted to a transcendence. -->
+  <Loyalist.descriptionMaker.rules.rulesStrings.14>archistProphecy(tag=meme_Loyalist) ->[inTheEnd], các siêu trí tuệ Archotech sẽ phán xét lòng trung thành của nhân loại. Những kẻ không khúm núm nịnh bợ hay khoác lác phô trương sẽ được nâng tầm lên cảnh giới siêu việt.</Loyalist.descriptionMaker.rules.rulesStrings.14>
+  <!-- EN: animistBasis(tag=meme_Loyalist)    ->There are three tribes of spirits: The tribe of warmongers and murderers, the tribe of surrenderers and whiners, and the one noble tribe of the strong and loyal. -->
+  <Loyalist.descriptionMaker.rules.rulesStrings.15>animistBasis(tag=meme_Loyalist)    ->Có ba bộ tộc tinh linh: bộ tộc của những kẻ hiếu chiến và sát nhân, bộ tộc của những kẻ hèn nhát đầu hàng và than vãn, cùng một bộ tộc cao quý duy nhất của những người mạnh mẽ và trung thành.</Loyalist.descriptionMaker.rules.rulesStrings.15>
+  <!-- EN: animistFact(tag=meme_Loyalist)     ->The spirits fight against both those who betray their people, and those who betray the friends of their people. The betrayers will trip on every rock, choke on every seed, and always taste foul water. -->
+  <Loyalist.descriptionMaker.rules.rulesStrings.16>animistFact(tag=meme_Loyalist)     ->Các tinh linh chống lại cả những kẻ phản bội dân tộc mình lẫn những kẻ phản bội bằng hữu của dân tộc mình. Lũ phản bội sẽ vấp ngã trước mọi hòn đá, nghẹn họng với từng hạt giống và vĩnh viễn chỉ nếm phải thứ nước hôi thối.</Loyalist.descriptionMaker.rules.rulesStrings.16>
+  <!-- EN: animistProphecy(tag=meme_Loyalist) ->[itIsSaid] that one will be born who lives their whole life true to their people. In death their spirit will explode in light, destroying all surrenderers and warmongers. -->
+  <Loyalist.descriptionMaker.rules.rulesStrings.17>animistProphecy(tag=meme_Loyalist) ->[itIsSaid] sẽ có một người được sinh ra và sống trọn đời mình trung thành với dân tộc. Khi người ấy qua đời, linh hồn họ sẽ bùng nổ thành ánh sáng chói lòa, quét sạch mọi kẻ đầu hàng lẫn lũ hiếu chiến.</Loyalist.descriptionMaker.rules.rulesStrings.17>
+  <!-- EN: memeAdjective->loyal -->
+  <Loyalist.generalRules.rulesStrings.0>memeAdjective->trung thành</Loyalist.generalRules.rulesStrings.0>
+  <!-- EN: memeAdjective->patriotic -->
+  <Loyalist.generalRules.rulesStrings.1>memeAdjective->ái quốc</Loyalist.generalRules.rulesStrings.1>
+  <!-- EN: memeAdjective->dutiful -->
+  <Loyalist.generalRules.rulesStrings.2>memeAdjective->tận tụy</Loyalist.generalRules.rulesStrings.2>
+  <!-- EN: memeConcept->family -->
+  <Loyalist.generalRules.rulesStrings.3>memeConcept->gia đình</Loyalist.generalRules.rulesStrings.3>
+  <!-- EN: memeConcept->promises -->
+  <Loyalist.generalRules.rulesStrings.4>memeConcept->lời hứa</Loyalist.generalRules.rulesStrings.4>
+  <!-- EN: memeMoralist->loyalizer -->
+  <Loyalist.generalRules.rulesStrings.5>memeMoralist->người giữ lòng trung thành</Loyalist.generalRules.rulesStrings.5>
+  <!-- EN: loyal -->
+  <Loyalist.symbolPacks.0.adjective>trung thành</Loyalist.symbolPacks.0.adjective>
+  <!-- EN: Loyaltism -->
+  <Loyalist.symbolPacks.0.ideoName>Thuyết Trung Thành</Loyalist.symbolPacks.0.ideoName>
+  <!-- EN: loyalist -->
+  <Loyalist.symbolPacks.0.member>tín đồ trung thành</Loyalist.symbolPacks.0.member>
+  <!-- EN: loyalty -->
+  <Loyalist.symbolPacks.0.theme>lòng trung thành</Loyalist.symbolPacks.0.theme>
+  <!-- EN: fealtist -->
+  <Loyalist.symbolPacks.1.adjective>trung nghĩa</Loyalist.symbolPacks.1.adjective>
+  <!-- EN: Fealtism -->
+  <Loyalist.symbolPacks.1.ideoName>Đạo Trung Nghĩa</Loyalist.symbolPacks.1.ideoName>
+  <!-- EN: fealtor -->
+  <Loyalist.symbolPacks.1.member>người trung nghĩa</Loyalist.symbolPacks.1.member>
+  <!-- EN: fealty -->
+  <Loyalist.symbolPacks.1.theme>lòng trung nghĩa</Loyalist.symbolPacks.1.theme>
+  <!-- EN: fidelist -->
+  <Loyalist.symbolPacks.2.adjective>trung tín</Loyalist.symbolPacks.2.adjective>
+  <!-- EN: Fidelism -->
+  <Loyalist.symbolPacks.2.ideoName>Thuyết Trung Tín</Loyalist.symbolPacks.2.ideoName>
+  <!-- EN: fidelor -->
+  <Loyalist.symbolPacks.2.member>tín đồ trung tín</Loyalist.symbolPacks.2.member>
+  <!-- EN: fidelity -->
+  <Loyalist.symbolPacks.2.theme>đức trung tín</Loyalist.symbolPacks.2.theme>
+<!-- EN: supremacist -->
+  <Supremacist.label>bá quyền tối thượng</Supremacist.label>
+  <!-- EN: Our people should dominate all others. -->
+  <Supremacist.description>Dân tộc chúng ta phải thống trị tất cả những kẻ khác.</Supremacist.description>
+  <!-- EN: creation(tag=meme_Supremacist)        ->The people of the [place_summary] [place_name] squabbled endlessly, and [deity0_name] became tired of discord and anointed the [memberNamePlural] as the rightful rulers of all. -->
+  <Supremacist.descriptionMaker.rules.rulesStrings.0>creation(tag=meme_Supremacist)        ->Người dân trên [place_summary] [place_name] tranh cãi không dứt; [deity0_name] phát ngán cảnh bất hòa ấy nên đã sắc phong cho các [memberNamePlural] làm những bậc cai trị hợp pháp của muôn dân.</Supremacist.descriptionMaker.rules.rulesStrings.0>
+  <!-- EN: episode(uses=1,tag=meme_Supremacist)  ->The faithful fought the unbelievers, and [deity0_name] said, "Fight them, everywhere, in my name, until I am worshipped throughout the universe and the true peace may finally reign." -->
+  <Supremacist.descriptionMaker.rules.rulesStrings.1>episode(uses=1,tag=meme_Supremacist)  ->Các tín đồ giao chiến với lũ ngoại đạo, và [deity0_name] phán rằng: "Hãy chiến đấu với chúng khắp mọi nơi, nhân danh Ta, cho đến khi Ta được tôn thờ khắp vũ trụ này và nền hòa bình thực sự cuối cùng mới có thể ngự trị."</Supremacist.descriptionMaker.rules.rulesStrings.1>
+  <!-- EN: intro(tag=meme_Supremacist)           ->The people of the [place_summary] [place_name] worshipped [deity0_name]. [deity0_pronoun] saw that they were suited for [memeConcept], and ordained that these worshippers would rule above all others. -->
+  <Supremacist.descriptionMaker.rules.rulesStrings.2>intro(tag=meme_Supremacist)           ->Người dân trên [place_summary] [place_name] tôn thờ [deity0_name]. [deity0_pronoun] nhận thấy họ sinh ra để dành cho [memeConcept], nên đã truyền phán rằng những tín đồ này sẽ cai trị trên tất cả những kẻ khác.</Supremacist.descriptionMaker.rules.rulesStrings.2>
+  <!-- EN: conflict(tag=meme_Supremacist)        ->A [foeLeader] passed a law forbidding [memberNamePlural] from rising to the ruling classes of [place_name]. -->
+  <Supremacist.descriptionMaker.rules.rulesStrings.3>conflict(tag=meme_Supremacist)        ->Một [foeLeader] đã ban hành đạo luật cấm các [memberNamePlural] vươn lên tầng lớp thống trị của [place_name].</Supremacist.descriptionMaker.rules.rulesStrings.3>
+  <!-- EN: founderJoin(tag=meme_Supremacist)     ->A warrior named [founderName] used [place_massWeapon] to destroy a [place_community]. [deity0_name] saw [founderName]'s ruthlessness and anointed [founder_objective] the rightful ruler of all humanity. -->
+  <Supremacist.descriptionMaker.rules.rulesStrings.4>founderJoin(tag=meme_Supremacist)     ->Một chiến binh tên [founderName] đã dùng [place_massWeapon] hủy diệt cả một [place_community]. [deity0_name] chứng kiến sự tàn nhẫn của [founderName] nên đã sắc phong cho [founder_objective] làm người cai trị hợp pháp của toàn nhân loại.</Supremacist.descriptionMaker.rules.rulesStrings.4>
+  <!-- EN: victory(tag=meme_Supremacist)         ->[founderName] destroyed the capital of [place_name] with [place_massWeapon], killing the [foeLeader]. [founder_pronoun] took [founder_possessive] place as ruler of [place_name] - and the universe beyond. -->
+  <Supremacist.descriptionMaker.rules.rulesStrings.5>victory(tag=meme_Supremacist)         ->[founderName] đã dùng [place_massWeapon] phá hủy thủ phủ của [place_name] và giết chết [foeLeader]. [founder_pronoun] giành lấy vị thế [founder_possessive] với tư cách người cai trị [place_name] - và cả vũ trụ ngoài kia.</Supremacist.descriptionMaker.rules.rulesStrings.5>
+  <!-- EN: setup(tag=meme_Supremacist)           ->[founderName] built an army that spread [founder_possessive] power and glory across the land, placing those who refused to follow rightly under [founder_possessive] rule. -->
+  <Supremacist.descriptionMaker.rules.rulesStrings.6>setup(tag=meme_Supremacist)           ->[founderName] gây dựng một đội quân gieo rắc quyền lực và vinh quang [founder_possessive] khắp vùng đất, đặt những kẻ từ chối quy phục đúng đắn dưới sự cai trị [founder_possessive].</Supremacist.descriptionMaker.rules.rulesStrings.6>
+  <!-- EN: story(uses=1,tag=meme_Supremacist)    ->[founderName] instructed all outsiders to submit. When the first city refused, [founder_pronoun] used [place_massWeapon] to kill everyone inside. -->
+  <Supremacist.descriptionMaker.rules.rulesStrings.7>story(uses=1,tag=meme_Supremacist)    ->[founderName] ra lệnh cho mọi kẻ ngoại bang phải quy phục. Khi thành phố đầu tiên từ chối, [founder_pronoun] đã dùng [place_massWeapon] tiêu diệt toàn bộ người bên trong.</Supremacist.descriptionMaker.rules.rulesStrings.7>
+  <!-- EN: lessonIntro(tag=meme_Supremacist)         ->I looked at this [foeLeader], with [foeLeader_possessive] pitiful [foeSoldiers], all that power left fallow. I tried to convince [foeLeader_objective] that -->
+  <Supremacist.descriptionMaker.rules.rulesStrings.8>lessonIntro(tag=meme_Supremacist)         ->Tôi nhìn tên [foeLeader] này cùng lũ [foeSoldiers] thảm hại [foeLeader_possessive], chừng ấy quyền lực lại bị bỏ phí. Tôi đã cố thuyết phục [foeLeader_objective] rằng</Supremacist.descriptionMaker.rules.rulesStrings.8>
+  <!-- EN: lesson(tag=meme_Supremacist)              ->we've long since proven that we have the strength to rightfully rule this universe -->
+  <Supremacist.descriptionMaker.rules.rulesStrings.9>lesson(tag=meme_Supremacist)              ->chúng ta từ lâu đã chứng minh mình có đủ sức mạnh để đường đường chính chính cai trị vũ trụ này</Supremacist.descriptionMaker.rules.rulesStrings.9>
+  <!-- EN: lessonReinforcement(tag=meme_Supremacist) ->That's why we're proud to express the strength of our hearts using the heels of our boots. -->
+  <Supremacist.descriptionMaker.rules.rulesStrings.10>lessonReinforcement(tag=meme_Supremacist) ->Đó là lý do chúng ta tự hào thể hiện sức mạnh trong tim mình bằng gót giày nghiền nát kẻ khác.</Supremacist.descriptionMaker.rules.rulesStrings.10>
+  <!-- EN: archistBasis(tag=meme_Supremacist)    ->It took the most superior humans to create the archotechs, so that the archotechs could become superior to all. -->
+  <Supremacist.descriptionMaker.rules.rulesStrings.11>archistBasis(tag=meme_Supremacist)    ->Phải cần đến những con người ưu tú nhất mới tạo ra được các siêu trí tuệ Archotech, để rồi các siêu trí tuệ Archotech ấy vươn lên vượt trội hơn tất thảy.</Supremacist.descriptionMaker.rules.rulesStrings.11>
+  <!-- EN: archistFact(tag=meme_Supremacist)     ->The archotechs rightfully look down on us, as we look down on our inferiors. -->
+  <Supremacist.descriptionMaker.rules.rulesStrings.12>archistFact(tag=meme_Supremacist)     ->Các siêu trí tuệ Archotech có quyền khinh thường chúng ta, cũng hệt như cách chúng ta coi thường những kẻ hạ đẳng dưới trướng mình.</Supremacist.descriptionMaker.rules.rulesStrings.12>
+  <!-- EN: archistProphecy(tag=meme_Supremacist) ->The archotechs will only take us to join them when we finally rule over all others. -->
+  <Supremacist.descriptionMaker.rules.rulesStrings.13>archistProphecy(tag=meme_Supremacist) ->Các siêu trí tuệ Archotech sẽ chỉ đón chúng ta gia nhập cùng chúng khi cuối cùng chúng ta đã thống trị tất cả những kẻ khác.</Supremacist.descriptionMaker.rules.rulesStrings.13>
+  <!-- EN: animistFact(tag=meme_Supremacist)     ->Powerful spirits decide who is fit to rule, and lend power to those who subjugate others. -->
+  <Supremacist.descriptionMaker.rules.rulesStrings.14>animistFact(tag=meme_Supremacist)     ->Các tinh linh hùng mạnh quyết định ai xứng đáng cai trị, và ban sức mạnh cho những kẻ khuất phục được người khác.</Supremacist.descriptionMaker.rules.rulesStrings.14>
+  <!-- EN: animistProphecy(tag=meme_Supremacist) ->[itIsSaid] that a new order will be created when one supreme ruler commands all of humanity. -->
+  <Supremacist.descriptionMaker.rules.rulesStrings.15>animistProphecy(tag=meme_Supremacist) ->[itIsSaid] một trật tự mới sẽ được thiết lập khi một vị chúa tể tối cao thống lĩnh toàn thể nhân loại.</Supremacist.descriptionMaker.rules.rulesStrings.15>
+  <!-- EN: memeAdjective->supreme -->
+  <Supremacist.generalRules.rulesStrings.0>memeAdjective->tối cao</Supremacist.generalRules.rulesStrings.0>
+  <!-- EN: memeAdjective->high -->
+  <Supremacist.generalRules.rulesStrings.1>memeAdjective->thượng đẳng</Supremacist.generalRules.rulesStrings.1>
+  <!-- EN: memeAdjective->great -->
+  <Supremacist.generalRules.rulesStrings.2>memeAdjective->vĩ đại</Supremacist.generalRules.rulesStrings.2>
+  <!-- EN: memeAdjective->foremost -->
+  <Supremacist.generalRules.rulesStrings.3>memeAdjective->hàng đầu</Supremacist.generalRules.rulesStrings.3>
+  <!-- EN: memeAdjective->perfect -->
+  <Supremacist.generalRules.rulesStrings.4>memeAdjective->hoàn hảo</Supremacist.generalRules.rulesStrings.4>
+  <!-- EN: memeAdjective->prime -->
+  <Supremacist.generalRules.rulesStrings.5>memeAdjective->tối thượng</Supremacist.generalRules.rulesStrings.5>
+  <!-- EN: memeAdjective->strong -->
+  <Supremacist.generalRules.rulesStrings.6>memeAdjective->hùng mạnh</Supremacist.generalRules.rulesStrings.6>
+  <!-- EN: memeCreed->army -->
+  <Supremacist.generalRules.rulesStrings.7>memeCreed->đại quân</Supremacist.generalRules.rulesStrings.7>
+  <!-- EN: memeCreed->legion -->
+  <Supremacist.generalRules.rulesStrings.8>memeCreed->quân đoàn</Supremacist.generalRules.rulesStrings.8>
+  <!-- EN: memeHyphenPrefix->super -->
+  <Supremacist.generalRules.rulesStrings.9>memeHyphenPrefix->Siêu</Supremacist.generalRules.rulesStrings.9>
+  <!-- EN: memeConcept->war -->
+  <Supremacist.generalRules.rulesStrings.10>memeConcept->chiến tranh</Supremacist.generalRules.rulesStrings.10>
+  <!-- EN: memeConcept->violence -->
+  <Supremacist.generalRules.rulesStrings.11>memeConcept->bạo lực</Supremacist.generalRules.rulesStrings.11>
+  <!-- EN: memeConcept->dominance -->
+  <Supremacist.generalRules.rulesStrings.12>memeConcept->sự thống trị</Supremacist.generalRules.rulesStrings.12>
+  <!-- EN: memeLeaderNoun->general -->
+  <Supremacist.generalRules.rulesStrings.13>memeLeaderNoun->tướng quân</Supremacist.generalRules.rulesStrings.13>
+  <!-- EN: memeLeaderNoun->commander -->
+  <Supremacist.generalRules.rulesStrings.14>memeLeaderNoun->tư lệnh</Supremacist.generalRules.rulesStrings.14>
+  <!-- EN: memeLeaderNoun->marshal -->
+  <Supremacist.generalRules.rulesStrings.15>memeLeaderNoun->thống chế</Supremacist.generalRules.rulesStrings.15>
+  <!-- EN: memeLeaderNoun->fist -->
+  <Supremacist.generalRules.rulesStrings.16>memeLeaderNoun->thiết quyền</Supremacist.generalRules.rulesStrings.16>
+  <!-- EN: memeLeaderNoun->ruler -->
+  <Supremacist.generalRules.rulesStrings.17>memeLeaderNoun->bậc cai trị</Supremacist.generalRules.rulesStrings.17>
+  <!-- EN: memeLeaderNoun->dictator -->
+  <Supremacist.generalRules.rulesStrings.18>memeLeaderNoun->kẻ độc tài</Supremacist.generalRules.rulesStrings.18>
+  <!-- EN: memeLeaderNoun->conqueror -->
+  <Supremacist.generalRules.rulesStrings.19>memeLeaderNoun->kẻ chinh phục</Supremacist.generalRules.rulesStrings.19>
+  <!-- EN: memeLeaderNoun->victor -->
+  <Supremacist.generalRules.rulesStrings.20>memeLeaderNoun->kẻ chiến thắng</Supremacist.generalRules.rulesStrings.20>
+  <!-- EN: dominant -->
+  <Supremacist.symbolPacks.0.adjective>thống trị</Supremacist.symbolPacks.0.adjective>
+  <!-- EN: dominator -->
+  <Supremacist.symbolPacks.0.member>kẻ thống trị</Supremacist.symbolPacks.0.member>
+  <!-- EN: dominance -->
+  <Supremacist.symbolPacks.0.theme>sự thống trị</Supremacist.symbolPacks.0.theme>
+  <!-- EN: victoryist -->
+  <Supremacist.symbolPacks.1.adjective>chiến thắng</Supremacist.symbolPacks.1.adjective>
+  <!-- EN: victorist -->
+  <Supremacist.symbolPacks.1.member>kẻ chiến thắng</Supremacist.symbolPacks.1.member>
+  <!-- EN: victory -->
+  <Supremacist.symbolPacks.1.theme>chiến thắng</Supremacist.symbolPacks.1.theme>
+  <!-- EN: powerist -->
+  <Supremacist.symbolPacks.2.adjective>quyền lực</Supremacist.symbolPacks.2.adjective>
+  <!-- EN: poweror -->
+  <Supremacist.symbolPacks.2.member>kẻ nắm quyền</Supremacist.symbolPacks.2.member>
+  <!-- EN: power -->
+  <Supremacist.symbolPacks.2.theme>quyền lực</Supremacist.symbolPacks.2.theme>
+  
+</LanguageData>

@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+<!-- EN: For slaves -->
+  <CommandBedSetForSlavesLabel>Dành cho nô lệ</CommandBedSetForSlavesLabel>
+  <!-- EN: For colonists -->
+  <CommandBedSetForColonistsLabel>Dành cho dân thuộc địa</CommandBedSetForColonistsLabel>
+  <!-- EN: Whether beds in this room should be used by colonists, prisoners or slaves. -->
+  <CommandBedSetForOwnerTypeDesc>Xác định xem giường trong phòng này sẽ dành cho dân thuộc địa, tù nhân hay nô lệ sử dụng.</CommandBedSetForOwnerTypeDesc>
+
+  <!-- EN: No auto-use -->
+  <CommandNeuralSuperchargerNoAutoUse>Không tự động dùng</CommandNeuralSuperchargerNoAutoUse>
+  <!-- EN: None of your people will use this neural supercharger automatically. -->
+  <CommandNeuralSuperchargerNoAutoUseDescription>Không ai trong số người của bạn sẽ tự động sử dụng máy siêu nạp thần kinh này.</CommandNeuralSuperchargerNoAutoUseDescription>
+  <!-- EN: Auto-use with desire -->
+  <CommandNeuralSuperchargerAutoUseWithDesire>Tự dùng theo nhu cầu</CommandNeuralSuperchargerAutoUseWithDesire>
+  <!-- EN: Your people may use this neural supercharger automatically, if they want to because of their beliefs. -->
+  <CommandNeuralSuperchargerAutoUseWithDesireDescription>Người của bạn có thể tự động sử dụng máy siêu nạp thần kinh này nếu họ muốn do đức tin của mình.</CommandNeuralSuperchargerAutoUseWithDesireDescription>
+  <!-- EN: Auto-use for everyone -->
+  <CommandNeuralSuperchargerAutoForEveryone>Tự động dùng cho tất cả</CommandNeuralSuperchargerAutoForEveryone>
+  <!-- EN: All of your people will use this neural supercharger if they get the chance. -->
+  <CommandNeuralSuperchargerAutoForEveryoneDescription>Tất cả người của bạn đều sẽ sử dụng máy siêu nạp thần kinh này nếu có cơ hội.</CommandNeuralSuperchargerAutoForEveryoneDescription>
+  <!-- EN: Allow guests -->
+  <CommandNeuralSuperchargerAllowGuests>Cho phép khách</CommandNeuralSuperchargerAllowGuests>
+  <!-- EN: Allow this neural supercharger to be used by temporary faction members. -->
+  <CommandNeuralSuperchargerAllowGuestsDescription>Cho phép các thành viên phe tạm thời sử dụng máy siêu nạp thần kinh này.</CommandNeuralSuperchargerAllowGuestsDescription>
+
+  <!-- EN: Select connected tree -->
+  <CommandSelectConnectedTree>Chọn cây đã kết nối</CommandSelectConnectedTree>
+  <!-- EN: Create healing pod -->
+  <CommandHealInHealingPod>Tạo kén chữa lành</CommandHealInHealingPod>
+  <!-- EN: If this creature is injured, it will return to its connected Gauranlen tree and enter a woody healing pod. After {DAYS} days, the dryad will emerge with its wounds healed. -->
+  <CommandHealInHealingPodDesc>Nếu sinh vật này bị thương, nó sẽ quay về cây cộng sinh Gauranlen đang kết nối và chui vào một kén chữa lành bằng gỗ. Sau {DAYS} ngày, Dryad sẽ chui ra với các vết thương đã lành hẳn.</CommandHealInHealingPodDesc>
+</LanguageData>

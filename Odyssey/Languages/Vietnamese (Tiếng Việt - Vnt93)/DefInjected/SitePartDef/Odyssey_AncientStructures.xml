@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+<!-- EN: ancient chemfuel refinery -->
+  <OpportunitySite_AncientChemfuelRefinery.label>nhà máy lọc nhiên liệu hóa học cổ đại</OpportunitySite_AncientChemfuelRefinery.label>
+  <!-- EN: An abandoned industrial installation containing large quantities of chemfuel. It may also contain active security systems. -->
+  <OpportunitySite_AncientChemfuelRefinery.description>Một cơ sở công nghiệp bỏ hoang chứa lượng lớn nhiên liệu hóa học. Nơi đây cũng có thể còn các hệ thống an ninh đang hoạt động.</OpportunitySite_AncientChemfuelRefinery.description>
+  <!-- EN: Investigating {0}. -->
+  <OpportunitySite_AncientChemfuelRefinery.approachingReportString>Đang điều tra {0}.</OpportunitySite_AncientChemfuelRefinery.approachingReportString>
+  <!-- EN: Investigate {0} -->
+  <OpportunitySite_AncientChemfuelRefinery.approachOrderString>Điều tra {0}</OpportunitySite_AncientChemfuelRefinery.approachOrderString>
+  
+  <!-- EN: ancient garrison -->
+  <OpportunitySite_AncientGarrison.label>đồn trú cổ đại</OpportunitySite_AncientGarrison.label>
+  <!-- EN: A long-abandoned military structure. It may still contain valuable items, as well as active security systems. Use caution while exploring these ruins. -->
+  <OpportunitySite_AncientGarrison.description>Một công trình quân sự đã bị bỏ hoang từ lâu. Nơi đây vẫn có thể chứa những vật phẩm giá trị, cùng với các hệ thống an ninh còn đang hoạt động. Hãy thận trọng khi thám hiểm những tàn tích này.</OpportunitySite_AncientGarrison.description>
+  <!-- EN: Investigating {0}. -->
+  <OpportunitySite_AncientGarrison.approachingReportString>Đang điều tra {0}.</OpportunitySite_AncientGarrison.approachingReportString>
+  <!-- EN: Investigate {0} -->
+  <OpportunitySite_AncientGarrison.approachOrderString>Điều tra {0}</OpportunitySite_AncientGarrison.approachOrderString>
+  
+  <!-- EN: infested settlement -->
+  <OpportunitySite_AncientInfestedSettlement.label>khu định cư bị xâm nhiễm</OpportunitySite_AncientInfestedSettlement.label>
+  <!-- EN: A once-prosperous settlement that's succumb to an insect infestation. It may still contain valuable resources. -->
+  <OpportunitySite_AncientInfestedSettlement.description>Một khu định cư từng một thời phồn thịnh nay đã gục ngã trước một ổ dịch côn trùng. Nơi đây vẫn có thể chứa những nguồn tài nguyên giá trị.</OpportunitySite_AncientInfestedSettlement.description>
+  <!-- EN: Investigating {0}. -->
+  <OpportunitySite_AncientInfestedSettlement.approachingReportString>Đang điều tra {0}.</OpportunitySite_AncientInfestedSettlement.approachingReportString>
+  <!-- EN: Investigate {0} -->
+  <OpportunitySite_AncientInfestedSettlement.approachOrderString>Điều tra {0}</OpportunitySite_AncientInfestedSettlement.approachOrderString>
+  
+  <!-- EN: ancient launch site -->
+  <OpportunitySite_AncientLaunchSite.label>bãi phóng cổ đại</OpportunitySite_AncientLaunchSite.label>
+  <!-- EN: An abandoned collection of launch pads used to deliver supplies to orbital platforms. It contains working transport pods. -->
+  <OpportunitySite_AncientLaunchSite.description>Một tổ hợp bệ phóng bỏ hoang từng được dùng để vận chuyển vật tư lên các trạm quỹ đạo. Nơi đây vẫn còn những kén vận tải phóng đi còn hoạt động.</OpportunitySite_AncientLaunchSite.description>
+  <!-- EN: Investigating {0}. -->
+  <OpportunitySite_AncientLaunchSite.approachingReportString>Đang điều tra {0}.</OpportunitySite_AncientLaunchSite.approachingReportString>
+  <!-- EN: Investigate {0} -->
+  <OpportunitySite_AncientLaunchSite.approachOrderString>Điều tra {0}</OpportunitySite_AncientLaunchSite.approachOrderString>
+  
+  <!-- EN: ancient warehouse -->
+  <OpportunitySite_AncientWarehouse.label>nhà kho cổ đại</OpportunitySite_AncientWarehouse.label>
+  <!-- EN: An abandoned warehouse. It still contains valuables. It may also contain active security systems. -->
+  <OpportunitySite_AncientWarehouse.description>Một nhà kho bỏ hoang. Nơi đây vẫn còn chứa nhiều vật phẩm giá trị. Nơi đây cũng có thể còn các hệ thống an ninh đang hoạt động.</OpportunitySite_AncientWarehouse.description>
+  <!-- EN: Investigating {0}. -->
+  <OpportunitySite_AncientWarehouse.approachingReportString>Đang điều tra {0}.</OpportunitySite_AncientWarehouse.approachingReportString>
+  <!-- EN: Investigate {0} -->
+  <OpportunitySite_AncientWarehouse.approachOrderString>Điều tra {0}</OpportunitySite_AncientWarehouse.approachOrderString>
+  
+</LanguageData>

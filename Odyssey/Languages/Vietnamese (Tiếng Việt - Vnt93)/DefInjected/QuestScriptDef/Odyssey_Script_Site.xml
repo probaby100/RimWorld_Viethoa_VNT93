@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+<!-- EN:
+    <li>attackReason->claim the surveying scanner was sent to spy on their secret rituals</li>
+    <li>attackReason->say the surveying site infringes on their territory</li>
+    <li>attackReason->say they were sent to destroy the scanner as payback</li>
+    <li>attackReason->claim the surveying scanner is too close to one of their hidden stashes</li>
+    <li>attackReason->want to scrap the surveying equipment for parts</li>
+    <li>attackReason->claim that the surveying scanner is secretly a weapon and its activation has caused psychic disturbances</li>
+  -->
+  <SurveySite.questContentRules.rulesStrings>
+    <li>attackReason->tuyên bố máy quét khảo sát được điều tới để do thám các nghi lễ bí mật của chúng</li>
+    <li>attackReason->nói rằng điểm khảo sát đã xâm phạm lãnh thổ của chúng</li>
+    <li>attackReason->nói rằng chúng nhận lệnh tới phá hủy máy quét để trả thù</li>
+    <li>attackReason->tuyên bố máy quét khảo sát nằm quá gần một kho đồ bí mật của chúng</li>
+    <li>attackReason->muốn tháo dỡ thiết bị khảo sát để lấy linh kiện</li>
+    <li>attackReason->tuyên bố máy quét khảo sát thực chất là một vũ khí bí mật và việc kích hoạt nó đã gây ra nhiễu loạn tâm linh</li>
+  </SurveySite.questContentRules.rulesStrings>
+  <!-- EN:
+    <li>questDescription(askerIsNull==true)->An anonymous AI has requested your help defending surveying equipment at a remote site.\n\nThe surveying operation will take ten to fifteen days and will require traveling to a remote destination.\n\nIn exchange for your services, the AI is offering a valuable gravtech device.</li>
+    <li>questDescription(asker_factionLeader==true)->[asker_faction_leaderTitle] [asker_nameFull] of [asker_faction_name] has heard rumors of your gravship. [asker_pronoun] wants to survey a distant region and asks that you protect [asker_possessive] surveying equipment.\n\nThe surveying operation will take ten to fifteen days and will require traveling to a remote destination.\n\nIn exchange for your services, [asker_nameDef] is offering a valuable gravtech device.</li>
+    <li>questDescription(asker_royalInCurrentFaction==true)->[asker_nameFull], a [asker_royalTitleInCurrentFaction] of [asker_faction_name], requests that you protect [asker_possessive] surveying operation. If you do so, [asker_pronoun] will reward you handsomely.\n\nThe surveying operation will take ten to fifteen days and will require traveling to a remote destination.\n\nIn exchange for your services, [asker_nameDef] is offering a valuable gravtech device.</li>
+  -->
+  <SurveySite.questDescriptionRules.rulesStrings>
+    <li>questDescription(askerIsNull==true)->Một AI ẩn danh vừa đề nghị bạn giúp bảo vệ thiết bị khảo sát tại một địa điểm hẻo lánh.\n\nHoạt động khảo sát sẽ kéo dài từ mười đến mười lăm ngày và đòi hỏi phải di chuyển tới một nơi xa xôi.\n\nĐổi lại sự giúp đỡ của bạn, AI này sẽ trao tặng một thiết bị công nghệ phản trọng lực giá trị.</li>
+    <li>questDescription(asker_factionLeader==true)->[asker_faction_leaderTitle] [asker_nameFull] thuộc phe [asker_faction_name] đã nghe đồn về con tàu phản trọng lực của bạn. [asker_pronoun] muốn khảo sát một vùng đất xa xôi và nhờ bạn bảo vệ các thiết bị khảo sát [asker_possessive].\n\nHoạt động khảo sát sẽ kéo dài từ mười đến mười lăm ngày và đòi hỏi phải di chuyển tới một nơi xa xôi.\n\nĐổi lại sự giúp đỡ của bạn, [asker_nameDef] sẽ trao tặng một thiết bị công nghệ phản trọng lực giá trị.</li>
+    <li>questDescription(asker_royalInCurrentFaction==true)->[asker_nameFull], một [asker_royalTitleInCurrentFaction] của phe [asker_faction_name], đề nghị bạn bảo vệ chiến dịch khảo sát [asker_possessive]. Nếu bạn làm vậy, [asker_pronoun] sẽ hậu tạ xứng đáng.\n\nHoạt động khảo sát sẽ kéo dài từ mười đến mười lăm ngày và đòi hỏi phải di chuyển tới một nơi xa xôi.\n\nĐổi lại sự phục vụ của bạn, [asker_nameDef] sẽ trao tặng một thiết bị công nghệ phản trọng lực giá trị.</li>
+  </SurveySite.questDescriptionRules.rulesStrings>
+  <!-- EN:
+    <li>questName->Surveying [site]</li>
+    <li>questName->[remote] Survey</li>
+    <li>questName(p=0.5)->Defending the Scanner</li>
+    <li>questName(p=0.5)->Remote Protection</li>
+    <li>site->Site</li>
+    <li>site->Station</li>
+    <li>site->Defense</li>
+    <li>site->Operation</li>
+    <li>remote->Remote</li>
+    <li>remote->Regional</li>
+    <li>remote->Distant</li>
+  -->
+  <SurveySite.questNameRules.rulesStrings>
+    <li>questName->[site] khảo sát</li>
+    <li>questName->Cuộc khảo sát [remote]</li>
+    <li>questName(p=0.5)->Bảo vệ máy quét</li>
+    <li>questName(p=0.5)->Bảo vệ từ xa</li>
+    <li>site->Địa điểm</li>
+    <li>site->Trạm</li>
+    <li>site->Phòng tuyến</li>
+    <li>site->Chiến dịch</li>
+    <li>remote->từ xa</li>
+    <li>remote->khu vực</li>
+    <li>remote->xa xôi</li>
+  </SurveySite.questNameRules.rulesStrings>
+  <!-- EN: Quest expired: [resolvedQuestName] -->
+  <SurveySite.LetterLabelQuestExpired.slateRef>Nhiệm vụ đã hết hạn: [resolvedQuestName]</SurveySite.LetterLabelQuestExpired.slateRef>
+  <!-- EN: The scanner has gone offline. The quest [resolvedQuestName] has expired. -->
+  <SurveySite.LetterTextQuestExpired.slateRef>Máy quét đã ngoại tuyến. Nhiệm vụ [resolvedQuestName] đã hết hạn.</SurveySite.LetterTextQuestExpired.slateRef>
+  <!-- EN: {BASETEXT}\n\nThe [enemyFaction_pawnsPlural] [attackReason]. -->
+  <SurveySite.root.nodes.Root_SurveyScanner.raidLetterText>{BASETEXT}\n\nNhững [enemyFaction_pawnsPlural] đó [attackReason].</SurveySite.root.nodes.Root_SurveyScanner.raidLetterText>
+  <!-- EN: Quest completed -->
+  <SurveySite.root.nodes.AllSignals.node.node.nodes.Letter.label.slateRef>Hoàn thành nhiệm vụ</SurveySite.root.nodes.AllSignals.node.node.nodes.Letter.label.slateRef>
+  <!-- EN: You have successfully completed the quest '[resolvedQuestName]'! -->
+  <SurveySite.root.nodes.AllSignals.node.node.nodes.Letter.text.slateRef>Bạn đã hoàn thành xuất sắc nhiệm vụ '[resolvedQuestName]'!</SurveySite.root.nodes.AllSignals.node.node.nodes.Letter.text.slateRef>
+  
+</LanguageData>

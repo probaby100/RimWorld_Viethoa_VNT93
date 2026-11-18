@@ -1,0 +1,450 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+<!-- ITab titles -->
+  <!-- EN: Bills -->
+  <TabBills>Đơn chế tạo</TabBills>
+  <!-- EN: Growing -->
+  <TabGrowing>Trồng trọt</TabGrowing>
+  <!-- EN: Bio -->
+  <TabCharacter>Tiểu sử</TabCharacter>
+  <!-- EN: Training -->
+  <TabTraining>Huấn luyện</TabTraining>
+  <!-- EN: Prisoner -->
+  <TabPrisoner>Tù nhân</TabPrisoner>
+  <!-- EN: Guest -->
+  <TabGuest>Khách</TabGuest>
+  <!-- EN: Gear -->
+  <TabGear>Trang bị</TabGear>
+  <!-- EN: Needs -->
+  <TabNeeds>Nhu cầu</TabNeeds>
+  <!-- EN: Storage -->
+  <TabStorage>Lưu trữ</TabStorage>
+  <!-- EN: Shells -->
+  <TabShells>Đạn pháo</TabShells>
+  <!-- EN: Health -->
+  <TabHealth>Sức khỏe</TabHealth>
+  <!-- EN: Race -->
+  <TabRace>Chủng loài</TabRace>
+  <!-- EN: Basics -->
+  <TabBasics>Cơ bản</TabBasics>
+  <!-- EN: Stats -->
+  <TabStats>Chỉ số</TabStats>
+  <!-- EN: Records -->
+  <TabRecords>Thành tích</TabRecords>
+  <!-- EN: Art -->
+  <TabArt>Nghệ thuật</TabArt>
+  <!-- EN: Social -->
+  <TabSocial>Giao tiếp</TabSocial>
+  <!-- EN: Log -->
+  <TabLog>Nhật ký</TabLog>
+  <!-- EN: Animals -->
+  <TabPenAnimals>Vật nuôi</TabPenAnimals>
+  <!-- EN: Food -->
+  <TabPenFood>Thức ăn</TabPenFood>
+  <!-- EN: Auto-cut -->
+  <TabPenAutoCut>Tự động cắt</TabPenAutoCut>
+  <!-- EN: Caravan -->
+  <TabFormingCaravan>Đoàn lữ hành</TabFormingCaravan>
+  <!-- EN: Contents -->
+  <TabTransporterContents>Bên trong</TabTransporterContents>
+  <!-- EN: Travel -->
+  <TabMapPortalContents>Di chuyển</TabMapPortalContents>
+  <!-- EN: Contents -->
+  <TabCasketContents>Bên trong</TabCasketContents>
+  <!-- EN: Details -->
+  <TabBookContents>Chi tiết</TabBookContents>
+  <!-- EN: Study -->
+  <TabStudyNotesContents>Nghiên cứu</TabStudyNotesContents>
+  <!-- EN: Auto-cut -->
+  <TabWindTurbineAutoCut>Tự động cắt</TabWindTurbineAutoCut>
+  
+  <!-- Bills tab  -->
+  <!-- EN: Add bill -->
+  <AddBill>Thêm đơn chế tạo</AddBill>
+  <!-- EN: The recipe {0} requires the skills below. None of your colonists have these skills, so nobody will do this bill. -->
+  <RecipeRequiresSkills>Công thức {0} yêu cầu các kỹ năng bên dưới. Không dân thuộc địa nào của bạn đạt kỹ năng này nên sẽ không ai thực hiện đơn chế tạo này.</RecipeRequiresSkills>
+  <!-- EN: Min skill -->
+  <MinimumSkill>Kỹ năng tối thiểu</MinimumSkill>
+  <!-- EN: SUSPENDED -->
+  <SuspendedCaps>ĐÃ TẠM DỪNG</SuspendedCaps>
+  <!-- EN: Worker: {1_labelShort} -->
+  <BoundWorkerIs>Người làm: {1_labelShort}</BoundWorkerIs>
+  <!-- EN: Plant -->
+  <PlantVerb>Trồng</PlantVerb>
+  <!-- EN: Copied bill cannot be pasted here -->
+  <ClipboardBillNotAvailableHere>Không thể dán đơn chế tạo đã sao chép vào đây</ClipboardBillNotAvailableHere>
+  <!-- EN: Move up -->
+  <ReorderBillUpTip>Chuyển lên</ReorderBillUpTip>
+  <!-- EN: Move down -->
+  <ReorderBillDownTip>Chuyển xuống</ReorderBillDownTip>
+  <!-- EN: Delete -->
+  <DeleteBillTip>Xóa</DeleteBillTip>
+  <!-- EN: Copy to the clipboard -->
+  <CopyBillTip>Sao chép vào khay nhớ tạm</CopyBillTip>
+  <!-- EN: Suspend -->
+  <SuspendBillTip>Tạm dừng</SuspendBillTip>
+  <!-- EN: Paste -->
+  <PasteBillTip>Dán</PasteBillTip>
+  <!-- EN: can't add more -->
+  <PasteBillTip_LimitReached>không thể thêm nữa</PasteBillTip_LimitReached>
+  <!-- EN: Finishes in -->
+  <FinishesIn>Hoàn tất sau</FinishesIn>
+
+  <!-- Guest/prisoner tab -->
+  <!-- EN: Resistance -->
+  <RecruitmentResistance>Kháng cự</RecruitmentResistance>
+  <!-- EN: How much doubt this prisoner has about joining your faction. When this reaches zero, they can be recruited. -->
+  <RecruitmentResistanceDesc>Sức kháng cự cho thấy mức độ do dự của tù nhân này trước khi gia nhập phe bạn. Khi chỉ số này về không, bạn có thể chiêu mộ họ.</RecruitmentResistanceDesc>
+  <!-- EN: {0} base resistance -->
+  <RecruitmentResistanceFromPawnKind>sức kháng cự gốc {0}</RecruitmentResistanceFromPawnKind>
+  <!-- EN: Relations gain on release -->
+  <PrisonerReleasePotentialRelationGains>Thiện cảm tăng khi trả tự do</PrisonerReleasePotentialRelationGains>
+<!-- EN: The faction goodwill you will get from the prisoner's faction if you release them. This is affected by the prisoner's identity, health, and mental condition. -->
+  <PrisonerReleaseRelationGainsDesc>Thiện cảm phe phái mà bạn sẽ nhận được từ phe của tù nhân nếu trả tự do cho họ. Lượng thiện cảm này phụ thuộc vào thân phận, sức khỏe và tình trạng tinh thần của tù nhân.</PrisonerReleaseRelationGainsDesc>
+  <!-- EN: Prison break interval -->
+  <PrisonBreakMTBDays>Chu kỳ vượt ngục</PrisonBreakMTBDays>
+  <!-- EN: The average days awake between prison breaks. This is affected by mood, mobility, the number of prison doors, and time since the last prison break.\n\nNote that this does not include time spent asleep. -->
+  <PrisonBreakMTBDaysDescription>Số ngày thức trung bình giữa các lần vượt ngục. Chỉ số này chịu ảnh hưởng bởi tâm trạng, khả năng di chuyển, số lượng cửa phòng giam và khoảng thời gian kể từ lần vượt ngục trước.\n\nLưu ý rằng thời gian ngủ không được tính vào con số này.</PrisonBreakMTBDaysDescription>
+  <!-- EN: Never -->
+  <Never>Không bao giờ</Never>
+  <!-- EN: Not while asleep -->
+  <NotWhileAsleep>Không khi đang ngủ</NotWhileAsleep>
+  <!-- EN: Breaking out now -->
+  <CurrentlyPrisonBreaking>Đang vượt ngục</CurrentlyPrisonBreaking>
+  <!-- EN: Door count -->
+  <FactorForDoorCount>Số lượng cửa</FactorForDoorCount>
+  <!-- EN: Movement -->
+  <FactorForMovement>Di chuyển</FactorForMovement>
+  <!-- EN: Slave price -->
+  <SlavePrice>Giá nô lệ</SlavePrice>
+  <!-- EN: The base market value of this slave if sold. -->
+  <SlavePriceDescription>Giá trị thị trường cơ bản của nô lệ này nếu đem bán.</SlavePriceDescription>
+  <!-- EN: Gets food -->
+  <GetsFood>Được cấp thức ăn</GetsFood>
+  <!-- EN: Doctors care -->
+  <DoctorsCare>Bác sĩ chăm sóc</DoctorsCare>
+  <!-- EN: Gets medicine -->
+  <GetsMedicine>Được dùng thuốc</GetsMedicine>
+  <!-- EN: Try to recruit -->
+  <ShouldTryToRecruit>Thử chiêu mộ</ShouldTryToRecruit>
+  <!-- EN: Considered guilty (expires in {0}) -->
+  <ConsideredGuilty>Bị coi là có tội (hết hạn sau {0})</ConsideredGuilty>
+  <!-- EN: Considered guilty -->
+  <ConsideredGuiltyNoTimer>Bị coi là có tội</ConsideredGuiltyNoTimer>
+  <!-- EN: Last resistance reduction -->
+  <LastRecruitment>Lần giảm sức kháng cự gần nhất</LastRecruitment>
+  <!-- EN: How much {0_nameDef}'s resistance was reduced by {1} when {0_pronoun} was last recruited. -->
+  <LastRecruitmentDescription>Mức giảm {1} sức kháng cự của {0_nameDef} trong lần cuối {0_pronoun} được chiêu mộ.</LastRecruitmentDescription>
+  <!-- EN: Opinion of recruiter -->
+  <OpinionOfRecruiter>Thiện cảm với người chiêu mộ</OpinionOfRecruiter>
+  <!-- EN: Recruiter negotiation ability -->
+  <RecruiterNegotiationAbility>Khả năng đàm phán của người chiêu mộ</RecruiterNegotiationAbility>
+  <!-- EN: Unwavering loyalty -->
+  <NonRecruitable>Trung thành sắt đá</NonRecruitable>
+  <!-- EN: This prisoner is so unwaveringly loyal to their home that they refuse to be recruited entirely. -->
+  <NonRecruitableTip>Tù nhân này trung thành một lòng với quê hương của họ đến mức hoàn toàn từ chối mọi nỗ lực chiêu mộ.</NonRecruitableTip>
+  <!-- EN: What type of medicine can be given to this prisoner. -->
+  <MedicineQualityDescriptionPrisoner>Loại thuốc y tế được phép dùng cho tù nhân này.</MedicineQualityDescriptionPrisoner>
+
+
+
+
+  <!-- Medical - general -->
+  <!-- EN: Move speed -->
+  <MoveSpeed>Tốc độ di chuyển</MoveSpeed>
+  <!-- EN: Efficiency -->
+  <Efficiency>Hiệu suất</Efficiency>
+  <!-- EN: Part efficiency -->
+  <PartEfficiency>Hiệu suất bộ phận</PartEfficiency>
+  <!-- EN: Body part efficiency -->
+  <BodyPartEfficiency>Hiệu suất bộ phận cơ thể</BodyPartEfficiency>
+  <!-- EN: Gone -->
+  <MissingBodyPart>Mất hẳn</MissingBodyPart>
+  <!-- EN: Destroyed -->
+  <DestroyedBodyPart>Bị phá hủy</DestroyedBodyPart>
+  <!-- EN: Shattered -->
+  <ShatteredBodyPart>Bị dập nát</ShatteredBodyPart>
+  <!-- EN: Removed -->
+  <RemovedBodyPart>Đã gỡ bỏ</RemovedBodyPart>
+  <!-- EN: Healthy -->
+  <Healthy>Khỏe mạnh</Healthy>
+  <!-- EN: In pain -->
+  <InPain>Đang đau đớn</InPain>
+  <!-- EN: Pain -->
+  <PainLevel>Cơn đau</PainLevel>
+  <!-- EN: Injured -->
+  <Injured>Bị thương</Injured>
+  <!-- EN: untended injury -->
+  <UntendedInjury>vết thương chưa băng bó</UntendedInjury>
+  <!-- EN: no health conditions -->
+  <NoHealthConditions>không có vấn đề sức khỏe nào</NoHealthConditions>
+  <!-- EN: Whole body -->
+  <WholeBody>Toàn thân</WholeBody>
+  <!-- EN: Data processing -->
+  <DataProcessing>Xử lý dữ liệu</DataProcessing>
+  <!-- EN: Communication -->
+  <Communication>Giao tiếp</Communication>
+  <!-- EN: Affects -->
+  <Affects>Ảnh hưởng</Affects>
+  <!-- EN: Bleeding -->
+  <BleedingRate>Chảy máu</BleedingRate>
+  <!-- EN: death in {0} -->
+  <TimeToDeath>chết sau {0}</TimeToDeath>
+  <!-- EN: no immediate danger -->
+  <WontBleedOutSoon>chưa nguy hiểm ngay</WontBleedOutSoon>
+  <!-- EN: Overview -->
+  <HealthOverview>Tổng quan</HealthOverview>
+  <!-- EN: Operations -->
+  <MedicalOperationsShort>Phẫu thuật</MedicalOperationsShort>
+  <!-- EN: Modifications -->
+  <MedicalOperationsMechanoidsShort>Cải biến</MedicalOperationsMechanoidsShort>
+<!-- EN: Medical operations -->
+  <MedicalOperations>Phẫu thuật y tế</MedicalOperations>
+  <!-- EN: amputate -->
+  <Amputate>cắt cụt</Amputate>
+  <!-- EN: harvest -->
+  <HarvestOrgan>lấy nội tạng</HarvestOrgan>
+  <!-- EN: remove -->
+  <RemoveOrgan>gỡ bỏ</RemoveOrgan>
+  <!-- EN: memory -->
+  <MemoryLower>ký ức</MemoryLower>
+  <!-- EN: social interactions -->
+  <SocialInteractionsLower>tương tác xã hội</SocialInteractionsLower>
+  <!-- EN: Hunger rate -->
+  <HungerRate>Mức độ đói</HungerRate>
+  <!-- EN: Food consumption -->
+  <FoodConsumption>Tiêu thụ thức ăn</FoodConsumption>
+  <!-- EN: Tiredness -->
+  <Tiredness>Độ mệt mỏi</Tiredness>
+  <!-- EN: Pain -->
+  <PainFactor>Cảm giác đau</PainFactor>
+  <!-- EN: Prevents infection -->
+  <PreventsInfection>Ngừa nhiễm trùng</PreventsInfection>
+  <!-- EN: Allow self-tend -->
+  <AllowSelfTend>Cho phép tự băng bó</AllowSelfTend>
+  <!-- EN: {0} with self-tend enabled will automatically tend to themselves on the spot at {1} the normal efficiency. -->
+  <AllowSelfTendTip>{0} khi bật chế độ tự băng bó sẽ tự động tự băng bó ngay tại chỗ với hiệu quả bằng {1} mức bình thường.</AllowSelfTendTip>
+  <!-- EN: death in {0} -->
+  <DeathIn>chết sau {0}</DeathIn>
+  <!-- EN: Allow medicine -->
+  <AllowMedicine>Cho phép dùng thuốc</AllowMedicine>
+  <!-- EN: What type of medicine can be given to this person. -->
+  <MedicineQualityDescription>Loại thuốc y tế được phép dùng cho người này.</MedicineQualityDescription>
+  <!-- EN: What type of food can be given to this person. -->
+  <FoodRestrictionDescription>Loại thức ăn được phép dùng cho người này.</FoodRestrictionDescription>
+
+  <!-- Medical - Body and activities condition -->
+  <!-- EN: None -->
+  <None>Không có</None>
+  <!-- EN: Very poor -->
+  <VeryPoor>Rất kém</VeryPoor>
+  <!-- EN: Poor -->
+  <Poor>Kém</Poor>
+  <!-- EN: Weakened -->
+  <Weakened>Suy yếu</Weakened>
+  <!-- EN: OK -->
+  <GoodCondition>Ổn</GoodCondition>
+  <!-- EN: Enhanced -->
+  <Enhanced>Tăng cường</Enhanced>
+  <!-- EN: Seriously impaired -->
+  <SeriouslyImpaired>Suy giảm nghiêm trọng</SeriouslyImpaired>
+  <!-- EN: Impaired -->
+  <Impaired>Suy giảm</Impaired>
+  <!-- EN: Slightly impaired -->
+  <SlightlyImpaired>Suy giảm nhẹ</SlightlyImpaired>
+  <!-- EN: None -->
+  <NoPain>Không có</NoPain>
+  <!-- EN: Little -->
+  <LittlePain>Nhẹ</LittlePain>
+  <!-- EN: Medium -->
+  <MediumPain>Trung bình</MediumPain>
+  <!-- EN: Severe -->
+  <SeverePain>Dữ dội</SeverePain>
+  <!-- EN: Extreme -->
+  <ExtremePain>Tột độ</ExtremePain>
+
+  <!-- Training tab -->
+  <!-- EN: Trainability -->
+  <Trainability>Khả năng huấn luyện</Trainability>
+  <!-- EN: Requires {0} trainability. -->
+  <CannotTrainNotSmartEnough>Yêu cầu khả năng huấn luyện mức {0}.</CannotTrainNotSmartEnough>
+  <!-- EN: {0} is too small to train this. -->
+  <CannotTrainTooSmall>{0} quá nhỏ để huấn luyện kỹ năng này.</CannotTrainTooSmall>
+
+  <!-- EN: Prerequisite needed: {0} -->
+  <TrainingNeedsPrerequisite>Cần điều kiện tiên quyết: {0}</TrainingNeedsPrerequisite>
+  
+  <!-- Social tab -->
+  <!-- EN: Kidnapped -->
+  <Kidnapped>Bị bắt cóc</Kidnapped>
+  <!-- EN: Lent to {FACTION_name}, returns in {1} -->
+  <Lent>Được cho {FACTION_name} mượn, trở về sau {1}</Lent>
+  <!-- EN: Missing -->
+  <Missing>Mất tích</Missing>
+  <!-- EN: slave -->
+  <Slave>nô lệ</Slave>
+  <!-- EN: Faction leader -->
+  <FactionLeader>Thủ lĩnh phe</FactionLeader>
+  <!-- EN: Opinion of {0} -->
+  <OpinionOf>Thiện cảm với {0}</OpinionOf>
+  <!-- EN: {0}'s opinion of me -->
+  <SomeonesOpinionOfMe>Thiện cảm của {0} với tôi</SomeonesOpinionOfMe>
+  <!-- EN: I'm dead -->
+  <IAmDead>Tôi đã chết</IAmDead>
+  <!-- EN: I'm a psychopath -->
+  <IAmPsychopath>Tôi là người máu lạnh vô cảm</IAmPsychopath>
+  
+  <!-- Gear tab -->
+  <!-- EN: Overall armor -->
+  <OverallArmor>Giáp tổng thể</OverallArmor>
+<!-- EN: Mass carried: {0} / {1} kg -->
+  <MassCarried>Khối lượng mang: {0} / {1} kg</MassCarried>
+  <!-- EN: Comfortable temperature range -->
+  <ComfyTemperatureRange>Khoảng nhiệt độ dễ chịu</ComfyTemperatureRange>
+  <!-- EN: Blunt -->
+  <ArmorBlunt>Va đập</ArmorBlunt>
+  <!-- EN: Sharp -->
+  <ArmorSharp>Sắc nhọn</ArmorSharp>
+  <!-- EN: Heat -->
+  <ArmorHeat>Nhiệt</ArmorHeat>
+  
+  <!-- Log tab -->
+  <!-- EN: Show all -->
+  <ShowAll>Hiện tất cả</ShowAll>
+  <!-- EN: Show combat -->
+  <ShowCombat>Hiện chiến đấu</ShowCombat>
+  <!-- EN: Show social -->
+  <ShowSocial>Hiện giao tiếp</ShowSocial>
+  <!-- EN: no recent entries -->
+  <NoRecentEntries>không có mục nào gần đây</NoRecentEntries>
+  <!-- EN: Copy log to the clipboard. -->
+  <CopyLogTip>Sao chép nhật ký vào khay nhớ tạm.</CopyLogTip>
+
+  <!-- Forming caravan tab -->
+  <!-- EN: Gathering animals -->
+  <FormingCaravanStatus_GatheringAnimals>Đang tập hợp vật nuôi</FormingCaravanStatus_GatheringAnimals>
+  <!-- EN: Gathering animals (waiting) -->
+  <FormingCaravanStatus_GatheringAnimals_Pause>Đang tập hợp vật nuôi (đang chờ)</FormingCaravanStatus_GatheringAnimals_Pause>
+  <!-- EN: Gathering items -->
+  <FormingCaravanStatus_GatheringItems>Đang thu gom đồ đạc</FormingCaravanStatus_GatheringItems>
+  <!-- EN: Gathering items (waiting) -->
+  <FormingCaravanStatus_GatheringItems_Pause>Đang thu gom đồ đạc (đang chờ)</FormingCaravanStatus_GatheringItems_Pause>
+  <!-- EN: Gathering downed people -->
+  <FormingCaravanStatus_GatheringDownedPawns>Đang tập hợp người gục ngã</FormingCaravanStatus_GatheringDownedPawns>
+  <!-- EN: Gathering downed people (waiting) -->
+  <FormingCaravanStatus_GatheringDownedPawns_Pause>Đang tập hợp người gục ngã (đang chờ)</FormingCaravanStatus_GatheringDownedPawns_Pause>
+  <!-- EN: Leaving -->
+  <FormingCaravanStatus_Leaving>Đang rời đi</FormingCaravanStatus_Leaving>
+  <!-- EN: Leaving (waiting) -->
+  <FormingCaravanStatus_Leaving_Pause>Đang rời đi (đang chờ)</FormingCaravanStatus_Leaving_Pause>
+  <!-- EN: Waiting -->
+  <FormingCaravanStatus_Waiting>Đang chờ</FormingCaravanStatus_Waiting>
+  <!-- EN: Members -->
+  <CaravanMembers>Thành viên</CaravanMembers>
+  <!-- EN: Animals -->
+  <CaravanAnimals>Vật nuôi</CaravanAnimals>
+  <!-- EN: To load -->
+  <ItemsToLoad>Cần chất lên</ItemsToLoad>
+  <!-- EN: Loaded -->
+  <LoadedItems>Đã chất lên</LoadedItems>
+  <!-- EN: pack animals -->
+  <PackAnimalsCountLower>thú thồ hàng</PackAnimalsCountLower>
+  <!-- EN: mentally broken -->
+  <InMentalStateCountLower>đang suy sụp tinh thần</InMentalStateCountLower>
+
+  <!-- Transporter contents -->
+  <!-- EN: Remove {{0}}x {0} -->
+  <RemoveSliderText>Bỏ ra {{0}}x {0}</RemoveSliderText>
+  <!-- EN: Contained items -->
+  <ContainedItems>Vật phẩm bên trong</ContainedItems>
+  <!-- EN: Do you really want to remove {0}? -->
+  <ConfirmRemoveItemDialog>Bạn có thực sự muốn lấy {0} ra không?</ConfirmRemoveItemDialog>
+  
+  <!-- Quests tab -->
+  <!-- EN: Dismiss this quest and move it to the historical tab.\n\nThe quest can be un-dismissed at any time. Its effects and expiry times will proceed as normal. You won't receive notifications about dismissed quests. -->
+  <DismissQuest>Ẩn nhiệm vụ này và chuyển nó sang thẻ Lịch sử.\n\nBạn có thể khôi phục nhiệm vụ bất cứ lúc nào. Hiệu ứng và thời hạn của nó vẫn tiếp tục như bình thường. Bạn sẽ không nhận được thông báo về các nhiệm vụ đã ẩn.</DismissQuest>
+  <!-- EN: Un-dismiss this quest.\n\nThe quest will be returned to the available or active tab, and notifications will be re-enabled. -->
+  <UnDismissQuest>Khôi phục nhiệm vụ này.\n\nNhiệm vụ sẽ trở lại thẻ Khả dụng hoặc Đang làm, và thông báo sẽ được bật lại.</UnDismissQuest>
+  <!-- EN: This quest is here because it was dismissed.\n\nYou can un-dismiss it until it expires. -->
+  <QuestDismissed>Nhiệm vụ này ở đây vì đã bị ẩn đi.\n\nBạn có thể khôi phục nó cho tới khi hết hạn.</QuestDismissed>
+  <!-- EN: Delete this quest and remove it from the quest list forever. -->
+  <DeleteQuest>Xóa nhiệm vụ này và loại bỏ vĩnh viễn khỏi danh sách nhiệm vụ.</DeleteQuest>
+
+  <!-- Animal pen food tab -->
+  <!-- EN: enclose the pen marker to calculate food information -->
+  <PenFoodTab_NotEnclosed>quây kín biển đánh dấu chuồng thú để tính thông tin thức ăn</PenFoodTab_NotEnclosed>
+
+  <!-- EN: Nutrition stockpiled -->
+  <PenFoodTab_StockpileTotal>Dinh dưỡng dự trữ</PenFoodTab_StockpileTotal>
+  <!-- EN: The total nutrition of stockpiled food in the pen. -->
+  <PenFoodTab_StockpileTotalDescription>Tổng lượng dinh dưỡng của thức ăn đang dự trữ trong chuồng thú.</PenFoodTab_StockpileTotalDescription>
+  <!-- EN: Days to stockpile exhaustion -->
+  <PenFoodTab_StockpileEmptyDays>Số ngày tới lúc cạn thức ăn</PenFoodTab_StockpileEmptyDays>
+  <!-- EN: Nutrition consumption exceeds nutrition growth rate in this pen. The animals will eventually eat all the stockpiled food and starve. -->
+  <PenFoodTab_StockpileEmptyDaysDescription>Mức tiêu thụ dinh dưỡng đang vượt quá tốc độ mọc cỏ trong chuồng này. Cuối cùng vật nuôi sẽ ăn hết lượng thức ăn dự trữ và bị đói.</PenFoodTab_StockpileEmptyDaysDescription>
+
+  <!-- EN: Animal type -->
+  <PenFoodTab_AnimalType>Loại động vật</PenFoodTab_AnimalType>
+  <!-- EN: Count -->
+  <PenFoodTab_Count>Số lượng</PenFoodTab_Count>
+  <!-- EN: Today -->
+  <PenFoodTab_CurrentDay>Hôm nay</PenFoodTab_CurrentDay>
+  <!-- EN: nutrition -->
+  <PenFoodTab_Nutrition_Unit>dinh dưỡng</PenFoodTab_Nutrition_Unit>
+  <!-- EN: per day -->
+  <PenFoodTab_NutritionPerDay_Unit>mỗi ngày</PenFoodTab_NutritionPerDay_Unit>
+  <!-- EN: Force display animal... -->
+  <PenFoodTab_AddAnimal>Hiển thị thêm loài vật...</PenFoodTab_AddAnimal>
+<!-- EN: Nutrition growth -->
+  <PenFoodTab_NaturalNutritionGrowthRate>Tốc độ tăng dinh dưỡng</PenFoodTab_NaturalNutritionGrowthRate>
+  <!-- EN: Growth per season -->
+  <PenFoodTab_GrowthPerSeason>Tăng trưởng theo mùa</PenFoodTab_GrowthPerSeason>
+  <!-- EN: Nutrition consumption -->
+  <PenFoodTab_TotalNutritionConsumptionRate>Mức tiêu thụ dinh dưỡng</PenFoodTab_TotalNutritionConsumptionRate>
+  <!-- EN: The average nutrition provided by edible plants in this pen. -->
+  <PenFoodTab_NaturalNutritionGrowthRateDescription>Lượng dinh dưỡng trung bình do cây cỏ ăn được trong chuồng thú này cung cấp.</PenFoodTab_NaturalNutritionGrowthRateDescription>
+  <!-- EN: The nutrition needed by animals currently in this pen.\n\nTo get more food, expand the pen to cover more wild plant growth, or deliver stockpiled food like haygrass to the pen. -->
+  <PenFoodTab_NutritionConsumptionDescription>Lượng dinh dưỡng cần thiết cho số vật nuôi hiện có trong chuồng thú này.\n\nĐể có thêm thức ăn, hãy mở rộng chuồng bao trùm thêm vùng cây dại mọc, hoặc chuyển thức ăn dự trữ như cỏ khô vào trong chuồng.</PenFoodTab_NutritionConsumptionDescription>
+  <!-- EN: Note: Plant growth rate varies due to seasons, weather, theft by wild animals, and other factors. These calculations are approximations. -->
+  <PenFoodTab_NaturalNutritionGrowthRateSeasonal>Lưu ý: Tốc độ sinh trưởng của cây thay đổi theo mùa, thời tiết, bị thú hoang ăn trộm và các yếu tố khác. Các con số này chỉ mang tính ước lượng.</PenFoodTab_NaturalNutritionGrowthRateSeasonal>
+
+  <!-- EN: Total consumption -->
+  <PenFoodTab_NutritionConsumedPerDay_ColumLabel>Tổng tiêu thụ</PenFoodTab_NutritionConsumedPerDay_ColumLabel>
+  <!-- EN: The total nutrition that will be consumed each day by each type of animal in this pen. -->
+  <PenFoodTab_NutritionConsumedPerDay_ColumnTooltip>Tổng lượng dinh dưỡng được tiêu thụ mỗi ngày bởi từng loài vật nuôi trong chuồng thú này.</PenFoodTab_NutritionConsumedPerDay_ColumnTooltip>
+  <!-- EN: Daily consumption per {ANIMALDEF_label} -->
+  <PenFoodTab_NutritionConsumedPerDay>Mức tiêu thụ hằng ngày mỗi {ANIMALDEF_label}</PenFoodTab_NutritionConsumedPerDay>
+  <!-- EN: each {CONSUMEDAMOUNT} -->
+  <PenFoodTab_NutritionConsumedEachAnimalLabel>mỗi con {CONSUMEDAMOUNT}</PenFoodTab_NutritionConsumedEachAnimalLabel>
+  <!-- EN: Count that could be supported with no other animals in the pen -->
+  <PenFoodTab_AnimalTypeAnimalCapacity>Số lượng tối đa nuôi được nếu không có loài nào khác trong chuồng</PenFoodTab_AnimalTypeAnimalCapacity>
+
+  <!-- EN: Edible now -->
+  <PenFoodTab_EdibleNow>Ăn được ngay</PenFoodTab_EdibleNow>
+
+  <!-- EN: Auto-cut plants in pen -->
+  <PenAutoCut_EnabledCheckbox>Tự động cắt cây trong chuồng</PenAutoCut_EnabledCheckbox>
+  <!-- EN: Automatically mark certain inedible plants to be cut. This makes room for edible plants to grow, which your animals can then eat.\n\nThis auto-designation happens periodically and only applies to certain plants.\n\nThis only works when the pen is enclosed. -->
+  <PenAutoCut_EnabledCheckboxTip>Tự động đánh dấu cắt bỏ một số loài cây không ăn được. Việc này chừa chỗ cho cây ăn được mọc lên làm thức ăn cho vật nuôi của bạn.\n\nLệnh tự đánh dấu diễn ra định kỳ và chỉ áp dụng cho một số loại cây nhất định.\n\nTính năng này chỉ hoạt động khi chuồng thú đã được quây kín.</PenAutoCut_EnabledCheckboxTip>
+
+  <!-- EN: Pen is not enclosed -->
+  <AutocutUnenclosedPen>Chuồng thú chưa khép kín</AutocutUnenclosedPen>
+  <!-- EN: Pen is not enclosed now, so auto-cut won't occur. -->
+  <AutocutUnenclosedPenTip>Chuồng thú hiện chưa được quây kín, nên tính năng tự động cắt cây sẽ không diễn ra.</AutocutUnenclosedPenTip>
+
+  <!-- EN: Auto-cut blocking plants -->
+  <WindTurbineAutoCut_EnabledCheckbox>Tự động cắt cây cản gió</WindTurbineAutoCut_EnabledCheckbox>
+  
+  <!-- Study tab  -->
+  <!-- EN: Study progress -->
+  <StudyNotesTab_StudyProgress>Tiến độ nghiên cứu</StudyNotesTab_StudyProgress>
+  <!-- EN: Ongoing -->
+  <StudyNotesTab_StudyProgressOngoing>Đang tiến hành</StudyNotesTab_StudyProgressOngoing>
+  <!-- EN: Completed -->
+  <StudyNotesTab_StudyProgressCompleted>Đã hoàn thành</StudyNotesTab_StudyProgressCompleted>
+  <!-- EN: Toggle study -->
+  <StudyNotesTab_ToggleStudy>Bật tắt nghiên cứu</StudyNotesTab_ToggleStudy>
+  <!-- EN: No discoveries yet -->
+  <StudyNotesTab_NoDiscoveries>Chưa có khám phá nào</StudyNotesTab_NoDiscoveries>
+
+</LanguageData>

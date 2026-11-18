@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+<!-- EN: entropy link -->
+  <EntropyLink.label>liên kết nhiệt thần kinh</EntropyLink.label>
+  <!-- EN: A psychic link with another individual. Gain or loss of neural heat incurred by one will be shared equally between both. -->
+  <EntropyLink.description>Một liên kết tâm linh với một người khác. Lượng nhiệt thần kinh tăng lên hoặc giảm đi ở một người sẽ được chia đều cho cả hai.</EntropyLink.description>
+  
+  <!-- EN: joyfuzz -->
+  <Joyfuzz.label>lâng lâng tâm linh</Joyfuzz.label>
+  <!-- EN: Psychically-induced feelings of warmth, comfort, and acceptance. This improves mood, but the lack of negative stimulation induces a mild stupor and reduces consciousness. -->
+  <Joyfuzz.description>Những cảm giác ấm áp, dễ chịu và mãn nguyện do tác động tâm linh gây ra. Điều này cải thiện tâm trạng, nhưng việc thiếu các kích thích tiêu cực lại gây ra trạng thái lơ mơ nhẹ và làm giảm nhận thức.</Joyfuzz.description>
+  
+  <!-- EN: psychic anesthesia -->
+  <PsychicAnesthesia.label>gây tê tâm linh</PsychicAnesthesia.label>
+  <!-- EN: Psychically-induced pain insensitivity. -->
+  <PsychicAnesthesia.description>Tình trạng mất nhạy cảm với cơn đau do tác động tâm linh gây ra.</PsychicAnesthesia.description>
+  
+  <!-- EN: psychic blindness -->
+  <PsychicBlindness.label>mù tâm linh</PsychicBlindness.label>
+  <!-- EN: Psychically-induced partial blindness. -->
+  <PsychicBlindness.description>Tình trạng suy giảm thị lực một phần do tác động tâm linh gây ra.</PsychicBlindness.description>
+  
+  <!-- EN: psychic breakdown -->
+  <PsychicBreakdown.label>suy sụp tâm linh</PsychicBreakdown.label>
+  <!-- EN: Deep psychic destabilization of the mind. Psychic breakdown last for days, causing mental disturbances of various kinds. It resolves itself with time. -->
+  <PsychicBreakdown.description>Sự mất ổn định tâm trí sâu sắc do tâm linh. Tình trạng suy sụp tâm linh kéo dài nhiều ngày, gây ra đủ loại rối loạn tinh thần. Nó sẽ tự khỏi theo thời gian.</PsychicBreakdown.description>
+  <!-- EN: minor -->
+  <PsychicBreakdown.stages.minor.label>nhẹ</PsychicBreakdown.stages.minor.label>
+  <!-- EN: major -->
+  <PsychicBreakdown.stages.major.label>nặng</PsychicBreakdown.stages.major.label>
+  <!-- EN: total -->
+  <PsychicBreakdown.stages.total.label>toàn phần</PsychicBreakdown.stages.total.label>
+  
+  <!-- EN: psychic burden -->
+  <PsychicBurden.label>gánh nặng tâm linh</PsychicBurden.label>
+  <!-- EN: Psychically-induced difficulty in locomotion. -->
+  <PsychicBurden.description>Tình trạng khó di chuyển do tác động tâm linh gây ra.</PsychicBurden.description>
+  
+  <!-- EN: neural heat -->
+  <PsychicEntropy.label>nhiệt thần kinh</PsychicEntropy.label>
+  <!-- EN: Despite being called "heat", neural heat is not a measure of temperature. It refers to a type of chaotic psychic energy in the mind which builds up when using psychic powers and dissipates over the course of a few seconds or minutes.\n\nIf neural heat is pushed past normal limits, it may cause temporary psychic breakdown and unconsciousness due to psychic shock. These conditions don't cause permanent damage. -->
+  <PsychicEntropy.description>Dù được gọi là "nhiệt", nhiệt thần kinh không phải là thước đo nhiệt độ. Nó đề cập đến một dạng năng lượng tâm linh hỗn loạn tích tụ trong tâm trí khi sử dụng các năng lực tâm linh và sẽ tiêu tan dần trong vòng vài giây hoặc vài phút.\n\nNếu nhiệt thần kinh bị đẩy vượt quá giới hạn bình thường, nó có thể gây ra tình trạng suy sụp tâm linh tạm thời và bất tỉnh do sốc tâm linh. Những tình trạng này không gây tổn thương vĩnh viễn.</PsychicEntropy.description>
+  <!-- EN: Chaotic energy in the mind which builds up when using psychic powers. If pushed past normal limits, it may cause psychic breakdown and unconsciousness. -->
+  <PsychicEntropy.descriptionShort>Năng lượng hỗn loạn tích tụ trong tâm trí khi sử dụng các năng lực tâm linh. Nếu bị đẩy vượt quá giới hạn bình thường, nó có thể gây ra suy sụp tâm linh và bất tỉnh.</PsychicEntropy.descriptionShort>
+  <!-- EN: safe -->
+  <PsychicEntropy.stages.safe.label>an toàn</PsychicEntropy.stages.safe.label>
+  <!-- EN: overloaded -->
+  <PsychicEntropy.stages.overloaded.label>quá tải</PsychicEntropy.stages.overloaded.label>
+  <!-- EN: very overloaded -->
+  <PsychicEntropy.stages.very_overloaded.label>rất quá tải</PsychicEntropy.stages.very_overloaded.label>
+  <!-- EN: extreme -->
+  <PsychicEntropy.stages.extreme.label>cực độ</PsychicEntropy.stages.extreme.label>
+  <!-- EN: overwhelming -->
+  <PsychicEntropy.stages.overwhelming.label>áp đảo</PsychicEntropy.stages.overwhelming.label>
+  
+  <!-- EN: psychic focus -->
+  <PsychicFocus.label>tập trung tâm linh</PsychicFocus.label>
+  <!-- EN: Psychically-induced mental focus, increasing sight, hearing and movement capacities. -->
+  <PsychicFocus.description>Sự tập trung tinh thần do tác động tâm linh, giúp tăng cường khả năng thị giác, thính giác và vận động.</PsychicFocus.description>
+  
+  <!-- EN: psychic love -->
+  <PsychicLove.label>tình cảm tâm linh</PsychicLove.label>
+  <!-- EN: Psychically-induced adoration. This increases an individual's opinion of someone else, and between adults increases the likelihood of romantic advances and marriage proposals, while reducing the chance of a breakup. -->
+  <PsychicLove.description>Sự say mê do tác động tâm linh gây ra. Điều này làm tăng thiện cảm của một người đối với người khác, và giữa những người trưởng thành sẽ làm tăng khả năng tán tỉnh lãng mạn cũng như cầu hôn, đồng thời giảm nguy cơ chia tay.</PsychicLove.description>
+  <!-- EN: for -->
+  <PsychicLove.targetPrefix>dành cho</PsychicLove.targetPrefix>
+  
+  <!-- EN: psychic vertigo -->
+  <PsychicVertigo.label>chóng mặt tâm linh</PsychicVertigo.label>
+  <!-- EN: Psychically-induced loss of spatial orientation. This will cause flesh creatures to vomit. -->
+  <PsychicVertigo.description>Tình trạng mất định hướng không gian do tác động tâm linh gây ra. Điều này sẽ khiến các sinh vật có da thịt bị nôn mửa.</PsychicVertigo.description>
+  
+</LanguageData>

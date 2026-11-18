@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+<!-- EN: relic complex -->
+  <AncientAltar.label>khu phức hợp thánh vật</AncientAltar.label>
+  <!-- EN: An ancient complex housing a relic. -->
+  <AncientAltar.description>Một khu phức hợp cổ đại lưu giữ một thánh vật.</AncientAltar.description>
+  <!-- EN: Investigating {0}. -->
+  <AncientAltar.approachingReportString>Đang điều tra {0}.</AncientAltar.approachingReportString>
+  <!-- EN: Investigate {0} -->
+  <AncientAltar.approachOrderString>Điều tra {0}</AncientAltar.approachOrderString>
+  <!-- EN: There is an ancient structure holding a relic in this area. -->
+  <AncientAltar.arrivedLetter>Có một công trình cổ đại đang lưu giữ một thánh vật trong khu vực này.</AncientAltar.arrivedLetter>
+  
+</LanguageData>

@@ -1,0 +1,204 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+<!-- EN:
+    <li>r_name->The [spaceAdj] Salvagers</li>
+    <li>r_name->The [spaceAdj] Scavengers</li>
+    <li>r_name->[spaceAdj] [AnimalBadass]s</li>
+    <li>r_name->The [spaceAdj] [AnimalBadass]s</li>
+    <li>r_name->The [spaceAdj] [Enemy]s</li>
+    <li>r_name->The [spaceNoun] [Enemy]s</li>
+    <li>r_name->The [spaceNoun] [groupname]</li>
+    <li>r_name->The [spaceAdj] [groupname]</li>
+    <li>r_name->The [ColorBadass] [spaceNoun]</li>
+    <li>r_name->The [AdjectiveBadass] [spaceNoun]</li>
+    <li>r_name->The [ColorBadass] [spaceCollectiveNoun]</li>
+    <li>r_name->The [AdjectiveBadass] [spaceCollectiveNoun]</li>
+    <li>r_name->The [spaceNoun]s of [ConceptBadass]</li>
+    <li>r_name(p=2)->[NamePerson]'s [spaceNoun]s</li>
+    <li>r_name(p=2)->[NamePerson]'s [spaceCollectiveNoun]</li>
+    <li>r_name(p=2)->[NamePerson]'s [spaceAdj] [spaceCollectiveNoun]</li>
+    <li>spaceAdj->Orbital</li>
+    <li>spaceAdj->Cosmic</li>
+    <li>spaceAdj->Astral</li>
+    <li>spaceAdj->Solar</li>
+    <li>spaceAdj->Celestial</li>
+    <li>spaceNoun->Star</li>
+    <li>spaceNoun->Moon</li>
+    <li>spaceNoun->Comet</li>
+    <li>spaceNoun->Asteroid</li>
+    <li>spaceNoun->Eclipse</li>
+    <li>spaceCollectiveNoun->Armada</li>
+    <li>spaceCollectiveNoun->Fleet</li>
+    <li>spaceCollectiveNoun->Flotilla</li>
+    <li>spaceCollectiveNoun->Fleet</li>
+    <li>spaceCollectiveNoun->Corsairs</li>
+    <li>spaceCollectiveNoun->Pirates</li>
+    <li>spaceCollectiveNoun->Marauders</li>
+    <li>spaceCollectiveNoun->Reapers</li>
+  -->
+  <NamerFactionSalvagers.rulePack.rulesStrings>
+    <li>r_name->Hội Trục Vớt [spaceAdj]</li>
+    <li>r_name->Hội Thu Nhặt [spaceAdj]</li>
+    <li>r_name->[AnimalBadass] [spaceAdj]</li>
+    <li>r_name->Bầy [AnimalBadass] [spaceAdj]</li>
+    <li>r_name->Đám [Enemy] [spaceAdj]</li>
+    <li>r_name->Đám [Enemy] [spaceNoun]</li>
+    <li>r_name->[groupname] [spaceNoun]</li>
+    <li>r_name->[groupname] [spaceAdj]</li>
+    <li>r_name->[spaceNoun] [ColorBadass]</li>
+    <li>r_name->[spaceNoun] [AdjectiveBadass]</li>
+    <li>r_name->[spaceCollectiveNoun] [ColorBadass]</li>
+    <li>r_name->[spaceCollectiveNoun] [AdjectiveBadass]</li>
+    <li>r_name->Những [spaceNoun] của [ConceptBadass]</li>
+    <li>r_name(p=2)->Những [spaceNoun] của [NamePerson]</li>
+    <li>r_name(p=2)->[spaceCollectiveNoun] của [NamePerson]</li>
+    <li>r_name(p=2)->[spaceCollectiveNoun] [spaceAdj] của [NamePerson]</li>
+    <li>spaceAdj->Quỹ Đạo</li>
+    <li>spaceAdj->Vũ Trụ</li>
+    <li>spaceAdj->Tinh Tú</li>
+    <li>spaceAdj->Mặt Trời</li>
+    <li>spaceAdj->Thiên Thể</li>
+    <li>spaceNoun->Vì Sao</li>
+    <li>spaceNoun->Mặt Trăng</li>
+    <li>spaceNoun->Sao Chổi</li>
+    <li>spaceNoun->Tiểu Hành Tinh</li>
+    <li>spaceNoun->Thiên Thực</li>
+    <li>spaceCollectiveNoun->Đại Hạm Đội</li>
+    <li>spaceCollectiveNoun->Hạm Đội</li>
+    <li>spaceCollectiveNoun->Tiểu Hạm Đội</li>
+    <li>spaceCollectiveNoun->Đoàn Chiến Hạm</li>
+    <li>spaceCollectiveNoun->Hội Cướp Tàu</li>
+    <li>spaceCollectiveNoun->Băng Cướp Vũ Trụ</li>
+    <li>spaceCollectiveNoun->Bọn Cướp Bóc</li>
+    <li>spaceCollectiveNoun->Những Kẻ Đoạt Mạng</li>
+  </NamerFactionSalvagers.rulePack.rulesStrings>
+<!-- EN:
+    <li>r_name->[tradeAdj] [tradeNoun]</li>
+    <li>tradeAdj->merchant's</li>
+    <li>tradeAdj->orbital</li>
+    <li>tradeAdj->trade</li>
+    <li>tradeAdj->spacer's</li>
+    <li>tradeAdj->space</li>
+    <li>tradeAdj->cosmic</li>
+    <li>tradeAdj->skyflight</li>
+    <li>tradeAdj->voidborn</li>
+    <li>tradeAdj->exo</li>
+    <li>tradeNoun->guild</li>
+    <li>tradeNoun->consortium</li>
+    <li>tradeNoun->syndicate</li>
+    <li>tradeNoun->alliance</li>
+    <li>tradeNoun->cartel</li>
+    <li>tradeNoun->coalition</li>
+    <li>tradeNoun->federation</li>
+    <li>tradeNoun->conglomerate</li>
+    <li>tradeNoun->corporation</li>
+    <li>tradeNoun->company</li>
+    <li>tradeNoun->network</li>
+    <li>tradeNoun->exchange</li>
+    <li>tradeNoun->bazaar</li>
+    <li>tradeNoun->emporium</li>
+    <li>tradeNoun->nexus</li>
+  -->
+  <NamerFactionTradersGuild.rulePack.rulesStrings>
+    <li>r_name->[tradeNoun] [tradeAdj]</li>
+    <li>tradeAdj->Thương Nhân</li>
+    <li>tradeAdj->Quỹ Đạo</li>
+    <li>tradeAdj->Thương Mại</li>
+    <li>tradeAdj->Du Hành Vũ Trụ</li>
+    <li>tradeAdj->Không Gian</li>
+    <li>tradeAdj->Vũ Trụ</li>
+    <li>tradeAdj->Không Vận</li>
+    <li>tradeAdj->Hư Không</li>
+    <li>tradeAdj->Ngoại Hành Tinh</li>
+    <li>tradeNoun->Hiệp Hội</li>
+    <li>tradeNoun->Tổ Hợp</li>
+    <li>tradeNoun->Nghiệp Đoàn</li>
+    <li>tradeNoun->Liên Minh</li>
+    <li>tradeNoun->Tập Đoàn Cartel</li>
+    <li>tradeNoun->Liên Hiệp</li>
+    <li>tradeNoun->Liên Bang</li>
+    <li>tradeNoun->Đại Tập Đoàn</li>
+    <li>tradeNoun->Tập Đoàn</li>
+    <li>tradeNoun->Công Ty</li>
+    <li>tradeNoun->Mạng Lưới</li>
+    <li>tradeNoun->Sàn Giao Dịch</li>
+    <li>tradeNoun->Khu Chợ</li>
+    <li>tradeNoun->Thương Xá</li>
+    <li>tradeNoun->Đầu Mối</li>
+  </NamerFactionTradersGuild.rulePack.rulesStrings>
+<!-- EN:
+    <li>r_name->[platAdj] [platform]</li>
+    <li>platAdj->starlight</li>
+    <li>platAdj->sunshine</li>
+    <li>platAdj->nebula</li>
+    <li>platAdj->stardust</li>
+    <li>platAdj->orion</li>
+    <li>platAdj->horizon</li>
+    <li>platAdj->galaxy</li>
+    <li>platAdj->cosmos</li>
+    <li>platAdj->void</li>
+    <li>platAdj->asteroid</li>
+    <li>platAdj->comet</li>
+    <li>platAdj->eclipse</li>
+    <li>platAdj->quasar</li>
+    <li>platAdj->pulsar</li>
+    <li>platAdj->meteor</li>
+    <li>platAdj->zenith</li>
+    <li>platAdj->lunar</li>
+    <li>platAdj->solar</li>
+    <li>platAdj->celestial</li>
+    <li>platAdj->moonbeam</li>
+    <li>platAdj->sunburst</li>
+    <li>platAdj->starfield</li>
+    <li>platAdj->cosmic</li>
+    <li>platAdj->astral</li>
+    <li>platAdj->aurora</li>
+    <li>platAdj->luminary</li>
+    <li>platAdj->corona</li>
+    <li>platform->platform</li>
+    <li>platform->station</li>
+    <li>platform->hub</li>
+    <li>platform->station</li>
+    <li>platform->base</li>
+    <li>platform->dock</li>
+    <li>platform->ring</li>
+  -->
+  <NamerSettlementTradersGuild.rulePack.rulesStrings>
+    <li>r_name->[platform] [platAdj]</li>
+    <li>platAdj->Ánh Sao</li>
+    <li>platAdj->Ánh Dương</li>
+    <li>platAdj->Tinh Vân</li>
+    <li>platAdj->Bụi Sao</li>
+    <li>platAdj->Chòm Sao Orion</li>
+    <li>platAdj->Chân Trời</li>
+    <li>platAdj->Ngân Hà</li>
+    <li>platAdj->Vũ Trụ</li>
+    <li>platAdj->Hư Không</li>
+    <li>platAdj->Tiểu Hành Tinh</li>
+    <li>platAdj->Sao Chổi</li>
+    <li>platAdj->Thiên Thực</li>
+    <li>platAdj->Chuẩn Tinh Quasar</li>
+    <li>platAdj->Sao Xung Pulsar</li>
+    <li>platAdj->Sao Băng</li>
+    <li>platAdj->Thiên Đỉnh</li>
+    <li>platAdj->Nguyệt Quang</li>
+    <li>platAdj->Mặt Trời</li>
+    <li>platAdj->Thiên Thể</li>
+    <li>platAdj->Ánh Trăng</li>
+    <li>platAdj->Vầng Dương</li>
+    <li>platAdj->Vùng Sao</li>
+    <li>platAdj->Thiên Hà</li>
+    <li>platAdj->Tinh Tú</li>
+    <li>platAdj->Cực Quang</li>
+    <li>platAdj->Hào Quang</li>
+    <li>platAdj->Vành Nhật Hoa</li>
+    <li>platform->Giàn Quỹ Đạo</li>
+    <li>platform->Trạm Không Gian</li>
+    <li>platform->Trung Tâm</li>
+    <li>platform->Trạm Chuyển Tiếp</li>
+    <li>platform->Căn Cứ</li>
+    <li>platform->Cảng Neo Đậu</li>
+    <li>platform->Vành Đai</li>
+  </NamerSettlementTradersGuild.rulePack.rulesStrings>
+  
+</LanguageData>

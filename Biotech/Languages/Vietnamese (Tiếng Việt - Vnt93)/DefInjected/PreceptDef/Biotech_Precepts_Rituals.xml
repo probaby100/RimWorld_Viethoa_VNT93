@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+<!-- EN: child birth -->
+  <ChildBirth.label>sinh nở</ChildBirth.label>
+  <!-- EN: Gather to help a pregnant woman give birth. A doctor will help deliver a baby. The health of the baby and mother depend on factors including the mother's age, the doctor's medical ability, and how clean and well-equipped the environment is. -->
+  <ChildBirth.description>Tập trung hỗ trợ sản phụ sinh nở. Một bác sĩ sẽ giúp đỡ đẻ. Sức khỏe của em bé và người mẹ phụ thuộc vào nhiều yếu tố, bao gồm tuổi của người mẹ, khả năng y tế của bác sĩ, cũng như mức độ sạch sẽ và đầy đủ trang thiết bị của môi trường xung quanh.</ChildBirth.description>
+  
+</LanguageData>

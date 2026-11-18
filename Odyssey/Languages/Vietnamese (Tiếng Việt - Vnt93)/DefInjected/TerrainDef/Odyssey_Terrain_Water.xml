@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+<!-- EN: hot spring water -->
+  <HotSpring.label>nước suối nóng</HotSpring.label>
+  <!-- EN: water -->
+  <HotSpring.tools.water.label>nước</HotSpring.tools.water.label>
+
+  <!-- EN: toxic deep water -->
+  <ToxicWaterDeep.label>nước sâu nhiễm độc</ToxicWaterDeep.label>
+  <!-- EN: water -->
+  <ToxicWaterDeep.tools.water.label>nước</ToxicWaterDeep.tools.water.label>
+
+  <!-- EN: toxic chest-deep moving water -->
+  <ToxicWaterMovingChestDeep.label>nước chảy sâu ngang ngực nhiễm độc</ToxicWaterMovingChestDeep.label>
+  <!-- EN: water -->
+  <ToxicWaterMovingChestDeep.tools.water.label>nước</ToxicWaterMovingChestDeep.tools.water.label>
+
+  <!-- EN: toxic shallow moving water -->
+  <ToxicWaterMovingShallow.label>nước chảy nông nhiễm độc</ToxicWaterMovingShallow.label>
+  <!-- EN: water -->
+  <ToxicWaterMovingShallow.tools.water.label>nước</ToxicWaterMovingShallow.tools.water.label>
+
+  <!-- EN: toxic deep ocean water -->
+  <ToxicWaterOceanDeep.label>nước biển sâu nhiễm độc</ToxicWaterOceanDeep.label>
+  <!-- EN: water -->
+  <ToxicWaterOceanDeep.tools.water.label>nước</ToxicWaterOceanDeep.tools.water.label>
+
+  <!-- EN: toxic shallow ocean water -->
+  <ToxicWaterOceanShallow.label>nước biển nông nhiễm độc</ToxicWaterOceanShallow.label>
+  <!-- EN: water -->
+  <ToxicWaterOceanShallow.tools.water.label>nước</ToxicWaterOceanShallow.tools.water.label>
+
+  <!-- EN: toxic shallow water -->
+  <ToxicWaterShallow.label>nước nông nhiễm độc</ToxicWaterShallow.label>
+  <!-- EN: water -->
+  <ToxicWaterShallow.tools.water.label>nước</ToxicWaterShallow.tools.water.label>
+  
+</LanguageData>

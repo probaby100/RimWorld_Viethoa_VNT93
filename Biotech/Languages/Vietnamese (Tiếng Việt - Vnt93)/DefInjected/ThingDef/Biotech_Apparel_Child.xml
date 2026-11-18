@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+<!-- EN: kid helmet -->
+  <Apparel_KidHelmet.label>mũ bảo hiểm trẻ em</Apparel_KidHelmet.label>
+  <!-- EN: A simple helmet sized for children. It gives moderate protection against sharp attacks. Not effective against blunt weapons. That said, if this is being used in combat something has already gone very wrong. -->
+  <Apparel_KidHelmet.description>Một chiếc mũ bảo hiểm đơn giản có kích cỡ dành cho trẻ em. Nó mang lại khả năng bảo vệ vừa phải trước các đòn tấn công sắc bén. Không hiệu quả trước vũ khí cùn. Dẫu vậy, nếu phải dùng thứ này trong chiến đấu thì tình hình hẳn đã rất tồi tệ rồi.</Apparel_KidHelmet.description>
+  
+  <!-- EN: kid pants -->
+  <Apparel_KidPants.label>quần trẻ em</Apparel_KidPants.label>
+  <!-- EN: A small set of pants sized to fit children. -->
+  <Apparel_KidPants.description>Một chiếc quần nhỏ có kích cỡ vừa vặn cho trẻ em.</Apparel_KidPants.description>
+  
+  <!-- EN: kid parka -->
+  <Apparel_KidParka.label>áo khoác ấm trẻ em</Apparel_KidParka.label>
+  <!-- EN: A heavy jacket for keeping a child warm in cold temperatures. -->
+  <Apparel_KidParka.description>Một chiếc áo khoác dày dặn giúp giữ ấm cho trẻ em trong điều kiện nhiệt độ lạnh giá.</Apparel_KidParka.description>
+  
+  <!-- EN: kid romper -->
+  <Apparel_KidRomper.label>áo liền quần trẻ em</Apparel_KidRomper.label>
+  <!-- EN: A combined t-shirt and pants sized for kids, with a snuggly built-in undergarment. Little ones love it! -->
+  <Apparel_KidRomper.description>Một bộ áo thun liền quần kích cỡ trẻ em với lớp đồ lót êm ái may liền bên trong. Các bé rất thích nó!</Apparel_KidRomper.description>
+  
+  <!-- EN: kid shirt -->
+  <Apparel_KidShirt.label>áo thun trẻ em</Apparel_KidShirt.label>
+  <!-- EN: A small, simple t-shirt sized to fit children. -->
+  <Apparel_KidShirt.description>Một chiếc áo thun nhỏ đơn giản có kích cỡ vừa vặn cho trẻ em.</Apparel_KidShirt.description>
+  
+  <!-- EN: kid tribalwear -->
+  <Apparel_KidTribal.label>trang phục bộ lạc trẻ em</Apparel_KidTribal.label>
+  <!-- EN: A one-piece garment sized for kids, crafted using neolithic tools. It provides effective insulation against the elements. -->
+  <Apparel_KidTribal.description>Một bộ trang phục liền mảnh kích cỡ trẻ em, được chế tác bằng công cụ thời Đồ Đá Mới. Nó mang lại khả năng cách nhiệt hiệu quả trước thời tiết khắc nghiệt.</Apparel_KidTribal.description>
+  
+</LanguageData>

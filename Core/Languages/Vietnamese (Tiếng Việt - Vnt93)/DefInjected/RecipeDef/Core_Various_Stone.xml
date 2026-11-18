@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+<!-- EN: make granite blocks -->
+  <Make_StoneBlocksGranite.label>cắt gạch đá hoa cương</Make_StoneBlocksGranite.label>
+  <!-- EN: Cuts granite chunks into usable blocks. -->
+  <Make_StoneBlocksGranite.description>Cắt các tảng đá hoa cương thành gạch có thể sử dụng được.</Make_StoneBlocksGranite.description>
+  <!-- EN: Cutting stone blocks from chunk. -->
+  <Make_StoneBlocksGranite.jobString>Đang cắt gạch đá từ tảng đá.</Make_StoneBlocksGranite.jobString>
+
+  <!-- EN: make limestone blocks -->
+  <Make_StoneBlocksLimestone.label>cắt gạch đá vôi</Make_StoneBlocksLimestone.label>
+  <!-- EN: Cuts limestone chunks into usable blocks. -->
+  <Make_StoneBlocksLimestone.description>Cắt các tảng đá vôi thành gạch có thể sử dụng được.</Make_StoneBlocksLimestone.description>
+  <!-- EN: Cutting stone blocks from chunk. -->
+  <Make_StoneBlocksLimestone.jobString>Đang cắt gạch đá từ tảng đá.</Make_StoneBlocksLimestone.jobString>
+
+  <!-- EN: make marble blocks -->
+  <Make_StoneBlocksMarble.label>cắt gạch đá cẩm thạch</Make_StoneBlocksMarble.label>
+  <!-- EN: Cuts marble chunks into usable blocks. -->
+  <Make_StoneBlocksMarble.description>Cắt các tảng đá cẩm thạch thành gạch có thể sử dụng được.</Make_StoneBlocksMarble.description>
+  <!-- EN: Cutting stone blocks from chunk. -->
+  <Make_StoneBlocksMarble.jobString>Đang cắt gạch đá từ tảng đá.</Make_StoneBlocksMarble.jobString>
+
+  <!-- EN: make sandstone blocks -->
+  <Make_StoneBlocksSandstone.label>cắt gạch đá sa thạch</Make_StoneBlocksSandstone.label>
+  <!-- EN: Cuts sandstone chunks into usable blocks. -->
+  <Make_StoneBlocksSandstone.description>Cắt các tảng đá sa thạch thành gạch có thể sử dụng được.</Make_StoneBlocksSandstone.description>
+  <!-- EN: Cutting stone blocks from chunk. -->
+  <Make_StoneBlocksSandstone.jobString>Đang cắt gạch đá từ tảng đá.</Make_StoneBlocksSandstone.jobString>
+
+  <!-- EN: make slate blocks -->
+  <Make_StoneBlocksSlate.label>cắt gạch đá phiến đen</Make_StoneBlocksSlate.label>
+  <!-- EN: Cuts slate chunks into usable blocks. -->
+  <Make_StoneBlocksSlate.description>Cắt các tảng đá phiến đen thành gạch có thể sử dụng được.</Make_StoneBlocksSlate.description>
+  <!-- EN: Cutting stone blocks from chunk. -->
+  <Make_StoneBlocksSlate.jobString>Đang cắt gạch đá từ tảng đá.</Make_StoneBlocksSlate.jobString>
+  
+</LanguageData>

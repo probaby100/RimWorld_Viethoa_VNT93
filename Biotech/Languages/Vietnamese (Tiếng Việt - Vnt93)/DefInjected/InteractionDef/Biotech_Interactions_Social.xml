@@ -1,0 +1,775 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+<!-- EN: play -->
+  <BabyPlay.label>chơi đùa</BabyPlay.label>
+  <!-- EN:
+    <li>r_logentry->[INITIATOR_nameDef] made [RECIPIENT_nameDef] [reaction].</li>
+    <li>r_logentry->[INITIATOR_nameDef] [interaction] [RECIPIENT_nameDef].</li>
+    <li>r_logentry->[INITIATOR_nameDef] played [babyGame] with [RECIPIENT_nameDef].</li>
+    <li>reaction->giggle</li>
+    <li>reaction->smile</li>
+    <li>reaction->squirm with joy</li>
+    <li>reaction->laugh</li>
+    <li>reaction->drool playfully</li>
+    <li>reaction->gurgle</li>
+    <li>reaction->squeal</li>
+    <li>reaction->burp</li>
+    <li>reaction->stare in fascination</li>
+    <li>interaction->delighted</li>
+    <li>interaction->played with</li>
+    <li>interaction->entertained</li>
+    <li>interaction->amused</li>
+    <li>interaction->tickled</li>
+    <li>interaction->nuzzled</li>
+    <li>interaction->snuffled</li>
+    <li>interaction->hugged</li>
+    <li>interaction->tossed</li>
+    <li>interaction->sang to</li>
+    <li>interaction->told a story to</li>
+    <li>interaction->played a magic trick on</li>
+    <li>babyGame->hide-and-go-seek</li>
+    <li>babyGame->peekaboo</li>
+    <li>babyGame->find-the-finger</li>
+    <li>babyGame->monkey-see-monkey-do</li>
+    <li>babyGame->show-and-tell</li>
+    <li>babyGame->fingerpuppets</li>
+  -->
+  <BabyPlay.logRulesInitiator.rulesStrings>
+    <li>r_logentry->[INITIATOR_nameDef] làm [RECIPIENT_nameDef] [reaction].</li>
+    <li>r_logentry->[INITIATOR_nameDef] [interaction] [RECIPIENT_nameDef].</li>
+    <li>r_logentry->[INITIATOR_nameDef] chơi trò [babyGame] cùng [RECIPIENT_nameDef].</li>
+    <li>reaction->cười khúc khích</li>
+    <li>reaction->mỉm cười</li>
+    <li>reaction->ngọ nguậy thích thú</li>
+    <li>reaction->cười khanh khách</li>
+    <li>reaction->chảy dãi nghịch ngợm</li>
+    <li>reaction->phát ra tiếng ùng ục vui tai</li>
+    <li>reaction->ré lên thích thú</li>
+    <li>reaction->ợ hơi</li>
+    <li>reaction->nhìn chằm chằm đầy mê mẩn</li>
+    <li>interaction->làm vui lòng</li>
+    <li>interaction->chơi đùa với</li>
+    <li>interaction->mua vui cho</li>
+    <li>interaction->chọc cười</li>
+    <li>interaction->cù lét</li>
+    <li>interaction->dụi mũi âu yếm</li>
+    <li>interaction->khịt mũi trêu</li>
+    <li>interaction->ôm ấp</li>
+    <li>interaction->tung hứng bế bổng</li>
+    <li>interaction->hát ru cho</li>
+    <li>interaction->kể chuyện cho</li>
+    <li>interaction->làm trò ảo thuật cho</li>
+    <li>babyGame->trốn tìm</li>
+    <li>babyGame->ú òa</li>
+    <li>babyGame->tìm ngón tay</li>
+    <li>babyGame->bắt chước làm theo</li>
+    <li>babyGame->khoe đồ và kể chuyện</li>
+    <li>babyGame->rối ngón tay</li>
+  </BabyPlay.logRulesInitiator.rulesStrings>
+<!-- EN: animal lesson -->
+  <LessonAnimals.label>bài học thuần thú</LessonAnimals.label>
+  <!-- EN:
+    <li>r_logentry(p=4)->[INITIATOR_nameDef] [teach_verb] how to [animal_verb] [article_animal] to [RECIPIENT_nameDef].</li>
+    <li>article_animal->a megasloth</li>
+    <li>article_animal->a megaspider</li>
+    <li>article_animal->a thrumbo</li>
+    <li>article_animal->a boomrat</li>
+    <li>article_animal->a chinchilla</li>
+    <li>article_animal->a guinea pig</li>
+    <li>article_animal->a cobra</li>
+    <li>article_animal->an emu</li>
+    <li>article_animal->an iguana</li>
+    <li>article_animal->a raccoon</li>
+    <li>article_animal->a warg</li>
+    <li>article_animal->a yak</li>
+    <li>article_animal->a squirrel</li>
+    <li>article_animal->a muffalo</li>
+    <li>animal_verb->tame</li>
+    <li>animal_verb->feed</li>
+    <li>animal_verb->calm</li>
+    <li>animal_verb->spook</li>
+    <li>animal_verb->gain the trust of</li>
+    <li>subject->animal psychology</li>
+    <li>subject->taming techniques</li>
+    <li>subject->dangerous wildlife</li>
+    <li>subject->reptiles</li>
+    <li>subject->scaria</li>
+    <li>subject->kibble</li>
+  -->
+  <LessonAnimals.logRulesInitiator.rulesStrings>
+    <li>r_logentry(p=4)->[INITIATOR_nameDef] [teach_verb] cho [RECIPIENT_nameDef] cách [animal_verb] [article_animal].</li>
+    <li>article_animal->một con lười khổng lồ</li>
+    <li>article_animal->một con nhện khổng lồ</li>
+    <li>article_animal->một con Thrumbo</li>
+    <li>article_animal->một con chuột nổ</li>
+    <li>article_animal->một con chuột chinchilla</li>
+    <li>article_animal->một con chuột lang</li>
+    <li>article_animal->một con rắn hổ mang</li>
+    <li>article_animal->một con đà điểu emu</li>
+    <li>article_animal->một con cự đà</li>
+    <li>article_animal->một con gấu mèo</li>
+    <li>article_animal->một con sói Warg</li>
+    <li>article_animal->một con bò yak</li>
+    <li>article_animal->một con sóc</li>
+    <li>article_animal->một con bò Muffalo</li>
+    <li>animal_verb->thuần hóa</li>
+    <li>animal_verb->cho ăn</li>
+    <li>animal_verb->trấn an</li>
+    <li>animal_verb->dọa</li>
+    <li>animal_verb->lấy lòng tin của</li>
+    <li>subject->tâm lý học động vật</li>
+    <li>subject->kỹ thuật thuần hóa</li>
+    <li>subject->động vật hoang dã nguy hiểm</li>
+    <li>subject->loài bò sát</li>
+    <li>subject->bệnh điên Scaria</li>
+    <li>subject->thức ăn gia súc</li>
+  </LessonAnimals.logRulesInitiator.rulesStrings>
+  
+  <!-- EN: art lesson -->
+  <LessonArtistic.label>bài học nghệ thuật</LessonArtistic.label>
+  <!-- EN:
+    <li>article_tool->a paint brush</li>
+    <li>article_tool->a charcoal pencil</li>
+    <li>article_tool->a chisel</li>
+    <li>article_tool->a canvas</li>
+    <li>article_tool->a lump of clay</li>
+    <li>action->make art with</li>
+    <li>action->use</li>
+    <li>action->express one's self with</li>
+    <li>action_gerund->making art with</li>
+    <li>action_gerund->using</li>
+    <li>action_gerund->expressing one's self with</li>
+    <li>subject->sculpture materials</li>
+    <li>subject->famous artists</li>
+    <li>subject->famous paintings</li>
+    <li>subject->glitterworld galleries</li>
+    <li>subject->portraiture</li>
+    <li>subject->abstract art</li>
+    <li>subject->mixing paints</li>
+  -->
+  <LessonArtistic.logRulesInitiator.rulesStrings>
+    <li>article_tool->một cây cọ vẽ</li>
+    <li>article_tool->một cây bút chì than</li>
+    <li>article_tool->một chiếc đục</li>
+    <li>article_tool->một khung toan vẽ</li>
+    <li>article_tool->một khối đất sét</li>
+    <li>action->sáng tác nghệ thuật bằng</li>
+    <li>action->sử dụng</li>
+    <li>action->thể hiện bản thân bằng</li>
+    <li>action_gerund->sáng tác nghệ thuật bằng</li>
+    <li>action_gerund->sử dụng</li>
+    <li>action_gerund->thể hiện bản thân bằng</li>
+    <li>subject->vật liệu điêu khắc</li>
+    <li>subject->các nghệ sĩ nổi tiếng</li>
+    <li>subject->những bức họa trứ danh</li>
+    <li>subject->các phòng trưng bày ở thế giới hào nhoáng</li>
+    <li>subject->nghệ thuật vẽ chân dung</li>
+    <li>subject->nghệ thuật trừu tượng</li>
+    <li>subject->cách pha màu</li>
+  </LessonArtistic.logRulesInitiator.rulesStrings>
+<!-- EN: construction lesson -->
+  <LessonConstruction.label>bài học xây dựng</LessonConstruction.label>
+  <!-- EN:
+    <li>article_tool->a hammer</li>
+    <li>article_tool->a table saw</li>
+    <li>article_tool->a ruler</li>
+    <li>article_tool->a ladder</li>
+    <li>article_tool->a level</li>
+    <li>action->use</li>
+    <li>action->work with</li>
+    <li>action->inspect</li>
+    <li>action_gerund->using</li>
+    <li>action_gerund->working with</li>
+    <li>action_gerund->inspecting</li>
+    <li>subject->architecture</li>
+    <li>subject->construction techniques</li>
+    <li>subject->deconstruction techniques</li>
+    <li>subject->building materials</li>
+    <li>subject->modeling software</li>
+    <li>subject->blueprints</li>
+  -->
+  <LessonConstruction.logRulesInitiator.rulesStrings>
+    <li>article_tool->một chiếc búa</li>
+    <li>article_tool->một chiếc cưa bàn</li>
+    <li>article_tool->một cây thước</li>
+    <li>article_tool->một chiếc thang</li>
+    <li>article_tool->một chiếc thước thủy</li>
+    <li>action->sử dụng</li>
+    <li>action->làm việc với</li>
+    <li>action->kiểm tra</li>
+    <li>action_gerund->sử dụng</li>
+    <li>action_gerund->làm việc với</li>
+    <li>action_gerund->kiểm tra</li>
+    <li>subject->kiến trúc</li>
+    <li>subject->kỹ thuật xây dựng</li>
+    <li>subject->kỹ thuật tháo dỡ</li>
+    <li>subject->vật liệu xây dựng</li>
+    <li>subject->phần mềm dựng mô hình</li>
+    <li>subject->bản thiết kế</li>
+  </LessonConstruction.logRulesInitiator.rulesStrings>
+  
+  <!-- EN: cooking lesson -->
+  <LessonCooking.label>bài học nấu nướng</LessonCooking.label>
+  <!-- EN:
+    <li>article_tool->a stove</li>
+    <li>article_tool->a spatula</li>
+    <li>article_tool->an oven</li>
+    <li>article_tool->a saucepan</li>
+    <li>article_tool->a nutrient paste dispenser</li>
+    <li>article_tool->a butcher table</li>
+    <li>action->clean</li>
+    <li>action->cook with</li>
+    <li>action_gerund->cleaning</li>
+    <li>action_gerund->cooking with</li>
+    <li>subject->spices</li>
+    <li>subject->packaged survival meals</li>
+    <li>subject->egg varieties</li>
+    <li>subject->varieties of meats</li>
+    <li>subject->flavors</li>
+    <li>subject->recipes</li>
+    <li>situation->while caravaning</li>
+    <li>situation->blindfolded</li>
+    <li>situation->in a hurry</li>
+    <li>situation->safely</li>
+  -->
+  <LessonCooking.logRulesInitiator.rulesStrings>
+    <li>article_tool->một chiếc bếp</li>
+    <li>article_tool->một chiếc xẻng nấu ăn</li>
+    <li>article_tool->một chiếc lò nướng</li>
+    <li>article_tool->một chiếc xoong nấu</li>
+    <li>article_tool->một máy ép súp dinh dưỡng</li>
+    <li>article_tool->một bàn xẻ thịt</li>
+    <li>action->làm sạch</li>
+    <li>action->nấu ăn bằng</li>
+    <li>action_gerund->làm sạch</li>
+    <li>action_gerund->nấu ăn bằng</li>
+    <li>subject->các loại gia vị</li>
+    <li>subject->khẩu phần sinh tồn đóng gói</li>
+    <li>subject->các loại trứng</li>
+    <li>subject->các loại thịt</li>
+    <li>subject->hương vị món ăn</li>
+    <li>subject->công thức nấu ăn</li>
+    <li>situation->khi đang đi cùng đoàn lữ hành</li>
+    <li>situation->khi bị bịt mắt</li>
+    <li>situation->trong lúc vội vã</li>
+    <li>situation->một cách an toàn</li>
+  </LessonCooking.logRulesInitiator.rulesStrings>
+<!-- EN: crafting lesson -->
+  <LessonCrafting.label>bài học chế tác</LessonCrafting.label>
+  <!-- EN:
+    <li>article_tool->a screwdriver</li>
+    <li>article_tool->a pair of pliers</li>
+    <li>article_tool->a circuit board</li>
+    <li>article_tool->a tailor bench</li>
+    <li>article_tool->a machining table</li>
+    <li>article_tool->a fabricator</li>
+    <li>action->use</li>
+    <li>action->work with</li>
+    <li>action->inspect</li>
+    <li>action_gerund->using</li>
+    <li>action_gerund->working with</li>
+    <li>action_gerund->inspecting</li>
+    <li>subject->organizing tools</li>
+    <li>subject->tinkering accomplishments</li>
+    <li>subject->gadgets</li>
+    <li>subject->fabric varieties</li>
+    <li>subject->cloth weaving techniques</li>
+    <li>subject->plate armor</li>
+    <li>subject->utility belts</li>
+    <li>subject->bionics</li>
+    <li>situation->safely</li>
+    <li>situation->without instructions</li>
+    <li>situation->by candlelight</li>
+    <li>situation(p=0.1)->while drunk</li>
+  -->
+  <LessonCrafting.logRulesInitiator.rulesStrings>
+    <li>article_tool->một chiếc tua-vít</li>
+    <li>article_tool->một chiếc kìm</li>
+    <li>article_tool->một bảng mạch điện tử</li>
+    <li>article_tool->một bàn may</li>
+    <li>article_tool->một bàn gia công cơ khí</li>
+    <li>article_tool->một bàn chế tạo tinh xảo</li>
+    <li>action->sử dụng</li>
+    <li>action->làm việc với</li>
+    <li>action->kiểm tra</li>
+    <li>action_gerund->sử dụng</li>
+    <li>action_gerund->làm việc với</li>
+    <li>action_gerund->kiểm tra</li>
+    <li>subject->cách sắp xếp dụng cụ</li>
+    <li>subject->những thành tựu chế tạo vặt</li>
+    <li>subject->các thiết bị tiện ích</li>
+    <li>subject->các loại vải vóc</li>
+    <li>subject->kỹ thuật dệt vải</li>
+    <li>subject->giáp tấm</li>
+    <li>subject->thắt lưng đa năng</li>
+    <li>subject->các bộ phận phỏng sinh học</li>
+    <li>situation->một cách an toàn</li>
+    <li>situation->mà không cần hướng dẫn</li>
+    <li>situation->dưới ánh nến</li>
+    <li>situation(p=0.1)->khi đang say rượu</li>
+  </LessonCrafting.logRulesInitiator.rulesStrings>
+  
+  <!-- EN: lesson -->
+  <LessonGeneric.label>bài học</LessonGeneric.label>
+  <!-- EN:
+    <li>r_logentry->[INITIATOR_nameDef] taught a lesson to [RECIPIENT_nameDef]</li>
+  -->
+  <LessonGeneric.logRulesInitiator.rulesStrings>
+    <li>r_logentry->[INITIATOR_nameDef] đã dạy một bài học cho [RECIPIENT_nameDef]</li>
+  </LessonGeneric.logRulesInitiator.rulesStrings>
+  
+  <!-- EN: intellectual lesson -->
+  <LessonIntellectual.label>bài học tri thức</LessonIntellectual.label>
+  <!-- EN:
+    <li>subject->genetics</li>
+    <li>subject->techprints</li>
+    <li>subject->multi-analyzer functions</li>
+    <li>subject->philosophy</li>
+    <li>subject->mathematics</li>
+    <li>subject->biology</li>
+    <li>subject->chemistry</li>
+    <li>subject->archotech mysteries</li>
+    <li>subject->starship reactors</li>
+    <li>subject->the scientific method</li>
+    <li>subject->seminal whitepapers</li>
+    <li>subject->Johnson-Tanaka propulsion</li>
+  -->
+  <LessonIntellectual.logRulesInitiator.rulesStrings>
+    <li>subject->di truyền học</li>
+    <li>subject->bản vẽ công nghệ</li>
+    <li>subject->chức năng của máy phân tích đa năng</li>
+    <li>subject->triết học</li>
+    <li>subject->toán học</li>
+    <li>subject->sinh học</li>
+    <li>subject->hóa học</li>
+    <li>subject->những bí ẩn của Siêu Trí Tuệ Archotech</li>
+    <li>subject->lò phản ứng phi thuyền liên sao</li>
+    <li>subject->phương pháp nghiên cứu khoa học</li>
+    <li>subject->những sách trắng khai phóng</li>
+    <li>subject->lực đẩy Johnson-Tanaka</li>
+  </LessonIntellectual.logRulesInitiator.rulesStrings>
+<!-- EN: medical lesson -->
+  <LessonMedicine.label>bài học y khoa</LessonMedicine.label>
+  <!-- EN:
+    <li>r_logentry(p=5)->[INITIATOR_nameDef] [teach_verb] how to [medical_verb] [hediff] to [RECIPIENT_nameDef].</li>
+    <li>article_tool->a medicine pack</li>
+    <li>article_tool->a bandage</li>
+    <li>article_tool->a syringe</li>
+    <li>article_tool->a healroot plant</li>
+    <li>article_tool->a vitals monitor</li>
+    <li>article_tool->a scalpel</li>
+    <li>article_tool->a healer mech serum dose</li>
+    <li>article_tool->a painstopper</li>
+    <li>action->use</li>
+    <li>action->inspect</li>
+    <li>action_gerund->using</li>
+    <li>action_gerund->inspecting</li>
+    <li>hediff->blood loss</li>
+    <li>hediff->a heart attack</li>
+    <li>hediff->heatstroke</li>
+    <li>hediff->food poisoning</li>
+    <li>hediff->carcinoma</li>
+    <li>hediff->gut worms</li>
+    <li>hediff->muscle parasites</li>
+    <li>hediff->paralytic abasia</li>
+    <li>hediff->malaria</li>
+    <li>hediff->the flu</li>
+    <li>hediff->cirrhosis</li>
+    <li>medical_verb->diagnose</li>
+    <li>medical_verb->triage</li>
+    <li>medical_verb->treat</li>
+    <li>subject->anesthesia dosing</li>
+    <li>subject->types of cancer</li>
+    <li>subject->surgical procedures</li>
+    <li>subject->bedside manner</li>
+    <li>subject->sterilization methods</li>
+  -->
+  <LessonMedicine.logRulesInitiator.rulesStrings>
+    <li>r_logentry(p=5)->[INITIATOR_nameDef] [teach_verb] cho [RECIPIENT_nameDef] cách [medical_verb] [hediff].</li>
+    <li>article_tool->một túi thuốc y tế</li>
+    <li>article_tool->một cuộn băng gạc</li>
+    <li>article_tool->một ống tiêm</li>
+    <li>article_tool->một cây thuốc</li>
+    <li>article_tool->một máy theo dõi sinh hiệu</li>
+    <li>article_tool->một con dao mổ</li>
+    <li>article_tool->một liều huyết thanh cơ giới chữa lành</li>
+    <li>article_tool->một chip triệt tiêu đau đớn</li>
+    <li>action->sử dụng</li>
+    <li>action->kiểm tra</li>
+    <li>action_gerund->sử dụng</li>
+    <li>action_gerund->kiểm tra</li>
+    <li>hediff->tình trạng mất máu</li>
+    <li>hediff->một cơn đau tim</li>
+    <li>hediff->chứng sốc nhiệt</li>
+    <li>hediff->ngộ độc thực phẩm</li>
+    <li>hediff->ung thư biểu mô</li>
+    <li>hediff->bệnh giun đường ruột</li>
+    <li>hediff->ký sinh trùng cơ bắp</li>
+    <li>hediff->chứng bại liệt thần kinh</li>
+    <li>hediff->bệnh sốt rét</li>
+    <li>hediff->bệnh cúm</li>
+    <li>hediff->bệnh xơ gan</li>
+    <li>medical_verb->chẩn đoán</li>
+    <li>medical_verb->phân loại cấp cứu</li>
+    <li>medical_verb->chữa trị</li>
+    <li>subject->liều lượng gây mê</li>
+    <li>subject->các loại ung thư</li>
+    <li>subject->quy trình phẫu thuật</li>
+    <li>subject->cách ứng xử bên giường bệnh</li>
+    <li>subject->phương pháp khử trùng</li>
+  </LessonMedicine.logRulesInitiator.rulesStrings>
+<!-- EN: melee lesson -->
+  <LessonMelee.label>bài học cận chiến</LessonMelee.label>
+  <!-- EN:
+    <li>article_tool->an axe</li>
+    <li>article_tool->a club</li>
+    <li>article_tool->a sword</li>
+    <li>article_tool->an elbow blade</li>
+    <li>article_tool->a hand talon</li>
+    <li>article_tool->a longsword</li>
+    <li>article_tool->a monosword</li>
+    <li>article_tool->a plasmasword</li>
+    <li>article_tool->a spear</li>
+    <li>article_tool->a mace</li>
+    <li>article_tool->a warhammer</li>
+    <li>article_tool->a fist</li>
+    <li>action->parry</li>
+    <li>action->fight with</li>
+    <li>action->counter</li>
+    <li>action->care for</li>
+    <li>action->use</li>
+    <li>action->swing</li>
+    <li>action_gerund->parrying</li>
+    <li>action_gerund->fighting with</li>
+    <li>action_gerund->countering</li>
+    <li>action_gerund->caring for</li>
+    <li>action_gerund->using</li>
+    <li>action_gerund->swinging</li>
+  -->
+  <LessonMelee.logRulesInitiator.rulesStrings>
+    <li>article_tool->một cây rìu</li>
+    <li>article_tool->một cây chùy</li>
+    <li>article_tool->một thanh kiếm</li>
+    <li>article_tool->một lưỡi dao khuỷu tay</li>
+    <li>article_tool->một móng vuốt tay</li>
+    <li>article_tool->một thanh kiếm dài</li>
+    <li>article_tool->một thanh kiếm đơn phân tử</li>
+    <li>article_tool->một thanh kiếm plasma</li>
+    <li>article_tool->một ngọn giáo dài</li>
+    <li>article_tool->một cây chùy gai</li>
+    <li>article_tool->một cây búa chiến</li>
+    <li>article_tool->một nắm đấm</li>
+    <li>action->đỡ đòn bằng</li>
+    <li>action->chiến đấu bằng</li>
+    <li>action->phản đòn bằng</li>
+    <li>action->giữ gìn</li>
+    <li>action->sử dụng</li>
+    <li>action->vung</li>
+    <li>action_gerund->đỡ đòn bằng</li>
+    <li>action_gerund->chiến đấu bằng</li>
+    <li>action_gerund->phản đòn bằng</li>
+    <li>action_gerund->giữ gìn</li>
+    <li>action_gerund->sử dụng</li>
+    <li>action_gerund->vung</li>
+  </LessonMelee.logRulesInitiator.rulesStrings>
+  
+  <!-- EN: mining lesson -->
+  <LessonMining.label>bài học khai khoáng</LessonMining.label>
+  <!-- EN:
+    <li>article_tool->a pickaxe</li>
+    <li>article_tool->a deep drill</li>
+    <li>article_tool->a shovel</li>
+    <li>article_tool->a long-range mineral scanner</li>
+    <li>article_tool->a ground-penetrating scanner</li>
+    <li>action->use</li>
+    <li>action->mine with</li>
+    <li>action->work with</li>
+    <li>action->inspect</li>
+    <li>action_gerund->using</li>
+    <li>action_gerund->mining with</li>
+    <li>action_gerund->working with</li>
+    <li>action_gerund->inspecting</li>
+    <li>subject->mineral veins</li>
+    <li>subject->precious gemstones</li>
+    <li>subject->geology</li>
+    <li>subject->tunneling</li>
+    <li>subject->sediment analysis</li>
+    <li>subject->cave-dwelling insects</li>
+    <li>situation(p=2)->underground</li>
+  -->
+  <LessonMining.logRulesInitiator.rulesStrings>
+    <li>article_tool->một cây cuốc chim</li>
+    <li>article_tool->một máy khoan sâu</li>
+    <li>article_tool->một chiếc xẻng</li>
+    <li>article_tool->một máy quét khoáng sản tầm xa</li>
+    <li>article_tool->một máy quét xuyên đất</li>
+    <li>action->sử dụng</li>
+    <li>action->đào mỏ bằng</li>
+    <li>action->làm việc với</li>
+    <li>action->kiểm tra</li>
+    <li>action_gerund->sử dụng</li>
+    <li>action_gerund->đào mỏ bằng</li>
+    <li>action_gerund->làm việc với</li>
+    <li>action_gerund->kiểm tra</li>
+    <li>subject->các mạch khoáng sản</li>
+    <li>subject->đá quý hiếm</li>
+    <li>subject->địa chất học</li>
+    <li>subject->kỹ thuật đào hầm</li>
+    <li>subject->phân tích trầm tích</li>
+    <li>subject->côn trùng sống trong hang</li>
+    <li>situation(p=2)->dưới lòng đất</li>
+  </LessonMining.logRulesInitiator.rulesStrings>
+<!-- EN: gardening lesson -->
+  <LessonPlants.label>bài học làm vườn</LessonPlants.label>
+  <!-- EN:
+    <li>article_tool->a sun lamp</li>
+    <li>article_tool->a hydroponics basin</li>
+    <li>article_tool->a sprinkler</li>
+    <li>article_tool->a shovel</li>
+    <li>article_tool->pruning shears</li>
+    <li>action->garden with</li>
+    <li>action->use</li>
+    <li>action->inspect</li>
+    <li>action_gerund->using</li>
+    <li>action_gerund->gardening with</li>
+    <li>action_gerund->inspecting</li>
+    <li>subject->types of soil</li>
+    <li>subject->pesticides</li>
+    <li>subject->irrigation techniques</li>
+    <li>subject->varieties of cacti</li>
+    <li>subject->anima trees</li>
+    <li>subject->gauranlen trees</li>
+  -->
+  <LessonPlants.logRulesInitiator.rulesStrings>
+    <li>article_tool->một cây đèn mặt trời</li>
+    <li>article_tool->một bồn thủy canh</li>
+    <li>article_tool->một vòi phun tưới</li>
+    <li>article_tool->một chiếc xẻng</li>
+    <li>article_tool->một chiếc kéo tỉa cành</li>
+    <li>action->làm vườn bằng</li>
+    <li>action->sử dụng</li>
+    <li>action->kiểm tra</li>
+    <li>action_gerund->sử dụng</li>
+    <li>action_gerund->làm vườn bằng</li>
+    <li>action_gerund->kiểm tra</li>
+    <li>subject->các loại đất trồng</li>
+    <li>subject->thuốc trừ sâu</li>
+    <li>subject->kỹ thuật tưới tiêu</li>
+    <li>subject->các giống xương rồng</li>
+    <li>subject->cây tâm linh Anima</li>
+    <li>subject->cây cộng sinh Gauranlen</li>
+  </LessonPlants.logRulesInitiator.rulesStrings>
+  
+  <!-- EN: shooting lesson -->
+  <LessonShooting.label>bài học bắn súng</LessonShooting.label>
+  <!-- EN:
+    <li>article_tool->a rifle</li>
+    <li>article_tool->a pistol</li>
+    <li>article_tool->a shotgun</li>
+    <li>article_tool->a rocket launcher</li>
+    <li>article_tool->an SMG</li>
+    <li>article_tool->a minigun</li>
+    <li>article_tool->a short bow</li>
+    <li>article_tool->a recurve bow</li>
+    <li>article_tool->a greatbow</li>
+    <li>action->aim</li>
+    <li>action->shoot</li>
+    <li>action->care for</li>
+    <li>action->reload</li>
+    <li>action_gerund->aiming</li>
+    <li>action_gerund->shooting</li>
+    <li>action_gerund->caring for</li>
+    <li>action_gerund->reloading</li>
+  -->
+  <LessonShooting.logRulesInitiator.rulesStrings>
+    <li>article_tool->một khẩu súng trường</li>
+    <li>article_tool->một khẩu súng lục</li>
+    <li>article_tool->một khẩu súng đạn ghém</li>
+    <li>article_tool->một khẩu súng phóng tên lửa</li>
+    <li>article_tool->một khẩu súng tiểu liên</li>
+    <li>article_tool->một khẩu súng máy nòng xoay</li>
+    <li>article_tool->một cây cung ngắn</li>
+    <li>article_tool->một cây cung cong</li>
+    <li>article_tool->một cây cung lớn</li>
+    <li>action->ngắm bắn bằng</li>
+    <li>action->bắn</li>
+    <li>action->bảo dưỡng</li>
+    <li>action->nạp đạn cho</li>
+    <li>action_gerund->ngắm bắn bằng</li>
+    <li>action_gerund->bắn</li>
+    <li>action_gerund->bảo dưỡng</li>
+    <li>action_gerund->nạp đạn cho</li>
+  </LessonShooting.logRulesInitiator.rulesStrings>
+<!-- EN: social lesson -->
+  <LessonSocial.label>bài học giao tiếp</LessonSocial.label>
+  <!-- EN:
+    <li>subject->public speaking</li>
+    <li>subject->faction relations</li>
+    <li>subject->recruiting prisoners</li>
+    <li>subject->haggling techniques</li>
+    <li>subject->maintaining relationships</li>
+    <li>subject->comms console etiquette</li>
+    <li>subject->boosting morale</li>
+    <li>subject->naughty words</li>
+    <li>subject->sign language</li>
+  -->
+  <LessonSocial.logRulesInitiator.rulesStrings>
+    <li>subject->diễn thuyết trước đám đông</li>
+    <li>subject->quan hệ giữa các phe phái</li>
+    <li>subject->chiêu mộ tù nhân</li>
+    <li>subject->kỹ thuật mặc cả</li>
+    <li>subject->duy trì các mối quan hệ</li>
+    <li>subject->quy tắc ứng xử trên bàn liên lạc viễn thông</li>
+    <li>subject->khích lệ tinh thần</li>
+    <li>subject->những từ ngữ hư hỏng</li>
+    <li>subject->ngôn ngữ ký hiệu</li>
+  </LessonSocial.logRulesInitiator.rulesStrings>
+  
+  <!-- EN: sanguophage chat -->
+  <SanguophageChat.label>trò chuyện huyết tộc Sanguophage</SanguophageChat.label>
+<!-- EN:
+    <li>r_logentry->[INITIATOR_nameDef] and [RECIPIENT_nameDef] [talkedabout] [subject].</li>
+    <li>r_logentry->[INITIATOR_nameDef] [talkedabout] [subject] with [RECIPIENT_nameDef].</li>
+    <li>talkedabout->spoke about</li>
+    <li>talkedabout->talked about</li>
+    <li>talkedabout->whispered about</li>
+    <li>talkedabout(p=0.5)->spoke [adverb] about</li>
+    <li>talkedabout(p=0.5)->talked [adverb] about</li>
+    <li>talkedabout(p=0.5)->whispered [adverb] about</li>
+    <li>talkedabout->shared a word about</li>
+    <li>talkedabout->exchanged thoughts about</li>
+    <li>talkedabout->exchanged ideas about</li>
+    <li>talkedabout->expressed shared interest in</li>
+    <li>talkedabout->debated about</li>
+    <li>talkedabout->argued about</li>
+    <li>talkedabout->shared stories of</li>
+    <li>adverb->amicably</li>
+    <li>adverb->quietly</li>
+    <li>adverb->softly</li>
+    <li>adverb->disgustedly</li>
+    <li>adverb->bitterly</li>
+    <li>adverb->wearily</li>
+    <li>adverb->thoughtfully</li>
+    <li>adverb->soberly</li>
+    <li>adverb->grimly</li>
+    <li>adverb->solemnly</li>
+    <li>subject(p=20)->plans for [planType]</li>
+    <li>subject(p=0.1)->[TalkTopicHeavy]</li>
+    <li>subject->hemogen</li>
+    <li>subject->blood quality</li>
+    <li>subject->cannibalism</li>
+    <li>subject->deathlessness</li>
+    <li>subject->entropy</li>
+    <li>subject->eternity</li>
+    <li>subject->the passage of time</li>
+    <li>subject->life and death</li>
+    <li>subject->deathrest</li>
+    <li>subject->cheating death</li>
+    <li>subject->thralls</li>
+    <li>subject->humanity</li>
+    <li>subject->fire</li>
+    <li>subject->burning</li>
+    <li>subject->pain</li>
+    <li>subject->agony</li>
+    <li>subject->beheading</li>
+    <li>subject->flaying enemies</li>
+    <li>subject->torture</li>
+    <li>subject->archites</li>
+    <li>subject->genetics</li>
+    <li>subject->genes</li>
+    <li>subject->xenotypes</li>
+    <li>subject->sanguophages</li>
+    <li>subject->hussars</li>
+    <li>subject->impids</li>
+    <li>subject->dirtmoles</li>
+    <li>subject->genies</li>
+    <li>subject->neanderthals</li>
+    <li>subject->pigskins</li>
+    <li>subject->wasters</li>
+    <li>subject->deep history</li>
+    <li>subject->the history of the future</li>
+    <li>planType->domination</li>
+    <li>planType->escape</li>
+    <li>planType->blending in</li>
+    <li>planType->wielding influence</li>
+    <li>planType->collecting hemogen</li>
+    <li>planType->mastering technology</li>
+    <li>planType->spreading to other worlds</li>
+    <li>planType->influencing humans</li>
+    <li>planType->destroying sanguophage hunters</li>
+    <li>planType->enjoying endless life</li>
+  -->
+  <SanguophageChat.logRulesInitiator.rulesStrings>
+    <li>r_logentry->[INITIATOR_nameDef] và [RECIPIENT_nameDef] đã [talkedabout] [subject].</li>
+    <li>r_logentry->[INITIATOR_nameDef] đã [talkedabout] [subject] cùng [RECIPIENT_nameDef].</li>
+    <li>talkedabout->nói về</li>
+    <li>talkedabout->trò chuyện về</li>
+    <li>talkedabout->thì thầm về</li>
+    <li>talkedabout(p=0.5)->nói chuyện [adverb] về</li>
+    <li>talkedabout(p=0.5)->trò chuyện [adverb] về</li>
+    <li>talkedabout(p=0.5)->thì thầm [adverb] về</li>
+    <li>talkedabout->trao đổi vài lời về</li>
+    <li>talkedabout->trao đổi suy nghĩ về</li>
+    <li>talkedabout->trao đổi ý tưởng về</li>
+    <li>talkedabout->bày tỏ sự quan tâm chung đối với</li>
+    <li>talkedabout->tranh luận về</li>
+    <li>talkedabout->tranh cãi về</li>
+    <li>talkedabout->chia sẻ những câu chuyện về</li>
+    <li>adverb->thân mật</li>
+    <li>adverb->lặng lẽ</li>
+    <li>adverb->khe khẽ</li>
+    <li>adverb->đầy ghê tởm</li>
+    <li>adverb->cay đắng</li>
+    <li>adverb->mệt mỏi</li>
+    <li>adverb->trầm tư</li>
+    <li>adverb->tỉnh táo</li>
+    <li>adverb->u ám</li>
+    <li>adverb->trang trọng</li>
+    <li>subject(p=20)->những kế hoạch [planType]</li>
+    <li>subject(p=0.1)->[TalkTopicHeavy]</li>
+    <li>subject->tinh chất máu</li>
+    <li>subject->chất lượng máu</li>
+    <li>subject->tục ăn thịt người</li>
+    <li>subject->sự bất tử</li>
+    <li>subject->sự hỗn loạn entropy</li>
+    <li>subject->cõi vĩnh hằng</li>
+    <li>subject->dòng chảy thời gian</li>
+    <li>subject->sự sống và cái chết</li>
+    <li>subject->Ngủ Đông Hồi Huyết</li>
+    <li>subject->việc đánh lừa cái chết</li>
+    <li>subject->những kẻ nô dịch máu</li>
+    <li>subject->nhân loại</li>
+    <li>subject->ngọn lửa</li>
+    <li>subject->sự thiêu đốt</li>
+    <li>subject->nỗi đau</li>
+    <li>subject->cơn thống khổ</li>
+    <li>subject->cảnh chém đầu</li>
+    <li>subject->việc lột da kẻ thù</li>
+    <li>subject->sự tra tấn</li>
+    <li>subject->hạt nano Archite</li>
+    <li>subject->di truyền học</li>
+    <li>subject->gen</li>
+    <li>subject->các chủng người biến đổi gen</li>
+    <li>subject->huyết tộc Sanguophage</li>
+    <li>subject->siêu chiến binh Hussar</li>
+    <li>subject->tộc quỷ lửa Impid</li>
+    <li>subject->người đào hầm Dirtmole</li>
+    <li>subject->người chế tác Genie</li>
+    <li>subject->người cổ Neanderthal</li>
+    <li>subject->người lai heo</li>
+    <li>subject->người kháng độc Waster</li>
+    <li>subject->lịch sử sâu thẳm</li>
+    <li>subject->lịch sử của tương lai</li>
+    <li>planType->thống trị</li>
+    <li>planType->tẩu thoát</li>
+    <li>planType->hòa nhập ẩn mình</li>
+    <li>planType->thâu tóm tầm ảnh hưởng</li>
+    <li>planType->thu thập tinh chất máu</li>
+    <li>planType->làm chủ công nghệ</li>
+    <li>planType->bành trướng sang các thế giới khác</li>
+    <li>planType->tác động đến loài người</li>
+    <li>planType->tiêu diệt những kẻ săn lùng huyết tộc Sanguophage</li>
+    <li>planType->tận hưởng cuộc sống bất tận</li>
+  </SanguophageChat.logRulesInitiator.rulesStrings>
+  
+</LanguageData>

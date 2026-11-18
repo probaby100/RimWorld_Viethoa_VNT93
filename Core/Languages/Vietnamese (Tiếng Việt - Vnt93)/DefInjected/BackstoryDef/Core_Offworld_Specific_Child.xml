@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+<!-- EN: [PAWN_nameDef] was born during a time of unrest on [PAWN_possessive] homeworld, as climate change threatened mass starvation and flooding. As [PAWN_pronoun] grew up the situation worsened - billions died and peaceful states descended into anarchy. [PAWN_nameDef] and [PAWN_possessive] parents did whatever they had to do to survive. -->
+  <ApocalypseSurvivor23.description>[PAWN_nameDef] chào đời vào thời kỳ bất ổn trên quê hương [PAWN_possessive], khi biến đổi khí hậu đe dọa gây ra nạn đói hàng loạt và lũ lụt. Theo năm tháng [PAWN_pronoun] trưởng thành, tình hình ngày càng tồi tệ - hàng tỷ người thiệt mạng và các quốc gia yên bình rơi vào cảnh vô chính phủ. [PAWN_nameDef] cùng cha mẹ [PAWN_possessive] đã phải làm mọi thứ để sinh tồn.</ApocalypseSurvivor23.description>
+  <!-- EN: apocalypse survivor -->
+  <ApocalypseSurvivor23.title>người sống sót qua tận thế</ApocalypseSurvivor23.title>
+  <!-- EN: survivor -->
+  <ApocalypseSurvivor23.titleShort>người sống sót</ApocalypseSurvivor23.titleShort>
+  
+  <!-- EN: [PAWN_nameDef] grew up in cave complex deep beneath the surface of an inhospitable world. [PAWN_pronoun] worked with the other children tending the tribe's fungus crops. -->
+  <CaveworldTender26.description>[PAWN_nameDef] lớn lên trong một quần thể hang động nằm sâu bên dưới bề mặt của một thế giới khắc nghiệt. [PAWN_pronoun] cùng những đứa trẻ khác làm công việc chăm sóc các luống nấm trồng của bộ lạc.</CaveworldTender26.description>
+  <!-- EN: caveworld tender -->
+  <CaveworldTender26.title>người chăm nấm hang động</CaveworldTender26.title>
+  <!-- EN: cave kid -->
+  <CaveworldTender26.titleShort>trẻ hang động</CaveworldTender26.titleShort>
+  
+  <!-- EN: [PAWN_nameDef] worked as a digger in the massive underground cave complex.\n\n[PAWN_pronoun] knows rock so well that [PAWN_pronoun] can almost navigate caves by smell. -->
+  <CaveworldTunneler48.description>[PAWN_nameDef] từng làm thợ đào trong một quần thể hang động ngầm khổng lồ.\n\n[PAWN_pronoun] am hiểu từng thớ đá đến mức [PAWN_pronoun] gần như có thể định hướng trong hang động chỉ bằng khứu giác.</CaveworldTunneler48.description>
+  <!-- EN: caveworld tunneler -->
+  <CaveworldTunneler48.title>phu đào hầm hang động</CaveworldTunneler48.title>
+  <!-- EN: tunneler -->
+  <CaveworldTunneler48.titleShort>phu đào hầm</CaveworldTunneler48.titleShort>
+  
+  <!-- EN: [PAWN_nameDef] never knew [PAWN_possessive] parents. [PAWN_possessive] earliest memories were of drudgery in the mines and workhouses of [PAWN_possessive] industrial world.\n\nBecause of this, [PAWN_pronoun] never received a proper education. -->
+  <IndustrialOrphan13.description>[PAWN_nameDef] chưa từng biết mặt cha mẹ [PAWN_possessive]. Những ký ức đầu đời [PAWN_possessive] đều là cảnh lao dịch khổ sai trong các hầm mỏ và trại lao động trên thế giới công nghiệp [PAWN_possessive].\n\nCũng vì lẽ đó, [PAWN_pronoun] chưa bao giờ được hưởng một nền giáo dục tử tế.</IndustrialOrphan13.description>
+  <!-- EN: industrial orphan -->
+  <IndustrialOrphan13.title>trẻ mồ côi công nghiệp</IndustrialOrphan13.title>
+  <!-- EN: orphan -->
+  <IndustrialOrphan13.titleShort>trẻ mồ côi</IndustrialOrphan13.titleShort>
+  
+  <!-- EN: Born to the administrators of a rimworld colony, [PAWN_nameDef] was enrolled in a youth program that taught military scouting skills.\n\n[PAWN_pronoun] learned to survive in the wilderness, to obey, and not to ask questions. -->
+  <Scout44.description>Sinh ra trong gia đình quản trị viên của một khu thuộc địa trên hành tinh vùng rìa, [PAWN_nameDef] được đưa vào một chương trình thanh thiếu niên huấn luyện kỹ năng trinh sát quân sự.\n\n[PAWN_pronoun] học cách sinh tồn nơi hoang dã, phục tùng mệnh lệnh và không bao giờ đặt câu hỏi.</Scout44.description>
+  <!-- EN: scout -->
+  <Scout44.title>trinh sát viên</Scout44.title>
+  <!-- EN: scout -->
+  <Scout44.titleShort>trinh sát</Scout44.titleShort>
+  
+  <!-- EN: [PAWN_nameDef] grew up in a shelter deep beneath a toxic world. [PAWN_pronoun] received a comprehensive education, but had no opportunity to do physical labour. -->
+  <ShelterChild50.description>[PAWN_nameDef] lớn lên trong một hầm trú ẩn nằm sâu dưới lòng một thế giới nhiễm độc. [PAWN_pronoun] được hưởng nền giáo dục toàn diện, nhưng chẳng hề có cơ hội đụng tay vào lao động chân tay.</ShelterChild50.description>
+  <!-- EN: shelter child -->
+  <ShelterChild50.title>đứa trẻ hầm trú ẩn</ShelterChild50.title>
+  <!-- EN: shelterkid -->
+  <ShelterChild50.titleShort>trẻ hầm trú ẩn</ShelterChild50.titleShort>
+  
+  <!-- EN: On the most corrupt urbworlds, scientists without a moral compass commit unspeakable atrocities in the name of research. [PAWN_nameDef] was kept alone in a sealed facility from birth and subjected to a variety of behavioural experiments in an attempt to turn [PAWN_objective] into a perfect super-soldier. -->
+  <TestSubject15.description>Trên những thế giới đô thị đặc thối nát nhất, đám khoa học gia vô lương tâm sẵn sàng gây ra muôn vàn tội ác kinh tởm nhân danh nghiên cứu. Ngay từ lúc chào đời, [PAWN_nameDef] đã bị giam riêng trong một cơ sở khép kín và bị biến thành đối tượng của hàng loạt thí nghiệm hành vi nhằm nhào nặn [PAWN_objective] thành một siêu chiến binh hoàn hảo.</TestSubject15.description>
+  <!-- EN: test subject -->
+  <TestSubject15.title>vật thí nghiệm</TestSubject15.title>
+  <!-- EN: testee -->
+  <TestSubject15.titleShort>mẫu thử</TestSubject15.titleShort>
+  
+  <!-- EN: The urbworlds - ancient and deep industrial cityscapes bursting with humanity and poison. [PAWN_nameDef] grew up in the dark, unwanted reaches of such a place. [PAWN_pronoun] had to fight for every scrap of food. -->
+  <UrbworldUrchin61.description>Những thế giới đô thị đặc - các siêu đô thị công nghiệp sâu thẳm và cổ xưa, ngập tràn cả dòng người lẫn độc tố. [PAWN_nameDef] lớn lên ở những ngóc ngách tăm tối, bị ruồng bỏ của một chốn như thế. [PAWN_pronoun] đã phải giành giật từng mẩu thức ăn để sống sót.</UrbworldUrchin61.description>
+  <!-- EN: urbworld urchin -->
+  <UrbworldUrchin61.title>trẻ bụi đời thế giới đô thị đặc</UrbworldUrchin61.title>
+  <!-- EN: urchin -->
+  <UrbworldUrchin61.titleShort>trẻ bụi đời</UrbworldUrchin61.titleShort>
+  
+  <!-- EN: [PAWN_nameDef] was tasked with watching [PAWN_possessive] family's herds, but often shirked [PAWN_possessive] duties to go exploring the crashed warships scattered around the planet. -->
+  <WreckageExplorer93.description>[PAWN_nameDef] được giao nhiệm vụ trông coi đàn gia súc của gia đình [PAWN_possessive], nhưng thường xuyên trốn tránh bổn phận [PAWN_possessive] để đi thám hiểm những xác chiến hạm rơi rải rác khắp hành tinh.</WreckageExplorer93.description>
+  <!-- EN: wreckage explorer -->
+  <WreckageExplorer93.title>người thám hiểm xác tàu</WreckageExplorer93.title>
+  <!-- EN: explorer -->
+  <WreckageExplorer93.titleShort>nhà thám hiểm</WreckageExplorer93.titleShort>
+  
+</LanguageData>

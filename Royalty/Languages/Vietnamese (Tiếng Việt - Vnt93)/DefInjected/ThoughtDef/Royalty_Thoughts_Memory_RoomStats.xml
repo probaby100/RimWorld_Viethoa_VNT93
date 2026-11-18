@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+<!-- EN: awful throneroom -->
+  <ReignedInThroneroom.stages.awful_throneroom.label>phòng ngai vàng tệ hại</ReignedInThroneroom.stages.awful_throneroom.label>
+  <!-- EN: I had to reign in an awful throneroom. It's like a deliberate insult from my inferiors. -->
+  <ReignedInThroneroom.stages.awful_throneroom.description>Tôi đã phải ngự trong một phòng ngai vàng tệ hại. Chẳng khác nào một sự sỉ nhục cố tình từ đám bề dưới.</ReignedInThroneroom.stages.awful_throneroom.description>
+  <!-- EN: dull throneroom -->
+  <ReignedInThroneroom.stages.dull_throneroom.label>phòng ngai vàng tẻ nhạt</ReignedInThroneroom.stages.dull_throneroom.label>
+  <!-- EN: I had to reign in a dull throneroom. It clearly diminished my stature. -->
+  <ReignedInThroneroom.stages.dull_throneroom.description>Tôi đã phải ngự trong một phòng ngai vàng tẻ nhạt. Điều đó rõ ràng đã làm tổn hại uy nghi của tôi.</ReignedInThroneroom.stages.dull_throneroom.description>
+  <!-- EN: mediocre throneroom -->
+  <ReignedInThroneroom.stages.mediocre_throneroom.label>phòng ngai vàng tầm thường</ReignedInThroneroom.stages.mediocre_throneroom.label>
+  <!-- EN: I had to reign in a mediocre throneroom. It didn't express my stature. -->
+  <ReignedInThroneroom.stages.mediocre_throneroom.description>Tôi đã phải ngự trong một phòng ngai vàng tầm thường. Nó chẳng thể hiện được uy nghi của tôi.</ReignedInThroneroom.stages.mediocre_throneroom.description>
+  <!-- EN: very impressive throneroom -->
+  <ReignedInThroneroom.stages.very_impressive_throneroom.label>phòng ngai vàng rất ấn tượng</ReignedInThroneroom.stages.very_impressive_throneroom.label>
+  <!-- EN: I reigned in a very impressive throneroom. It expressed noticeable stature. -->
+  <ReignedInThroneroom.stages.very_impressive_throneroom.description>Tôi đã ngự trong một phòng ngai vàng rất ấn tượng. Nó thể hiện rõ nét uy nghi của tôi.</ReignedInThroneroom.stages.very_impressive_throneroom.description>
+  <!-- EN: extremely impressive throneroom -->
+  <ReignedInThroneroom.stages.extremely_impressive_throneroom.label>phòng ngai vàng cực kỳ ấn tượng</ReignedInThroneroom.stages.extremely_impressive_throneroom.label>
+  <!-- EN: I reigned in an extremely impressive throneroom. It effectively demonstrated my stature. -->
+  <ReignedInThroneroom.stages.extremely_impressive_throneroom.description>Tôi đã ngự trong một phòng ngai vàng cực kỳ ấn tượng. Nó phô bày hữu hiệu uy nghi của tôi.</ReignedInThroneroom.stages.extremely_impressive_throneroom.description>
+  <!-- EN: unbelievably impressive throneroom -->
+  <ReignedInThroneroom.stages.unbelievably_impressive_throneroom.label>phòng ngai vàng ấn tượng khó tin</ReignedInThroneroom.stages.unbelievably_impressive_throneroom.label>
+  <!-- EN: I reigned in an unbelievably impressive throneroom. The commoners will be amazed at my highness. -->
+  <ReignedInThroneroom.stages.unbelievably_impressive_throneroom.description>Tôi đã ngự trong một phòng ngai vàng ấn tượng khó tin. Đám thường dân chắc chắn sẽ kinh ngạc trước sự cao quý của ta.</ReignedInThroneroom.stages.unbelievably_impressive_throneroom.description>
+  <!-- EN: wondrously impressive throneroom -->
+  <ReignedInThroneroom.stages.wondrously_impressive_throneroom.label>phòng ngai vàng ấn tượng diệu kỳ</ReignedInThroneroom.stages.wondrously_impressive_throneroom.label>
+  <!-- EN: I reigned in a heavenly throneroom. It matched my grace and nobility. -->
+  <ReignedInThroneroom.stages.wondrously_impressive_throneroom.description>Tôi đã ngự trong một phòng ngai vàng tựa chốn thiên đường. Nó hoàn toàn xứng tầm với phong thái thanh tao và cao quý của ta.</ReignedInThroneroom.stages.wondrously_impressive_throneroom.description>
+  
+</LanguageData>

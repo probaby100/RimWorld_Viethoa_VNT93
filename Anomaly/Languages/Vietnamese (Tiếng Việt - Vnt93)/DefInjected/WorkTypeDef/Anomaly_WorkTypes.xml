@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+<!-- EN: Interact with anomalous entities. -->
+  <DarkStudy.description>Tương tác với các thực thể dị thường.</DarkStudy.description>
+  <!-- EN: studying -->
+  <DarkStudy.gerundLabel>nghiên cứu</DarkStudy.gerundLabel>
+  <!-- EN: dark study -->
+  <DarkStudy.labelShort>dị thường</DarkStudy.labelShort>
+  <!-- EN: Studier -->
+  <DarkStudy.pawnLabel>Người nghiên cứu</DarkStudy.pawnLabel>
+  <!-- EN: Study at -->
+  <DarkStudy.verb>Nghiên cứu tại</DarkStudy.verb>
+  
+</LanguageData>

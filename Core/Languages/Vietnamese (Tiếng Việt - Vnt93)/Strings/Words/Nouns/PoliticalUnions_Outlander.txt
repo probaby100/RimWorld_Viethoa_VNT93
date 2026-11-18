@@ -1,0 +1,20 @@
+// Kho từ: Danh từ liên minh chính trị (phe dân ngoại vi)
+// Dùng chung với bộ lạc
+liên minh
+quốc gia
+hợp bang
+liên bang
+khối đồng minh
+giao ước
+hiệp ước
+thỏa ước
+liên hiệp
+
+// Dành riêng cho phe dân ngoại vi (khác với đế chế)
+liên đoàn
+liên hội
+công ước
+hiệp định
+hòa ước
+khối hợp nhất
+thể thống nhất

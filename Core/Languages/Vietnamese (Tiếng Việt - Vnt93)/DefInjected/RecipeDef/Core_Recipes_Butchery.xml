@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+<!-- EN: butcher creature -->
+  <ButcherCorpseFlesh.label>giết mổ sinh vật</ButcherCorpseFlesh.label>
+  <!-- EN: Butcher a creature to obtain its meat, leather, and other body products. -->
+  <ButcherCorpseFlesh.description>Giết mổ một sinh vật để thu lấy thịt, da và các sản phẩm cơ thể khác của nó.</ButcherCorpseFlesh.description>
+  <!-- EN: Butchering. -->
+  <ButcherCorpseFlesh.jobString>Đang giết mổ.</ButcherCorpseFlesh.jobString>
+
+  <!-- EN: shred mechanoid or drone -->
+  <ButcherCorpseMechanoid.label>tháo rã cơ giới hoặc drone</ButcherCorpseMechanoid.label>
+  <!-- EN: Shred a dead mechanoid or drone to salvage usable material. -->
+  <ButcherCorpseMechanoid.description>Tháo rã một cơ giới hoặc drone đã ngừng hoạt động để thu hồi vật liệu còn dùng được.</ButcherCorpseMechanoid.description>
+  <!-- EN: Shredding mechanoid. -->
+  <ButcherCorpseMechanoid.jobString>Đang tháo rã cơ giới.</ButcherCorpseMechanoid.jobString>
+
+  <!-- EN: smash mechanoid or drone -->
+  <SmashCorpseMechanoid.label>đập rã cơ giới hoặc drone</SmashCorpseMechanoid.label>
+  <!-- EN: Smash a dead mechanoid or drone with simple hand tools to salvage usable material. -->
+  <SmashCorpseMechanoid.description>Đập rã một cơ giới hoặc drone đã ngừng hoạt động bằng dụng cụ cầm tay đơn giản để thu hồi vật liệu còn dùng được.</SmashCorpseMechanoid.description>
+  <!-- EN: Smashing mechanoid. -->
+  <SmashCorpseMechanoid.jobString>Đang đập rã cơ giới.</SmashCorpseMechanoid.jobString>
+  
+</LanguageData>

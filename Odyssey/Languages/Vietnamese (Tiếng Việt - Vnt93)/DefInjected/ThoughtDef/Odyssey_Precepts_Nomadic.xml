@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+<!-- EN: new location -->
+  <ResettledRecently.stages.new_location-0.label>địa điểm mới</ResettledRecently.stages.new_location-0.label>
+  <!-- EN: It's great to be somewhere new. -->
+  <ResettledRecently.stages.new_location-0.description>Thật tuyệt khi được đặt chân đến một nơi mới.</ResettledRecently.stages.new_location-0.description>
+  <!-- EN: new location -->
+  <ResettledRecently.stages.new_location-1.label>địa điểm mới</ResettledRecently.stages.new_location-1.label>
+  <!-- EN: It's good to be somewhere new. -->
+  <ResettledRecently.stages.new_location-1.description>Được đến một nơi mới thật dễ chịu.</ResettledRecently.stages.new_location-1.description>
+  <!-- EN: want new location -->
+  <ResettledRecently.stages.want_new_location-0.label>muốn đến địa điểm mới</ResettledRecently.stages.want_new_location-0.label>
+  <!-- EN: We've been here long enough. Let's move somewhere new. -->
+  <ResettledRecently.stages.want_new_location-0.description>Chúng ta đã ở đây đủ lâu rồi. Hãy chuyển đến một nơi mới đi thôi.</ResettledRecently.stages.want_new_location-0.description>
+  <!-- EN: want new location -->
+  <ResettledRecently.stages.want_new_location-1.label>muốn đến địa điểm mới</ResettledRecently.stages.want_new_location-1.label>
+  <!-- EN: We've been here too long. We need to move as soon as possible. -->
+  <ResettledRecently.stages.want_new_location-1.description>Chúng ta đã ở đây quá lâu rồi. Chúng ta cần phải chuyển đi càng sớm càng tốt.</ResettledRecently.stages.want_new_location-1.description>
+  
+</LanguageData>

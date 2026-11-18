@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+<!-- EN: recharge psyfocus -->
+  <RechargePsyfocus.label>hồi đầy độ tập trung tâm linh</RechargePsyfocus.label>
+  <!-- EN: the psyfocus of all participants will be recharged to full. -->
+  <RechargePsyfocus.effectDesc>độ tập trung tâm linh của tất cả người tham gia sẽ được hồi phục đầy hoàn toàn.</RechargePsyfocus.effectDesc>
+  <!-- EN: The psyfocus of all participants has been fully recharged. -->
+  <RechargePsyfocus.letterInfoText>Độ tập trung tâm linh của tất cả người tham gia đã được hồi đầy hoàn toàn.</RechargePsyfocus.letterInfoText>
+  
+</LanguageData>

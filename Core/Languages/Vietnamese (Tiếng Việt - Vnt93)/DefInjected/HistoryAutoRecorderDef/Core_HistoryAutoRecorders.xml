@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+<!-- EN: recovery -->
+  <Adaptation.label>hồi phục</Adaptation.label>
+  <Adaptation.graphLabelY>Ngày</Adaptation.graphLabelY>
+  <!-- EN: {0} days -->
+  <Adaptation.valueFormat>{0} ngày</Adaptation.valueFormat>
+  
+  <!-- EN: mood -->
+  <ColonistMood.label>Tâm Trạng</ColonistMood.label>
+  <ColonistMood.graphLabelY>Phần trăm</ColonistMood.graphLabelY>
+  
+  <!-- EN: free colonists -->
+  <FreeColonists.label>dân thuộc địa tự do</FreeColonists.label>
+  <FreeColonists.graphLabelY>Dân thuộc địa</FreeColonists.graphLabelY>
+  
+  <!-- EN: pop recovery -->
+  <PopAdaptation.label>hồi phục dân số</PopAdaptation.label>
+  <PopAdaptation.graphLabelY>Ngày</PopAdaptation.graphLabelY>
+  <!-- EN: {0} days -->
+  <PopAdaptation.valueFormat>{0} ngày</PopAdaptation.valueFormat>
+  
+  <!-- EN: pop intent x10 -->
+  <PopIntent.label>ý định dân số x10</PopIntent.label>
+  <PopIntent.graphLabelY>Ngày</PopIntent.graphLabelY>
+  <!-- EN: {0} days -->
+  <PopIntent.valueFormat>{0} ngày</PopIntent.valueFormat>
+  
+  <!-- EN: prisoners -->
+  <Prisoners.label>tù nhân</Prisoners.label>
+  <Prisoners.graphLabelY>Tù nhân</Prisoners.graphLabelY>
+  
+  <!-- EN: fun points /10 -->
+  <ThreatPoints.label>điểm thú vị ÷10</ThreatPoints.label>
+  <ThreatPoints.graphLabelY>Điểm</ThreatPoints.graphLabelY>
+  <!-- EN: {0} points -->
+  <ThreatPoints.valueFormat>{0} điểm</ThreatPoints.valueFormat>
+  
+  <!-- EN: wealth (buildings) -->
+  <Wealth_Buildings.label>tài sản (công trình)</Wealth_Buildings.label>
+  <Wealth_Buildings.graphLabelY>Tổng cộng</Wealth_Buildings.graphLabelY>
+  
+  <!-- EN: wealth (items) -->
+  <Wealth_Items.label>tài sản (vật phẩm)</Wealth_Items.label>
+  <Wealth_Items.graphLabelY>Tổng cộng</Wealth_Items.graphLabelY>
+  
+  <!-- EN: wealth (creatures) -->
+  <Wealth_Pawns.label>tài sản (sinh vật)</Wealth_Pawns.label>
+  <Wealth_Pawns.graphLabelY>Tổng cộng</Wealth_Pawns.graphLabelY>
+  
+  <!-- EN: wealth (total) -->
+  <Wealth_Total.label>tài sản (tổng cộng)</Wealth_Total.label>
+  <Wealth_Total.graphLabelY>Tổng cộng</Wealth_Total.graphLabelY>
+  
+</LanguageData>

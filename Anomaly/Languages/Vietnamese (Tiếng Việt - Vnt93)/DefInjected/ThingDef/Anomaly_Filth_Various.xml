@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+<!-- EN: dark blood -->
+  <Filth_DarkBlood.label>máu đen</Filth_DarkBlood.label>
+
+  <!-- EN: dark blood smear -->
+  <Filth_DarkBloodSmear.label>vết máu đen</Filth_DarkBloodSmear.label>
+
+  <!-- EN: fleshmass debris -->
+  <Filth_Fleshmass.label>mảnh vụn khối thịt</Filth_Fleshmass.label>
+
+  <!-- EN: gray flesh -->
+  <Filth_GrayFlesh.label>thịt xám</Filth_GrayFlesh.label>
+
+  <!-- EN: gray flesh -->
+  <Filth_GrayFleshNoticeable.label>thịt xám</Filth_GrayFleshNoticeable.label>
+
+  <!-- EN: metalhorror debris -->
+  <Filth_MetalhorrorDebris.label>mảnh vụn quái vật kim loại ký sinh</Filth_MetalhorrorDebris.label>
+
+  <!-- EN: revenant gore pool -->
+  <Filth_RevenantBloodPool.label>vũng máu thịt bóng ma thôi miên</Filth_RevenantBloodPool.label>
+
+  <!-- EN: revenant smear -->
+  <Filth_RevenantSmear.label>vết bẩn bóng ma thôi miên</Filth_RevenantSmear.label>
+
+  <!-- EN: twisted flesh -->
+  <Filth_TwistedFlesh.label>thịt vặn vẹo</Filth_TwistedFlesh.label>
+  
+</LanguageData>

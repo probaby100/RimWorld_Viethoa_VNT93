@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+<!-- EN: bandwidth pack -->
+  <Apparel_PackBandwidth.label>ba lô băng thông cơ giới</Apparel_PackBandwidth.label>
+  <!-- EN: A backpack containing bandwidth-expansion computer and antenna. It can increase a mechanitor's maximum total bandwidth. -->
+  <Apparel_PackBandwidth.description>Một ba lô chứa máy tính mở rộng băng thông và ăng-ten. Nó có thể tăng tổng băng thông cơ giới tối đa của một người điều khiển robot cơ giới.</Apparel_PackBandwidth.description>
+  
+  <!-- EN: control pack -->
+  <Apparel_PackControl.label>ba lô điều khiển</Apparel_PackControl.label>
+  <!-- EN: A backpack containing mech control assist computers. It allows a mechanitor to control one additional control group. -->
+  <Apparel_PackControl.description>Một ba lô chứa các máy tính hỗ trợ điều khiển cơ giới. Nó cho phép một người điều khiển robot cơ giới kiểm soát thêm một nhóm điều khiển nữa.</Apparel_PackControl.description>
+  
+  <!-- EN: tox pack -->
+  <Apparel_PackTox.label>ba lô khí độc</Apparel_PackTox.label>
+  <!-- EN: A reusable backpack containing canisters of reagents and a mechanism that uses them to generate tox gas. When the wearer activates the pack, it will begin spreading tox gas and continue for several seconds until it runs out of reagents.\n\nOnce used, it must be reloaded with chemfuel before it can be used again.\n\nTox gas burns the lungs and eyes, causing a temporary shortness of breath and reduction in sight. Continued exposure to tox gas results in toxic buildup which can be lethal. -->
+  <Apparel_PackTox.description>Một ba lô tái sử dụng chứa các bình thuốc thử và cơ chế dùng chúng để tạo ra khí độc. Khi người đeo kích hoạt ba lô, nó sẽ bắt đầu phát tán khí độc và tiếp tục trong vài giây cho đến khi hết thuốc thử.\n\nSau khi sử dụng, ba lô phải được nạp lại nhiên liệu hóa học trước khi có thể dùng lại.\n\nKhí độc làm bỏng rát phổi và mắt, gây khó thở tạm thời và suy giảm thị lực. Tiếp xúc liên tục với khí độc sẽ dẫn đến tích tụ độc tố có thể gây chết người.</Apparel_PackTox.description>
+  <!-- EN: tox pack -->
+  <Apparel_PackTox.comps.CompApparelReloadable.chargeNoun>lượt ba lô khí độc</Apparel_PackTox.comps.CompApparelReloadable.chargeNoun>
+  <!-- EN: on cooldown -->
+  <Apparel_PackTox.comps.CompApparelReloadable.cooldownGerund>đang hồi chiêu</Apparel_PackTox.comps.CompApparelReloadable.cooldownGerund>
+  <!-- EN: deploy tox pack -->
+  <Apparel_PackTox.verbs.deploy_tox_pack.label>triển khai ba lô khí độc</Apparel_PackTox.verbs.deploy_tox_pack.label>
+  
+</LanguageData>

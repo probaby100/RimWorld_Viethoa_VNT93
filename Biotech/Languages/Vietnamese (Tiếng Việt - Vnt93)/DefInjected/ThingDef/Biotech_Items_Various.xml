@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+<!-- EN: archite capsule -->
+  <ArchiteCapsule.label>viên nang nano Archite</ArchiteCapsule.label>
+  <!-- EN: A small capsule containing archites - microscopic machines produced by a superintelligent archotech. These devices are capable of physical and psychic feats which seem impossible to human scientists. As with all archotechnology, no human can create one. We can only try to scavenge the ones that archotechs create for their own unfathomable reasons.\n\nThis capsule is useless by itself, but it can be spent at a gene assembler to create a new archite-powered xenogerm. This requires researching archogenetics and a genepack that contains an archite gene. Archite genepacks can be obtained from traders. -->
+  <ArchiteCapsule.description>Một viên nang nhỏ chứa các hạt nano Archite - những cỗ máy siêu nhỏ do một Siêu Trí Tuệ Archotech chế tạo. Những thiết bị này có thể thực hiện các kỳ tích vật lý và tâm linh vốn dường như bất khả thi đối với các nhà khoa học loài người. Cũng như mọi công nghệ Archotech khác, không một con người nào có thể tạo ra chúng. Chúng ta chỉ có thể cố gắng thu nhặt lại những viên nang mà các Siêu Trí Tuệ Archotech tạo ra vì những lý do không thể lường thấu của riêng chúng.\n\nBản thân viên nang này không có tác dụng gì khi dùng riêng lẻ, nhưng có thể được tiêu hao tại máy lắp ghép gen để tạo ra một phôi gen cấy ghép mới vận hành bằng Archite. Việc này đòi hỏi phải nghiên cứu di truyền học Archite và có một gói gen chứa gen Archite. Các gói gen Archite có thể mua được từ thương nhân.</ArchiteCapsule.description>
+
+  <!-- EN: genepack -->
+  <Genepack.label>gói gen</Genepack.label>
+  <!-- EN: A small capsule containing a package of genetic information. To use a genepack, it must be placed in a gene bank near a gene assembler and combined into an implantable xenogerm.\n\nIf not kept in a powered gene bank, this genepack will slowly deteriorate. -->
+  <Genepack.description>Một viên nang nhỏ chứa một gói thông tin di truyền. Để sử dụng gói gen, nó phải được đặt vào ngân hàng gen ở gần máy lắp ghép gen và được kết hợp thành một phôi gen cấy ghép có thể cấy vào cơ thể.\n\nNếu không được bảo quản trong ngân hàng gen có cấp điện, gói gen này sẽ bị suy thoái dần.</Genepack.description>
+
+  <!-- EN: embryo -->
+  <HumanEmbryo.label>phôi thai</HumanEmbryo.label>
+  <!-- EN: A human embryo which can be implanted in a mother to create a pregnancy. -->
+  <HumanEmbryo.description>Một phôi thai người có thể được cấy vào cơ thể người mẹ để tạo thành thai kỳ.</HumanEmbryo.description>
+
+  <!-- EN: ovum -->
+  <HumanOvum.label>noãn</HumanOvum.label>
+  <!-- EN: An extracted, unfertilized human ovum cell stored in a protective capsule. Once fertilized by a male, it becomes an embryo which can then be implanted into a human mother or growth vat. -->
+  <HumanOvum.description>Một tế bào noãn người đã được trích xuất, chưa thụ tinh và được bảo quản trong vỏ bọc bảo vệ. Sau khi được nam giới thụ tinh, nó trở thành một phôi thai và sau đó có thể được cấy vào cơ thể người mẹ hoặc đưa vào bồn nuôi tăng trưởng.</HumanOvum.description>
+
+  <!-- EN: mechanoid transponder -->
+  <MechanoidTransponder.label>bộ phát đáp cơ giới</MechanoidTransponder.label>
+  <!-- EN: A transponder micro-organ that connects a mechanitor to a mechanoid, even over a great distance. Mechanitors are capable of controlling many mechanoids using a mix of psychic and electromagnetic signals.\n\nDecrypting the transponder will allow you to pinpoint the location of the last mechanitor who controlled the mechanoid. -->
+  <MechanoidTransponder.description>Một cơ quan vi mô phát đáp giúp kết nối người điều khiển robot cơ giới với một thực thể cơ giới, ngay cả ở khoảng cách rất xa. Những người điều khiển robot cơ giới có khả năng điều khiển nhiều thực thể cơ giới bằng sự kết hợp giữa tín hiệu tâm linh và tín hiệu điện từ.\n\nGiải mã bộ phát đáp sẽ cho phép bạn xác định chính xác vị trí của người điều khiển robot cơ giới cuối cùng đã điều khiển thực thể cơ giới đó.</MechanoidTransponder.description>
+  <!-- EN: Decrypt transponder -->
+  <MechanoidTransponder.comps.CompUseableDatacore.useLabel>Giải mã bộ phát đáp</MechanoidTransponder.comps.CompUseableDatacore.useLabel>
+  <!-- EN: Can be decrypted at a research bench.\nSelect a colonist and right-click this to decrypt it. -->
+  <MechanoidTransponder.comps.CompInspectString.inspectString>Có thể giải mã tại bàn nghiên cứu.\nHãy chọn một dân thuộc địa rồi nhấp chuột phải vào vật này để giải mã.</MechanoidTransponder.comps.CompInspectString.inspectString>
+
+  <!-- EN: xenogerm -->
+  <Xenogerm.label>phôi gen cấy ghép</Xenogerm.label>
+  <!-- EN: A self-contained biological organ containing one or more implantable xenogenes.\n\nOnce implanted inside a host's body, the xenogerm modifies the host's genes, gene expression, and phenotypic development using viruses, hormones, bio-synthesized drugs, and possibly mechanites. Depending on the xenogerm, the host will develop any of a wide variety of exotic traits and abilities, transforming them into a different human xenotype.\n\nXenogerm implantation is a traumatic process. Once implanted with a xenogerm, a person will be bedridden for days as the transformation sets in.\n\nDuring storage and transport, xenogerms are kept safe in sealed containers. -->
+  <Xenogerm.description>Một cơ quan sinh học độc lập chứa một hoặc nhiều gen ngoại sinh có thể cấy ghép.\n\nSau khi được cấy vào bên trong cơ thể vật chủ, phôi gen cấy ghép sẽ biến đổi các gen, sự biểu hiện gen và quá trình phát triển kiểu hình của vật chủ bằng virus, hormone, dược chất tổng hợp sinh học và có thể cả các robot nano. Tùy thuộc vào từng phôi gen cấy ghép, vật chủ sẽ phát triển nhiều tính trạng và năng lực kỳ lạ đa dạng, biến đổi họ thành một chủng gen người khác.\n\nQuá trình cấy phôi gen cấy ghép gây ra sang chấn nặng nề. Sau khi được cấy một phôi gen cấy ghép, người đó sẽ phải nằm liệt giường nhiều ngày trong lúc quá trình biến đổi diễn ra.\n\nTrong quá trình lưu trữ và vận chuyển, các phôi gen cấy ghép được bảo quản an toàn trong các hộp chứa niêm phong.</Xenogerm.description>
+  
+</LanguageData>

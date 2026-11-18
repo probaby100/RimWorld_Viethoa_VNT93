@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+<!-- EN:
+    <li>questDescription(askerIsNull==true)->[refugee_nameDef] contacts you and requests help. [refugee_pronoun] is wounded and unable to move.\n\n[refugee_nameDef] is a [refugee_age]-year-old [refugee_title]. [refugee_pronoun] promises to join you if you rescue [refugee_objective].\n\n[refugee_nameDef] says that [allSitePartsDescriptionsExceptFirst][pawnInvolvedInQuestInfo]</li>
+    <li>questDescription(asker_factionLeader==True)->[asker_nameDef], [asker_faction_leaderTitle] of [asker_faction_name], says that [asker_possessive] friend has been wounded while traveling. The victim is [refugee_nameIndef], a [refugee_age]-year-old [refugee_title].\n\n[asker_nameDef] has nobody to spare to rescue [refugee_nameDef], but says that if you can make it to [refugee_nameDef]'s position and rescue [refugee_objective], [refugee_pronoun] will join you.\n\n[asker_nameDef] says that [allSitePartsDescriptionsExceptFirst][pawnInvolvedInQuestInfo]</li>
+    <li>pawnInvolvedInQuestInfo(priority=1)->[refugee_pawnInvolvedInQuestInfo]</li>
+    <li>pawnInvolvedInQuestInfo-></li>
+  -->
+  <OpportunitySite_DownedRefugee.questDescriptionRules.rulesStrings>
+    <li>questDescription(askerIsNull==true)->[refugee_nameDef] vừa liên lạc với bạn để cầu cứu. [refugee_pronoun] đang bị thương nặng và không thể di chuyển.\n\n[refugee_nameDef] là một [refugee_title] [refugee_age] tuổi. [refugee_pronoun] hứa sẽ gia nhập phe bạn nếu bạn đến giải cứu [refugee_objective].\n\n[refugee_nameDef] cho biết rằng [allSitePartsDescriptionsExceptFirst][pawnInvolvedInQuestInfo]</li>
+    <li>questDescription(asker_factionLeader==True)->[asker_nameDef], [asker_faction_leaderTitle] của [asker_faction_name], cho biết một người bạn [asker_possessive] đã bị thương trong lúc di chuyển. Nạn nhân là [refugee_nameIndef], một [refugee_title] [refugee_age] tuổi.\n\n[asker_nameDef] hiện không có ai rảnh tay để đi cứu [refugee_nameDef], nhưng khẳng định rằng nếu bạn tới được vị trí của [refugee_nameDef] và giải cứu [refugee_objective], [refugee_pronoun] sẽ gia nhập phe bạn.\n\n[asker_nameDef] cho biết rằng [allSitePartsDescriptionsExceptFirst][pawnInvolvedInQuestInfo]</li>
+    <li>pawnInvolvedInQuestInfo(priority=1)->[refugee_pawnInvolvedInQuestInfo]</li>
+    <li>pawnInvolvedInQuestInfo-></li>
+  </OpportunitySite_DownedRefugee.questDescriptionRules.rulesStrings>
+  <!-- EN:
+    <li>questName->Saving [refugee_nameDef]</li>
+    <li>questName->The Rescue of [refugee_nameDef]</li>
+    <li>questName->[refugee_nameDef]'s Rescue</li>
+    <li>questName->[refugee_nameDef]'s Salvation</li>
+  -->
+  <OpportunitySite_DownedRefugee.questNameRules.rulesStrings>
+    <li>questName->Giải cứu [refugee_nameDef]</li>
+    <li>questName->Chiến dịch giải cứu [refugee_nameDef]</li>
+    <li>questName->Cuộc giải cứu [refugee_nameDef]</li>
+    <li>questName->Cứu vớt [refugee_nameDef]</li>
+  </OpportunitySite_DownedRefugee.questNameRules.rulesStrings>
+  <!-- EN: Quest expired: [resolvedQuestName] -->
+  <OpportunitySite_DownedRefugee.LetterLabelQuestExpired.slateRef>Nhiệm vụ hết hạn: [resolvedQuestName]</OpportunitySite_DownedRefugee.LetterLabelQuestExpired.slateRef>
+  <!-- EN: [refugee_nameDef]'s signal has been lost, and [refugee_pronoun] can no longer be rescued. The quest [resolvedQuestName] has expired. -->
+  <OpportunitySite_DownedRefugee.LetterTextQuestExpired.slateRef>Tín hiệu của [refugee_nameDef] đã bị mất và không thể giải cứu [refugee_pronoun] được nữa. Nhiệm vụ [resolvedQuestName] đã hết hạn.</OpportunitySite_DownedRefugee.LetterTextQuestExpired.slateRef>
+  
+</LanguageData>

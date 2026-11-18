@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+<!-- EN: corn plant -->
+  <Plant_Corn.label>cây ngô</Plant_Corn.label>
+  <!-- EN: A tall grain plant which produces ears of soft, edible seeds. While corn takes a long time to grow, it yields lots of food compared to other crops. Harvested corn takes a long time to spoil. -->
+  <Plant_Corn.description>Một loài cây ngũ cốc thân cao cho ra những bắp hạt mềm ăn được. Dù ngô mất nhiều thời gian để phát triển, nó mang lại rất nhiều lương thực so với các loại cây trồng khác. Ngô sau khi thu hoạch rất lâu mới bị hỏng.</Plant_Corn.description>
+  
+  <!-- EN: cotton plant -->
+  <Plant_Cotton.label>cây bông</Plant_Cotton.label>
+  <!-- EN: A mid-size crop that yields fine white cotton fibers. These are used to make cloth. -->
+  <Plant_Cotton.description>Một loại cây trồng cỡ vừa cho ra những sợi bông trắng mịn. Chúng được dùng để dệt vải.</Plant_Cotton.description>
+  
+  <!-- EN: devilstrand -->
+  <Plant_Devilstrand.label>nấm sợi quỷ</Plant_Devilstrand.label>
+  <!-- EN: This fragile mushroom was genetically engineered to produce a silk net that is both difficult to tear and soft to the touch. While the mushroom takes a very long time to grow, only exotic ultra-tech fabrics outperform its devilstrand fibers.\n\nSome say it's called devilstrand because of its red color. Others think it owes its name to the greed it inspires in people. -->
+  <Plant_Devilstrand.description>Loài nấm mong manh này được biến đổi gen để tạo ra một mạng lưới tơ vừa khó xé rách vừa mềm mại khi chạm vào. Dù loài nấm này mất rất nhiều thời gian để lớn, chỉ những loại vải siêu công nghệ hiếm có mới vượt trội hơn được sợi của nó.\n\nCó người nói nó được gọi là nấm sợi quỷ vì màu đỏ thẫm của nó. Những người khác lại cho rằng tên gọi này bắt nguồn từ lòng tham mà nó khơi dậy trong lòng con người.</Plant_Devilstrand.description>
+  
+  <!-- EN: haygrass -->
+  <Plant_Haygrass.label>cây cỏ khô</Plant_Haygrass.label>
+  <!-- EN: A mixture of nutrient-rich grasses which yield large amounts of hay. Hay is edible for animals, but not humans. -->
+  <Plant_Haygrass.description>Một hỗn hợp các loài cỏ giàu dinh dưỡng cho sản lượng lớn cỏ khô. Động vật ăn được cỏ khô, nhưng con người thì không.</Plant_Haygrass.description>
+  
+  <!-- EN: healroot -->
+  <Plant_Healroot.label>cây thuốc</Plant_Healroot.label>
+  <!-- EN: A slow-growing plant which yields herbal medicine when harvested. Sowing and harvesting healroot are both very labor-intensive tasks because of its delicate shoots.\n\nHealroot was selectively bred for centuries by settlers. It is sometimes also called "healer's hand" by tribespeople - a nickname it owes to its five major medicinal virtues. -->
+  <Plant_Healroot.description>Một loài cây sinh trưởng chậm cho ra thảo dược y tế khi thu hoạch. Cả việc gieo trồng lẫn thu hoạch cây thuốc đều rất tốn công sức vì chồi non của nó rất mỏng manh.\n\nCây thuốc đã được những người khai hoang chọn giống qua nhiều thế kỷ. Đôi khi người bộ lạc còn gọi nó là "bàn tay thầy thuốc" - biệt danh bắt nguồn từ năm công dụng chữa bệnh chính của nó.</Plant_Healroot.description>
+  
+  <!-- EN: hop plant -->
+  <Plant_Hops.label>cây hoa bia</Plant_Hops.label>
+  <!-- EN: A flowering crop that yields hops, an essential ingredient in beer. -->
+  <Plant_Hops.description>Một loại cây trồng ra hoa cho thu hoạch hoa bia, nguyên liệu thiết yếu để ủ bia.</Plant_Hops.description>
+  
+  <!-- EN: potato plant -->
+  <Plant_Potato.label>cây khoai tây</Plant_Potato.label>
+  <!-- EN: A highly nutritious tuber. Potatoes grow well even in somewhat poor soil, and form a delicious crispy outer coating when fried in oil. -->
+  <Plant_Potato.description>Một loại cây lấy củ giàu dinh dưỡng. Khoai tây phát triển tốt ngay cả trên đất khá nghèo nàn, và tạo thành lớp vỏ ngoài giòn rụm thơm ngon khi chiên trong dầu.</Plant_Potato.description>
+  
+  <!-- EN: psychoid plant -->
+  <Plant_Psychoid.label>cây Psychoid</Plant_Psychoid.label>
+  <!-- EN: A leafy plant which generates the chemical compound psychite. Originally evolved as a defense mechanism to ward off plant-eating animals by overstimulating and sickening them, the psychite drug can be extracted and refined into various forms for recreational use. It is addictive. -->
+  <Plant_Psychoid.description>Một loài cây nhiều lá sinh ra hợp chất hóa học Psychite. Vốn tiến hóa như một cơ chế tự vệ để xua đuổi động vật ăn cỏ bằng cách kích thích quá mức và gây buồn nôn cho chúng, chất kích thích Psychite có thể được chiết xuất và tinh chế thành nhiều dạng khác nhau để giải trí. Nó có tính gây nghiện.</Plant_Psychoid.description>
+  
+  <!-- EN: rice plant -->
+  <Plant_Rice.label>cây lúa</Plant_Rice.label>
+  <!-- EN: A short, fast-growing crop that yields small edible grains. Its great nutritional output and ease of cultivation has made it the economic core of many great civilizations. While rice grows quickly, it is sensitive to soil fertility and will not fare well in poor soil. -->
+  <Plant_Rice.description>Một loại cây trồng thân thấp, sinh trưởng nhanh cho ra những hạt nhỏ ăn được. Năng suất dinh dưỡng cao cùng việc dễ canh tác đã biến nó thành trụ cột kinh tế của nhiều nền văn minh vĩ đại. Tuy lúa lớn nhanh, nó lại nhạy cảm với độ màu mỡ của đất và sẽ không phát triển tốt trên đất cằn.</Plant_Rice.description>
+  
+  <!-- EN: smokeleaf plant -->
+  <Plant_Smokeleaf.label>cây lá khói</Plant_Smokeleaf.label>
+  <!-- EN: A leafy crop grown for the psychological effects of chemicals in its leaves. Smokeleaf leaves can be prepared into joints at the crafting spot. Smokeleaf makes a user feel relaxed, but reduces motivation, and can be addictive. -->
+  <Plant_Smokeleaf.description>Một loại cây trồng lấy lá nhờ các tác động tâm lý từ hóa chất bên trong lá của nó. Lá cây lá khói có thể được chế biến thành điếu lá khói tại điểm gia công. Lá khói giúp người dùng cảm thấy thư giãn, nhưng làm giảm động lực và có thể gây nghiện.</Plant_Smokeleaf.description>
+  
+  <!-- EN: strawberry plant -->
+  <Plant_Strawberry.label>cây dâu tây</Plant_Strawberry.label>
+  <!-- EN: A low bush-like plant that yields fragile but delicious strawberries. While it isn't quite as productive calorie-for-calorie as other crops, strawberries are delicious even when raw. -->
+  <Plant_Strawberry.description>Một loài cây bụi thấp cho ra những quả dâu tây dễ dập nhưng thơm ngon. Tuy không đạt năng suất calo cao bằng các loại cây trồng khác, dâu tây ăn sống ngay vẫn rất ngon miệng.</Plant_Strawberry.description>
+  
+  <!-- EN: cocoa tree -->
+  <Plant_TreeCocoa.label>cây ca cao</Plant_TreeCocoa.label>
+  <!-- EN: A tropical tree that produces chocolate, genetically engineered to sweeten its own product, and survive in slightly less-warm climates. -->
+  <Plant_TreeCocoa.description>Một loài cây nhiệt đới cho ra sô cô la, được biến đổi gen để tự làm ngọt thành phẩm của mình và sống sót được ở những vùng khí hậu hơi mát hơn một chút.</Plant_TreeCocoa.description>
+  
+</LanguageData>

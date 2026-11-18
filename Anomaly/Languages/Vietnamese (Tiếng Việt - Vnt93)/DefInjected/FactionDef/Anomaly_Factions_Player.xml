@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+<!-- EN: Research Expedition -->
+  <ResearchExpedition.label>Đoàn Thám Hiểm Nghiên Cứu</ResearchExpedition.label>
+  <!-- EN: A team of scientists. -->
+  <ResearchExpedition.description>Một đội ngũ gồm các nhà khoa học.</ResearchExpedition.description>
+  <!-- EN: leader -->
+  <ResearchExpedition.leaderTitle>thủ lĩnh</ResearchExpedition.leaderTitle>
+  <!-- EN: {0} from {1} are attacking your {2}. -->
+  <ResearchExpedition.messageDefendersAttacking>{0} của {1} đang tấn công {2} của bạn.</ResearchExpedition.messageDefendersAttacking>
+  <!-- EN: colonist -->
+  <ResearchExpedition.pawnSingular>dân thuộc địa</ResearchExpedition.pawnSingular>
+  <!-- EN: colonists -->
+  <ResearchExpedition.pawnsPlural>dân thuộc địa</ResearchExpedition.pawnsPlural>
+  
+</LanguageData>

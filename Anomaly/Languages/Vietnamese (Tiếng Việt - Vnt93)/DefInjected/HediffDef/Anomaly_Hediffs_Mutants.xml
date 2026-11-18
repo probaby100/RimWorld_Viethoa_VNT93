@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+<!-- EN: awoken unnatural corpse -->
+  <AwokenCorpse.label>thi thể dị thường thức tỉnh</AwokenCorpse.label>
+  <!-- EN: The energy building within this corpse is erupting. It has risen and is attacking with increasing power and speed. It will not stop until it reaches its victim. -->
+  <AwokenCorpse.description>Nguồn năng lượng tích tụ bên trong cái xác này đang bùng phát. Nó đã trỗi dậy và đang tấn công với sức mạnh cùng tốc độ ngày càng gia tăng. Nó sẽ không dừng lại cho đến khi chạm được tới nạn nhân của mình.</AwokenCorpse.description>
+  <!-- EN: The unnatural corpse is moving faster! -->
+  <AwokenCorpse.comps.HediffComp_MessageStageIncreased.message>Thi thể dị thường đang di chuyển nhanh hơn!</AwokenCorpse.comps.HediffComp_MessageStageIncreased.message>
+  
+  <!-- EN: ghoul -->
+  <Ghoul.label>quái nhân Ghoul</Ghoul.label>
+  <!-- EN: This person has been implanted with an archotech shard, twisting them into a jittering murder machine. Its body is an amalgam of flesh and metal, while its mind cycles between half-conscious stupor and murderous intent.\n\nThey cannot work; they only fight. Ghouls must eat raw meat. If they go hungry, they can turn hostile.\n\nMany find ghouls' constant twitching to be disturbing, even when they aren't killing someone. -->
+  <Ghoul.description>Người này đã bị cấy một mảnh công nghệ Archotech, biến họ thành một cỗ máy giết chóc co giật liên hồi. Cơ thể của nó là sự pha trộn giữa da thịt và kim loại, trong khi tâm trí luân chuyển giữa trạng thái đờ đẫn nửa tỉnh nửa mê và dã tâm sát nhân.\n\nChúng không thể lao động; chúng chỉ biết chiến đấu. Quái nhân Ghoul buộc phải ăn thịt sống. Nếu để chúng bị đói, chúng có thể trở nên thù địch.\n\nNhiều người thấy những cơn co giật liên tục của quái nhân Ghoul thật đáng rợn người, ngay cả khi chúng không đang giết ai.</Ghoul.description>
+  
+  <!-- EN: ghoul frenzy -->
+  <GhoulFrenzy.label>cơn cuồng nộ của quái nhân Ghoul</GhoulFrenzy.label>
+  <!-- EN: This creature's blood is saturated with stress hormones and liquid energy, permitting it to move and attack at incredible speeds for a short time. -->
+  <GhoulFrenzy.description>Máu của sinh vật này bão hòa với hormone căng thẳng và năng lượng lỏng, cho phép nó di chuyển và tấn công với tốc độ đáng kinh ngạc trong một khoảng thời gian ngắn.</GhoulFrenzy.description>
+  
+  <!-- EN: meat hunger -->
+  <MeatHunger.label>cơn thèm thịt sống</MeatHunger.label>
+  <!-- EN: This creature is ravenously hungry for raw meat. It may become hostile if it gets too hungry. -->
+  <MeatHunger.description>Sinh vật này đang đói cồn cào và thèm khát thịt sống điên cuồng. Nó có thể trở nên thù địch nếu bị bỏ đói quá mức.</MeatHunger.description>
+  <!-- EN: initial -->
+  <MeatHunger.stages.initial.label>khởi phát</MeatHunger.stages.initial.label>
+  <!-- EN: moderate -->
+  <MeatHunger.stages.moderate.label>vừa</MeatHunger.stages.moderate.label>
+  <!-- EN: extreme -->
+  <MeatHunger.stages.extreme.label>cực độ</MeatHunger.stages.extreme.label>
+  
+  <!-- EN: rapid regeneration -->
+  <RapidRegeneration.label>tái tạo siêu tốc</RapidRegeneration.label>
+  <!-- EN: This creature has stored an incredible amount of healing energy. While not unlimited, it will rapidly regenerate until its energy has been exhausted. -->
+  <RapidRegeneration.description>Sinh vật này đang tích trữ một lượng lớn năng lượng hồi phục đáng kinh ngạc. Dù không phải vô hạn, nó sẽ tái tạo cực nhanh cho đến khi cạn kiệt nguồn năng lượng này.</RapidRegeneration.description>
+  
+  <!-- EN: resurrection coma -->
+  <ResurrectionComa.label>hôn mê hồi sinh</ResurrectionComa.label>
+  <!-- EN: A mixture of deadlife dust and advanced biochemicals course through this creature's veins. -->
+  <ResurrectionComa.description>Một hỗn hợp gồm bụi gọi xác và các chất sinh hóa tiên tiến đang chảy dọc trong huyết quản của sinh vật này.</ResurrectionComa.description>
+  
+  <!-- EN: rising -->
+  <Rising.label>đang trỗi dậy</Rising.label>
+  <!-- EN: Mysterious archotechnological influences are reanimating this creature's corpse. -->
+  <Rising.description>Những tác động siêu công nghệ Archotech bí ẩn đang hồi sinh cái xác của sinh vật này.</Rising.description>
+  
+  <!-- EN: shambler -->
+  <Shambler.label>thây ma vật vờ</Shambler.label>
+  <!-- EN: This dead creature has been re-animated by corrupted archites. Shamblers are slow and mindless, and will attack relentlessly. After a few days on their feet, shamblers die from metabolic exhaustion. Captured shamblers can't move and thus won't expire. -->
+  <Shambler.description>Các hạt nano Archotech tha hóa đã hồi sinh cái xác này. Thây ma vật vờ di chuyển chậm chạp, mất trí và sẽ tấn công không ngừng nghỉ. Sau vài ngày lang thang, thây ma vật vờ sẽ chết vì suy kiệt chuyển hóa. Những con bị bắt giữ không thể di chuyển nên sẽ không tự phân rã.</Shambler.description>
+  
+  <!-- EN: shambler corpse -->
+  <ShamblerCorpse.label>xác thây ma vật vờ</ShamblerCorpse.label>
+  <!-- EN: This creature had previously been re-animated by corrupted archites. -->
+  <ShamblerCorpse.description>Trước đây các hạt nano Archotech tha hóa từng hồi sinh sinh vật này.</ShamblerCorpse.description>
+  <!-- EN: Shambler wounds -->
+  <ShamblerCorpse.renderNodeProperties.0.debugLabel>Vết thương thây ma vật vờ</ShamblerCorpse.renderNodeProperties.0.debugLabel>
+  <!-- EN: Shambler wounds -->
+  <ShamblerCorpse.renderNodeProperties.1.debugLabel>Vết thương thây ma vật vờ</ShamblerCorpse.renderNodeProperties.1.debugLabel>
+  
+</LanguageData>

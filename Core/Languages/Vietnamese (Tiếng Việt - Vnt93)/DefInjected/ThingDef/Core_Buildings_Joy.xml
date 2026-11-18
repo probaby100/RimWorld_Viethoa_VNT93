@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+<!-- EN: billiards table -->
+  <BilliardsTable.label>bàn bi-a</BilliardsTable.label>
+  <!-- EN: A soft-topped bounded table for playing a variety of billiards-type games. It trains shooting ability. -->
+  <BilliardsTable.description>Một chiếc bàn có thành viền và mặt nỉ mềm dùng để chơi nhiều thể loại trò chơi bi-a khác nhau. Nó giúp rèn luyện khả năng bắn súng.</BilliardsTable.description>
+  
+  <!-- EN: chess table -->
+  <ChessTable.label>bàn cờ vua</ChessTable.label>
+  <!-- EN: The ancient game of kings. Fun for a few hours here and there, even playing alone. It trains intellectual skills.\n\nThis building requires adjacent chairs or stools to use. -->
+  <ChessTable.description>Trò chơi cổ xưa của các bậc quân vương. Thú vị để giết thời gian vài tiếng đồng hồ đây đó, ngay cả khi chơi một mình. Nó giúp rèn luyện kỹ năng trí tuệ.\n\nCông trình này cần có ghế hoặc ghế đẩu đặt cạnh để sử dụng.</ChessTable.description>
+  
+  <!-- EN: flatscreen television -->
+  <FlatscreenTelevision.label>ti vi màn hình phẳng</FlatscreenTelevision.label>
+  <!-- EN: A high-tech flat-screen television with crystal-clear image and rich color. Picks up transmissions from ancient satellites and ubiquitous data cards. -->
+  <FlatscreenTelevision.description>Một chiếc ti vi màn hình phẳng công nghệ cao với hình ảnh sắc nét và màu sắc phong phú. Thu sóng truyền phát từ các vệ tinh cổ đại và những thẻ dữ liệu phổ biến khắp nơi.</FlatscreenTelevision.description>
+  
+  <!-- EN: Game-of-Ur board -->
+  <GameOfUrBoard.label>bàn cờ Ur</GameOfUrBoard.label>
+  <!-- EN: Dating from 2500BC, this exciting yet infuriating board game can be played by one or two people. It trains intellectual skills. -->
+  <GameOfUrBoard.description>Có từ năm 2500 trước Công nguyên, trò chơi bàn cờ vừa hấp dẫn vừa dễ gây ức chế này có thể được chơi bởi một hoặc hai người. Nó giúp rèn luyện kỹ năng trí tuệ.</GameOfUrBoard.description>
+  
+  <!-- EN: hoopstone ring -->
+  <HoopstoneRing.label>vòng ném sỏi</HoopstoneRing.label>
+  <!-- EN: A simple ancient game played with stones and a large ring in the ground. Players try to toss stones through the ring from a distance. It's relaxing, and trains shooting skills. -->
+  <HoopstoneRing.description>Một trò chơi cổ xưa đơn giản chơi với những viên đá và một chiếc vòng lớn cắm trên mặt đất. Người chơi cố gắng ném đá lọt qua vòng từ xa. Trò này giúp thư giãn và rèn luyện kỹ năng bắn súng.</HoopstoneRing.description>
+  
+  <!-- EN: horseshoes pin -->
+  <HorseshoesPin.label>cọc ném móng ngựa</HorseshoesPin.label>
+  <!-- EN: A simple ancient game played with a horseshoes and a large pin in the ground. Players toss horseshoes to try to get them to land on the pin. It's relaxing, and trains shooting skills. -->
+  <HorseshoesPin.description>Một trò chơi cổ xưa đơn giản chơi với những chiếc móng ngựa và một chiếc cọc lớn cắm trên mặt đất. Người chơi tung móng ngựa để cố ném trúng vào cọc. Trò này giúp thư giãn và rèn luyện kỹ năng bắn súng.</HorseshoesPin.description>
+  
+  <!-- EN: megascreen television -->
+  <MegascreenTelevision.label>ti vi màn hình khổng lồ</MegascreenTelevision.label>
+  <!-- EN: A huge, high-tech television. Gigantic, hyper-vibrant images almost leap out of the screen. Very entertaining. Picks up transmissions from ancient satellites and ubiquitous data cards. -->
+  <MegascreenTelevision.description>Một chiếc ti vi công nghệ cao khổng lồ. Những hình ảnh đồ sộ, siêu sống động gần như nhảy vọt ra khỏi màn hình. Rất giàu tính giải trí. Thu sóng truyền phát từ các vệ tinh cổ đại và những thẻ dữ liệu phổ biến khắp nơi.</MegascreenTelevision.description>
+  
+  <!-- EN: poker table -->
+  <PokerTable.label>bàn bài poker</PokerTable.label>
+  <!-- EN: A table designed for playing gambling card games like poker. A great way to test your strategic skills and a bit of luck.\n\nThis building requires adjacent chairs or stools to use. -->
+  <PokerTable.description>Một chiếc bàn được thiết kế để chơi các trò đánh bài đỏ đen như poker. Một cách tuyệt vời để thử thách kỹ năng chiến lược cùng một chút may rủi của bạn.\n\nCông trình này cần có ghế hoặc ghế đẩu đặt cạnh để sử dụng.</PokerTable.description>
+  
+  <!-- EN: telescope -->
+  <Telescope.label>kính thiên văn</Telescope.label>
+  <!-- EN: A telescope for doing amateur astronomy. It's a relaxing hobby for a certain kind of person. Can only be used outdoors. -->
+  <Telescope.description>Một chiếc kính thiên văn dùng để quan sát thiên văn nghiệp dư. Đây là thú vui thư giãn dành cho một kiểu người nhất định. Chỉ có thể sử dụng ở ngoài trời.</Telescope.description>
+  
+  <!-- EN: tube television -->
+  <TubeTelevision.label>ti vi bóng đèn hình</TubeTelevision.label>
+  <!-- EN: A cathode ray tube display for showing moving pictures with sound. Even on the rimworlds, there is often an old transmitter running something at least marginally interesting. -->
+  <TubeTelevision.description>Một màn hình ống tia âm cực để trình chiếu hình ảnh chuyển động kèm âm thanh. Ngay cả trên các thế giới vành đai, thường vẫn có một trạm phát cũ kỹ phát đi những chương trình ít nhiều thú vị.</TubeTelevision.description>
+  
+</LanguageData>

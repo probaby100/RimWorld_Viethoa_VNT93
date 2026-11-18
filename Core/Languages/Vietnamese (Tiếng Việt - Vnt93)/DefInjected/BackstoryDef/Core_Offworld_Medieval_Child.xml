@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+<!-- EN: The child of an illicit affair, [PAWN_nameDef] was brought up by ascetics in a medieval convent. [PAWN_pronoun] learned the value of hard work and submission, but was taught that technology is heretical and violence immoral. -->
+  <ConventChild16.description>Là kết quả của một mối tình vụng trộm, [PAWN_nameDef] được các tu sĩ khổ hạnh nuôi dạy trong một tu viện thời trung cổ. [PAWN_pronoun] học được giá trị của sự lao động chăm chỉ và lòng phục tùng, nhưng lại bị răn dạy rằng công nghệ là tà giáo còn bạo lực là vô đạo đức.</ConventChild16.description>
+  <!-- EN: convent child -->
+  <ConventChild16.title>đứa trẻ tu viện</ConventChild16.title>
+  <!-- EN: illicit -->
+  <ConventChild16.titleShort>ngoài giá thú</ConventChild16.titleShort>
+  
+  <!-- EN: [PAWN_nameDef] was a minor noble in an old kingdom on a medieval world. [PAWN_pronoun] grew up in a manor made of handcut stone, served by servants of the lower classes.\n\nSuch a life teaches no technical skills and instils a lifelong aversion to manual labor - but [PAWN_nameDef] learned early the ways of social manipulation. -->
+  <MedievalLordling19.description>[PAWN_nameDef] là một tiểu quý tộc trong một vương quốc cổ xưa trên thế giới trung cổ. [PAWN_pronoun] lớn lên trong một trang viên xây bằng đá đẽo thủ công, được những gia nhân tầng lớp dưới hầu hạ.\n\nCuộc sống như vậy chẳng dạy được kỹ năng kỹ thuật nào và gieo mầm ác cảm suốt đời đối với lao động chân tay - nhưng [PAWN_nameDef] đã sớm thông thạo nghệ thuật lèo lái lòng người.</MedievalLordling19.description>
+  <!-- EN: medieval lordling -->
+  <MedievalLordling19.title>tiểu lãnh chúa trung cổ</MedievalLordling19.title>
+  <!-- EN: medieval lady -->
+  <MedievalLordling19.titleFemale>tiểu thư trung cổ</MedievalLordling19.titleFemale>
+  <!-- EN: lordling -->
+  <MedievalLordling19.titleShort>tiểu lãnh chúa</MedievalLordling19.titleShort>
+  <!-- EN: lady -->
+  <MedievalLordling19.titleShortFemale>tiểu thư</MedievalLordling19.titleShortFemale>
+  
+  <!-- EN: [PAWN_nameDef] grew up pulling carts and digging holes on a medieval world. Simple manual labor is [PAWN_possessive] oldest companion - along with the master's lash.\n\n[PAWN_pronoun] didn't learn to read until age nine. -->
+  <MedievalSlave49.description>[PAWN_nameDef] lớn lên cùng công việc kéo xe và đào hố trên một thế giới trung cổ. Lao động chân tay giản đơn là người bạn đồng hành lâu đời nhất [PAWN_possessive] - cùng với những ngọn roi của chủ nô.\n\n[PAWN_pronoun] chẳng hề được học chữ cho mãi tới năm chín tuổi.</MedievalSlave49.description>
+  <!-- EN: medieval slave -->
+  <MedievalSlave49.title>nô lệ trung cổ</MedievalSlave49.title>
+  <!-- EN: slave -->
+  <MedievalSlave49.titleShort>nô lệ</MedievalSlave49.titleShort>
+  
+</LanguageData>

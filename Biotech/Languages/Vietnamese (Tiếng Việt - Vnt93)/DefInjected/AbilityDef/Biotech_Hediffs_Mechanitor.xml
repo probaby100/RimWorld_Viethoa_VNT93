@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+<!-- EN: remote repair -->
+  <RemoteRepair.label>sửa chữa từ xa</RemoteRepair.label>
+  <!-- EN: Remotely repair a mech. The mechanitor links with the mech and uses their brain to provide detailed guidance for its self-repair mechanites beyond its own psychic capacity. This allows the mech to make progress in rapidly healing damage. -->
+  <RemoteRepair.description>Sửa chữa một robot cơ giới từ xa. Người điều khiển robot cơ giới liên kết với robot cơ giới và dùng chính não bộ của mình để dẫn dắt chi tiết cho các hạt nano tự sửa chữa bên trong vượt quá năng lực tâm linh vốn có của con robot. Điều này giúp robot cơ giới đẩy nhanh tiến độ phục hồi hư hại.</RemoteRepair.description>
+  
+  <!-- EN: remote shield -->
+  <RemoteShield.label>tạo khiên từ xa</RemoteShield.label>
+  <!-- EN: Remotely project a personal defense shield onto a mech. The shield stops incoming damage, but also prevents shooting out, so this can be useful even when cast on enemies. The mechanitor must continuously focus on the mech in order to maintain the shield. -->
+  <RemoteShield.description>Phóng một tấm khiên phòng hộ cá nhân từ xa lên một robot cơ giới. Tấm khiên chặn đứng sát thương bay tới nhưng cũng ngăn không cho bắn từ bên trong ra, vì vậy kỹ năng này vẫn rất hữu ích ngay cả khi thi triển lên kẻ địch. Người điều khiển robot cơ giới phải tập trung liên tục vào robot cơ giới đó để duy trì lá khiên.</RemoteShield.description>
+  
+</LanguageData>

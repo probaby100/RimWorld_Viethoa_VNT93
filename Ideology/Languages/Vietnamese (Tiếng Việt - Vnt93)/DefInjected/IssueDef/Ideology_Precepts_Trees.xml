@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+<!-- EN: Gauranlen connection -->
+  <GauranlenConnection.label>gắn kết cây cộng sinh Gauranlen</GauranlenConnection.label>
+  
+  <!-- EN: trees -->
+  <Trees.label>cây cối</Trees.label>
+  
+</LanguageData>

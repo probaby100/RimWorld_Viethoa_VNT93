@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+<!-- EN: beauty -->
+  <Beauty.label>Độ Đẹp</Beauty.label>
+  <!-- EN: How enjoyable an object is to look at.\n\nBeautiful objects fulfill characters' need for beauty. -->
+  <Beauty.description>Mức độ dễ chịu của một vật thể khi nhìn vào.\n\nNhững vật thể đẹp giúp đáp ứng nhu cầu về độ đẹp của nhân vật.</Beauty.description>
+  
+  <!-- EN: outdoor beauty -->
+  <BeautyOutdoors.label>độ đẹp ngoài trời</BeautyOutdoors.label>
+  <!-- EN: How enjoyable something is to look at if it's outside.\n\nBeautiful objects fulfill peoples' need for beauty. -->
+  <BeautyOutdoors.description>Mức độ dễ chịu khi nhìn vào một vật thể nếu nó ở ngoài trời.\n\nNhững vật thể đẹp giúp đáp ứng nhu cầu về độ đẹp của mọi người.</BeautyOutdoors.description>
+  
+  <!-- EN: caravan speed factor -->
+  <CaravanBonusSpeedFactor.label>hệ số tốc độ đoàn lữ hành</CaravanBonusSpeedFactor.label>
+  <!-- EN: A multiplier applied to a caravan's speed when this person is part of a caravan. -->
+  <CaravanBonusSpeedFactor.description>Hệ số nhân được áp dụng cho tốc độ của đoàn lữ hành khi người này là một thành viên trong đoàn.</CaravanBonusSpeedFactor.description>
+  
+  <!-- EN: cleanliness -->
+  <Cleanliness.label>độ sạch sẽ</Cleanliness.label>
+  <!-- EN: How much an object contributes to an area's cleanliness score. -->
+  <Cleanliness.description>Mức độ đóng góp của một vật thể vào điểm số sạch sẽ của khu vực.</Cleanliness.description>
+  
+  <!-- EN: comfort -->
+  <Comfort.label>độ thoải mái</Comfort.label>
+  <!-- EN: How comfortable an object is to sit or lay on.\n\nUsing comfortable objects fulfills a character's need for comfort. -->
+  <Comfort.description>Mức độ thoải mái của một vật thể khi ngồi hoặc nằm lên.\n\nSử dụng những vật thể thoải mái giúp đáp ứng nhu cầu thoải mái của nhân vật.</Comfort.description>
+  
+  <!-- EN: deterioration rate -->
+  <DeteriorationRate.label>tốc độ xuống cấp</DeteriorationRate.label>
+  <!-- EN: The rate at which this item deteriorates when left outside, in average hit points per day.\n\nDeterioration rate is also affected by things like weather, roofs, toxic fallout, pollution or being left in shallow water. -->
+  <DeteriorationRate.description>Tốc độ xuống cấp của vật phẩm này khi để ngoài trời, tính bằng số điểm bền trung bình mất đi mỗi ngày.\n\nTốc độ xuống cấp cũng chịu ảnh hưởng bởi các yếu tố như thời tiết, mái che, bụi phóng xạ độc hại, ô nhiễm hoặc bị bỏ lại trong vùng nước nông.</DeteriorationRate.description>
+  <!-- EN: {0} / day -->
+  <DeteriorationRate.formatString>{0} / ngày</DeteriorationRate.formatString>
+  
+  <!-- EN: flammability -->
+  <Flammability.label>tính dễ cháy</Flammability.label>
+  <!-- EN: How easily an object catches fire and how quickly a fire will grow as it burns. -->
+  <Flammability.description>Mức độ dễ bắt lửa của một vật thể và tốc độ ngọn lửa lan rộng khi vật đó cháy.</Flammability.description>
+  
+  <!-- EN: food poison chance -->
+  <FoodPoisonChanceFixedHuman.label>tỷ lệ ngộ độc thực phẩm</FoodPoisonChanceFixedHuman.label>
+  <!-- EN: The chance this food will cause food poisoning. -->
+  <FoodPoisonChanceFixedHuman.description>Tỷ lệ thực phẩm này gây ra ngộ độc thực phẩm.</FoodPoisonChanceFixedHuman.description>
+  <!-- EN: food poison chance (food stat) -->
+  <FoodPoisonChanceFixedHuman.labelForFullStatList>tỷ lệ ngộ độc thực phẩm (chỉ số thực phẩm)</FoodPoisonChanceFixedHuman.labelForFullStatList>
+  
+  <!-- EN: market value -->
+  <MarketValue.label>giá trị thị trường</MarketValue.label>
+  <!-- EN: The market value of an object.\n\nThe actual trade price will be adjusted by negotiation skill, relationship status, and other contextual factors. -->
+  <MarketValue.description>Giá trị thị trường của một vật thể.\n\nGiá giao dịch thực tế sẽ được điều chỉnh dựa trên kỹ năng đàm phán, tình trạng quan hệ và các yếu tố bối cảnh khác.</MarketValue.description>
+  
+  <!-- EN: market value ignoring hitpoints -->
+  <MarketValueIgnoreHp.label>giá trị thị trường bỏ qua điểm bền</MarketValueIgnoreHp.label>
+  
+  <!-- EN: mass -->
+  <Mass.label>khối lượng</Mass.label>
+  <!-- EN: The physical mass of an object or creature. -->
+  <Mass.description>Khối lượng vật lý của một vật thể hoặc sinh vật.</Mass.description>
+  <!-- EN: {0} kg -->
+  <Mass.formatString>{0} kg</Mass.formatString>
+  
+  <!-- EN: max hit points -->
+  <MaxHitPoints.label>điểm bền tối đa</MaxHitPoints.label>
+  <!-- EN: The maximum hit points of an object.\n\nThis represents how much damage it can take before being destroyed. -->
+  <MaxHitPoints.description>Điểm bền tối đa của một vật thể.\n\nChỉ số này thể hiện lượng sát thương mà nó có thể chịu đựng trước khi bị phá hủy.</MaxHitPoints.description>
+  
+  <!-- EN: nutrition -->
+  <Nutrition.label>dinh dưỡng</Nutrition.label>
+  <!-- EN: How nutritious this food is. -->
+  <Nutrition.description>Hàm lượng dinh dưỡng của loại thực phẩm này.</Nutrition.description>
+  
+  <!-- EN: honor value -->
+  <RoyalFavorValue.label>giá trị danh dự</RoyalFavorValue.label>
+  <!-- EN: The amount of honor your trader will earn for giving this to a tribute collector. -->
+  <RoyalFavorValue.description>Lượng Danh Dự Hoàng Gia mà thương nhân của bạn sẽ nhận được khi trao món này cho đoàn thu cống nạp.</RoyalFavorValue.description>
+  
+  <!-- EN: sell price multiplier -->
+  <SellPriceFactor.label>hệ số giá bán</SellPriceFactor.label>
+  <!-- EN: A multiplier on the price at which you can sell items. -->
+  <SellPriceFactor.description>Hệ số nhân áp dụng lên mức giá mà bạn có thể bán vật phẩm.</SellPriceFactor.description>
+  
+  <!-- EN: shooting accuracy -->
+  <ShootingAccuracyTurret.label>độ chính xác bắn súng</ShootingAccuracyTurret.label>
+  <!-- EN: Base chance to not miss per cell of shot distance.\n\nChance to hit is also affected by many other factors. A hit chance explanation for any shot can be seen by selecting a shooter and mousing over a target. -->
+  <ShootingAccuracyTurret.description>Xác suất cơ bản không bắn trượt trên mỗi ô khoảng cách bắn.\n\nTỷ lệ bắn trúng cũng bị ảnh hưởng bởi nhiều yếu tố khác. Phần giải thích tỷ lệ bắn trúng cho bất kỳ phát bắn nào có thể được xem bằng cách chọn xạ thủ và rê chuột lên mục tiêu.</ShootingAccuracyTurret.description>
+  <!-- EN: shooting accuracy (turrets) -->
+  <ShootingAccuracyTurret.labelForFullStatList>độ chính xác bắn súng (tháp pháo)</ShootingAccuracyTurret.labelForFullStatList>
+  
+  <!-- EN: work to make -->
+  <WorkToMake.label>công chế tạo</WorkToMake.label>
+  <!-- EN: The base amount of work it takes to make an item, once all materials are gathered. -->
+  <WorkToMake.description>Lượng công cơ bản cần thiết để chế tạo vật phẩm này, sau khi đã thu thập đủ toàn bộ nguyên liệu.</WorkToMake.description>
+  
+</LanguageData>

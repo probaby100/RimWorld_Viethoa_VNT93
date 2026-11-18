@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+<!-- EN: mini-slug -->
+  <Bullet_MiniSlug.label>đạn đầu đặc mini</Bullet_MiniSlug.label>
+  
+  <!-- EN: burning power cell -->
+  <BurningPowerCell.label>pin năng lượng đang cháy</BurningPowerCell.label>
+  <!-- EN: A damaged mechanoid power generation unit. The cell has been destabilized by the death of the mechanoid, and is burning down in seconds. When critically damaged, this cell will explode. -->
+  <BurningPowerCell.description>Một bộ phận phát điện bị hư hỏng của cơ giới. Viên pin đã trở nên mất ổn định sau khi đơn vị cơ giới bị tiêu diệt, và sẽ cháy rụi trong vài giây. Khi bị hư hại nghiêm trọng, viên pin này sẽ phát nổ.</BurningPowerCell.description>
+  
+  <!-- EN: mech node -->
+  <Gloomlight.label>nút cơ giới</Gloomlight.label>
+  <!-- EN: A self-powered mechanoid node of unknown function. Mech nodes can be deconstructed to yield valuable resources - but only if they are captured intact. The internal micro power cell will flame out and ruin the materials if the unit takes too much damage. -->
+  <Gloomlight.description>Một nút cơ giới tự cấp nguồn với chức năng chưa rõ. Các nút cơ giới có thể được tháo dỡ để thu về tài nguyên giá trị - nhưng chỉ khi chúng được thu giữ nguyên vẹn. Viên pin năng lượng siêu nhỏ bên trong sẽ bốc cháy và phá hỏng toàn bộ vật liệu nếu thiết bị chịu quá nhiều hư hại.</Gloomlight.description>
+  <!-- EN: Deconstruct for valuable resources. -->
+  <Gloomlight.comps.CompInspectString.inspectString>Tháo dỡ để thu về các tài nguyên giá trị.</Gloomlight.comps.CompInspectString.inspectString>
+  
+  <!-- EN: mini-slugger -->
+  <Gun_MiniTurretMech.label>súng đạn đặc mini</Gun_MiniTurretMech.label>
+  <!-- EN: An automatic turret-mounted slug-thrower. -->
+  <Gun_MiniTurretMech.description>Một khẩu súng bắn đạn đầu đặc tự động gắn trên tháp pháo.</Gun_MiniTurretMech.description>
+  <!-- EN: mini-slugger -->
+  <Gun_MiniTurretMech.verbs.Verb_Shoot.label>súng đạn đặc mini</Gun_MiniTurretMech.verbs.Verb_Shoot.label>
+  
+  <!-- EN: mini-slugger turret -->
+  <Turret_AutoMiniTurret.label>tháp pháo đạn đặc mini</Turret_AutoMiniTurret.label>
+  <!-- EN: A self-powered defense turret mounted with a weak but long-ranged slug-thrower. May explode when damaged. -->
+  <Turret_AutoMiniTurret.description>Một tháp pháo phòng thủ tự cấp nguồn gắn khẩu súng bắn đạn đầu đặc uy lực yếu nhưng tầm bắn xa. Có thể phát nổ khi bị hư hại.</Turret_AutoMiniTurret.description>
+  
+</LanguageData>

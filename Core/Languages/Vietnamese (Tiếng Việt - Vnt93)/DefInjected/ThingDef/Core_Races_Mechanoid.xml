@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+<!-- EN: centipede blaster -->
+  <Mech_CentipedeBlaster.label>cơ giới rết xung năng</Mech_CentipedeBlaster.label>
+  <!-- EN: Heavy combat mechanoids that glide on dozens of tiny legs. Their thick carapace and firepower makes them very effective against bunched-up static defenders. They are somewhat vulnerable to mobile hit-and-run tactics. -->
+  <Mech_CentipedeBlaster.description>Những đơn vị cơ giới chiến đấu hạng nặng lướt đi trên hàng chục chiếc chân nhỏ xíu. Lớp mai dày và hỏa lực mạnh khiến chúng cực kỳ hiệu quả trước các lực lượng phòng thủ cố định tập trung đông. Chúng phần nào dễ tổn thương trước chiến thuật đánh du kích cơ động.</Mech_CentipedeBlaster.description>
+  <!-- EN: head -->
+  <Mech_CentipedeBlaster.tools.head.label>đầu</Mech_CentipedeBlaster.tools.head.label>
+  
+  <!-- EN: centipede burner -->
+  <Mech_CentipedeBurner.label>cơ giới rết hỏa ngục</Mech_CentipedeBurner.label>
+  <!-- EN: Heavy combat mechanoids that glide on dozens of tiny legs. Their thick carapace and firepower makes them very effective against bunched-up static defenders. They are somewhat vulnerable to mobile hit-and-run tactics. -->
+  <Mech_CentipedeBurner.description>Những đơn vị cơ giới chiến đấu hạng nặng lướt đi trên hàng chục chiếc chân nhỏ xíu. Lớp mai dày và hỏa lực mạnh khiến chúng cực kỳ hiệu quả trước các lực lượng phòng thủ cố định tập trung đông. Chúng phần nào dễ tổn thương trước chiến thuật đánh du kích cơ động.</Mech_CentipedeBurner.description>
+  <!-- EN: head -->
+  <Mech_CentipedeBurner.tools.head.label>đầu</Mech_CentipedeBurner.tools.head.label>
+  
+  <!-- EN: centipede gunner -->
+  <Mech_CentipedeGunner.label>cơ giới rết súng máy</Mech_CentipedeGunner.label>
+  <!-- EN: Heavy combat mechanoids that glide on dozens of tiny legs. Their thick carapace and firepower makes them very effective against bunched-up static defenders. They are somewhat vulnerable to mobile hit-and-run tactics. -->
+  <Mech_CentipedeGunner.description>Những đơn vị cơ giới chiến đấu hạng nặng lướt đi trên hàng chục chiếc chân nhỏ xíu. Lớp mai dày và hỏa lực mạnh khiến chúng cực kỳ hiệu quả trước các lực lượng phòng thủ cố định tập trung đông. Chúng phần nào dễ tổn thương trước chiến thuật đánh du kích cơ động.</Mech_CentipedeGunner.description>
+  <!-- EN: head -->
+  <Mech_CentipedeGunner.tools.head.label>đầu</Mech_CentipedeGunner.tools.head.label>
+  
+  <!-- EN: lancer -->
+  <Mech_Lancer.label>cơ giới xung kích</Mech_Lancer.label>
+  <!-- EN: Fast human-sized combat mechanoids built for medium and long-range combat. Their bodies are light, making them vulnerable targets at close range - especially in melee combat. -->
+  <Mech_Lancer.description>Những đơn vị cơ giới chiến đấu kích cỡ ngang người, tốc độ nhanh, được chế tạo cho giao chiến tầm trung và tầm xa. Thân thể nhẹ khiến chúng trở thành mục tiêu dễ tổn thương ở cự ly gần - đặc biệt là trong cận chiến.</Mech_Lancer.description>
+  <!-- EN: left fist -->
+  <Mech_Lancer.tools.left_fist.label>nắm đấm trái</Mech_Lancer.tools.left_fist.label>
+  <!-- EN: fist -->
+  <Mech_Lancer.tools.left_fist.labelNoLocation>nắm đấm</Mech_Lancer.tools.left_fist.labelNoLocation>
+  <!-- EN: right fist -->
+  <Mech_Lancer.tools.right_fist.label>nắm đấm phải</Mech_Lancer.tools.right_fist.label>
+  <!-- EN: fist -->
+  <Mech_Lancer.tools.right_fist.labelNoLocation>nắm đấm</Mech_Lancer.tools.right_fist.labelNoLocation>
+  <!-- EN: head -->
+  <Mech_Lancer.tools.head.label>đầu</Mech_Lancer.tools.head.label>
+  
+  <!-- EN: pikeman -->
+  <Mech_Pikeman.label>cơ giới pháo kích</Mech_Pikeman.label>
+  <!-- EN: A clunky multi-legged combat mechanoid specialized as a long-range weapons platform. While effective at distance, it is weak in close-range fights and in melee combat.\n\nVeterans of mechanoid wars know that often, the safest place to be around a pikeman is touching it. -->
+  <Mech_Pikeman.description>Một đơn vị cơ giới chiến đấu nhiều chân thô kệch, chuyên dụng làm bệ vũ khí tầm xa. Dù hiệu quả ở khoảng cách xa, nó rất yếu trong các cuộc đọ súng tầm gần lẫn cận chiến.\n\nCác cựu binh trong những cuộc chiến cơ giới đều biết rằng thông thường, chỗ an toàn nhất khi ở gần một con cơ giới pháo kích chính là áp sát ngay sát người nó.</Mech_Pikeman.description>
+  <!-- EN: front left leg -->
+  <Mech_Pikeman.tools.front_left_leg.label>chân trước trái</Mech_Pikeman.tools.front_left_leg.label>
+  <!-- EN: leg -->
+  <Mech_Pikeman.tools.front_left_leg.labelNoLocation>chân</Mech_Pikeman.tools.front_left_leg.labelNoLocation>
+  <!-- EN: front right leg -->
+  <Mech_Pikeman.tools.front_right_leg.label>chân trước phải</Mech_Pikeman.tools.front_right_leg.label>
+  <!-- EN: leg -->
+  <Mech_Pikeman.tools.front_right_leg.labelNoLocation>chân</Mech_Pikeman.tools.front_right_leg.labelNoLocation>
+  <!-- EN: head -->
+  <Mech_Pikeman.tools.head.label>đầu</Mech_Pikeman.tools.head.label>
+  
+  <!-- EN: scyther -->
+  <Mech_Scyther.label>cơ giới lưỡi hái</Mech_Scyther.label>
+  <!-- EN: Fast, spindly, human-sized combat mechanoids specializing in rapid approach and close-range combat. Their bodies are covered in points and blades, but they mostly use their two arm blades to lop off limbs or gut their victims alive. -->
+  <Mech_Scyther.description>Những đơn vị cơ giới chiến đấu kích cỡ ngang người, mảnh khảnh và nhanh nhẹn, chuyên áp sát thần tốc và giao chiến cận chiến. Cơ thể chúng phủ đầy mũi nhọn và lưỡi dao, nhưng chủ yếu chúng dùng cặp lưỡi hái ở hai cánh tay để chặt đứt tứ chi hoặc phanh thây nạn nhân ngay khi còn sống.</Mech_Scyther.description>
+  <!-- EN: left blade -->
+  <Mech_Scyther.tools.left_blade.label>lưỡi hái trái</Mech_Scyther.tools.left_blade.label>
+  <!-- EN: blade -->
+  <Mech_Scyther.tools.left_blade.labelNoLocation>lưỡi hái</Mech_Scyther.tools.left_blade.labelNoLocation>
+  <!-- EN: right blade -->
+  <Mech_Scyther.tools.right_blade.label>lưỡi hái phải</Mech_Scyther.tools.right_blade.label>
+  <!-- EN: blade -->
+  <Mech_Scyther.tools.right_blade.labelNoLocation>lưỡi hái</Mech_Scyther.tools.right_blade.labelNoLocation>
+  <!-- EN: head -->
+  <Mech_Scyther.tools.head.label>đầu</Mech_Scyther.tools.head.label>
+  
+  <!-- EN: termite -->
+  <Mech_Termite.label>cơ giới mối</Mech_Termite.label>
+  <!-- EN: A medium-sized mechanoid. Termites specialize in burrowing, digging, and breaking through defensive structures. Defenders need to decide whether to try to eliminate the termite before it can dig through their defenses, or take it where it emerges. -->
+  <Mech_Termite.description>Một đơn vị cơ giới cỡ trung. Cơ giới mối chuyên khoan đào, đục phá và xuyên thủng các công trình phòng thủ. Bên phòng thủ cần quyết định xem nên tìm cách tiêu diệt con cơ giới mối trước khi nó khoan thủng tuyến phòng ngự, hay đón đánh ngay tại nơi nó trồi lên.</Mech_Termite.description>
+  <!-- EN: head -->
+  <Mech_Termite.tools.head.label>đầu</Mech_Termite.tools.head.label>
+  
+</LanguageData>

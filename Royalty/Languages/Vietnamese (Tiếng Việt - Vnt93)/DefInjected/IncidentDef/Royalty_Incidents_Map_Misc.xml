@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+<!-- EN: mech cluster -->
+  <MechCluster.label>cụm cơ giới</MechCluster.label>
+  <!-- EN: Mechanoid cluster -->
+  <MechCluster.letterLabel>Cụm robot cơ giới</MechCluster.letterLabel>
+  <!-- EN: A mechanoid combat cluster is landing nearby. The cluster will be initially dormant, so you can take time to decide how to attack it.\n\nIt may remain dormant until disturbed, or it may have a timer or proximity activators.\n\nEven dormant mech clusters aren't harmless. A dormant cluster may assemble mechanoid attackers from time to time, or have some broader negative effect that must be dealt with eventually. -->
+  <MechCluster.letterText>Một cụm chiến đấu robot cơ giới đang đổ bộ gần đây. Ban đầu cụm này sẽ ở trạng thái ngủ đông, vì vậy bạn có thời gian để cân nhắc cách tấn công nó.\n\nNó có thể giữ nguyên trạng thái ngủ đông cho tới khi bị quấy rầy, hoặc có bộ hẹn giờ hay thiết bị kích hoạt theo khoảng cách.\n\nNgay cả các cụm cơ giới đang ngủ đông cũng không vô hại. Một cụm đang ngủ đông có thể thỉnh thoảng lắp ráp thêm quân cơ giới tấn công, hoặc gây ra một tác động tiêu cực trên diện rộng mà sớm muộn bạn cũng phải xử lý.</MechCluster.letterText>
+  
+  <!-- EN: abasia join -->
+  <WandererJoinAbasia.label>người bại liệt gia nhập</WandererJoinAbasia.label>
+  <WandererJoinAbasia.letterLabel>Khoang vận chuyển rơi: {PAWN_nameDef}</WandererJoinAbasia.letterLabel>
+  <WandererJoinAbasia.letterText>Một {PAWN_title} tên là {PAWN_nameDef} đã rơi xuống gần đây trong một khoang vận chuyển.\n\n{PAWN_nameDef} đang mất khả năng đi lại vì {HEDIFF_label}.\n\n{PAWN_pronoun} có thể tự hồi phục sau một số ngày, dù cũng có tỷ lệ nhỏ hồi phục sớm hơn. Cũng có thể chữa khỏi {HEDIFF_label} thông qua một ca phẫu thuật tiêu tốn lượng lớn thuốc y tế tối tân.\n\n[PAWN_pronoun] sẵn sàng đóng góp sau khi [PAWN_pronoun] hồi phục, nhưng sẽ không tự nguyện rời đi. Nếu bạn không muốn thu nhận {PAWN_nameDef}, bạn có thể trục xuất {PAWN_objective}, bán {PAWN_objective} làm nô lệ, hoặc mặc kệ {PAWN_objective} tự sinh tự diệt. Tuy nhiên, các dân thuộc địa khác của bạn có thể sẽ cảm thấy bất an vì điều đó.</WandererJoinAbasia.letterText>
+  
+</LanguageData>

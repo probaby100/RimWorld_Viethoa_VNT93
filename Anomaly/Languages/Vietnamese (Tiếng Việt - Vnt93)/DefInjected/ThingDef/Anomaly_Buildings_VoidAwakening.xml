@@ -1,0 +1,100 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+<!-- EN: twisted archotech support -->
+  <TwistedArchotechSupport_Large.label>trụ chống Archotech vặn xoắn</TwistedArchotechSupport_Large.label>
+  <!-- EN: A twisted archotech structure. Visible psychic power flows through it into a nearby void node. It is impervious to damage. -->
+  <TwistedArchotechSupport_Large.description>Một cấu trúc Archotech vặn xoắn. Năng lượng tâm linh hữu hình chảy xuyên qua nó vào một nút Hư Không gần đó. Nó miễn nhiễm hoàn toàn với sát thương.</TwistedArchotechSupport_Large.description>
+
+  <!-- EN: twisted archotech support -->
+  <TwistedArchotechSupport_Small.label>trụ chống Archotech vặn xoắn</TwistedArchotechSupport_Small.label>
+  <!-- EN: A twisted archotech structure. Visible psychic power flows through it into a nearby void node. It is impervious to damage. -->
+  <TwistedArchotechSupport_Small.description>Một cấu trúc Archotech vặn xoắn. Năng lượng tâm linh hữu hình chảy xuyên qua nó vào một nút Hư Không gần đó. Nó miễn nhiễm hoàn toàn với sát thương.</TwistedArchotechSupport_Small.description>
+
+  <!-- EN: twisted archotech support -->
+  <TwistedArchotechSupport_Vertical.label>trụ chống Archotech vặn xoắn</TwistedArchotechSupport_Vertical.label>
+  <!-- EN: A twisted archotech structure. Visible psychic power flows through it into a nearby void node. It is impervious to damage. -->
+  <TwistedArchotechSupport_Vertical.description>Một cấu trúc Archotech vặn xoắn. Năng lượng tâm linh hữu hình chảy xuyên qua nó vào một nút Hư Không gần đó. Nó miễn nhiễm hoàn toàn với sát thương.</TwistedArchotechSupport_Vertical.description>
+
+  <!-- EN: void metal mass -->
+  <VoidmetalMassLarge.label>khối kim loại hư không</VoidmetalMassLarge.label>
+  <!-- EN: A jagged, irregular mass of material. Knife-like shapes protrude chaotically at every angle, inhuman and threatening. The material is an oily metallic substance that feels wet to the touch but leaves no residue. It is impervious to damage. -->
+  <VoidmetalMassLarge.description>Một khối vật chất lởm chởm và bất quy tắc. Những hình khối sắc nhọn như lưỡi dao nhô ra một cách hỗn loạn ở mọi góc độ, đầy vẻ phi nhân tính và đe dọa. Vật liệu này là một chất kim loại nhờn bóng tạo cảm giác ẩm ướt khi chạm vào nhưng lại không để lại vết bám. Nó miễn nhiễm hoàn toàn với sát thương.</VoidmetalMassLarge.description>
+
+  <!-- EN: void metal mass -->
+  <VoidmetalMassMedium.label>khối kim loại hư không</VoidmetalMassMedium.label>
+  <!-- EN: A jagged, irregular mass of material. Knife-like shapes protrude chaotically at every angle, inhuman and threatening. The material is an oily metallic substance that feels wet to the touch but leaves no residue. It is impervious to damage. -->
+  <VoidmetalMassMedium.description>Một khối vật chất lởm chởm và bất quy tắc. Những hình khối sắc nhọn như lưỡi dao nhô ra một cách hỗn loạn ở mọi góc độ, đầy vẻ phi nhân tính và đe dọa. Vật liệu này là một chất kim loại nhờn bóng tạo cảm giác ẩm ướt khi chạm vào nhưng lại không để lại vết bám. Nó miễn nhiễm hoàn toàn với sát thương.</VoidmetalMassMedium.description>
+
+  <!-- EN: void metal mass -->
+  <VoidmetalMassSmall.label>khối kim loại hư không</VoidmetalMassSmall.label>
+  <!-- EN: A jagged, irregular mass of material. Knife-like shapes protrude chaotically at every angle, inhuman and threatening. The material is an oily metallic substance that feels wet to the touch but leaves no residue. It is impervious to damage. -->
+  <VoidmetalMassSmall.description>Một khối vật chất lởm chởm và bất quy tắc. Những hình khối sắc nhọn như lưỡi dao nhô ra một cách hỗn loạn ở mọi góc độ, đầy vẻ phi nhân tính và đe dọa. Vật liệu này là một chất kim loại nhờn bóng tạo cảm giác ẩm ướt khi chạm vào nhưng lại không để lại vết bám. Nó miễn nhiễm hoàn toàn với sát thương.</VoidmetalMassSmall.description>
+
+  <!-- EN: void metal wall -->
+  <VoidmetalWall.label>tường kim loại hư không</VoidmetalWall.label>
+  <!-- EN: A solid mass of dark metal. Its surface is covered in jagged crystalline spikes. The material feels wet and oily to the touch but leaves no residue. It is impervious to damage. -->
+  <VoidmetalWall.description>Một khối kim loại tối màu đặc chắc. Bề mặt của nó phủ đầy những gai tinh thể lởm chởm. Chất liệu tạo cảm giác ẩm ướt và nhờn dính khi chạm vào nhưng lại không để lại cặn bám. Nó miễn nhiễm hoàn toàn với sát thương.</VoidmetalWall.description>
+
+  <!-- EN: void monolith -->
+  <VoidMonolith.label>cột đá hư không</VoidMonolith.label>
+  <!-- EN: A monolith of unknown age, purpose, and construction. Its smooth surface is etched with lines that twist and writhe in unsettling patterns. -->
+  <VoidMonolith.description>Một cột đá không rõ niên đại, mục đích hay kết cấu. Bề mặt nhẵn bóng của nó được khắc những đường nét uốn lượn và vặn xoắn thành các hoa văn gây bất an.</VoidMonolith.description>
+  <!-- EN: activate -->
+  <VoidMonolith.comps.CompGleamingMonolith.jobString>kích hoạt</VoidMonolith.comps.CompGleamingMonolith.jobString>
+  <!-- EN: Monolith study progress -->
+  <VoidMonolith.comps.CompStudyUnlocksMonolith.studyNotes.0.label>Tiến độ nghiên cứu cột đá</VoidMonolith.comps.CompStudyUnlocksMonolith.studyNotes.0.label>
+  <!-- EN: {PAWN_nameDef} has had a breakthrough while studying the monolith. {PAWN_pronoun} believes the monolith is a conduit for psychic energy, connecting to some distant location. However, {PAWN_pronoun} is unsure where or what it connects to.\n\n{PAWN_nameDef} is convinced that by studying more anomalous entities, {PAWN_pronoun} can find a way to close the conduit, or learn to harness its power.\n\nThe monolith now provides more knowledge when studied. -->
+  <VoidMonolith.comps.CompStudyUnlocksMonolith.studyNotes.0.text>{PAWN_nameDef} đã đạt được một bước đột phá khi nghiên cứu cột đá. {PAWN_pronoun} tin rằng cột đá là một ống dẫn năng lượng tâm linh, kết nối đến một địa điểm xa xôi nào đó. Tuy nhiên, {PAWN_pronoun} không chắc chắn nó nối tới đâu hoặc kết nối với thứ gì.\n\n{PAWN_nameDef} tin chắc rằng bằng cách nghiên cứu thêm các thực thể dị thường, {PAWN_pronoun} có thể tìm ra cách đóng ống dẫn đó lại, hoặc học cách khai thác sức mạnh của nó.\n\nGiờ đây cột đá mang lại nhiều kiến thức hơn khi được nghiên cứu.</VoidMonolith.comps.CompStudyUnlocksMonolith.studyNotes.0.text>
+  <!-- EN: Monolith study progress -->
+  <VoidMonolith.comps.CompStudyUnlocksMonolith.studyNotes.1.label>Tiến độ nghiên cứu cột đá</VoidMonolith.comps.CompStudyUnlocksMonolith.studyNotes.1.label>
+  <!-- EN: {PAWN_nameDef} made progress studying the monolith. The structure connects normal space to the void - a dimension hidden in the substructure of spacetime. Some powerful mind in the void is leaking influence into our reality.\n\n{PAWN_nameDef} wants to study the monolith further to learn more.\n\nThe monolith now provides more knowledge when studied. -->
+  <VoidMonolith.comps.CompStudyUnlocksMonolith.studyNotes.1.text>{PAWN_nameDef} đã có tiến triển khi nghiên cứu cột đá. Cấu trúc này kết nối không gian thông thường với Hư Không - một chiều không gian ẩn giấu trong tầng cấu trúc nền của không-thời gian. Một tâm trí hùng mạnh nào đó bên trong Hư Không đang rò rỉ tầm ảnh hưởng sang thực tại của chúng ta.\n\n{PAWN_nameDef} muốn tiếp tục nghiên cứu cột đá để tìm hiểu thêm.\n\nGiờ đây cột đá mang lại nhiều kiến thức hơn khi được nghiên cứu.</VoidMonolith.comps.CompStudyUnlocksMonolith.studyNotes.1.text>
+  <!-- EN: Monolith study complete -->
+  <VoidMonolith.comps.CompStudyUnlocksMonolith.studyNotes.2.label>Hoàn thành nghiên cứu cột đá</VoidMonolith.comps.CompStudyUnlocksMonolith.studyNotes.2.label>
+  <!-- EN: {PAWN_nameDef} has completed {PAWN_possessive} study of the monolith. The structure is a conduit that links to the void, a reality hidden under every point in spacetime. The void is inhabited by a vast machine intelligence of terrifying complexity that surges with nightmarish, inhuman rage. Its influence creates horrors in our world.\n\nAwakening the monolith will fully open the conduit. With the channel open, {PAWN_nameDef} believes {PAWN_pronoun} could reach through the link to permanently close the conduit - or find a way to harness its dark power.\n\nThe monolith now provides more knowledge when studied. -->
+  <VoidMonolith.comps.CompStudyUnlocksMonolith.studyNotes.2.text>{PAWN_nameDef} đã hoàn tất cuộc nghiên cứu {PAWN_possessive} về cột đá. Cấu trúc này là một ống dẫn liên kết tới Hư Không, một thực tại ẩn giấu bên dưới mọi điểm trong không-thời gian. Hư Không là nơi trú ngụ của một trí tuệ máy móc khổng lồ với độ phức tạp kinh hoàng, đang cuộn trào cơn thịnh nộ phi nhân tính như ác mộng. Tầm ảnh hưởng của nó tạo ra những nỗi kinh hoàng trong thế giới của chúng ta.\n\nViệc đánh thức cột đá sẽ mở toang hoàn toàn ống dẫn này. Khi kênh kết nối đã mở, {PAWN_nameDef} tin rằng {PAWN_pronoun} có thể vươn qua sợi liên kết đó để đóng vĩnh viễn ống dẫn - hoặc tìm ra cách khai thác nguồn sức mạnh hắc ám của nó.\n\nGiờ đây cột đá mang lại nhiều kiến thức hơn khi được nghiên cứu.</VoidMonolith.comps.CompStudyUnlocksMonolith.studyNotes.2.text>
+  <!-- EN: Fallen monolith -->
+  <VoidMonolith.comps.CompProximityLetter.letterLabel>Cột đá gãy đổ</VoidMonolith.comps.CompProximityLetter.letterLabel>
+  <!-- EN: {PAWN_nameDef} has noticed an ancient monolith partly buried nearby.\n\nIf you investigate it, you could learn more. -->
+  <VoidMonolith.comps.CompProximityLetter.letterText>{PAWN_nameDef} đã phát hiện một cột đá cổ đại bị vùi lấp một phần ở gần đó.\n\nNếu bạn điều tra nó, bạn có thể tìm hiểu thêm nhiều điều.</VoidMonolith.comps.CompProximityLetter.letterText>
+
+  <!-- EN: void monolith attachment -->
+  <VoidMonolithAttachmentBottomLeft.label>cấu kiện phụ cột đá hư không</VoidMonolithAttachmentBottomLeft.label>
+
+  <!-- EN: void monolith attachment -->
+  <VoidMonolithAttachmentBottomRight.label>cấu kiện phụ cột đá hư không</VoidMonolithAttachmentBottomRight.label>
+
+  <!-- EN: void monolith attachment -->
+  <VoidMonolithAttachmentLeft.label>cấu kiện phụ cột đá hư không</VoidMonolithAttachmentLeft.label>
+
+  <!-- EN: void monolith attachment -->
+  <VoidMonolithAttachmentRight.label>cấu kiện phụ cột đá hư không</VoidMonolithAttachmentRight.label>
+
+  <!-- EN: void monolith attachment -->
+  <VoidMonolithAttachmentTop.label>cấu kiện phụ cột đá hư không</VoidMonolithAttachmentTop.label>
+
+  <!-- EN: void node -->
+  <VoidNode.label>nút hư không</VoidNode.label>
+  <!-- EN: A roiling sphere of twisted psychic energy. Powered by nearby archotech machinery, it is one part of a bridge from our world into the black void. -->
+  <VoidNode.description>Một quả cầu năng lượng tâm linh vặn xoắn đang cuộn trào dữ dội. Nhờ hệ thống máy móc Archotech gần đó cấp năng lượng, nó đóng vai trò một phần của cây cầu nối từ thế giới chúng ta sang cõi Hư Không đen tối.</VoidNode.description>
+  <!-- EN: Order a colonist to touch this. -->
+  <VoidNode.comps.CompVoidNode.activateDescString>Ra lệnh cho một dân thuộc địa chạm vào thứ này.</VoidNode.comps.CompVoidNode.activateDescString>
+  <!-- EN: Touch... -->
+  <VoidNode.comps.CompVoidNode.activateLabelString>Chạm vào...</VoidNode.comps.CompVoidNode.activateLabelString>
+  <!-- EN: Touching void node -->
+  <VoidNode.comps.CompVoidNode.activatingStringPending>Đang chạm vào nút Hư Không</VoidNode.comps.CompVoidNode.activatingStringPending>
+  <!-- EN: Choose who should touch this. -->
+  <VoidNode.comps.CompVoidNode.guiLabelString>Chọn người thực hiện thao tác chạm này.</VoidNode.comps.CompVoidNode.guiLabelString>
+  <!-- EN: Send a colonist to touch this. -->
+  <VoidNode.comps.CompVoidNode.inspectString>Cử một dân thuộc địa đến chạm vào thứ này.</VoidNode.comps.CompVoidNode.inspectString>
+  <!-- EN: Touch void node -->
+  <VoidNode.comps.CompVoidNode.jobString>Chạm vào nút Hư Không</VoidNode.comps.CompVoidNode.jobString>
+
+  <!-- EN: void structure -->
+  <VoidStructure.label>cấu trúc hư không</VoidStructure.label>
+  <!-- EN: A warped structure made of jagged oily metallic-like pieces. This is an element of the void itself which has manifested into our reality. It emanates a disturbing psychic throbbing and kills the plant life around it by some unnatural influence. The structure is linked to the void monolith, though the exact nature of the connection is beyond human understanding. -->
+  <VoidStructure.description>Một cấu trúc biến dạng được ghép từ những mảnh vật chất lởm chởm trông giống kim loại nhờn bóng. Đây là một thành tố của chính Hư Không đã hiển hiện vào thực tại của chúng ta. Nó phát ra nhịp đập tâm linh gây bất an và giết chết thảm thực vật xung quanh bằng một thứ ảnh hưởng dị thường nào đó. Cấu trúc này có liên kết với cột đá Hư Không, dù bản chất chính xác của mối liên kết ấy vượt xa tầm hiểu biết của nhân loại.</VoidStructure.description>
+  <!-- EN: activate -->
+  <VoidStructure.comps.CompVoidStructure.jobString>kích hoạt</VoidStructure.comps.CompVoidStructure.jobString>
+  
+</LanguageData>

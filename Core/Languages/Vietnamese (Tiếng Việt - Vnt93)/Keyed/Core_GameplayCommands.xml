@@ -1,0 +1,764 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+<!-- Forbid -->
+  <!-- EN: Forbid -->
+  <CommandForbid>Cấm nhặt</CommandForbid>
+  <!-- EN: Allow -->
+  <CommandAllow>Cho phép nhặt</CommandAllow>
+  <!-- EN: Forbidden: Your colonists are not allowed to interact with this. Click to allow. -->
+  <CommandForbiddenDesc>Đã cấm nhặt: Dân thuộc địa của bạn không được phép tương tác với thứ này. Nhấp để cho phép.</CommandForbiddenDesc>
+  <!-- EN: Allowed: Your colonists are allowed to interact with this. Click to forbid. -->
+  <CommandNotForbiddenDesc>Đã cho phép: Dân thuộc địa của bạn được phép tương tác với thứ này. Nhấp để cấm.</CommandNotForbiddenDesc>
+
+  <!-- Power -->
+  <!-- EN: Toggle power -->
+  <CommandTogglePowerLabel>Bật/tắt nguồn điện</CommandTogglePowerLabel>
+  <!-- EN: Toggle power. -->
+  <CommandTogglePowerDesc>Bật hoặc tắt nguồn điện.</CommandTogglePowerDesc>
+  
+  <!-- EN: Designate toggle power -->
+  <CommandDesignateTogglePowerLabel>Chỉ định bật/tắt điện</CommandDesignateTogglePowerLabel>
+  <!-- EN: Designate this thing to have power toggled. A colonist will come soon to flick the switch. -->
+  <CommandDesignateTogglePowerDesc>Chỉ định bật hoặc tắt nguồn điện cho thiết bị này. Một dân thuộc địa sẽ sớm tới gạt công tắc.</CommandDesignateTogglePowerDesc>
+  
+  <!-- EN: Reconnect -->
+  <CommandTryReconnectLabel>Kết nối lại</CommandTryReconnectLabel>
+  <!-- EN: Try to connect to a different power net within my connection radius. This is useful if I'm connected to an unpowered net but there is a powered net nearby. -->
+  <CommandTryReconnectDesc>Thử kết nối sang một lưới điện khác trong phạm vi kết nối. Điều này rất hữu ích khi đang nối vào một lưới mất điện nhưng ở gần đó có lưới đang cấp điện.</CommandTryReconnectDesc>
+
+  <!-- EN: Gather spot -->
+  <CommandGatherSpotToggleLabel>Điểm tụ tập</CommandGatherSpotToggleLabel>
+  <!-- EN: Active - colonists will gather around this object. -->
+  <CommandGatherSpotToggleDescActive>Đang bật - dân thuộc địa sẽ tụ tập quanh vật thể này.</CommandGatherSpotToggleDescActive>
+  <!-- EN: Inactive - colonists will not gather around this object. -->
+  <CommandGatherSpotToggleDescInactive>Đang tắt - dân thuộc địa sẽ không tụ tập quanh vật thể này.</CommandGatherSpotToggleDescInactive>
+  
+  <!-- Drafting -->
+  <!-- EN: Draft -->
+  <CommandDraftLabel>Dàn Trận</CommandDraftLabel>
+  <!-- EN: Undraft -->
+  <CommandUndraftLabel>Giải tán</CommandUndraftLabel>
+  <!-- EN: Toggle military draft.\n\nDrafted people take orders and fight. They will not work, eat, or rest. -->
+  <CommandToggleDraftDesc>Bật hoặc tắt chế độ dàn trận chiến đấu.\n\nNgười đang dàn trận sẽ nghe lệnh trực tiếp và chiến đấu. Họ sẽ không làm việc, ăn uống hay nghỉ ngơi.</CommandToggleDraftDesc>
+  <!-- EN: {1_labelShort} cannot walk. -->
+  <IsIncapped>{1_labelShort} không thể đi lại được.</IsIncapped>
+  <!-- EN: {0_labelShort} is participating in {1}. -->
+  <ParticipatingInRitual>{0_labelShort} đang tham gia {1}.</ParticipatingInRitual>
+
+  <!-- EN: Fire at will -->
+  <CommandFireAtWillLabel>Tự do khai hỏa</CommandFireAtWillLabel>
+  <!-- EN: Toggle fire at will.\n\nWhen disabled, this character will not automatically shoot at ranged targets. Does not affect melee combat. -->
+  <CommandFireAtWillDesc>Bật hoặc tắt chế độ tự do khai hỏa.\n\nKhi tắt, nhân vật này sẽ không tự động bắn các mục tiêu tầm xa. Không ảnh hưởng đến cận chiến.</CommandFireAtWillDesc>
+  
+  <!-- EN: Clear prioritized work -->
+  <CommandClearPrioritizedWork>Xóa việc ưu tiên</CommandClearPrioritizedWork>
+  <!-- EN: Clear any prioritized work you assigned. The character will go back to their usual self-directed activities. -->
+  <CommandClearPrioritizedWorkDesc>Xóa mọi công việc ưu tiên mà bạn đã giao. Nhân vật sẽ quay lại thực hiện các hoạt động thường ngày theo ý mình.</CommandClearPrioritizedWorkDesc>
+  
+  <!-- EN: Cancel -->
+  <CommandCancelConstructionLabel>Hủy bỏ</CommandCancelConstructionLabel>
+  <!-- EN: Cancel this construction. -->
+  <CommandCancelConstructionDesc>Hủy công trình đang xây dựng này.</CommandCancelConstructionDesc>
+
+  <!-- EN: Get out of bed -->
+  <CommandGetOutOfBedLabel>Ra khỏi giường</CommandGetOutOfBedLabel>
+  <!-- EN: Get out of current bed. -->
+  <CommandGetOutOfBedDesc>Rời khỏi chiếc giường hiện tại.</CommandGetOutOfBedDesc>
+
+  <!-- EN: Set owner -->
+  <CommandThingSetOwnerLabel>Đặt chủ sở hữu</CommandThingSetOwnerLabel>
+  <!-- EN: Assign this bed to be owned by a specific {0}. -->
+  <CommandBedSetOwnerDesc>Chỉ định chiếc giường này cho {0} cụ thể sở hữu.</CommandBedSetOwnerDesc>
+  <!-- EN: Assign this throne to be owned by a specific colonist. -->
+  <CommandThroneSetOwnerDesc>Chỉ định chiếc ngai vàng này thuộc quyền sở hữu của một dân thuộc địa cụ thể.</CommandThroneSetOwnerDesc>
+  <!-- EN: Assign this meditation spot to be owned by a specific colonist. -->
+  <CommandMeditationSpotSetOwnerDesc>Chỉ định điểm thiền tập trung này thuộc quyền sở hữu của một dân thuộc địa cụ thể.</CommandMeditationSpotSetOwnerDesc>
+  <!-- EN: Assign colonist -->
+  <CommandGraveAssignColonistLabel>Chỉ định dân thuộc địa</CommandGraveAssignColonistLabel>
+  <!-- EN: Assign this grave to be owned by a specific colonist. -->
+  <CommandGraveAssignColonistDesc>Chỉ định ngôi mộ này thuộc quyền sở hữu của một dân thuộc địa cụ thể.</CommandGraveAssignColonistDesc>
+  <!-- EN: Assign -->
+  <BuildingAssign>Chỉ định</BuildingAssign>
+  <!-- EN: Reassign -->
+  <BuildingReassign>Chỉ định lại</BuildingReassign>
+  <!-- EN: Unassign -->
+  <BuildingUnassign>Hủy chỉ định</BuildingUnassign>
+  <!-- EN: For prisoners -->
+  <CommandBedSetForPrisonersLabel>Dành cho tù nhân</CommandBedSetForPrisonersLabel>
+  <!-- EN: Whether beds in this room should be used by prisoners. -->
+  <CommandBedSetForPrisonersDesc>Quyết định xem các giường trong phòng này có dành cho tù nhân sử dụng hay không.</CommandBedSetForPrisonersDesc>
+  <!-- EN: Only beds in enclosed spaces can be set for prisoners. -->
+  <CommandBedSetForPrisonersFailOutdoors>Chỉ những giường nằm trong không gian kín mới có thể đặt làm giường tù nhân.</CommandBedSetForPrisonersFailOutdoors>
+  <!-- EN: Medical -->
+  <CommandBedSetAsMedicalLabel>Y tế</CommandBedSetAsMedicalLabel>
+  <!-- EN: Whether this bed is for medical use. -->
+  <CommandBedSetAsMedicalDesc>Quyết định xem chiếc giường này có dùng cho mục đích y tế hay không.</CommandBedSetAsMedicalDesc>
+  <!-- EN: Turning on prisoner mode affects the whole room (since prisoners and colonists cannot sleep in the same room).\n\nThese people will lose ownership of their beds: -->
+  <TurningOnPrisonerBedWarning>Việc bật chế độ tù nhân sẽ ảnh hưởng đến toàn bộ căn phòng (vì tù nhân và dân thuộc địa không thể ngủ chung phòng).\n\nNhững người sau sẽ mất quyền sở hữu giường của họ:</TurningOnPrisonerBedWarning>
+  <!-- EN: Turning off prisoner mode affects the whole room (since prisoners and colonists cannot sleep in the same room).\n\nThese people will lose ownership of their beds: -->
+  <TurningOffPrisonerBedWarning>Việc tắt chế độ tù nhân sẽ ảnh hưởng đến toàn bộ căn phòng (vì tù nhân và dân thuộc địa không thể ngủ chung phòng).\n\nNhững người sau sẽ mất quyền sở hữu giường của họ:</TurningOffPrisonerBedWarning>
+  <!-- EN: Are you sure you want to do this? -->
+  <AreYouSure>Bạn có chắc chắn muốn làm vậy không?</AreYouSure>
+<!-- EN: Changing bed use affects the whole room (since prisoners, slaves and colonists cannot sleep in the same room).\n\nThese people will lose ownership of their beds: -->
+  <ChangingOwnerTypeBedWarning>Việc thay đổi mục đích sử dụng giường sẽ ảnh hưởng đến toàn bộ căn phòng (vì tù nhân, nô lệ và dân thuộc địa không thể ngủ chung phòng).\n\nNhững người sau sẽ mất quyền sở hữu giường của họ:</ChangingOwnerTypeBedWarning>
+  
+  <!-- EN: Detonate -->
+  <CommandDetonateLabel>Kích nổ</CommandDetonateLabel>
+  <!-- EN: Start the countdown to detonation. -->
+  <CommandDetonateDesc>Bắt đầu đếm ngược để kích nổ.</CommandDetonateDesc>
+  
+  <!-- EN: Hide -->
+  <CommandHideLabel>Ẩn</CommandHideLabel>
+  <!-- EN: Unhide -->
+  <CommandUnhideLabel>Hiện lại</CommandUnhideLabel>
+  
+  <!-- EN: Toggle this plan's visibility.\n\nRight-click to hide or unhide all zones. -->
+  <CommandHidePlanDesc>Bật hoặc tắt hiển thị bản quy hoạch này.\n\nNhấp chuột phải để ẩn hoặc hiện lại tất cả các vùng.</CommandHidePlanDesc>
+  <!-- EN: Hide/unhide this zone.\n\nRight-click to hide or unhide all zones. -->
+  <CommandHideZoneDesc>Ẩn/hiện vùng này.\n\nNhấp chuột phải để ẩn hoặc hiện lại tất cả các vùng.</CommandHideZoneDesc>
+  
+  <!-- EN: Show all zones -->
+  <ShowAllZones>Hiện tất cả các vùng</ShowAllZones>
+  <!-- EN: Hide all zones -->
+  <HideAllZones>Ẩn tất cả các vùng</HideAllZones>
+  <!-- EN: Show all {0} zones -->
+  <ShowAllZoneTypes>Hiện tất cả vùng {0}</ShowAllZoneTypes>
+  <!-- EN: Hide all {0} zones -->
+  <HideAllZoneTypes>Ẩn tất cả vùng {0}</HideAllZoneTypes>
+  <!-- EN: planning -->
+  <Planning>quy hoạch</Planning>
+  
+  <!-- EN: Change color -->
+  <CommandChangeColorPlanLabel>Đổi màu</CommandChangeColorPlanLabel>
+  <!-- EN: Change the color of this plan. -->
+  <CommandChangeColorPlanDesc>Thay đổi màu sắc của bản quy hoạch này.</CommandChangeColorPlanDesc>
+  
+  <!-- EN: Delete -->
+  <CommandDeletePlanLabel>Xóa</CommandDeletePlanLabel>
+  <!-- EN: Delete this plan. -->
+  <CommandDeletePlanDesc>Xóa bản quy hoạch này.</CommandDeletePlanDesc>
+  
+  <!-- EN: Copy -->
+  <CommandCopyPlanLabel>Sao chép</CommandCopyPlanLabel>
+  <!-- EN: Copy this plan. -->
+  <CommandCopyPlanDesc>Sao chép bản quy hoạch này.</CommandCopyPlanDesc>
+  
+  <!-- EN: Copy selection... -->
+  <CommandCopyPlanSelectionLabel>Sao chép vùng chọn...</CommandCopyPlanSelectionLabel>
+  <!-- EN: Copy all plans within a selected area. -->
+  <CommandCopyPlanSelectionDesc>Sao chép toàn bộ bản quy hoạch nằm trong khu vực đã chọn.</CommandCopyPlanSelectionDesc>
+  <!-- EN: Select area to copy -->
+  <CommandCopyPlanSelectionMouse>Chọn khu vực để sao chép</CommandCopyPlanSelectionMouse>
+  <!-- EN: Paste selected area -->
+  <CommandCopyPlanSelectionPasteMouse>Dán khu vực đã chọn</CommandCopyPlanSelectionPasteMouse>
+
+  <!-- EN: Delete -->
+  <CommandDeleteZoneLabel>Xóa</CommandDeleteZoneLabel>
+  <!-- EN: Delete this zone. -->
+  <CommandDeleteZoneDesc>Xóa vùng này.</CommandDeleteZoneDesc>
+
+  <!-- EN: Copy settings -->
+  <CommandCopyZoneSettingsLabel>Sao chép cài đặt</CommandCopyZoneSettingsLabel>
+  <!-- EN: Copy this storage's settings to the clipboard so you can paste them onto another zone. -->
+  <CommandCopyZoneSettingsDesc>Sao chép cài đặt của kho chứa này vào bộ nhớ tạm để bạn có thể dán sang một vùng khác.</CommandCopyZoneSettingsDesc>
+
+  <!-- EN: Paste settings -->
+  <CommandPasteZoneSettingsLabel>Dán cài đặt</CommandPasteZoneSettingsLabel>
+  <!-- EN: Overwrite this storage's settings with those previously copied to the clipboard. -->
+  <CommandPasteZoneSettingsDesc>Ghi đè cài đặt của kho chứa này bằng cài đặt đã sao chép vào bộ nhớ tạm trước đó.</CommandPasteZoneSettingsDesc>
+
+  <!-- EN: Allow sowing -->
+  <CommandAllowSow>Cho phép gieo trồng</CommandAllowSow>
+  <!-- EN: When disabled, colonists will never sow new plants in this zone. They will still harvest. -->
+  <CommandAllowSowDesc>Khi tắt, dân thuộc địa sẽ không bao giờ gieo trồng cây mới trong vùng này. Họ vẫn sẽ thu hoạch.</CommandAllowSowDesc>
+
+  <!-- EN: Allow cutting -->
+  <CommandAllowCut>Cho phép cắt bỏ</CommandAllowCut>
+  <!-- EN: When disabled, colonists will never cut plants in this zone. They will still sow new plants in spaces that are already empty, and harvest plants matching the growing zone plant type. -->
+  <CommandAllowCutDesc>Khi tắt, dân thuộc địa sẽ không bao giờ cắt bỏ cây trong vùng này. Họ vẫn sẽ gieo trồng cây mới vào những ô đã trống và thu hoạch các cây đúng với loại cây đã chọn của vùng trồng trọt.</CommandAllowCutDesc>
+  
+  <!-- EN: Select {0_label} -->
+  <CommandSelectStoredThing>Chọn {0_label}</CommandSelectStoredThing>
+  <!-- EN: Select the item stored in here. -->
+  <CommandSelectStoredThingDesc>Chọn vật phẩm đang được cất giữ bên trong.</CommandSelectStoredThingDesc>
+
+  <!-- Artillery -->
+  <!-- EN: Set forced target -->
+  <CommandSetForceAttackTarget>Đặt mục tiêu ép tấn công</CommandSetForceAttackTarget>
+  <!-- EN: Sets a target that this turret must attack continuously as long as it can. -->
+  <CommandSetForceAttackTargetDesc>Đặt mục tiêu mà tháp pháo này buộc phải tấn công liên tục chừng nào còn có thể.</CommandSetForceAttackTargetDesc>
+  <!-- EN: Stop forced attack -->
+  <CommandStopForceAttack>Dừng ép tấn công</CommandStopForceAttack>
+  <!-- EN: Stops force-attacking and allows the turret to fire as it wishes. -->
+  <CommandStopForceAttackDesc>Ngừng ép tấn công mục tiêu và cho phép tháp pháo tự do khai hỏa theo ý muốn.</CommandStopForceAttackDesc>
+  <!-- EN: Not currently force-attacking. -->
+  <CommandStopAttackFailNotForceAttacking>Hiện không ở trạng thái ép tấn công.</CommandStopAttackFailNotForceAttacking>
+  <!-- EN: Extract shell -->
+  <CommandExtractShell>Tháo đạn pháo</CommandExtractShell>
+  <!-- EN: Unloads the current shell so it can be replaced with different ammunition. -->
+  <CommandExtractShellDesc>Tháo viên đạn pháo hiện tại ra để có thể thay bằng loại đạn khác.</CommandExtractShellDesc>
+  <!-- EN: Target beyond maximum range. -->
+  <MessageTargetBeyondMaximumRange>Mục tiêu vượt quá tầm bắn tối đa.</MessageTargetBeyondMaximumRange>
+<!-- EN: Target below minimum range. -->
+  <MessageTargetBelowMinimumRange>Mục tiêu nằm dưới tầm bắn tối thiểu.</MessageTargetBelowMinimumRange>
+  <!-- EN: Warning: The mortar won't fire because it's set to "Hold fire". -->
+  <MessageTurretWontFireBecauseHoldFire>Cảnh báo: Súng cối sẽ không khai hỏa vì đang ở chế độ "Ngừng bắn".</MessageTurretWontFireBecauseHoldFire>
+  
+  <!-- Ship computer core -->
+  <!-- EN: Launch ship -->
+  <CommandShipLaunch>Phóng phi thuyền</CommandShipLaunch>
+  <!-- EN: Start the ship launch sequence with the current configuration. -->
+  <CommandShipLaunchDesc>Bắt đầu quy trình phóng phi thuyền với cấu hình hiện tại.</CommandShipLaunchDesc>
+  <!-- EN: Show launch report -->
+  <CommandShipLaunchReport>Xem báo cáo phóng</CommandShipLaunchReport>
+  <!-- EN: Show a readiness report about the ship's launch capability. -->
+  <CommandShipLaunchReportDesc>Hiển thị báo cáo mức độ sẵn sàng về khả năng phóng của phi thuyền.</CommandShipLaunchReportDesc>
+  <!-- EN: Start ship -->
+  <CommandShipStartup>Khởi động phi thuyền</CommandShipStartup>
+  <!-- EN: Wake up hibernating ship components. -->
+  <CommandShipStartupDesc>Đánh thức các bộ phận phi thuyền đang ngủ đông.</CommandShipStartupDesc>
+
+  <!-- Pod -->
+  <!-- EN: Eject sleeper -->
+  <CommandPodEject>Đẩy người ngủ đông ra</CommandPodEject>
+  <!-- EN: Wake up the cryptosleeper and eject them. -->
+  <CommandPodEjectDesc>Đánh thức người nằm trong kén ngủ đông và đẩy họ ra ngoài.</CommandPodEjectDesc>
+  <!-- EN: Contains nobody. -->
+  <CommandPodEjectFailEmpty>Không có ai bên trong.</CommandPodEjectFailEmpty>
+
+  <!-- Door -->
+  <!-- EN: Passage forbidden -->
+  <CommandToggleDoorForbid>Cấm qua lại</CommandToggleDoorForbid>
+  <!-- EN: When a door is forbidden, colonists and allies will not go through it. This doesn't affect how enemies or animals interact with the door. -->
+  <CommandToggleDoorForbidDesc>Khi một cánh cửa bị cấm qua lại, dân thuộc địa và đồng minh sẽ không đi qua nó. Điều này không ảnh hưởng đến cách kẻ địch hay động vật tương tác với cánh cửa.</CommandToggleDoorForbidDesc>
+  <!-- EN: Hold open -->
+  <CommandToggleDoorHoldOpen>Giữ cửa mở</CommandToggleDoorHoldOpen>
+  <!-- EN: When active, your colonists will not close the door after passing through. -->
+  <CommandToggleDoorHoldOpenDesc>Khi bật, dân thuộc địa của bạn sẽ không đóng cửa lại sau khi đi qua.</CommandToggleDoorHoldOpenDesc>
+
+  <!-- Temperature control -->
+  <!-- EN: Reset -->
+  <CommandResetTemp>Đặt lại</CommandResetTemp>
+  <!-- EN: Reset the target temperature to room temperature. -->
+  <CommandResetTempDesc>Đặt lại nhiệt độ mục tiêu về bằng nhiệt độ phòng.</CommandResetTempDesc>
+  <!-- EN: Raise the target temperature. -->
+  <CommandRaiseTempDesc>Tăng nhiệt độ mục tiêu.</CommandRaiseTempDesc>
+  <!-- EN: Lower the target temperature. -->
+  <CommandLowerTempDesc>Giảm nhiệt độ mục tiêu.</CommandLowerTempDesc>
+
+  <!-- Install/reinstall -->
+  <!-- EN: Install -->
+  <CommandInstall>Lắp đặt</CommandInstall>
+  <!-- EN: This item is currently packaged up for storage and transport. Use this command to install this item in a final location. -->
+  <CommandInstallDesc>Vật phẩm này hiện đang được đóng gói để lưu trữ và vận chuyển. Dùng lệnh này để lắp đặt vật phẩm tại vị trí cuối cùng.</CommandInstallDesc>
+  <!-- EN: Reinstall at... -->
+  <CommandReinstall>Lắp đặt lại tại...</CommandReinstall>
+  <!-- EN: Designate this item to be uninstalled and reinstalled somewhere else. -->
+  <CommandReinstallDesc>Chỉ định gỡ bỏ vật phẩm này và lắp đặt lại ở một nơi khác.</CommandReinstallDesc>
+  <!-- EN: Replant -->
+  <CommandReplant>Trồng lại</CommandReplant>
+  <!-- EN: This tree is currently packaged up for storage and transport. Use this command to replant it in a new location. -->
+  <CommandReplantDesc>Cây này hiện đang được đóng gói để lưu trữ và vận chuyển. Dùng lệnh này để trồng lại cây ở vị trí mới.</CommandReplantDesc>
+  
+  <!-- Trade beacon -->
+  <!-- EN: Create a stockpile around this building exactly matching the shape of the beacon's launch radius. -->
+  <CommandMakeBeaconStockpileDesc>Tạo một bãi chứa đồ quanh công trình này có hình dạng khớp chính xác với bán kính phóng của cột tín hiệu.</CommandMakeBeaconStockpileDesc>
+  <!-- EN: Create stockpile -->
+  <CommandMakeBeaconStockpileLabel>Tạo bãi chứa đồ</CommandMakeBeaconStockpileLabel>
+
+  <!-- Sun lamp -->
+  <!-- EN: Create a growing zone around this building exactly matching the shape of the lamp's light radius. -->
+  <CommandSunLampMakeGrowingZoneDesc>Tạo một vùng trồng trọt quanh công trình này có hình dạng khớp chính xác với bán kính chiếu sáng của đèn.</CommandSunLampMakeGrowingZoneDesc>
+  <!-- EN: Create growing zone -->
+  <CommandSunLampMakeGrowingZoneLabel>Tạo vùng trồng trọt</CommandSunLampMakeGrowingZoneLabel>
+
+  <!-- Trap -->
+  <!-- EN: Auto rearm -->
+  <CommandAutoRearm>Tự động cài lại</CommandAutoRearm>
+  <!-- EN: If this is on, this trap will automatically be replaced after it springs. -->
+  <CommandAutoRearmDesc>Nếu bật tùy chọn này, bẫy sẽ tự động được thay mới sau khi kích hoạt.</CommandAutoRearmDesc>
+  
+  <!-- Firefoam popper -->
+  <!-- EN: Auto rebuild -->
+  <CommandAutoRebuild_Building>Tự động xây lại</CommandAutoRebuild_Building>
+  <!-- EN: If this is on, {BUILDING_definite} will automatically be replaced after it detonates. -->
+  <CommandAutoRebuild_BuildingDesc>Nếu bật tùy chọn này, {BUILDING_definite} sẽ tự động được thay mới sau khi phát nổ.</CommandAutoRebuild_BuildingDesc>
+  
+  <!-- Animal control -->
+  <!-- EN: Animals attack -->
+  <CommandReleaseAnimalsLabel>Thú tấn công</CommandReleaseAnimalsLabel>
+  <!-- EN: While this is on, mastered animals are sent forth to attack distant targets. While it is off, they remain near and guard the master. -->
+  <CommandReleaseAnimalsDesc>Khi bật, các thú nuôi có chủ sẽ được phái đi tấn công mục tiêu ở xa. Khi tắt, chúng sẽ ở gần để bảo vệ chủ nhân.</CommandReleaseAnimalsDesc>
+  <!-- EN: No animals available. -->
+  <CommandReleaseAnimalsFail_NoAnimals>Không có thú nuôi nào khả dụng.</CommandReleaseAnimalsFail_NoAnimals>
+  
+  <!-- Squad attack -->
+  <!-- EN: Attack -->
+  <CommandSquadAttack>Tấn công</CommandSquadAttack>
+  <!-- EN: Order selected colonists to attack designated target. -->
+  <CommandSquadAttackDesc>Ra lệnh cho những dân thuộc địa đang chọn tấn công mục tiêu được chỉ định.</CommandSquadAttackDesc>
+<!-- Melee attack -->
+  <!-- EN: Melee attack -->
+  <CommandMeleeAttack>Đánh cận chiến</CommandMeleeAttack>
+  <!-- EN: Order selected colonists to attack designated target using only fists and melee weapons. -->
+  <CommandMeleeAttackDesc>Ra lệnh cho những dân thuộc địa đang chọn tấn công mục tiêu được chỉ định bằng tay không hoặc vũ khí cận chiến.</CommandMeleeAttackDesc>
+
+  <!-- Hold fire -->
+  <!-- EN: Hold fire -->
+  <CommandHoldFire>Ngừng bắn</CommandHoldFire>
+  <!-- EN: End any ongoing attacks. -->
+  <CommandHoldFireDesc>Kết thúc mọi đợt tấn công đang diễn ra.</CommandHoldFireDesc>
+  
+  <!-- reload -->
+  <!-- EN: No {CHARGENOUN_plural} left. -->
+  <CommandReload_NoCharges>Không còn {CHARGENOUN_plural} nào.</CommandReload_NoCharges>
+  <!-- EN: {COOLDOWNGERUND} for {TIME}. -->
+  <CommandReload_Cooldown>{COOLDOWNGERUND} trong {TIME}.</CommandReload_Cooldown>
+  <!-- EN: Needs to be reloaded with {COUNT} {AMMO_label}. -->
+  <CommandReload_NoAmmo>Cần nạp lại bằng {COUNT} {AMMO_label}.</CommandReload_NoAmmo>
+  
+  <!-- Select plant to grow -->
+  <!-- EN: Select plant to grow -->
+  <CommandSelectPlantToGrowMulti>Chọn cây để trồng</CommandSelectPlantToGrowMulti>
+  <!-- EN: Plant: {0} -->
+  <CommandSelectPlantToGrow>Cây trồng: {0}</CommandSelectPlantToGrow>
+  <!-- EN: Determine which plant should be sown here. -->
+  <CommandSelectPlantToGrowDesc>Chọn loại cây sẽ được gieo trồng tại đây.</CommandSelectPlantToGrowDesc>
+  
+  <!-- Select mineral to scan for (long-range mineral scanner) -->
+  <!-- EN: Tuned to -->
+  <CommandSelectMineralToScanFor>Đang dò tìm</CommandSelectMineralToScanFor>
+  <!-- EN: Select the mineral type to scan for. -->
+  <CommandSelectMineralToScanForDesc>Chọn loại khoáng sản cần dò quét.</CommandSelectMineralToScanForDesc>
+
+  <!-- Build copy -->
+  <!-- EN: Build copy -->
+  <CommandBuildCopy>Xây bản sao</CommandBuildCopy>
+  <!-- EN: Build a copy of this building. -->
+  <CommandBuildCopyDesc>Xây một bản sao của công trình này.</CommandBuildCopyDesc>
+
+  <!-- Form caravan -->
+  <!-- EN: Form caravan -->
+  <CommandFormCaravan>Lập đoàn lữ hành</CommandFormCaravan>
+  <!-- EN: Form a group of colonists able to travel to new areas. The colonists will gather all the assigned supplies and accompanying animals, leave their current area, and await further orders. -->
+  <CommandFormCaravanDesc>Thành lập một nhóm dân thuộc địa có thể di chuyển tới các khu vực mới. Dân thuộc địa sẽ tập hợp toàn bộ vật tư và thú nuôi đi kèm đã chỉ định, rời khỏi khu vực hiện tại rồi chờ lệnh tiếp theo.</CommandFormCaravanDesc>
+  <!-- EN: This spot will be used as a meeting point for the caravan. All goods and animals will be brought here before leaving. -->
+  <CommandFormCaravanDescAtSpot>Vị trí này sẽ được dùng làm điểm tập kết cho đoàn lữ hành. Mọi hàng hóa và thú nuôi sẽ được đưa tới đây trước khi khởi hành.</CommandFormCaravanDescAtSpot>
+  
+  <!-- Reform caravan -->
+  <!-- EN: Reform caravan -->
+  <CommandReformCaravan>Tập hợp lại đoàn lữ hành</CommandReformCaravan>
+  <!-- EN: Reform a group of colonists. The colonists will leave their current area and await further orders. -->
+  <CommandReformCaravanDesc>Tập hợp lại một nhóm dân thuộc địa. Dân thuộc địa sẽ rời khỏi khu vực hiện tại và chờ lệnh tiếp theo.</CommandReformCaravanDesc>
+  <!-- EN: There are still some enemies in this area. -->
+  <CommandReformCaravanFailHostilePawns>Vẫn còn kẻ địch trong khu vực này.</CommandReformCaravanFailHostilePawns>
+
+  <!-- Send caravan -->
+  <!-- EN: Send caravan -->
+  <CommandSendCaravan>Cử đoàn lữ hành</CommandSendCaravan>
+  <!-- EN: Send caravan... -->
+  <CommandSendCaravanMultiple>Cử đoàn lữ hành...</CommandSendCaravanMultiple>
+  <!-- EN: Send a caravan to this destination from a selected colony which can reach this location. -->
+  <CommandSendCaravanDesc>Cử một đoàn lữ hành tới điểm đến này từ thuộc địa được chọn có khả năng tiếp cận vị trí đó.</CommandSendCaravanDesc>
+  <!-- EN: Your settlements have no path to this location. -->
+  <CommandSendCaravanCantReach>Các khu định cư của bạn không có đường đi tới vị trí này.</CommandSendCaravanCantReach>
+
+  <!-- Split caravan -->
+  <!-- EN: Split -->
+  <CommandSplitCaravan>Tách đoàn</CommandSplitCaravan>
+  <!-- EN: Split this caravan into two. The caravans can be later merged back into one as long as they are close to each other. -->
+  <CommandSplitCaravanDesc>Tách đoàn lữ hành này thành hai đoàn. Hai đoàn có thể gộp lại thành một sau này miễn là chúng ở gần nhau.</CommandSplitCaravanDesc>
+  
+  <!-- Merge caravan -->
+  <!-- EN: Merge -->
+  <CommandMergeCaravans>Gộp đoàn</CommandMergeCaravans>
+  <!-- EN: Merge selected caravans. -->
+  <CommandMergeCaravansDesc>Gộp các đoàn lữ hành đang chọn.</CommandMergeCaravansDesc>
+  <!-- EN: Select all caravans which should be merged. The caravans must be close to each other. -->
+  <CommandMergeCaravansFailCaravansNotSelected>Hãy chọn tất cả các đoàn lữ hành muốn gộp. Các đoàn lữ hành phải ở gần nhau.</CommandMergeCaravansFailCaravansNotSelected>
+  <!-- EN: Join -->
+  <CommandJoinCaravan>Gia nhập</CommandJoinCaravan>
+  
+  <!-- Settle -->
+  <!-- EN: Settle -->
+  <CommandSettle>Định cư</CommandSettle>
+  <!-- EN: Settle in this area. Your colonists will enter this area and you will be able to start building a new home. -->
+  <CommandSettleDesc>Định cư tại khu vực này. Dân thuộc địa của bạn sẽ tiến vào khu vực này và bạn sẽ có thể bắt đầu xây dựng ngôi nhà mới.</CommandSettleDesc>
+  <!-- EN: Your faction can only have one base. -->
+  <CommandSettleFailAlreadyHaveBase>Phe của bạn chỉ có thể có một căn cứ.</CommandSettleFailAlreadyHaveBase>
+  <!-- EN: Reached maximum number of colonies. -->
+  <CommandSettleFailReachedMaximumNumberOfBases>Đã đạt đến số lượng thuộc địa tối đa.</CommandSettleFailReachedMaximumNumberOfBases>
+  <!-- EN: There isn't anybody there to claim the area. -->
+  <CommandSettleFailNoColonists>Không có ai ở đó để tiếp quản khu vực.</CommandSettleFailNoColonists>
+  <!-- EN: There are enemies in this area. -->
+  <CommandSettleFailEnemies>Có kẻ địch trong khu vực này.</CommandSettleFailEnemies>
+  <!-- EN: Cannot settle here. -->
+  <CommandSettleFailGeneric>Không thể định cư tại đây.</CommandSettleFailGeneric>
+<!-- Camp -->
+  <!-- EN: Camp -->
+  <CommandCamp>Dựng trại</CommandCamp>
+  <!-- EN: Set up a temporary camp that can quickly be abandoned. -->
+  <CommandCampDesc>Dựng một khu trại tạm thời có thể nhanh chóng từ bỏ.</CommandCampDesc>
+  <!-- EN: Cannot camp here. -->
+  <CommandCampFailExistingWorldObject>Không thể dựng trại tại đây.</CommandCampFailExistingWorldObject>
+  
+  <!-- Abandon home -->
+  <!-- EN: Abandon -->
+  <CommandAbandonHome>Từ bỏ</CommandAbandonHome>
+  <!-- EN: Abandon this area. The area will become inaccessible and you will not be able to return here ever again. After abandoning your home, you will be able to order one of your caravans to settle in a new area. -->
+  <CommandAbandonHomeDesc>Từ bỏ khu vực này. Khu vực này sẽ trở nên không thể tiếp cận và bạn sẽ không bao giờ quay lại đây được nữa. Sau khi từ bỏ nơi ở, bạn sẽ có thể ra lệnh cho một đoàn lữ hành của mình định cư tại một khu vực mới.</CommandAbandonHomeDesc>
+  <!-- EN: All of your colonists are there. -->
+  <CommandAbandonHomeFailAllColonistsThere>Toàn bộ dân thuộc địa của bạn vẫn đang ở đó.</CommandAbandonHomeFailAllColonistsThere>
+  
+  <!-- Cancel forming caravan -->
+  <!-- EN: Cancel forming caravan -->
+  <CommandCancelFormingCaravan>Hủy lập đoàn lữ hành</CommandCancelFormingCaravan>
+  <!-- EN: Terminate the caravan formation process. -->
+  <CommandCancelFormingCaravanDesc>Chấm dứt quá trình thành lập đoàn lữ hành.</CommandCancelFormingCaravanDesc>
+
+  <!-- Remove from caravan -->
+  <!-- EN: Remove from caravan -->
+  <CommandRemoveFromCaravan>Đưa khỏi đoàn lữ hành</CommandRemoveFromCaravan>
+  <!-- EN: Remove this person or animal from the caravan. -->
+  <CommandRemoveFromCaravanDesc>Đưa người hoặc thú nuôi này ra khỏi đoàn lữ hành.</CommandRemoveFromCaravanDesc>
+  
+  <!-- Add to caravan -->
+  <!-- EN: Add to caravan -->
+  <CommandAddToCaravan>Thêm vào đoàn lữ hành</CommandAddToCaravan>
+  <!-- EN: Add this person or animal to the forming caravan. -->
+  <CommandAddToCaravanDesc>Thêm người hoặc thú nuôi này vào đoàn lữ hành đang được thành lập.</CommandAddToCaravanDesc>
+  
+  <!-- Force caravan depart -->
+  <!-- EN: Force caravan departure -->
+  <CommandForceCaravanDepart>Ép đoàn lữ hành khởi hành</CommandForceCaravanDepart>
+  <!-- EN: Force the caravan to depart immediately with only the currently-loaded items. Anyone unable to travel will be left behind. -->
+  <CommandForceCaravanDepartDesc>Buộc đoàn lữ hành khởi hành ngay lập tức chỉ với những vật phẩm đã chất lên. Bất kỳ ai không thể di chuyển sẽ bị bỏ lại phía sau.</CommandForceCaravanDepartDesc>
+  <!-- EN: Are you sure you want to depart? -->
+  <ConfirmForceDepartIntro>Bạn có chắc chắn muốn khởi hành không?</ConfirmForceDepartIntro>
+  <!-- EN: The following items are still being loaded and will be left behind: -->
+  <ConfirmForceDepartItemsStillLoading>Những vật phẩm sau vẫn đang được chất lên và sẽ bị bỏ lại phía sau:</ConfirmForceDepartItemsStillLoading>
+  <!-- EN: The following people won't be a part of the caravan: -->
+  <ConfirmForceDepartPawnsNotLeaving>Những người sau sẽ không tham gia đoàn lữ hành:</ConfirmForceDepartPawnsNotLeaving>
+  <!-- EN: The following items are loaded onto creatures who won't be a part of the caravan and will be left behind: -->
+  <ConfirmForceDepartItemsOnPawnsNotLeaving>Những vật phẩm sau đang được chất lên những sinh vật không tham gia đoàn lữ hành và sẽ bị bỏ lại phía sau:</ConfirmForceDepartItemsOnPawnsNotLeaving>
+  
+  <!-- Show map -->
+  <!-- EN: Zoom in -->
+  <CommandShowMap>Phóng to</CommandShowMap>
+  <!-- EN: Zoom in on this area. -->
+  <CommandShowMapDesc>Phóng to vào khu vực này.</CommandShowMapDesc>
+  
+  <!-- Trade -->
+  <!-- EN: Trade -->
+  <CommandTrade>Giao thương</CommandTrade>
+  <!-- EN: Trade with this faction. -->
+  <CommandTradeDesc>Giao thương với phe phái này.</CommandTradeDesc>
+  <!-- EN: There isn't any conscious and capable negotiator. -->
+  <CommandTradeFailNoNegotiator>Không có người đàm phán nào tỉnh táo và đủ khả năng.</CommandTradeFailNoNegotiator>
+  <!-- EN: None of your people have the required faction permission: {0} -->
+  <CommandTradeFailNeedPermit>Không có ai trong số người của bạn sở hữu giấy phép phe phái bắt buộc: {0}</CommandTradeFailNeedPermit>
+
+  <!-- Offer gifts -->
+  <!-- EN: Offer gifts -->
+  <CommandOfferGifts>Tặng quà</CommandOfferGifts>
+  <!-- EN: Offer gifts to this faction. -->
+  <CommandOfferGiftsDesc>Tặng quà cho phe phái này.</CommandOfferGiftsDesc>
+
+  <!-- Fulfill request -->
+  <!-- EN: Fulfill trade offer -->
+  <CommandFulfillTradeOffer>Đáp ứng đề nghị giao thương</CommandFulfillTradeOffer>
+  <!-- EN: Fulfill the settlement's request for goods and claim your reward. -->
+  <CommandFulfillTradeOfferDesc>Đáp ứng yêu cầu hàng hóa của khu định cư và nhận phần thưởng của bạn.</CommandFulfillTradeOfferDesc>
+  <!-- EN: Your caravan must have {0} to fulfill this trade offer. -->
+  <CommandFulfillTradeOfferFailInsufficient>Đoàn lữ hành của bạn phải có {0} để đáp ứng đề nghị giao thương này.</CommandFulfillTradeOfferFailInsufficient>
+  <!-- EN: Give {0}? -->
+  <CommandFulfillTradeOfferConfirm>Giao {0}?</CommandFulfillTradeOfferConfirm>
+  
+  <!-- Take off -->
+  <!-- EN: Take off -->
+  <CommandTakeOff>Cất cánh</CommandTakeOff>
+  <!-- EN: Get on board the ship and escape the planet. -->
+  <CommandTakeOffDesc>Lên tàu và thoát khỏi hành tinh này.</CommandTakeOffDesc>
+  <!-- EN: Are you sure you want to launch the ship?\n\nEveryone in this area will escape the planet. Everyone else will be left behind. -->
+  <CommandTakeOffConfirmation>Bạn có chắc chắn muốn phóng phi thuyền không?\n\nTất cả mọi người trong khu vực này sẽ thoát khỏi hành tinh. Những người còn lại sẽ bị bỏ lại phía sau.</CommandTakeOffConfirmation>
+
+  <!-- Set target fuel level -->
+  <!-- EN: Set target fuel level -->
+  <CommandSetTargetFuelLevel>Đặt mức nhiên liệu mục tiêu</CommandSetTargetFuelLevel>
+  <!-- EN: Set the target fuel level. Colonists will attempt to fill this up to the target fuel level. -->
+  <CommandSetTargetFuelLevelDesc>Đặt mức nhiên liệu mục tiêu. Dân thuộc địa sẽ cố gắng nạp nhiên liệu cho đến khi đạt mức mục tiêu đó.</CommandSetTargetFuelLevelDesc>
+
+  <!-- Refueling -->
+  <!-- EN: Toggle automatic refuel -->
+  <CommandToggleAllowAutoRefuel>Bật/tắt tự động nạp nhiên liệu</CommandToggleAllowAutoRefuel>
+  <!-- EN: This determines whether colonists will automatically refuel this. If enabled, colonists will fill this up to {0}.\n\nAutomatic refueling is currently {ONOFF}. -->
+  <CommandToggleAllowAutoRefuelDesc>Tùy chọn này quyết định liệu dân thuộc địa có tự động nạp nhiên liệu cho thiết bị này hay không. Nếu bật, dân thuộc địa sẽ nạp đầy tới {0}.\n\nTự động nạp nhiên liệu hiện đang {ONOFF}.</CommandToggleAllowAutoRefuelDesc>
+<!-- EN: This determines whether colonists will automatically refuel these buildings.\n\nAutomatic refueling is currently {ONOFF}. -->
+  <CommandToggleAllowAutoRefuelDescMult>Tùy chọn này quyết định liệu dân thuộc địa có tự động nạp nhiên liệu cho các công trình này hay không.\n\nTự động nạp nhiên liệu hiện đang {ONOFF}.</CommandToggleAllowAutoRefuelDescMult>
+
+  <!-- Cancel load -->
+  <!-- EN: Cancel load -->
+  <CommandCancelLoad>Hủy chất hàng</CommandCancelLoad>
+  <!-- EN: Cancel loading this with people or items and eject everything already loaded. -->
+  <CommandCancelLoadDesc>Hủy việc đưa người hoặc vật phẩm lên đây và đẩy toàn bộ những gì đã chất lên ra ngoài.</CommandCancelLoadDesc>
+  <!-- EN: Unload all -->
+  <CommandUnload>Dỡ toàn bộ</CommandUnload>
+  <!-- EN: Eject all contents from the {0}. -->
+  <CommandUnloadDesc>Đẩy toàn bộ mọi thứ đang chứa bên trong {0} ra ngoài.</CommandUnloadDesc>
+
+  <!-- Launch group -->
+  <!-- EN: Launch -->
+  <CommandLaunchGroup>Phóng đi</CommandLaunchGroup>
+  <!-- EN: Take off and fly to a destination. -->
+  <CommandLaunchGroupDesc>Cất cánh và bay tới điểm đến.</CommandLaunchGroupDesc>
+  <!-- EN: Must be loaded first. -->
+  <CommandLaunchGroupFailNotLoaded>Phải chất hàng lên trước.</CommandLaunchGroupFailNotLoaded>
+  <!-- EN: Some transport pods in this loading group are not connected to a fueling port. -->
+  <CommandLaunchGroupFailNotConnectedToFuelingPort>Một số kén vận tải phóng đi trong nhóm chất hàng này chưa được kết nối tới cổng tiếp nhiên liệu.</CommandLaunchGroupFailNotConnectedToFuelingPort>
+  <!-- EN: Roof blocking launch. -->
+  <CommandLaunchGroupFailUnderRoof>Mái che đang cản trở việc phóng.</CommandLaunchGroupFailUnderRoof>
+  <!-- EN: Not enough fuel to launch. -->
+  <CommandLaunchGroupFailNoFuel>Không đủ nhiên liệu để phóng.</CommandLaunchGroupFailNoFuel>
+  <!-- EN: Over mass capacity. -->
+  <CommandLaunchGroupFailOverMassCapacity>Vượt quá tải trọng tối đa.</CommandLaunchGroupFailOverMassCapacity>
+  <!-- EN: On cooldown. -->
+  <CommandLaunchGroupCooldown>Đang hồi chiêu.</CommandLaunchGroupCooldown>
+  <!-- EN: {0} / {1} kg -->
+  <MassUsageString>{0} / {1} kg</MassUsageString>
+
+  <!-- Load transporter -->
+  <!-- EN: Load launch group of {0} -->
+  <CommandLoadTransporter>Chất hàng cho nhóm phóng {0}</CommandLoadTransporter>
+  <!-- EN: Defines the selected transporter(s) as a launch group. Opens the loading dialog so you can decide who and what should be loaded inside. -->
+  <CommandLoadTransporterDesc>Xác định các phương tiện vận tải được chọn thành một nhóm phóng. Mở hộp thoại chất hàng để bạn quyết định đưa ai và vật phẩm nào lên khoang.</CommandLoadTransporterDesc>
+  <!-- EN: The transport pod is not connected to a fueling port. -->
+  <CommandLoadTransporterFailNotConnectedToFuelingPort>Kén vận tải phóng đi chưa được kết nối tới cổng tiếp nhiên liệu.</CommandLoadTransporterFailNotConnectedToFuelingPort>
+  <!-- EN: The pod launcher has no fuel. -->
+  <CommandLoadTransporterFailNoFuel>Bệ phóng kén vận tải không có nhiên liệu.</CommandLoadTransporterFailNoFuel>
+  
+  <!-- Load transporter (single) -->
+  <!-- EN: Load -->
+  <CommandLoadTransporterSingle>Chất hàng</CommandLoadTransporterSingle>
+  <!-- EN: Opens the loading dialog so you can decide who and what should be loaded inside. -->
+  <CommandLoadTransporterSingleDesc>Mở hộp thoại chất hàng để bạn quyết định đưa ai và vật phẩm nào lên khoang.</CommandLoadTransporterSingleDesc>
+  
+  <!-- Transporters set to load -->
+  <!-- EN: Set to load -->
+  <CommandSetToLoadTransporter>Chỉ định chất hàng</CommandSetToLoadTransporter>
+  <!-- EN: Opens the loading dialog so you can decide who and what should be loaded inside. -->
+  <CommandSetToLoadTransporterDesc>Mở hộp thoại chất hàng để bạn quyết định đưa ai và vật phẩm nào lên khoang.</CommandSetToLoadTransporterDesc>
+  
+  <!-- Autoload transporters -->
+  <!-- EN: Autoload -->
+  <CommandAutoloadTransporters>Tự động chất hàng</CommandAutoloadTransporters>
+  <!-- EN: Toggle loading all required cargo automatically as soon as they become available. -->
+  <CommandAutoloadTransportersDesc>Bật hoặc tắt chế độ tự động chất toàn bộ hàng hóa cần thiết ngay khi chúng sẵn sàng.</CommandAutoloadTransportersDesc>
+  
+  <!-- Select previous transporter -->
+  <!-- EN: Select previous in launch group -->
+  <CommandSelectPreviousTransporter>Chọn khoang trước trong nhóm phóng</CommandSelectPreviousTransporter>
+  <!-- EN: Select previous transport pod in this launch group. -->
+  <CommandSelectPreviousTransporterDesc>Chọn kén vận tải phóng đi trước đó trong nhóm phóng này.</CommandSelectPreviousTransporterDesc>
+  
+  <!-- Select all transporters -->
+  <!-- EN: Select launch group -->
+  <CommandSelectAllTransporters>Chọn cả nhóm phóng</CommandSelectAllTransporters>
+  <!-- EN: Select all transport pods in this launch group. -->
+  <CommandSelectAllTransportersDesc>Chọn toàn bộ kén vận tải phóng đi trong nhóm phóng này.</CommandSelectAllTransportersDesc>
+  
+  <!-- Select next transporter -->
+  <!-- EN: Select next in launch group -->
+  <CommandSelectNextTransporter>Chọn khoang tiếp theo trong nhóm phóng</CommandSelectNextTransporter>
+  <!-- EN: Select next transport pod in this launch group. -->
+  <CommandSelectNextTransporterDesc>Chọn kén vận tải phóng đi tiếp theo trong nhóm phóng này.</CommandSelectNextTransporterDesc>
+  
+  <!-- Vent -->
+  <!-- EN: Designate open/close -->
+  <CommandDesignateOpenCloseVentLabel>Chỉ định đóng/mở</CommandDesignateOpenCloseVentLabel>
+  <!-- EN: Designate this vent to be opened or closed. A colonist will come soon to perform the task. -->
+  <CommandDesignateOpenCloseVentDesc>Chỉ định đóng hoặc mở lỗ thông gió này. Một dân thuộc địa sẽ sớm tới thực hiện việc đó.</CommandDesignateOpenCloseVentDesc>
+  
+  <!-- Remove waypoint -->
+  <!-- EN: Remove -->
+  <CommandRemoveWaypointLabel>Xóa</CommandRemoveWaypointLabel>
+  <!-- EN: Remove this waypoint. -->
+  <CommandRemoveWaypointDesc>Xóa điểm dừng này.</CommandRemoveWaypointDesc>
+
+  <!-- Pause caravan -->
+  <!-- EN: Rest -->
+  <CommandPauseCaravan>Nghỉ ngơi</CommandPauseCaravan>
+  <!-- EN: Start resting. This has the following benefits:\n\n  - People can interact socially\n  - Forage for food {0} times faster\n  - Visibility multiplied by {1} -->
+  <CommandToggleCaravanPauseDesc>Bắt đầu nghỉ ngơi. Việc này mang lại các lợi ích sau:\n\n  - Mọi người có thể giao lưu xã hội\n  - Kiếm lương thực nhanh hơn {0} lần\n  - Mức độ lộ diện nhân với {1}</CommandToggleCaravanPauseDesc>
+  
+  <!-- Show sellable items -->
+  <!-- EN: Show what will buy -->
+  <CommandShowSellableItems>Xem hàng thu mua</CommandShowSellableItems>
+<!-- EN: Show everything this trader wants to buy. -->
+  <CommandShowSellableItemsDesc>Hiển thị mọi thứ thương nhân này muốn mua.</CommandShowSellableItemsDesc>
+
+  <!-- Attack settlement -->
+  <!-- EN: Attack -->
+  <CommandAttackSettlement>Tấn công</CommandAttackSettlement>
+  <!-- EN: Attack this settlement. -->
+  <CommandAttackSettlementDesc>Tấn công khu định cư này.</CommandAttackSettlementDesc>
+
+  <!-- Send shuttle -->
+  <!-- EN: Send -->
+  <CommandSendShuttle>Cho cất cánh</CommandSendShuttle>
+  <!-- EN: Initiate takeoff and have the shuttle fly to its destination. -->
+  <CommandSendShuttleDesc>Bắt đầu cất cánh và cho tàu con thoi bay tới điểm đến.</CommandSendShuttleDesc>
+  <!-- EN: The shuttle is under a roof. -->
+  <CommandSendShuttleFailUnderRoof>Tàu con thoi đang nằm dưới mái che.</CommandSendShuttleFailUnderRoof>
+  <!-- EN: Some of the required items or people are missing. -->
+  <CommandSendShuttleFailMissingRequiredThing>Một số người hoặc vật phẩm bắt buộc đang bị thiếu.</CommandSendShuttleFailMissingRequiredThing>
+  
+  <!-- Dismiss shuttle -->
+  <!-- EN: Dismiss -->
+  <CommandShuttleDismiss>Cho rời đi</CommandShuttleDismiss>
+  <!-- EN: Unload all contents and send the shuttle away. -->
+  <CommandShuttleDismissDesc>Dỡ toàn bộ mọi thứ bên trong và cho tàu con thoi rời đi.</CommandShuttleDismissDesc>
+
+  <!-- Place blueprints -->
+  <!-- EN: Place blueprints -->
+  <CommandPlaceBlueprints>Đặt bản thiết kế</CommandPlaceBlueprints>
+  <!-- EN: Place all required blueprints where possible. -->
+  <CommandPlaceBlueprintsDesc>Đặt tất cả bản thiết kế cần thiết ở những nơi khả thi.</CommandPlaceBlueprintsDesc>
+  <!-- EN: Place {0} blueprints -->
+  <CommandPlaceBlueprintsSpecific>Đặt bản thiết kế {0}</CommandPlaceBlueprintsSpecific>
+  <!-- EN: Place all {0} blueprints where possible. -->
+  <CommandPlaceBlueprintsSpecificDesc>Đặt tất cả bản thiết kế {0} ở những nơi khả thi.</CommandPlaceBlueprintsSpecificDesc>
+
+  <!-- Cancel monument marker -->
+  <!-- EN: Cancel -->
+  <CommandCancelMonumentMarker>Hủy bỏ</CommandCancelMonumentMarker>
+  <!-- EN: Permanently remove this monument marker. -->
+  <CommandCancelMonumentMarkerDesc>Xóa vĩnh viễn điểm đánh dấu đài tưởng niệm này.</CommandCancelMonumentMarkerDesc>
+
+  <!-- View quest -->
+  <!-- EN: View quest: {0} -->
+  <CommandViewQuest>Xem nhiệm vụ: {0}</CommandViewQuest>
+  <!-- EN: View this quest in quests tab. -->
+  <CommandViewQuestDesc>Xem nhiệm vụ này trong thẻ Nhiệm Vụ.</CommandViewQuestDesc>
+  <!-- EN: Open linked quest -->
+  <CommandOpenLinkedQuest>Mở nhiệm vụ liên kết</CommandOpenLinkedQuest>
+  <!-- EN: Open linked quest in the quests tab. -->
+  <CommandOpenLinkedQuestDesc>Mở nhiệm vụ liên kết trong thẻ Nhiệm Vụ.</CommandOpenLinkedQuestDesc>
+
+  <!-- Carry -->
+  <!-- EN: Drop {0_nameDef} -->
+  <CommandDropPawn>Thả {0_nameDef} xuống</CommandDropPawn>
+  <!-- EN: Drop the person being carried. -->
+  <CommandDropPawnDesc>Đặt người đang được mang vác xuống.</CommandDropPawnDesc>
+  <!-- EN: Select {0_nameDef} -->
+  <CommandSelectCarriedPawn>Chọn {0_nameDef}</CommandSelectCarriedPawn>
+  <!-- EN: Select the creature being carried. -->
+  <CommandSelectCarriedPawnDesc>Chọn sinh vật đang được mang vác.</CommandSelectCarriedPawnDesc>
+  <!-- EN: Select {0_label} -->
+  <CommandSelectCarriedThing>Chọn {0_label}</CommandSelectCarriedThing>
+  <!-- EN: Select the carried item. -->
+  <CommandSelectCarriedThingDesc>Chọn vật phẩm đang được mang theo.</CommandSelectCarriedThingDesc>
+  <!-- EN: Select {0_label} -->
+  <CommandSelectContainerThing>Chọn {0_label}</CommandSelectContainerThing>
+  <!-- EN: Select the containing item. -->
+  <CommandSelectContainerThingDesc>Chọn vật chứa bên ngoài.</CommandSelectContainerThingDesc>
+  <!-- EN: Select {0_nameDef} -->
+  <CommandSelectCarryingPawn>Chọn {0_nameDef}</CommandSelectCarryingPawn>
+  <!-- EN: Select the carrying creature. -->
+  <CommandSelectCarryingPawnDesc>Chọn sinh vật đang mang vác.</CommandSelectCarryingPawnDesc>
+  <!-- EN: Select {0_nameDef} -->
+  <CommandSelectContainedPawn>Chọn {0_nameDef}</CommandSelectContainedPawn>
+  <!-- EN: Select the contained creature. -->
+  <CommandSelectContainedPawnDesc>Chọn sinh vật đang ở bên trong.</CommandSelectContainedPawnDesc>
+  <!-- EN: Select {0_label} -->
+  <CommandSelectContainedThing>Chọn {0_label}</CommandSelectContainedThing>
+  <!-- EN: Select the contained item. -->
+  <CommandSelectContainedThingDesc>Chọn vật phẩm đang ở bên trong.</CommandSelectContainedThingDesc>
+
+  <!-- Take a drug -->
+  <!-- EN: Take drug... -->
+  <TakeDrug>Dùng chất kích thích...</TakeDrug>
+  <!-- EN: Choose a drug from inventory to ingest immediately. -->
+  <TakeDrugDesc>Chọn một loại chất kích thích từ hành trang để sử dụng ngay lập tức.</TakeDrugDesc>
+
+  <!-- Build X -->
+  <!-- EN: Build {0} -->
+  <BuildThing>Xây {0}</BuildThing>
+
+  <!-- Rituals -->
+  <!-- EN: Leave {RITUAL_label} -->
+  <CommandLeaveRitual>Rời khỏi {RITUAL_label}</CommandLeaveRitual>
+  <!-- EN: Stop participating in the {RITUAL_labelDef}. The event will continue as long as it has at least one participant. -->
+  <CommandLeaveRitualDesc>Ngừng tham gia {RITUAL_labelDef}. Sự kiện sẽ vẫn tiếp tục miễn là có ít nhất một người tham gia.</CommandLeaveRitualDesc>
+  <!-- EN: This is the last participant in the {RITUAL_labelDef}. -->
+  <CommandLeaveLastParticipant>Đây là người tham gia cuối cùng trong {RITUAL_labelDef}.</CommandLeaveLastParticipant>
+<!-- EN: Cancel {RITUAL_label} -->
+  <CommandCancelRitual>Hủy {RITUAL_label}</CommandCancelRitual>
+  <!-- EN: End the {RITUAL_labelDef} immediately. You can restart the event later. -->
+  <CommandCancelRitualDesc>Kết thúc {RITUAL_labelDef} ngay lập tức. Bạn có thể bắt đầu lại sự kiện sau.</CommandCancelRitualDesc>
+  <!-- EN: Are you sure you want to cancel {RITUAL_labelDef}? -->
+  <CommandCancelRitualConfirm>Bạn có chắc chắn muốn hủy {RITUAL_labelDef} không?</CommandCancelRitualConfirm>
+
+  <!-- Storage linking -->
+  <!-- EN: Link settings -->
+  <LinkStorageSettings>Liên kết cài đặt</LinkStorageSettings>
+  <!-- EN: Link storage settings for multiple selected buildings so that they share storage settings.\n\nThe group will start with the settings of whatever you selected first. -->
+  <LinkStorageSettingsDesc>Liên kết cài đặt lưu trữ của nhiều công trình đang chọn để chúng dùng chung cài đặt kho chứa.\n\nCả nhóm sẽ bắt đầu với cài đặt của công trình mà bạn chọn đầu tiên.</LinkStorageSettingsDesc>
+  <!-- EN: You must select two or more buildings to link their storage settings. -->
+  <LinkStorageDisabledSelectTwo>Bạn phải chọn từ hai công trình trở lên để liên kết cài đặt lưu trữ của chúng.</LinkStorageDisabledSelectTwo>
+  <!-- EN: Already linked. -->
+  <AlreadyLinked>Đã được liên kết rồi.</AlreadyLinked>
+  <!-- EN: Unlink settings -->
+  <UnlinkStorageSettings>Hủy liên kết cài đặt</UnlinkStorageSettings>
+  <!-- EN: Unlink this from other buildings' storage settings so its settings can be set independently. -->
+  <UnlinkStorageSettingsDesc>Ngắt liên kết khỏi cài đặt lưu trữ của các công trình khác để cài đặt của công trình này có thể chỉnh sửa độc lập.</UnlinkStorageSettingsDesc>
+  <!-- EN: Linked storage settings -->
+  <LinkedStorageSettings>Cài đặt lưu trữ đã liên kết</LinkedStorageSettings>
+  <!-- EN: 1 building -->
+  <OneBuilding>1 công trình</OneBuilding>
+  <!-- EN: {0} buildings -->
+  <NumBuildings>{0} công trình</NumBuildings>
+  <!-- EN: Stores -->
+  <StoresThings>Lưu trữ</StoresThings>
+  <!-- EN: Select all linked -->
+  <SelectAllLinked>Chọn tất cả liên kết</SelectAllLinked>
+  <!-- EN: Select all storage buildings linked to this. -->
+  <SelectAllLinkedDesc>Chọn tất cả các công trình lưu trữ đang liên kết với công trình này.</SelectAllLinkedDesc>
+
+  <!-- EN: {0_labelShort} is unconscious. -->
+  <CommandDisabledUnconscious>{0_labelShort} đang bất tỉnh.</CommandDisabledUnconscious>
+
+  <!-- Study -->
+  <!-- EN: Toggle study -->
+  <CommandToggleStudy>Bật/tắt nghiên cứu</CommandToggleStudy>
+  <!-- EN: Determines whether or not wardens will automatically study this. Forbidden things will never be studied. -->
+  <CommandToggleStudyDesc>Quyết định xem cai ngục có tự động nghiên cứu đối tượng này hay không. Những thứ bị cấm nhặt sẽ không bao giờ được nghiên cứu.</CommandToggleStudyDesc>
+
+  <!-- Limited use count action -->
+  <!-- EN: No uses left. -->
+  <CommandNoUsesLeft>Không còn lượt sử dụng.</CommandNoUsesLeft>
+
+  <!-- Map Portal -->
+  <!-- EN: View {0} -->
+  <CommandViewPocketMapLabel>Xem {0}</CommandViewPocketMapLabel>
+  <!-- EN: View the connected {0} map. -->
+  <CommandViewPocketMapDesc>Xem bản đồ {0} được kết nối.</CommandViewPocketMapDesc>
+  <!-- EN: View surface -->
+  <CommandViewSurface>Xem bề mặt</CommandViewSurface>
+  <!-- EN: View the connected surface map. -->
+  <CommandViewSurfaceDesc>Xem bản đồ bề mặt được kết nối.</CommandViewSurfaceDesc>
+
+  <!-- Auto-build pod -->
+  <!-- EN: Auto build transport pod -->
+  <AutoBuildTransportPod>Tự động xây kén vận tải phóng đi</AutoBuildTransportPod>
+  <!-- EN: If on, your colonists will automatically build a new transport pod when possible. -->
+  <AutoBuildTransportPodDesc>Nếu bật, dân thuộc địa của bạn sẽ tự động xây một kén vận tải phóng đi mới khi có thể.</AutoBuildTransportPodDesc>
+  
+  <!-- Hacking gizmo -->
+  <!-- EN: Hack... -->
+  <HackGizmo>Xâm nhập...</HackGizmo>
+  <!-- EN: Cannot hack -->
+  <CannotChooseHacker>Không thể xâm nhập</CannotChooseHacker>
+  <!-- EN: Choose hacker -->
+  <CommandChooseHacker>Chọn người xâm nhập</CommandChooseHacker>
+  
+</LanguageData>

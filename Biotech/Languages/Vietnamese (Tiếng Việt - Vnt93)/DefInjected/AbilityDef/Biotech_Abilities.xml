@@ -1,0 +1,93 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+<!-- EN: acid spray -->
+  <AcidSpray.label>phun axit</AcidSpray.label>
+  <!-- EN: Spray a sticky acid substance from glands in the neck up through the mouth and all over the target area. The acid will stick to targets and burn them. -->
+  <AcidSpray.description>Phun ra một chất axit dính đặc từ các tuyến ở cổ qua miệng phủ khắp khu vực mục tiêu. Axit sẽ bám dính vào mục tiêu và gây bỏng.</AcidSpray.description>
+  
+  <!-- EN: animal warcall -->
+  <AnimalWarcall.label>tiếng gầm gọi thú</AnimalWarcall.label>
+  <!-- EN: With a powerful bellow and psychic connection, call an animal to fight your enemies for a few hours. -->
+  <AnimalWarcall.description>Bằng tiếng gầm đầy uy lực kết hợp liên kết tâm linh, triệu gọi một con thú chiến đấu chống lại kẻ thù của bạn trong vài giờ.</AnimalWarcall.description>
+  <!-- EN: warcall -->
+  <AnimalWarcall.verbProperties.label>gầm gọi thú</AnimalWarcall.verbProperties.label>
+  <!-- EN: Choose an animal to call -->
+  <AnimalWarcall.verbProperties.mouseTargetingText>Chọn một con vật để triệu gọi</AnimalWarcall.verbProperties.mouseTargetingText>
+  
+  <!-- EN: bloodfeed -->
+  <Bloodfeed.label>hút máu</Bloodfeed.label>
+  <!-- EN: Bite the target and extract hemogen directly from their blood. The target will lose blood and will be horrified by the interaction, but will be otherwise unharmed. A fast-acting coagulant will seal the wound to prevent bleeding.\n\nCan only target non-hemogenic humans. Hemogen gain is affected by the target's body size. -->
+  <Bloodfeed.description>Cắn mục tiêu và hút trực tiếp tinh chất máu từ dòng máu của họ. Mục tiêu sẽ bị mất máu và cảm thấy kinh hãi trước hành động này, nhưng ngoài ra không chịu thêm tổn thương nào. Một chất làm đông máu tác dụng nhanh sẽ bịt kín vết thương để ngăn chảy máu.\n\nChỉ có thể nhắm vào con người không mang gen tinh chất máu. Lượng tinh chất máu thu được phụ thuộc vào kích thước cơ thể mục tiêu.</Bloodfeed.description>
+  
+  <!-- EN: coagulate -->
+  <Coagulate.label>đông máu tức thì</Coagulate.label>
+  <!-- EN: Use special glands in the wrists to quickly tend someone's wounds. -->
+  <Coagulate.description>Sử dụng các tuyến đặc biệt ở cổ tay để nhanh chóng băng bó vết thương cho ai đó.</Coagulate.description>
+  
+  <!-- EN: fire burst -->
+  <FireBurst.label>bùng phát lửa</FireBurst.label>
+  <!-- EN: Emit a burst of burning fuel in all directions to form puddles of ignited liquid on the ground. -->
+  <FireBurst.description>Phóng ra một luồng nhiên liệu đang cháy theo mọi hướng để tạo thành các vũng chất lỏng bốc cháy trên mặt đất.</FireBurst.description>
+  
+  <!-- EN: firefoam pop -->
+  <FirefoampopMech.label>bung bọt chữa cháy</FirefoampopMech.label>
+  <!-- EN: Release a fire-retardant foam in a circular area. -->
+  <FirefoampopMech.description>Giải phóng bọt dập lửa trên một khu vực hình tròn.</FirefoampopMech.description>
+  
+  <!-- EN: fire spew -->
+  <FireSpew.label>phun lửa</FireSpew.label>
+  <!-- EN: Spit a stream of sticky, flammable bile from the mouth. The bile can ignite anything or anyone it hits, and also form flaming pools on the ground.\n\nThe bile is generated and stored by an organ in the neck, along with a separate pouch of hypergolic reactant for ignition. -->
+  <FireSpew.description>Phun ra một dòng dịch mật đặc sánh, dễ cháy từ miệng. Chất dịch có thể đốt cháy bất kỳ vật gì hay bất kỳ ai nó chạm trúng, đồng thời tạo thành các vũng lửa cháy trên mặt đất.\n\nLoại dịch mật này được tạo ra và dự trữ bởi một cơ quan ở cổ, đi kèm một túi chứa chất phản ứng tự bốc cháy riêng biệt để kích hỏa.</FireSpew.description>
+  
+  <!-- EN: foam spray -->
+  <FoamSpray.label>phun bọt chữa cháy</FoamSpray.label>
+  <!-- EN: Spray thick fire-retardant foam from glands in the neck up through the mouth. The foam will cover a small area and extinguish any fire it touches. -->
+  <FoamSpray.description>Phun lớp bọt dập lửa đặc sánh từ các tuyến ở cổ qua miệng. Lớp bọt sẽ bao phủ một khu vực nhỏ và dập tắt mọi ngọn lửa mà nó chạm phải.</FoamSpray.description>
+  
+  <!-- EN: longjump -->
+  <Longjump.label>bật nhảy xa</Longjump.label>
+  <!-- EN: Jump to a distant location using super-strong hemogen-powered legs. -->
+  <Longjump.description>Bật nhảy tới một vị trí ở xa nhờ đôi chân siêu khỏe vận hành bằng tinh chất máu.</Longjump.description>
+  <!-- EN: jump -->
+  <Longjump.verbProperties.label>bật nhảy</Longjump.verbProperties.label>
+  
+  <!-- EN: mech longjump -->
+  <LongjumpMech.label>cơ giới bật nhảy xa</LongjumpMech.label>
+  <!-- EN: Jump to a distant location using special ultrafast mechanoid muscles. -->
+  <LongjumpMech.description>Bật nhảy tới một vị trí ở xa nhờ các bó cơ robot cơ giới siêu nhanh đặc biệt.</LongjumpMech.description>
+  <!-- EN: jump -->
+  <LongjumpMech.verbProperties.label>bật nhảy</LongjumpMech.verbProperties.label>
+  
+  <!-- EN: jump launcher -->
+  <LongjumpMechLauncher.label>máy phóng bật nhảy</LongjumpMechLauncher.label>
+  <!-- EN: Jump to a distant location using a built-in jump launcher. -->
+  <LongjumpMechLauncher.description>Bật nhảy tới một vị trí ở xa nhờ máy phóng bật nhảy tích hợp sẵn.</LongjumpMechLauncher.description>
+  <!-- EN: jump -->
+  <LongjumpMechLauncher.verbProperties.label>bật nhảy</LongjumpMechLauncher.verbProperties.label>
+  
+  <!-- EN: piercing spine -->
+  <PiercingSpine.label>gai xuyên phá</PiercingSpine.label>
+  <!-- EN: Use a hemogenic chemical reaction to launch a bony spine at the target. The spine exits through the skin from an opening between the collarbones. Given the method of launch, it is surprisingly easy to aim. -->
+  <PiercingSpine.description>Sử dụng phản ứng hóa học tinh chất máu để phóng một chiếc gai xương về phía mục tiêu. Chiếc gai thoát ra qua da từ một khe hở giữa hai xương đòn. Nhờ cơ chế phóng như vậy, việc ngắm bắn trở nên dễ dàng một cách đáng kinh ngạc.</PiercingSpine.description>
+  
+  <!-- EN: implant genes -->
+  <ReimplantXenogerm.label>cấy ghép gen</ReimplantXenogerm.label>
+  <!-- EN: Implant this person's xenogenes into a willing subject using a special injector organ. If this person's genes are currently regrowing, they will implant their xenogerm and die in the process.\n\nWhen implanted, a xenogerm will overwrite the target's xenogenes. Germline genes will be unaffected. -->
+  <ReimplantXenogerm.description>Cấy ghép các gen ngoại sinh của người này vào một đối tượng tự nguyện thông qua một cơ quan tiêm đặc biệt. Nếu các gen của người cấy hiện đang tái sinh, họ sẽ cấy ghép phôi gen cấy ghép của mình và chết ngay trong quá trình đó.\n\nKhi được cấy ghép, phôi gen cấy ghép sẽ ghi đè lên các gen ngoại sinh của mục tiêu. Các gen nội sinh dòng mầm sẽ không bị ảnh hưởng.</ReimplantXenogerm.description>
+  
+  <!-- EN: resurrect -->
+  <Resurrect.label>hồi sinh</Resurrect.label>
+  <!-- EN: Use archites in the bloodstream to infuse a corpse's body with new life, repairing degenerated cell structures and kickstarting vital functions. The older and worse-preserved the corpse is, the more likely it is that they will come back with memory loss or health conditions. This ability seems to exhaust the archites somehow, so it can only be used very rarely. -->
+  <Resurrect.description>Sử dụng các hạt nano Archite trong dòng máu để truyền sự sống mới vào một thi thể, sửa chữa các cấu trúc tế bào đã thoái hóa và tái khởi động những chức năng sống thiết yếu. Thi thể càng chết lâu và bảo quản càng kém thì người được hồi sinh càng dễ gặp phải tình trạng mất trí nhớ hoặc mắc các vấn đề sức khỏe. Năng lực này dường như làm cạn kiệt các hạt nano Archite theo một cách nào đó, nên chỉ có thể sử dụng rất hiếm hoi.</Resurrect.description>
+  
+  <!-- EN: resurrect mech -->
+  <ResurrectionMech.label>hồi sinh robot cơ giới</ResurrectionMech.label>
+  <!-- EN: Resurrect a recently-killed mechanoid by externally supercharging its self-repair processes. The mechanoid will come back with some but not all of its wounds healed. -->
+  <ResurrectionMech.description>Hồi sinh một robot cơ giới mới bị tiêu diệt bằng cách kích thích quá tải quá trình tự sửa chữa của nó từ bên ngoài. Robot cơ giới sẽ sống lại với một phần thương tích được chữa lành, chứ không phải toàn bộ.</ResurrectionMech.description>
+  
+  <!-- EN: mech smokepop -->
+  <SmokepopMech.label>đạn khói robot cơ giới</SmokepopMech.label>
+  <!-- EN: Release compressed smoke from concealed vents. Smoke reduces the accuracy of any shot fired through it, and prevents turrets from locking on entirely. -->
+  <SmokepopMech.description>Giải phóng làn khói nén từ các lỗ thông hơi ẩn giấu. Màn khói làm giảm độ chính xác của mọi phát bắn xuyên qua nó và ngăn hoàn toàn tháp pháo khóa mục tiêu.</SmokepopMech.description>
+  
+</LanguageData>

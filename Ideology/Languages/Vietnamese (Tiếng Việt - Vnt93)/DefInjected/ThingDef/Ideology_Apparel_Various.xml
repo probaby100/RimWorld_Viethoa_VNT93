@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+<!-- EN: blindfold -->
+  <Apparel_Blindfold.label>băng bịt mắt</Apparel_Blindfold.label>
+  <!-- EN: A long strip of cloth that is wrapped over the eyes to block vision. -->
+  <Apparel_Blindfold.description>Một dải vải dài quấn qua mắt để che chắn tầm nhìn.</Apparel_Blindfold.description>
+  
+  <!-- EN: slave body strap -->
+  <Apparel_BodyStrap.label>dây đai nô lệ</Apparel_BodyStrap.label>
+  <!-- EN: An uncomfortable arrangement of straps around the torso made for slaves. It reminds the wearer of their slave status and psychologically suppresses them, reducing the chance of a slave rebellion. -->
+  <Apparel_BodyStrap.description>Một bộ dây đai khó chịu quấn quanh thân dành riêng cho nô lệ. Nó nhắc nhở người mặc về thân phận nô lệ và đàn áp tâm lý họ, giúp giảm nguy cơ nô lệ nổi dậy.</Apparel_BodyStrap.description>
+  
+  <!-- EN: burka -->
+  <Apparel_Burka.label>áo choàng burka</Apparel_Burka.label>
+  <!-- EN: A large garment that conceals the wearer's entire head and body. -->
+  <Apparel_Burka.description>Một loại trang phục rộng rãi che kín toàn bộ đầu và cơ thể của người mặc.</Apparel_Burka.description>
+  
+  <!-- EN: torture crown -->
+  <Apparel_TortureCrown.label>vương miện tra tấn</Apparel_TortureCrown.label>
+  <!-- EN: A crown-like headpiece with stubby inward-facing spikes that poke the head. It is used to induce pain in the wearer. -->
+  <Apparel_TortureCrown.description>Một chiếc mũ đội đầu dạng vương miện có những mũi nhọn ngắn hướng vào trong đâm vào đầu. Nó được dùng để gây đau đớn cho người đội.</Apparel_TortureCrown.description>
+  
+</LanguageData>

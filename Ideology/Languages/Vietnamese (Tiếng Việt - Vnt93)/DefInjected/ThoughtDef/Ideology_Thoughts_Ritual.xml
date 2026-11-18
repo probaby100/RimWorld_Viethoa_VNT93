@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+<!-- EN: {RELICNAME} at ritual -->
+  <RelicAtRitual.stages.at_ritual.label>{RELICNAME} tại nghi lễ</RelicAtRitual.stages.at_ritual.label>
+  <!-- EN: {RELICNAME} was present during our ritual. -->
+  <RelicAtRitual.stages.at_ritual.description>{RELICNAME} đã hiện diện trong nghi lễ của chúng ta.</RelicAtRitual.stages.at_ritual.description>
+  <!-- EN: two relics at ritual -->
+  <RelicAtRitual.stages.two_relics_at_ritual.label>hai thánh vật tại nghi lễ</RelicAtRitual.stages.two_relics_at_ritual.label>
+  <!-- EN: Two relics were present during our ritual. -->
+  <RelicAtRitual.stages.two_relics_at_ritual.description>Hai thánh vật đã hiện diện trong nghi lễ của chúng ta.</RelicAtRitual.stages.two_relics_at_ritual.description>
+  <!-- EN: three relics at ritual -->
+  <RelicAtRitual.stages.three_relics_at_ritual.label>ba thánh vật tại nghi lễ</RelicAtRitual.stages.three_relics_at_ritual.label>
+  <!-- EN: Three relics were present during our ritual. -->
+  <RelicAtRitual.stages.three_relics_at_ritual.description>Ba thánh vật đã hiện diện trong nghi lễ của chúng ta.</RelicAtRitual.stages.three_relics_at_ritual.description>
+  
+  <!-- EN: convicted -->
+  <TrialConvicted.stages.convicted.label>bị kết tội</TrialConvicted.stages.convicted.label>
+  <!-- EN: I was unjustly convicted of a terrible wrongdoing! -->
+  <TrialConvicted.stages.convicted.description>Tôi đã bị kết tội oan ức vì một hành vi sai trái tồi tệ!</TrialConvicted.stages.convicted.description>
+  
+  <!-- EN: exonerated -->
+  <TrialExonerated.stages.exonerated.label>được minh oan</TrialExonerated.stages.exonerated.label>
+  <!-- EN: They had nothing on me, and I showed them! -->
+  <TrialExonerated.stages.exonerated.description>Họ chẳng có chứng cứ gì chống lại tôi cả, và tôi đã chứng minh được điều đó cho họ thấy!</TrialExonerated.stages.exonerated.description>
+  
+  <!-- EN: failed trial -->
+  <TrialFailed.stages.failed_trial.label>luận tội thất bại</TrialFailed.stages.failed_trial.label>
+  <!-- EN: I made an accusation and couldn't even make it stick. This is humiliating. -->
+  <TrialFailed.stages.failed_trial.description>Tôi đã đứng ra buộc tội nhưng ngay cả lời buộc tội cũng không giữ vững nổi. Thật nhục nhã làm sao.</TrialFailed.stages.failed_trial.description>
+  
+</LanguageData>

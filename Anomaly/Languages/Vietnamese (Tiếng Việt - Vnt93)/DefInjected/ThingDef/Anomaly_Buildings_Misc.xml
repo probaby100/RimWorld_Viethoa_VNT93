@@ -1,0 +1,239 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+<!-- EN: atmospheric heater -->
+  <AtmosphericHeater.label>máy sưởi khí quyển</AtmosphericHeater.label>
+  <!-- EN: A thermal projection device powered by scavenged shards of dark archotechnology. The device burns bioferrite to agitate gas molecules in the atmosphere, raising the local outdoor temperature. The building itself also produces huge amounts of waste heat. -->
+  <AtmosphericHeater.description>Một thiết bị phát nhiệt vận hành bằng những mảnh vỡ thu nhặt được của công nghệ Archotech hắc ám. Thiết bị đốt sắt sinh học để kích động các phân tử khí trong bầu khí quyển, làm tăng nhiệt độ ngoài trời tại địa phương. Bản thân công trình này cũng tỏa ra một lượng nhiệt thải khổng lồ.</AtmosphericHeater.description>
+  <!-- EN: Target outdoor temperature -->
+  <AtmosphericHeater.comps.Comp_AtmosphericHeater.inspectString>Nhiệt độ ngoài trời mục tiêu</AtmosphericHeater.comps.Comp_AtmosphericHeater.inspectString>
+
+  <!-- EN: tactical turret bullet -->
+  <Bullet_TacticalTurret.label>đạn tháp pháo chiến thuật</Bullet_TacticalTurret.label>
+
+  <!-- EN: delayed metalhorror emerge -->
+  <DelayedMetalhorrorEmerger.label>sự trồi lên trễ của quái vật kim loại ký sinh</DelayedMetalhorrorEmerger.label>
+
+  <!-- EN: dirt cube sculpture -->
+  <DirtCubeSculpture.label>tượng khối lập phương bằng đất</DirtCubeSculpture.label>
+  <!-- EN: A hastily constructed sculpture resembling a cube. -->
+  <DirtCubeSculpture.description>Một bức tượng hình khối lập phương được dựng vội.</DirtCubeSculpture.description>
+
+  <!-- EN: electric inhibitor -->
+  <ElectricInhibitor.label>bộ ức chế điện</ElectricInhibitor.label>
+  <!-- EN: A device that emits a specially tuned electromagnetic field which numbs the neural activity of captured entities. As long as it is powered, it improves the containment strength of any holding platform that it is pointed at. The electric field does not affect humans or normal animals. -->
+  <ElectricInhibitor.description>Một thiết bị phát ra trường điện từ được điều chỉnh đặc biệt nhằm làm tê liệt hoạt động thần kinh của các thực thể bị bắt giữ. Miễn là được cấp điện, nó sẽ cải thiện độ kiên cố giam giữ của bất kỳ bệ giam giữ thực thể nào mà nó hướng tới. Trường điện từ này không ảnh hưởng đến con người hay động vật bình thường.</ElectricInhibitor.description>
+
+  <!-- EN: endless pit -->
+  <EndlessPit2x2c.label>hố sâu không đáy</EndlessPit2x2c.label>
+  <!-- EN: A smooth-sided hole that extends endlessly downwards. -->
+  <EndlessPit2x2c.description>Một cái hố thành nhẵn ăn sâu xuống lòng đất vô tận.</EndlessPit2x2c.description>
+
+  <!-- EN: endless pit -->
+  <EndlessPit3x2c.label>hố sâu không đáy</EndlessPit3x2c.label>
+  <!-- EN: A smooth-sided hole that extends endlessly downwards. -->
+  <EndlessPit3x2c.description>Một cái hố thành nhẵn ăn sâu xuống lòng đất vô tận.</EndlessPit3x2c.description>
+
+  <!-- EN: endless pit -->
+  <EndlessPit3x3c.label>hố sâu không đáy</EndlessPit3x3c.label>
+  <!-- EN: A smooth-sided hole that extends endlessly downwards. -->
+  <EndlessPit3x3c.description>Một cái hố thành nhẵn ăn sâu xuống lòng đất vô tận.</EndlessPit3x3c.description>
+
+  <!-- EN: floor etching -->
+  <FloorEtching.label>nét khắc trên sàn</FloorEtching.label>
+  <!-- EN: A crude sketch drawn onto the ground.\n\nWith sufficient time, you may be able to decipher it. Select a colonist and right-click the etching to inspect it. -->
+  <FloorEtching.description>Một bức phác họa thô sơ được vẽ trên mặt đất.\n\nNếu có đủ thời gian, bạn có thể giải mã nó. Hãy chọn một dân thuộc địa rồi nhấp chuột phải vào nét khắc để kiểm tra.</FloorEtching.description>
+  <!-- EN: Choose someone to decipher this floor etching. -->
+  <FloorEtching.comps.CompFloorEtching.activateDescString>Chọn một người để giải mã nét khắc trên sàn này.</FloorEtching.comps.CompFloorEtching.activateDescString>
+  <!-- EN: Decipher... -->
+  <FloorEtching.comps.CompFloorEtching.activateLabelString>Giải mã...</FloorEtching.comps.CompFloorEtching.activateLabelString>
+  <!-- EN: Deciphering floor etching: {1}s -->
+  <FloorEtching.comps.CompFloorEtching.activatingString>Đang giải mã nét khắc trên sàn: {1} giây</FloorEtching.comps.CompFloorEtching.activatingString>
+  <!-- EN: Deciphering floor etching -->
+  <FloorEtching.comps.CompFloorEtching.activatingStringPending>Đang giải mã nét khắc trên sàn</FloorEtching.comps.CompFloorEtching.activatingStringPending>
+  <!-- EN: Choose who should do this -->
+  <FloorEtching.comps.CompFloorEtching.guiLabelString>Chọn người thực hiện</FloorEtching.comps.CompFloorEtching.guiLabelString>
+  <!-- EN: Send a colonist to decipher this. -->
+  <FloorEtching.comps.CompFloorEtching.inspectString>Cử một dân thuộc địa đến giải mã nét khắc này.</FloorEtching.comps.CompFloorEtching.inspectString>
+  <!-- EN: Decipher floor etching -->
+  <FloorEtching.comps.CompFloorEtching.jobString>Giải mã nét khắc trên sàn</FloorEtching.comps.CompFloorEtching.jobString>
+  <!-- EN: {PAWN_nameDef} has successfully deciphered the floor etching. -->
+  <FloorEtching.comps.CompFloorEtching.messageCompletedString>{PAWN_nameDef} đã giải mã thành công nét khắc trên sàn.</FloorEtching.comps.CompFloorEtching.messageCompletedString>
+
+  <!-- EN: floor etching -->
+  <FloorEtchingRambling.label>nét khắc trên sàn</FloorEtchingRambling.label>
+  <!-- EN: A crude sketch drawn onto the ground.\n\nWith sufficient time, you may be able to decipher it. Select a colonist and right-click the etching to inspect it. -->
+  <FloorEtchingRambling.description>Một bức phác họa thô sơ được vẽ trên mặt đất.\n\nNếu có đủ thời gian, bạn có thể giải mã nó. Hãy chọn một dân thuộc địa rồi nhấp chuột phải vào nét khắc để kiểm tra.</FloorEtchingRambling.description>
+  <!-- EN: Choose someone to decipher this floor etching. -->
+  <FloorEtchingRambling.comps.CompFloorEtchingRambling.activateDescString>Chọn một người để giải mã nét khắc trên sàn này.</FloorEtchingRambling.comps.CompFloorEtchingRambling.activateDescString>
+  <!-- EN: Decipher... -->
+  <FloorEtchingRambling.comps.CompFloorEtchingRambling.activateLabelString>Giải mã...</FloorEtchingRambling.comps.CompFloorEtchingRambling.activateLabelString>
+  <!-- EN: Deciphering floor etching: {1}s -->
+  <FloorEtchingRambling.comps.CompFloorEtchingRambling.activatingString>Đang giải mã nét khắc trên sàn: {1} giây</FloorEtchingRambling.comps.CompFloorEtchingRambling.activatingString>
+  <!-- EN: Deciphering floor etching -->
+  <FloorEtchingRambling.comps.CompFloorEtchingRambling.activatingStringPending>Đang giải mã nét khắc trên sàn</FloorEtchingRambling.comps.CompFloorEtchingRambling.activatingStringPending>
+  <!-- EN: Choose who should do this -->
+  <FloorEtchingRambling.comps.CompFloorEtchingRambling.guiLabelString>Chọn người thực hiện</FloorEtchingRambling.comps.CompFloorEtchingRambling.guiLabelString>
+  <!-- EN: Send a colonist to decipher this. -->
+  <FloorEtchingRambling.comps.CompFloorEtchingRambling.inspectString>Cử một dân thuộc địa đến giải mã nét khắc này.</FloorEtchingRambling.comps.CompFloorEtchingRambling.inspectString>
+  <!-- EN: Decipher floor etching -->
+  <FloorEtchingRambling.comps.CompFloorEtchingRambling.jobString>Giải mã nét khắc trên sàn</FloorEtchingRambling.comps.CompFloorEtchingRambling.jobString>
+  <!-- EN: {PAWN_nameDef} has successfully deciphered the floor etching. -->
+  <FloorEtchingRambling.comps.CompFloorEtchingRambling.messageCompletedString>{PAWN_nameDef} đã giải mã thành công nét khắc trên sàn.</FloorEtchingRambling.comps.CompFloorEtchingRambling.messageCompletedString>
+
+  <!-- EN: frenzy inducer -->
+  <FrenzyInducer.label>máy kích động cuồng nhiệt</FrenzyInducer.label>
+  <!-- EN: A scavenged archotech shard mounted in an electrical stimulation frame. The device creates a frenzied psychic vibration in the local area which stimulates everyone nearby to move and work faster. However, any mental breaks they have are guaranteed to be violent. -->
+  <FrenzyInducer.description>Một mảnh vỡ Archotech thu nhặt được lắp trong khung kích thích điện. Thiết bị tạo ra dao động tâm linh cuồng nhiệt trong khu vực lân cận, kích thích mọi người ở gần di chuyển và làm việc nhanh hơn. Tuy nhiên, bất kỳ cơn suy sụp tinh thần nào xảy ra với họ chắc chắn sẽ mang tính bạo lực.</FrenzyInducer.description>
+
+  <!-- EN: gray box -->
+  <GrayBox.label>hộp xám</GrayBox.label>
+  <!-- EN: A strange gray container. It is featureless and the surfaces are smooth. The material is not metal, concrete, or any other identifiable material. -->
+  <GrayBox.description>Một chiếc hộp màu xám kỳ lạ. Nó hoàn toàn nhẵn trơn và không có bất kỳ chi tiết đặc trưng nào. Vật liệu chế tạo không phải kim loại, bê tông hay bất kỳ vật liệu nào có thể nhận diện được.</GrayBox.description>
+<!-- EN: door -->
+  <GrayDoor.label>cửa</GrayDoor.label>
+  <!-- EN: A strange gray door. -->
+  <GrayDoor.description>Một cánh cửa màu xám kỳ lạ.</GrayDoor.description>
+  <!-- EN: Choose someone to force this door open. -->
+  <GrayDoor.comps.CompLabyrinthDoor.activateDescString>Chọn một người để dùng sức cạy mở cánh cửa này.</GrayDoor.comps.CompLabyrinthDoor.activateDescString>
+  <!-- EN: Force open... -->
+  <GrayDoor.comps.CompLabyrinthDoor.activateLabelString>Cạy mở cửa...</GrayDoor.comps.CompLabyrinthDoor.activateLabelString>
+  <!-- EN: forcing door open: {1}s -->
+  <GrayDoor.comps.CompLabyrinthDoor.activatingString>đang cạy mở cửa: {1} giây</GrayDoor.comps.CompLabyrinthDoor.activatingString>
+  <!-- EN: forcing door open -->
+  <GrayDoor.comps.CompLabyrinthDoor.activatingStringPending>đang cạy mở cửa</GrayDoor.comps.CompLabyrinthDoor.activatingStringPending>
+  <!-- EN: Choose who should do this -->
+  <GrayDoor.comps.CompLabyrinthDoor.guiLabelString>Chọn người thực hiện</GrayDoor.comps.CompLabyrinthDoor.guiLabelString>
+  <!-- EN: Force this door open -->
+  <GrayDoor.comps.CompLabyrinthDoor.jobString>Cạy mở cánh cửa này</GrayDoor.comps.CompLabyrinthDoor.jobString>
+  <!-- EN: {PAWN_nameDef} has successfully forced the door open. -->
+  <GrayDoor.comps.CompLabyrinthDoor.messageCompletedString>{PAWN_nameDef} đã cạy mở cánh cửa thành công.</GrayDoor.comps.CompLabyrinthDoor.messageCompletedString>
+
+  <!-- EN: gray statue -->
+  <GrayStatueDeadlifeDust.label>tượng xám</GrayStatueDeadlifeDust.label>
+  <!-- EN: A strange, twisted sculpture shaped into a disturbing form. It hums gently with some strange internal energy. -->
+  <GrayStatueDeadlifeDust.description>Một bức tượng điêu khắc kỳ lạ, vặn vẹo mang hình thù gây bất an. Nó khẽ ngân vang một thứ năng lượng bí ẩn nào đó bên trong.</GrayStatueDeadlifeDust.description>
+  <!-- EN: Gray statue activated -->
+  <GrayStatueDeadlifeDust.comps.CompGrayStatueGas.letterLabel>Tượng xám đã kích hoạt</GrayStatueDeadlifeDust.comps.CompGrayStatueGas.letterLabel>
+  <!-- EN: Reacting to {PAWN_nameDef}'s presence, the strange statue has begun to release a cloud of deadlife dust!\n\nThis dust-like substance will settle on nearby corpses and raise them as dangerous shamblers. -->
+  <GrayStatueDeadlifeDust.comps.CompGrayStatueGas.letterText>Phản ứng trước sự hiện diện của {PAWN_nameDef}, bức tượng kỳ lạ đã bắt đầu giải phóng một đám mây bụi gọi xác!\n\nChất dạng bụi này sẽ bám lên các xác chết gần đó và đánh thức chúng dậy thành những thây ma vật vờ nguy hiểm.</GrayStatueDeadlifeDust.comps.CompGrayStatueGas.letterText>
+
+  <!-- EN: gray statue -->
+  <GrayStatueTeleporter.label>tượng xám</GrayStatueTeleporter.label>
+  <!-- EN: A strange, twisted sculpture shaped into a disturbing form. It hums gently with some strange internal energy. -->
+  <GrayStatueTeleporter.description>Một bức tượng điêu khắc kỳ lạ, vặn vẹo mang hình thù gây bất an. Nó khẽ ngân vang một thứ năng lượng bí ẩn nào đó bên trong.</GrayStatueTeleporter.description>
+  <!-- EN: {PAWN_nameDef} teleported -->
+  <GrayStatueTeleporter.comps.CompGrayStatueTeleporter.letterLabel>{PAWN_nameDef} đã bị dịch chuyển</GrayStatueTeleporter.comps.CompGrayStatueTeleporter.letterLabel>
+  <!-- EN: After approaching the strange statue, {PAWN_nameDef} blinked and found {PAWN_objective}self transported to a new location. -->
+  <GrayStatueTeleporter.comps.CompGrayStatueTeleporter.letterText>Sau khi tiến lại gần bức tượng kỳ lạ, {PAWN_nameDef} chớp mắt một cái và thấy {PAWN_objective} đã bị dịch chuyển tới một vị trí mới.</GrayStatueTeleporter.comps.CompGrayStatueTeleporter.letterText>
+
+  <!-- EN: wall -->
+  <GrayWall.label>tường</GrayWall.label>
+  <!-- EN: An impassable gray wall. -->
+  <GrayWall.description>Một bức tường xám không thể đi xuyên qua.</GrayWall.description>
+
+  <!-- EN: tactical turret gun -->
+  <Gun_TacticalTurret.label>súng tháp pháo chiến thuật</Gun_TacticalTurret.label>
+  <!-- EN: A simple automatic gun made to be mounted on a turret. -->
+  <Gun_TacticalTurret.description>Một khẩu súng tự động đơn giản được chế tạo để gắn lên tháp pháo.</Gun_TacticalTurret.description>
+  <!-- EN: tactical turret gun -->
+  <Gun_TacticalTurret.verbs.Verb_Shoot.label>súng tháp pháo chiến thuật</Gun_TacticalTurret.verbs.Verb_Shoot.label>
+
+  <!-- EN: holding platform -->
+  <HoldingPlatform.label>bệ giam giữ thực thể</HoldingPlatform.label>
+  <!-- EN: A platform for holding dangerous entities. The corners have eyelets where strong chains can be attached.\n\nDowned entities can be captured and secured on a holding platform, where they can be studied for Anomaly knowledge. Increase containment strength by building strong walls and doors, and other special containment devices. -->
+  <HoldingPlatform.description>Một chiếc bệ dùng để giam giữ các thực thể nguy hiểm. Các góc bệ có khoen móc để gắn xích sắt chắc chắn.\n\nNhững thực thể bị đánh gục có thể bị bắt giữ và cố định trên bệ giam giữ thực thể, nơi chúng được nghiên cứu để thu thập kiến thức dị thường. Hãy gia tăng độ kiên cố giam giữ bằng cách xây tường và cửa vững chắc cùng các thiết bị giam giữ đặc biệt khác.</HoldingPlatform.description>
+
+  <!-- EN: holding spot -->
+  <HoldingSpot.label>điểm giam giữ tạm</HoldingSpot.label>
+  <!-- EN: A spot for holding dangerous entities. Not as good as a steel holding platform, but a lot better than nothing.\n\nDowned entities can be secured at a holding spot where they can be studied. Increase containment strength by building strong walls and doors, and other special containment devices. -->
+  <HoldingSpot.description>Một vị trí dùng để giam giữ các thực thể nguy hiểm. Tuy không tốt bằng bệ giam giữ thực thể bằng thép, nhưng còn tốt hơn nhiều so với việc không có gì.\n\nNhững thực thể bị đánh gục có thể được cố định tại điểm giam giữ tạm để phục vụ nghiên cứu. Hãy gia tăng độ kiên cố giam giữ bằng cách xây tường và cửa vững chắc cùng các thiết bị giam giữ đặc biệt khác.</HoldingSpot.description>
+
+  <!-- EN: noctolith -->
+  <Noctolith.label>trụ đá bóng đêm</Noctolith.label>
+  <!-- EN: A twisted pillar of jagged blade-like structures made of dark, oily metal. It pulses with energy, powered by dark archotechnology at its core.\n\nIf you destroy the pillar, you can recover a shard of dark archotech. -->
+  <Noctolith.description>Một cột trụ xoắn vặn cấu thành từ những kết cấu sắc nhọn như lưỡi đao làm bằng kim loại tối màu bóng dầu. Nó phát xung năng lượng, vận hành bằng công nghệ Archotech hắc ám bên trong lõi.\n\nNếu bạn phá hủy cột trụ này, bạn có thể thu hồi một mảnh Archotech hắc ám.</Noctolith.description>
+  <!-- EN: Contains: Unknown\nDestroy noctoliths to end the unnatural darkness. -->
+  <Noctolith.comps.CompInspectString.inspectString>Chứa: Không rõ\nHãy phá hủy các trụ đá bóng đêm để chấm dứt bóng tối dị thường.</Noctolith.comps.CompInspectString.inspectString>
+
+  <!-- EN: pit burrow -->
+  <PitBurrow.label>hố hang</PitBurrow.label>
+  <!-- EN: A small hole connecting to some unseen cave network deep under the surface. The walls are too steep to climb. It is inherently unstable and will collapse after some time. -->
+  <PitBurrow.description>Một cái hố nhỏ thông với mạng lưới hang động khuất tầm mắt nằm sâu dưới mặt đất. Thành hố quá dốc để trèo lên. Nó vốn dĩ bất ổn định và sẽ sụp đổ sau một thời gian.</PitBurrow.description>
+
+  <!-- EN: underground emergence -->
+  <PitBurrowSpawner.label>điểm trồi lên từ lòng đất</PitBurrowSpawner.label>
+  <!-- EN: Something is emerging from the ground here. -->
+  <PitBurrowSpawner.description>Có thứ gì đó đang trồi lên từ lòng đất tại đây.</PitBurrowSpawner.description>
+
+  <!-- EN: pit gate -->
+  <PitGate.label>cổng vực sâu</PitGate.label>
+  <!-- EN: A massive, foreboding hole that connects the surface with a dark network of underground caves. It is possible to climb down into the caverns below. -->
+  <PitGate.description>Một hố sâu khổng lồ đầy điềm gở nối liền mặt đất với mạng lưới hang động tăm tối dưới lòng đất. Có thể trèo xuống các hang động bên dưới.</PitGate.description>
+  <!-- EN: Fleshbeast lair -->
+  <PitGate.portal.enteredLetterLabel>Hang ổ quái thú thịt</PitGate.portal.enteredLetterLabel>
+  <!-- EN: In the depths of the pit gate, you have discovered a massive cavern system infested with fleshbeasts.\n\nThe cavern system is clogged with masses of living flesh that block your progress. Attack the fleshmass to destroy it.\n\nThe entire cavern system seems unstable. If you find what lies behind the fleshmass, you may be able to collapse the tunnels and close the pit gate. -->
+  <PitGate.portal.enteredLetterText>Dưới tầng sâu của cổng vực sâu, bạn phát hiện một hệ thống hang động khổng lồ đầy rẫy quái thú thịt.\n\nNhững mảng khối thịt sống đang bịt kín lối đi và cản đường bạn. Hãy tấn công để phá hủy chúng.\n\nToàn bộ hang động có vẻ rất bất ổn định. Nếu tìm ra thứ ẩn giấu phía sau lớp khối thịt, bạn có thể làm sập các đường hầm và đóng kín cổng vực sâu.</PitGate.portal.enteredLetterText>
+
+  <!-- EN: pit gate exit -->
+  <PitGateExit.label>lối ra cổng vực sâu</PitGateExit.label>
+  <!-- EN: A rope line which links to the surface above. -->
+  <PitGateExit.description>Một đường dây thừng nối lên mặt đất bên trên.</PitGateExit.description>
+
+  <!-- EN: underground emergence -->
+  <PitGateSpawner.label>điểm trồi lên từ lòng đất</PitGateSpawner.label>
+  <!-- EN: Something is emerging from the ground here. -->
+  <PitGateSpawner.description>Có thứ gì đó đang trồi lên từ lòng đất tại đây.</PitGateSpawner.description>
+  <!-- EN: Pit gate opened -->
+  <PitGateSpawner.building.groundSpawnerLetterLabel>Cổng vực sâu đã mở</PitGateSpawner.building.groundSpawnerLetterLabel>
+  <!-- EN: The shifting terrain has fallen into the depths below, forming a massive hole.\n\nThis pit gate will remain open until you collapse its entrance. Explore the pit gate to find a way to collapse it from underneath and to find useful items in the undercaves. -->
+  <PitGateSpawner.building.groundSpawnerLetterText>Mặt đất dịch chuyển đã sụt lún xuống tầng sâu bên dưới, tạo thành một cái hố khổng lồ.\n\nCổng vực sâu này sẽ tiếp tục mở cho đến khi bạn làm sập lối vào của nó. Hãy thám hiểm cổng vực sâu để tìm cách đánh sập nó từ bên dưới và tìm kiếm các vật phẩm hữu ích trong hang sâu lòng đất.</PitGateSpawner.building.groundSpawnerLetterText>
+<!-- EN: proximity detector -->
+  <ProximityDetector.label>cảm biến phát hiện tiếp cận</ProximityDetector.label>
+  <!-- EN: A scanner capable of detecting invisible creatures. The device raises an alarm when it detects the presence of psychically invisible biosignatures within its radius. -->
+  <ProximityDetector.description>Một máy quét có khả năng phát hiện các sinh vật tàng hình. Thiết bị sẽ phát báo động khi phát hiện sự hiện diện của các dấu ấn sinh học tàng hình tâm linh trong bán kính hoạt động của nó.</ProximityDetector.description>
+
+  <!-- EN: sand cube sculpture -->
+  <SandCubeSculpture.label>tượng khối lập phương bằng cát</SandCubeSculpture.label>
+  <!-- EN: A hastily constructed sculpture resembling a cube. -->
+  <SandCubeSculpture.description>Một bức tượng hình khối lập phương được dựng vội.</SandCubeSculpture.description>
+
+  <!-- EN: scrap cube sculpture -->
+  <ScrapCubeSculpture.label>tượng khối lập phương bằng phế liệu</ScrapCubeSculpture.label>
+  <!-- EN: A hastily constructed sculpture resembling a cube. -->
+  <ScrapCubeSculpture.description>Một bức tượng hình khối lập phương được dựng vội.</ScrapCubeSculpture.description>
+
+  <!-- EN: security door -->
+  <SecurityDoor.label>cửa an ninh</SecurityDoor.label>
+  <!-- EN: A heavily reinforced door. It is slow to open and requires electricity, but is very strong. It's a good choice if you want to keep something dangerous out - or in. The door requires walls on either side to function. -->
+  <SecurityDoor.description>Một cánh cửa được gia cố hạng nặng. Nó đóng mở chậm và cần điện năng, nhưng lại cực kỳ kiên cố. Đây là lựa chọn tuyệt vời nếu bạn muốn ngăn thứ gì đó nguy hiểm ở bên ngoài - hoặc nhốt chặt nó ở bên trong. Cánh cửa đòi hỏi phải có tường ở hai bên để hoạt động.</SecurityDoor.description>
+
+  <!-- EN: shard inhibitor -->
+  <ShardInhibitor.label>bộ ức chế mảnh vỡ</ShardInhibitor.label>
+  <!-- EN: A shard of dark archotechnology that resonates with psychic energy, increasing the containment strength of any holding platform or spot within its radius.\n\nThe effect does not stack. -->
+  <ShardInhibitor.description>Một mảnh vỡ của công nghệ Archotech hắc ám cộng hưởng với năng lượng tâm linh, giúp tăng độ kiên cố giam giữ của bất kỳ bệ giam giữ thực thể hay điểm giam giữ tạm nào nằm trong bán kính ảnh hưởng của nó.\n\nHiệu ứng này không cộng dồn.</ShardInhibitor.description>
+
+  <!-- EN: sleep suppressor -->
+  <SleepSuppressor.label>máy ức chế giấc ngủ</SleepSuppressor.label>
+  <!-- EN: A scavenged archotech shard mounted in an electrical control frame. The device creates a psychic pulsation in the local area which alters the brain chemistry of those nearby, halting the buildup of fatigue toxins and removing the need for sleep. However, it also irritates anyone nearby. -->
+  <SleepSuppressor.description>Một mảnh vỡ Archotech thu nhặt được lắp trong khung điều khiển điện tử. Thiết bị tạo ra xung động tâm linh trong khu vực lân cận, làm thay đổi hóa chất não bộ của những người ở gần, ngăn chặn sự tích tụ độc tố gây mệt mỏi và loại bỏ nhu cầu ngủ. Tuy nhiên, nó cũng gây khó chịu cho bất kỳ ai ở gần.</SleepSuppressor.description>
+
+  <!-- EN: stone cube sculpture -->
+  <StoneCubeSculpture.label>tượng khối lập phương bằng đá</StoneCubeSculpture.label>
+  <!-- EN: A hastily constructed sculpture resembling a cube. -->
+  <StoneCubeSculpture.description>Một bức tượng hình khối lập phương được dựng vội.</StoneCubeSculpture.description>
+
+  <!-- EN: IED deadlife trap -->
+  <TrapIED_Deadlife.label>bẫy nổ tự chế bụi gọi xác</TrapIED_Deadlife.label>
+  <!-- EN: A pair of deadlife shells connected to a trigger which detonates on touch or bullet impact. Since it is hidden in the surrounding terrain, it cannot be placed adjacent to other traps. Animals can sense these when calm.\n\nThe trap needs corpses nearby to be raised by the deadlife dust. -->
+  <TrapIED_Deadlife.description>Một cặp đạn cối bụi gọi xác được nối với bộ kích hoạt sẽ phát nổ khi chạm phải hoặc bị đạn bắn trúng. Vì được ngụy trang ẩn vào địa hình xung quanh, nó không thể đặt sát cạnh các bẫy khác. Động vật có thể cảm nhận được những chiếc bẫy này khi ở trạng thái bình tĩnh.\n\nCái bẫy này cần có xác chết ở gần để bụi gọi xác đánh thức chúng dậy.</TrapIED_Deadlife.description>
+
+  <!-- EN: tactical turret -->
+  <Turret_TacticalTurret.label>tháp pháo chiến thuật</Turret_TacticalTurret.label>
+  <!-- EN: A short-range turret. It will stop functioning once its battery runs out. If damaged sufficiently, it may explode. -->
+  <Turret_TacticalTurret.description>Một tháp pháo tầm ngắn. Nó sẽ ngừng hoạt động khi pin cạn kiệt. Nếu bị hư hại đủ nhiều, nó có thể phát nổ.</Turret_TacticalTurret.description>
+  <!-- EN: Battery power -->
+  <Turret_TacticalTurret.comps.CompMechPowerCell.labelOverride>Nguồn pin</Turret_TacticalTurret.comps.CompMechPowerCell.labelOverride>
+  <!-- EN: This turret has a limited battery life. Once it runs out, it will stop working entirely. -->
+  <Turret_TacticalTurret.comps.CompMechPowerCell.tooltipOverride>Tháp pháo này có thời lượng pin hạn chế. Một khi cạn kiệt, nó sẽ ngừng hoạt động hoàn toàn.</Turret_TacticalTurret.comps.CompMechPowerCell.tooltipOverride>
+  
+</LanguageData>

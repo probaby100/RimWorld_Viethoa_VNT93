@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+<!-- EN: resurrect heavy mechanoid -->
+  <ResurrectHeavyMech.label>hồi sinh cơ giới hạng nặng</ResurrectHeavyMech.label>
+  <!-- EN: Resurrect a friendly mechanoid of the heavy weight class. So long as the mechanoid's body is not completely destroyed, it can be resurrected. -->
+  <ResurrectHeavyMech.description>Hồi sinh một đơn vị cơ giới thân thiện thuộc phân hạng nặng. Miễn là thân thể của đơn vị cơ giới chưa bị phá hủy hoàn toàn, nó đều có thể được hồi sinh.</ResurrectHeavyMech.description>
+  <!-- EN: Resurrecting mech. -->
+  <ResurrectHeavyMech.jobString>Đang hồi sinh cơ giới.</ResurrectHeavyMech.jobString>
+
+  <!-- EN: resurrect light mechanoid -->
+  <ResurrectLightMech.label>hồi sinh cơ giới hạng nhẹ</ResurrectLightMech.label>
+  <!-- EN: Resurrect a friendly mechanoid of the light weight class. So long as the mechanoid's body is not completely destroyed, it can be resurrected. -->
+  <ResurrectLightMech.description>Hồi sinh một đơn vị cơ giới thân thiện thuộc phân hạng nhẹ. Miễn là thân thể của đơn vị cơ giới chưa bị phá hủy hoàn toàn, nó đều có thể được hồi sinh.</ResurrectLightMech.description>
+  <!-- EN: Resurrecting mech. -->
+  <ResurrectLightMech.jobString>Đang hồi sinh cơ giới.</ResurrectLightMech.jobString>
+
+  <!-- EN: resurrect medium mechanoid -->
+  <ResurrectMediumMech.label>hồi sinh cơ giới hạng trung</ResurrectMediumMech.label>
+  <!-- EN: Resurrect a friendly mechanoid of the medium weight class. So long as the mechanoid's body is not completely destroyed, it can be resurrected. -->
+  <ResurrectMediumMech.description>Hồi sinh một đơn vị cơ giới thân thiện thuộc phân hạng trung. Miễn là thân thể của đơn vị cơ giới chưa bị phá hủy hoàn toàn, nó đều có thể được hồi sinh.</ResurrectMediumMech.description>
+  <!-- EN: Resurrecting mech. -->
+  <ResurrectMediumMech.jobString>Đang hồi sinh cơ giới.</ResurrectMediumMech.jobString>
+
+  <!-- EN: resurrect ultraheavy mechanoid -->
+  <ResurrectUltraheavyMech.label>hồi sinh cơ giới hạng siêu nặng</ResurrectUltraheavyMech.label>
+  <!-- EN: Resurrect a friendly mechanoid of the ultraheavy weight class. So long as the mechanoid's body is not completely destroyed, it can be resurrected. -->
+  <ResurrectUltraheavyMech.description>Hồi sinh một đơn vị cơ giới thân thiện thuộc phân hạng siêu nặng. Miễn là thân thể của đơn vị cơ giới chưa bị phá hủy hoàn toàn, nó đều có thể được hồi sinh.</ResurrectUltraheavyMech.description>
+  <!-- EN: Resurrecting mech. -->
+  <ResurrectUltraheavyMech.jobString>Đang hồi sinh cơ giới.</ResurrectUltraheavyMech.jobString>
+  
+</LanguageData>

@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+<!-- EN: biosculpter pleasure cycle -->
+  <BiosculpterPleasure.stages.biosculpter_pleasure_cycle.label>chu trình khoái cảm buồng tái tạo sinh học</BiosculpterPleasure.stages.biosculpter_pleasure_cycle.label>
+  <!-- EN: Every part of me is somehow better at feeling good. -->
+  <BiosculpterPleasure.stages.biosculpter_pleasure_cycle.description>Mọi bộ phận trên cơ thể tôi bằng cách nào đó đều cảm nhận sự dễ chịu tốt hơn hẳn.</BiosculpterPleasure.stages.biosculpter_pleasure_cycle.description>
+  
+  <!-- EN: Gauranlen death -->
+  <ConnectedTreeDied.stages.Gauranlen_death.label>Cây cộng sinh Gauranlen chết</ConnectedTreeDied.stages.Gauranlen_death.label>
+  <!-- EN: My tree... its calming presence became pure pain, then went silent. Its suffering echoes in my mind... -->
+  <ConnectedTreeDied.stages.Gauranlen_death.description>Cây của tôi... sự hiện diện êm dịu của nó hóa thành nỗi đau thuần khiết, rồi lịm tắt hoàn toàn. Nỗi đau đớn của nó vẫn vang vọng trong tâm trí tôi...</ConnectedTreeDied.stages.Gauranlen_death.description>
+  
+  <!-- EN: dryad died -->
+  <DryadDied.stages.dryad_died.label>cá thể Dryad đã chết</DryadDied.stages.dryad_died.label>
+  <!-- EN: My tree's dryad is gone forever. You shall be missed, little one. -->
+  <DryadDied.stages.dryad_died.description>Cá thể Dryad của cây tôi đã biến mất mãi mãi. Ta sẽ nhớ ngươi lắm, sinh linh bé nhỏ.</DryadDied.stages.dryad_died.description>
+  
+  <!-- EN: all relics collected -->
+  <RelicsCollected.stages.all_relics_collected.label>đã thu thập đủ thánh vật</RelicsCollected.stages.all_relics_collected.label>
+  <!-- EN: We found all of our sacred relics! -->
+  <RelicsCollected.stages.all_relics_collected.description>Chúng ta đã tìm thấy tất cả các thánh vật thiêng liêng của mình!</RelicsCollected.stages.all_relics_collected.description>
+  
+  <!-- EN: shared room with slave -->
+  <SleptInRoomWithSlave.stages.shared_room_with_slave.label>chung phòng với nô lệ</SleptInRoomWithSlave.stages.shared_room_with_slave.label>
+  <!-- EN: I had to sleep in the same room as a slave. -->
+  <SleptInRoomWithSlave.stages.shared_room_with_slave.description>Tôi đã phải ngủ cùng phòng với một nô lệ.</SleptInRoomWithSlave.stages.shared_room_with_slave.description>
+  
+  <!-- EN: was enslaved -->
+  <WasEnslaved.stages.was_enslaved.label>từng bị bắt làm nô lệ</WasEnslaved.stages.was_enslaved.label>
+  <!-- EN: They kept me as a slave. They forced me to suffer! -->
+  <WasEnslaved.stages.was_enslaved.description>Chúng đã giam giữ tôi làm nô lệ. Chúng ép tôi phải chịu đựng thống khổ!</WasEnslaved.stages.was_enslaved.description>
+  
+</LanguageData>

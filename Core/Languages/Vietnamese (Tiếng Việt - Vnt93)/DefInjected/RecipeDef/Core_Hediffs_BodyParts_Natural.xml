@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+<!-- EN: install heart -->
+  <InstallNaturalHeart.label>cấy ghép tim</InstallNaturalHeart.label>
+  <!-- EN: Install a biological heart. -->
+  <InstallNaturalHeart.description>Cấy ghép một trái tim sinh học.</InstallNaturalHeart.description>
+  <!-- EN: Installing heart. -->
+  <InstallNaturalHeart.jobString>Đang cấy ghép tim.</InstallNaturalHeart.jobString>
+
+  <!-- EN: install kidney -->
+  <InstallNaturalKidney.label>cấy ghép thận</InstallNaturalKidney.label>
+  <!-- EN: Install a biological kidney. -->
+  <InstallNaturalKidney.description>Cấy ghép một quả thận sinh học.</InstallNaturalKidney.description>
+  <!-- EN: Installing kidney. -->
+  <InstallNaturalKidney.jobString>Đang cấy ghép thận.</InstallNaturalKidney.jobString>
+
+  <!-- EN: install liver -->
+  <InstallNaturalLiver.label>cấy ghép gan</InstallNaturalLiver.label>
+  <!-- EN: Install a biological liver. -->
+  <InstallNaturalLiver.description>Cấy ghép một lá gan sinh học.</InstallNaturalLiver.description>
+  <!-- EN: Installing liver. -->
+  <InstallNaturalLiver.jobString>Đang cấy ghép gan.</InstallNaturalLiver.jobString>
+
+  <!-- EN: install lung -->
+  <InstallNaturalLung.label>cấy ghép phổi</InstallNaturalLung.label>
+  <!-- EN: Install a lung. -->
+  <InstallNaturalLung.description>Cấy ghép một lá phổi.</InstallNaturalLung.description>
+  <!-- EN: Installing lung. -->
+  <InstallNaturalLung.jobString>Đang cấy ghép phổi.</InstallNaturalLung.jobString>
+  
+</LanguageData>

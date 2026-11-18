@@ -1,0 +1,916 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+<!-- EN: advanced psychic rituals -->
+  <AdvancedPsychicRituals.label>nghi lễ tâm linh hắc ám nâng cao</AdvancedPsychicRituals.label>
+  <!-- EN: Perform advanced psychic rituals. -->
+  <AdvancedPsychicRituals.description>Thực hiện các nghi lễ tâm linh hắc ám cấp cao.</AdvancedPsychicRituals.description>
+  <!-- EN:
+    <li>subject->advanced psychic rituals</li>
+    <li>subject_story->was brought into a cult circle</li>
+    <li>subject_story->encountered an exiled cult master, who happily boasted about his secrets</li>
+    <li>subject_story->deepened [ANYPAWN_possessive] understanding of ritual sacrifice</li>
+    <li>subject_story->was appointed professor of psychic history at the University of Ix</li>
+    <li>subject_gerund->performing advanced psychic rituals</li>
+  -->
+  <AdvancedPsychicRituals.generalRules.rulesStrings>
+    <li>subject->nghi lễ tâm linh hắc ám nâng cao</li>
+    <li>subject_story->đã được đưa vào một nhóm dị giáo kín</li>
+    <li>subject_story->đã tình cờ gặp một giáo chủ dị giáo bị lưu đày, kẻ luôn hả hê khoe khoang về những bí mật của mình</li>
+    <li>subject_story->đã đào sâu vốn hiểu biết [ANYPAWN_possessive] về nghi thức hiến tế</li>
+    <li>subject_story->đã được bổ nhiệm làm giáo sư lịch sử tâm linh tại Đại học Ix</li>
+    <li>subject_gerund->thực hiện các nghi lễ tâm linh hắc ám nâng cao</li>
+  </AdvancedPsychicRituals.generalRules.rulesStrings>
+
+  <!-- EN: atmospheric heater -->
+  <AtmosphericHeater.label>máy sưởi khí quyển</AtmosphericHeater.label>
+  <!-- EN: Build bioferrite-powered heaters that produce enough heat to warm an entire region. -->
+  <AtmosphericHeater.description>Xây dựng máy sưởi chạy bằng sắt sinh học tạo ra đủ nhiệt lượng để sưởi ấm cả một khu vực rộng lớn.</AtmosphericHeater.description>
+  <!-- EN:
+    <li>subject->bioferrite heating</li>
+    <li>subject_story->upgraded archaic geothermal plants</li>
+    <li>subject_story->studied the heat output of biometals</li>
+    <li>subject_story->researched the impossible capacity of archotech energy storage</li>
+    <li>subject_story->examined the hypocaust systems on densely occupied iceworlds</li>
+    <li>subject_gerund->heating with bioferrite</li>
+    <li>subject_gerund->constructing bioferrite-fueled heaters</li>
+  -->
+  <AtmosphericHeater.generalRules.rulesStrings>
+    <li>subject->sưởi ấm bằng sắt sinh học</li>
+    <li>subject_story->đã nâng cấp các nhà máy địa nhiệt cổ xưa</li>
+    <li>subject_story->đã nghiên cứu sản lượng tỏa nhiệt của kim loại sinh học</li>
+    <li>subject_story->đã nghiên cứu dung lượng lưu trữ năng lượng tưởng chừng bất khả thi của công nghệ Archotech</li>
+    <li>subject_story->đã khảo sát các hệ thống sưởi ngầm dưới sàn trên những thế giới băng giá đông dân cư</li>
+    <li>subject_gerund->sưởi ấm bằng sắt sinh học</li>
+    <li>subject_gerund->xây dựng máy sưởi chạy bằng sắt sinh học</li>
+  </AtmosphericHeater.generalRules.rulesStrings>
+
+  <!-- EN: void provocation -->
+  <BasicPsychicRituals.label>khiêu khích hư không</BasicPsychicRituals.label>
+  <!-- EN: Build a psychic ritual spot and perform psychic rituals. Use the void provocation ritual to discover new entities. -->
+  <BasicPsychicRituals.description>Xây dựng điểm cử hành nghi lễ tâm linh hắc ám và thực hiện các nghi lễ tâm linh hắc ám. Dùng nghi lễ khiêu khích hư không để khám phá thêm các thực thể mới.</BasicPsychicRituals.description>
+  <!-- EN:
+    <li>subject->psychic rituals</li>
+    <li>subject_story->studied the rituals of Horax cultists</li>
+    <li>subject_story->reconstructed primitive altars</li>
+    <li>subject_story->established the basics of psychic communication</li>
+    <li>subject_story->watched a failed void provocation ritual on a deathworld</li>
+    <li>subject_story->communed with an archotech shard atop a desert pillar</li>
+    <li>subject_gerund->conducting psychic rituals</li>
+    <li>subject_gerund->establishing ritual spots</li>
+    <li>subject_gerund->provoking void entities</li>
+  -->
+  <BasicPsychicRituals.generalRules.rulesStrings>
+    <li>subject->nghi lễ tâm linh hắc ám</li>
+    <li>subject_story->đã nghiên cứu các nghi thức của tín đồ giáo phái Horax</li>
+    <li>subject_story->đã phục dựng những bệ tế nguyên thủy</li>
+    <li>subject_story->đã đặt nền móng cho những kiến thức cơ bản về giao tiếp tâm linh</li>
+    <li>subject_story->đã chứng kiến một nghi lễ khiêu khích hư không thất bại trên một thế giới chết chóc</li>
+    <li>subject_story->đã giao cảm với một mảnh vỡ Archotech trên đỉnh một cột đá giữa sa mạc</li>
+    <li>subject_gerund->cử hành nghi lễ tâm linh hắc ám</li>
+    <li>subject_gerund->lập các điểm cử hành nghi lễ</li>
+    <li>subject_gerund->khiêu khích các thực thể hư không</li>
+  </BasicPsychicRituals.generalRules.rulesStrings>
+
+  <!-- EN: bioferrite extraction -->
+  <BioferriteExtraction.label>chiết xuất sắt sinh học</BioferriteExtraction.label>
+  <!-- EN: Extract bioferrite directly from captured entities. Use it to craft weapons and apparel at a crafting spot or bioferrite shaper. -->
+  <BioferriteExtraction.description>Chiết xuất sắt sinh học trực tiếp từ các thực thể bị bắt giữ. Dùng nó để chế tạo vũ khí và trang phục tại điểm chế tác thủ công hoặc bàn tạo hình sắt sinh học.</BioferriteExtraction.description>
+  <!-- EN:
+    <li>subject->bioferrite extraction</li>
+    <li>subject_story->extracted an organic compound from a rapidly mutating flesh sample</li>
+    <li>subject_story->stripped and boiled the flesh of a harbinger tree</li>
+    <li>subject_story->investigated reports of an archotech phenomenon</li>
+    <li>subject_story->discovered a novel organic metal</li>
+    <li>subject_gerund->extracting bioferrite</li>
+  -->
+  <BioferriteExtraction.generalRules.rulesStrings>
+    <li>subject->chiết xuất sắt sinh học</li>
+    <li>subject_story->đã chiết xuất một hợp chất hữu cơ từ một mẫu thịt đang đột biến nhanh chóng</li>
+    <li>subject_story->đã lột và đun sôi phần thịt của một cây ăn xác</li>
+    <li>subject_story->đã điều tra các báo cáo về một hiện tượng Archotech</li>
+    <li>subject_story->đã phát hiện ra một loại kim loại hữu cơ hoàn toàn mới</li>
+    <li>subject_gerund->chiết xuất sắt sinh học</li>
+  </BioferriteExtraction.generalRules.rulesStrings>
+<!-- EN: bioferrite generator -->
+  <BioferriteGenerator.label>máy phát điện sắt sinh học</BioferriteGenerator.label>
+  <!-- EN: Build power generators that burn bioferrite as a fuel. -->
+  <BioferriteGenerator.description>Xây dựng máy phát điện đốt sắt sinh học làm nhiên liệu.</BioferriteGenerator.description>
+  <!-- EN:
+    <li>subject->bioferrite power generation</li>
+    <li>subject_story->was trained in the use of innovative power sources</li>
+    <li>subject_story->explored the use of metal- and fiber-based fuels</li>
+    <li>subject_story->discovered a love of fire and things that burn</li>
+    <li>subject_story->worked as a technician, maintaining orbital energy systems</li>
+    <li>subject_story->rendered the wildlife of a system down for fuel</li>
+    <li>subject_gerund->constructing bioferrite-powered generators</li>
+    <li>subject_gerund->powering generators using bioferrite</li>
+  -->
+  <BioferriteGenerator.generalRules.rulesStrings>
+    <li>subject->phát điện bằng sắt sinh học</li>
+    <li>subject_story->từng được đào tạo về cách sử dụng các nguồn năng lượng đổi mới</li>
+    <li>subject_story->đã khám phá việc sử dụng nhiên liệu gốc kim loại và sợi</li>
+    <li>subject_story->đã phát hiện ra niềm đam mê của mình với lửa và những thứ cháy được</li>
+    <li>subject_story->từng làm kỹ thuật viên bảo trì các hệ thống năng lượng trên quỹ đạo</li>
+    <li>subject_story->đã nấu chiết động vật hoang dã của cả một hệ sao để làm nhiên liệu</li>
+    <li>subject_gerund->xây dựng máy phát điện chạy bằng sắt sinh học</li>
+    <li>subject_gerund->vận hành máy phát điện bằng sắt sinh học</li>
+  </BioferriteGenerator.generalRules.rulesStrings>
+
+  <!-- EN: bioferrite harvester -->
+  <BioferriteHarvesting.label>máy thu hoạch sắt sinh học</BioferriteHarvesting.label>
+  <!-- EN: Build bioferrite harvesters that automatically extract bioferrite from captured entities. Produces more bioferrite than manual extraction. -->
+  <BioferriteHarvesting.description>Xây dựng máy thu hoạch sắt sinh học tự động chiết xuất sắt sinh học từ các thực thể bị bắt giữ. Sản lượng sắt sinh học thu được nhiều hơn so với chiết xuất thủ công.</BioferriteHarvesting.description>
+  <!-- EN:
+    <li>subject->bioferrite</li>
+    <li>subject_story->investigated an exotic metal-like fibrous substance</li>
+    <li>subject_story->vivisected a ghoulish corpse</li>
+    <li>subject_story->discovered a cache of organic metals</li>
+    <li>subject_story->observed strange metal-infested wildlife</li>
+    <li>subject_gerund->harvesting bioferrite</li>
+  -->
+  <BioferriteHarvesting.generalRules.rulesStrings>
+    <li>subject->sắt sinh học</li>
+    <li>subject_story->đã điều tra một chất sợi giống kim loại kỳ lạ</li>
+    <li>subject_story->đã giải phẫu sống một thi thể ghê rợn</li>
+    <li>subject_story->đã phát hiện một kho kim loại hữu cơ ẩn giấu</li>
+    <li>subject_story->đã quan sát những loài động vật hoang dã kỳ quái bị nhiễm kim loại</li>
+    <li>subject_gerund->thu hoạch sắt sinh học</li>
+  </BioferriteHarvesting.generalRules.rulesStrings>
+
+  <!-- EN: bioferrite weaponry -->
+  <BioferriteIgnition.label>vũ khí sắt sinh học</BioferriteIgnition.label>
+  <!-- EN: Create advanced weapons that use bioferrite as a fuel source. -->
+  <BioferriteIgnition.description>Chế tạo các loại vũ khí tiên tiến sử dụng sắt sinh học làm nguồn nhiên liệu.</BioferriteIgnition.description>
+  <!-- EN:
+    <li>subject->bioferrite combustion</li>
+    <li>subject->bioferrite weaponry</li>
+    <li>subject_story->worked for an extraction rig on an archotech asteroid</li>
+    <li>subject_story->researched the combustion points of exotic materials</li>
+    <li>subject_story->joined the research arm of a milword weapons corp</li>
+    <li>subject_story->cleared biomines in an archotech desert</li>
+    <li>subject_gerund->building bioferrite-based weapons</li>
+  -->
+  <BioferriteIgnition.generalRules.rulesStrings>
+    <li>subject->đốt cháy sắt sinh học</li>
+    <li>subject->vũ khí sắt sinh học</li>
+    <li>subject_story->từng làm việc cho một giàn khai thác trên tiểu hành tinh Archotech</li>
+    <li>subject_story->đã nghiên cứu điểm bốc cháy của các vật liệu ngoại lai</li>
+    <li>subject_story->đã gia nhập nhánh nghiên cứu của một tập đoàn vũ khí thế giới quân sự</li>
+    <li>subject_story->đã tháo gỡ mìn sinh học trên một sa mạc Archotech</li>
+    <li>subject_gerund->chế tạo vũ khí dùng sắt sinh học</li>
+  </BioferriteIgnition.generalRules.rulesStrings>
+
+  <!-- EN: bioferrite shaping -->
+  <BioferriteShaping.label>tạo hình sắt sinh học</BioferriteShaping.label>
+  <!-- EN: Shape and re-form bioferrite into useful tools, weapons, flooring, and more. -->
+  <BioferriteShaping.description>Tạo hình và tái chế sắt sinh học thành các công cụ, vũ khí, sàn nhà hữu ích cùng nhiều thứ khác.</BioferriteShaping.description>
+  <!-- EN:
+    <li>subject->bioferrite shaping</li>
+    <li>subject_story->learned unique techniques for molding and sculpting</li>
+    <li>subject_story->trained in heat-shaping</li>
+    <li>subject_story->worked in an exotic materials foundry</li>
+    <li>subject_story->aided an archotech materials scientist </li>
+    <li>subject_story->studied the formation of archotech artefacts</li>
+    <li>subject_gerund->shaping bioferrite</li>
+  -->
+  <BioferriteShaping.generalRules.rulesStrings>
+    <li>subject->tạo hình sắt sinh học</li>
+    <li>subject_story->đã học các kỹ thuật đúc khuôn và điêu khắc độc đáo</li>
+    <li>subject_story->từng được đào tạo về tạo hình bằng nhiệt</li>
+    <li>subject_story->từng làm việc trong một xưởng đúc vật liệu ngoại lai</li>
+    <li>subject_story->đã phụ tá cho một nhà khoa học vật liệu Archotech</li>
+    <li>subject_story->đã nghiên cứu quá trình hình thành các cổ vật Archotech</li>
+    <li>subject_gerund->tạo hình sắt sinh học</li>
+  </BioferriteShaping.generalRules.rulesStrings>
+<!-- EN: bliss lobotomy -->
+  <BlissLobotomy.label>cắt thùy não an lạc</BlissLobotomy.label>
+  <!-- EN: Perform a surgery that lobotomizes a person, making them happier while rendering them incapable of intellectual and skilled labor. -->
+  <BlissLobotomy.description>Thực hiện ca phẫu thuật cắt thùy não một người, giúp họ vui vẻ hạnh phúc hơn nhưng đồng thời khiến họ mất khả năng làm công việc trí óc và lao động đòi hỏi kỹ năng.</BlissLobotomy.description>
+  <!-- EN:
+    <li>subject->lobotomy</li>
+    <li>subject_story->was eventually lobotomized for thought-crimes against the state</li>
+    <li>subject_story->rehabilitated the few survivors of the Eldof experiment</li>
+    <li>subject_story->took an apprenticeship as a brain surgeon and barber</li>
+    <li>subject_gerund->performing lobotomies</li>
+    <li>subject_gerund->excising brain tissue</li>
+  -->
+  <BlissLobotomy.generalRules.rulesStrings>
+    <li>subject->cắt thùy não</li>
+    <li>subject_story->cuối cùng đã bị cắt thùy não vì tội tư tưởng chống lại nhà nước</li>
+    <li>subject_story->đã giúp phục hồi chức năng cho số ít những người sống sót sau thí nghiệm Eldof</li>
+    <li>subject_story->từng theo học việc với tư cách bác sĩ phẫu thuật não kiêm thợ cắt tóc</li>
+    <li>subject_gerund->thực hiện phẫu thuật cắt thùy não</li>
+    <li>subject_gerund->cắt bỏ mô não</li>
+  </BlissLobotomy.generalRules.rulesStrings>
+
+  <!-- EN: blood rain -->
+  <BloodRain.label>mưa máu cuồng nộ</BloodRain.label>
+  <!-- EN: Perform a psychic ritual which causes blood-like psychofluid to fall from the sky. Anyone caught outside will soon be driven into a berserk rage. -->
+  <BloodRain.description>Thực hiện một nghi lễ tâm linh hắc ám khiến chất dịch tâm linh giống như máu đổ xuống từ bầu trời. Bất kỳ ai mắc kẹt ở ngoài trời sẽ sớm rơi vào cơn cuồng loạn hung bạo.</BloodRain.description>
+  <!-- EN:
+    <li>subject->blood rain</li>
+    <li>subject_story->investigated ancient deist myths about organic precipitation</li>
+    <li>subject_story->studied the neural pathways of anger sufferers</li>
+    <li>subject_story->sampled psychofluid flows on the transcendent world of Ix</li>
+    <li>subject_story->was exposed to a psychofluid shower and filled with unmanageable rage</li>
+    <li>subject_gerund->causing it to rain blood</li>
+  -->
+  <BloodRain.generalRules.rulesStrings>
+    <li>subject->mưa máu cuồng nộ</li>
+    <li>subject_story->đã điều tra những huyền thoại cổ xưa về các cơn mưa chất hữu cơ</li>
+    <li>subject_story->đã nghiên cứu các đường dẫn truyền thần kinh ở những người mắc chứng cuồng nộ</li>
+    <li>subject_story->đã lấy mẫu các dòng chảy dịch tâm linh trên thế giới siêu việt Ix</li>
+    <li>subject_story->từng bị dính một cơn mưa dịch tâm linh và tràn ngập cơn thịnh nộ không thể kìm nén</li>
+    <li>subject_gerund->gây ra cơn mưa máu</li>
+  </BloodRain.generalRules.rulesStrings>
+
+  <!-- EN: brainwipe -->
+  <Brainwipe.label>xóa ký ức</Brainwipe.label>
+  <!-- EN: Perform a psychic ritual which erases much of a person's episodic memories. Traumatic events will be forgotten. Resistant prisoners will become easier to recruit. Allows recruiting unwaveringly loyal prisoners. -->
+  <Brainwipe.description>Thực hiện một nghi lễ tâm linh hắc ám giúp xóa sạch phần lớn ký ức sự kiện của một người. Những biến cố đau thương sẽ bị quên lãng. Những tù nhân cứng đầu sẽ trở nên dễ chiêu mộ hơn. Cho phép chiêu mộ cả những tù nhân trung thành tuyệt đối.</Brainwipe.description>
+  <!-- EN:
+    <li>subject->mind erasure</li>
+    <li>subject_story->studied stories of episodic amnesia</li>
+    <li>subject_story->worked in a clinic with brain lesion survivors</li>
+    <li>subject_story->researched the neural pathways of amnesiacs</li>
+    <li>subject_story->managed a brainwashing facility after the Forgotten Wars</li>
+    <li>subject_gerund->wiping a subject's mind</li>
+    <li>subject_gerund->performing a ritual to erase a subject's mind</li>
+  -->
+  <Brainwipe.generalRules.rulesStrings>
+    <li>subject->tẩy xóa tâm trí</li>
+    <li>subject_story->đã nghiên cứu các câu chuyện về chứng mất trí nhớ từng giai đoạn</li>
+    <li>subject_story->từng làm việc trong một phòng khám điều trị cho những người sống sót sau tổn thương não</li>
+    <li>subject_story->đã nghiên cứu các đường dẫn truyền thần kinh của những người mất trí nhớ</li>
+    <li>subject_story->đã quản lý một cơ sở tẩy não sau Chiến Tranh Bị Lãng Quên</li>
+    <li>subject_gerund->tẩy xóa tâm trí của đối tượng</li>
+    <li>subject_gerund->thực hiện nghi lễ xóa sạch tâm trí của đối tượng</li>
+  </Brainwipe.generalRules.rulesStrings>
+
+  <!-- EN: chronophagy -->
+  <Chronophagy.label>nghi lễ hút tuổi trẻ</Chronophagy.label>
+  <!-- EN: Perform a psychic ritual that causes a target to age rapidly. The ritual invoker will become younger in the process. The target will suffer brain damage as a result, which may be lethal for elderly targets. -->
+  <Chronophagy.description>Thực hiện một nghi lễ tâm linh hắc ám khiến mục tiêu bị lão hóa nhanh chóng. Người chủ trì nghi lễ sẽ trở nên trẻ trung hơn trong quá trình này. Hậu quả là mục tiêu sẽ bị tổn thương não, điều có thể gây chết người đối với những mục tiêu cao tuổi.</Chronophagy.description>
+  <!-- EN:
+    <li>subject->chronophagy</li>
+    <li>subject_story->studied age-related degeneration</li>
+    <li>subject_story->destructively replicated healthy structures from one organism to another</li>
+    <li>subject_story->theorized about the various rituals that imbued archotech can enable</li>
+    <li>subject_story->observed wealthy longevity treatments in glitterworld clinics</li>
+    <li>subject_gerund->stealing youth</li>
+    <li>subject_gerund->invoking chronophagy</li>
+    <li>subject_gerund->performing a chronophagy ritual</li>
+  -->
+  <Chronophagy.generalRules.rulesStrings>
+    <li>subject->nghi lễ hút tuổi trẻ</li>
+    <li>subject_story->đã nghiên cứu quá trình thoái hóa liên quan đến tuổi tác</li>
+    <li>subject_story->đã sao chép mang tính hủy hoại các cấu trúc khỏe mạnh từ sinh vật này sang sinh vật khác</li>
+    <li>subject_story->đã xây dựng lý thuyết về nhiều nghi lễ khác nhau mà công nghệ Archotech thấm nhuần có thể kích hoạt</li>
+    <li>subject_story->đã quan sát các liệu pháp kéo dài tuổi thọ đắt đỏ trong những phòng khám trên thế giới hào nhoáng</li>
+    <li>subject_gerund->đánh cắp tuổi xuân</li>
+    <li>subject_gerund->triệu khởi nghi lễ hút tuổi trẻ</li>
+    <li>subject_gerund->thực hiện nghi lễ hút tuổi trẻ</li>
+  </Chronophagy.generalRules.rulesStrings>
+<!-- EN: deadlife dust -->
+  <DeadlifeDust.label>bụi gọi xác</DeadlifeDust.label>
+  <!-- EN: Craft devices that produce clouds of microscopic archites. The archites can reanimate corpses to produce deadly shamblers that will only attack your enemies. -->
+  <DeadlifeDust.description>Chế tạo các thiết bị tạo ra những đám mây hạt nano Archite siêu nhỏ. Các hạt nano Archite có thể đánh thức xác chết thành những thây ma vật vờ nguy hiểm, và chúng sẽ chỉ tấn công kẻ địch của bạn.</DeadlifeDust.description>
+  <!-- EN:
+    <li>subject->deadlife dust</li>
+    <li>subject_story->synthesized an aerosol-dispersal system for nanobots</li>
+    <li>subject_story->used atomic centrifuges to separate out different grades of archite</li>
+    <li>subject_story->watched a deadly shambler assault on an Urbworld vidclip</li>
+    <li>subject_story->developed an archite control device with autotuned IFF systems</li>
+    <li>subject_gerund->crafting deadlife dust</li>
+    <li>subject_gerund->distributing archites to create shamblers</li>
+  -->
+  <DeadlifeDust.generalRules.rulesStrings>
+    <li>subject->bụi gọi xác</li>
+    <li>subject_story->đã tổng hợp một hệ thống phát tán dạng khí dung cho các máy nano</li>
+    <li>subject_story->đã dùng máy ly tâm nguyên tử để tách lọc các cấp độ hạt nano Archite khác nhau</li>
+    <li>subject_story->đã xem một đoạn băng về cuộc tập kích chết chóc của đám thây ma vật vờ trên một thế giới đô thị đặc</li>
+    <li>subject_story->đã phát triển một thiết bị điều khiển hạt nano Archite tích hợp hệ thống nhận diện địch-ta tự điều chỉnh</li>
+    <li>subject_gerund->chế tạo bụi gọi xác</li>
+    <li>subject_gerund->phát tán hạt nano Archite để tạo ra thây ma vật vờ</li>
+  </DeadlifeDust.generalRules.rulesStrings>
+
+  <!-- EN: death refusal -->
+  <DeathRefusal.label>chống chết</DeathRefusal.label>
+  <!-- EN: Perform a psychic ritual which grants death refusal to an individual, allowing them to self-resurrect once after dying. -->
+  <DeathRefusal.description>Thực hiện một nghi lễ tâm linh hắc ám ban khả năng chống chết cho một cá nhân, cho phép họ tự hồi sinh một lần sau khi thiệt mạng.</DeathRefusal.description>
+  <!-- EN:
+    <li>subject->death refusal invocation</li>
+    <li>subject_story->investigated tales of impossible survival</li>
+    <li>subject_story->observed the last moments of the many casualties of Last Battle VII</li>
+    <li>subject_story->participated in the attempted resurrection of the ur-prophet of Axhor</li>
+    <li>subject_story->gathered evidence of death refusal in the libraries of a coreworld</li>
+    <li>subject_gerund->fending off death</li>
+    <li>subject_gerund->performing a ritual to rebuke death</li>
+  -->
+  <DeathRefusal.generalRules.rulesStrings>
+    <li>subject->nghi lễ chống chết</li>
+    <li>subject_story->đã điều tra những giai thoại về khả năng sống sót tưởng chừng bất khả thi</li>
+    <li>subject_story->đã quan sát những giây phút cuối đời của vô số người ngã xuống trong Trận Chiến Cuối Cùng VII</li>
+    <li>subject_story->đã tham gia vào nỗ lực hồi sinh vị đại tiên tri nguyên thủy xứ Axhor</li>
+    <li>subject_story->đã thu thập bằng chứng về khả năng chống chết tại các thư viện trên một thế giới lõi</li>
+    <li>subject_gerund->đẩy lùi cái chết</li>
+    <li>subject_gerund->thực hiện nghi lễ chống lại cái chết</li>
+  </DeathRefusal.generalRules.rulesStrings>
+
+  <!-- EN: disruptor flares -->
+  <DisruptorFlares.label>pháo sáng xung nhiễu</DisruptorFlares.label>
+  <!-- EN: Build bioferrite-based flare packs that reveal invisible creatures and light up an area. -->
+  <DisruptorFlares.description>Chế tạo bộ phát pháo sáng làm từ sắt sinh học giúp làm lộ diện các sinh vật tàng hình và thắp sáng cả một khu vực.</DisruptorFlares.description>
+  <!-- EN:
+    <li>subject->bioferrite flares</li>
+    <li>subject->short-term lighting</li>
+    <li>subject_story->studied the non-visual electromagnetic spectrum</li>
+    <li>subject_story->disabled the visual centres of test subjects</li>
+    <li>subject_story->studied the bioluminescence techniques of nightworld fauna</li>
+    <li>subject_story->narrowed the electromagnetic spectrum of archite energy releases</li>
+    <li>subject_gerund->boosting visibility temporarily</li>
+    <li>subject_gerund->crafting bioferrite flares</li>
+  -->
+  <DisruptorFlares.generalRules.rulesStrings>
+    <li>subject->pháo sáng sắt sinh học</li>
+    <li>subject->chiếu sáng ngắn hạn</li>
+    <li>subject_story->đã nghiên cứu phổ điện từ phi thị giác</li>
+    <li>subject_story->đã vô hiệu hóa trung khu thị giác của các đối tượng thử nghiệm</li>
+    <li>subject_story->đã nghiên cứu kỹ thuật phát quang sinh học của hệ động vật trên thế giới đêm tối</li>
+    <li>subject_story->đã thu hẹp phổ điện từ của các luồng giải phóng năng lượng Archite</li>
+    <li>subject_gerund->tăng cường tầm nhìn tạm thời</li>
+    <li>subject_gerund->chế tạo pháo sáng sắt sinh học</li>
+  </DisruptorFlares.generalRules.rulesStrings>
+
+  <!-- EN: electroharvester -->
+  <Electroharvester.label>máy thu hoạch điện sinh học</Electroharvester.label>
+  <!-- EN: Build a generator that draws electricity from contained entities. This process aggravates entities, making them harder to contain. -->
+  <Electroharvester.description>Xây dựng máy phát điện rút điện năng từ các thực thể đang bị giam giữ. Quá trình này khiến các thực thể bị kích động, làm chúng trở nên khó giam giữ hơn.</Electroharvester.description>
+  <!-- EN:
+    <li>subject->entity-derived power generation</li>
+    <li>subject_story->researched ion pumps in cell membranes</li>
+    <li>subject_story->studied the life of the rare Terran electric eel</li>
+    <li>subject_story->provoked archites and studied their thermal output</li>
+    <li>subject_story->theorized about the energy potential of archotech</li>
+    <li>subject_gerund->harvesting from entities</li>
+    <li>subject_gerund->constructing electroharvesters</li>
+  -->
+  <Electroharvester.generalRules.rulesStrings>
+    <li>subject->phát điện từ thực thể</li>
+    <li>subject_story->đã nghiên cứu các bơm ion trong màng tế bào</li>
+    <li>subject_story->đã nghiên cứu đời sống của loài lươn điện Trái Đất quý hiếm</li>
+    <li>subject_story->đã kích thích các hạt nano Archite và nghiên cứu sản lượng tỏa nhiệt của chúng</li>
+    <li>subject_story->đã xây dựng học thuyết về tiềm năng năng lượng của công nghệ Archotech</li>
+    <li>subject_gerund->thu hoạch điện từ các thực thể</li>
+    <li>subject_gerund->xây dựng máy thu hoạch điện sinh học</li>
+  </Electroharvester.generalRules.rulesStrings>
+<!-- EN: entity containment -->
+  <EntityContainment.label>giam giữ thực thể</EntityContainment.label>
+  <!-- EN: Build holding platforms and inhibitors to better contain entities. -->
+  <EntityContainment.description>Xây dựng bệ giam giữ thực thể và bộ ức chế để giam giữ các thực thể hiệu quả hơn.</EntityContainment.description>
+  <!-- EN:
+    <li>subject->entity containment</li>
+    <li>subject_story->worked in a prisonworld research facility</li>
+    <li>subject_story->was held captive on a prisonworld</li>
+    <li>subject_story->worked with a guerilla movement to breach holding facilities</li>
+    <li>subject_story->constructed meatpacking plants in the dinoworld chains</li>
+    <li>subject_gerund->containing entities</li>
+    <li>subject_gerund->construction entity containment facilities</li>
+  -->
+  <EntityContainment.generalRules.rulesStrings>
+    <li>subject->giam giữ thực thể</li>
+    <li>subject_story->từng làm việc trong một cơ sở nghiên cứu trên thế giới nhà tù</li>
+    <li>subject_story->từng bị giam cầm trên một thế giới nhà tù</li>
+    <li>subject_story->từng phối hợp cùng một phong trào du kích để đột nhập các cơ sở giam giữ</li>
+    <li>subject_story->đã xây dựng các nhà máy đóng gói thịt trong chuỗi cơ sở của thế giới khủng long</li>
+    <li>subject_gerund->giam giữ các thực thể</li>
+    <li>subject_gerund->xây dựng cơ sở giam giữ thực thể</li>
+  </EntityContainment.generalRules.rulesStrings>
+
+  <!-- EN: frenzy inducer -->
+  <FrenzyInducer.label>máy kích động cuồng nhiệt</FrenzyInducer.label>
+  <!-- EN: Build shard-powered structures that generate a frenetic psychic field to make anyone nearby move and work faster. However, the unstable emotional energy creates a tendency towards violence, irritating anyone nearby. -->
+  <FrenzyInducer.description>Xây dựng các công trình chạy bằng mảnh vỡ Archotech tạo ra một trường tâm linh cuồng nhiệt khiến bất kỳ ai ở gần đều di chuyển và làm việc nhanh hơn. Tuy nhiên, nguồn năng lượng cảm xúc bất ổn đó tạo ra xu hướng bạo lực, khiến bất kỳ ai ở gần cũng trở nên cáu gắt.</FrenzyInducer.description>
+  <!-- EN:
+    <li>subject->archotech frenzy inducers</li>
+    <li>subject_story->worked as a motivational therapist</li>
+    <li>subject_story->beat the drums on a feralworld galley</li>
+    <li>subject_story->researched the effects of varied archofields on human consciousness</li>
+    <li>subject_story->managed a trance station in an urbworld underclub</li>
+    <li>subject_gerund->inducing frenzy</li>
+    <li>subject_gerund->constructing frenzy inducers from archotech</li>
+  -->
+  <FrenzyInducer.generalRules.rulesStrings>
+    <li>subject->máy kích động cuồng nhiệt Archotech</li>
+    <li>subject_story->từng làm chuyên viên trị liệu truyền động lực</li>
+    <li>subject_story->từng đánh trống thúc nhịp trên một chiếc thuyền chiến chèo tay ở thế giới hoang dã</li>
+    <li>subject_story->đã nghiên cứu tác động của các trường Archotech khác nhau lên ý thức con người</li>
+    <li>subject_story->đã quản lý một trạm thôi miên trong một hộp đêm ngầm trên thế giới đô thị đặc</li>
+    <li>subject_gerund->kích động trạng thái cuồng nhiệt</li>
+    <li>subject_gerund->chế tạo máy kích động cuồng nhiệt từ công nghệ Archotech</li>
+  </FrenzyInducer.generalRules.rulesStrings>
+
+  <!-- EN: ghoul enhancements -->
+  <GhoulEnhancements.label>cường hóa quái nhân Ghoul</GhoulEnhancements.label>
+  <!-- EN: Craft bioferrite prosthetics to make ghouls stronger. -->
+  <GhoulEnhancements.description>Chế tạo bộ phận giả bằng sắt sinh học giúp quái nhân Ghoul mạnh mẽ hơn.</GhoulEnhancements.description>
+  <!-- EN:
+    <li>subject->ghoul enhancements</li>
+    <li>subject_story->experimented with the dead and the twice-dead</li>
+    <li>subject_story->implanted increasingly strange items into ghouls</li>
+    <li>subject_story->researched more complex ghoul prosthesis</li>
+    <li>subject_gerund->enhancing a ghoul with bioferrite prosthetics</li>
+  -->
+  <GhoulEnhancements.generalRules.rulesStrings>
+    <li>subject->cường hóa quái nhân Ghoul</li>
+    <li>subject_story->đã thí nghiệm trên xác chết lẫn những kẻ sống dậy từ cõi chết</li>
+    <li>subject_story->đã cấy ghép ngày càng nhiều thứ kỳ quái vào người các quái nhân Ghoul</li>
+    <li>subject_story->đã nghiên cứu các bộ phận giả phức tạp hơn dành cho quái nhân Ghoul</li>
+    <li>subject_gerund->cường hóa quái nhân Ghoul bằng bộ phận giả sắt sinh học</li>
+  </GhoulEnhancements.generalRules.rulesStrings>
+
+  <!-- EN: ghoul infusion -->
+  <GhoulInfusion.label>cấy ghép hóa quái nhân Ghoul</GhoulInfusion.label>
+  <!-- EN: Perform a surgery that infuses a living person with an archotech shard, transforming them into a terrifying ghoul. Ghouls are strong melee combatants but are incapable of doing work. Ghouls will go mad if they are not fed enough raw meat. -->
+  <GhoulInfusion.description>Thực hiện ca phẫu thuật cấy thấm một mảnh vỡ Archotech vào người sống, biến đổi họ thành một quái nhân Ghoul đáng sợ. Quái nhân Ghoul là những chiến binh cận chiến dũng mãnh nhưng hoàn toàn không thể lao động. Quái nhân Ghoul sẽ phát điên nếu không được cho ăn đủ thịt sống.</GhoulInfusion.description>
+  <!-- EN:
+    <li>subject->ghoul creation</li>
+    <li>subject_story->supplied condemned prisonworld inhabitants for urbworld conflicts</li>
+    <li>subject_story->militarized archite injections as part of an experimental program</li>
+    <li>subject_story->studied feral deadlife in the ruins of a deadworld</li>
+    <li>subject_gerund->infusing an archotech shard into a living person</li>
+    <li>subject_gerund->creating a ghoul</li>
+  -->
+  <GhoulInfusion.generalRules.rulesStrings>
+    <li>subject->tạo ra quái nhân Ghoul</li>
+    <li>subject_story->đã cung cấp những tử tù trên thế giới nhà tù cho các cuộc xung đột tại thế giới đô thị đặc</li>
+    <li>subject_story->đã quân sự hóa các mũi tiêm hạt nano Archite như một phần của chương trình thử nghiệm</li>
+    <li>subject_story->đã nghiên cứu hiện tượng hồi sinh xác chết hoang dã trong đống tàn tích của một thế giới chết</li>
+    <li>subject_gerund->cấy thấm mảnh vỡ Archotech vào một người sống</li>
+    <li>subject_gerund->tạo ra một quái nhân Ghoul</li>
+  </GhoulInfusion.generalRules.rulesStrings>
+<!-- EN: ghoul resurrection -->
+  <GhoulResurrection.label>hồi sinh quái nhân Ghoul</GhoulResurrection.label>
+  <!-- EN: Synthesize a serum that can bring dead ghouls back to life. -->
+  <GhoulResurrection.description>Điều chế một loại huyết thanh có thể khiến những quái nhân Ghoul đã chết sống lại.</GhoulResurrection.description>
+  <!-- EN:
+    <li>subject->ghoul resurrection</li>
+    <li>subject_story->developed a new method of resurrecting ghouls</li>
+    <li>subject_story->injected a variety of archotech compounds into corpses</li>
+    <li>subject_story->researched the effects of higher archotech concentrations on ghouls</li>
+    <li>subject_story->witnessed the repeated resurrection of a ghoul</li>
+    <li>subject_gerund->resurrecting a ghoul</li>
+    <li>subject_gerund->synthesizing a serum to resurrect ghouls</li>
+  -->
+  <GhoulResurrection.generalRules.rulesStrings>
+    <li>subject->hồi sinh quái nhân Ghoul</li>
+    <li>subject_story->đã phát triển một phương pháp mới để hồi sinh quái nhân Ghoul</li>
+    <li>subject_story->đã tiêm nhiều loại hợp chất Archotech khác nhau vào xác chết</li>
+    <li>subject_story->đã nghiên cứu tác động của công nghệ Archotech ở nồng độ cao hơn lên quái nhân Ghoul</li>
+    <li>subject_story->đã tận mắt chứng kiến một quái nhân Ghoul hồi sinh lặp đi lặp lại</li>
+    <li>subject_gerund->hồi sinh một quái nhân Ghoul</li>
+    <li>subject_gerund->điều chế huyết thanh hồi sinh quái nhân Ghoul</li>
+  </GhoulResurrection.generalRules.rulesStrings>
+
+  <!-- EN: insanity weaponry -->
+  <InsanityWeaponry.label>vũ khí gây điên loạn</InsanityWeaponry.label>
+  <!-- EN: Restructure archotech shards into limited-use weapons that shock, manipulate, and destroy enemies using archotechnology. -->
+  <InsanityWeaponry.description>Tái cấu trúc các mảnh vỡ Archotech thành những vũ khí giới hạn số lần dùng có thể gây sốc, thao túng và tiêu diệt kẻ địch bằng công nghệ Archotech.</InsanityWeaponry.description>
+  <!-- EN:
+    <li>subject->archotech insanity weaponry</li>
+    <li>subject_story->explored psychological warfare for [ANYPAWN_possessive] dissertation</li>
+    <li>subject_story->watched an Imperial battalion rout and learned the value of fear</li>
+    <li>subject_story->worked in an asylum of archotech victims</li>
+    <li>subject_story->vivisected archite-infested wildlife to understand the effects on the mammalian brain</li>
+    <li>subject_gerund->restructuring archotech into insanity-inducing weaponry</li>
+  -->
+  <InsanityWeaponry.generalRules.rulesStrings>
+    <li>subject->vũ khí gây điên loạn Archotech</li>
+    <li>subject_story->đã nghiên cứu chiến tranh tâm lý cho luận văn [ANYPAWN_possessive]</li>
+    <li>subject_story->đã chứng kiến cả một tiểu đoàn Đế Chế tan rã bỏ chạy và hiểu được giá trị của nỗi sợ hãi</li>
+    <li>subject_story->từng làm việc trong một viện tâm thần dành cho các nạn nhân của công nghệ Archotech</li>
+    <li>subject_story->đã giải phẫu sống các loài động vật hoang dã bị nhiễm hạt nano Archite để tìm hiểu tác động lên não động vật có vú</li>
+    <li>subject_gerund->tái cấu trúc công nghệ Archotech thành vũ khí gây điên loạn</li>
+  </InsanityWeaponry.generalRules.rulesStrings>
+
+  <!-- EN: juggernaut serum -->
+  <JuggernautSerum.label>huyết thanh siêu lực</JuggernautSerum.label>
+  <!-- EN: Synthesize a serum which temporarily increases the user's strength and speed, and allows them to recover from injuries faster. However, it reduces their mood. -->
+  <JuggernautSerum.description>Điều chế một loại huyết thanh giúp tạm thời gia tăng sức mạnh và tốc độ cho người sử dụng, đồng thời giúp họ hồi phục vết thương nhanh hơn. Tuy nhiên, nó cũng làm giảm tâm trạng của họ.</JuggernautSerum.description>
+  <!-- EN:
+    <li>subject->juggernaut serum</li>
+    <li>subject_story->was banned from the coreworld leagues after [ANYPAWN_pronoun] was caught doping a team with Juggernaut Serum</li>
+    <li>subject_story->gave soldiers Juggernaut Serum when their ammo ran out</li>
+    <li>subject_story->researched serum use among indentured building sectors</li>
+    <li>subject_story->fell into a barrel of juggernaut serum</li>
+    <li>subject_gerund->synthesizing juggernaut serums</li>
+  -->
+  <JuggernautSerum.generalRules.rulesStrings>
+    <li>subject->huyết thanh siêu lực</li>
+    <li>subject_story->đã bị cấm tham dự các giải đấu thế giới lõi sau khi [ANYPAWN_pronoun] bị bắt quả tang tiêm doping cho cả đội bằng huyết thanh siêu lực</li>
+    <li>subject_story->đã phát huyết thanh siêu lực cho binh sĩ khi họ đã cạn sạch đạn dược</li>
+    <li>subject_story->đã nghiên cứu việc sử dụng huyết thanh trong các khu xây dựng dùng lao động khế ước</li>
+    <li>subject_story->đã trượt chân ngã vào một thùng huyết thanh siêu lực</li>
+    <li>subject_gerund->điều chế huyết thanh siêu lực</li>
+  </JuggernautSerum.generalRules.rulesStrings>
+
+  <!-- EN: metalblood serum -->
+  <MetalbloodSerum.label>huyết thanh máu kim loại</MetalbloodSerum.label>
+  <!-- EN: Synthesize metalblood serums that make the user more resistant to damage. -->
+  <MetalbloodSerum.description>Điều chế huyết thanh máu kim loại giúp người sử dụng chống chịu sát thương tốt hơn.</MetalbloodSerum.description>
+  <!-- EN:
+    <li>subject->metalblood serums</li>
+    <li>subject_story->researched reactive liquids for use in milworld armor</li>
+    <li>subject_story->was an early pioneer of blood-replacement technologies</li>
+    <li>subject_story->discovered a metalblood dispenser on a desolate deadworld</li>
+    <li>subject_story->deployed flamethrowers against a metalblood-using militia</li>
+    <li>subject_gerund->synthesizing metalblood serums</li>
+  -->
+  <MetalbloodSerum.generalRules.rulesStrings>
+    <li>subject->huyết thanh máu kim loại</li>
+    <li>subject_story->đã nghiên cứu các chất lỏng phản ứng dùng trong áo giáp của thế giới quân sự</li>
+    <li>subject_story->từng là một trong những người tiên phong đầu tiên của công nghệ thay thế máu</li>
+    <li>subject_story->đã phát hiện một máy phân phối máu kim loại trên một thế giới chết hoang tàn</li>
+    <li>subject_story->đã triển khai súng phun lửa để đối phó với một lực lượng dân quân dùng máu kim loại</li>
+    <li>subject_gerund->điều chế huyết thanh máu kim loại</li>
+  </MetalbloodSerum.generalRules.rulesStrings>
+<!-- EN: mind-numb serum -->
+  <MindNumbSerum.label>huyết thanh tê liệt cảm xúc</MindNumbSerum.label>
+  <!-- EN: Synthesize a serum that stabilizes a person's mood, preventing mental breaks. -->
+  <MindNumbSerum.description>Điều chế một loại huyết thanh giúp ổn định tâm trạng của một người, ngăn ngừa nguy cơ suy sụp tinh thần.</MindNumbSerum.description>
+  <!-- EN:
+    <li>subject->mind-numb serum</li>
+    <li>subject_story->sabotaged an emotional performance by secretly numbing the lead singer</li>
+    <li>subject_story->filtered low-dose mind-numb serum into an asylum water supply</li>
+    <li>subject_story->distributed mind-numb serum to junior soldiers before and after battle</li>
+    <li>subject_story->investigated the use of archotech to numb pain</li>
+    <li>subject_gerund->synthesizing mind-numb serums</li>
+  -->
+  <MindNumbSerum.generalRules.rulesStrings>
+    <li>subject->huyết thanh tê liệt cảm xúc</li>
+    <li>subject_story->đã phá hoại một buổi biểu diễn đầy cảm xúc bằng cách bí mật làm tê liệt cảm xúc của ca sĩ hát chính</li>
+    <li>subject_story->đã lọc và pha huyết thanh tê liệt cảm xúc liều thấp vào nguồn nước của một viện tâm thần</li>
+    <li>subject_story->đã phân phát huyết thanh tê liệt cảm xúc cho các tân binh trước và sau trận chiến</li>
+    <li>subject_story->đã điều tra việc sử dụng công nghệ Archotech để làm tê liệt cơn đau</li>
+    <li>subject_gerund->điều chế huyết thanh tê liệt cảm xúc</li>
+  </MindNumbSerum.generalRules.rulesStrings>
+
+  <!-- EN: mutation weaponry -->
+  <MutationWeaponry.label>vũ khí gây đột biến</MutationWeaponry.label>
+  <!-- EN: Restructure archotech shards into limited-use weapons that twist living targets into terrifying creatures. -->
+  <MutationWeaponry.description>Tái cấu trúc các mảnh vỡ Archotech thành những vũ khí giới hạn số lần dùng có thể vặn xoắn các mục tiêu sống thành những sinh vật đáng sợ.</MutationWeaponry.description>
+  <!-- EN:
+    <li>subject->mutation induction</li>
+    <li>subject->archotech mutation weaponry</li>
+    <li>subject_story->dreamed of new life, infused with archites</li>
+    <li>subject_story->witnessed archotech warping plant life</li>
+    <li>subject_story->experimented with new weapons</li>
+    <li>subject_story->studied new life on transcendent worlds</li>
+    <li>subject_story->grew archite-based life in the laboratory</li>
+    <li>subject_gerund->inducing mutations</li>
+    <li>subject_gerund->restructuring archotech into mutation-inducing weaponry</li>
+  -->
+  <MutationWeaponry.generalRules.rulesStrings>
+    <li>subject->gây đột biến</li>
+    <li>subject->vũ khí gây đột biến Archotech</li>
+    <li>subject_story->đã mơ về những dạng sống mới được thấm nhuần hạt nano Archite</li>
+    <li>subject_story->đã tận mắt chứng kiến công nghệ Archotech làm biến dạng đời sống thực vật</li>
+    <li>subject_story->đã thử nghiệm những thứ vũ khí mới</li>
+    <li>subject_story->đã nghiên cứu các dạng sống mới trên những thế giới siêu việt</li>
+    <li>subject_story->đã nuôi cấy các sinh vật nền tảng hạt nano Archite trong phòng thí nghiệm</li>
+    <li>subject_gerund->gây ra đột biến</li>
+    <li>subject_gerund->tái cấu trúc công nghệ Archotech thành vũ khí gây đột biến</li>
+  </MutationWeaponry.generalRules.rulesStrings>
+
+  <!-- EN: neurosis pulse -->
+  <NeurosisPulse.label>xung lo âu</NeurosisPulse.label>
+  <!-- EN: Perform a psychic ritual that makes everyone in the region work faster but become more irritable. -->
+  <NeurosisPulse.description>Thực hiện một nghi lễ tâm linh hắc ám khiến mọi người trong khu vực làm việc nhanh hơn nhưng lại trở nên dễ cáu gắt hơn.</NeurosisPulse.description>
+  <!-- EN:
+    <li>subject->neurosis pulse</li>
+    <li>subject->work imperative</li>
+    <li>subject_story->joined a workers' cult on an urbworld</li>
+    <li>subject_story->felt the psychic pressure of a ritual during work</li>
+    <li>subject_story->studied the neural-pathways of the neurotic</li>
+    <li>subject_story->investigated the crossover between management tropes and cult rituals</li>
+    <li>subject_gerund->inducing neuroses psychically</li>
+    <li>subject_gerund->performing a ritual to raise worker productivity</li>
+  -->
+  <NeurosisPulse.generalRules.rulesStrings>
+    <li>subject->xung lo âu</li>
+    <li>subject->thôi thúc lao động</li>
+    <li>subject_story->từng gia nhập một giáo phái công nhân trên một thế giới đô thị đặc</li>
+    <li>subject_story->đã cảm nhận được áp lực tâm linh từ một nghi lễ ngay trong lúc làm việc</li>
+    <li>subject_story->đã nghiên cứu các đường dẫn truyền thần kinh của những người mắc chứng rối loạn lo âu</li>
+    <li>subject_story->đã điều tra điểm giao thoa giữa các chiêu thức quản trị và nghi thức dị giáo</li>
+    <li>subject_gerund->gây ra chứng lo âu bằng năng lực tâm linh</li>
+    <li>subject_gerund->thực hiện nghi lễ thúc đẩy năng suất của người lao động</li>
+  </NeurosisPulse.generalRules.rulesStrings>
+
+  <!-- EN: philophagy -->
+  <Philophagy.label>nghi lễ đánh cắp kỹ năng</Philophagy.label>
+  <!-- EN: Perform a psychic ritual that drains experience from a victim and gives it to the invoker. The process will dull the target's mind, weakening their skills and causing brain damage. -->
+  <Philophagy.description>Thực hiện một nghi lễ tâm linh hắc ám hút cạn kinh nghiệm từ một nạn nhân rồi truyền sang cho người chủ trì nghi lễ. Quá trình này sẽ làm trì độn tâm trí của mục tiêu, làm suy yếu kỹ năng và gây tổn thương não.</Philophagy.description>
+  <!-- EN:
+    <li>subject->philophagy</li>
+    <li>subject->skill transfer</li>
+    <li>subject_story->followed a trail of victims left by a philophage</li>
+    <li>subject_story->researched neural replication processes in a glitterworld's labs</li>
+    <li>subject_story->investigated the damaged minds of cult victims</li>
+    <li>subject_story->found [ANYPAWN_possessive] skills weakened after a psychic assault</li>
+    <li>subject_gerund->transferring a subject's learning</li>
+    <li>subject_gerund->performing a ritual to steal a victim's skills</li>
+  -->
+  <Philophagy.generalRules.rulesStrings>
+    <li>subject->nghi lễ đánh cắp kỹ năng</li>
+    <li>subject->chuyển giao kỹ năng</li>
+    <li>subject_story->đã lần theo dấu vết hàng loạt nạn nhân bị một kẻ hút kỹ năng bỏ lại</li>
+    <li>subject_story->đã nghiên cứu các quy trình sao chép thần kinh trong những phòng thí nghiệm trên một thế giới hào nhoáng</li>
+    <li>subject_story->đã điều tra những tâm trí bị tổn hại của các nạn nhân dị giáo</li>
+    <li>subject_story->đã nhận thấy các kỹ năng [ANYPAWN_possessive] bị suy yếu sau một đợt tấn công tâm linh</li>
+    <li>subject_gerund->chuyển giao tri thức đã học của một đối tượng</li>
+    <li>subject_gerund->thực hiện nghi lễ đánh cắp kỹ năng của nạn nhân</li>
+  </Philophagy.generalRules.rulesStrings>
+<!-- EN: pleasure pulse -->
+  <PleasurePulse.label>xung khoái cảm</PleasurePulse.label>
+  <!-- EN: Perform a psychic ritual that makes everyone in the region happier but reduces their desire to work. -->
+  <PleasurePulse.description>Thực hiện một nghi lễ tâm linh hắc ám khiến mọi người trong khu vực trở nên vui vẻ hơn nhưng lại làm giảm ham muốn làm việc của họ.</PleasurePulse.description>
+  <!-- EN:
+    <li>subject->pleasure invocation</li>
+    <li>subject_story->read an ancient Earth story that boasted of a miracle food called soma</li>
+    <li>subject_story->researched the myth of the Lotus Eaters</li>
+    <li>subject_story->worked with social philosophers to create a utilitarian ritual</li>
+    <li>subject_story->joined a rare archotech cult dedicated to leisure and pleasure</li>
+    <li>subject_gerund->inducing pleasure psychically</li>
+    <li>subject_gerund->performing a psychic ritual to induce pleasure</li>
+  -->
+  <PleasurePulse.generalRules.rulesStrings>
+    <li>subject->nghi lễ triệu khởi khoái cảm</li>
+    <li>subject_story->đã đọc một câu chuyện cổ trên Trái Đất ca ngợi một món ăn kỳ diệu tên là soma</li>
+    <li>subject_story->đã nghiên cứu truyền thuyết về Bộ Lạc Ăn Hoa Sen</li>
+    <li>subject_story->đã hợp tác với các triết gia xã hội để sáng tạo ra một nghi lễ theo chủ nghĩa vị lợi</li>
+    <li>subject_story->đã gia nhập một giáo phái Archotech hiếm gặp tôn thờ sự nhàn hạ và khoái lạc</li>
+    <li>subject_gerund->gây ra khoái cảm bằng năng lực tâm linh</li>
+    <li>subject_gerund->thực hiện nghi lễ tâm linh hắc ám để gợi khoái cảm</li>
+  </PleasurePulse.generalRules.rulesStrings>
+
+  <!-- EN: proximity detector -->
+  <ProximityDetector.label>cảm biến phát hiện tiếp cận</ProximityDetector.label>
+  <!-- EN: Build a device that can detect invisible creatures. -->
+  <ProximityDetector.description>Xây dựng một thiết bị có thể phát hiện các sinh vật tàng hình.</ProximityDetector.description>
+  <!-- EN:
+    <li>subject->proximity detectors</li>
+    <li>subject->motion sensors</li>
+    <li>subject_story->watched ancient entertainment reels and was inspired</li>
+    <li>subject_story->prototyped simple psi-hardened devices</li>
+    <li>subject_story->maintained the early warning systems of a deathworld outpost</li>
+    <li>subject_story->studied multiband scanners for cross-system pattern detection</li>
+    <li>subject_gerund->revealing the unseen</li>
+    <li>subject_gerund->detecting invisible creatures</li>
+  -->
+  <ProximityDetector.generalRules.rulesStrings>
+    <li>subject->cảm biến phát hiện tiếp cận</li>
+    <li>subject->cảm biến chuyển động</li>
+    <li>subject_story->đã xem những cuộn phim giải trí cổ xưa và nảy ra cảm hứng</li>
+    <li>subject_story->đã chế tạo thử những thiết bị đơn giản được gia cường chống tâm linh</li>
+    <li>subject_story->đã bảo trì hệ thống cảnh báo sớm tại một tiền đồn trên thế giới chết chóc</li>
+    <li>subject_story->đã nghiên cứu máy quét đa băng tần để phát hiện quy luật xuyên hệ sao</li>
+    <li>subject_gerund->làm lộ diện những thứ vô hình</li>
+    <li>subject_gerund->phát hiện các sinh vật tàng hình</li>
+  </ProximityDetector.generalRules.rulesStrings>
+
+  <!-- EN: psychophagy -->
+  <Psychophagy.label>hấp thụ tâm linh</Psychophagy.label>
+  <!-- EN: Perform a psychic ritual which deadens a target's psychic sensitivity and temporarily boosts the ritual invoker's psychic sensitivity. The target will suffer brain damage as a side-effect. -->
+  <Psychophagy.description>Thực hiện một nghi lễ tâm linh hắc ám làm suy giảm mạnh độ nhạy tâm linh của mục tiêu và tạm thời tăng độ nhạy tâm linh cho người chủ trì nghi lễ. Tác dụng phụ là mục tiêu sẽ bị tổn thương não.</Psychophagy.description>
+  <!-- EN:
+    <li>subject->psychophagy</li>
+    <li>subject_story->studied managed desensitization to psychic effects</li>
+    <li>subject_story->managed archite transfer from deceased subjects</li>
+    <li>subject_story->collated rumours of psychic transference rituals</li>
+    <li>subject_story->witnessed a Horax cult sap the power of an Imperial noble</li>
+    <li>subject_gerund->stealing psychic abilities</li>
+    <li>subject_gerund->performing a psychophagy ritual</li>
+  -->
+  <Psychophagy.generalRules.rulesStrings>
+    <li>subject->hấp thụ tâm linh</li>
+    <li>subject_story->đã nghiên cứu việc giảm nhạy có kiểm soát đối với các hiệu ứng tâm linh</li>
+    <li>subject_story->đã điều phối quá trình chuyển giao hạt nano Archite từ những đối tượng đã qua đời</li>
+    <li>subject_story->đã thu thập những tin đồn về các nghi lễ chuyển đổi năng lực tâm linh</li>
+    <li>subject_story->đã chứng kiến một giáo phái Horax rút cạn sức mạnh của một quý tộc Đế Chế</li>
+    <li>subject_gerund->đánh cắp năng lực tâm linh</li>
+    <li>subject_gerund->thực hiện nghi lễ hấp thụ tâm linh</li>
+  </Psychophagy.generalRules.rulesStrings>
+
+  <!-- EN: revenant invisibility -->
+  <RevenantInvisibility.label>tàng hình bóng ma thôi miên</RevenantInvisibility.label>
+  <!-- EN: Modify a revenant spine so that it can be implanted in a human, allowing them to become temporarily invisible. -->
+  <RevenantInvisibility.description>Cải tạo xương sống của bóng ma thôi miên để có thể cấy ghép vào cơ thể người, cho phép họ tạm thời trở nên tàng hình.</RevenantInvisibility.description>
+  <!-- EN:
+    <li>subject->invisibility</li>
+    <li>subject_story->implanted a monster's spine into a human, without considering the consequences</li>
+    <li>subject_story->wrote a novel about the vanishing morality of an invisible person</li>
+    <li>subject_story->discovered a strange metallic spine in a deadstar system</li>
+    <li>subject_story->dreamed of an army of invisible warriors</li>
+    <li>subject_gerund->adapting a revenant spine</li>
+    <li>subject_gerund->implanting a revenant spine into a human</li>
+  -->
+  <RevenantInvisibility.generalRules.rulesStrings>
+    <li>subject->tàng hình</li>
+    <li>subject_story->đã cấy xương sống của một con quái vật vào người mà không thèm nghĩ tới hậu quả</li>
+    <li>subject_story->đã viết một cuốn tiểu thuyết về đạo đức dần tan biến của một kẻ tàng hình</li>
+    <li>subject_story->đã phát hiện một đoạn xương sống kim loại kỳ lạ trong một hệ sao chết</li>
+    <li>subject_story->từng mơ về một đội quân chiến binh tàng hình</li>
+    <li>subject_gerund->cải tạo xương sống bóng ma thôi miên</li>
+    <li>subject_gerund->cấy ghép xương sống bóng ma thôi miên vào cơ thể người</li>
+  </RevenantInvisibility.generalRules.rulesStrings>
+<!-- EN: serum synthesis -->
+  <SerumSynthesis.label>điều chế huyết thanh</SerumSynthesis.label>
+  <!-- EN: Build a serum lab to synthesize high-tech serums. Serums harness archotechnological power to bestow a temporary effect on the user. -->
+  <SerumSynthesis.description>Xây dựng bàn điều chế huyết thanh để tổng hợp các loại huyết thanh công nghệ cao. Huyết thanh khai thác sức mạnh của công nghệ Archotech nhằm ban cho người sử dụng một hiệu ứng tạm thời.</SerumSynthesis.description>
+  <!-- EN:
+    <li>subject->serum synthesis</li>
+    <li>subject_story->was injected with archites to understand their effects</li>
+    <li>subject_story->discovered a pool of oily black fluid in a deadworld temple</li>
+    <li>subject_story->survived a dangerous fall thanks to a serum</li>
+    <li>subject_story->managed a serum-testing programme for a coreworld brigade</li>
+    <li>subject_gerund->synthesizing serums</li>
+  -->
+  <SerumSynthesis.generalRules.rulesStrings>
+    <li>subject->điều chế huyết thanh</li>
+    <li>subject_story->từng được tiêm hạt nano Archite vào người để tìm hiểu tác dụng của chúng</li>
+    <li>subject_story->đã phát hiện một vũng chất lỏng đen quánh trong một ngôi đền trên thế giới chết</li>
+    <li>subject_story->đã sống sót sau một cú rơi hiểm nghèo nhờ một liều huyết thanh</li>
+    <li>subject_story->từng quản lý chương trình thử nghiệm huyết thanh cho một lữ đoàn trên thế giới lõi</li>
+    <li>subject_gerund->điều chế huyết thanh</li>
+  </SerumSynthesis.generalRules.rulesStrings>
+
+  <!-- EN: skip abduction -->
+  <SkipAbductionPlayer.label>bắt cóc dịch chuyển</SkipAbductionPlayer.label>
+  <!-- EN: Perform a psychic ritual that abducts a random hostile person from anywhere in the world, putting them in a short-term coma for capture. -->
+  <SkipAbductionPlayer.description>Thực hiện một nghi lễ tâm linh hắc ám bắt cóc ngẫu nhiên một kẻ thù địch từ bất kỳ đâu trên thế giới, đưa họ vào trạng thái hôn mê ngắn hạn để bắt giữ.</SkipAbductionPlayer.description>
+  <!-- EN:
+    <li>subject->psychic abduction</li>
+    <li>subject->skip abduction</li>
+    <li>subject_story->witnessed an abduction attempt on an Imperial noble</li>
+    <li>subject_story->was ransomed by dirtmole scavengers</li>
+    <li>subject_story->observed a failed translocation ritual performed by a cult leader</li>
+    <li>subject_story->researched transpatial transfer mediated by archotech</li>
+    <li>subject_gerund->abducting enemies through psychic ritual</li>
+    <li>subject_gerund->performing a ritual of skip abduction</li>
+  -->
+  <SkipAbductionPlayer.generalRules.rulesStrings>
+    <li>subject->bắt cóc bằng tâm linh</li>
+    <li>subject->bắt cóc dịch chuyển</li>
+    <li>subject_story->từng chứng kiến một âm mưu bắt cóc nhằm vào một quý tộc Đế Chế</li>
+    <li>subject_story->từng được những kẻ nhặt phế liệu người đào hầm Dirtmole chuộc mạng</li>
+    <li>subject_story->đã quan sát một nghi lễ dịch chuyển không gian thất bại do một thủ lĩnh dị giáo thực hiện</li>
+    <li>subject_story->đã nghiên cứu sự dịch chuyển xuyên không gian thông qua trung gian công nghệ Archotech</li>
+    <li>subject_gerund->bắt cóc kẻ địch thông qua nghi lễ tâm linh hắc ám</li>
+    <li>subject_gerund->thực hiện nghi lễ bắt cóc dịch chuyển</li>
+  </SkipAbductionPlayer.generalRules.rulesStrings>
+
+  <!-- EN: sleep suppressor -->
+  <SleepSuppressor.label>máy ức chế giấc ngủ</SleepSuppressor.label>
+  <!-- EN: Build shard-powered structures that stimulate those nearby to prevent fatigue. The device will irritate anyone nearby. -->
+  <SleepSuppressor.description>Xây dựng các công trình chạy bằng mảnh vỡ Archotech giúp kích thích những người ở gần để ngăn ngừa mệt mỏi. Thiết bị này sẽ khiến bất kỳ ai ở gần trở nên cáu gắt.</SleepSuppressor.description>
+  <!-- EN:
+    <li>subject->sleep suppression</li>
+    <li>subject_story->studied sleep deprivation in factory workers</li>
+    <li>subject_story->researched stimulant use among Imperial troopers</li>
+    <li>subject_story->researched the effects of varied archofields on human consciousness</li>
+    <li>subject_story->worked in a glitterworld eversleep lab, where the wealthy dreamed their lives away</li>
+    <li>subject_story->managed the reveille at a prisonworld work camp</li>
+    <li>subject_gerund->constructing sleep suppressors from archotech</li>
+    <li>subject_gerund->suppressing sleep with archotech</li>
+  -->
+  <SleepSuppressor.generalRules.rulesStrings>
+    <li>subject->ức chế giấc ngủ</li>
+    <li>subject_story->đã nghiên cứu tình trạng thiếu ngủ ở công nhân nhà máy</li>
+    <li>subject_story->đã nghiên cứu việc sử dụng chất kích thích trong hàng ngũ binh sĩ Đế Chế</li>
+    <li>subject_story->đã nghiên cứu tác động của các trường Archotech khác nhau lên ý thức con người</li>
+    <li>subject_story->từng làm việc trong một phòng thí nghiệm ngủ vĩnh hằng trên thế giới hào nhoáng, nơi giới nhà giàu mơ mộng qua hết cả cuộc đời</li>
+    <li>subject_story->từng phụ trách kèn báo thức buổi sáng tại một trại lao động trên thế giới nhà tù</li>
+    <li>subject_gerund->chế tạo máy ức chế giấc ngủ từ công nghệ Archotech</li>
+    <li>subject_gerund->ức chế giấc ngủ bằng công nghệ Archotech</li>
+  </SleepSuppressor.generalRules.rulesStrings>
+
+  <!-- EN: draw animals -->
+  <SummonAnimals.label>dẫn dụ động vật</SummonAnimals.label>
+  <!-- EN: Perform a psychic ritual which will draw a herd of animals. -->
+  <SummonAnimals.description>Thực hiện một nghi lễ tâm linh hắc ám sẽ dẫn dụ một đàn động vật kéo tới.</SummonAnimals.description>
+  <!-- EN:
+    <li>subject->stampede invocation</li>
+    <li>subject_story->worked as a shepherd amidst the mountains of a primitive world</li>
+    <li>subject_story->learned to commune with the beasts of the fields</li>
+    <li>subject_story->experimented with the effects of archite on different animal breeds</li>
+    <li>subject_story->watched a nature cult commune with their herds</li>
+    <li>subject_gerund->summoning animal herds</li>
+  -->
+  <SummonAnimals.generalRules.rulesStrings>
+    <li>subject->nghi lễ gọi bầy thú chạy tán loạn</li>
+    <li>subject_story->từng làm người chăn cừu giữa những dãy núi trên một thế giới nguyên thủy</li>
+    <li>subject_story->đã học cách giao cảm với muông thú ngoài đồng hoang</li>
+    <li>subject_story->đã thử nghiệm tác động của hạt nano Archite lên nhiều giống động vật khác nhau</li>
+    <li>subject_story->đã quan sát một giáo phái tự nhiên giao cảm với bầy đàn của họ</li>
+    <li>subject_gerund->triệu hồi các đàn động vật</li>
+  </SummonAnimals.generalRules.rulesStrings>
+<!-- EN: summon fleshbeasts -->
+  <SummonFleshbeastsPlayer.label>triệu hồi quái thú thịt</SummonFleshbeastsPlayer.label>
+  <!-- EN: Perform a psychic ritual which provokes fleshbeasts to emerge from the ground near enemies, attacking anyone nearby. -->
+  <SummonFleshbeastsPlayer.description>Thực hiện một nghi lễ tâm linh hắc ám kích động quái thú thịt trồi lên từ lòng đất gần kẻ địch, tấn công bất kỳ ai ở xung quanh.</SummonFleshbeastsPlayer.description>
+  <!-- EN:
+    <li>subject->fleshbeast summoning</li>
+    <li>subject_story->read ancient tomes about the origins of life</li>
+    <li>subject_story->experienced firsthand spontaneous generation in the boomrats of Sahe</li>
+    <li>subject_story->watched an ancient movie about fleshmelding and was inspired</li>
+    <li>subject_story->studied consciousness transfer and separation in organic merging</li>
+    <li>subject_story->observed a dirtmole community that had encountered horrifying beasts underground</li>
+    <li>subject_gerund->summoning fleshbeasts</li>
+    <li>subject_gerund->performing a ritual to summon fleshbeasts</li>
+  -->
+  <SummonFleshbeastsPlayer.generalRules.rulesStrings>
+    <li>subject->nghi lễ triệu hồi quái thú thịt</li>
+    <li>subject_story->đã đọc những pho sách cổ bàn về nguồn gốc sự sống</li>
+    <li>subject_story->từng tận mắt chứng kiến hiện tượng tự sinh ở loài chuột nổ vùng Sahe</li>
+    <li>subject_story->đã xem một bộ phim cổ về sự dung hợp xác thịt và tìm thấy cảm hứng</li>
+    <li>subject_story->đã nghiên cứu sự chuyển giao và tách biệt ý thức trong quá trình hợp nhất hữu cơ</li>
+    <li>subject_story->đã quan sát một cộng đồng người đào hầm Dirtmole từng chạm trán những quái thú kinh hoàng dưới lòng đất</li>
+    <li>subject_gerund->triệu hồi quái thú thịt</li>
+    <li>subject_gerund->thực hiện nghi lễ triệu hồi quái thú thịt</li>
+  </SummonFleshbeastsPlayer.generalRules.rulesStrings>
+
+  <!-- EN: provoke pit gate -->
+  <SummonPitGate.label>kích mở cổng vực sâu</SummonPitGate.label>
+  <!-- EN: Perform a psychic ritual which causes underground fleshbeasts to open up a massive hole in the ground. The hole leads down to a fleshbeast-infested cavern which can be explored for resources. -->
+  <SummonPitGate.description>Thực hiện một nghi lễ tâm linh hắc ám khiến các quái thú thịt dưới lòng đất khoét mở một hố sâu khổng lồ trên mặt đất. Cửa hố dẫn xuống một hang động đầy rẫy quái thú thịt, nơi có thể thám hiểm để thu thập tài nguyên.</SummonPitGate.description>
+  <!-- EN:
+    <li>subject->pit gate invocation</li>
+    <li>subject_story->researched fleshmeld infestations</li>
+    <li>subject_story->gathered tales of gestalt organisms</li>
+    <li>subject_story->managed the tome library of a deadworld cult-school</li>
+    <li>subject_story->officiated in a ritual of subsidence</li>
+    <li>subject_gerund->performing a ritual to create a pit gate</li>
+    <li>subject_gerund->summoning a pit gate</li>
+  -->
+  <SummonPitGate.generalRules.rulesStrings>
+    <li>subject->nghi lễ triệu gọi cổng vực sâu</li>
+    <li>subject_story->đã nghiên cứu các ổ dịch dung hợp xác thịt</li>
+    <li>subject_story->đã thu thập những câu chuyện về các sinh vật hợp thể</li>
+    <li>subject_story->từng quản lý thư viện sách cổ của một trường phái tà giáo trên thế giới chết</li>
+    <li>subject_story->từng chủ trì một nghi lễ sụt lún mặt đất</li>
+    <li>subject_gerund->thực hiện nghi lễ tạo ra cổng vực sâu</li>
+    <li>subject_gerund->triệu hồi cổng vực sâu</li>
+  </SummonPitGate.generalRules.rulesStrings>
+
+  <!-- EN: draw shamblers -->
+  <SummonShamblers.label>dẫn dụ thây ma vật vờ</SummonShamblers.label>
+  <!-- EN: Perform a psychic ritual which will draw a horde of animated corpses. While hostile, the corpses won't attack your colony directly. They can be captured for study. -->
+  <SummonShamblers.description>Thực hiện một nghi lễ tâm linh hắc ám dẫn dụ một bầy xác chết biết đi kéo tới. Dù mang thái độ thù địch, lũ xác chết này sẽ không tấn công trực diện khu thuộc địa của bạn và có thể bị bắt giữ để phục vụ nghiên cứu.</SummonShamblers.description>
+  <!-- EN:
+    <li>subject->shambler summoning rituals</li>
+    <li>subject_story->studied the necrocults of the deadworlds, from the safety of a university library</li>
+    <li>subject_story->collected stories of shambler attacks</li>
+    <li>subject_story->studied archite thread formation in deceased organisms</li>
+    <li>subject_story->saw all sorts of strange things as a deathworld curator</li>
+    <li>subject_gerund->summoning shamblers</li>
+    <li>subject_gerund->calling shamblers through ritual</li>
+  -->
+  <SummonShamblers.generalRules.rulesStrings>
+    <li>subject->các nghi lễ triệu hồi thây ma vật vờ</li>
+    <li>subject_story->đã nghiên cứu các giáo phái tử linh trên những thế giới chết ngay từ nơi an toàn trong thư viện đại học</li>
+    <li>subject_story->đã sưu tầm những câu chuyện về các đợt tấn công của thây ma vật vờ</li>
+    <li>subject_story->đã nghiên cứu sự hình thành các sợi hạt nano Archite bên trong cơ thể sinh vật đã chết</li>
+    <li>subject_story->đã chứng kiến đủ mọi điều quái lạ khi còn làm người phụ trách lưu trữ tại một thế giới chết</li>
+    <li>subject_gerund->triệu hồi thây ma vật vờ</li>
+    <li>subject_gerund->triệu gọi thây ma vật vờ qua nghi lễ</li>
+  </SummonShamblers.generalRules.rulesStrings>
+
+  <!-- EN: void sculptures -->
+  <VoidSculptures.label>tượng điêu khắc hư không</VoidSculptures.label>
+  <!-- EN: Craft special void sculptures from bioferrite to enhance the quality of psychic rituals. -->
+  <VoidSculptures.description>Chế tác những bức tượng điêu khắc Hư Không đặc biệt từ sắt sinh học để nâng cao chất lượng của các nghi lễ tâm linh hắc ám.</VoidSculptures.description>
+  <!-- EN:
+    <li>subject->void sculptures</li>
+    <li>subject->bioferrite sculpture</li>
+    <li>subject_story->computer-modelled archotech possibility spaces</li>
+    <li>subject_story->was employed by a sibyl to sculpt her dreams</li>
+    <li>subject_story->wanted to bring sculptures to life</li>
+    <li>subject_story->dreamed of an endless ocean, shaped by human hands</li>
+    <li>subject_story->observed Imperial psychics at work</li>
+    <li>subject_gerund->sculpting with bioferrite</li>
+    <li>subject_gerund->crafting bioferrite ritual sculptures</li>
+  -->
+  <VoidSculptures.generalRules.rulesStrings>
+    <li>subject->tượng điêu khắc Hư Không</li>
+    <li>subject->tượng điêu khắc bằng sắt sinh học</li>
+    <li>subject_story->đã dùng máy tính mô phỏng các không gian khả dĩ của Siêu Trí Tuệ Archotech</li>
+    <li>subject_story->từng được một nữ tiên tri thuê để tạc tượng tái hiện những giấc mơ của bà</li>
+    <li>subject_story->từng khao khát thổi hồn sống vào những bức tượng điêu khắc</li>
+    <li>subject_story->từng mơ thấy một đại dương vô tận được bàn tay con người nhào nặn nên</li>
+    <li>subject_story->từng quan sát các nhà tâm linh của Đế Chế làm việc</li>
+    <li>subject_gerund->điêu khắc bằng sắt sinh học</li>
+    <li>subject_gerund->chế tác tượng nghi lễ bằng sắt sinh học</li>
+  </VoidSculptures.generalRules.rulesStrings>
+  
+</LanguageData>

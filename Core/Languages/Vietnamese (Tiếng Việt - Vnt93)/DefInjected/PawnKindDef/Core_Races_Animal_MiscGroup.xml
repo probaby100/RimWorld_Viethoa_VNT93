@@ -1,0 +1,109 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+<!-- EN: alphabeaver -->
+  <Alphabeaver.label>hải ly alpha</Alphabeaver.label>
+  <Alphabeaver.labelFemale>hải ly alpha cái</Alphabeaver.labelFemale>
+  <Alphabeaver.labelFemalePlural>hải ly alpha cái</Alphabeaver.labelFemalePlural>
+  <Alphabeaver.labelMale>hải ly alpha đực</Alphabeaver.labelMale>
+  <Alphabeaver.labelMalePlural>hải ly alpha đực</Alphabeaver.labelMalePlural>
+  <Alphabeaver.labelPlural>hải ly alpha</Alphabeaver.labelPlural>
+  <Alphabeaver.lifeStages.0.label>hải ly alpha non</Alphabeaver.lifeStages.0.label>
+  <Alphabeaver.lifeStages.0.labelFemale>hải ly alpha non</Alphabeaver.lifeStages.0.labelFemale>
+  <Alphabeaver.lifeStages.0.labelFemalePlural>hải ly alpha non</Alphabeaver.lifeStages.0.labelFemalePlural>
+  <Alphabeaver.lifeStages.0.labelMale>hải ly alpha non</Alphabeaver.lifeStages.0.labelMale>
+  <Alphabeaver.lifeStages.0.labelMalePlural>hải ly alpha non</Alphabeaver.lifeStages.0.labelMalePlural>
+  <Alphabeaver.lifeStages.0.labelPlural>hải ly alpha non</Alphabeaver.lifeStages.0.labelPlural>
+  <Alphabeaver.lifeStages.1.label>hải ly alpha tơ</Alphabeaver.lifeStages.1.label>
+  <Alphabeaver.lifeStages.1.labelFemale>hải ly alpha cái tơ</Alphabeaver.lifeStages.1.labelFemale>
+  <Alphabeaver.lifeStages.1.labelFemalePlural>hải ly alpha cái tơ</Alphabeaver.lifeStages.1.labelFemalePlural>
+  <Alphabeaver.lifeStages.1.labelMale>hải ly alpha đực tơ</Alphabeaver.lifeStages.1.labelMale>
+  <Alphabeaver.lifeStages.1.labelMalePlural>hải ly alpha đực tơ</Alphabeaver.lifeStages.1.labelMalePlural>
+  <Alphabeaver.lifeStages.1.labelPlural>hải ly alpha tơ</Alphabeaver.lifeStages.1.labelPlural>
+  <Alphabeaver.lifeStages.2.label>hải ly alpha</Alphabeaver.lifeStages.2.label>
+  <Alphabeaver.lifeStages.2.labelFemale>hải ly alpha cái</Alphabeaver.lifeStages.2.labelFemale>
+  <Alphabeaver.lifeStages.2.labelFemalePlural>hải ly alpha cái</Alphabeaver.lifeStages.2.labelFemalePlural>
+  <Alphabeaver.lifeStages.2.labelMale>hải ly alpha đực</Alphabeaver.lifeStages.2.labelMale>
+  <Alphabeaver.lifeStages.2.labelMalePlural>hải ly alpha đực</Alphabeaver.lifeStages.2.labelMalePlural>
+  <Alphabeaver.lifeStages.2.labelPlural>hải ly alpha</Alphabeaver.lifeStages.2.labelPlural>
+  
+  <!-- EN: cobra -->
+  <Cobra.label>rắn hổ mang</Cobra.label>
+  <Cobra.labelFemale>rắn hổ mang cái</Cobra.labelFemale>
+  <Cobra.labelFemalePlural>rắn hổ mang cái</Cobra.labelFemalePlural>
+  <Cobra.labelMale>rắn hổ mang đực</Cobra.labelMale>
+  <Cobra.labelMalePlural>rắn hổ mang đực</Cobra.labelMalePlural>
+  <Cobra.labelPlural>rắn hổ mang</Cobra.labelPlural>
+  <Cobra.lifeStages.0.label>rắn hổ mang non</Cobra.lifeStages.0.label>
+  <Cobra.lifeStages.0.labelFemale>rắn hổ mang non</Cobra.lifeStages.0.labelFemale>
+  <Cobra.lifeStages.0.labelFemalePlural>rắn hổ mang non</Cobra.lifeStages.0.labelFemalePlural>
+  <Cobra.lifeStages.0.labelMale>rắn hổ mang non</Cobra.lifeStages.0.labelMale>
+  <Cobra.lifeStages.0.labelMalePlural>rắn hổ mang non</Cobra.lifeStages.0.labelMalePlural>
+  <Cobra.lifeStages.0.labelPlural>rắn hổ mang non</Cobra.lifeStages.0.labelPlural>
+  <Cobra.lifeStages.1.label>rắn hổ mang tơ</Cobra.lifeStages.1.label>
+  <Cobra.lifeStages.1.labelFemale>rắn hổ mang cái tơ</Cobra.lifeStages.1.labelFemale>
+  <Cobra.lifeStages.1.labelFemalePlural>rắn hổ mang cái tơ</Cobra.lifeStages.1.labelFemalePlural>
+  <Cobra.lifeStages.1.labelMale>rắn hổ mang đực tơ</Cobra.lifeStages.1.labelMale>
+  <Cobra.lifeStages.1.labelMalePlural>rắn hổ mang đực tơ</Cobra.lifeStages.1.labelMalePlural>
+  <Cobra.lifeStages.1.labelPlural>rắn hổ mang tơ</Cobra.lifeStages.1.labelPlural>
+  <Cobra.lifeStages.2.label>rắn hổ mang</Cobra.lifeStages.2.label>
+  <Cobra.lifeStages.2.labelFemale>rắn hổ mang cái</Cobra.lifeStages.2.labelFemale>
+  <Cobra.lifeStages.2.labelFemalePlural>rắn hổ mang cái</Cobra.lifeStages.2.labelFemalePlural>
+  <Cobra.lifeStages.2.labelMale>rắn hổ mang đực</Cobra.lifeStages.2.labelMale>
+  <Cobra.lifeStages.2.labelMalePlural>rắn hổ mang đực</Cobra.lifeStages.2.labelMalePlural>
+  <Cobra.lifeStages.2.labelPlural>rắn hổ mang</Cobra.lifeStages.2.labelPlural>
+  
+  <!-- EN: thrumbo -->
+  <Thrumbo.label>Thrumbo</Thrumbo.label>
+  <Thrumbo.labelFemale>Thrumbo cái</Thrumbo.labelFemale>
+  <Thrumbo.labelFemalePlural>Thrumbo cái</Thrumbo.labelFemalePlural>
+  <Thrumbo.labelMale>Thrumbo đực</Thrumbo.labelMale>
+  <Thrumbo.labelMalePlural>Thrumbo đực</Thrumbo.labelMalePlural>
+  <Thrumbo.labelPlural>Thrumbo</Thrumbo.labelPlural>
+  <!-- EN: thrumbo calf -->
+  <Thrumbo.lifeStages.thrumbo_calf.label>Thrumbo non</Thrumbo.lifeStages.thrumbo_calf.label>
+  <Thrumbo.lifeStages.thrumbo_calf.labelFemale>Thrumbo non</Thrumbo.lifeStages.thrumbo_calf.labelFemale>
+  <Thrumbo.lifeStages.thrumbo_calf.labelFemalePlural>Thrumbo non</Thrumbo.lifeStages.thrumbo_calf.labelFemalePlural>
+  <Thrumbo.lifeStages.thrumbo_calf.labelMale>Thrumbo non</Thrumbo.lifeStages.thrumbo_calf.labelMale>
+  <Thrumbo.lifeStages.thrumbo_calf.labelMalePlural>Thrumbo non</Thrumbo.lifeStages.thrumbo_calf.labelMalePlural>
+  <!-- EN: thrumbo calves -->
+  <Thrumbo.lifeStages.thrumbo_calf.labelPlural>Thrumbo non</Thrumbo.lifeStages.thrumbo_calf.labelPlural>
+  <Thrumbo.lifeStages.1.label>Thrumbo tơ</Thrumbo.lifeStages.1.label>
+  <Thrumbo.lifeStages.1.labelFemale>Thrumbo cái tơ</Thrumbo.lifeStages.1.labelFemale>
+  <Thrumbo.lifeStages.1.labelFemalePlural>Thrumbo cái tơ</Thrumbo.lifeStages.1.labelFemalePlural>
+  <Thrumbo.lifeStages.1.labelMale>Thrumbo đực tơ</Thrumbo.lifeStages.1.labelMale>
+  <Thrumbo.lifeStages.1.labelMalePlural>Thrumbo đực tơ</Thrumbo.lifeStages.1.labelMalePlural>
+  <Thrumbo.lifeStages.1.labelPlural>Thrumbo tơ</Thrumbo.lifeStages.1.labelPlural>
+  <Thrumbo.lifeStages.2.label>Thrumbo</Thrumbo.lifeStages.2.label>
+  <Thrumbo.lifeStages.2.labelFemale>Thrumbo cái</Thrumbo.lifeStages.2.labelFemale>
+  <Thrumbo.lifeStages.2.labelFemalePlural>Thrumbo cái</Thrumbo.lifeStages.2.labelFemalePlural>
+  <Thrumbo.lifeStages.2.labelMale>Thrumbo đực</Thrumbo.lifeStages.2.labelMale>
+  <Thrumbo.lifeStages.2.labelMalePlural>Thrumbo đực</Thrumbo.lifeStages.2.labelMalePlural>
+  <Thrumbo.lifeStages.2.labelPlural>Thrumbo</Thrumbo.lifeStages.2.labelPlural>
+  
+  <!-- EN: tortoise -->
+  <Tortoise.label>rùa</Tortoise.label>
+  <Tortoise.labelFemale>rùa cái</Tortoise.labelFemale>
+  <Tortoise.labelFemalePlural>rùa cái</Tortoise.labelFemalePlural>
+  <Tortoise.labelMale>rùa đực</Tortoise.labelMale>
+  <Tortoise.labelMalePlural>rùa đực</Tortoise.labelMalePlural>
+  <Tortoise.labelPlural>rùa</Tortoise.labelPlural>
+  <Tortoise.lifeStages.0.label>rùa non</Tortoise.lifeStages.0.label>
+  <Tortoise.lifeStages.0.labelFemale>rùa non</Tortoise.lifeStages.0.labelFemale>
+  <Tortoise.lifeStages.0.labelFemalePlural>rùa non</Tortoise.lifeStages.0.labelFemalePlural>
+  <Tortoise.lifeStages.0.labelMale>rùa non</Tortoise.lifeStages.0.labelMale>
+  <Tortoise.lifeStages.0.labelMalePlural>rùa non</Tortoise.lifeStages.0.labelMalePlural>
+  <Tortoise.lifeStages.0.labelPlural>rùa non</Tortoise.lifeStages.0.labelPlural>
+  <Tortoise.lifeStages.1.label>rùa tơ</Tortoise.lifeStages.1.label>
+  <Tortoise.lifeStages.1.labelFemale>rùa cái tơ</Tortoise.lifeStages.1.labelFemale>
+  <Tortoise.lifeStages.1.labelFemalePlural>rùa cái tơ</Tortoise.lifeStages.1.labelFemalePlural>
+  <Tortoise.lifeStages.1.labelMale>rùa đực tơ</Tortoise.lifeStages.1.labelMale>
+  <Tortoise.lifeStages.1.labelMalePlural>rùa đực tơ</Tortoise.lifeStages.1.labelMalePlural>
+  <Tortoise.lifeStages.1.labelPlural>rùa tơ</Tortoise.lifeStages.1.labelPlural>
+  <Tortoise.lifeStages.2.label>rùa</Tortoise.lifeStages.2.label>
+  <Tortoise.lifeStages.2.labelFemale>rùa cái</Tortoise.lifeStages.2.labelFemale>
+  <Tortoise.lifeStages.2.labelFemalePlural>rùa cái</Tortoise.lifeStages.2.labelFemalePlural>
+  <Tortoise.lifeStages.2.labelMale>rùa đực</Tortoise.lifeStages.2.labelMale>
+  <Tortoise.lifeStages.2.labelMalePlural>rùa đực</Tortoise.lifeStages.2.labelMalePlural>
+  <Tortoise.lifeStages.2.labelPlural>rùa</Tortoise.lifeStages.2.labelPlural>
+  
+</LanguageData>

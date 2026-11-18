@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+<!-- EN: anomaly -->
+  <Anomaly.label>dị thường</Anomaly.label>
+  <!-- EN: Unlock void-related technologies by studying unnatural entities.\n\nYou can have both a basic and an advanced project active at the same time. If no advanced project is active, advanced research will contribute to a basic project instead. -->
+  <Anomaly.generalDescription>Mở khóa các công nghệ liên quan đến Hư Không bằng cách nghiên cứu các thực thể phi tự nhiên.\n\nBạn có thể kích hoạt đồng thời cả một dự án cơ bản và một dự án nâng cao. Nếu không có dự án nâng cao nào được kích hoạt, nghiên cứu nâng cao sẽ đóng góp vào một dự án cơ bản thay thế.</Anomaly.generalDescription>
+  <!-- EN: Anomaly research projects -->
+  <Anomaly.generalTitle>Dự án nghiên cứu Dị Thường</Anomaly.generalTitle>
+  
+</LanguageData>

@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+<!-- EN: abhorrent -->
+  <Cannibalism_Abhorrent.label>ghê tởm</Cannibalism_Abhorrent.label>
+  <!-- EN: Eating human flesh is a deeply abhorrent and disgusting act. -->
+  <Cannibalism_Abhorrent.description>Ăn thịt người là một hành động vô cùng ghê tởm và buồn nôn.</Cannibalism_Abhorrent.description>
+  <!-- EN: Humanleather apparel -->
+  <Cannibalism_Abhorrent.comps.5.description>Trang phục da người</Cannibalism_Abhorrent.comps.5.description>
+
+  <!-- EN: acceptable -->
+  <Cannibalism_Acceptable.label>chấp nhận được</Cannibalism_Acceptable.label>
+  <!-- EN: Human meat is just meat, like any other. -->
+  <Cannibalism_Acceptable.description>Thịt người cũng chỉ là thịt, giống như bất kỳ loại thịt nào khác.</Cannibalism_Acceptable.description>
+
+  <!-- EN: disapproved -->
+  <Cannibalism_Disapproved.label>không tán thành</Cannibalism_Disapproved.label>
+  <!-- EN: Eating human flesh is an ugly thing to do. -->
+  <Cannibalism_Disapproved.description>Ăn thịt người là một việc làm xấu xa.</Cannibalism_Disapproved.description>
+  <!-- EN: Humanleather apparel -->
+  <Cannibalism_Disapproved.comps.5.description>Trang phục da người</Cannibalism_Disapproved.comps.5.description>
+
+  <!-- EN: horrible -->
+  <Cannibalism_Horrible.label>kinh khủng</Cannibalism_Horrible.label>
+  <!-- EN: Eating human flesh is a horrible thing to do. -->
+  <Cannibalism_Horrible.description>Ăn thịt người là một việc làm kinh khủng.</Cannibalism_Horrible.description>
+  <!-- EN: Humanleather apparel -->
+  <Cannibalism_Horrible.comps.5.description>Trang phục da người</Cannibalism_Horrible.comps.5.description>
+
+  <!-- EN: preferred -->
+  <Cannibalism_Preferred.label>ưa chuộng</Cannibalism_Preferred.label>
+  <!-- EN: To consume human meat is a noble and necessary part of life. -->
+  <Cannibalism_Preferred.description>Việc ăn thịt người là một phần cao quý và thiết yếu của cuộc sống.</Cannibalism_Preferred.description>
+  <!-- EN: No human meat for {HUMANMEATREQUIREDINTERVAL} days -->
+  <Cannibalism_Preferred.comps.1.description>Không có thịt người trong {HUMANMEATREQUIREDINTERVAL} ngày</Cannibalism_Preferred.comps.1.description>
+  <!-- EN: Humanleather apparel -->
+  <Cannibalism_Preferred.comps.2.description>Trang phục da người</Cannibalism_Preferred.comps.2.description>
+
+  <!-- EN: required (ravenous) -->
+  <Cannibalism_RequiredRavenous.label>bắt buộc (thèm khát)</Cannibalism_RequiredRavenous.label>
+  <!-- EN: Man-flesh is morality. To eat a meal without it is unthinkable. -->
+  <Cannibalism_RequiredRavenous.description>Thịt người chính là đạo lý. Ăn một bữa cơm mà thiếu nó là điều không thể tưởng tượng nổi.</Cannibalism_RequiredRavenous.description>
+  <!-- EN: No human meat for {HUMANMEATREQUIREDINTERVAL} days -->
+  <Cannibalism_RequiredRavenous.comps.3.description>Không có thịt người trong {HUMANMEATREQUIREDINTERVAL} ngày</Cannibalism_RequiredRavenous.comps.3.description>
+  <!-- EN: Humanleather apparel -->
+  <Cannibalism_RequiredRavenous.comps.4.description>Trang phục da người</Cannibalism_RequiredRavenous.comps.4.description>
+
+  <!-- EN: required (strong) -->
+  <Cannibalism_RequiredStrong.label>bắt buộc (mạnh mẽ)</Cannibalism_RequiredStrong.label>
+  <!-- EN: Consuming human flesh is important. It should be in every meal. -->
+  <Cannibalism_RequiredStrong.description>Ăn thịt người là điều quan trọng. Nó nên có mặt trong mọi bữa ăn.</Cannibalism_RequiredStrong.description>
+  <!-- EN: No human meat for {HUMANMEATREQUIREDINTERVAL} days -->
+  <Cannibalism_RequiredStrong.comps.3.description>Không có thịt người trong {HUMANMEATREQUIREDINTERVAL} ngày</Cannibalism_RequiredStrong.comps.3.description>
+  <!-- EN: Humanleather apparel -->
+  <Cannibalism_RequiredStrong.comps.4.description>Trang phục da người</Cannibalism_RequiredStrong.comps.4.description>
+  
+</LanguageData>

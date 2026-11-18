@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+<!-- EN:
+    <li>sanguophageShuttleCrashedLetterLabel->Crashed shuttle</li>
+    <li>sanguophageShuttleCrashedLetterText->A shuttle containing a sanguophage master and [thrallCount] thralls has crashed nearby. They will exit the crashed craft and prepare to fight.</li>
+    <li>reinforcementsArrivedLetterLabel->Thrall reinforcements</li>
+    <li>reinforcementsArrivedLetterText->Thralls are arriving in drop pods to reinforce the crashed sanguophage.</li>
+    <li>assaultBeginLetterLabel->Assault begun</li>
+    <li>assaultBeginLetterText->The hostile sanguophage master and [sanguophage_possessive] thralls have initiated an assault on the colony!</li>
+  -->
+  <SanguophageShip.questContentRules.rulesStrings>
+    <li>sanguophageShuttleCrashedLetterLabel->Tàu con thoi rơi</li>
+    <li>sanguophageShuttleCrashedLetterText->Một tàu con thoi chở theo một bậc thầy huyết tộc Sanguophage và [thrallCount] kẻ hầu cận đã rơi ở gần đây. Chúng sẽ bước ra khỏi con tàu gặp nạn và chuẩn bị chiến đấu.</li>
+    <li>reinforcementsArrivedLetterLabel->Kẻ hầu cận tiếp viện</li>
+    <li>reinforcementsArrivedLetterText->Những kẻ hầu cận đang đáp xuống bằng khoang đổ bộ để tiếp viện cho huyết tộc Sanguophage gặp nạn.</li>
+    <li>assaultBeginLetterLabel->Cuộc tấn công bắt đầu</li>
+    <li>assaultBeginLetterText->Bậc thầy huyết tộc Sanguophage thù địch cùng các kẻ hầu cận [sanguophage_possessive] đã phát động một cuộc tấn công vào khu thuộc địa!</li>
+  </SanguophageShip.questContentRules.rulesStrings>
+  <!-- EN:
+    <li>questDescription->You have intercepted a distress signal! A hostile shuttle carrying a sanguophage master and [thrallCount] thralls is having trouble with its engines. You can use signals to draw it down to a crash near [map_definite].\n\nOnce the ship has crashed, you can fight the sanguophage and [sanguophage_possessive] minions. If you can capture the master, you can force [sanguophage_objective] to turn one of your colonists into a sanguophage.\n\n[sanguophageInfo]</li>
+    <li>sanguophageInfo->(*Gray)About sanguophages: Sanguophages are ageless, deathless super-humans powered by archotech-created archites in the bloodstream. They are beautiful and extremely intelligent. They can heal any injury, and never suffer from disease or poison. In combat, they can launch deadly spines and heal injured friends. The price is that sanguophages must consume hemogen derived from human blood to survive, and they must periodically deathrest for long periods. They're easily destroyed by fire, and slowed down by UV light.(/Gray)</li>
+  -->
+  <SanguophageShip.questDescriptionRules.rulesStrings>
+    <li>questDescription->Bạn vừa chặn bắt được một tín hiệu cầu cứu! Một tàu con thoi thù địch chở theo một bậc thầy huyết tộc Sanguophage và [thrallCount] kẻ hầu cận đang gặp sự cố động cơ. Bạn có thể dùng tín hiệu để dụ nó lao xuống rơi gần [map_definite].\n\nKhi con tàu đã rơi, bạn có thể chiến đấu với huyết tộc Sanguophage đó cùng thuộc hạ [sanguophage_possessive]. Nếu bắt giữ được bậc thầy đó, bạn có thể ép [sanguophage_objective] biến một dân thuộc địa của bạn thành huyết tộc Sanguophage.\n\n[sanguophageInfo]</li>
+    <li>sanguophageInfo->(*Gray)Về huyết tộc Sanguophage: Huyết tộc Sanguophage là những siêu nhân bất lão, bất tử nhờ được vận hành bởi các hạt nano Archite do Siêu Trí Tuệ Archotech tạo ra trong mạch máu. Họ sở hữu vẻ ngoài mỹ miều và trí thông minh tuyệt đỉnh. Họ có thể tự chữa lành mọi vết thương và không bao giờ mắc bệnh hay trúng độc. Trong chiến đấu, họ có thể phóng ra những chiếc gai chết người và chữa thương cho đồng đội bị thương. Cái giá phải trả là huyết tộc Sanguophage phải hấp thụ tinh chất máu chiết xuất từ máu người để sinh tồn, và định kỳ phải rơi vào giấc ngủ đông hồi huyết kéo dài. Họ dễ bị lửa thiêu rụi và bị chậm lại dưới ánh sáng tia cực tím UV.(/Gray)</li>
+  </SanguophageShip.questDescriptionRules.rulesStrings>
+  <!-- EN:
+    <li>questName->[shipAdjective] [shipNoun]</li>
+    <li>shipAdjective->sanguophage</li>
+    <li>shipAdjective->bloodthirsty</li>
+    <li>shipAdjective->blood</li>
+    <li>shipAdjective->shadow</li>
+    <li>shipAdjective->dark</li>
+    <li>shipAdjective->crimson</li>
+    <li>shipAdjective->red</li>
+    <li>shipAdjective->scab</li>
+    <li>shipAdjective->hemic</li>
+    <li>shipAdjective->sanguine</li>
+    <li>shipNoun->ship</li>
+    <li>shipNoun->shuttle</li>
+    <li>shipNoun->craft</li>
+    <li>shipNoun->hulk</li>
+    <li>shipNoun->crash</li>
+    <li>shipNoun->wreck</li>
+  -->
+  <SanguophageShip.questNameRules.rulesStrings>
+    <li>questName->[shipNoun] [shipAdjective]</li>
+    <li>shipAdjective->huyết tộc Sanguophage</li>
+    <li>shipAdjective->khát máu</li>
+    <li>shipAdjective->đẫm máu</li>
+    <li>shipAdjective->bóng tối</li>
+    <li>shipAdjective->hắc ám</li>
+    <li>shipAdjective->đỏ thẫm</li>
+    <li>shipAdjective->đỏ rực</li>
+    <li>shipAdjective->vảy máu</li>
+    <li>shipAdjective->huyết sắc</li>
+    <li>shipAdjective->hồng huyết</li>
+    <li>shipNoun->Con tàu</li>
+    <li>shipNoun->Tàu con thoi</li>
+    <li>shipNoun->Phi thuyền</li>
+    <li>shipNoun->Xác tàu</li>
+    <li>shipNoun->Vụ rơi tàu</li>
+    <li>shipNoun->Đống xác tàu</li>
+  </SanguophageShip.questNameRules.rulesStrings>
+  
+</LanguageData>

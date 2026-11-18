@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+<!-- EN: detoxifier kidney -->
+  <DetoxifierKidney.label>thận lọc độc nhân tạo</DetoxifierKidney.label>
+  <!-- EN: An advanced artificial kidney. Using a series of nanofilters, it can rapidly remove a vast range of toxins from the blood, making it effective against environmental toxins, venoms, and injected poisons. -->
+  <DetoxifierKidney.description>Một quả thận nhân tạo tiên tiến. Sử dụng một chuỗi các màng lọc nano, nó có thể nhanh chóng loại bỏ hàng loạt độc tố khỏi máu, mang lại hiệu quả cao trước độc tố môi trường, nọc độc và chất độc tiêm nhiễm.</DetoxifierKidney.description>
+  
+  <!-- EN: detoxifier lung -->
+  <DetoxifierLung.label>phổi lọc độc nhân tạo</DetoxifierLung.label>
+  <!-- EN: An advanced artificial lung that uses microfilters to reduce the intake of environmental toxins, allowing the user to survive longer in polluted environments. Additionally, it negates the irritation of acidic smog and prevents lung rot in this lung. -->
+  <DetoxifierLung.description>Một lá phổi nhân tạo tiên tiến sử dụng các màng lọc siêu nhỏ để giảm lượng độc tố môi trường hít vào, giúp người dùng sống sót lâu hơn trong môi trường bị ô nhiễm. Ngoài ra, nó còn triệt tiêu sự kích ứng từ sương mù axit và ngăn ngừa bệnh thối phổi ở lá phổi này.</DetoxifierLung.description>
+  
+</LanguageData>

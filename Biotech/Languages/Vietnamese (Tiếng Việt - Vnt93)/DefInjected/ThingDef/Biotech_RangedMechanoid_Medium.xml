@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+<!-- EN: toxic needle -->
+  <Bullet_ToxicNeedleGun.label>đạn kim độc</Bullet_ToxicNeedleGun.label>
+
+  <!-- EN: beam graser -->
+  <Gun_BeamGraser.label>súng tia quét gamma</Gun_BeamGraser.label>
+  <!-- EN: A gamma ray laser which fires a sweeping beam. The narrow, high-energy beam can pierce thick armor and ignite targets. -->
+  <Gun_BeamGraser.description>Một loại vũ khí laser tia gamma bắn ra chùm tia quét. Chùm tia hẹp mang năng lượng cao có thể xuyên thủng lớp giáp dày và khiến mục tiêu bốc cháy.</Gun_BeamGraser.description>
+  <!-- EN: barrel -->
+  <Gun_BeamGraser.tools.barrel.label>nòng súng</Gun_BeamGraser.tools.barrel.label>
+  <!-- EN: beam graser -->
+  <Gun_BeamGraser.verbs.Verb_ShootBeam.label>súng tia quét gamma</Gun_BeamGraser.verbs.Verb_ShootBeam.label>
+
+  <!-- EN: needle launcher -->
+  <Gun_NeedleLauncher.label>súng phóng kim</Gun_NeedleLauncher.label>
+  <!-- EN: This mechanoid weapon is a compact version of the needle gun. Named after its needle-like projectiles, it fires single shots with great accuracy. The needle launcher has less range than its counterpart but is lightweight, allowing it to be wielded by fast-moving mechs. -->
+  <Gun_NeedleLauncher.description>Loại vũ khí cơ giới này là phiên bản nhỏ gọn của súng bắn kim. Được đặt tên theo những viên đạn hình kim, nó bắn từng phát một với độ chính xác rất cao. Súng phóng kim có tầm bắn ngắn hơn bản gốc nhưng trọng lượng nhẹ, cho phép các đơn vị cơ giới cơ động nhanh mang theo sử dụng.</Gun_NeedleLauncher.description>
+  <!-- EN: barrel -->
+  <Gun_NeedleLauncher.tools.barrel.label>nòng súng</Gun_NeedleLauncher.tools.barrel.label>
+  <!-- EN: needle launcher -->
+  <Gun_NeedleLauncher.verbs.Verb_Shoot.label>súng phóng kim</Gun_NeedleLauncher.verbs.Verb_Shoot.label>
+
+  <!-- EN: toxic needle gun -->
+  <Gun_ToxicNeedle.label>súng bắn kim độc</Gun_ToxicNeedle.label>
+  <!-- EN: A mechanoid-built gun that fires toxin-infused metal needles. It can fire long distances and will poison the target in addition to doing physical damage. -->
+  <Gun_ToxicNeedle.description>Một khẩu súng do cơ giới chế tạo chuyên bắn ra những mũi kim kim loại tẩm độc tố. Nó có thể bắn ở khoảng cách xa và sẽ đầu độc mục tiêu bên cạnh việc gây sát thương vật lý.</Gun_ToxicNeedle.description>
+  <!-- EN: barrel -->
+  <Gun_ToxicNeedle.tools.barrel.label>nòng súng</Gun_ToxicNeedle.tools.barrel.label>
+  <!-- EN: toxic needle gun -->
+  <Gun_ToxicNeedle.verbs.Verb_Shoot.label>súng bắn kim độc</Gun_ToxicNeedle.verbs.Verb_Shoot.label>
+  
+</LanguageData>

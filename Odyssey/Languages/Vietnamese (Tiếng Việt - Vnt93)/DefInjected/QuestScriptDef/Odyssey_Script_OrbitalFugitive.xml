@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+<!-- EN:
+    <li>questDescription(askerIsNull==true)->An anonymous AI has requested your help dealing with an outlaw named [fugitive_nameDef]. The AI claims [fugitive_nameDef] is wanted for [reason_AI].\n\n[fugitive_nameDef] has stolen a transport pod and has fled to an abandoned orbital platform.\n\nHaving heard rumors of your gravship, the AI requests that you travel to the abandoned platform and kill [fugitive_nameDef]. In return, it will reward you with a gravtech device.\n\nThe AI warns you that [fugitive_nameDef] may be in the company of hostile orbital pirates.</li>
+    <li>questDescription(asker_factionLeader==true)->[asker_faction_leaderTitle] [asker_nameFull] of [asker_faction_name] has sent us a message. A fugitive named [fugitive_nameDef] escaped from [asker_possessive] custody and used a transport pod to flee to an abandoned orbital platform. [fugitive_nameDef] was in custody for [reason].\n\nHaving heard rumors of your gravship, the [asker_faction_leaderTitle] asks that you travel to the abandoned platform and kill [fugitive_nameDef]. If you do so, [asker_nameDef] will reward you with a gravtech device.\n\n[asker_nameDef] warns you that [fugitive_nameDef] may be in the company of hostile orbital pirates.</li>
+    <li>questDescription(asker_royalInCurrentFaction==true)->[asker_nameFull], a [asker_royalTitleInCurrentFaction] of [asker_faction_name], requests that you track down and kill a dangerous fugitive known as [fugitive_nameDef]. The fugitive is wanted for [reason_royal].\n\n[fugitive_nameDef] is hiding out on an abandoned orbital platform and may be guarded by orbital pirates. If you kill the fugitive, [asker_nameDef] will reward you with a gravtech device.</li>
+    <li>reason_AI->the destruction of multiple high-level subpersona cores</li>
+    <li>reason_AI->deorbiting an AI satellite</li>
+    <li>reason_AI->crimes on numerous distant planets</li>
+    <li>reason_AI->unlicensed orbital trafficking of psychic artifacts</li>
+    <li>reason_AI->[reason]</li>
+    <li>reason_royal->drunkenly insulting the [asker_royalTitleInCurrentFaction] in a wedding speech</li>
+    <li>reason_royal->attempting to assassinate the [asker_royalTitleInCurrentFaction]</li>
+    <li>reason_royal->accidentally detonating a firefoam pack in an imperial shuttle</li>
+    <li>reason_royal->the improper use of a tornado generator near an imperial settlement</li>
+    <li>reason_royal->trying to orchestrate a rebellion</li>
+    <li>reason_royal->treason</li>
+    <li>reason_royal->[reason]</li>
+    <li>reason->collaborating with a sanguophage cabal</li>
+    <li>reason->trafficking dangerous psychic artifacts</li>
+    <li>reason->grand larceny and multiple counts of corporate sabotage</li>
+    <li>reason->unauthorized genetic experimentation</li>
+    <li>reason->inciting inter-factional conflict</li>
+    <li>reason->drunkenly profaning a peace ritual</li>
+    <li>reason->the destruction of an orbital trade vessel</li>
+  -->
+  <OrbitalFugitive.questDescriptionRules.rulesStrings>
+    <li>questDescription(askerIsNull==true)->Một AI ẩn danh vừa đề nghị bạn giúp xử lý một kẻ sống ngoài vòng pháp luật tên là [fugitive_nameDef]. AI này khẳng định [fugitive_nameDef] đang bị truy nã vì [reason_AI].\n\n[fugitive_nameDef] đã đánh cắp một kén vận tải và trốn đến một trạm quỹ đạo bỏ hoang.\n\nSau khi nghe đồn về con tàu phản trọng lực của bạn, AI này đề nghị bạn di chuyển tới trạm quỹ đạo bỏ hoang đó và tiêu diệt [fugitive_nameDef]. Đổi lại, nó sẽ thưởng cho bạn một thiết bị công nghệ phản trọng lực.\n\nAI cảnh báo rằng [fugitive_nameDef] có thể đang đi cùng bọn cướp quỹ đạo thù địch.</li>
+    <li>questDescription(asker_factionLeader==true)->[asker_faction_leaderTitle] [asker_nameFull] thuộc phe [asker_faction_name] vừa gửi cho chúng ta một thông điệp. Một kẻ đào tẩu tên là [fugitive_nameDef] đã trốn thoát khỏi nơi quản thúc [asker_possessive] và dùng kén vận tải bay tới một trạm quỹ đạo bỏ hoang. Trước đó [fugitive_nameDef] bị giam vì [reason].\n\nSau khi nghe đồn về con tàu phản trọng lực của bạn, vị [asker_faction_leaderTitle] đề nghị bạn tới trạm quỹ đạo bỏ hoang đó và tiêu diệt [fugitive_nameDef]. Nếu làm vậy, [asker_nameDef] sẽ thưởng cho bạn một thiết bị công nghệ phản trọng lực.\n\n[asker_nameDef] cảnh báo rằng [fugitive_nameDef] có thể đang đi cùng bọn cướp quỹ đạo thù địch.</li>
+    <li>questDescription(asker_royalInCurrentFaction==true)->[asker_nameFull], một [asker_royalTitleInCurrentFaction] của phe [asker_faction_name], yêu cầu bạn truy lùng và tiêu diệt một kẻ đào tẩu nguy hiểm mang tên [fugitive_nameDef]. Kẻ đào tẩu này đang bị truy nã vì [reason_royal].\n\n[fugitive_nameDef] đang ẩn náu trên một trạm quỹ đạo bỏ hoang và có thể có cướp quỹ đạo bảo vệ. Nếu bạn tiêu diệt được kẻ đào tẩu, [asker_nameDef] sẽ thưởng cho bạn một thiết bị công nghệ phản trọng lực.</li>
+    <li>reason_AI->phá hủy nhiều lõi bán nhân cách cấp cao</li>
+    <li>reason_AI->làm một vệ tinh AI chệch khỏi quỹ đạo</li>
+    <li>reason_AI->những tội ác trên vô số hành tinh xa xôi</li>
+    <li>reason_AI->buôn lậu trái phép các cổ vật tâm linh trên quỹ đạo</li>
+    <li>reason_AI->[reason]</li>
+    <li>reason_royal->uống say rồi lăng mạ [asker_royalTitleInCurrentFaction] trong bài phát biểu đám cưới</li>
+    <li>reason_royal->âm mưu ám sát [asker_royalTitleInCurrentFaction]</li>
+    <li>reason_royal->vô tình kích nổ một ba lô bọt chữa cháy bên trong tàu con thoi đế chế</li>
+    <li>reason_royal->sử dụng máy tạo lốc xoáy trái phép gần một khu định cư đế chế</li>
+    <li>reason_royal->tìm cách xúi giục một cuộc nổi loạn</li>
+    <li>reason_royal->tội phản quốc</li>
+    <li>reason_royal->[reason]</li>
+    <li>reason->cấu kết với một mật hội huyết tộc Sanguophage</li>
+    <li>reason->buôn lậu các cổ vật tâm linh nguy hiểm</li>
+    <li>reason->trộm cắp tài sản lớn và nhiều tội danh phá hoại tập đoàn</li>
+    <li>reason->thử nghiệm di truyền trái phép</li>
+    <li>reason->kích động xung đột giữa các phe phái</li>
+    <li>reason->uống say rồi xúc phạm một nghi thức hòa bình</li>
+    <li>reason->phá hủy một con tàu thương mại quỹ đạo</li>
+  </OrbitalFugitive.questDescriptionRules.rulesStrings>
+  <!-- EN:
+    <li>questName->The Hunt for [fugitive_nameDef]</li>
+    <li>questName->A Bounty for [fugitive_nameDef]</li>
+    <li>questName->[fugitive_nameDef] the [criminal]</li>
+    <li>questName->The Orbital [criminal]</li>
+    <li>criminal->Criminal</li>
+    <li>criminal->Fugitive</li>
+    <li>criminal->Outlaw</li>
+    <li>criminal->Felon</li>
+    <li>criminal->Renegade</li>
+  -->
+  <OrbitalFugitive.questNameRules.rulesStrings>
+    <li>questName->Cuộc săn lùng [fugitive_nameDef]</li>
+    <li>questName->Lệnh truy nã [fugitive_nameDef]</li>
+    <li>questName->[criminal] [fugitive_nameDef]</li>
+    <li>questName->[criminal] trên quỹ đạo</li>
+    <li>criminal->Tội phạm</li>
+    <li>criminal->Kẻ đào tẩu</li>
+    <li>criminal->Kẻ ngoài vòng pháp luật</li>
+    <li>criminal->Trọng phạm</li>
+    <li>criminal->Kẻ phản bội</li>
+  </OrbitalFugitive.questNameRules.rulesStrings>
+  
+</LanguageData>

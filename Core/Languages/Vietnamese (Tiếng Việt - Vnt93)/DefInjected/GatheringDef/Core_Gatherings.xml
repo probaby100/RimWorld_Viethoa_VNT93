@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+<!-- EN: marriage ceremony -->
+  <MarriageCeremony.label>lễ cưới</MarriageCeremony.label>
+  
+  <!-- EN: party -->
+  <Party.label>bữa tiệc</Party.label>
+  <!-- EN: The party has been called off. -->
+  <Party.calledOffMessage>Bữa tiệc đã bị hủy bỏ.</Party.calledOffMessage>
+  <!-- EN: The party has finished. -->
+  <Party.finishedMessage>Bữa tiệc đã kết thúc.</Party.finishedMessage>
+  <!-- EN: {ORGANIZER_labelShort} is throwing a party! Everyone who goes will gain recreation and social energy, and a lasting positive mood boost. -->
+  <Party.letterText>{ORGANIZER_labelShort} đang tổ chức một bữa tiệc! Mọi người tham dự sẽ được tăng điểm giải trí và năng lượng giao tiếp, đồng thời nhận hiệu ứng phấn chấn tâm trạng kéo dài.</Party.letterText>
+  <!-- EN: Party -->
+  <Party.letterTitle>Bữa tiệc</Party.letterTitle>
+  
+</LanguageData>

@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+<!-- EN: artificial brain -->
+  <ArtificialBrain.label>não nhân tạo</ArtificialBrain.label>
+  
+  <!-- EN: blade -->
+  <Blade.label>lưỡi dao</Blade.label>
+  
+  <!-- EN: fluid reprocessor -->
+  <FluidReprocessor.label>bộ tái xử lý chất lỏng</FluidReprocessor.label>
+  
+  <!-- EN: sound sensor -->
+  <HearingSensor.label>cảm biến âm thanh</HearingSensor.label>
+  
+  <!-- EN: arm -->
+  <MechanicalArm.label>cánh tay</MechanicalArm.label>
+  
+  <!-- EN: fifth body ring -->
+  <MechanicalCentipedeBodyFifthRing.label>vòng thân thứ năm</MechanicalCentipedeBodyFifthRing.label>
+  <!-- EN: body ring -->
+  <MechanicalCentipedeBodyFifthRing.labelShort>vòng thân</MechanicalCentipedeBodyFifthRing.labelShort>
+  
+  <!-- EN: first body ring -->
+  <MechanicalCentipedeBodyFirstRing.label>vòng thân thứ nhất</MechanicalCentipedeBodyFirstRing.label>
+  <!-- EN: body ring -->
+  <MechanicalCentipedeBodyFirstRing.labelShort>vòng thân</MechanicalCentipedeBodyFirstRing.labelShort>
+  
+  <!-- EN: fourth body ring -->
+  <MechanicalCentipedeBodyFourthRing.label>vòng thân thứ tư</MechanicalCentipedeBodyFourthRing.label>
+  <!-- EN: body ring -->
+  <MechanicalCentipedeBodyFourthRing.labelShort>vòng thân</MechanicalCentipedeBodyFourthRing.labelShort>
+  
+  <!-- EN: second body ring -->
+  <MechanicalCentipedeBodySecondRing.label>vòng thân thứ hai</MechanicalCentipedeBodySecondRing.label>
+  <!-- EN: body ring -->
+  <MechanicalCentipedeBodySecondRing.labelShort>vòng thân</MechanicalCentipedeBodySecondRing.labelShort>
+  
+  <!-- EN: sixth body ring -->
+  <MechanicalCentipedeBodySixthRing.label>vòng thân thứ sáu</MechanicalCentipedeBodySixthRing.label>
+  <!-- EN: body ring -->
+  <MechanicalCentipedeBodySixthRing.labelShort>vòng thân</MechanicalCentipedeBodySixthRing.labelShort>
+  
+  <!-- EN: third body ring -->
+  <MechanicalCentipedeBodyThirdRing.label>vòng thân thứ ba</MechanicalCentipedeBodyThirdRing.label>
+  <!-- EN: body ring -->
+  <MechanicalCentipedeBodyThirdRing.labelShort>vòng thân</MechanicalCentipedeBodyThirdRing.labelShort>
+  
+  <!-- EN: finger -->
+  <MechanicalFinger.label>ngón tay</MechanicalFinger.label>
+  
+  <!-- EN: foot -->
+  <MechanicalFoot.label>bàn chân</MechanicalFoot.label>
+  
+  <!-- EN: hand -->
+  <MechanicalHand.label>bàn tay</MechanicalHand.label>
+  
+  <!-- EN: head -->
+  <MechanicalHead.label>đầu</MechanicalHead.label>
+  
+  <!-- EN: leg -->
+  <MechanicalLeg.label>chân</MechanicalLeg.label>
+  
+  <!-- EN: neck -->
+  <MechanicalNeck.label>cổ</MechanicalNeck.label>
+  
+  <!-- EN: shoulder -->
+  <MechanicalShoulder.label>vai</MechanicalShoulder.label>
+  
+  <!-- EN: thorax -->
+  <MechanicalThorax.label>khoang ngực</MechanicalThorax.label>
+  
+  <!-- EN: thorax -->
+  <MechanicalThoraxCanManipulate.label>khoang ngực</MechanicalThoraxCanManipulate.label>
+  
+  <!-- EN: reactor -->
+  <Reactor.label>lò phản ứng</Reactor.label>
+  
+  <!-- EN: visual sensor -->
+  <SightSensor.label>cảm biến thị giác</SightSensor.label>
+  
+  <!-- EN: chemical analyzer -->
+  <SmellSensor.label>bộ phân tích hóa chất</SmellSensor.label>
+  
+</LanguageData>

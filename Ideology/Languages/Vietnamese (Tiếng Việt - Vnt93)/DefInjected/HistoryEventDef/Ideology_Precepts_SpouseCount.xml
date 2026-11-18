@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+<!-- EN: married to five or more spouses -->
+  <GotMarried_SpouseCount_FiveOrMore.label>kết hôn với năm bạn đời trở lên</GotMarried_SpouseCount_FiveOrMore.label>
+  
+  <!-- EN: married to four or more spouses -->
+  <GotMarried_SpouseCount_Four.label>kết hôn với bốn bạn đời trở lên</GotMarried_SpouseCount_Four.label>
+  
+  <!-- EN: married to three or more spouses -->
+  <GotMarried_SpouseCount_Three.label>kết hôn với ba bạn đời trở lên</GotMarried_SpouseCount_Three.label>
+  
+</LanguageData>

@@ -1,0 +1,166 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+<!-- EN: chinchilla -->
+  <Chinchilla.label>chuột chinchilla</Chinchilla.label>
+  <Chinchilla.labelFemale>chuột chinchilla cái</Chinchilla.labelFemale>
+  <Chinchilla.labelFemalePlural>chuột chinchilla cái</Chinchilla.labelFemalePlural>
+  <Chinchilla.labelMale>chuột chinchilla đực</Chinchilla.labelMale>
+  <Chinchilla.labelMalePlural>chuột chinchilla đực</Chinchilla.labelMalePlural>
+  <Chinchilla.labelPlural>chuột chinchilla</Chinchilla.labelPlural>
+  <Chinchilla.lifeStages.0.label>chuột chinchilla non</Chinchilla.lifeStages.0.label>
+  <Chinchilla.lifeStages.0.labelFemale>chuột chinchilla non</Chinchilla.lifeStages.0.labelFemale>
+  <Chinchilla.lifeStages.0.labelFemalePlural>chuột chinchilla non</Chinchilla.lifeStages.0.labelFemalePlural>
+  <Chinchilla.lifeStages.0.labelMale>chuột chinchilla non</Chinchilla.lifeStages.0.labelMale>
+  <Chinchilla.lifeStages.0.labelMalePlural>chuột chinchilla non</Chinchilla.lifeStages.0.labelMalePlural>
+  <Chinchilla.lifeStages.0.labelPlural>chuột chinchilla non</Chinchilla.lifeStages.0.labelPlural>
+  <Chinchilla.lifeStages.1.label>chuột chinchilla tơ</Chinchilla.lifeStages.1.label>
+  <Chinchilla.lifeStages.1.labelFemale>chuột chinchilla cái tơ</Chinchilla.lifeStages.1.labelFemale>
+  <Chinchilla.lifeStages.1.labelFemalePlural>chuột chinchilla cái tơ</Chinchilla.lifeStages.1.labelFemalePlural>
+  <Chinchilla.lifeStages.1.labelMale>chuột chinchilla đực tơ</Chinchilla.lifeStages.1.labelMale>
+  <Chinchilla.lifeStages.1.labelMalePlural>chuột chinchilla đực tơ</Chinchilla.lifeStages.1.labelMalePlural>
+  <Chinchilla.lifeStages.1.labelPlural>chuột chinchilla tơ</Chinchilla.lifeStages.1.labelPlural>
+  <Chinchilla.lifeStages.2.label>chuột chinchilla</Chinchilla.lifeStages.2.label>
+  <Chinchilla.lifeStages.2.labelFemale>chuột chinchilla cái</Chinchilla.lifeStages.2.labelFemale>
+  <Chinchilla.lifeStages.2.labelFemalePlural>chuột chinchilla cái</Chinchilla.lifeStages.2.labelFemalePlural>
+  <Chinchilla.lifeStages.2.labelMale>chuột chinchilla đực</Chinchilla.lifeStages.2.labelMale>
+  <Chinchilla.lifeStages.2.labelMalePlural>chuột chinchilla đực</Chinchilla.lifeStages.2.labelMalePlural>
+  <Chinchilla.lifeStages.2.labelPlural>chuột chinchilla</Chinchilla.lifeStages.2.labelPlural>
+  
+  <!-- EN: deer -->
+  <Deer.label>hươu</Deer.label>
+  <!-- EN: doe -->
+  <Deer.labelFemale>hươu cái</Deer.labelFemale>
+  <Deer.labelFemalePlural>hươu cái</Deer.labelFemalePlural>
+  <!-- EN: buck -->
+  <Deer.labelMale>hươu đực</Deer.labelMale>
+  <Deer.labelMalePlural>hươu đực</Deer.labelMalePlural>
+  <!-- EN: deer -->
+  <Deer.labelPlural>hươu</Deer.labelPlural>
+  <Deer.lifeStages.0.label>hươu non</Deer.lifeStages.0.label>
+  <Deer.lifeStages.0.labelFemale>hươu non</Deer.lifeStages.0.labelFemale>
+  <Deer.lifeStages.0.labelFemalePlural>hươu non</Deer.lifeStages.0.labelFemalePlural>
+  <Deer.lifeStages.0.labelMale>hươu non</Deer.lifeStages.0.labelMale>
+  <Deer.lifeStages.0.labelMalePlural>hươu non</Deer.lifeStages.0.labelMalePlural>
+  <Deer.lifeStages.0.labelPlural>hươu non</Deer.lifeStages.0.labelPlural>
+  <Deer.lifeStages.1.label>hươu tơ</Deer.lifeStages.1.label>
+  <Deer.lifeStages.1.labelFemale>hươu cái tơ</Deer.lifeStages.1.labelFemale>
+  <Deer.lifeStages.1.labelFemalePlural>hươu cái tơ</Deer.lifeStages.1.labelFemalePlural>
+  <Deer.lifeStages.1.labelMale>hươu đực tơ</Deer.lifeStages.1.labelMale>
+  <Deer.lifeStages.1.labelMalePlural>hươu đực tơ</Deer.lifeStages.1.labelMalePlural>
+  <Deer.lifeStages.1.labelPlural>hươu tơ</Deer.lifeStages.1.labelPlural>
+  <Deer.lifeStages.2.label>hươu</Deer.lifeStages.2.label>
+  <Deer.lifeStages.2.labelFemale>hươu cái</Deer.lifeStages.2.labelFemale>
+  <Deer.lifeStages.2.labelFemalePlural>hươu cái</Deer.lifeStages.2.labelFemalePlural>
+  <Deer.lifeStages.2.labelMale>hươu đực</Deer.lifeStages.2.labelMale>
+  <Deer.lifeStages.2.labelMalePlural>hươu đực</Deer.lifeStages.2.labelMalePlural>
+  <Deer.lifeStages.2.labelPlural>hươu</Deer.lifeStages.2.labelPlural>
+  
+  <!-- EN: gazelle -->
+  <Gazelle.label>linh dương gazelle</Gazelle.label>
+  <Gazelle.labelFemale>linh dương gazelle cái</Gazelle.labelFemale>
+  <Gazelle.labelFemalePlural>linh dương gazelle cái</Gazelle.labelFemalePlural>
+  <Gazelle.labelMale>linh dương gazelle đực</Gazelle.labelMale>
+  <Gazelle.labelMalePlural>linh dương gazelle đực</Gazelle.labelMalePlural>
+  <Gazelle.labelPlural>linh dương gazelle</Gazelle.labelPlural>
+  <Gazelle.lifeStages.0.label>linh dương gazelle non</Gazelle.lifeStages.0.label>
+  <Gazelle.lifeStages.0.labelFemale>linh dương gazelle non</Gazelle.lifeStages.0.labelFemale>
+  <Gazelle.lifeStages.0.labelFemalePlural>linh dương gazelle non</Gazelle.lifeStages.0.labelFemalePlural>
+  <Gazelle.lifeStages.0.labelMale>linh dương gazelle non</Gazelle.lifeStages.0.labelMale>
+  <Gazelle.lifeStages.0.labelMalePlural>linh dương gazelle non</Gazelle.lifeStages.0.labelMalePlural>
+  <Gazelle.lifeStages.0.labelPlural>linh dương gazelle non</Gazelle.lifeStages.0.labelPlural>
+  <Gazelle.lifeStages.1.label>linh dương gazelle tơ</Gazelle.lifeStages.1.label>
+  <Gazelle.lifeStages.1.labelFemale>linh dương gazelle cái tơ</Gazelle.lifeStages.1.labelFemale>
+  <Gazelle.lifeStages.1.labelFemalePlural>linh dương gazelle cái tơ</Gazelle.lifeStages.1.labelFemalePlural>
+  <Gazelle.lifeStages.1.labelMale>linh dương gazelle đực tơ</Gazelle.lifeStages.1.labelMale>
+  <Gazelle.lifeStages.1.labelMalePlural>linh dương gazelle đực tơ</Gazelle.lifeStages.1.labelMalePlural>
+  <Gazelle.lifeStages.1.labelPlural>linh dương gazelle tơ</Gazelle.lifeStages.1.labelPlural>
+  <Gazelle.lifeStages.2.label>linh dương gazelle</Gazelle.lifeStages.2.label>
+  <Gazelle.lifeStages.2.labelFemale>linh dương gazelle cái</Gazelle.lifeStages.2.labelFemale>
+  <Gazelle.lifeStages.2.labelFemalePlural>linh dương gazelle cái</Gazelle.lifeStages.2.labelFemalePlural>
+  <Gazelle.lifeStages.2.labelMale>linh dương gazelle đực</Gazelle.lifeStages.2.labelMale>
+  <Gazelle.lifeStages.2.labelMalePlural>linh dương gazelle đực</Gazelle.lifeStages.2.labelMalePlural>
+  <Gazelle.lifeStages.2.labelPlural>linh dương gazelle</Gazelle.lifeStages.2.labelPlural>
+<!-- EN: ibex -->
+  <Ibex.label>dê núi</Ibex.label>
+  <!-- EN: ibex doe -->
+  <Ibex.labelFemale>dê núi cái</Ibex.labelFemale>
+  <Ibex.labelFemalePlural>dê núi cái</Ibex.labelFemalePlural>
+  <!-- EN: ibex ram -->
+  <Ibex.labelMale>dê núi đực</Ibex.labelMale>
+  <Ibex.labelMalePlural>dê núi đực</Ibex.labelMalePlural>
+  <!-- EN: ibexes -->
+  <Ibex.labelPlural>dê núi</Ibex.labelPlural>
+  <Ibex.lifeStages.0.label>dê núi non</Ibex.lifeStages.0.label>
+  <Ibex.lifeStages.0.labelFemale>dê núi non</Ibex.lifeStages.0.labelFemale>
+  <Ibex.lifeStages.0.labelFemalePlural>dê núi non</Ibex.lifeStages.0.labelFemalePlural>
+  <Ibex.lifeStages.0.labelMale>dê núi non</Ibex.lifeStages.0.labelMale>
+  <Ibex.lifeStages.0.labelMalePlural>dê núi non</Ibex.lifeStages.0.labelMalePlural>
+  <Ibex.lifeStages.0.labelPlural>dê núi non</Ibex.lifeStages.0.labelPlural>
+  <Ibex.lifeStages.1.label>dê núi tơ</Ibex.lifeStages.1.label>
+  <Ibex.lifeStages.1.labelFemale>dê núi cái tơ</Ibex.lifeStages.1.labelFemale>
+  <Ibex.lifeStages.1.labelFemalePlural>dê núi cái tơ</Ibex.lifeStages.1.labelFemalePlural>
+  <Ibex.lifeStages.1.labelMale>dê núi đực tơ</Ibex.lifeStages.1.labelMale>
+  <Ibex.lifeStages.1.labelMalePlural>dê núi đực tơ</Ibex.lifeStages.1.labelMalePlural>
+  <Ibex.lifeStages.1.labelPlural>dê núi tơ</Ibex.lifeStages.1.labelPlural>
+  <Ibex.lifeStages.2.label>dê núi</Ibex.lifeStages.2.label>
+  <Ibex.lifeStages.2.labelFemale>dê núi cái</Ibex.lifeStages.2.labelFemale>
+  <Ibex.lifeStages.2.labelFemalePlural>dê núi cái</Ibex.lifeStages.2.labelFemalePlural>
+  <Ibex.lifeStages.2.labelMale>dê núi đực</Ibex.lifeStages.2.labelMale>
+  <Ibex.lifeStages.2.labelMalePlural>dê núi đực</Ibex.lifeStages.2.labelMalePlural>
+  <Ibex.lifeStages.2.labelPlural>dê núi</Ibex.lifeStages.2.labelPlural>
+  
+  <!-- EN: pig -->
+  <Pig.label>lợn</Pig.label>
+  <!-- EN: sow -->
+  <Pig.labelFemale>lợn nái</Pig.labelFemale>
+  <Pig.labelFemalePlural>lợn nái</Pig.labelFemalePlural>
+  <Pig.labelMale>lợn đực</Pig.labelMale>
+  <Pig.labelMalePlural>lợn đực</Pig.labelMalePlural>
+  <Pig.labelPlural>lợn</Pig.labelPlural>
+  <!-- EN: piglet -->
+  <Pig.lifeStages.piglet.label>lợn non</Pig.lifeStages.piglet.label>
+  <Pig.lifeStages.piglet.labelFemale>lợn non</Pig.lifeStages.piglet.labelFemale>
+  <Pig.lifeStages.piglet.labelFemalePlural>lợn non</Pig.lifeStages.piglet.labelFemalePlural>
+  <Pig.lifeStages.piglet.labelMale>lợn non</Pig.lifeStages.piglet.labelMale>
+  <Pig.lifeStages.piglet.labelMalePlural>lợn non</Pig.lifeStages.piglet.labelMalePlural>
+  <Pig.lifeStages.piglet.labelPlural>lợn non</Pig.lifeStages.piglet.labelPlural>
+  <Pig.lifeStages.1.label>lợn tơ</Pig.lifeStages.1.label>
+  <Pig.lifeStages.1.labelFemale>lợn cái tơ</Pig.lifeStages.1.labelFemale>
+  <Pig.lifeStages.1.labelFemalePlural>lợn cái tơ</Pig.lifeStages.1.labelFemalePlural>
+  <Pig.lifeStages.1.labelMale>lợn đực tơ</Pig.lifeStages.1.labelMale>
+  <Pig.lifeStages.1.labelMalePlural>lợn đực tơ</Pig.lifeStages.1.labelMalePlural>
+  <Pig.lifeStages.1.labelPlural>lợn tơ</Pig.lifeStages.1.labelPlural>
+  <Pig.lifeStages.2.label>lợn</Pig.lifeStages.2.label>
+  <Pig.lifeStages.2.labelFemale>lợn nái</Pig.lifeStages.2.labelFemale>
+  <Pig.lifeStages.2.labelFemalePlural>lợn nái</Pig.lifeStages.2.labelFemalePlural>
+  <Pig.lifeStages.2.labelMale>lợn đực</Pig.lifeStages.2.labelMale>
+  <Pig.lifeStages.2.labelMalePlural>lợn đực</Pig.lifeStages.2.labelMalePlural>
+  <Pig.lifeStages.2.labelPlural>lợn</Pig.lifeStages.2.labelPlural>
+  
+  <!-- EN: wild boar -->
+  <WildBoar.label>lợn rừng</WildBoar.label>
+  <WildBoar.labelFemale>lợn rừng cái</WildBoar.labelFemale>
+  <WildBoar.labelFemalePlural>lợn rừng cái</WildBoar.labelFemalePlural>
+  <WildBoar.labelMale>lợn rừng đực</WildBoar.labelMale>
+  <WildBoar.labelMalePlural>lợn rừng đực</WildBoar.labelMalePlural>
+  <WildBoar.labelPlural>lợn rừng</WildBoar.labelPlural>
+  <WildBoar.lifeStages.0.label>lợn rừng non</WildBoar.lifeStages.0.label>
+  <WildBoar.lifeStages.0.labelFemale>lợn rừng non</WildBoar.lifeStages.0.labelFemale>
+  <WildBoar.lifeStages.0.labelFemalePlural>lợn rừng non</WildBoar.lifeStages.0.labelFemalePlural>
+  <WildBoar.lifeStages.0.labelMale>lợn rừng non</WildBoar.lifeStages.0.labelMale>
+  <WildBoar.lifeStages.0.labelMalePlural>lợn rừng non</WildBoar.lifeStages.0.labelMalePlural>
+  <WildBoar.lifeStages.0.labelPlural>lợn rừng non</WildBoar.lifeStages.0.labelPlural>
+  <WildBoar.lifeStages.1.label>lợn rừng tơ</WildBoar.lifeStages.1.label>
+  <WildBoar.lifeStages.1.labelFemale>lợn rừng cái tơ</WildBoar.lifeStages.1.labelFemale>
+  <WildBoar.lifeStages.1.labelFemalePlural>lợn rừng cái tơ</WildBoar.lifeStages.1.labelFemalePlural>
+  <WildBoar.lifeStages.1.labelMale>lợn rừng đực tơ</WildBoar.lifeStages.1.labelMale>
+  <WildBoar.lifeStages.1.labelMalePlural>lợn rừng đực tơ</WildBoar.lifeStages.1.labelMalePlural>
+  <WildBoar.lifeStages.1.labelPlural>lợn rừng tơ</WildBoar.lifeStages.1.labelPlural>
+  <WildBoar.lifeStages.2.label>lợn rừng</WildBoar.lifeStages.2.label>
+  <WildBoar.lifeStages.2.labelFemale>lợn rừng cái</WildBoar.lifeStages.2.labelFemale>
+  <WildBoar.lifeStages.2.labelFemalePlural>lợn rừng cái</WildBoar.lifeStages.2.labelFemalePlural>
+  <WildBoar.lifeStages.2.labelMale>lợn rừng đực</WildBoar.lifeStages.2.labelMale>
+  <WildBoar.lifeStages.2.labelMalePlural>lợn rừng đực</WildBoar.lifeStages.2.labelMalePlural>
+  <WildBoar.lifeStages.2.labelPlural>lợn rừng</WildBoar.lifeStages.2.labelPlural>
+  
+</LanguageData>

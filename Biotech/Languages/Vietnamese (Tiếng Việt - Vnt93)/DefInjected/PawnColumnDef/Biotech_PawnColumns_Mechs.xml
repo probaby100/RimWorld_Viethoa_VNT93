@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+<!-- EN: allowed area -->
+  <AllowedAreaMech.label>vùng hoạt động</AllowedAreaMech.label>
+  <!-- EN: Allowed areas only apply for mechs in work and recharge modes. -->
+  <AllowedAreaMech.headerTip>Vùng hoạt động chỉ áp dụng cho robot cơ giới đang ở chế độ làm việc và sạc pin.</AllowedAreaMech.headerTip>
+
+  <!-- EN: auto repair -->
+  <AutoRepair.label>tự sửa chữa</AutoRepair.label>
+
+  <!-- EN: control group -->
+  <ControlGroup.label>nhóm điều khiển</ControlGroup.label>
+
+  <!-- EN: draft -->
+  <DraftMech.label>Dàn Trận</DraftMech.label>
+
+  <!-- EN: energy -->
+  <Energy.label>năng lượng</Energy.label>
+
+  <!-- EN: overseer -->
+  <Overseer.label>người điều khiển</Overseer.label>
+
+  <!-- EN: work mode -->
+  <WorkMode.label>chế độ làm việc</WorkMode.label>
+  
+</LanguageData>

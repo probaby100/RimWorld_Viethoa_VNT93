@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+<!-- EN: organ decay -->
+  <OrganDecayCreepjoiner.label>thoái hóa nội tạng</OrganDecayCreepjoiner.label>
+  <!-- EN: An untreatable degenerative disease affecting a single organ. The cause may be bacterial or viral. The illness seems to strike randomly from an unknown natural reservoir; it is not directly contagious between people.\n\nThis organ will slowly lose function before dying completely. Replace it with a bionic or natural organ. -->
+  <OrganDecayCreepjoiner.description>Một căn bệnh thoái hóa không thể chữa trị ảnh hưởng lên một cơ quan duy nhất. Nguyên nhân có thể do vi khuẩn hoặc virus. Căn bệnh dường như bùng phát ngẫu nhiên từ một nguồn lây tự nhiên chưa rõ; nó không lây trực tiếp từ người sang người.\n\nCơ quan này sẽ dần suy giảm chức năng trước khi hoại tử hoàn toàn. Hãy thay thế nó bằng một cơ quan cơ sinh học hoặc cơ quan tự nhiên.</OrganDecayCreepjoiner.description>
+  <!-- EN: {PAWN_labelShort}'s {1} was destroyed by organ decay. -->
+  <OrganDecayCreepjoiner.comps.HediffComp_DestroyOrgan.messageText>{1} của {PAWN_labelShort} đã bị hủy hoại do thoái hóa nội tạng.</OrganDecayCreepjoiner.comps.HediffComp_DestroyOrgan.messageText>
+  <!-- EN: minor -->
+  <OrganDecayCreepjoiner.stages.minor.label>nhẹ</OrganDecayCreepjoiner.stages.minor.label>
+  <!-- EN: moderate -->
+  <OrganDecayCreepjoiner.stages.moderate.label>vừa</OrganDecayCreepjoiner.stages.moderate.label>
+  <!-- EN: severe -->
+  <OrganDecayCreepjoiner.stages.severe.label>nặng</OrganDecayCreepjoiner.stages.severe.label>
+  <!-- EN: extreme -->
+  <OrganDecayCreepjoiner.stages.extreme.label>cực độ</OrganDecayCreepjoiner.stages.extreme.label>
+  
+  <!-- EN: organ decay -->
+  <OrganDecayUndiagnosedCreepjoiner.label>thoái hóa nội tạng</OrganDecayUndiagnosedCreepjoiner.label>
+  <!-- EN: This person is showing early signs of a severe condition which will cause their organs to rapidly deteriorate. They will begin to display symptoms within a matter of days. -->
+  <OrganDecayUndiagnosedCreepjoiner.description>Người này đang xuất hiện những dấu hiệu sớm của một chứng bệnh nghiêm trọng khiến các cơ quan nội tạng suy thoái nhanh chóng. Họ sẽ bắt đầu biểu hiện triệu chứng chỉ trong vài ngày tới.</OrganDecayUndiagnosedCreepjoiner.description>
+  <!-- EN: {PAWN_nameDef} is showing early signs of a severe condition which will cause their organs to rapidly deteriorate. {SURGEON_nameDef} can't yet tell exactly what is causing this, but {PAWN_nameDef} will become very ill within the next few days. -->
+  <OrganDecayUndiagnosedCreepjoiner.comps.HediffComp_SurgeryInspectable.surgicalDetectionDesc>{PAWN_nameDef} đang xuất hiện những dấu hiệu sớm của một chứng bệnh nghiêm trọng khiến các cơ quan nội tạng suy thoái nhanh chóng. {SURGEON_nameDef} vẫn chưa thể xác định chính xác nguyên nhân gây ra tình trạng này, nhưng {PAWN_nameDef} sẽ lâm bệnh rất nặng trong vài ngày tới.</OrganDecayUndiagnosedCreepjoiner.comps.HediffComp_SurgeryInspectable.surgicalDetectionDesc>
+  <!-- EN: {PAWN_nameDef} can no longer hide {PAWN_possessive} crippling condition. {PAWN_possessive} body is riddled with rotting organs - {PAWN_pronoun} is little more than a walking corpse. {PAWN_nameDef} has organ decay affecting the following body parts:\n\n{ORGANS}\n\nReplace the organs soon to keep {PAWN_nameDef} healthy. You can use bionic organs or natural ones taken from donors. -->
+  <OrganDecayUndiagnosedCreepjoiner.comps.HediffComp_ReplaceHediff.letterDesc>{PAWN_nameDef} không còn có thể che giấu tình trạng bệnh tật suy kiệt {PAWN_possessive} được nữa. Cơ thể {PAWN_possessive} đầy rẫy những cơ quan nội tạng đang thối rữa — {PAWN_pronoun} chẳng khác nào một cái xác biết đi. {PAWN_nameDef} đang mắc chứng thoái hóa nội tạng ảnh hưởng đến các bộ phận cơ thể sau:\n\n{ORGANS}\n\nHãy sớm thay thế các cơ quan này để giữ cho {PAWN_nameDef} khỏe mạnh. Bạn có thể sử dụng các cơ quan cơ sinh học hoặc cơ quan tự nhiên lấy từ người hiến tặng.</OrganDecayUndiagnosedCreepjoiner.comps.HediffComp_ReplaceHediff.letterDesc>
+  <!-- EN: Organ decay: {PAWN_nameDef} -->
+  <OrganDecayUndiagnosedCreepjoiner.comps.HediffComp_ReplaceHediff.letterLabel>Thoái hóa nội tạng: {PAWN_nameDef}</OrganDecayUndiagnosedCreepjoiner.comps.HediffComp_ReplaceHediff.letterLabel>
+  <!-- EN: diagnosed -->
+  <OrganDecayUndiagnosedCreepjoiner.stages.diagnosed.label>đã chẩn đoán</OrganDecayUndiagnosedCreepjoiner.stages.diagnosed.label>
+  
+  <!-- EN: organ decay -->
+  <OrganDecayUndiagnosedDuplicaton.label>thoái hóa nội tạng</OrganDecayUndiagnosedDuplicaton.label>
+  <!-- EN: This person is showing early signs of a severe condition which will cause their organs to rapidly deteriorate. They will begin to display symptoms within a matter of days. -->
+  <OrganDecayUndiagnosedDuplicaton.description>Người này đang xuất hiện những dấu hiệu sớm của một chứng bệnh nghiêm trọng khiến các cơ quan nội tạng suy thoái nhanh chóng. Họ sẽ bắt đầu biểu hiện triệu chứng chỉ trong vài ngày tới.</OrganDecayUndiagnosedDuplicaton.description>
+  <!-- EN: {PAWN_nameDef} is showing early signs of a severe condition which will cause their organs to rapidly deteriorate. {SURGEON_nameDef} can't yet tell exactly what is causing this, but {PAWN_nameDef} will become very ill within the next few days. -->
+  <OrganDecayUndiagnosedDuplicaton.comps.HediffComp_SurgeryInspectable.surgicalDetectionDesc>{PAWN_nameDef} đang xuất hiện những dấu hiệu sớm của một chứng bệnh nghiêm trọng khiến các cơ quan nội tạng suy thoái nhanh chóng. {SURGEON_nameDef} vẫn chưa thể xác định chính xác nguyên nhân gây ra tình trạng này, nhưng {PAWN_nameDef} sẽ lâm bệnh rất nặng trong vài ngày tới.</OrganDecayUndiagnosedDuplicaton.comps.HediffComp_SurgeryInspectable.surgicalDetectionDesc>
+  <!-- EN: {PAWN_nameDef} can no longer hide {PAWN_possessive} crippling condition. The duplication process has left {PAWN_possessive} body riddled with rotting organs. {PAWN_nameDef} has organ decay affecting the following body parts:\n\n{ORGANS}\n\nReplace the organs soon to keep {PAWN_nameDef} healthy. You can use bionic organs or natural ones taken from donors. -->
+  <OrganDecayUndiagnosedDuplicaton.comps.HediffComp_ReplaceHediff.letterDesc>{PAWN_nameDef} không còn có thể che giấu tình trạng bệnh tật suy kiệt {PAWN_possessive} được nữa. Quá trình nhân bản đã khiến cơ thể {PAWN_possessive} đầy rẫy những cơ quan nội tạng đang thối rữa. {PAWN_nameDef} đang mắc chứng thoái hóa nội tạng ảnh hưởng đến các bộ phận cơ thể sau:\n\n{ORGANS}\n\nHãy sớm thay thế các cơ quan này để giữ cho {PAWN_nameDef} khỏe mạnh. Bạn có thể sử dụng các cơ quan cơ sinh học hoặc cơ quan tự nhiên lấy từ người hiến tặng.</OrganDecayUndiagnosedDuplicaton.comps.HediffComp_ReplaceHediff.letterDesc>
+  <!-- EN: Organ decay: {PAWN_nameDef} -->
+  <OrganDecayUndiagnosedDuplicaton.comps.HediffComp_ReplaceHediff.letterLabel>Thoái hóa nội tạng: {PAWN_nameDef}</OrganDecayUndiagnosedDuplicaton.comps.HediffComp_ReplaceHediff.letterLabel>
+  <!-- EN: diagnosed -->
+  <OrganDecayUndiagnosedDuplicaton.stages.diagnosed.label>đã chẩn đoán</OrganDecayUndiagnosedDuplicaton.stages.diagnosed.label>
+  
+</LanguageData>

@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+<!-- EN: disapproved -->
+  <ChildLabor_Disapproved.label>không tán thành</ChildLabor_Disapproved.label>
+  <!-- EN: Childhood is sacred. We should let kids be kids. -->
+  <ChildLabor_Disapproved.description>Tuổi thơ thật thiêng liêng. Hãy để trẻ em được sống đúng với tuổi thơ.</ChildLabor_Disapproved.description>
+  <!-- EN: Children assigned work -->
+  <ChildLabor_Disapproved.comps.0.description>Trẻ em được phân công làm việc</ChildLabor_Disapproved.comps.0.description>
+  
+  <!-- EN: encouraged -->
+  <ChildLabor_Encouraged.label>khuyến khích</ChildLabor_Encouraged.label>
+  <!-- EN: Children build character through work. It's important for everyone to contribute. -->
+  <ChildLabor_Encouraged.description>Trẻ em rèn luyện nhân cách qua lao động. Điều quan trọng là mọi người đều cùng đóng góp.</ChildLabor_Encouraged.description>
+  <!-- EN: Children assigned recreation -->
+  <ChildLabor_Encouraged.comps.0.description>Trẻ em được phân công giải trí</ChildLabor_Encouraged.comps.0.description>
+  
+</LanguageData>

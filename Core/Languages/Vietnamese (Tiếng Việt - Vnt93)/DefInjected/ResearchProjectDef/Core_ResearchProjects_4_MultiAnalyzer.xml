@@ -1,0 +1,230 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+<!-- EN: advanced fabrication -->
+  <AdvancedFabrication.label>chế tạo cao cấp</AdvancedFabrication.label>
+  <!-- EN: Fabricate advanced components from standard components and other materials. -->
+  <AdvancedFabrication.description>Chế tạo linh kiện cao cấp từ linh kiện tiêu chuẩn và các vật liệu khác.</AdvancedFabrication.description>
+  <!-- EN:
+    <li>subject->advanced component fabrication</li>
+    <li>subject_story->traded advanced components to desperate rimworlders</li>
+    <li>subject_story->learned the secrets of fabricating advanced components and died without revealing them</li>
+    <li>subject_story->balked at the extreme cost of crafting advanced components and chose a simpler lifestyle</li>
+    <li>subject_gerund->fabricating advanced components</li>
+  -->
+  <AdvancedFabrication.generalRules.rulesStrings>
+    <li>subject->chế tạo linh kiện cao cấp</li>
+    <li>subject_story->đã bán linh kiện cao cấp cho những cư dân vùng rìa đang tuyệt vọng</li>
+    <li>subject_story->đã lĩnh hội bí mật chế tạo linh kiện cao cấp và qua đời mà không tiết lộ cho ai</li>
+    <li>subject_story->đã chùn bước trước chi phí cực kỳ đắt đỏ của việc chế tạo linh kiện cao cấp và chọn một lối sống giản dị hơn</li>
+    <li>subject_gerund->chế tạo linh kiện cao cấp</li>
+  </AdvancedFabrication.generalRules.rulesStrings>
+
+  <!-- EN: bionic replacements -->
+  <Bionics.label>bộ phận thay thế cơ sinh học</Bionics.label>
+  <!-- EN: Build high-tech bionic body parts to replace lost limbs and eyes. Requires a skilled doctor to attach. -->
+  <Bionics.description>Chế tạo các bộ phận cơ thể cơ sinh học công nghệ cao để thay thế tay chân và mắt đã mất. Cần một bác sĩ lành nghề để lắp đặt.</Bionics.description>
+  <!-- EN:
+    <li>subject->bionic prosthesis</li>
+    <li>subject_story->worked primarily with disfigured soldiers, crafting bespoke bionic facial elements so they could return to their loved ones</li>
+    <li>subject_story->studied slowed vids of human motion to better craft bionic prosthetics</li>
+    <li>subject_story->was volunteered to have the various prototype bionics  implanted, ending up as more machine than man</li>
+    <li>subject_gerund->constructing bionic prosthetics</li>
+    <li>subject_gerund->utilizing bionic body parts</li>
+  -->
+  <Bionics.generalRules.rulesStrings>
+    <li>subject->bộ phận giả cơ sinh học</li>
+    <li>subject_story->chủ yếu làm việc với những người lính bị biến dạng khuôn mặt, chế tác các bộ phận gương mặt cơ sinh học riêng biệt để họ có thể trở về với người thân</li>
+    <li>subject_story->đã nghiên cứu các đoạn phim quay chậm về chuyển động của con người để chế tạo bộ phận giả cơ sinh học tốt hơn</li>
+    <li>subject_story->đã tình nguyện cấy ghép đủ loại bộ phận cơ sinh học thử nghiệm, để rồi trở thành máy móc nhiều hơn là con người</li>
+    <li>subject_gerund->chế tạo bộ phận giả cơ sinh học</li>
+    <li>subject_gerund->sử dụng các bộ phận cơ thể cơ sinh học</li>
+  </Bionics.generalRules.rulesStrings>
+
+  <!-- EN: pulse-charged munitions -->
+  <ChargedShot.label>đạn nạp xung năng</ChargedShot.label>
+  <!-- EN: Build weapons which fire pulse-charged munitions for extra damage. Note that these also require advanced components. -->
+  <ChargedShot.description>Chế tạo các vũ khí bắn đạn nạp xung năng để gây sát thương cao hơn. Lưu ý rằng chúng cũng cần linh kiện cao cấp để chế tạo.</ChargedShot.description>
+  <!-- EN:
+    <li>subject->pulse munitions</li>
+    <li>subject_story->studied glitterworld monorails and modified the tech for weapons</li>
+    <li>subject_story->killed a mechanical crawler by kiting it with a charge lance</li>
+    <li>subject_story->learned how to imbue rifle ammunition with retained charge, heavily increasing its lethality</li>
+    <li>subject_gerund->constructing pulse munitions</li>
+    <li>subject_gerund->utilising pulse munitions</li>
+  -->
+  <ChargedShot.generalRules.rulesStrings>
+    <li>subject->đạn xung năng</li>
+    <li>subject_story->đã nghiên cứu tàu một ray trên thế giới hào nhoáng và cải tiến công nghệ đó cho vũ khí</li>
+    <li>subject_story->đã tiêu diệt một cỗ máy trườn cơ giới bằng cách vừa đánh thả diều vừa bắn thương xung năng</li>
+    <li>subject_story->đã học được cách tích điện lưu giữ vào đạn súng trường, làm tăng đáng kể uy lực sát thương của nó</li>
+    <li>subject_gerund->chế tạo đạn xung năng</li>
+    <li>subject_gerund->sử dụng đạn xung năng</li>
+  </ChargedShot.generalRules.rulesStrings>
+
+  <!-- EN: cryptosleep casket -->
+  <Cryptosleep.label>kén ngủ đông</Cryptosleep.label>
+  <!-- EN: Construct cryptosleep caskets, which can put living beings in a state of indefinite suspended animation. -->
+  <Cryptosleep.description>Xây dựng kén ngủ đông giúp đưa sinh vật sống vào trạng thái đình chỉ sự sống vô thời hạn.</Cryptosleep.description>
+  <!-- EN:
+    <li>subject->cryptosleep</li>
+    <li>subject_story->intended to test a prototype cryptosleep casket and woke a generation later, alone</li>
+    <li>subject_story->sentenced the system's worst criminal to indefinite cryptosleep rather than death</li>
+    <li>subject_story->used a cryptosleep capsule to suspend the terminally ill, so they could see their children once they'd grown up</li>
+    <li>subject_gerund->constructing cryptosleep caskets</li>
+    <li>subject_gerund->inducing cryptosleep</li>
+  -->
+  <Cryptosleep.generalRules.rulesStrings>
+    <li>subject->ngủ đông</li>
+    <li>subject_story->đã định thử nghiệm một kén ngủ đông mẫu thử và tỉnh dậy một thế hệ sau đó, hoàn toàn đơn độc</li>
+    <li>subject_story->đã kết án tên tội phạm tồi tệ nhất hệ sao mức án ngủ đông vô thời hạn thay cho cái chết</li>
+    <li>subject_story->đã dùng một khoang ngủ đông để tạm ngưng sự sống cho những bệnh nhân nan y, giúp họ có thể gặp lại con cái khi chúng đã trưởng thành</li>
+    <li>subject_gerund->xây dựng kén ngủ đông</li>
+    <li>subject_gerund->gây trạng thái ngủ đông</li>
+  </Cryptosleep.generalRules.rulesStrings>
+<!-- EN: fabrication -->
+  <Fabrication.label>chế tạo tinh xảo</Fabrication.label>
+  <!-- EN: Build fabrication benches, capable of high-tech projects ranging from component assembly to power armor construction. -->
+  <Fabrication.description>Xây dựng bàn chế tạo tinh xảo, đủ sức thực hiện các dự án công nghệ cao từ lắp ráp linh kiện cho đến chế tạo giáp trợ lực.</Fabrication.description>
+  <!-- EN: You now have the technology to build a fabrication bench - but it also requires some advanced components to get started. You can collect advanced components several ways:\n\n  -All outlander settlements sell advanced components. Send a caravan to buy some.\n  -Some visiting traders sell advanced components. Invite or wait for them.\n  -Some quests are rewarded with advanced components. -->
+  <Fabrication.discoveredLetterText>Bạn hiện đã có công nghệ để xây dựng bàn chế tạo tinh xảo - nhưng để khởi công vẫn cần một số linh kiện cao cấp. Bạn có thể thu thập linh kiện cao cấp bằng nhiều cách:\n\n  -Mọi khu định cư của dân vùng ngoài đều có bán linh kiện cao cấp. Hãy cử một đoàn lữ hành đến mua.\n  -Một số thương nhân ghé thăm có bán linh kiện cao cấp. Hãy mời hoặc chờ họ tới.\n  -Một số nhiệm vụ trao thưởng bằng linh kiện cao cấp.</Fabrication.discoveredLetterText>
+  <!-- EN: About: Getting advanced components -->
+  <Fabrication.discoveredLetterTitle>Về việc: Thu thập linh kiện cao cấp</Fabrication.discoveredLetterTitle>
+  <!-- EN:
+    <li>subject->high-tech fabrication benches</li>
+    <li>subject_story->spent many years crafting advanced components, to make fabrication benches to make more advanced components</li>
+    <li>subject_story->traded everything to build a single fabrication bench</li>
+    <li>subject_story->constructed technological marvels which the feral villagers worshipped as magical</li>
+    <li>subject_gerund->constructing high-tech projects</li>
+    <li>subject_gerund->building high-tech fabrication stations</li>
+  -->
+  <Fabrication.generalRules.rulesStrings>
+    <li>subject->bàn chế tạo tinh xảo công nghệ cao</li>
+    <li>subject_story->đã dành nhiều năm chế tạo linh kiện cao cấp chỉ để làm bàn chế tạo tinh xảo nhằm sản xuất ra nhiều linh kiện cao cấp hơn nữa</li>
+    <li>subject_story->đã đem đổi tất cả mọi thứ để xây dựng một chiếc bàn chế tạo tinh xảo</li>
+    <li>subject_story->đã chế tạo ra những kỳ công công nghệ mà dân làng hoang dã tôn thờ như phép thuật</li>
+    <li>subject_gerund->chế tạo các công trình công nghệ cao</li>
+    <li>subject_gerund->xây dựng các trạm chế tạo tinh xảo công nghệ cao</li>
+  </Fabrication.generalRules.rulesStrings>
+
+  <!-- EN: multi-analyzer -->
+  <MultiAnalyzer.label>máy phân tích đa năng</MultiAnalyzer.label>
+  <!-- EN: Build multi-analyzers which increase research speed and allow higher-level research projects. -->
+  <MultiAnalyzer.description>Xây dựng máy phân tích đa năng giúp tăng tốc độ nghiên cứu và mở khóa các dự án nghiên cứu cấp cao hơn.</MultiAnalyzer.description>
+  <!-- EN:
+    <li>subject->multi-analysis</li>
+    <li>subject_story->automated a research laboratory</li>
+    <li>subject_story->unlocked the trans-spectrum secrets of the universe</li>
+    <li>subject_story->helped identify new stable isotopes</li>
+    <li>subject_gerund->constructing multi-analyzers</li>
+  -->
+  <MultiAnalyzer.generalRules.rulesStrings>
+    <li>subject->phân tích đa năng</li>
+    <li>subject_story->đã tự động hóa một phòng thí nghiệm nghiên cứu</li>
+    <li>subject_story->đã giải mã những bí mật xuyên quang phổ của vũ trụ</li>
+    <li>subject_story->đã góp phần xác định những đồng vị bền mới</li>
+    <li>subject_gerund->xây dựng máy phân tích đa năng</li>
+  </MultiAnalyzer.generalRules.rulesStrings>
+
+  <!-- EN: marine armor -->
+  <PoweredArmor.label>giáp thủy quân lục chiến</PoweredArmor.label>
+  <!-- EN: Build marine armor, a general-use powered armor suit used by high-tech shock troops. Note that these also require advanced components. -->
+  <PoweredArmor.description>Chế tạo giáp thủy quân lục chiến, một bộ giáp trợ lực đa dụng thường được các đội xung kích công nghệ cao sử dụng. Lưu ý rằng chúng cũng cần linh kiện cao cấp.</PoweredArmor.description>
+  <!-- EN:
+    <li>subject->marine armor</li>
+    <li>subject_story->was employed by the shock troops to maintain their armor</li>
+    <li>subject_story->tested the armor by walking, unarmed, through a hostile feral village without receiving a scratch</li>
+    <li>subject_story->intended the armor as protection against the planet's hostile weather, but it worked well against the pirates too</li>
+    <li>subject_gerund->constructing shock troop armor</li>
+    <li>subject_gerund->constructing marine armor</li>
+    <li>subject_gerund->constructing general-use advanced armor</li>
+  -->
+  <PoweredArmor.generalRules.rulesStrings>
+    <li>subject->giáp thủy quân lục chiến</li>
+    <li>subject_story->từng được các đội xung kích thuê để bảo trì bộ giáp của họ</li>
+    <li>subject_story->đã thử nghiệm bộ giáp bằng cách tay không bước xuyên qua một ngôi làng hoang dã thù địch mà không hề bị trầy xước</li>
+    <li>subject_story->ban đầu dự định dùng bộ giáp để chống chọi thời tiết khắc nghiệt của hành tinh, nhưng nó cũng tỏ ra rất hiệu quả trước bọn cướp</li>
+    <li>subject_gerund->chế tạo giáp cho đội xung kích</li>
+    <li>subject_gerund->chế tạo giáp thủy quân lục chiến</li>
+    <li>subject_gerund->chế tạo giáp cao cấp đa dụng</li>
+  </PoweredArmor.generalRules.rulesStrings>
+
+  <!-- EN: recon armor -->
+  <ReconArmor.label>giáp trinh sát</ReconArmor.label>
+  <!-- EN: Craft recon armor, a light powered armor suit used by scout troops who need protection on the move. Note that these also require advanced components. -->
+  <ReconArmor.description>Chế tạo giáp trinh sát, một bộ giáp trợ lực hạng nhẹ dành cho lực lượng trinh sát cần được bảo vệ khi cơ động. Lưu ý rằng chúng cũng cần linh kiện cao cấp.</ReconArmor.description>
+  <!-- EN:
+    <li>subject->recon armor</li>
+    <li>subject_story->led the rebel scouts against the Imperial forces, until captured</li>
+    <li>subject_story->crafted powered armor light and resilient enough for the hammer-users to close with the enemy</li>
+    <li>subject_story->intended recon armor more for hunters than soldiers. It sold well, regardless</li>
+    <li>subject_gerund->crafting recon armor</li>
+    <li>subject_gerund->reducing armor weight</li>
+  -->
+  <ReconArmor.generalRules.rulesStrings>
+    <li>subject->giáp trinh sát</li>
+    <li>subject_story->đã dẫn dắt các trinh sát quân nổi dậy chống lại lực lượng Đế Chế cho đến khi bị bắt giữ</li>
+    <li>subject_story->đã chế tạo bộ giáp trợ lực đủ nhẹ và bền bỉ để các chiến binh dùng búa áp sát kẻ địch</li>
+    <li>subject_story->ban đầu thiết kế giáp trinh sát cho thợ săn nhiều hơn là binh lính. Dù vậy, nó vẫn bán rất chạy</li>
+    <li>subject_gerund->chế tạo giáp trinh sát</li>
+    <li>subject_gerund->giảm trọng lượng giáp</li>
+  </ReconArmor.generalRules.rulesStrings>
+<!-- EN: rocketswarm launcher -->
+  <RocketswarmLauncher.label>bệ phóng loạt rốc két</RocketswarmLauncher.label>
+  <!-- EN: Produce rocketswarm launchers, single-burst turrets which can devastate a wide area at a key moment in battle. -->
+  <RocketswarmLauncher.description>Chế tạo bệ phóng loạt rốc két, loại tháp pháo bắn một loạt có thể tàn phá diện rộng vào thời điểm then chốt trong trận chiến.</RocketswarmLauncher.description>
+  <!-- EN:
+    <li>subject->rocket turrets</li>
+    <li>subject_story->testified about the use of rocketswarm launchers against civilian targets</li>
+    <li>subject_story->constructed last-ditch defenses, including traps and launchers, in case the settlement was ever threatened</li>
+    <li>subject_story->started by constructing primitive rockets to reach space, but the high failure rate led to them being repurposed as weapons</li>
+    <li>subject_gerund->constructing rocket turrets</li>
+  -->
+  <RocketswarmLauncher.generalRules.rulesStrings>
+    <li>subject->tháp pháo rốc két</li>
+    <li>subject_story->đã làm chứng về việc sử dụng bệ phóng loạt rốc két nhằm vào các mục tiêu dân sự</li>
+    <li>subject_story->đã dựng lên tuyến phòng thủ cuối cùng, bao gồm bẫy và bệ phóng, đề phòng khu định cư bị đe dọa</li>
+    <li>subject_story->khởi đầu bằng việc chế tạo những tên lửa thô sơ để bay vào vũ trụ, nhưng tỷ lệ thất bại cao đã khiến chúng được chuyển đổi mục đích thành vũ khí</li>
+    <li>subject_gerund->xây dựng tháp pháo rốc két</li>
+  </RocketswarmLauncher.generalRules.rulesStrings>
+
+  <!-- EN: uranium slug turret -->
+  <SniperTurret.label>tháp pháo đạn thanh urani</SniperTurret.label>
+  <!-- EN: Produce the armor-penetrating uranium slug turret. It fires uranium slugs which tear through plasteel like paper, but it's less effective at close range. -->
+  <SniperTurret.description>Chế tạo tháp pháo đạn thanh urani xuyên giáp. Nó bắn ra những viên đạn thanh urani xé toạc thép nhựa mỏng như giấy, nhưng kém hiệu quả ở cự ly gần.</SniperTurret.description>
+  <!-- EN:
+    <li>subject->sniper turrets</li>
+    <li>subject_story->led the clean-up after the war, collecting spent radioactive uranium slugs from the front line</li>
+    <li>subject_story->saw a turret shoot straight through an assault mechanoid and needed to understand how</li>
+    <li>subject_story->researched the effects of ammunition density on armor</li>
+    <li>subject_gerund->constructing sniper turrets</li>
+  -->
+  <SniperTurret.generalRules.rulesStrings>
+    <li>subject->tháp pháo bắn tỉa</li>
+    <li>subject_story->đã chỉ huy công tác dọn dẹp sau chiến tranh, thu gom những viên đạn thanh urani phóng xạ đã bắn ngoài tiền tuyến</li>
+    <li>subject_story->đã chứng kiến một tháp pháo bắn xuyên thẳng qua một đơn vị cơ giới tấn công và quyết tâm tìm hiểu nguyên lý của nó</li>
+    <li>subject_story->đã nghiên cứu tác động của mật độ vật liệu đạn lên lớp giáp</li>
+    <li>subject_gerund->xây dựng tháp pháo bắn tỉa</li>
+  </SniperTurret.generalRules.rulesStrings>
+
+  <!-- EN: vitals monitor -->
+  <VitalsMonitor.label>máy theo dõi sinh hiệu</VitalsMonitor.label>
+  <!-- EN: Build vitals monitors which improve medical outcomes when placed next to hospital beds. -->
+  <VitalsMonitor.description>Xây dựng máy theo dõi sinh hiệu giúp cải thiện kết quả điều trị y tế khi đặt cạnh giường bệnh.</VitalsMonitor.description>
+  <!-- EN:
+    <li>subject->vital signs monitoring</li>
+    <li>subject_story->struggled in an overcrowded hospital and vowed to work for change</li>
+    <li>subject_story->nursed a glassworld survivor back to health</li>
+    <li>subject_story->monitored the isolation ward remotely, sending mechanoids in for treatments</li>
+    <li>subject_gerund->monitoring vital signs</li>
+    <li>subject_gerund->constructing vital signs monitors</li>
+  -->
+  <VitalsMonitor.generalRules.rulesStrings>
+    <li>subject->theo dõi dấu hiệu sinh tồn</li>
+    <li>subject_story->đã vật lộn làm việc trong một bệnh viện quá tải và thề sẽ tạo ra sự thay đổi</li>
+    <li>subject_story->đã chăm sóc một người sống sót từ thế giới thủy tinh cho đến khi bình phục hoàn toàn</li>
+    <li>subject_story->đã giám sát khu cách ly từ xa, điều động các đơn vị cơ giới vào bên trong để điều trị</li>
+    <li>subject_gerund->theo dõi dấu hiệu sinh tồn</li>
+    <li>subject_gerund->xây dựng máy theo dõi dấu hiệu sinh tồn</li>
+  </VitalsMonitor.generalRules.rulesStrings>
+  
+</LanguageData>

@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+<!-- EN: raid source -->
+  <RaidSource.label>nguồn tập kích</RaidSource.label>
+  <!-- EN: A guarded military staging area which sends periodic raids. -->
+  <RaidSource.description>Một khu vực tập kết quân sự được canh gác, chuyên cử đi các đợt tập kích định kỳ.</RaidSource.description>
+  <!-- EN: Attacking {0}. -->
+  <RaidSource.approachingReportString>Đang tấn công {0}.</RaidSource.approachingReportString>
+  <!-- EN: Attack {0} -->
+  <RaidSource.approachOrderString>Tấn công {0}</RaidSource.approachOrderString>
+  <!-- EN: There is an enemy outpost in this area. -->
+  <RaidSource.arrivedLetter>Có một tiền đồn của kẻ địch trong khu vực này.</RaidSource.arrivedLetter>
+  
+</LanguageData>

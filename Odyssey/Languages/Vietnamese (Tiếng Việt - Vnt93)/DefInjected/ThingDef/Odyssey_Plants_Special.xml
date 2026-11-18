@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+<!-- EN: archean seed -->
+  <ArcheanSeed.label>hạt giống cây archean</ArcheanSeed.label>
+  <!-- EN: The seed of an archean tree. It can be planted to grow an archean tree, which converts nearby terrain into rich soil.\n\nArchean trees were bioengineered to terraform deadworlds and early-stage rimworlds. They are hardy enough to survive in the vacuum of space and produce a small amount of oxygen. The tree's delicate roots prevent it from being replanted. -->
+  <ArcheanSeed.description>Hạt giống của một cây archean. Có thể đem trồng để mọc thành cây archean, giúp chuyển hóa địa hình xung quanh thành đất màu mỡ.\n\nCây archean được tạo ra bằng công nghệ sinh học để địa cải tạo các hành tinh chết và các hành tinh vùng rìa sơ khai. Chúng đủ sức sống bền bỉ để tồn tại trong môi trường chân không ngoài vũ trụ và tạo ra một lượng nhỏ oxy. Bộ rễ mỏng manh khiến việc đào bứng đem trồng lại loài cây này là bất khả thi.</ArcheanSeed.description>
+
+  <!-- EN: chopped Archean stump -->
+  <ChoppedStump_Archean.label>gốc cây archean bị chặt</ChoppedStump_Archean.label>
+  <!-- EN: A stump left behind after an archean tree has been felled. The stump can be extracted but yields very little usable wood. Left outdoors, the stump will deteriorate in time. -->
+  <ChoppedStump_Archean.description>Một gốc cây sót lại sau khi một cây archean bị đốn hạ. Có thể nhổ bỏ gốc cây nhưng nó cho rất ít gỗ dùng được. Nếu để ngoài trời, gốc cây sẽ dần mục nát theo thời gian.</ChoppedStump_Archean.description>
+
+  <!-- EN: archean tree -->
+  <Plant_TreeArchean.label>cây archean</Plant_TreeArchean.label>
+  <!-- EN: A tree bioengineered to terraform deadworlds and early-stage rimworlds. The tree hosts a special microbial community in its roots which enriches nearby terrain into rich soil. The trees are hardy enough to survive in the vacuum of space and produce a small amount of oxygen.\n\nArchean trees are sterile, preventing them from becoming an invasive species after terraforming has been completed. They can only be grown from seeds produced on glitterworld planets. The tree's delicate root system prevents it from being replanted. -->
+  <Plant_TreeArchean.description>Một loài cây được tạo ra bằng công nghệ sinh học để địa cải tạo các hành tinh chết và các hành tinh vùng rìa sơ khai. Bộ rễ của cây mang một quần thể vi sinh vật đặc biệt giúp làm giàu địa hình xung quanh thành đất màu mỡ. Loài cây này đủ sức sống bền bỉ để tồn tại trong môi trường chân không ngoài vũ trụ và tạo ra một lượng nhỏ oxy.\n\nCây archean vô sinh, ngăn không cho chúng trở thành loài xâm lấn sau khi quá trình địa cải tạo hoàn tất. Chúng chỉ có thể mọc lên từ những hạt giống được tạo ra trên các thế giới hào nhoáng. Hệ rễ mỏng manh khiến việc đào bứng đem trồng lại loài cây này là bất khả thi.</Plant_TreeArchean.description>
+
+  <!-- EN: smashed Archean stump -->
+  <SmashedStump_Archean.label>gốc cây archean bị phá nát</SmashedStump_Archean.label>
+  <!-- EN: The remnants of an archean tree destroyed by damage. It's ugly. The stump can be extracted but yields very little usable wood. Left outdoors, the stump will deteriorate in time. -->
+  <SmashedStump_Archean.description>Phần còn sót lại của một cây archean bị phá hủy do sát thương. Nó trông rất xấu xí. Có thể nhổ bỏ gốc cây nhưng nó cho rất ít gỗ dùng được. Nếu để ngoài trời, gốc cây sẽ dần mục nát theo thời gian.</SmashedStump_Archean.description>
+  
+</LanguageData>

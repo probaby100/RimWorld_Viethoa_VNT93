@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+<!-- EN: ancient mechanitor complex -->
+  <GiveQuest_AncientComplex_Mechanitor.label>khu phức hợp cổ đại của người điều khiển robot cơ giới</GiveQuest_AncientComplex_Mechanitor.label>
+  <!-- EN: ancient mechanitor complex -->
+  <GiveQuest_AncientComplex_Mechanitor.letterLabel>khu phức hợp cổ đại của người điều khiển robot cơ giới</GiveQuest_AncientComplex_Mechanitor.letterLabel>
+
+  <!-- EN: polux tree -->
+  <PoluxTreeSpawn.label>cây hút độc Polux</PoluxTreeSpawn.label>
+  <!-- EN: Polux tree sprout -->
+  <PoluxTreeSpawn.letterLabel>Cây hút độc Polux đâm chồi</PoluxTreeSpawn.letterLabel>
+  <!-- EN: A polux tree has sprouted nearby!\n\nPolux trees slowly absorb pollution from the terrain around them. Unlike most methods of clearing polluted terrain, polux trees do not generate toxic wastepacks. -->
+  <PoluxTreeSpawn.letterText>Một cây hút độc Polux vừa đâm chồi ở gần đây!\n\nCây hút độc Polux từ từ hấp thụ ô nhiễm từ vùng đất xung quanh chúng. Khác với hầu hết các phương pháp làm sạch địa hình bị ô nhiễm khác, cây hút độc Polux không tạo ra túi chất thải độc.</PoluxTreeSpawn.letterText>
+
+  <!-- EN: transport pod crash -->
+  <RefugeePodCrash_Baby.label>khoang vận chuyển rơi xuống</RefugeePodCrash_Baby.label>
+  
+</LanguageData>

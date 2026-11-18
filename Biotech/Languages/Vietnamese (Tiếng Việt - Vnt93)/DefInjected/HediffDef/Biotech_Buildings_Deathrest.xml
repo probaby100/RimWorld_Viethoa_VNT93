@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+<!-- EN: glucosoid rush -->
+  <GlucosoidRush.label>tăng tốc glucosoid</GlucosoidRush.label>
+  <!-- EN: Move speed is increased because this person used a glucosoid pump while deathresting. This effect lasts until the next deathrest. -->
+  <GlucosoidRush.description>Tốc độ di chuyển được tăng cường do người này đã sử dụng máy bơm glucosoid trong lúc Ngủ Đông Hồi Huyết. Hiệu ứng này kéo dài đến lần Ngủ Đông Hồi Huyết tiếp theo.</GlucosoidRush.description>
+  <!-- EN: Lasts until the next deathrest. -->
+  <GlucosoidRush.extraTooltip>Kéo dài đến lần Ngủ Đông Hồi Huyết tiếp theo.</GlucosoidRush.extraTooltip>
+  
+  <!-- EN: hemogen amplified -->
+  <HemogenAmplified.label>khuếch đại tinh chất máu</HemogenAmplified.label>
+  <!-- EN: All hemogen gains are multiplied up because this person used a hemogen amplifier while deathresting. This effect lasts until the next deathrest. -->
+  <HemogenAmplified.description>Mọi lượng Tinh Chất Máu thu được đều được nhân lên do người này đã sử dụng máy khuếch đại tinh chất máu trong lúc Ngủ Đông Hồi Huyết. Hiệu ứng này kéo dài đến lần Ngủ Đông Hồi Huyết tiếp theo.</HemogenAmplified.description>
+  <!-- EN: Lasts until the next deathrest. -->
+  <HemogenAmplified.extraTooltip>Kéo dài đến lần Ngủ Đông Hồi Huyết tiếp theo.</HemogenAmplified.extraTooltip>
+  
+  <!-- EN: psychofluid rush -->
+  <PsychofluidRush.label>tăng cường dịch tâm linh</PsychofluidRush.label>
+  <!-- EN: Psychic sensitivity is enhanced because this person used a psychofluid pump while deathresting. This effect lasts until the next deathrest. -->
+  <PsychofluidRush.description>Độ nhạy cảm tâm linh được tăng cường do người này đã sử dụng máy bơm dịch tâm linh trong lúc Ngủ Đông Hồi Huyết. Hiệu ứng này kéo dài đến lần Ngủ Đông Hồi Huyết tiếp theo.</PsychofluidRush.description>
+  <!-- EN: Lasts until the next deathrest. -->
+  <PsychofluidRush.extraTooltip>Kéo dài đến lần Ngủ Đông Hồi Huyết tiếp theo.</PsychofluidRush.extraTooltip>
+  
+</LanguageData>

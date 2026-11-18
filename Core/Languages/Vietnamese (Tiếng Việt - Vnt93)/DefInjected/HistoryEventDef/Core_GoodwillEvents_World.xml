@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+<!-- EN: attacked caravan -->
+  <AttackedCaravan.label>đã tấn công đoàn lữ hành</AttackedCaravan.label>
+  
+  <!-- EN: attacked settlement -->
+  <AttackedSettlement.label>đã tấn công khu định cư</AttackedSettlement.label>
+  
+  <!-- EN: destroyed enemy base -->
+  <DestroyedEnemyBase.label>đã phá hủy căn cứ kẻ địch</DestroyedEnemyBase.label>
+  
+  <!-- EN: settlement proximity -->
+  <SettlementProximity.label>vị trí gần khu định cư</SettlementProximity.label>
+  
+</LanguageData>

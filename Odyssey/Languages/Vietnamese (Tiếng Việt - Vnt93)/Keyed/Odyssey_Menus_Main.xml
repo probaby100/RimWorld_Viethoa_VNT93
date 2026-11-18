@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+<!-- Create/review world -->
+  <!-- EN: Landmarks -->
+  <PlanetLandmarkDensity>Mật độ địa danh</PlanetLandmarkDensity>
+  <!-- EN: Sparse -->
+  <PlanetLandmarkDensity_Low>Thưa thớt</PlanetLandmarkDensity_Low>
+  <!-- EN: Normal -->
+  <PlanetLandmarkDensity_Normal>Trung bình</PlanetLandmarkDensity_Normal>
+  <!-- EN: Crowded -->
+  <PlanetLandmarkDensity_High>Dày đặc</PlanetLandmarkDensity_High>
+  
+  <!-- EN: Preparing for takeoff -->
+  <GeneratingGravship>Đang chuẩn bị cất cánh</GeneratingGravship>
+  <!-- EN: Preparing for landing -->
+  <PreparingForLanding>Đang chuẩn bị hạ cánh</PreparingForLanding>
+
+  <!-- EN: Subject -->
+  <Subject>Chủ đề</Subject>
+
+  <!-- EN: Fishing yield -->
+  <Difficulty_FishingYieldFactor_Label>Sản lượng câu cá</Difficulty_FishingYieldFactor_Label>
+  <!-- EN: Adjust how many fish are caught when fishing. -->
+  <Difficulty_FishingYieldFactor_Info>Điều chỉnh lượng cá bắt được khi câu cá.</Difficulty_FishingYieldFactor_Info>
+
+  <!-- EN: Disabling {0} will make it impossible to complete major Odyssey quests. -->
+  <OdysseyFactionDisabledContentWarning>Tắt {0} sẽ khiến bạn không thể hoàn thành các nhiệm vụ cốt truyện chính của Odyssey.</OdysseyFactionDisabledContentWarning>
+</LanguageData>

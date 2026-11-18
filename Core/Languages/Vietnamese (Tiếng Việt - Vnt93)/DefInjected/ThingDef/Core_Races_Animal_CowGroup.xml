@@ -1,0 +1,193 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+<!-- EN: bison -->
+  <Bison.label>bò rừng bison</Bison.label>
+  <!-- EN: A large plant eating mammal appearing in the savannah wilderness. Tamed are quite docile, but enraged are fast and dangerous. -->
+  <Bison.description>Một loài thú có vú ăn cỏ cỡ lớn xuất hiện ở vùng hoang dã xavan. Khi được thuần hóa chúng khá hiền lành, nhưng khi nổi điên lại rất nhanh nhẹn và nguy hiểm.</Bison.description>
+  <!-- EN: head -->
+  <Bison.tools.head.label>đầu</Bison.tools.head.label>
+  <!-- EN: left hoof -->
+  <Bison.tools.left_hoof.label>guốc trái</Bison.tools.left_hoof.label>
+  <!-- EN: hoof -->
+  <Bison.tools.left_hoof.labelNoLocation>guốc</Bison.tools.left_hoof.labelNoLocation>
+  <!-- EN: right hoof -->
+  <Bison.tools.right_hoof.label>guốc phải</Bison.tools.right_hoof.label>
+  <!-- EN: hoof -->
+  <Bison.tools.right_hoof.labelNoLocation>guốc</Bison.tools.right_hoof.labelNoLocation>
+  
+  <!-- EN: boomalope -->
+  <Boomalope.label>Boomalope</Boomalope.label>
+  <!-- EN: Engineered for chemicals production, the boomalope grows a large sac of volatile chemicals on its back. Though it is weak and fragile for its size, other animals have learned to avoid it because of the huge explosion it produces when it dies. It can be milked to produce chemfuel - very carefully. -->
+  <Boomalope.description>Được biến đổi gen để sản xuất hóa chất, Boomalope mọc một túi lớn chứa đầy hóa chất dễ bay hơi trên lưng. Dù yếu ớt và mong manh so với kích thước của nó, các loài thú khác đã học được cách tránh xa nó vì vụ nổ khổng lồ mà nó gây ra khi chết. Có thể vắt từ nó để thu nhiên liệu hóa học - một cách hết sức cẩn thận.</Boomalope.description>
+  <!-- EN: head -->
+  <Boomalope.tools.head.label>đầu</Boomalope.tools.head.label>
+  <!-- EN: left hoof -->
+  <Boomalope.tools.left_hoof.label>guốc trái</Boomalope.tools.left_hoof.label>
+  <!-- EN: hoof -->
+  <Boomalope.tools.left_hoof.labelNoLocation>guốc</Boomalope.tools.left_hoof.labelNoLocation>
+  <!-- EN: right hoof -->
+  <Boomalope.tools.right_hoof.label>guốc phải</Boomalope.tools.right_hoof.label>
+  <!-- EN: hoof -->
+  <Boomalope.tools.right_hoof.labelNoLocation>guốc</Boomalope.tools.right_hoof.labelNoLocation>
+  
+  <!-- EN: caribou -->
+  <Caribou.label>tuần lộc</Caribou.label>
+  <!-- EN: A large member of the deer family, well-adapted to life in cold climates. Caribou can be milked, but refuse to carry packs. -->
+  <Caribou.description>Một thành viên cỡ lớn của họ hươu nai, thích nghi tốt với cuộc sống ở vùng khí hậu lạnh giá. Tuần lộc có thể vắt sữa, nhưng từ chối thồ hàng.</Caribou.description>
+  <!-- EN: left hoof -->
+  <Caribou.tools.left_hoof.label>guốc trái</Caribou.tools.left_hoof.label>
+  <!-- EN: hoof -->
+  <Caribou.tools.left_hoof.labelNoLocation>guốc</Caribou.tools.left_hoof.labelNoLocation>
+  <!-- EN: right hoof -->
+  <Caribou.tools.right_hoof.label>guốc phải</Caribou.tools.right_hoof.label>
+  <!-- EN: hoof -->
+  <Caribou.tools.right_hoof.labelNoLocation>guốc</Caribou.tools.right_hoof.labelNoLocation>
+  <!-- EN: head -->
+  <Caribou.tools.head.label>đầu</Caribou.tools.head.label>
+  
+  <!-- EN: cow -->
+  <Cow.label>bò</Cow.label>
+  <!-- EN: A large domesticated ungulate, cows have been bred for millennia to produce huge amounts of milk, meat, and leather. They are exceptionally gentle creatures and will never seek revenge, no matter how many times they are harmed. Most of them are so adapted to farm life that they cannot survive in the wild. -->
+  <Cow.description>Là một loài thú móng guốc thuần hóa cỡ lớn, bò đã được nhân giống suốt hàng thiên niên kỷ để tạo ra lượng lớn sữa, thịt và da. Chúng là những sinh vật đặc biệt hiền lành và sẽ không bao giờ trả thù, bất kể bị gây hại bao nhiêu lần. Hầu hết chúng đã quá quen với đời sống trang trại đến mức không thể sinh tồn ngoài tự nhiên.</Cow.description>
+  <!-- EN: beef -->
+  <Cow.race.meatLabel>thịt bò</Cow.race.meatLabel>
+  <!-- EN: head -->
+  <Cow.tools.head.label>đầu</Cow.tools.head.label>
+  <!-- EN: left hoof -->
+  <Cow.tools.left_hoof.label>guốc trái</Cow.tools.left_hoof.label>
+  <!-- EN: hoof -->
+  <Cow.tools.left_hoof.labelNoLocation>guốc</Cow.tools.left_hoof.labelNoLocation>
+  <!-- EN: right hoof -->
+  <Cow.tools.right_hoof.label>guốc phải</Cow.tools.right_hoof.label>
+  <!-- EN: hoof -->
+  <Cow.tools.right_hoof.labelNoLocation>guốc</Cow.tools.right_hoof.labelNoLocation>
+  
+  <!-- EN: donkey -->
+  <Donkey.label>lừa</Donkey.label>
+  <!-- EN: A small relative of the horse, domesticated in ancient times for farm work. Its goofy call is simultaneously annoying and endearing.\n\nWhen in a caravan, people can ride donkeys to increase the caravan's speed. -->
+  <Donkey.description>Một họ hàng cỡ nhỏ của ngựa, được thuần hóa từ thời cổ đại để làm việc đồng áng. Tiếng kêu ngốc nghếch của nó vừa gây khó chịu nhưng cũng vừa đáng mến.\n\nKhi đi trong đoàn lữ hành, mọi người có thể cưỡi lừa để tăng tốc độ di chuyển của đoàn.</Donkey.description>
+  <!-- EN: head -->
+  <Donkey.tools.head.label>đầu</Donkey.tools.head.label>
+  <!-- EN: left hoof -->
+  <Donkey.tools.left_hoof.label>guốc trái</Donkey.tools.left_hoof.label>
+  <!-- EN: hoof -->
+  <Donkey.tools.left_hoof.labelNoLocation>guốc</Donkey.tools.left_hoof.labelNoLocation>
+  <!-- EN: right hoof -->
+  <Donkey.tools.right_hoof.label>guốc phải</Donkey.tools.right_hoof.label>
+  <!-- EN: hoof -->
+  <Donkey.tools.right_hoof.labelNoLocation>guốc</Donkey.tools.right_hoof.labelNoLocation>
+  
+  <!-- EN: dromedary -->
+  <Dromedary.label>lạc đà một bướu</Dromedary.label>
+  <!-- EN: A large land mammal adapted to arid environments. Domesticated since ancient times, its leather is exceptionally good at insulating against the desert heat, and its milk is quite nourishing. It can be used as a pack animal and mount, but its bouncing gait makes it slower to ride than a horse.\n\nBy storing water in its large humps and reclaiming moisture from its breath as it exhales, it can go weeks without drinking.\n\nWhen in a caravan, people can ride dromedaries to increase the caravan's speed. -->
+  <Dromedary.description>Một loài thú có vú sống trên cạn cỡ lớn thích nghi với môi trường khô cằn. Được thuần hóa từ thời cổ đại, da của nó có khả năng cách nhiệt trước cái nóng sa mạc đặc biệt tốt, và sữa của nó rất bổ dưỡng. Nó có thể dùng làm thú thồ và thú cưỡi, nhưng dáng đi nhấp nhô khiến việc cưỡi nó chậm hơn so với ngựa.\n\nBằng cách dự trữ nước trong phần bướu lớn và thu hồi hơi ẩm từ hơi thở khi thở ra, nó có thể nhịn uống nước suốt nhiều tuần liền.\n\nKhi đi trong đoàn lữ hành, mọi người có thể cưỡi lạc đà một bướu để tăng tốc độ di chuyển của đoàn.</Dromedary.description>
+  <!-- EN: left hoof -->
+  <Dromedary.tools.left_hoof.label>guốc trái</Dromedary.tools.left_hoof.label>
+  <!-- EN: hoof -->
+  <Dromedary.tools.left_hoof.labelNoLocation>guốc</Dromedary.tools.left_hoof.labelNoLocation>
+  <!-- EN: right hoof -->
+  <Dromedary.tools.right_hoof.label>guốc phải</Dromedary.tools.right_hoof.label>
+  <!-- EN: hoof -->
+  <Dromedary.tools.right_hoof.labelNoLocation>guốc</Dromedary.tools.right_hoof.labelNoLocation>
+  <!-- EN: head -->
+  <Dromedary.tools.head.label>đầu</Dromedary.tools.head.label>
+<!-- EN: elephant -->
+  <Elephant.label>voi</Elephant.label>
+  <!-- EN: The largest unmodified land animal. Elephants have a long trunk they use to manipulate objects, and sharp tusks they use to gore attackers. A dead elephant's valuable tusks can be recovered by butchering it.\n\nIntelligent creatures with complex social relationships, elephants can be used as pack animals or trained to carry out the most complex of tasks. They live a long time, and are known to remember events and relationships from many decades before. -->
+  <Elephant.description>Là loài động vật trên cạn chưa qua biến đổi lớn nhất. Voi có chiếc vòi dài dùng để thao tác với đồ vật và cặp ngà sắc nhọn dùng để húc kẻ tấn công. Cặp ngà quý giá của một con voi chết có thể thu hồi được bằng cách mổ thịt nó.\n\nLà những sinh vật thông minh với các mối quan hệ xã hội phức tạp, voi có thể được dùng làm thú thồ hoặc huấn luyện để thực hiện những nhiệm vụ phức tạp nhất. Chúng sống rất lâu và nổi tiếng là nhớ dai các sự kiện lẫn mối quan hệ từ nhiều thập kỷ trước.</Elephant.description>
+  <!-- EN: tusk -->
+  <Elephant.tools.tusk.label>ngà</Elephant.tools.tusk.label>
+  <!-- EN: left foot -->
+  <Elephant.tools.left_foot.label>chân trái</Elephant.tools.left_foot.label>
+  <!-- EN: foot -->
+  <Elephant.tools.left_foot.labelNoLocation>chân</Elephant.tools.left_foot.labelNoLocation>
+  <!-- EN: right foot -->
+  <Elephant.tools.right_foot.label>chân phải</Elephant.tools.right_foot.label>
+  <!-- EN: foot -->
+  <Elephant.tools.right_foot.labelNoLocation>chân</Elephant.tools.right_foot.labelNoLocation>
+  <!-- EN: head -->
+  <Elephant.tools.head.label>đầu</Elephant.tools.head.label>
+  
+  <!-- EN: elk -->
+  <Elk.label>nai sừng xám</Elk.label>
+  <!-- EN: A large member of the deer family, well-adapted to life in cold climates. Domesticated elk can be milked, but refuse to carry packs. -->
+  <Elk.description>Một thành viên cỡ lớn của họ hươu nai, thích nghi tốt với cuộc sống ở vùng khí hậu lạnh giá. Nai sừng xám thuần hóa có thể vắt sữa, nhưng từ chối thồ hàng.</Elk.description>
+  <!-- EN: left hoof -->
+  <Elk.tools.left_hoof.label>guốc trái</Elk.tools.left_hoof.label>
+  <!-- EN: hoof -->
+  <Elk.tools.left_hoof.labelNoLocation>guốc</Elk.tools.left_hoof.labelNoLocation>
+  <!-- EN: right hoof -->
+  <Elk.tools.right_hoof.label>guốc phải</Elk.tools.right_hoof.label>
+  <!-- EN: hoof -->
+  <Elk.tools.right_hoof.labelNoLocation>guốc</Elk.tools.right_hoof.labelNoLocation>
+  <!-- EN: head -->
+  <Elk.tools.head.label>đầu</Elk.tools.head.label>
+  
+  <!-- EN: goat -->
+  <Goat.label>dê</Goat.label>
+  <!-- EN: Naturally curious about the world, goats are among the friendliest domesticated creature bred by mankind. -->
+  <Goat.description>Vốn tò mò tự nhiên về thế giới xung quanh, dê nằm trong số những loài vật nuôi thuần hóa thân thiện nhất từng được nhân loại nhân giống.</Goat.description>
+  <!-- EN: head -->
+  <Goat.tools.head.label>đầu</Goat.tools.head.label>
+  
+  <!-- EN: horse -->
+  <Horse.label>ngựa</Horse.label>
+  <!-- EN: A large hoofed mammal with a short coat, a long mane, and a long tail. Horses have been domesticated since ancient times.\n\nWhen in a caravan, people can ride horses to increase the caravan's speed. -->
+  <Horse.description>Một loài thú có vú móng guốc cỡ lớn với bộ lông ngắn, bờm dài và đuôi dài. Ngựa đã được thuần hóa từ thời cổ đại.\n\nKhi đi trong đoàn lữ hành, mọi người có thể cưỡi ngựa để tăng tốc độ di chuyển của đoàn.</Horse.description>
+  <!-- EN: horse meat -->
+  <Horse.race.meatLabel>thịt ngựa</Horse.race.meatLabel>
+  <!-- EN: head -->
+  <Horse.tools.head.label>đầu</Horse.tools.head.label>
+  <!-- EN: left hoof -->
+  <Horse.tools.left_hoof.label>guốc trái</Horse.tools.left_hoof.label>
+  <!-- EN: hoof -->
+  <Horse.tools.left_hoof.labelNoLocation>guốc</Horse.tools.left_hoof.labelNoLocation>
+  <!-- EN: right hoof -->
+  <Horse.tools.right_hoof.label>guốc phải</Horse.tools.right_hoof.label>
+  <!-- EN: hoof -->
+  <Horse.tools.right_hoof.labelNoLocation>guốc</Horse.tools.right_hoof.labelNoLocation>
+  
+  <!-- EN: muffalo -->
+  <Muffalo.label>bò Muffalo</Muffalo.label>
+  <!-- EN: A large herding herbivore descended from buffalo and adapted for both cold and warm environments. While enraged muffalo are deadly, tamed muffalo are quite docile and can be used as pack animals.\n\nNobody is quite sure why they're blue - it might even be some early genetic modification test that just never got changed. -->
+  <Muffalo.description>Một loài thú ăn cỏ sống bầy đàn cỡ lớn hậu duệ của loài trâu, thích nghi tốt với cả môi trường lạnh lẫn ấm áp. Dù khi nổi điên bò Muffalo rất chết chóc, những con đã thuần hóa lại khá hiền lành và có thể dùng làm thú thồ hàng.\n\nKhông ai chắc chắn vì sao chúng có màu xanh lam - đó thậm chí có thể là một thử nghiệm biến đổi gen thời kỳ đầu rồi cứ thế không bao giờ được sửa lại nữa.</Muffalo.description>
+  <!-- EN: head -->
+  <Muffalo.tools.head.label>đầu</Muffalo.tools.head.label>
+  <!-- EN: left hoof -->
+  <Muffalo.tools.left_hoof.label>guốc trái</Muffalo.tools.left_hoof.label>
+  <!-- EN: hoof -->
+  <Muffalo.tools.left_hoof.labelNoLocation>guốc</Muffalo.tools.left_hoof.labelNoLocation>
+  <!-- EN: right hoof -->
+  <Muffalo.tools.right_hoof.label>guốc phải</Muffalo.tools.right_hoof.label>
+  <!-- EN: hoof -->
+  <Muffalo.tools.right_hoof.labelNoLocation>guốc</Muffalo.tools.right_hoof.labelNoLocation>
+  
+  <!-- EN: rhinoceros -->
+  <Rhinoceros.label>tê giác</Rhinoceros.label>
+  <!-- EN: Despite being herbivorous, this large mammal is very easy to enrage. Once angered, its massive strength and sharp horn make it a brutal opponent. It has more muscle in one leg than most humans do in their whole body. -->
+  <Rhinoceros.description>Dù là loài ăn cỏ, loài thú có vú cỡ lớn này cực kỳ dễ nổi điên. Một khi đã tức giận, sức mạnh khủng khiếp và chiếc sừng sắc nhọn biến nó thành một đối thủ tàn bạo. Chỉ riêng một chân của nó đã có nhiều cơ bắp hơn cả toàn bộ cơ thể của hầu hết con người.</Rhinoceros.description>
+  <!-- EN: horn -->
+  <Rhinoceros.tools.horn-0.label>sừng</Rhinoceros.tools.horn-0.label>
+  <!-- EN: horn -->
+  <Rhinoceros.tools.horn-1.label>sừng</Rhinoceros.tools.horn-1.label>
+  <!-- EN: head -->
+  <Rhinoceros.tools.head.label>đầu</Rhinoceros.tools.head.label>
+  
+  <!-- EN: yak -->
+  <Yak.label>bò yak</Yak.label>
+  <!-- EN: Yaks are robust cattle with a bulky frame, short but thick legs, and rounded cloven hooves that are splayed to help them walk in snow. -->
+  <Yak.description>Bò yak là loài trâu bò vạm vỡ với thân hình đồ sộ, đôi chân ngắn nhưng chắc nịch và bộ móng chẻ tròn bè rộng giúp chúng bước đi trên tuyết.</Yak.description>
+  <!-- EN: yak beef -->
+  <Yak.race.meatLabel>thịt bò yak</Yak.race.meatLabel>
+  <!-- EN: head -->
+  <Yak.tools.head.label>đầu</Yak.tools.head.label>
+  <!-- EN: left hoof -->
+  <Yak.tools.left_hoof.label>guốc trái</Yak.tools.left_hoof.label>
+  <!-- EN: hoof -->
+  <Yak.tools.left_hoof.labelNoLocation>guốc</Yak.tools.left_hoof.labelNoLocation>
+  <!-- EN: right hoof -->
+  <Yak.tools.right_hoof.label>guốc phải</Yak.tools.right_hoof.label>
+  <!-- EN: hoof -->
+  <Yak.tools.right_hoof.labelNoLocation>guốc</Yak.tools.right_hoof.labelNoLocation>
+  
+</LanguageData>

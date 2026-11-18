@@ -1,0 +1,132 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+<!-- EN: Need slave beds -->
+  <NeedSlaveBeds>Cần giường cho nô lệ</NeedSlaveBeds>
+  <!-- EN: You have more slaves than you have slave beds. Someone will lack a place to sleep.\n\nEither make more beds, or change a colonist or prisoner bed to a slave bed.\n\nIf you have no resources, sleeping spots are free and can be placed instantly. -->
+  <NeedSlaveBedsDesc>Số nô lệ hiện tại nhiều hơn số giường dành cho nô lệ. Sẽ có người không có chỗ ngủ.\n\nHãy đóng thêm giường, hoặc chuyển đổi một giường dân thuộc địa hay giường tù nhân thành giường nô lệ.\n\nNếu không có tài nguyên, chỗ ngủ tạm là miễn phí và có thể đặt xuống ngay lập tức.</NeedSlaveBedsDesc>
+
+  <!-- EN: Slave unsuppressed -->
+  <SlavesUnsuppressedLabel>Nô lệ thiếu đàn áp</SlavesUnsuppressedLabel>
+  <!-- EN: {0_nameDef}'s suppression level is dangerously low. There is a good chance {0_pronoun} will rebel.\n\nMake sure there is a colonist assigned to warden work. Wardens will suppress slaves periodically to stop them from rebelling. -->
+  <SlavesUnsuppressedDesc>Mức độ đàn áp của {0_nameDef} đang ở mức thấp nguy hiểm. Nhiều khả năng {0_pronoun} sẽ nổi dậy.\n\nHãy đảm bảo có dân thuộc địa được phân công làm công việc Cai Ngục. Cai ngục sẽ đàn áp nô lệ định kỳ để ngăn họ nổi loạn.</SlavesUnsuppressedDesc>
+  <!-- EN: Slave unattended -->
+  <SlaveUnattendedLabel>Nô lệ không có người canh giữ</SlaveUnattendedLabel>
+  <!-- EN: Slaves unattended -->
+  <SlaveUnattendedMultipleLabel>Nhiều nô lệ không có người canh giữ</SlaveUnattendedMultipleLabel>
+  <!-- EN: Some slaves are alone on a map with no able-bodied colonists around.\n\nSlaves left unattended like this are very likely to rebel within days or hours. -->
+  <SlavesUnattendedDesc>Một số nô lệ đang ở một mình trên bản đồ mà không có dân thuộc địa lành lặn nào ở xung quanh.\n\nNô lệ bị bỏ mặc như vậy rất dễ nổi dậy chỉ trong vài ngày hoặc vài giờ.</SlavesUnattendedDesc>
+
+  <!-- EN: {0} opportunity -->
+  <RitualOpportunity>Cơ hội {0}</RitualOpportunity>
+  <!-- EN: {0} opportunity for {1} -->
+  <RitualOpportunityFor>Cơ hội {0} cho {1}</RitualOpportunityFor>
+  <!-- EN: Expires in {0}, on {1}. -->
+  <RitualExpiresIn>Hết hạn sau {0}, vào {1}.</RitualExpiresIn>
+  <!-- EN: To begin the ritual, select a {FOCUS} and click the 'Begin {RITUAL_label}' command. -->
+  <RitualSingleTargetDesc>Để bắt đầu nghi lễ, hãy chọn một {FOCUS} và nhấp vào lệnh 'Bắt đầu {RITUAL_label}'.</RitualSingleTargetDesc>
+  <!-- EN: To begin the ritual, select one of the following and click the 'Begin {RITUAL_label}' command -->
+  <RitualMultiTargetDesc>Để bắt đầu nghi lễ, hãy chọn một trong những đối tượng sau và nhấp vào lệnh 'Bắt đầu {RITUAL_label}'</RitualMultiTargetDesc>
+  <!-- EN: To begin the ritual, select a focus object and click the 'Begin {RITUAL_label}' command. The following are valid focus objects:\n{1} -->
+  <RitualTargetsExplanation>Để bắt đầu nghi lễ, hãy chọn một vật thể tiêu điểm và nhấp vào lệnh 'Bắt đầu {RITUAL_label}'. Sau đây là các vật thể tiêu điểm hợp lệ:\n{1}</RitualTargetsExplanation>
+  <!-- EN: Click to jump to targets -->
+  <RitualJumpToTargets>Nhấp để nhảy tới các mục tiêu</RitualJumpToTargets>
+  <!-- EN: In order to perform {0} you need to fill these roles -->
+  <RitualUnfilledRoles>Để tiến hành {0}, bạn cần lấp đầy các vai trò sau</RitualUnfilledRoles>
+
+  <!-- EN: {0} desired -->
+  <IdeoBuildingMissing>Mong muốn có {0}</IdeoBuildingMissing>
+  <!-- EN: {IDEO_name} requires that you have a {0} in your colony as long as {2} or higher.\n\n{0} is a variant of {BASEBUILDING_label}.{BUILDINGINFO}\n\nThis requirement is only active if {IDEO_name} is your faction's primary ideoligion, or there are {MINBELIEVERS} believers in your faction.{4}\n\nIf the requirement isn't met, these believers will become unhappy:\n{3} -->
+  <IdeoBuildingMissingDesc>{IDEO_name} yêu cầu khu thuộc địa của bạn phải có một {0} miễn là {2} trở lên.\n\n{0} là một biến thể của {BASEBUILDING_label}.{BUILDINGINFO}\n\nYêu cầu này chỉ có hiệu lực nếu {IDEO_name} là hệ tư tưởng tín ngưỡng chính của phe bạn, hoặc có từ {MINBELIEVERS} tín đồ trong phe bạn.{4}\n\nNếu yêu cầu không được đáp ứng, những tín đồ sau sẽ cảm thấy bất mãn:\n{3}</IdeoBuildingMissingDesc>
+  <!-- EN:  You can find it by opening the '{TABNAME}' tab of the architect menu. -->
+  <IdeoBuildingArchitectTabDesc> Bạn có thể tìm thấy nó bằng cách mở thẻ '{TABNAME}' trong bảng Kiến Trúc.</IdeoBuildingArchitectTabDesc>
+  <!-- EN:  It can be created at:\n{0}. -->
+  <IdeoBuildingCanBeCraftedAt> Nó có thể được chế tạo tại:\n{0}.</IdeoBuildingCanBeCraftedAt>
+  <!-- EN: In order to dignify {0}, these room requirements must be met -->
+  <IdeoBuildingRoomRequirementsDesc>Để đảm bảo sự trang trọng cho {0}, phải đáp ứng các yêu cầu phòng sau</IdeoBuildingRoomRequirementsDesc>
+  <!-- EN: expectations are -->
+  <IdeoBuildingExpectations>mức kỳ vọng đạt</IdeoBuildingExpectations>
+
+  <!-- EN: {0} disrespected -->
+  <IdeoBuildingDisrespected>{0} bị thiếu tôn trọng</IdeoBuildingDisrespected>
+  <!-- EN: {0} requires that {1} be in a dignified room. These room requirements must be met:\n{2}\n\nIf the {1}'s room requirements are not met, these believers will become unhappy:\n{3} -->
+  <IdeoBuildingDisrespectedDesc>{0} yêu cầu {1} phải được đặt trong một căn phòng trang trọng. Phải đáp ứng các yêu cầu phòng sau:\n{2}\n\nNếu yêu cầu phòng của {1} không được đáp ứng, những tín đồ sau sẽ cảm thấy bất mãn:\n{3}</IdeoBuildingDisrespectedDesc>
+
+  <!-- EN: Raids arriving in {0} -->
+  <QuestPartRaidsDelay>Các đợt tập kích đến sau {0}</QuestPartRaidsDelay>
+  <!-- EN: Raids will start arriving in {0}.\n\nThe raiders will target the spacedrone and attempt to destroy it. Protect the spacedrone so your colonists can hack its computer and retrieve the data. -->
+  <QuestPartRaidsDelayDesc>Các đợt tập kích sẽ bắt đầu ập tới sau {0}.\n\nQuân tập kích sẽ nhắm vào thiết bị bay không người lái vũ trụ và tìm cách phá hủy nó. Hãy bảo vệ thiết bị đó để dân thuộc địa của bạn kịp xâm nhập máy tính của nó và trích xuất dữ liệu.</QuestPartRaidsDelayDesc>
+
+  <!-- EN: {0} role unfilled -->
+  <IdeoRoleEmpty>{0} vai trò bị bỏ trống</IdeoRoleEmpty>
+  <!-- EN: {0} roles unfilled -->
+  <IdeoRolesEmpty>{0} vai trò bị bỏ trống</IdeoRolesEmpty>
+  <!-- EN: These roles are not filled:\n{0}\n\nYou can assign someone a role on their Social tab. You can also select a ritual spot or an altar and click 'Begin role change'. \n\nIf these roles remain empty, the following people will be unhappy -->
+  <IdeoRolesEmptyDesc>Các vai trò sau chưa có người đảm nhiệm:\n{0}\n\nBạn có thể chỉ định vai trò cho một người trên thẻ Giao Tiếp của họ. Bạn cũng có thể chọn một điểm hành lễ hoặc bàn thờ rồi nhấp 'Bắt đầu đổi vai trò'.\n\nNếu những vai trò này vẫn bỏ trống, những người sau đây sẽ cảm thấy bất mãn</IdeoRolesEmptyDesc>
+
+  <!-- EN: Security threats activated in {0} -->
+  <AncientAltarThreatsWaking>Hệ thống phòng vệ kích hoạt sau {0}</AncientAltarThreatsWaking>
+  <!-- EN: Security threats will activate in {0}. They will attack any who may threaten the relic. -->
+  <AncientAltarThreatsWakingDesc>Các mối đe dọa an ninh sẽ kích hoạt sau {0}. Chúng sẽ tấn công bất kỳ ai có thể đe dọa thánh vật.</AncientAltarThreatsWakingDesc>
+
+  <!-- EN: Ritual opportunity soon -->
+  <AlertRitualComing>Sắp tới thời điểm hành lễ</AlertRitualComing>
+  <!-- EN: A ritual opportunity is coming soon for following rituals -->
+  <AlertRitualComingDesc>Sắp có cơ hội cử hành nghi lễ cho các nghi lễ sau</AlertRitualComingDesc>
+  <!-- EN: Opportunities expire after {0} days, and reoccur on the same day each year. -->
+  <AlertRitualComingExtra>Cơ hội sẽ hết hạn sau {0} ngày và lặp lại vào cùng ngày đó mỗi năm.</AlertRitualComingExtra>
+  <!-- EN: {0} on {1}, {2} before opportunity arises -->
+  <AlertRitualComingEntry>{0} vào {1}, còn {2} trước khi cơ hội xuất hiện</AlertRitualComingEntry>
+
+  <!-- EN: Age reversal demanded -->
+  <AlertAgeReversalDemandNear>Đòi hỏi đảo ngược tuổi già</AlertAgeReversalDemandNear>
+  <!-- EN: Because of their beliefs, some of your colonists demand regular age reversal treatments in a biosculpter pod. If they don't get the treatments, they will be displeased.\n\nThe following people demand age reversal treatment -->
+  <AlertAgeReversalDemandDesc>Vì niềm tin của mình, một số dân thuộc địa đòi hỏi được điều trị đảo ngược tuổi già định kỳ trong buồng tái tạo sinh học. Nếu không được điều trị, họ sẽ cảm thấy bất mãn.\n\nNhững người sau đây đang đòi hỏi liệu trình đảo ngược tuổi già</AlertAgeReversalDemandDesc>
+  <!-- EN: {PAWN} joined {FACTION} recently, and wants to begin age reversal treatments in {DURATION}. -->
+  <AlertAgeReversalDemandDesc_Recruit>{PAWN} mới gia nhập {FACTION} gần đây và muốn bắt đầu liệu trình đảo ngược tuổi già trong vòng {DURATION}.</AlertAgeReversalDemandDesc_Recruit>
+  <!-- EN: {PAWN} wants their next treatment in {DURATION}. -->
+  <AlertAgeReversalDemandDesc_Next>{PAWN} muốn thực hiện liệu trình tiếp theo trong vòng {DURATION}.</AlertAgeReversalDemandDesc_Next>
+  <!-- EN: {PAWN} wants their first treatment in {DURATION}. -->
+  <AlertAgeReversalDemandDesc_Initial>{PAWN} muốn thực hiện liệu trình đầu tiên trong vòng {DURATION}.</AlertAgeReversalDemandDesc_Initial>
+  <!-- EN: {PAWN}'s treatment is overdue by {DURATION}. -->
+  <AlertAgeReversalDemandDesc_Overdue>Liệu trình của {PAWN} đã quá hạn {DURATION}.</AlertAgeReversalDemandDesc_Overdue>
+
+  <!-- EN: {PAWN_nameDef}'s belief in {IDEO_name} prevents {PAWN_objective} from eating the meat of {ANIMALS}. -->
+  <AlertRoyalTitleNoVeneratedAnimalMeat>Niềm tin của {PAWN_nameDef} vào {IDEO_name} ngăn {PAWN_objective} ăn thịt của {ANIMALS}.</AlertRoyalTitleNoVeneratedAnimalMeat>
+
+  <!-- EN: Dryad caste not set -->
+  <AlertGauranlenTreeWithoutDryadTypeLabel>Chưa chọn giống Dryad</AlertGauranlenTreeWithoutDryadTypeLabel>
+  <!-- EN: One or more Gauranlen trees do not have their dryad caste set.\n\nSelect the tree and click the '{0}' button to set produced dryad caste. -->
+  <AlertGauranlenTreeWithoutDryadTypeDesc>Một hoặc nhiều cây cộng sinh Gauranlen chưa được thiết lập giống Dryad.\n\nHãy chọn cây và nhấp vào nút '{0}' để chọn giống Dryad sẽ sản sinh.</AlertGauranlenTreeWithoutDryadTypeDesc>
+  <!-- EN: Connector not assigned to plant cutting -->
+  <AlertConnectedPawnNotAssignedToPlantCuttingLabel>Người kết nối chưa được giao việc Đốn Cây</AlertConnectedPawnNotAssignedToPlantCuttingLabel>
+  <!-- EN: You have Gauranlen trees which are set to be pruned, but their connectors are not assigned to plant cutting.\n\nYou should assign plant cutting work to the following people -->
+  <AlertConnectedPawnNotAssignedToPlantCuttingDesc>Bạn có những cây cộng sinh Gauranlen được thiết lập để cắt tỉa, nhưng người kết nối với chúng chưa được phân công công việc Đốn Cây.\n\nBạn nên giao công việc Đốn Cây cho những người sau</AlertConnectedPawnNotAssignedToPlantCuttingDesc>
+
+  <!-- EN: Fuel node explodes in {0} -->
+  <AlertFuelNodeIgniting>Bồn nhiên liệu nổ sau {0}</AlertFuelNodeIgniting>
+  <!-- EN: A fuel node has ignited! It will melt down and explode very soon.\n\nGet away and be ready to fight or escape the fires. -->
+  <AlertFuelNodeIgnitingDesc>Một bồn nhiên liệu đã bốc cháy! Nó sẽ nóng chảy và phát nổ rất sớm.\n\nHãy tránh xa ra và sẵn sàng dập lửa hoặc thoát khỏi đám cháy.</AlertFuelNodeIgnitingDesc>
+
+  <!-- EN: Insects arriving in {0} -->
+  <AlertInfestationArriving>Côn trùng kéo đến sau {0}</AlertInfestationArriving>
+  <!-- EN: Giant insects have sensed your activity and are burrowing up from underground to attack. Infestations are about to begin. -->
+  <AlertInfestationArrivingDesc>Loài côn trùng khổng lồ đã đánh hơi thấy hoạt động của bạn và đang đào đất trồi lên từ lòng đất để tấn công. Đợt ổ côn trùng sắp bắt đầu.</AlertInfestationArrivingDesc>
+
+  <!-- EN: {0_pawnsPlural} waking in {1} -->
+  <AlertHostilesWakingUp>{0_pawnsPlural} thức giấc sau {1}</AlertHostilesWakingUp>
+  <!-- EN: One or more {0_pawnsPlural} are waking up.\n\nThey will attack if they find you. -->
+  <AlertHostilesWakingUpDesc>Một hoặc nhiều {0_pawnsPlural} đang tỉnh giấc.\n\nChúng sẽ tấn công nếu phát hiện ra bạn.</AlertHostilesWakingUpDesc>
+
+  <!-- EN: Cryptosleep caskets opening in {0} -->
+  <AlertCasketOpening>Kén ngủ đông mở ra sau {0}</AlertCasketOpening>
+  <!-- EN: Cryptosleep caskets containing unknown threats are opening soon. -->
+  <AlertCasketOpeningDesc>Các kén ngủ đông chứa những mối nguy chưa rõ sắp mở ra.</AlertCasketOpeningDesc>
+
+  <!-- EN: Slave rebellion likely -->
+  <AlertSlaveRebellionLikely>Nô lệ có nguy cơ nổi dậy</AlertSlaveRebellionLikely>
+  <!-- EN: There are {REBELLIOUSCOUNT} slaves that are likely to initiate a rebellion. -->
+  <AlertSlaveRebellionLikelyRebelliousCount>Có {REBELLIOUSCOUNT} nô lệ nhiều khả năng sẽ châm ngòi một cuộc nổi dậy.</AlertSlaveRebellionLikelyRebelliousCount>
+  <!-- EN: A slave rebellion is expected to happen roughly once every {COMBINEDTIME}. Note that each slave's rebellion chance is independent, so if any one of them rebels they can take others with them.\n\n{REBEL_labelShort} is the most rebellious slave and is expected to initiate a rebellion roughly once every {INDIVIDUALTIME}. The following factors are affecting how often they will rebel: -->
+  <AlertSlaveRebellionLikelyMostRebellious>Dự kiến sẽ có một cuộc nổi dậy của nô lệ xảy ra khoảng mỗi {COMBINEDTIME} một lần. Lưu ý rằng tỉ lệ nổi dậy của mỗi nô lệ là độc lập với nhau, nên nếu bất kỳ ai trong số họ nổi dậy, họ có thể lôi kéo những người khác cùng tham gia.\n\n{REBEL_labelShort} là nô lệ dễ nổi loạn nhất và dự kiến sẽ khơi mào nổi dậy khoảng mỗi {INDIVIDUALTIME} một lần. Các yếu tố sau đang ảnh hưởng đến tần suất họ nổi dậy:</AlertSlaveRebellionLikelyMostRebellious>
+  
+</LanguageData>

@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+<!-- EN: alphabeaver -->
+  <Alphabeaver.label>hải ly alpha</Alphabeaver.label>
+  <!-- EN: A large beaver-like creature genetically engineered to harvest wood with machine-like efficiency. In the absence of specialized feed, these animals will enter a manic state that compels them to eat trees whole, and are likely to attack if disturbed. -->
+  <Alphabeaver.description>Một sinh vật lớn giống hải ly được biến đổi gen để khai thác gỗ với hiệu suất như máy móc. Khi thiếu thức ăn chuyên dụng, loài thú này sẽ rơi vào trạng thái cuồng ăn khiến chúng gặm sạch nguyên cả cây, và rất dễ tấn công nếu bị làm phiền.</Alphabeaver.description>
+  <!-- EN: left claw -->
+  <Alphabeaver.tools.left_claw.label>vuốt trái</Alphabeaver.tools.left_claw.label>
+  <!-- EN: claw -->
+  <Alphabeaver.tools.left_claw.labelNoLocation>vuốt</Alphabeaver.tools.left_claw.labelNoLocation>
+  <!-- EN: right claw -->
+  <Alphabeaver.tools.right_claw.label>vuốt phải</Alphabeaver.tools.right_claw.label>
+  <!-- EN: claw -->
+  <Alphabeaver.tools.right_claw.labelNoLocation>vuốt</Alphabeaver.tools.right_claw.labelNoLocation>
+  <!-- EN: head -->
+  <Alphabeaver.tools.head.label>đầu</Alphabeaver.tools.head.label>
+  
+  <!-- EN: cobra -->
+  <Cobra.label>rắn hổ mang</Cobra.label>
+  <!-- EN: A large predatory snake. Cobras can be highly aggressive if provoked, and their bite injects toxic venom into the victim. -->
+  <Cobra.description>Một loài rắn săn mồi cỡ lớn. Rắn hổ mang có thể trở nên cực kỳ hung hãn nếu bị khiêu khích, và cú cắn của chúng sẽ tiêm nọc độc vào nạn nhân.</Cobra.description>
+  <!-- EN: cobra meat -->
+  <Cobra.race.meatLabel>thịt rắn hổ mang</Cobra.race.meatLabel>
+  <!-- EN: venom-fangs -->
+  <Cobra.tools.venomfangs.label>răng nọc độc</Cobra.tools.venomfangs.label>
+  <!-- EN: head -->
+  <Cobra.tools.head.label>đầu</Cobra.tools.head.label>
+  
+  <!-- EN: thrumbo -->
+  <Thrumbo.label>Thrumbo</Thrumbo.label>
+  <!-- EN: A gigantic, graceful creature of unknown origin. The thrumbo is gentle by nature, but extremely dangerous when enraged. While its long fur is exceptionally beautiful, its hide is also incredibly resistant to damage. Its razor-sharp horn fetches a huge price.\n\nLegends say that an old thrumbo is the wisest creature in the universe - it simply chooses not to speak. -->
+  <Thrumbo.description>Một sinh vật khổng lồ, thanh tao không rõ nguồn gốc. Thrumbo vốn có bản tính hiền lành, nhưng cực kỳ nguy hiểm khi nổi điên. Không chỉ có bộ lông dài đẹp đến phi thường, lớp da của nó còn có khả năng chống chịu sát thương đáng kinh ngạc. Chiếc sừng sắc như dao cạo của nó bán được cái giá khổng lồ.\n\nTruyền thuyết kể rằng một con Thrumbo già là sinh vật thông thái nhất vũ trụ - chỉ là nó chọn cách không cất tiếng mà thôi.</Thrumbo.description>
+  <!-- EN: horn -->
+  <Thrumbo.tools.horn.label>sừng</Thrumbo.tools.horn.label>
+  <!-- EN: left foot -->
+  <Thrumbo.tools.left_foot.label>chân trái</Thrumbo.tools.left_foot.label>
+  <!-- EN: foot -->
+  <Thrumbo.tools.left_foot.labelNoLocation>chân</Thrumbo.tools.left_foot.labelNoLocation>
+  <!-- EN: right foot -->
+  <Thrumbo.tools.right_foot.label>chân phải</Thrumbo.tools.right_foot.label>
+  <!-- EN: foot -->
+  <Thrumbo.tools.right_foot.labelNoLocation>chân</Thrumbo.tools.right_foot.labelNoLocation>
+  <!-- EN: head -->
+  <Thrumbo.tools.head.label>đầu</Thrumbo.tools.head.label>
+  
+  <!-- EN: tortoise -->
+  <Tortoise.label>rùa</Tortoise.label>
+  <!-- EN: This heavily armored land-dwelling reptile is known for its slow moving speed and surprisingly vicious bite. Because of its natural armor, it is tough to kill and can do serious damage during drawn-out melee fights. -->
+  <Tortoise.description>Loài bò sát sống trên cạn mang giáp dày này nổi tiếng với tốc độ di chuyển chậm chạp và cú cắn hung bạo đến bất ngờ. Nhờ lớp giáp tự nhiên, nó rất khó bị giết và có thể gây sát thương nghiêm trọng trong những trận cận chiến kéo dài.</Tortoise.description>
+  <!-- EN: beak -->
+  <Tortoise.tools.beak.label>mỏ</Tortoise.tools.beak.label>
+  <!-- EN: head -->
+  <Tortoise.tools.head.label>đầu</Tortoise.tools.head.label>
+  
+</LanguageData>

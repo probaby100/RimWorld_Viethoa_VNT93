@@ -1,0 +1,184 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+<!-- EN: applying TargetB. -->
+  <ApplyTechprint.reportString>đang áp dụng TargetB.</ApplyTechprint.reportString>
+  <!-- EN: melee attacking TargetA. -->
+  <AttackMelee.reportString>đang tấn công cận chiến TargetA.</AttackMelee.reportString>
+  <!-- EN: attacking TargetA. -->
+  <AttackStatic.reportString>đang tấn công TargetA.</AttackStatic.reportString>
+  <!-- EN: beating fire out. -->
+  <BeatFire.reportString>đang dập lửa.</BeatFire.reportString>
+  <!-- EN: Doing something. -->
+  <Carried.reportString>Đang làm gì đó.</Carried.reportString>
+  <!-- EN: Doing something. -->
+  <CastAbilityOnThing.reportString>Đang làm gì đó.</CastAbilityOnThing.reportString>
+  <!-- EN: Doing something. -->
+  <CastAbilityOnThingMelee.reportString>Đang làm gì đó.</CastAbilityOnThingMelee.reportString>
+  <!-- EN: Doing something. -->
+  <CastAbilityOnThingUninterruptible.reportString>Đang làm gì đó.</CastAbilityOnThingUninterruptible.reportString>
+  <!-- EN: Doing something. -->
+  <CastAbilityOnWorldTile.reportString>Đang làm gì đó.</CastAbilityOnWorldTile.reportString>
+  <!-- EN: Doing something. -->
+  <CastAbilityTouch.reportString>Đang làm gì đó.</CastAbilityTouch.reportString>
+  <!-- EN: Doing something. -->
+  <CastJump.reportString>Đang làm gì đó.</CastJump.reportString>
+  <!-- EN: clearing snow. -->
+  <ClearSnow.reportString>đang dọn tuyết.</ClearSnow.reportString>
+  <!-- EN: delivering TargetA. -->
+  <DeliverToBed.reportString>đang giao TargetA.</DeliverToBed.reportString>
+  <!-- EN: delivering TargetA. -->
+  <DeliverToCell.reportString>đang giao TargetA.</DeliverToCell.reportString>
+  <!-- EN: dismissing trader. -->
+  <DismissTrader.reportString>đang tiễn thương nhân.</DismissTrader.reportString>
+  <!-- EN: dropping TargetA. -->
+  <DropEquipment.reportString>đang thả TargetA xuống.</DropEquipment.reportString>
+  <!-- EN: Ejecting fuel from TargetA. -->
+  <EjectFuel.reportString>Đang xả nhiên liệu khỏi TargetA.</EjectFuel.reportString>
+  <!-- EN: emptying TargetA. -->
+  <EmptyThingContainer.reportString>đang làm trống TargetA.</EmptyThingContainer.reportString>
+  <!-- EN: entering cryptosleep casket. -->
+  <EnterCryptosleepCasket.reportString>đang vào kén ngủ đông.</EnterCryptosleepCasket.reportString>
+  <!-- EN: entering TargetA. -->
+  <EnterPortal.reportString>đang đi vào TargetA.</EnterPortal.reportString>
+  <!-- EN: entering TargetA. -->
+  <EnterTransporter.reportString>đang đi vào TargetA.</EnterTransporter.reportString>
+  <!-- EN: equipping TargetA. -->
+  <Equip.reportString>đang trang bị TargetA.</Equip.reportString>
+  <!-- EN: extinguishing fires nearby. -->
+  <ExtinguishFiresNearby.reportString>đang dập tắt đám cháy gần đó.</ExtinguishFiresNearby.reportString>
+  <!-- EN: extinguishing self. -->
+  <ExtinguishSelf.reportString>đang dập lửa trên người.</ExtinguishSelf.reportString>
+  <!-- EN: filling TargetA. -->
+  <FillFermentingBarrel.reportString>đang nạp đầy TargetA.</FillFermentingBarrel.reportString>
+  <!-- EN: fleeing. -->
+  <Flee.reportString>đang bỏ chạy.</Flee.reportString>
+  <!-- EN: fleeing. -->
+  <FleeAndCower.reportString>đang bỏ chạy.</FleeAndCower.reportString>
+  <!-- EN: flicking switch. -->
+  <Flick.reportString>đang bật tắt công tắc.</Flick.reportString>
+  <!-- EN: following TargetA. -->
+  <Follow.reportString>đang đi theo TargetA.</Follow.reportString>
+  <!-- EN: following TargetA. -->
+  <FollowClose.reportString>đang đi theo TargetA.</FollowClose.reportString>
+  <!-- EN: following TargetA. -->
+  <FollowRoper.reportString>đang đi theo TargetA.</FollowRoper.reportString>
+  <!-- EN: making TargetA wear TargetB. -->
+  <ForceTargetWear.reportString>đang cho TargetA mặc TargetB.</ForceTargetWear.reportString>
+  <!-- EN: taking TargetA. -->
+  <GiveToPackAnimal.reportString>đang mang TargetA.</GiveToPackAnimal.reportString>
+<!-- EN: moving. -->
+  <Goto.reportString>đang di chuyển.</Goto.reportString>
+  <!-- EN: moving. -->
+  <GotoMindControlled.reportString>đang di chuyển.</GotoMindControlled.reportString>
+  <!-- EN: seeking safe temperature. -->
+  <GotoSafeTemperature.reportString>đang tìm nơi có nhiệt độ an toàn.</GotoSafeTemperature.reportString>
+  <!-- EN: wandering. -->
+  <GotoWander.reportString>đang đi lang thang.</GotoWander.reportString>
+  <!-- EN: hauling TargetA. -->
+  <HaulCorpseToPublicPlace.reportString>đang vận chuyển TargetA.</HaulCorpseToPublicPlace.reportString>
+  <!-- EN: hauling TargetA. -->
+  <HaulToPortal.reportString>đang vận chuyển TargetA.</HaulToPortal.reportString>
+  <!-- EN: hauling TargetA. -->
+  <HaulToTransporter.reportString>đang vận chuyển TargetA.</HaulToTransporter.reportString>
+  <!-- EN: idling. -->
+  <IdleWhileDespawned.reportString>đang nhàn rỗi.</IdleWhileDespawned.reportString>
+  <!-- EN: igniting TargetA. -->
+  <Ignite.reportString>đang châm lửa đốt TargetA.</Ignite.reportString>
+  <!-- EN: inducing TargetA to escape. -->
+  <InducePrisonerToEscape.reportString>đang xúi giục TargetA vượt ngục.</InducePrisonerToEscape.reportString>
+  <!-- EN: consuming TargetA. -->
+  <Ingest.reportString>đang dùng TargetA.</Ingest.reportString>
+  <!-- EN: installing TargetB in TargetA. -->
+  <InstallImplant.reportString>đang cấy ghép TargetB vào TargetA.</InstallImplant.reportString>
+  <!-- EN: insulting TargetA. -->
+  <Insult.reportString>đang sỉ nhục TargetA.</Insult.reportString>
+  <!-- EN: activating TargetA. -->
+  <InteractThing.reportString>đang kích hoạt TargetA.</InteractThing.reportString>
+  <!-- EN: lying down. -->
+  <LayDown.reportString>đang nằm xuống.</LayDown.reportString>
+  <!-- EN: lying down. -->
+  <LayDownAwake.reportString>đang nằm xuống.</LayDownAwake.reportString>
+  <!-- EN: lying down. -->
+  <LayDownResting.reportString>đang nằm xuống.</LayDownResting.reportString>
+  <!-- EN: lovin'. -->
+  <Lovin.reportString>đang ân ái.</Lovin.reportString>
+  <!-- EN: operating turret. -->
+  <ManTurret.reportString>đang vận hành tháp pháo.</ManTurret.reportString>
+  <!-- EN: helping TargetA. -->
+  <OfferHelp.reportString>đang giúp đỡ TargetA.</OfferHelp.reportString>
+  <!-- EN: opening TargetA. -->
+  <Open.reportString>đang mở TargetA.</Open.reportString>
+  <!-- EN: picking up TargetA. -->
+  <PickupToHold.reportString>đang nhặt TargetA.</PickupToHold.reportString>
+  <!-- EN: reading TargetA -->
+  <Reading.reportString>đang đọc TargetA</Reading.reportString>
+  <!-- EN: rearming TargetA. -->
+  <RearmTurret.reportString>đang nạp đạn lại cho TargetA.</RearmTurret.reportString>
+  <!-- EN: rearming TargetA. -->
+  <RearmTurretAtomic.reportString>đang nạp đạn lại cho TargetA.</RearmTurretAtomic.reportString>
+  <!-- EN: refueling TargetA. -->
+  <Refuel.reportString>đang tiếp nhiên liệu cho TargetA.</Refuel.reportString>
+  <!-- EN: refueling TargetA. -->
+  <RefuelAtomic.reportString>đang tiếp nhiên liệu cho TargetA.</RefuelAtomic.reportString>
+  <!-- EN: reloading TargetA. -->
+  <Reload.reportString>đang nạp lại TargetA.</Reload.reportString>
+  <!-- EN: removing TargetA. -->
+  <RemoveApparel.reportString>đang cởi bỏ TargetA.</RemoveApparel.reportString>
+  <!-- EN: resurrecting TargetA. -->
+  <Resurrect.reportString>đang hồi sinh TargetA.</Resurrect.reportString>
+  <!-- EN: fighting with TargetA. -->
+  <SocialFight.reportString>đang đánh nhau với TargetA.</SocialFight.reportString>
+  <!-- EN: staring. -->
+  <StandAndStare.reportString>đang nhìn chằm chằm.</StandAndStare.reportString>
+  <!-- EN: stripping TargetA. -->
+  <Strip.reportString>đang lột đồ TargetA.</Strip.reportString>
+<!-- EN: taking beer out of TargetA. -->
+  <TakeBeerOutOfFermentingBarrel.reportString>đang lấy bia ra khỏi TargetA.</TakeBeerOutOfFermentingBarrel.reportString>
+  <!-- EN: taking TargetA to inventory. -->
+  <TakeCountToInventory.reportString>đang cất TargetA vào hành trang.</TakeCountToInventory.reportString>
+  <!-- EN: grabbing TargetA from TargetB. -->
+  <TakeFromOtherInventory.reportString>đang lấy TargetA từ TargetB.</TakeFromOtherInventory.reportString>
+  <!-- EN: taking TargetA to inventory. -->
+  <TakeInventory.reportString>đang cất TargetA vào hành trang.</TakeInventory.reportString>
+  <!-- EN: trading with TargetA. -->
+  <TradeWithPawn.reportString>đang giao dịch với TargetA.</TradeWithPawn.reportString>
+  <!-- EN: triggering TargetA. -->
+  <TriggerObject.reportString>đang kích hoạt TargetA.</TriggerObject.reportString>
+  <!-- EN: unloading TargetA. -->
+  <UnloadInventory.reportString>đang dỡ hàng khỏi TargetA.</UnloadInventory.reportString>
+  <!-- EN: unloading inventory. -->
+  <UnloadYourInventory.reportString>đang dỡ hành trang.</UnloadYourInventory.reportString>
+  <!-- EN: activating artifact. -->
+  <UseArtifact.reportString>đang kích hoạt cổ vật.</UseArtifact.reportString>
+  <!-- EN: using TargetA. -->
+  <UseItem.reportString>đang dùng TargetA.</UseItem.reportString>
+  <!-- EN: using neurotrainer. -->
+  <UseNeurotrainer.reportString>đang dùng bộ huấn luyện thần kinh.</UseNeurotrainer.reportString>
+  <!-- EN: Doing something. -->
+  <UseVerbOnThing.reportString>Đang làm gì đó.</UseVerbOnThing.reportString>
+  <!-- EN: Doing something. -->
+  <UseVerbOnThingStatic.reportString>Đang làm gì đó.</UseVerbOnThingStatic.reportString>
+  <!-- EN: Doing something. -->
+  <UseVerbOnThingStaticReserve.reportString>Đang làm gì đó.</UseVerbOnThingStaticReserve.reportString>
+  <!-- EN: vomiting. -->
+  <Vomit.reportString>đang nôn mửa.</Vomit.reportString>
+  <!-- EN: standing. -->
+  <Wait.reportString>đang đứng yên.</Wait.reportString>
+  <!-- EN: sleeping. -->
+  <Wait_Asleep.reportString>đang ngủ.</Wait_Asleep.reportString>
+  <!-- EN: sleeping. -->
+  <Wait_AsleepDormancy.reportString>đang ngủ.</Wait_AsleepDormancy.reportString>
+  <!-- EN: watching for targets. -->
+  <Wait_Combat.reportString>đang quan sát mục tiêu.</Wait_Combat.reportString>
+  <!-- EN: downed. -->
+  <Wait_Downed.reportString>đang gục ngã.</Wait_Downed.reportString>
+  <!-- EN: standing. -->
+  <Wait_MaintainPosture.reportString>đang đứng yên.</Wait_MaintainPosture.reportString>
+  <!-- EN: waiting in safe temperature. -->
+  <Wait_SafeTemperature.reportString>đang chờ ở nơi có nhiệt độ an toàn.</Wait_SafeTemperature.reportString>
+  <!-- EN: wandering. -->
+  <Wait_Wander.reportString>đang đi lang thang.</Wait_Wander.reportString>
+  <!-- EN: wearing TargetA. -->
+  <Wear.reportString>đang mặc TargetA.</Wear.reportString>
+  
+</LanguageData>

@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+<!-- EN: disapproved -->
+  <Mining_Disapproved.label>không tán thành</Mining_Disapproved.label>
+  <!-- EN: Mining into the natural earth is an ugly act. -->
+  <Mining_Disapproved.description>Đào bới vào lòng đất tự nhiên là một hành động xấu xa.</Mining_Disapproved.description>
+  <!-- EN: Someone mined a block -->
+  <Mining_Disapproved.comps.0.description>Có người đã đào một khối đá</Mining_Disapproved.comps.0.description>
+  <Mining_Disapproved.comps.2.description>Có người đã đào một khối đá</Mining_Disapproved.comps.2.description>
+  <!-- EN: Someone mined a block -->
+  <Mining_Disapproved.comps.3.description>Có người đã đào một khối đá</Mining_Disapproved.comps.3.description>
+
+  <!-- EN: horrible -->
+  <Mining_Horrible.label>kinh khủng</Mining_Horrible.label>
+  <!-- EN: Violating the natural earth with mining tools is a horrible act. -->
+  <Mining_Horrible.description>Xâm phạm lòng đất tự nhiên bằng công cụ khai mỏ là một hành động kinh khủng.</Mining_Horrible.description>
+  <!-- EN: Someone mined a block -->
+  <Mining_Horrible.comps.0.description>Có người đã đào một khối đá</Mining_Horrible.comps.0.description>
+  <Mining_Horrible.comps.2.description>Có người đã đào một khối đá</Mining_Horrible.comps.2.description>
+  <!-- EN: Someone mined a block -->
+  <Mining_Horrible.comps.3.description>Có người đã đào một khối đá</Mining_Horrible.comps.3.description>
+
+  <!-- EN: prohibited -->
+  <Mining_Prohibited.label>cấm đoán</Mining_Prohibited.label>
+  <!-- EN: Raping the natural earth with mining tools is a horrifically evil act. -->
+  <Mining_Prohibited.description>Xâm hại thô bạo lòng đất tự nhiên bằng công cụ khai mỏ là một tội ác khủng khiếp.</Mining_Prohibited.description>
+  <!-- EN: Mining -->
+  <Mining_Prohibited.comps.0.description>Khai mỏ</Mining_Prohibited.comps.0.description>
+  <Mining_Prohibited.comps.2.description>Có người đã đào một khối đá</Mining_Prohibited.comps.2.description>
+  <!-- EN: Someone mined a block -->
+  <Mining_Prohibited.comps.3.description>Có người đã đào một khối đá</Mining_Prohibited.comps.3.description>
+
+  <!-- EN: high -->
+  <MiningYield_High.label>cao</MiningYield_High.label>
+  <!-- EN: Mining is so important that we do it with great focus and respect, and we get more resources because of that. -->
+  <MiningYield_High.description>Việc khai mỏ quan trọng đến mức chúng ta thực hiện nó với sự tập trung cao độ và lòng tôn kính, và nhờ đó chúng ta thu được nhiều tài nguyên hơn.</MiningYield_High.description>
+  
+</LanguageData>

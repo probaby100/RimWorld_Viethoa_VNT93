@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+<!-- EN:
+    <li>questDescription(classicMode==True)->You've learned that a valuable relic is nearby.\n\nThe [relic_name] is one of [relicGlobalCount] ancient objects venerated by many people. If you could collect it, you could build a reliquary to make your colonists happy and attract wealthy pilgrims.</li>
+    <li>questDescription(classicMode==False)->You've learned that a relic of [ideo_name] is nearby.\n\nThe [relic_name] is an ancient object venerated by all [ideo_memberNamePlural]. If you could collect it, you could build a great reliquary to make [ideo_memberNamePlural] happy, attract wealthy pilgrims, and bring more people to [ideo_name].</li>
+    <li>questDescriptionPartBeforeDiscovery->First, you need to find the [relic_name]. Watch for opportunities to gather information about it.</li>
+  -->
+  <RelicHunt.questDescriptionRules.rulesStrings>
+    <li>questDescription(classicMode==True)->Bạn vừa biết được thông tin về một thánh vật quý giá ở gần đây.\n\n[relic_name] là một trong [relicGlobalCount] cổ vật được nhiều người tôn kính. Nếu thu hồi được nó, bạn có thể xây một bệ trưng bày thánh vật để khiến các dân thuộc địa vui vẻ và thu hút những người hành hương giàu có.</li>
+    <li>questDescription(classicMode==False)->Bạn vừa biết được thông tin về một thánh vật của [ideo_name] ở gần đây.\n\n[relic_name] là một cổ vật mà tất cả [ideo_memberNamePlural] đều tôn kính. Nếu thu hồi được nó, bạn có thể xây một bệ trưng bày thánh vật uy nghi để khiến [ideo_memberNamePlural] hoan hỷ, thu hút những người hành hương giàu có và đưa thêm nhiều người đến với [ideo_name].</li>
+    <li>questDescriptionPartBeforeDiscovery->Trước tiên, bạn cần tìm ra [relic_name]. Hãy chú ý tìm kiếm cơ hội thu thập thông tin về nó.</li>
+  </RelicHunt.questDescriptionRules.rulesStrings>
+  <!-- EN:
+    <li>questName->The [hunt] for the [item]</li>
+    <li>questName->The [itemAdj] [item]</li>
+    <li>questName(classicMode==False)->The [item] of [ideo_name]</li>
+    <li>hunt->hunt</li>
+    <li>hunt->search</li>
+    <li>hunt->quest</li>
+    <li>item(p=4)->[relic_name]</li>
+    <li>item->relic</li>
+    <li>item->artifact</li>
+    <li>itemAdj->ancient</li>
+    <li>itemAdj->revered</li>
+    <li>itemAdj->venerated</li>
+  -->
+  <RelicHunt.questNameRules.rulesStrings>
+    <li>questName->[hunt] [item]</li>
+    <li>questName->[item] [itemAdj]</li>
+    <li>questName(classicMode==False)->[item] của [ideo_name]</li>
+    <li>hunt->Cuộc săn tìm</li>
+    <li>hunt->Cuộc tìm kiếm</li>
+    <li>hunt->Hành trình truy tìm</li>
+    <li>item(p=4)->[relic_name]</li>
+    <li>item->Thánh vật</li>
+    <li>item->Cổ vật</li>
+    <li>itemAdj->cổ đại</li>
+    <li>itemAdj->được sùng kính</li>
+    <li>itemAdj->thiêng liêng</li>
+  </RelicHunt.questNameRules.rulesStrings>
+  
+</LanguageData>

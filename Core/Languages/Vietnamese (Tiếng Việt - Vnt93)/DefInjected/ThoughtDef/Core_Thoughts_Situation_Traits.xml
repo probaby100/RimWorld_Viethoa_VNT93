@@ -1,0 +1,191 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+<!-- EN: ascetic has awful bedroom -->
+  <Ascetic.stages.ascetic_has_awful_bedroom.label>người khổ hạnh có phòng ngủ tệ hại</Ascetic.stages.ascetic_has_awful_bedroom.label>
+  <!-- EN: My bedroom is just how I want it to be. Very humble and simple. -->
+  <Ascetic.stages.ascetic_has_awful_bedroom.description>Phòng ngủ của tôi đúng y như những gì tôi muốn. Rất khiêm tốn và giản dị.</Ascetic.stages.ascetic_has_awful_bedroom.description>
+  <!-- EN: ascetic has dull bedroom -->
+  <Ascetic.stages.ascetic_has_dull_bedroom.label>người khổ hạnh có phòng ngủ tẻ nhạt</Ascetic.stages.ascetic_has_dull_bedroom.label>
+  <!-- EN: My bedroom is just how I want it to be. Very humble and simple. -->
+  <Ascetic.stages.ascetic_has_dull_bedroom.description>Phòng ngủ của tôi đúng y như những gì tôi muốn. Rất khiêm tốn và giản dị.</Ascetic.stages.ascetic_has_dull_bedroom.description>
+  <!-- EN: ascetic has mediocre bedroom -->
+  <Ascetic.stages.ascetic_has_mediocre_bedroom.label>người khổ hạnh có phòng ngủ tầm thường</Ascetic.stages.ascetic_has_mediocre_bedroom.label>
+  <!-- EN: My bedroom is very humble and simple. I like it. -->
+  <Ascetic.stages.ascetic_has_mediocre_bedroom.description>Phòng ngủ của tôi rất khiêm tốn và giản dị. Tôi thích nó.</Ascetic.stages.ascetic_has_mediocre_bedroom.description>
+  <!-- EN: ascetic has impressive bedroom -->
+  <Ascetic.stages.ascetic_has_impressive_bedroom-0.label>người khổ hạnh có phòng ngủ ấn tượng</Ascetic.stages.ascetic_has_impressive_bedroom-0.label>
+  <!-- EN: I don't like having an impressive bedroom. -->
+  <Ascetic.stages.ascetic_has_impressive_bedroom-0.description>Tôi không thích việc có một phòng ngủ ấn tượng.</Ascetic.stages.ascetic_has_impressive_bedroom-0.description>
+  <!-- EN: ascetic has impressive bedroom -->
+  <Ascetic.stages.ascetic_has_impressive_bedroom-1.label>người khổ hạnh có phòng ngủ ấn tượng</Ascetic.stages.ascetic_has_impressive_bedroom-1.label>
+  <!-- EN: I don't like having an impressive bedroom. -->
+  <Ascetic.stages.ascetic_has_impressive_bedroom-1.description>Tôi không thích việc có một phòng ngủ ấn tượng.</Ascetic.stages.ascetic_has_impressive_bedroom-1.description>
+  <!-- EN: ascetic has impressive bedroom -->
+  <Ascetic.stages.ascetic_has_impressive_bedroom-2.label>người khổ hạnh có phòng ngủ ấn tượng</Ascetic.stages.ascetic_has_impressive_bedroom-2.label>
+  <!-- EN: I don't like having an impressive bedroom. -->
+  <Ascetic.stages.ascetic_has_impressive_bedroom-2.description>Tôi không thích việc có một phòng ngủ ấn tượng.</Ascetic.stages.ascetic_has_impressive_bedroom-2.description>
+  <!-- EN: ascetic has impressive bedroom -->
+  <Ascetic.stages.ascetic_has_impressive_bedroom-3.label>người khổ hạnh có phòng ngủ ấn tượng</Ascetic.stages.ascetic_has_impressive_bedroom-3.label>
+  <!-- EN: I don't like having an impressive bedroom. -->
+  <Ascetic.stages.ascetic_has_impressive_bedroom-3.description>Tôi không thích việc có một phòng ngủ ấn tượng.</Ascetic.stages.ascetic_has_impressive_bedroom-3.description>
+  <!-- EN: ascetic has impressive bedroom -->
+  <Ascetic.stages.ascetic_has_impressive_bedroom-4.label>người khổ hạnh có phòng ngủ ấn tượng</Ascetic.stages.ascetic_has_impressive_bedroom-4.label>
+  <!-- EN: I don't like having an impressive bedroom. -->
+  <Ascetic.stages.ascetic_has_impressive_bedroom-4.description>Tôi không thích việc có một phòng ngủ ấn tượng.</Ascetic.stages.ascetic_has_impressive_bedroom-4.description>
+  <!-- EN: ascetic has impressive bedroom -->
+  <Ascetic.stages.ascetic_has_impressive_bedroom-5.label>người khổ hạnh có phòng ngủ ấn tượng</Ascetic.stages.ascetic_has_impressive_bedroom-5.label>
+  <!-- EN: I don't like having an impressive bedroom. -->
+  <Ascetic.stages.ascetic_has_impressive_bedroom-5.description>Tôi không thích việc có một phòng ngủ ấn tượng.</Ascetic.stages.ascetic_has_impressive_bedroom-5.description>
+  <!-- EN: ascetic has impressive bedroom -->
+  <Ascetic.stages.ascetic_has_impressive_bedroom-6.label>người khổ hạnh có phòng ngủ ấn tượng</Ascetic.stages.ascetic_has_impressive_bedroom-6.label>
+  <!-- EN: I don't like having an impressive bedroom. -->
+  <Ascetic.stages.ascetic_has_impressive_bedroom-6.description>Tôi không thích việc có một phòng ngủ ấn tượng.</Ascetic.stages.ascetic_has_impressive_bedroom-6.description>
+  
+  <!-- EN: brawler has ranged weapon -->
+  <BrawlerUnhappy.stages.brawler_has_ranged_weapon.label>đấu sĩ cận chiến cầm vũ khí tầm xa</BrawlerUnhappy.stages.brawler_has_ranged_weapon.label>
+  <!-- EN: I hate shooting from a distance. I want to get up close and personal! -->
+  <BrawlerUnhappy.stages.brawler_has_ranged_weapon.description>Tôi ghét bắn từ xa lắm. Tôi muốn áp sát đánh giáp lá cà cơ!</BrawlerUnhappy.stages.brawler_has_ranged_weapon.description>
+  
+  <!-- EN: constraining clothes -->
+  <ClothedNudist.stages.constraining_clothes.label>quần áo gò bó</ClothedNudist.stages.constraining_clothes.label>
+  <!-- EN: I'm a nudist but I have to wear these clothes. It's not unbearable - but I still feel constrained and uncomfortable. -->
+  <ClothedNudist.stages.constraining_clothes.description>Tôi là người thích khỏa thân nhưng lại phải mặc đống quần áo này. Tuy không đến mức không chịu nổi - nhưng tôi vẫn cảm thấy gò bó và khó chịu.</ClothedNudist.stages.constraining_clothes.description>
+  
+  <!-- EN: greedy for impressive bedroom -->
+  <Greedy.stages.greedy_for_impressive_bedroom-0.label>tham lam phòng ngủ ấn tượng</Greedy.stages.greedy_for_impressive_bedroom-0.label>
+  <!-- EN: I'm greedy. I want a really impressive bedroom. -->
+  <Greedy.stages.greedy_for_impressive_bedroom-0.description>Tôi rất tham lam. Tôi muốn một phòng ngủ thực sự ấn tượng.</Greedy.stages.greedy_for_impressive_bedroom-0.description>
+  <!-- EN: greedy for impressive bedroom -->
+  <Greedy.stages.greedy_for_impressive_bedroom-1.label>tham lam phòng ngủ ấn tượng</Greedy.stages.greedy_for_impressive_bedroom-1.label>
+  <!-- EN: I'm greedy. My room is pathetic! I want a really impressive bedroom. -->
+  <Greedy.stages.greedy_for_impressive_bedroom-1.description>Tôi rất tham lam. Phòng của tôi trông thật thảm hại! Tôi muốn một phòng ngủ thực sự ấn tượng.</Greedy.stages.greedy_for_impressive_bedroom-1.description>
+  <!-- EN: greedy for impressive bedroom -->
+  <Greedy.stages.greedy_for_impressive_bedroom-2.label>tham lam phòng ngủ ấn tượng</Greedy.stages.greedy_for_impressive_bedroom-2.label>
+  <!-- EN: I'm greedy. My room isn't nearly good enough. I want a really impressive bedroom. -->
+  <Greedy.stages.greedy_for_impressive_bedroom-2.description>Tôi rất tham lam. Phòng của tôi còn kém xa mức đủ ổn. Tôi muốn một phòng ngủ thực sự ấn tượng.</Greedy.stages.greedy_for_impressive_bedroom-2.description>
+  <!-- EN: greedy for impressive bedroom -->
+  <Greedy.stages.greedy_for_impressive_bedroom-3.label>tham lam phòng ngủ ấn tượng</Greedy.stages.greedy_for_impressive_bedroom-3.label>
+  <!-- EN: I'm greedy. My room isn't good enough. I want a really impressive bedroom. -->
+  <Greedy.stages.greedy_for_impressive_bedroom-3.description>Tôi rất tham lam. Phòng của tôi chưa đủ ổn. Tôi muốn một phòng ngủ thực sự ấn tượng.</Greedy.stages.greedy_for_impressive_bedroom-3.description>
+  <!-- EN: greedy for impressive bedroom -->
+  <Greedy.stages.greedy_for_impressive_bedroom-4.label>tham lam phòng ngủ ấn tượng</Greedy.stages.greedy_for_impressive_bedroom-4.label>
+  <!-- EN: I'm greedy. My room isn't quite good enough. I want a really impressive bedroom. -->
+  <Greedy.stages.greedy_for_impressive_bedroom-4.description>Tôi rất tham lam. Phòng của tôi vẫn hơi chưa đủ ổn. Tôi muốn một phòng ngủ thực sự ấn tượng.</Greedy.stages.greedy_for_impressive_bedroom-4.description>
+  
+  <!-- EN: happily nude -->
+  <HappyNude.stages.happily_nude.label>khỏa thân vui vẻ</HappyNude.stages.happily_nude.label>
+  <!-- EN: I'm nude and loving it! I feel so free and unconstrained and in touch with my surroundings! -->
+  <HappyNude.stages.happily_nude.description>Tôi đang khỏa thân và cực kỳ thích điều đó! Tôi cảm thấy thật tự do, không chút gò bó và hòa mình cùng môi trường xung quanh!</HappyNude.stages.happily_nude.description>
+  
+  <!-- EN: jealous of {0}'s bedroom -->
+  <Jealous.stages.jealous_of_s_bedroom.label>ganh tị với phòng ngủ của {0}</Jealous.stages.jealous_of_s_bedroom.label>
+  <!-- EN: I need to have the best one! -->
+  <Jealous.stages.jealous_of_s_bedroom.description>Tôi phải có căn phòng sang trọng nhất mới được!</Jealous.stages.jealous_of_s_bedroom.description>
+  
+  <!-- EN: masochist in minor pain -->
+  <MasochistPain.stages.masochist_in_minor_pain.label>người thích chịu đau bị đau nhẹ</MasochistPain.stages.masochist_in_minor_pain.label>
+  <!-- EN: Ow... Heh heh heh... I could get used to this! -->
+  <MasochistPain.stages.masochist_in_minor_pain.description>Ái... Hê hê... Tôi có thể quen với cảm giác này đấy!</MasochistPain.stages.masochist_in_minor_pain.description>
+  <!-- EN: masochist in serious pain -->
+  <MasochistPain.stages.masochist_in_serious_pain.label>người thích chịu đau bị đau nặng</MasochistPain.stages.masochist_in_serious_pain.label>
+  <!-- EN: Ughhh... It hurts, but I love it! Keep it coming! -->
+  <MasochistPain.stages.masochist_in_serious_pain.description>Ư... Đau thật đấy, nhưng tôi thích lắm! Cứ tiếp tục đi!</MasochistPain.stages.masochist_in_serious_pain.description>
+  <!-- EN: masochist in intense pain -->
+  <MasochistPain.stages.masochist_in_intense_pain.label>người thích chịu đau bị đau dữ dội</MasochistPain.stages.masochist_in_intense_pain.label>
+  <!-- EN: Ouch... I think something's broken... But what an exquisite feeling! -->
+  <MasochistPain.stages.masochist_in_intense_pain.description>Ui da... Hình như có gì đó gãy rồi... Nhưng cảm giác này thật là tuyệt mỹ!</MasochistPain.stages.masochist_in_intense_pain.description>
+  <!-- EN: masochist in mind-shattering pain -->
+  <MasochistPain.stages.masochist_in_mindshattering_pain.label>người thích chịu đau bị đau tột cùng</MasochistPain.stages.masochist_in_mindshattering_pain.label>
+  <!-- EN: Ahhh... Am I in heaven? -->
+  <MasochistPain.stages.masochist_in_mindshattering_pain.description>À... Có phải tôi đang ở trên thiên đường không thế?</MasochistPain.stages.masochist_in_mindshattering_pain.description>
+<!-- EN: night owl in daytime -->
+  <NightOwlDuringTheDay.stages.night_owl_in_daytime.label>cú đêm thức ban ngày</NightOwlDuringTheDay.stages.night_owl_in_daytime.label>
+  <!-- EN: I don't like working during the day. -->
+  <NightOwlDuringTheDay.stages.night_owl_in_daytime.description>Tôi không thích làm việc vào ban ngày.</NightOwlDuringTheDay.stages.night_owl_in_daytime.description>
+  
+  <!-- EN: night owl at night -->
+  <NightOwlDuringTheNight.stages.night_owl_at_night.label>cú đêm thức ban đêm</NightOwlDuringTheNight.stages.night_owl_at_night.label>
+  <!-- EN: I feel much better at night. -->
+  <NightOwlDuringTheNight.stages.night_owl_at_night.description>Ban đêm tôi thấy dễ chịu hơn nhiều.</NightOwlDuringTheNight.stages.night_owl_at_night.description>
+  
+  <!-- EN: body modder pleased -->
+  <ProsthophileHappy.stages.body_modder_pleased.label>mê cải tạo cơ thể hài lòng</ProsthophileHappy.stages.body_modder_pleased.label>
+  <!-- EN: This artificial enhancement is cool. I want more. -->
+  <ProsthophileHappy.stages.body_modder_pleased.description>Bộ phận cường hóa nhân tạo này thật ngầu. Tôi muốn lắp thêm nữa.</ProsthophileHappy.stages.body_modder_pleased.description>
+  <!-- EN: body modder quite pleased -->
+  <ProsthophileHappy.stages.body_modder_quite_pleased.label>mê cải tạo cơ thể khá hài lòng</ProsthophileHappy.stages.body_modder_quite_pleased.label>
+  <!-- EN: Two artificial enhancements are better than one. I wish I had more. -->
+  <ProsthophileHappy.stages.body_modder_quite_pleased.description>Hai món cường hóa nhân tạo tốt hơn hẳn một. Giá mà tôi có thêm nhiều nữa.</ProsthophileHappy.stages.body_modder_quite_pleased.description>
+  <!-- EN: body modder delighted -->
+  <ProsthophileHappy.stages.body_modder_delighted.label>mê cải tạo cơ thể hân hoan</ProsthophileHappy.stages.body_modder_delighted.label>
+  <!-- EN: Three artificial enhancements, and my weak human flesh is receding. But I still want more machine power. -->
+  <ProsthophileHappy.stages.body_modder_delighted.description>Ba món cường hóa nhân tạo, và phần thịt người yếu ớt của tôi đang dần lùi bước. Nhưng tôi vẫn khao khát thêm nhiều sức mạnh máy móc nữa.</ProsthophileHappy.stages.body_modder_delighted.description>
+  <!-- EN: body modder enchanted -->
+  <ProsthophileHappy.stages.body_modder_enchanted.label>mê cải tạo cơ thể mê mẩn</ProsthophileHappy.stages.body_modder_enchanted.label>
+  <!-- EN: Four artificial enhancements and I am becoming more than human. But there's still some flesh that needs replacing. -->
+  <ProsthophileHappy.stages.body_modder_enchanted.description>Bốn món cường hóa nhân tạo và tôi đang vượt qua giới hạn con người. Nhưng vẫn còn chút da thịt cần được thay thế.</ProsthophileHappy.stages.body_modder_enchanted.description>
+  <!-- EN: body modder overjoyed -->
+  <ProsthophileHappy.stages.body_modder_overjoyed.label>mê cải tạo cơ thể sướng rơn</ProsthophileHappy.stages.body_modder_overjoyed.label>
+  <!-- EN: Five artificial enhancements! How could an enhanced being like me ever feel sad? -->
+  <ProsthophileHappy.stages.body_modder_overjoyed.description>Năm món cường hóa nhân tạo! Một thực thể được cường hóa như tôi sao có thể cảm thấy buồn bã được cơ chứ?</ProsthophileHappy.stages.body_modder_overjoyed.description>
+  <!-- EN: machine body is complete -->
+  <ProsthophileHappy.stages.machine_body_is_complete.label>cơ thể máy móc đã hoàn chỉnh</ProsthophileHappy.stages.machine_body_is_complete.label>
+  <!-- EN: I asked for this. -->
+  <ProsthophileHappy.stages.machine_body_is_complete.description>Đây chính là điều tôi hằng mong muốn.</ProsthophileHappy.stages.machine_body_is_complete.description>
+  
+  <!-- EN: body modder frustrated -->
+  <ProsthophileNoProsthetic.stages.body_modder_frustrated.label>mê cải tạo cơ thể bứt rứt</ProsthophileNoProsthetic.stages.body_modder_frustrated.label>
+  <!-- EN: Flesh is so limiting. I wish I had some kind of artificial body part. -->
+  <ProsthophileNoProsthetic.stages.body_modder_frustrated.description>Thân xác phàm trần thật gò bó. Ước gì tôi có được một bộ phận cơ thể nhân tạo nào đó.</ProsthophileNoProsthetic.stages.body_modder_frustrated.description>
+  
+  <!-- EN: body purist squeamish -->
+  <ProsthophobeUnhappy.stages.body_purist_squeamish.label>thuần khiết cơ thể ghê tởm</ProsthophobeUnhappy.stages.body_purist_squeamish.label>
+  <!-- EN: I hate having this unnatural enhancement. I feel filthy! -->
+  <ProsthophobeUnhappy.stages.body_purist_squeamish.description>Tôi ghét phải mang thứ cường hóa trái tự nhiên này. Tôi thấy mình thật ô uế!</ProsthophobeUnhappy.stages.body_purist_squeamish.description>
+  <!-- EN: body purist disgusted -->
+  <ProsthophobeUnhappy.stages.body_purist_disgusted.label>thuần khiết cơ thể kinh tởm</ProsthophobeUnhappy.stages.body_purist_disgusted.label>
+  <!-- EN: Two artificial enhancements are sullying my natural, pure body. It makes me sick to think of it. -->
+  <ProsthophobeUnhappy.stages.body_purist_disgusted.description>Hai món cường hóa nhân tạo đang làm vấy bẩn cơ thể tự nhiên thuần khiết của tôi. Nghĩ tới thôi đã thấy buồn nôn.</ProsthophobeUnhappy.stages.body_purist_disgusted.description>
+  <!-- EN: body purist violated -->
+  <ProsthophobeUnhappy.stages.body_purist_violated.label>thuần khiết cơ thể bị xâm phạm</ProsthophobeUnhappy.stages.body_purist_violated.label>
+  <!-- EN: Three artificial enhancements violate my body's pure flesh. I shudder when I think of it... and these objects shudder with me. -->
+  <ProsthophobeUnhappy.stages.body_purist_violated.description>Ba món cường hóa nhân tạo đang xâm phạm lên phần da thịt thuần khiết của cơ thể tôi. Tôi rùng mình mỗi khi nghĩ về điều đó... và mấy thứ đồ này cũng rung lên cùng tôi.</ProsthophobeUnhappy.stages.body_purist_violated.description>
+  <!-- EN: body purist horrified -->
+  <ProsthophobeUnhappy.stages.body_purist_horrified.label>thuần khiết cơ thể kinh hãi</ProsthophobeUnhappy.stages.body_purist_horrified.label>
+  <!-- EN: I have four artificial enhancements; it's like I'm becoming a robot. What a horrifying sensation. -->
+  <ProsthophobeUnhappy.stages.body_purist_horrified.description>Tôi đang mang bốn món cường hóa nhân tạo; cứ như thể tôi sắp biến thành người máy vậy. Thật là một cảm giác kinh hoàng.</ProsthophobeUnhappy.stages.body_purist_horrified.description>
+  <!-- EN: body purist nightmare -->
+  <ProsthophobeUnhappy.stages.body_purist_nightmare.label>thuần khiết cơ thể gặp ác mộng</ProsthophobeUnhappy.stages.body_purist_nightmare.label>
+  <!-- EN: Five artificial enhancements... Is there anything left of me? Or am I just a robot that thinks it's human? -->
+  <ProsthophobeUnhappy.stages.body_purist_nightmare.description>Năm món cường hóa nhân tạo... Cơ thể tôi còn sót lại gì nữa không? Hay tôi chỉ là một cỗ máy ngỡ rằng mình là con người?</ProsthophobeUnhappy.stages.body_purist_nightmare.description>
+  <!-- EN: I have become what I hate -->
+  <ProsthophobeUnhappy.stages.I_have_become_what_I_hate.label>tôi đã trở thành thứ mình căm ghét</ProsthophobeUnhappy.stages.I_have_become_what_I_hate.label>
+  <!-- EN: I asked for the exact opposite of this! -->
+  <ProsthophobeUnhappy.stages.I_have_become_what_I_hate.description>Tôi từng cầu mong điều hoàn toàn trái ngược với thứ này cơ mà!</ProsthophobeUnhappy.stages.I_have_become_what_I_hate.description>
+  
+  <!-- EN: pyromaniac has incendiary weapon -->
+  <PyromaniacHappy.stages.pyromaniac_has_incendiary_weapon.label>kẻ cuồng phóng hỏa cầm vũ khí gây cháy</PyromaniacHappy.stages.pyromaniac_has_incendiary_weapon.label>
+  <!-- EN: It makes me think of flame and fire. I can't wait to use it. -->
+  <PyromaniacHappy.stages.pyromaniac_has_incendiary_weapon.description>Nó khiến tôi liên tưởng tới lửa cháy ngùn ngụt. Tôi nóng lòng muốn dùng nó quá đi mất.</PyromaniacHappy.stages.pyromaniac_has_incendiary_weapon.description>
+  
+  <!-- EN: beautiful fire -->
+  <PyromaniacNearFire.stages.beautiful_fire.label>ngọn lửa tuyệt đẹp</PyromaniacNearFire.stages.beautiful_fire.label>
+  <!-- EN: The sinuous flame dances, warm like love, bright like freedom, all-consuming. -->
+  <PyromaniacNearFire.stages.beautiful_fire.description>Ngọn lửa uốn lượn nhảy múa, ấm áp như tình yêu, rực sáng như tự do, thiêu rụi mọi thứ.</PyromaniacNearFire.stages.beautiful_fire.description>
+  
+  <!-- EN: undergrounder indoors -->
+  <UndergrounderIndoors.stages.undergrounder_indoors.label>người thích sống ngầm ở trong nhà</UndergrounderIndoors.stages.undergrounder_indoors.label>
+  <!-- EN: I like working or simply being indoors. -->
+  <UndergrounderIndoors.stages.undergrounder_indoors.description>Tôi thích làm việc hoặc chỉ đơn giản là ở trong nhà.</UndergrounderIndoors.stages.undergrounder_indoors.description>
+  
+  <!-- EN: undergrounder outdoors -->
+  <UndergrounderOutdoors.stages.undergrounder_outdoors.label>người thích sống ngầm ở ngoài trời</UndergrounderOutdoors.stages.undergrounder_outdoors.label>
+  <!-- EN: I don't like being outside. I want to get back to the underground. -->
+  <UndergrounderOutdoors.stages.undergrounder_outdoors.description>Tôi không thích ở bên ngoài. Tôi muốn quay trở lại lòng đất.</UndergrounderOutdoors.stages.undergrounder_outdoors.description>
+  
+  <!-- EN: underground -->
+  <UndergrounderUnderground.stages.underground.label>ở dưới lòng đất</UndergrounderUnderground.stages.underground.label>
+  <!-- EN: I love working or simply being in the underground. -->
+  <UndergrounderUnderground.stages.underground.description>Tôi cực kỳ thích làm việc hoặc chỉ đơn giản là ở dưới lòng đất.</UndergrounderUnderground.stages.underground.description>
+  
+</LanguageData>

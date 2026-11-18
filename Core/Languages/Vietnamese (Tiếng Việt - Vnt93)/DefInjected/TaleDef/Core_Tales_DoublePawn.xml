@@ -1,0 +1,516 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+<!-- EN: person captured -->
+  <Captured.label>người bị bắt giữ</Captured.label>
+  <!-- EN:
+    <li>tale_noun->[CAPTURER_nameDef] capturing [PRISONER_nameDef]</li>
+    <li>tale_noun->[PRISONER_nameDef] being captured by [CAPTURER_nameDef]</li>
+    <li>tale_noun->the capturing of [PRISONER_nameDef]</li>
+    <li>image->[CAPTURER_nameFull] capturing [PRISONER_nameFull] [circumstance_group]</li>
+    <li>image->[CAPTURER_nameFull] tying [PRISONER_nameFull]'s hands [circumstance_group]</li>
+    <li>image->[CAPTURER_nameFull] smacking [PRISONER_nameFull] while capturing [PRISONER_objective] [circumstance_group]</li>
+    <li>circumstance_phrase->as [PRISONER_pronoun] writhes on the ground</li>
+    <li>circumstance_phrase->as [PRISONER_pronoun] twists in pain</li>
+    <li>circumstance_phrase->with professional efficiency</li>
+    <li>circumstance_phrase->roughly and amateurishly</li>
+    <li>circumstance_phrase->with obviously excessive force</li>
+    <li>circumstance_phrase->with obvious pleasure</li>
+    <li>circumstance_phrase->while smiling with dominance</li>
+    <li>desc_sentence->[CAPTURER_nameDef] is looking into [PRISONER_nameDef]'s eyes with a sense of dominance.</li>
+    <li>desc_sentence->[PRISONER_nameDef] is injured and seems to be in pain.</li>
+    <li>desc_sentence->[PRISONER_nameDef] looks resigned to [PRISONER_possessive] fate.</li>
+    <li>desc_sentence->[PRISONER_nameDef] is snarling with the fury of defeat.</li>
+    <li>desc_sentence->[CAPTURER_nameDef] is slapping [PRISONER_nameDef] to subdue [PRISONER_objective].</li>
+    <li>desc_sentence->[CAPTURER_nameDef] is twisting [PRISONER_nameDef]'s ear.</li>
+    <li>desc_sentence->[CAPTURER_nameDef] is holding [PRISONER_nameDef] in a joint lock.</li>
+    <li>desc_sentence->[CAPTURER_nameDef] is spitting into [PRISONER_nameDef]'s face.</li>
+    <li>desc_sentence->[CAPTURER_nameDef] is laughing as tears well up in [PRISONER_nameDef]'s eyes.</li>
+    <li>desc_sentence->[CAPTURER_nameDef] is kicking [PRISONER_nameDef] for no obvious reason.</li>
+  -->
+  <Captured.rulePack.rulesStrings>
+    <li>tale_noun->cảnh [CAPTURER_nameDef] bắt giữ [PRISONER_nameDef]</li>
+    <li>tale_noun->việc [PRISONER_nameDef] bị [CAPTURER_nameDef] bắt giữ</li>
+    <li>tale_noun->cảnh bắt giữ [PRISONER_nameDef]</li>
+    <li>image->[CAPTURER_nameFull] đang bắt giữ [PRISONER_nameFull], [circumstance_group]</li>
+    <li>image->[CAPTURER_nameFull] đang trói tay [PRISONER_nameFull], [circumstance_group]</li>
+    <li>image->[CAPTURER_nameFull] tát [PRISONER_nameFull] trong lúc bắt giữ [PRISONER_objective], [circumstance_group]</li>
+    <li>circumstance_phrase->trong lúc [PRISONER_pronoun] quằn quại trên mặt đất</li>
+    <li>circumstance_phrase->trong lúc [PRISONER_pronoun] vặn mình vì đau đớn</li>
+    <li>circumstance_phrase->với sự thuần thục đầy chuyên nghiệp</li>
+    <li>circumstance_phrase->một cách thô bạo và vụng về</li>
+    <li>circumstance_phrase->với lực mạnh quá mức cần thiết</li>
+    <li>circumstance_phrase->với vẻ khoái trá lộ rõ</li>
+    <li>circumstance_phrase->cùng nụ cười đầy vẻ thống trị</li>
+    <li>desc_sentence->[CAPTURER_nameDef] nhìn thẳng vào mắt [PRISONER_nameDef] với vẻ thống trị.</li>
+    <li>desc_sentence->[PRISONER_nameDef] bị thương và trông có vẻ rất đau đớn.</li>
+    <li>desc_sentence->[PRISONER_nameDef] trông như đã cam chịu số phận [PRISONER_possessive].</li>
+    <li>desc_sentence->[PRISONER_nameDef] đang gầm gừ đầy giận dữ vì thất bại.</li>
+    <li>desc_sentence->[CAPTURER_nameDef] đang tát [PRISONER_nameDef] để khuất phục [PRISONER_objective].</li>
+    <li>desc_sentence->[CAPTURER_nameDef] đang vặn tai [PRISONER_nameDef].</li>
+    <li>desc_sentence->[CAPTURER_nameDef] đang khóa khớp khống chế [PRISONER_nameDef].</li>
+    <li>desc_sentence->[CAPTURER_nameDef] đang nhổ nước bọt vào mặt [PRISONER_nameDef].</li>
+    <li>desc_sentence->[CAPTURER_nameDef] cười lớn khi nước mắt trào ra trong đôi mắt [PRISONER_nameDef].</li>
+    <li>desc_sentence->[CAPTURER_nameDef] đang đá [PRISONER_nameDef] chẳng vì lý do rõ ràng nào.</li>
+  </Captured.rulePack.rulesStrings>
+  
+  <!-- EN: defeated hostile leader -->
+  <DefeatedHostileFactionLeader.label>đánh bại thủ lĩnh phe địch</DefeatedHostileFactionLeader.label>
+  
+  <!-- EN: surgery performed -->
+  <DidSurgery.label>tiến hành phẫu thuật</DidSurgery.label>
+  <!-- EN:
+    <li>tale_noun->[SURGEON_nameDef] operating on [PATIENT_nameDef]</li>
+    <li>tale_noun->[SURGEON_nameDef] performing a medical operation on [PATIENT_nameDef]</li>
+    <li>tale_noun->[PATIENT_nameDef]'s medical operation</li>
+    <li>image->[SURGEON_nameFull] putting [PATIENT_nameFull] to sleep with anesthetic [circumstance_group]</li>
+    <li>image->[SURGEON_nameFull] elbow-deep in [PATIENT_nameFull] during surgery [circumstance_group]</li>
+    <li>image->[SURGEON_nameFull] slicing into [PATIENT_nameFull] during surgery [circumstance_group]</li>
+    <li>circumstance_phrase->as [PATIENT_pronoun] trembles with fear</li>
+    <li>circumstance_phrase->as blood pools at [SURGEON_nameDef]'s feet</li>
+    <li>circumstance_phrase->while surrounded by scary-looking surgical tools</li>
+    <li>circumstance_phrase->with improvised but effective tools</li>
+    <li>desc_sentence->[SURGEON_nameDef] is sweating profusely.</li>
+    <li>desc_sentence->[SURGEON_nameDef] looks incredibly focused on the task.</li>
+    <li>desc_sentence->[SURGEON_nameDef] has blood smeared on [SURGEON_possessive] face.</li>
+    <li>desc_sentence->[PATIENT_nameDef] is shaking and writhing.</li>
+  -->
+  <DidSurgery.rulePack.rulesStrings>
+    <li>tale_noun->việc [SURGEON_nameDef] phẫu thuật cho [PATIENT_nameDef]</li>
+    <li>tale_noun->cảnh [SURGEON_nameDef] thực hiện ca phẫu thuật cho [PATIENT_nameDef]</li>
+    <li>tale_noun->ca phẫu thuật của [PATIENT_nameDef]</li>
+    <li>image->[SURGEON_nameFull] đang gây mê cho [PATIENT_nameFull], [circumstance_group]</li>
+    <li>image->[SURGEON_nameFull] thọc tay sâu đến tận khuỷu vào người [PATIENT_nameFull] trong lúc phẫu thuật, [circumstance_group]</li>
+    <li>image->[SURGEON_nameFull] đang rạch mở cơ thể [PATIENT_nameFull] trong ca phẫu thuật, [circumstance_group]</li>
+    <li>circumstance_phrase->trong lúc [PATIENT_pronoun] run rẩy vì sợ hãi</li>
+    <li>circumstance_phrase->khi máu đọng thành vũng dưới chân [SURGEON_nameDef]</li>
+    <li>circumstance_phrase->giữa hàng loạt dụng cụ phẫu thuật trông đầy rùng rợn</li>
+    <li>circumstance_phrase->bằng những dụng cụ tự chế nhưng hiệu quả</li>
+    <li>desc_sentence->[SURGEON_nameDef] đang vã mồ hôi đầm đìa.</li>
+    <li>desc_sentence->[SURGEON_nameDef] trông tập trung cao độ đến kinh ngạc vào công việc.</li>
+    <li>desc_sentence->[SURGEON_nameDef] có vết máu lem trên khuôn mặt [SURGEON_possessive].</li>
+    <li>desc_sentence->[PATIENT_nameDef] đang run bần bật và quằn quại.</li>
+  </DidSurgery.rulePack.rulesStrings>
+<!-- EN: prisoner executed -->
+  <ExecutedPrisoner.label>tù nhân bị hành quyết</ExecutedPrisoner.label>
+  <!-- EN:
+    <li>tale_noun->[EXECUTIONER_nameDef] executing [PRISONER_nameDef]</li>
+    <li>tale_noun->[PRISONER_nameDef] being executed by [EXECUTIONER_nameDef]</li>
+    <li>tale_noun->the execution of [PRISONER_nameDef]</li>
+    <li>image->[EXECUTIONER_nameFull] executing [PRISONER_nameFull] [circumstance_group]</li>
+    <li>image->[EXECUTIONER_nameFull] putting [PRISONER_nameFull] to death [circumstance_group]</li>
+    <li>image->[EXECUTIONER_nameFull] preparing to execute [PRISONER_nameFull] [circumstance_group]</li>
+    <li>image->[EXECUTIONER_nameFull] entering a prison cell, going to execute [PRISONER_nameFull] [circumstance_group]</li>
+    <li>circumstance_phrase->as [PRISONER_pronoun] writhes on the ground</li>
+    <li>circumstance_phrase->as [PRISONER_pronoun] twists in pain</li>
+    <li>circumstance_phrase->as [PRISONER_pronoun] cries out in terror</li>
+    <li>circumstance_phrase->with professional efficiency</li>
+    <li>circumstance_phrase->roughly and amateurishly</li>
+    <li>circumstance_phrase->with obviously excessive force</li>
+    <li>circumstance_phrase->with obvious pleasure</li>
+    <li>circumstance_phrase->while smiling with dominance</li>
+    <li>circumstance_phrase->with tears in [EXECUTIONER_possessive] eyes</li>
+    <li>circumstance_phrase->with a look of utter indifference</li>
+    <li>circumstance_phrase->while inflicting unnecessary pain</li>
+    <li>circumstance_phrase->while thinking of something else</li>
+    <li>circumstance_phrase->for the greater good</li>
+    <li>desc_sentence->[EXECUTIONER_nameDef] is sweating profusely.</li>
+    <li>desc_sentence->[EXECUTIONER_nameDef] is drooling a little bit.</li>
+    <li>desc_sentence->[EXECUTIONER_nameDef] has blood smeared on [EXECUTIONER_possessive] face.</li>
+    <li>desc_sentence->[PRISONER_nameDef] is shaking and writhing.</li>
+    <li>desc_sentence->[PRISONER_nameDef] seems to have given up entirely.</li>
+    <li>desc_sentence->[PRISONER_nameDef] has closed [PRISONER_possessive] eyes, seeming to pray to a higher power.</li>
+    <li>desc_sentence->[PRISONER_nameDef] looks defiant.</li>
+  -->
+  <ExecutedPrisoner.rulePack.rulesStrings>
+    <li>tale_noun->cảnh [EXECUTIONER_nameDef] hành quyết [PRISONER_nameDef]</li>
+    <li>tale_noun->việc [PRISONER_nameDef] bị [EXECUTIONER_nameDef] hành quyết</li>
+    <li>tale_noun->vụ hành quyết [PRISONER_nameDef]</li>
+    <li>image->[EXECUTIONER_nameFull] đang hành quyết [PRISONER_nameFull], [circumstance_group]</li>
+    <li>image->[EXECUTIONER_nameFull] đang xử tử [PRISONER_nameFull], [circumstance_group]</li>
+    <li>image->[EXECUTIONER_nameFull] đang chuẩn bị hành quyết [PRISONER_nameFull], [circumstance_group]</li>
+    <li>image->[EXECUTIONER_nameFull] bước vào phòng giam, chuẩn bị hành quyết [PRISONER_nameFull], [circumstance_group]</li>
+    <li>circumstance_phrase->trong lúc [PRISONER_pronoun] quằn quại trên mặt đất</li>
+    <li>circumstance_phrase->trong lúc [PRISONER_pronoun] vặn mình vì đau đớn</li>
+    <li>circumstance_phrase->trong lúc [PRISONER_pronoun] gào thét đầy kinh hoàng</li>
+    <li>circumstance_phrase->với sự thuần thục đầy chuyên nghiệp</li>
+    <li>circumstance_phrase->một cách thô bạo và vụng về</li>
+    <li>circumstance_phrase->với lực mạnh quá mức cần thiết</li>
+    <li>circumstance_phrase->với vẻ khoái trá lộ rõ</li>
+    <li>circumstance_phrase->cùng nụ cười đầy vẻ thống trị</li>
+    <li>circumstance_phrase->với đôi mắt [EXECUTIONER_possessive] ngấn lệ</li>
+    <li>circumstance_phrase->với vẻ mặt vô cảm tột độ</li>
+    <li>circumstance_phrase->trong khi cố tình gây ra nỗi đau không cần thiết</li>
+    <li>circumstance_phrase->trong khi đầu óc đang nghĩ đến chuyện khác</li>
+    <li>circumstance_phrase->vì lợi ích chung lớn lao hơn</li>
+    <li>desc_sentence->[EXECUTIONER_nameDef] đang vã mồ hôi đầm đìa.</li>
+    <li>desc_sentence->[EXECUTIONER_nameDef] hơi chảy nước dãi một chút.</li>
+    <li>desc_sentence->[EXECUTIONER_nameDef] có vết máu lem trên khuôn mặt [EXECUTIONER_possessive].</li>
+    <li>desc_sentence->[PRISONER_nameDef] đang run bần bật và quằn quại.</li>
+    <li>desc_sentence->[PRISONER_nameDef] dường như đã buông xuôi hoàn toàn.</li>
+    <li>desc_sentence->[PRISONER_nameDef] nhắm chặt đôi mắt [PRISONER_possessive], trông như đang cầu nguyện trước một đấng tối cao.</li>
+    <li>desc_sentence->[PRISONER_nameDef] trông đầy vẻ thách thức.</li>
+  </ExecutedPrisoner.rulePack.rulesStrings>
+  
+  <!-- EN: animal hunted -->
+  <Hunted.label>động vật bị săn</Hunted.label>
+  <!-- EN:
+    <li>tale_noun->[HUNTER_nameDef] hunting [PREY_nameDef]</li>
+    <li>tale_noun->[PREY_nameDef] being hunted by [HUNTER_nameDef]</li>
+    <li>tale_noun->[HUNTER_nameDef]'s successful hunt</li>
+    <li>image->[PREY_nameFull] being hunted by [HUNTER_nameFull] [circumstance_group]</li>
+    <li>image->[HUNTER_nameFull] stalking [PREY_nameFull] from afar [circumstance_group]</li>
+    <li>image->[HUNTER_nameFull] hunting [PREY_nameFull] [circumstance_group]</li>
+    <li>circumstance_phrase->as [PREY_nameDef] relaxes</li>
+    <li>circumstance_phrase->as [PREY_nameDef] travels</li>
+    <li>circumstance_phrase->as [PREY_nameDef] eats</li>
+    <li>desc_sentence->[PREY_nameDef] seems totally oblivious.</li>
+    <li>desc_sentence->[HUNTER_nameDef] is gripping [HUNTER_possessive] weapon tightly.</li>
+    <li>desc_sentence->[PREY_nameDef] is looking around as though [PREY_pronoun] senses that something is wrong.</li>
+  -->
+  <Hunted.rulePack.rulesStrings>
+    <li>tale_noun->cảnh [HUNTER_nameDef] săn đuổi [PREY_nameDef]</li>
+    <li>tale_noun->việc [PREY_nameDef] bị [HUNTER_nameDef] săn đuổi</li>
+    <li>tale_noun->chuyến đi săn thành công của [HUNTER_nameDef]</li>
+    <li>image->[PREY_nameFull] đang bị [HUNTER_nameFull] săn đuổi, [circumstance_group]</li>
+    <li>image->[HUNTER_nameFull] đang rình rập [PREY_nameFull] từ đằng xa, [circumstance_group]</li>
+    <li>image->[HUNTER_nameFull] đang săn bắt [PREY_nameFull], [circumstance_group]</li>
+    <li>circumstance_phrase->trong lúc [PREY_nameDef] đang thư giãn</li>
+    <li>circumstance_phrase->trong lúc [PREY_nameDef] đang di chuyển</li>
+    <li>circumstance_phrase->trong lúc [PREY_nameDef] đang ăn</li>
+    <li>desc_sentence->[PREY_nameDef] dường như hoàn toàn không hay biết gì.</li>
+    <li>desc_sentence->[HUNTER_nameDef] đang nắm chặt thứ vũ khí [HUNTER_possessive].</li>
+    <li>desc_sentence->[PREY_nameDef] đang nhìn quanh như thể [PREY_pronoun] cảm thấy có điều gì đó bất ổn.</li>
+  </Hunted.rulePack.rulesStrings>
+<!-- EN: colonist kidnapped -->
+  <KidnappedColonist.label>dân thuộc địa bị bắt cóc</KidnappedColonist.label>
+  <!-- EN:
+    <li>tale_noun->[KIDNAPPER_nameDef] kidnapping [VICTIM_nameDef]</li>
+    <li>tale_noun->[VICTIM_nameDef] being kidnapped by [KIDNAPPER_nameDef]</li>
+    <li>tale_noun->the kidnapping of [VICTIM_nameDef]</li>
+    <li>image->[KIDNAPPER_nameFull] carrying [VICTIM_nameFull] away to [KIDNAPPER_factionName] [circumstance_group]</li>
+    <li>image->[KIDNAPPER_nameFull] of [KIDNAPPER_factionName] kidnapping [VICTIM_nameFull] [circumstance_group]</li>
+    <li>image->[KIDNAPPER_nameFull] kidnapping [VICTIM_nameFull] [circumstance_group]</li>
+    <li>circumstance_phrase->as [VICTIM_pronoun] twists in pain</li>
+    <li>circumstance_phrase->with professional efficiency</li>
+    <li>circumstance_phrase->roughly and amateurishly</li>
+    <li>circumstance_phrase->with obviously excessive force</li>
+    <li>circumstance_phrase->with obvious pleasure</li>
+    <li>circumstance_phrase->while smiling with dominance</li>
+    <li>circumstance_phrase->while covered in blood and filth</li>
+    <li>desc_sentence->[VICTIM_nameDef] seems to have given up entirely.</li>
+    <li>desc_sentence->[VICTIM_nameDef] has closed [VICTIM_possessive] eyes, seeming to pray to a higher power.</li>
+    <li>desc_sentence->[VICTIM_nameDef] looks defiant.</li>
+    <li>desc_sentence->[VICTIM_nameDef] is screaming with rage and terror.</li>
+    <li>desc_sentence->[VICTIM_nameDef] looks broken and exhausted.</li>
+    <li>desc_sentence->[VICTIM_nameDef] appears to be badly wounded.</li>
+  -->
+  <KidnappedColonist.rulePack.rulesStrings>
+    <li>tale_noun->cảnh [KIDNAPPER_nameDef] bắt cóc [VICTIM_nameDef]</li>
+    <li>tale_noun->việc [VICTIM_nameDef] bị [KIDNAPPER_nameDef] bắt cóc</li>
+    <li>tale_noun->vụ bắt cóc [VICTIM_nameDef]</li>
+    <li>image->[KIDNAPPER_nameFull] đang vác [VICTIM_nameFull] đưa về [KIDNAPPER_factionName], [circumstance_group]</li>
+    <li>image->[KIDNAPPER_nameFull] thuộc [KIDNAPPER_factionName] đang bắt cóc [VICTIM_nameFull], [circumstance_group]</li>
+    <li>image->[KIDNAPPER_nameFull] đang bắt cóc [VICTIM_nameFull], [circumstance_group]</li>
+    <li>circumstance_phrase->trong lúc [VICTIM_pronoun] vặn mình vì đau đớn</li>
+    <li>circumstance_phrase->với sự thuần thục đầy chuyên nghiệp</li>
+    <li>circumstance_phrase->một cách thô bạo và vụng về</li>
+    <li>circumstance_phrase->với lực mạnh quá mức cần thiết</li>
+    <li>circumstance_phrase->với vẻ khoái trá lộ rõ</li>
+    <li>circumstance_phrase->cùng nụ cười đầy vẻ thống trị</li>
+    <li>circumstance_phrase->trong tình trạng bê bết máu me và bùn đất</li>
+    <li>desc_sentence->[VICTIM_nameDef] dường như đã buông xuôi hoàn toàn.</li>
+    <li>desc_sentence->[VICTIM_nameDef] nhắm chặt đôi mắt [VICTIM_possessive], trông như đang cầu nguyện trước một đấng tối cao.</li>
+    <li>desc_sentence->[VICTIM_nameDef] trông đầy vẻ thách thức.</li>
+    <li>desc_sentence->[VICTIM_nameDef] đang gào thét trong cơn thịnh nộ và kinh hoàng.</li>
+    <li>desc_sentence->[VICTIM_nameDef] trông suy sụp và kiệt sức.</li>
+    <li>desc_sentence->[VICTIM_nameDef] trông có vẻ bị thương rất nặng.</li>
+  </KidnappedColonist.rulePack.rulesStrings>
+  
+  <!-- EN: death -->
+  <KilledBy.label>cái chết</KilledBy.label>
+  <!-- EN:
+    <li>tale_noun->[KILLER_nameDef] killing [VICTIM_nameDef]</li>
+    <li>tale_noun->[VICTIM_nameDef] being killed by [KILLER_nameDef]</li>
+    <li>tale_noun->the killing of [VICTIM_nameDef] by [KILLER_nameDef]</li>
+    <li>tale_noun->the killing of [VICTIM_nameDef]</li>
+    <li>image->[VICTIM_nameFull] being killed by [KILLER_nameFull] [circumstance_group]</li>
+    <li>image->[KILLER_nameFull] killing [VICTIM_nameFull] [circumstance_group]</li>
+    <li>image->[KILLER_nameFull] ending [VICTIM_nameFull]'s life [circumstance_group]</li>
+    <li>image->[KILLER_nameFull] brutally murdering [VICTIM_nameFull] [circumstance_group]</li>
+    <li>image->[VICTIM_nameFull] being killed [circumstance_group]</li>
+    <li>circumstance_phrase->seemingly without remorse</li>
+    <li>circumstance_phrase->with cold efficiency</li>
+    <li>circumstance_phrase->with passionate rage</li>
+    <li>circumstance_phrase->with quick, efficient movements</li>
+    <li>circumstance_phrase->without emotion or expression</li>
+    <li>circumstance_phrase->out of bleak necessity</li>
+    <li>circumstance_phrase->in a cowardly, halfhearted way</li>
+    <li>desc_sentence->The sun is setting behind them in a symbolic echo of the event.</li>
+    <li>desc_sentence->[Quantity_adjphrase] [Animal]s look on.</li>
+    <li>desc_sentence->A [PersonJob] watches silently [side_position].</li>
+    <li>desc_sentence->Blood is pooling around [VICTIM_nameDef]'s body.</li>
+    <li>desc_sentence->[VICTIM_nameDef]'s eyes are rendered in a realistically lifeless fashion.</li>
+    <li>desc_sentence->[KILLER_nameDef] is baring [KILLER_possessive] teeth.</li>
+    <li>desc_sentence->[KILLER_nameDef] seems satisfied.</li>
+    <li>desc_sentence->[KILLER_nameDef] looks distressed at what [KILLER_pronoun] is doing.</li>
+    <li>desc_sentence->[KILLER_nameDef] looks pleased with the situation.</li>
+    <li>desc_sentence->[KILLER_nameDef] looks triumphant.</li>
+  -->
+  <KilledBy.rulePack.rulesStrings>
+    <li>tale_noun->cảnh [KILLER_nameDef] sát hại [VICTIM_nameDef]</li>
+    <li>tale_noun->việc [VICTIM_nameDef] bị [KILLER_nameDef] giết hại</li>
+    <li>tale_noun->vụ [KILLER_nameDef] sát hại [VICTIM_nameDef]</li>
+    <li>tale_noun->vụ sát hại [VICTIM_nameDef]</li>
+    <li>image->[VICTIM_nameFull] đang bị sát hại dưới tay [KILLER_nameFull], [circumstance_group]</li>
+    <li>image->[KILLER_nameFull] đang sát hại [VICTIM_nameFull], [circumstance_group]</li>
+    <li>image->[KILLER_nameFull] đang kết liễu mạng sống của [VICTIM_nameFull], [circumstance_group]</li>
+    <li>image->[KILLER_nameFull] đang sát hại dã man [VICTIM_nameFull], [circumstance_group]</li>
+    <li>image->[VICTIM_nameFull] đang bị sát hại, [circumstance_group]</li>
+    <li>circumstance_phrase->dường như chẳng chút ăn năn hối hận</li>
+    <li>circumstance_phrase->với sự hiệu quả lạnh lùng</li>
+    <li>circumstance_phrase->trong cơn thịnh nộ sục sôi</li>
+    <li>circumstance_phrase->bằng những động tác dứt khoát và gọn ghẽ</li>
+    <li>circumstance_phrase->không chút cảm xúc hay biểu cảm nào</li>
+    <li>circumstance_phrase->vì tình thế khắc nghiệt chẳng thể đặng đừng</li>
+    <li>circumstance_phrase->theo kiểu hèn nhát và nửa vời</li>
+    <li>desc_sentence->Mặt trời đang lặn xuống sau lưng họ như một hình ảnh ẩn dụ cho biến cố này.</li>
+    <li>desc_sentence->[Quantity_adjphrase] [Animal] đang đứng nhìn cảnh tượng ấy.</li>
+    <li>desc_sentence->Một [PersonJob] đang lặng lẽ dõi theo [side_position].</li>
+    <li>desc_sentence->Máu đang đọng thành vũng quanh thi thể [VICTIM_nameDef].</li>
+    <li>desc_sentence->Đôi mắt của [VICTIM_nameDef] được khắc họa vô hồn chân thực đến rợn người.</li>
+    <li>desc_sentence->[KILLER_nameDef] đang nhe hàm răng [KILLER_possessive] ra.</li>
+    <li>desc_sentence->[KILLER_nameDef] trông có vẻ thỏa mãn.</li>
+    <li>desc_sentence->[KILLER_nameDef] trông đầy đau khổ trước việc [KILLER_pronoun] đang làm.</li>
+    <li>desc_sentence->[KILLER_nameDef] trông rất hài lòng với tình cảnh này.</li>
+    <li>desc_sentence->[KILLER_nameDef] lộ rõ vẻ đắc thắng.</li>
+  </KilledBy.rulePack.rulesStrings>
+<!-- EN: colonist killed -->
+  <KilledColonist.label>dân thuộc địa bị giết</KilledColonist.label>
+  
+  <!-- EN: colony animal killed -->
+  <KilledColonyAnimal.label>động vật thuộc địa bị giết</KilledColonyAnimal.label>
+  
+  <!-- EN: person recruited -->
+  <Recruited.label>người được chiêu mộ</Recruited.label>
+  <!-- EN:
+    <li>tale_noun->[RECRUITER_nameDef] recruiting [JOINER_nameDef]</li>
+    <li>tale_noun->[JOINER_nameDef] being recruited by [RECRUITER_nameDef]</li>
+    <li>tale_noun->the recruitment of [JOINER_nameDef]</li>
+    <li>image->[RECRUITER_nameFull] recruiting [JOINER_nameFull] [circumstance_group]</li>
+    <li>image->[RECRUITER_nameFull] welcoming [JOINER_nameFull] as [JOINER_pronoun] becomes a colonist [circumstance_group]</li>
+    <li>image->[RECRUITER_nameFull] speaking convincingly to [JOINER_nameFull] [circumstance_group]</li>
+    <li>circumstance_phrase->with obvious goodwill</li>
+    <li>circumstance_phrase->with a hearty handshake</li>
+    <li>circumstance_phrase->with smiles all around</li>
+    <li>circumstance_phrase->in front of the whole colony</li>
+    <li>circumstance_phrase->in a prison cell</li>
+    <li>desc_sentence->[JOINER_nameDef] is nodding in understanding.</li>
+    <li>desc_sentence->[JOINER_nameDef] is smiling and making eye contact.</li>
+    <li>desc_sentence->[JOINER_nameDef] looks relieved.</li>
+    <li>desc_sentence->[JOINER_nameDef] looks hopeful.</li>
+  -->
+  <Recruited.rulePack.rulesStrings>
+    <li>tale_noun->cảnh [RECRUITER_nameDef] chiêu mộ [JOINER_nameDef]</li>
+    <li>tale_noun->việc [JOINER_nameDef] được [RECRUITER_nameDef] chiêu mộ</li>
+    <li>tale_noun->cuộc chiêu mộ [JOINER_nameDef]</li>
+    <li>image->[RECRUITER_nameFull] đang chiêu mộ [JOINER_nameFull], [circumstance_group]</li>
+    <li>image->[RECRUITER_nameFull] đang chào đón [JOINER_nameFull] khi [JOINER_pronoun] trở thành dân thuộc địa, [circumstance_group]</li>
+    <li>image->[RECRUITER_nameFull] đang trò chuyện đầy thuyết phục với [JOINER_nameFull], [circumstance_group]</li>
+    <li>circumstance_phrase->với thiện chí lộ rõ</li>
+    <li>circumstance_phrase->bằng một cái bắt tay nồng nhiệt</li>
+    <li>circumstance_phrase->giữa những nụ cười rạng rỡ xung quanh</li>
+    <li>circumstance_phrase->trước mặt cả khu thuộc địa</li>
+    <li>circumstance_phrase->bên trong phòng giam</li>
+    <li>desc_sentence->[JOINER_nameDef] đang gật đầu tỏ ý đã hiểu.</li>
+    <li>desc_sentence->[JOINER_nameDef] đang mỉm cười và nhìn thẳng vào mắt đối phương.</li>
+    <li>desc_sentence->[JOINER_nameDef] trông nhẹ nhõm hẳn đi.</li>
+    <li>desc_sentence->[JOINER_nameDef] trông tràn đầy hy vọng.</li>
+  </Recruited.rulePack.rulesStrings>
+  
+  <!-- EN: prisoner sold -->
+  <SoldPrisoner.label>tù nhân bị bán</SoldPrisoner.label>
+  <!-- EN:
+    <li>tale_noun->the selling of [PRISONER_nameDef] to a trader</li>
+    <li>tale_noun->[SELLER_nameDef] selling [PRISONER_nameDef] as a slave</li>
+    <li>tale_noun->[PRISONER_nameDef] being sold as a slave by [SELLER_nameDef]</li>
+    <li>image->[TRADER_nameFull] buying [PRISONER_nameFull] from [SELLER_nameFull] [circumstance_group]</li>
+    <li>image->[SELLER_nameFull] selling [PRISONER_nameFull] to [TRADER_nameFull] [circumstance_group]</li>
+    <li>circumstance_phrase->as the other colonists look on in disapproval</li>
+    <li>circumstance_phrase->while [SELLER_nameDef] counts [TRADER_possessive] money</li>
+    <li>circumstance_phrase->while [PRISONER_nameDef] moans plaintively</li>
+    <li>circumstance_phrase->to [PRISONER_nameDef]'s chagrin</li>
+    <li>desc_sentence->[TRADER_nameDef] is smiling devilishly.</li>
+    <li>desc_sentence->[SELLER_nameDef] is laughing maniacally.</li>
+    <li>desc_sentence->[SELLER_nameDef] reluctantly hands [PRISONER_nameDef] over to the trader.</li>
+    <li>desc_sentence->[PRISONER_nameDef] stares defiantly at [PRISONER_possessive] new master.</li>
+    <li>desc_sentence->[TRADER_nameDef] drags [PRISONER_nameDef] away by [PRISONER_possessive] chains.</li>
+    <li>desc_sentence->[PRISONER_nameDef] stares at [SELLER_nameDef], plotting [PRISONER_possessive] revenge.</li>
+    <li>desc_sentence->[PRISONER_nameDef] is crying.</li>
+    <li>desc_sentence->[PRISONER_nameDef] is spitting in [SELLER_nameDef]'s face.</li>
+    <li>desc_sentence->[PRISONER_nameDef] is melting into the ground.</li>
+    <li>desc_sentence->[SELLER_nameDef] is thrusting the chains of [PRISONER_nameDef] into [TRADER_nameDef]'s hands.</li>
+    <li>desc_sentence->An air of hopelessness pervades the situation.</li>
+  -->
+  <SoldPrisoner.rulePack.rulesStrings>
+    <li>tale_noun->việc bán [PRISONER_nameDef] cho một thương nhân</li>
+    <li>tale_noun->việc [SELLER_nameDef] bán [PRISONER_nameDef] làm nô lệ</li>
+    <li>tale_noun->việc [PRISONER_nameDef] bị [SELLER_nameDef] bán làm nô lệ</li>
+    <li>image->[TRADER_nameFull] đang mua lại [PRISONER_nameFull] từ tay [SELLER_nameFull], [circumstance_group]</li>
+    <li>image->[SELLER_nameFull] đang bán [PRISONER_nameFull] cho [TRADER_nameFull], [circumstance_group]</li>
+    <li>circumstance_phrase->trong khi những dân thuộc địa khác đứng nhìn đầy bất bình</li>
+    <li>circumstance_phrase->trong khi [SELLER_nameDef] đếm số tiền [TRADER_possessive]</li>
+    <li>circumstance_phrase->trong khi [PRISONER_nameDef] rên rỉ ai oán</li>
+    <li>circumstance_phrase->khiến [PRISONER_nameDef] vô cùng uất ức</li>
+    <li>desc_sentence->[TRADER_nameDef] đang nở nụ cười quỷ quyệt.</li>
+    <li>desc_sentence->[SELLER_nameDef] đang cười phá lên như kẻ mất trí.</li>
+    <li>desc_sentence->[SELLER_nameDef] miễn cưỡng giao [PRISONER_nameDef] cho gã thương nhân.</li>
+    <li>desc_sentence->[PRISONER_nameDef] trừng mắt nhìn người chủ mới [PRISONER_possessive] đầy thách thức.</li>
+    <li>desc_sentence->[TRADER_nameDef] túm lấy sợi xích [PRISONER_possessive] rồi kéo [PRISONER_nameDef] đi.</li>
+    <li>desc_sentence->[PRISONER_nameDef] nhìn chằm chằm vào [SELLER_nameDef], âm thầm toan tính kế hoạch trả thù [PRISONER_possessive].</li>
+    <li>desc_sentence->[PRISONER_nameDef] đang bật khóc.</li>
+    <li>desc_sentence->[PRISONER_nameDef] đang nhổ nước bọt vào mặt [SELLER_nameDef].</li>
+    <li>desc_sentence->[PRISONER_nameDef] như đang tan chảy hòa vào mặt đất.</li>
+    <li>desc_sentence->[SELLER_nameDef] đang dúi sợi xích trói [PRISONER_nameDef] vào tay [TRADER_nameDef].</li>
+    <li>desc_sentence->Một bầu không khí tuyệt vọng bao trùm lấy toàn bộ cảnh tượng.</li>
+  </SoldPrisoner.rulePack.rulesStrings>
+<!-- EN: animal tamed -->
+  <TamedAnimal.label>động vật được thuần hóa</TamedAnimal.label>
+  <!-- EN:
+    <li>tale_noun->the taming of [ANIMAL_nameDef] by [TAMER_nameDef]</li>
+    <li>tale_noun->[TAMER_nameDef]'s taming of [ANIMAL_nameDef]</li>
+    <li>image->[TAMER_nameFull] taming [ANIMAL_nameFull] [circumstance_group]</li>
+    <li>image->[TAMER_nameFull] offering a morsel of food to [ANIMAL_nameFull] [circumstance_group]</li>
+    <li>image->[TAMER_nameFull] whispering to a skittish [ANIMAL_label] [circumstance_group]</li>
+    <li>image->[TAMER_nameFull] calming a wild [ANIMAL_label] [circumstance_group]</li>
+    <li>circumstance_phrase->with great care and caution</li>
+    <li>circumstance_phrase->with a smile</li>
+    <li>circumstance_phrase->while exhausted but happy</li>
+    <li>desc_sentence->[ANIMAL_nameDef] is snarling aggressively.</li>
+    <li>desc_sentence->[ANIMAL_nameDef] looks sleepy and drunk with love.</li>
+    <li>desc_sentence->[ANIMAL_nameDef] appears to be in some sort of hypnotic state.</li>
+    <li>desc_sentence->[ANIMAL_nameDef] looks scared but interested.</li>
+    <li>desc_sentence->[ANIMAL_nameDef] appears fascinated.</li>
+    <li>desc_sentence->[TAMER_nameDef] is projecting a powerful sense of love towards [ANIMAL_nameDef].</li>
+  -->
+  <TamedAnimal.rulePack.rulesStrings>
+    <li>tale_noun->việc [TAMER_nameDef] thuần hóa [ANIMAL_nameDef]</li>
+    <li>tale_noun->cảnh [TAMER_nameDef] thuần hóa [ANIMAL_nameDef]</li>
+    <li>image->[TAMER_nameFull] đang thuần hóa [ANIMAL_nameFull], [circumstance_group]</li>
+    <li>image->[TAMER_nameFull] đang đưa một mẩu thức ăn cho [ANIMAL_nameFull], [circumstance_group]</li>
+    <li>image->[TAMER_nameFull] đang thì thầm với một con [ANIMAL_label] nhút nhát, [circumstance_group]</li>
+    <li>image->[TAMER_nameFull] đang vỗ về một con [ANIMAL_label] hoang dã, [circumstance_group]</li>
+    <li>circumstance_phrase->với sự cẩn trọng và tỉ mỉ hết mực</li>
+    <li>circumstance_phrase->với nụ cười trên môi</li>
+    <li>circumstance_phrase->dù kiệt sức nhưng vẫn rạng rỡ niềm vui</li>
+    <li>desc_sentence->[ANIMAL_nameDef] đang gầm gừ đầy hung hãn.</li>
+    <li>desc_sentence->[ANIMAL_nameDef] trông ngái ngủ và như say đắm trong tình yêu thương.</li>
+    <li>desc_sentence->[ANIMAL_nameDef] trông như thể đang rơi vào một trạng thái thôi miên nào đó.</li>
+    <li>desc_sentence->[ANIMAL_nameDef] trông vừa sợ sệt lại vừa tò mò.</li>
+    <li>desc_sentence->[ANIMAL_nameDef] tỏ ra vô cùng mê mẩn.</li>
+    <li>desc_sentence->[TAMER_nameDef] đang truyền đi cảm giác yêu thương mãnh liệt hướng về phía [ANIMAL_nameDef].</li>
+  </TamedAnimal.rulePack.rulesStrings>
+  
+  <!-- EN: traded with someone -->
+  <TradedWith.label>giao dịch với ai đó</TradedWith.label>
+  <!-- EN:
+    <li>tale_noun->a trade between [SELLER_nameFull] and [BUYER_nameFull]</li>
+    <li>image->[BUYER_nameFull] buying goods from [SELLER_nameFull] [circumstance_group]</li>
+    <li>image->[SELLER_nameFull] selling goods to [BUYER_nameFull] [circumstance_group]</li>
+    <li>circumstance_phrase->with greedy intent</li>
+    <li>circumstance_phrase->while [SELLER_nameDef] smirks at [BUYER_shortNameDef]</li>
+    <li>desc_sentence->[BUYER_nameDef] is examining [SELLER_nameDef]'s wares.</li>
+    <li>desc_sentence->[SELLER_nameDef] considers an item.</li>
+    <li>desc_sentence->[SELLER_nameDef] starts haggling.</li>
+    <li>desc_sentence->[BUYER_nameDef] argues with [SELLER_nameDef].</li>
+    <li>desc_sentence->[SELLER_nameDef] and [BUYER_nameDef] agree on a price.</li>
+    <li>desc_sentence->[BUYER_nameDef] pays for the item.</li>
+    <li>desc_sentence->[SELLER_nameDef] is counting [SELLER_possessive] money.</li>
+    <li>desc_sentence->[BUYER_nameDef] is taking [BUYER_possessive] goods.</li>
+  -->
+  <TradedWith.rulePack.rulesStrings>
+    <li>tale_noun->cuộc giao dịch giữa [SELLER_nameFull] và [BUYER_nameFull]</li>
+    <li>image->[BUYER_nameFull] đang mua hàng hóa từ [SELLER_nameFull], [circumstance_group]</li>
+    <li>image->[SELLER_nameFull] đang bán hàng hóa cho [BUYER_nameFull], [circumstance_group]</li>
+    <li>circumstance_phrase->với ý đồ tham lam</li>
+    <li>circumstance_phrase->trong khi [SELLER_nameDef] cười khẩy với [BUYER_shortNameDef]</li>
+    <li>desc_sentence->[BUYER_nameDef] đang xem xét kỹ món hàng của [SELLER_nameDef].</li>
+    <li>desc_sentence->[SELLER_nameDef] đang cân nhắc về một món đồ.</li>
+    <li>desc_sentence->[SELLER_nameDef] bắt đầu mặc cả.</li>
+    <li>desc_sentence->[BUYER_nameDef] đang tranh cãi với [SELLER_nameDef].</li>
+    <li>desc_sentence->[SELLER_nameDef] và [BUYER_nameDef] thống nhất được mức giá.</li>
+    <li>desc_sentence->[BUYER_nameDef] trả tiền cho món hàng.</li>
+    <li>desc_sentence->[SELLER_nameDef] đang đếm số tiền [SELLER_possessive].</li>
+    <li>desc_sentence->[BUYER_nameDef] đang nhận lấy số hàng hóa [BUYER_possessive].</li>
+  </TradedWith.rulePack.rulesStrings>
+<!-- EN: animal trained -->
+  <TrainedAnimal.label>động vật được huấn luyện</TrainedAnimal.label>
+  <!-- EN:
+    <li>tale_noun->[TRAINER_nameDef] training [ANIMAL_nameDef]</li>
+    <li>tale_noun->the training of [ANIMAL_nameDef]</li>
+    <li>tale_noun->the training of [ANIMAL_nameDef] by [TRAINER_nameDef]</li>
+    <li>image->[TRAINER_nameFull] [train_syn] [ANIMAL_nameFull] in [TRAINABLE_label] [circumstance_group]</li>
+    <li>image->[TRAINER_nameFull] teaching [TRAINABLE_label] to [ANIMAL_nameFull] [circumstance_group]</li>
+    <li>image->[TRAINER_nameFull] practicing [TRAINABLE_label] with [ANIMAL_nameFull] [circumstance_group]</li>
+    <li>train_syn->training</li>
+    <li>train_syn->drilling</li>
+    <li>train_syn->coaching</li>
+    <li>train_syn->indoctrinating</li>
+    <li>train_syn->educating</li>
+    <li>circumstance_phrase->as others look on</li>
+    <li>circumstance_phrase->as wild [Animal]s look on in disgust</li>
+    <li>circumstance_phrase->as [ANIMAL_nameDef] thinks of the simpler days when [ANIMAL_pronoun] was a feral beast</li>
+    <li>circumstance_phrase->as [TRAINER_nameDef] thinks of what's for lunch</li>
+    <li>circumstance_phrase->as the other colonists do actual work</li>
+    <li>desc_sentence->[TRAINER_nameDef] is showing pleasure.</li>
+    <li>desc_sentence->[TRAINER_nameDef] is smiling.</li>
+    <li>desc_sentence->[TRAINER_nameDef] looks bored.</li>
+    <li>desc_sentence->[TRAINER_nameDef] is threateningly brandishing [TRAINER_possessive] fist.</li>
+    <li>desc_sentence->[TRAINER_nameDef] is wrinkling [TRAINER_possessive] brow in concentration.</li>
+    <li>desc_sentence->[ANIMAL_nameDef] looks puzzled.</li>
+    <li>desc_sentence->[ANIMAL_nameDef] has a weapon in [ANIMAL_possessive] mouth.</li>
+    <li>desc_sentence->[ANIMAL_nameDef] is emitting effortful grunts.</li>
+    <li>desc_sentence->[TRAINER_nameDef] is shaking [TRAINER_possessive] head is frustration.</li>
+    <li>desc_sentence->[ANIMAL_nameDef] is trembling in fear.</li>
+    <li>desc_sentence->[ANIMAL_nameDef] appears to be morphing into a [Vegetable].</li>
+    <li>desc_sentence->[ANIMAL_nameDef] is represented as a pile of power tools.</li>
+    <li>desc_sentence->[ANIMAL_nameDef] is half [Color] and half [Color].</li>
+    <li>desc_sentence->[ANIMAL_nameDef] is covered in scales.</li>
+    <li>desc_sentence->[TRAINER_nameDef] is depicted with [Quantity_adjphrase] arms.</li>
+    <li>desc_sentence->[TRAINER_nameDef] is morphing into [ANIMAL_definite].</li>
+  -->
+  <TrainedAnimal.rulePack.rulesStrings>
+    <li>tale_noun->cảnh [TRAINER_nameDef] huấn luyện [ANIMAL_nameDef]</li>
+    <li>tale_noun->việc huấn luyện [ANIMAL_nameDef]</li>
+    <li>tale_noun->việc [ANIMAL_nameDef] được [TRAINER_nameDef] huấn luyện</li>
+    <li>image->[TRAINER_nameFull] đang [train_syn] [ANIMAL_nameFull] về kỹ năng [TRAINABLE_label], [circumstance_group]</li>
+    <li>image->[TRAINER_nameFull] đang dạy [TRAINABLE_label] cho [ANIMAL_nameFull], [circumstance_group]</li>
+    <li>image->[TRAINER_nameFull] đang thực hành [TRAINABLE_label] cùng [ANIMAL_nameFull], [circumstance_group]</li>
+    <li>train_syn->huấn luyện</li>
+    <li>train_syn->rèn luyện</li>
+    <li>train_syn->kèm cặp</li>
+    <li>train_syn->uốn nắn</li>
+    <li>train_syn->chỉ dạy</li>
+    <li>circumstance_phrase->trong khi những người khác đứng nhìn</li>
+    <li>circumstance_phrase->trong khi lũ [Animal] hoang dã nhìn theo đầy khinh bỉ</li>
+    <li>circumstance_phrase->trong khi [ANIMAL_nameDef] hồi tưởng về những ngày tháng giản đơn khi [ANIMAL_pronoun] còn là một con thú hoang</li>
+    <li>circumstance_phrase->trong khi [TRAINER_nameDef] mải nghĩ xem trưa nay ăn gì</li>
+    <li>circumstance_phrase->trong khi những dân thuộc địa khác đang phải làm việc thực sự</li>
+    <li>desc_sentence->[TRAINER_nameDef] tỏ rõ vẻ thích thú.</li>
+    <li>desc_sentence->[TRAINER_nameDef] đang mỉm cười.</li>
+    <li>desc_sentence->[TRAINER_nameDef] trông có vẻ chán nản.</li>
+    <li>desc_sentence->[TRAINER_nameDef] đang vung nắm đấm [TRAINER_possessive] lên đầy đe dọa.</li>
+    <li>desc_sentence->[TRAINER_nameDef] đang nhíu đôi lông mày [TRAINER_possessive] lại đầy tập trung.</li>
+    <li>desc_sentence->[ANIMAL_nameDef] trông đầy vẻ ngơ ngác.</li>
+    <li>desc_sentence->[ANIMAL_nameDef] đang ngậm một món vũ khí trong cái miệng [ANIMAL_possessive].</li>
+    <li>desc_sentence->[ANIMAL_nameDef] phát ra những tiếng gừ đầy gắng sức.</li>
+    <li>desc_sentence->[TRAINER_nameDef] đang lắc cái đầu [TRAINER_possessive] đầy bực bội.</li>
+    <li>desc_sentence->[ANIMAL_nameDef] đang run rẩy vì sợ hãi.</li>
+    <li>desc_sentence->[ANIMAL_nameDef] trông như đang biến hình thành một cây [Vegetable].</li>
+    <li>desc_sentence->[ANIMAL_nameDef] được khắc họa như một đống dụng cụ máy móc.</li>
+    <li>desc_sentence->[ANIMAL_nameDef] mang nửa màu [Color] và nửa màu [Color].</li>
+    <li>desc_sentence->[ANIMAL_nameDef] phủ đầy vảy.</li>
+    <li>desc_sentence->[TRAINER_nameDef] được khắc họa với [Quantity_adjphrase] cánh tay.</li>
+    <li>desc_sentence->[TRAINER_nameDef] đang biến dạng thành [ANIMAL_definite].</li>
+  </TrainedAnimal.rulePack.rulesStrings>
+  
+</LanguageData>

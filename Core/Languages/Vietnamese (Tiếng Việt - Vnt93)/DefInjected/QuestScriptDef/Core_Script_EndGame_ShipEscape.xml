@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+<!-- EN:
+    <li>questDescription->A friendly AI from your past named (*Name)Charlon Whitestone(/Name) has sent you a message!\n\nHe reveals that he has a starship hidden on this planet, and sends you its world coordinates.\n\nThe starship is in deep hibernation mode. You'll have to start it up when you arrive, then defend it from raiders trying to steal it until the startup sequence completes. It will be a long, difficult series of battles.\n\nIf you can get the ship off the ground, (*Name)Charlon Whitestone(/Name) will take you off this rimworld, to the stars.</li>
+  -->
+  <EndGame_ShipEscape.questDescriptionRules.rulesStrings>
+    <li>questDescription->Một AI thân thiện từ quá khứ của bạn mang tên (*Name)Charlon Whitestone(/Name) vừa gửi cho bạn một thông điệp!\n\nÔng ta tiết lộ rằng mình đang giấu một con tàu vũ trụ liên sao trên hành tinh này, đồng thời gửi kèm tọa độ địa cầu của con tàu cho bạn.\n\nCon tàu vũ trụ này vẫn đang ở chế độ ngủ đông sâu. Khi tới nơi, bạn sẽ phải khởi động nó, rồi bảo vệ con tàu khỏi những kẻ tập kích toan cướp đoạt cho đến khi quy trình khởi động hoàn tất. Đó sẽ là một chuỗi trận chiến kéo dài và vô cùng khốc liệt.\n\nNếu bạn đưa được con tàu rời khỏi mặt đất, (*Name)Charlon Whitestone(/Name) sẽ đưa bạn rời khỏi hành tinh vành đai này, vươn tới những vì sao.</li>
+  </EndGame_ShipEscape.questDescriptionRules.rulesStrings>
+  <!-- EN:
+    <li>questName->Ship to the Stars</li>
+  -->
+  <EndGame_ShipEscape.questNameRules.rulesStrings>
+    <li>questName->Con tàu hướng tới các vì sao</li>
+  </EndGame_ShipEscape.questNameRules.rulesStrings>
+  
+</LanguageData>

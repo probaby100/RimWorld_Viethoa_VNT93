@@ -1,0 +1,216 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+<!-- EN: Autosaving -->
+  <Autosaving>Đang tự động lưu</Autosaving>
+  <!-- EN: The three of you awake in your cryptosleep sarcophagi to the sound of sirens and ripping metal. You barely get to the escape pods before the ship is torn apart.\n\nSome time later, you land on this unknown rimworld.\n\nAs pieces of the shredded starship fall around you, you start making plans to survive. -->
+  <GameStartDialog>Ba người các bạn tỉnh giấc trong những chiếc kén ngủ đông giữa tiếng còi báo động và âm thanh kim loại xé toạc. Các bạn vừa kịp chạy tới khoang thoát hiểm ngay trước khi con tàu bị xé nát.\n\nÍt lâu sau, các bạn đáp xuống thế giới ngoại vi xa lạ này.\n\nKhi những mảnh vỡ của con tàu vũ trụ rơi rụng xung quanh, các bạn bắt đầu vạch ra kế hoạch sinh tồn.</GameStartDialog>
+  <!-- EN: Colony -->
+  <Colony>Thuộc địa</Colony>
+  <!-- EN: You can only change language from the options screen on the main menu. -->
+  <ChangeLanguageFromMainMenu>Bạn chỉ có thể thay đổi ngôn ngữ tại màn hình tùy chọn ở menu chính.</ChangeLanguageFromMainMenu>
+  <!-- EN: and -->
+  <AndLower>và</AndLower>
+  <!-- EN: disabled -->
+  <DisabledLower>vô hiệu hóa</DisabledLower>
+
+  <!-- EN: Version {0} -->
+  <VersionIndicator>Phiên bản {0}</VersionIndicator>
+  <!-- EN: Game version -->
+  <GameVersionIndicator>Phiên bản trò chơi</GameVersionIndicator>
+  <!-- EN: development build -->
+  <DevelopmentBuildLower>bản phát triển</DevelopmentBuildLower>
+  <!-- EN: Compiled {0} -->
+  <CompiledOn>Biên dịch ngày {0}</CompiledOn>
+  <!-- EN: Logged into Steam as {0} -->
+  <LoggedIntoSteamAs>Đã đăng nhập Steam với tên {0}</LoggedIntoSteamAs>
+  
+  <!-- ToCommaList() -->
+  <!-- EN: {0} and {1} -->
+  <ToCommaListAnd>{0} và {1}</ToCommaListAnd>
+  <!-- EN: {0} or {1} -->
+  <ToCommaListOr>{0} hoặc {1}</ToCommaListOr>
+  
+  <!-- General-use words -->
+  <!-- EN: Yes -->
+  <Yes>Có</Yes>
+  <!-- EN: No -->
+  <No>Không</No>
+  <!-- EN: No {0} -->
+  <NoSubject>Không có {0}</NoSubject>
+  <!-- EN: new -->
+  <New>mới</New>
+  <!-- EN: Gender -->
+  <Gender>Giới tính</Gender>
+  <!-- EN: Sex -->
+  <Sex>Giới tính</Sex>
+  <!-- EN: min -->
+  <min>tối thiểu</min>
+  <!-- EN: max -->
+  <max>tối đa</max>
+  <!-- EN: chance -->
+  <chance>xác suất</chance>
+  <!-- EN: context -->
+  <context>ngữ cảnh</context>
+  <!-- EN: multiplier -->
+  <multiplier>hệ số nhân</multiplier>
+  <!-- EN: damage -->
+  <damage>sát thương</damage>
+  <!-- EN: radius -->
+  <radius>bán kính</radius>
+  <!-- EN: expired -->
+  <expired>đã hết hạn</expired>
+  <!-- EN: duration (days) -->
+  <durationDays>thời lượng (ngày)</durationDays>
+  <!-- EN: interval (days) -->
+  <intervalDays>chu kỳ (ngày)</intervalDays>
+  <!-- EN: delay (days) -->
+  <delayDays>độ trễ (ngày)</delayDays>
+  <!-- EN: repeat -->
+  <repeat>lặp lại</repeat>
+  <!-- EN: default -->
+  <default>mặc định</default>
+  <!-- EN: distance -->
+  <distance>khoảng cách</distance>
+  <!-- EN: YES -->
+  <YesUppercase>CÓ</YesUppercase>
+  <!-- EN: NO -->
+  <NoUppercase>KHÔNG</NoUppercase>
+  <!-- EN: kg -->
+  <kg>kg</kg>
+  <!-- EN: Day -->
+  <Day>Ngày</Day>
+  <!-- EN: day -->
+  <day>ngày</day>
+  <!-- EN: Default -->
+  <Default>Mặc định</Default>
+  <!-- EN: Average -->
+  <Average>Trung bình</Average>
+  <!-- EN: Cause -->
+  <Cause>Nguyên nhân</Cause>
+  <!-- EN: etc -->
+  <Etc>v.v.</Etc>
+  <!-- EN: ${0} -->
+  <MoneyFormat>{0} bạc</MoneyFormat>
+  <!-- EN: Factors -->
+  <Factors>Hệ số</Factors>
+  <!-- EN: Uses -->
+  <Uses>Lượt dùng</Uses>
+  <!-- EN: Translation -->
+  <Translation>Bản dịch</Translation>
+  <!-- EN: min(days) -->
+  <minDays>tối thiểu (ngày)</minDays>
+<!-- EN: max(days) -->
+  <maxDays>tối đa (ngày)</maxDays>
+  <!-- EN: Processing -->
+  <Processing>Đang xử lý</Processing>
+  <!-- EN: Inspect -->
+  <Inspect>Kiểm tra</Inspect>
+  <!-- EN: Edit -->
+  <Edit>Chỉnh sửa</Edit>
+
+  <!-- Content generation-->
+  
+  <!-- EN: {0} meat -->
+  <MeatLabel>thịt {0}</MeatLabel>
+  <!-- EN: Raw butchered flesh. Can be cooked into meals, or eaten raw. -->
+  <MeatDesc>Thịt sống mới mổ xẻ. Có thể nấu thành bữa ăn hoặc ăn sống.</MeatDesc>
+  <!-- EN: Raw butchered flesh. If necessary, can be cooked into meals, or even eaten raw. Extremely unappetizing. -->
+  <MeatInsectDesc>Thịt sống mới mổ xẻ. Nếu cần, có thể nấu thành bữa ăn hoặc thậm chí ăn sống. Cực kỳ khó nuốt.</MeatInsectDesc>
+  <!-- EN: Raw butchered flesh. Can be cooked into meals or eaten raw, although most humans dislike the idea. -->
+  <MeatHumanDesc>Thịt sống mới mổ xẻ. Có thể nấu thành bữa ăn hoặc ăn sống, dù phần lớn con người không ưa ý nghĩ này.</MeatHumanDesc>
+
+  <!-- EN: techprint ({PROJECT_label}) -->
+  <TechprintLabel>bản thiết kế công nghệ ({PROJECT_label})</TechprintLabel>
+  <!-- EN: This is a techprint for the research project '{PROJECT_label}'.
+\nThe physical form of techprints can range from scraps of paper with diagrams, all the way to advanced self-contained teaching machines. Regardless of form, they play the same role. They give your researchers the confidence that an idea is possible, and a rough idea of the designs used in more established societies.
+\nYour researchers need the foundational knowledge offered by techprints to know where to start on a given technology. Only after enough techprints have been applied can your researchers work out the fine details of how to make use of the technology in your particular situation.
+\nApplying techprints to a satisfied project fulfills half the remaining research progress. In addition, researchers always gain a boost to their intellectual skills when applying techprints, even on already-completed technologies. -->
+  <TechprintDesc>Đây là bản thiết kế công nghệ cho dự án nghiên cứu '{PROJECT_label}'.\n\nHình dạng vật lý của bản thiết kế công nghệ có thể trải dài từ những mảnh giấy vụn vẽ sơ đồ cho đến các cỗ máy giảng dạy độc lập tân tiến. Bất kể hình thức nào, chúng đều đóng cùng một vai trò: giúp các nhà nghiên cứu của bạn tin tưởng rằng một ý tưởng là khả thi, đồng thời nắm được phác thảo sơ bộ về các thiết kế từng được sử dụng ở những xã hội phát triển hơn.\n\nCác nhà nghiên cứu của bạn cần lượng kiến thức nền tảng từ bản thiết kế công nghệ để biết nên bắt đầu từ đâu đối với một công nghệ nhất định. Chỉ sau khi áp dụng đủ số bản thiết kế công nghệ, họ mới có thể tìm ra các chi tiết tinh chỉnh để ứng dụng công nghệ đó vào hoàn cảnh cụ thể của bạn.\n\nViệc áp dụng bản thiết kế công nghệ vào một dự án đủ điều kiện sẽ hoàn thành một nửa tiến độ nghiên cứu còn lại. Ngoài ra, các nhà nghiên cứu luôn được tăng cường kỹ năng Trí Thức khi áp dụng bản thiết kế công nghệ, ngay cả đối với những công nghệ đã hoàn tất.</TechprintDesc>
+  <!-- EN: Unlocks -->
+  <Unlocks>Mở khóa</Unlocks>
+
+  <!-- EN: {0} corpse -->
+  <CorpseLabel>xác {0}</CorpseLabel>
+  <!-- EN: Dead body of a {0}. -->
+  <CorpseDesc>Thi thể của {0}.</CorpseDesc>
+  <!-- EN: {1_label} (dead) -->
+  <DeadLabel>{1_label} (đã chết)</DeadLabel>
+
+  <!-- EN: rough {0} -->
+  <RoughStoneTerrainLabel>{0} thô</RoughStoneTerrainLabel>
+  <!-- EN: Rough, natural {0} ground. -->
+  <RoughStoneTerrainDesc>Nền {0} tự nhiên thô ráp.</RoughStoneTerrainDesc>
+  <!-- EN: rough-hewn {0} -->
+  <RoughHewnStoneTerrainLabel>{0} đẽo thô</RoughHewnStoneTerrainLabel>
+  <!-- EN: Roughly cut natural {0} floor. -->
+  <RoughHewnStoneTerrainDesc>Sàn {0} tự nhiên được đẽo thô.</RoughHewnStoneTerrainDesc>
+  <!-- EN: smooth {0} -->
+  <SmoothStoneTerrainLabel>{0} mài nhẵn</SmoothStoneTerrainLabel>
+  <!-- EN: Smoothed natural {0} floor. -->
+  <SmoothStoneTerrainDesc>Sàn {0} tự nhiên đã mài nhẵn.</SmoothStoneTerrainDesc>
+
+  <!-- EN:  (blueprint) -->
+  <BlueprintLabelExtra> (bản vẽ)</BlueprintLabelExtra>
+  <!-- EN:  (building) -->
+  <FrameLabelExtra> (đang xây)</FrameLabelExtra>
+
+  <!-- EN: Unaffiliated -->
+  <FactionUnaffiliated>Không thuộc phe nào</FactionUnaffiliated>
+
+  <!-- EN: Continue anyway? -->
+  <StillWishContinue>Vẫn muốn tiếp tục chứ?</StillWishContinue>
+  
+  <!-- EN: ba,bah,boo,buh,ga,gah,goo,nyah,na,nah,noo,woo,wah,wuh,ma,mah -->
+  <BabyTalk>ba,bà,bu,bư,ga,gà,gu,nha,na,nà,nu,u,oa,ư,ma,mà</BabyTalk>
+
+  <!-- For things made of stuff, e.g. "Stone bed" -->
+  <!-- 0 is the stuffAdjective property under stuffProps and 1 is the label -->
+  <!-- EN: {0} {1} -->
+  <ThingMadeOfStuffLabel>{1} {0}</ThingMadeOfStuffLabel>
+
+  <!-- EN: {PAWN_labelShort}'s {1} -->
+  <SomeonesRoom>{1} của {PAWN_labelShort}</SomeonesRoom>
+  <!-- EN: {PAWN1_labelShort} and {PAWN2_labelShort}'s {2} -->
+  <CouplesRoom>{2} của {PAWN1_labelShort} và {PAWN2_labelShort}</CouplesRoom>
+  
+  <!-- EN: Important for this type of room. -->
+  <StatRelatesToCurrentRoom>Quan trọng đối với loại phòng này.</StatRelatesToCurrentRoom>
+  
+  <!-- EN: {COUNT} {RESOURCE_label} underground here. -->
+  <DeepResourceRemaining>Có {COUNT} {RESOURCE_label} dưới lòng đất tại đây.</DeepResourceRemaining>
+  
+  <!-- EN: (various) -->
+  <VariousLabel>(nhiều loại)</VariousLabel>
+
+  <!-- History events -->
+  <!-- EN: Colonist died -->
+  <ColonistDied>Dân thuộc địa thiệt mạng</ColonistDied>
+  
+  <!-- Rotation -->
+  <!-- EN: North -->
+  <North>Bắc</North>
+  <!-- EN: South -->
+  <South>Nam</South>
+  <!-- EN: West -->
+  <West>Tây</West>
+  <!-- EN: East -->
+  <East>Đông</East>
+
+  <!-- EN: applying techprint ({0}) -->
+  <ApplyingTechprint>đang áp dụng bản thiết kế công nghệ ({0})</ApplyingTechprint>
+
+  <!-- Apparel Looks -->
+  <!-- EN: variant of -->
+  <VariantOf>biến thể của</VariantOf>
+  
+  <!-- Familial relationships -->
+  <!-- EN: born to {0} -->
+  <BornOfParents>con của {0}</BornOfParents>
+  <!-- EN: unknown parents -->
+  <ParentsUnknown>chưa rõ cha mẹ</ParentsUnknown>
+  
+  <!-- Legal status -->
+  <!-- EN: colonist -->
+  <Colonist>dân thuộc địa</Colonist>
+
+</LanguageData>

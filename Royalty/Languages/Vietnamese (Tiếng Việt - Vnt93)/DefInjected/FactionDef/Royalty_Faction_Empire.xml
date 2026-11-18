@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+<!-- EN: shattered empire -->
+  <Empire.label>Đế chế tan vỡ</Empire.label>
+  <!-- EN: An ultratech refugee society from the planet Sophiamunda. Their culture is based on a code of honor, a strict class system, and enforced social stasis.\n\nThese are the survivors of a great calamity that tore apart Sophian society. They fled to the rimworld using the remnants of their fleet. Despite losing so much, their ships and technology still make them powerful.\n\nThey will refuse to trade with anyone who lacks the appropriate royal title. -->
+  <Empire.description>Một xã hội tị nạn sở hữu công nghệ siêu tân tiến đến từ hành tinh Sophiamunda. Nền văn hóa của họ dựa trên quy tắc danh dự, hệ thống giai cấp nghiêm ngặt và trật tự xã hội trì trệ bị áp đặt.\n\nĐây là những người sống sót sau một đại họa từng xé nát xã hội Sophian. Họ chạy trốn tới hành tinh vùng rìa trên tàn dư của hạm đội. Dù đã mất đi rất nhiều, chiến hạm và công nghệ của họ vẫn khiến họ vô cùng hùng mạnh.\n\nHọ sẽ từ chối giao thương với bất kỳ ai không sở hữu tước vị hoàng gia phù hợp.</Empire.description>
+  <!-- EN: high stellarch -->
+  <Empire.leaderTitle>đại thống lĩnh tinh hệ</Empire.leaderTitle>
+  <!-- EN: {0} from {1} are attacking your {2}. -->
+  <Empire.messageDefendersAttacking>{0} của {1} đang tấn công {2} của bạn.</Empire.messageDefendersAttacking>
+  <!-- EN: imperial -->
+  <Empire.pawnSingular>người đế chế</Empire.pawnSingular>
+  <!-- EN: imperials -->
+  <Empire.pawnsPlural>người đế chế</Empire.pawnsPlural>
+  <!-- EN: honor -->
+  <Empire.royalFavorLabel>danh dự hoàng gia</Empire.royalFavorLabel>
+  
+</LanguageData>

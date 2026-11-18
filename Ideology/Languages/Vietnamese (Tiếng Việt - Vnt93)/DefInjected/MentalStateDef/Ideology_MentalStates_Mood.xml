@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+<!-- EN: crisis of belief -->
+  <IdeoChange.label>khủng hoảng đức tin</IdeoChange.label>
+  <!-- EN: Mental state: Crisis of belief -->
+  <IdeoChange.baseInspectLine>Trạng thái tinh thần: Khủng hoảng đức tin</IdeoChange.baseInspectLine>
+  <!-- EN: {PAWN_nameDef}'s spirit has broken. As a result, {PAWN_pronoun} was forced to question everything. -->
+  <IdeoChange.beginLetter>Tinh thần của {PAWN_nameDef} đã gục ngã. Kết quả là {PAWN_pronoun} buộc phải nghi ngờ mọi thứ.</IdeoChange.beginLetter>
+  <!-- EN: rebelling -->
+  <Rebellion.label>nổi dậy</Rebellion.label>
+  <!-- EN: Mental state: Rebelling -->
+  <Rebellion.baseInspectLine>Trạng thái tinh thần: Nổi dậy</Rebellion.baseInspectLine>
+  <!-- EN: {0} has reached a psychological limit and is going to induce other slaves to rebel. -->
+  <Rebellion.beginLetter>{0} đã chạm tới giới hạn tâm lý và sắp xúi giục các nô lệ khác nổi dậy.</Rebellion.beginLetter>
+  <!-- EN: rebel -->
+  <Rebellion.beginLetterLabel>kẻ nổi dậy</Rebellion.beginLetterLabel>
+  
+</LanguageData>

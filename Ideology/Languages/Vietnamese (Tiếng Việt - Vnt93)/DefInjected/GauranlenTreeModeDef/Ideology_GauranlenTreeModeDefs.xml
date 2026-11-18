@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+<!-- EN: barkskin -->
+  <Barkskin.label>Dryad vỏ cây</Barkskin.label>
+  <!-- EN: A dryad caste specialized in absorbing hits during combat. Barkskin dryads are covered by a thick bark-like hide which is partly formed by the Gauranlen tree itself. Under human influence, it can act as a damage-absorbing fighter. -->
+  <Barkskin.description>Một giống Dryad chuyên hứng chịu đòn đánh trong chiến đấu. Dryad vỏ cây được bao phủ bởi lớp da dày tựa vỏ cây do một phần từ chính cây cộng sinh Gauranlen hình thành. Dưới sự dẫn dắt của con người, nó có thể đóng vai trò là chiến binh chịu đòn.</Barkskin.description>
+  
+  <!-- EN: berrymaker -->
+  <Berrymaker.label>Dryad quả mọng</Berrymaker.label>
+  <!-- EN: A dryad caste specialized in food production. Together with its Gauranlen tree, this dryad can generate nourishing berries on an ongoing basis. However, it is slow and ineffective at work or combat. -->
+  <Berrymaker.description>Một giống Dryad chuyên sản xuất thực phẩm. Cùng với cây cộng sinh Gauranlen của mình, cá thể Dryad này có thể liên tục tạo ra những quả mọng bổ dưỡng. Tuy nhiên, nó chậm chạp và kém hiệu quả trong lao động hay chiến đấu.</Berrymaker.description>
+  
+  <!-- EN: carrier -->
+  <Carrier.label>Dryad khuân vác</Carrier.label>
+  <!-- EN: A dryad caste specialized in carrying items. Under human influence, it can help haul things where they need to go. -->
+  <Carrier.description>Một giống Dryad chuyên khuân vác vật phẩm. Dưới sự dẫn dắt của con người, nó có thể giúp vận chuyển đồ đạc đến nơi cần thiết.</Carrier.description>
+  
+  <!-- EN: clawer -->
+  <Clawer.label>Dryad vuốt sắc</Clawer.label>
+  <!-- EN: A dryad caste specialized in aggression and damage-dealing attacks. The clawer dryad is named for its massive claws. Though it can do tremendous damage, it is vulnerable to attacks itself. -->
+  <Clawer.description>Một giống Dryad chuyên tấn công hung hãn và gây sát thương. Dryad vuốt sắc được đặt tên theo bộ vuốt khổng lồ của nó. Dù có thể gây ra sát thương khủng khiếp, bản thân nó lại khá mỏng manh trước các đòn tấn công.</Clawer.description>
+  
+  <!-- EN: gaumaker -->
+  <Gaumaker.label>Dryad hạt giống</Gaumaker.label>
+  <!-- EN: A dryad caste with the unique ability to produce new Gauranlen pods and reproduce the Gauranlen tree along with its symbiote, the dryad queen. To do this, three gaumaker dryads must slowly merge. -->
+  <Gaumaker.description>Một giống Dryad sở hữu khả năng độc đáo tạo ra kén cây Gauranlen mới và giúp cây cộng sinh Gauranlen sinh sôi cùng với sinh vật cộng sinh của nó là nữ hoàng Dryad. Để làm được điều này, ba Dryad hạt giống phải từ từ hợp thể lại.</Gaumaker.description>
+  
+  <!-- EN: medicinemaker -->
+  <Medicinemaker.label>Dryad thảo dược</Medicinemaker.label>
+  <!-- EN: A dryad caste specialized in medicine production. Together with its Gauranlen tree, this dryad can generate medicinal herbs on an ongoing basis. However, it is slow and ineffective at work or combat. -->
+  <Medicinemaker.description>Một giống Dryad chuyên sản xuất thuốc. Cùng với cây cộng sinh Gauranlen của mình, cá thể Dryad này có thể liên tục tạo ra thảo dược chữa bệnh. Tuy nhiên, nó chậm chạp và kém hiệu quả trong lao động hay chiến đấu.</Medicinemaker.description>
+  
+  <!-- EN: woodmaker -->
+  <Woodmaker.label>Dryad sinh gỗ</Woodmaker.label>
+  <!-- EN: A slow, bumbling caste of dryad which specializes in wood production. Together with its Gauranlen tree, this dryad can generate a wood-like material on an ongoing basis. However, it is slow and ineffective at work or combat. -->
+  <Woodmaker.description>Một giống Dryad chậm chạp, vụng về chuyên sản xuất gỗ. Cùng với cây cộng sinh Gauranlen của mình, cá thể Dryad này có thể liên tục tạo ra một loại vật liệu giống gỗ. Tuy nhiên, nó chậm chạp và kém hiệu quả trong lao động hay chiến đấu.</Woodmaker.description>
+  
+</LanguageData>

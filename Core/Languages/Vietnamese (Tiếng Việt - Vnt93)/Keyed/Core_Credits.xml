@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- Main menu-->
+  <!-- EN: A story generator by Tynan Sylvester -->
+  <MainPageCredit>Trình kiến tạo câu chuyện của Tynan Sylvester</MainPageCredit>
+
+  <!-- Credits -->
+  <!-- EN: Design -->
+  <Credits_Design>Thiết kế</Credits_Design>
+  <!-- EN: Engineering -->
+  <Credits_Developers>Lập trình</Credits_Developers>
+  <!-- EN: Audio -->
+  <Credit_MusicAndSound>Âm thanh</Credit_MusicAndSound>
+  <!-- EN: Art -->
+  <Credit_GameArt>Đồ họa</Credit_GameArt>
+  <!-- EN: Testers -->
+  <Credit_Testers>Kiểm thử viên</Credit_Testers>
+  <!-- EN: Additional development -->
+  <Credits_AdditionalDevelopment>Phát triển bổ sung</Credits_AdditionalDevelopment>
+  <!-- EN: Special thanks -->
+  <Credit_SpecialThanks>Chân thành cảm ơn</Credit_SpecialThanks>
+
+  <!-- EN: Volunteer testers -->
+  <Credits_TitleTester>Kiểm thử viên tình nguyện</Credits_TitleTester>
+
+  <!-- EN: Mods -->
+  <Credits_TitleMods>Bản mod</Credits_TitleMods>
+
+  <!-- EN: {0} ({1}) language -->
+  <Credits_TitleLanguage>Ngôn ngữ {0} ({1})</Credits_TitleLanguage>
+  <!-- EN: Anomaly localization -->
+  <Credits_Localization_Anomaly>Bản địa hóa Anomaly</Credits_Localization_Anomaly>
+  <!-- EN: Odyssey localization -->
+  <Credits_Localization_Odyssey>Bản địa hóa Odyssey</Credits_Localization_Odyssey>
+  <!-- EN: Lead Localization Project Manager -->
+  <Credits_LeadLocalizationProjectManager>Trưởng quản lý dự án bản địa hóa</Credits_LeadLocalizationProjectManager>
+  <!-- EN: Localization Project Manager -->
+  <Credits_LocalizationProjectManager>Quản lý dự án bản địa hóa</Credits_LocalizationProjectManager>
+  <!-- EN: Project Manager -->
+  <Credits_ProjectManager>Quản lý dự án</Credits_ProjectManager>
+  <!-- EN: Translator -->
+  <Credits_Translator>Biên dịch viên</Credits_Translator>
+  <!-- EN: Editor -->
+  <Credits_Editor>Hiệu đính viên</Credits_Editor>
+  <!-- EN: French -->
+  <Credits_French>Tiếng Pháp</Credits_French>
+  <!-- EN: Japanese -->
+  <Credits_Japanese>Tiếng Nhật</Credits_Japanese>
+  <!-- EN: Korean -->
+  <Credits_Korean>Tiếng Hàn</Credits_Korean>
+  <!-- EN: Polish -->
+  <Credits_Polish>Tiếng Ba Lan</Credits_Polish>
+  <!-- EN: Russian -->
+  <Credits_Russian>Tiếng Nga</Credits_Russian>
+  <!-- EN: Dutch -->
+  <Credits_Dutch>Tiếng Hà Lan</Credits_Dutch>
+  <!-- EN: Turkish -->
+  <Credits_Turkish>Tiếng Thổ Nhĩ Kỳ</Credits_Turkish>
+  <!-- EN: Ukrainian -->
+  <Credits_Ukrainian>Tiếng Ukraina</Credits_Ukrainian>
+  <!-- EN: Simplified Chinese -->
+  <Credits_ChineseSimplified>Tiếng Trung giản thể</Credits_ChineseSimplified>
+  <!-- EN: Traditional Chinese -->
+  <Credits_ChineseTraditional>Tiếng Trung phồn thể</Credits_ChineseTraditional>
+
+  <!-- EN: and many other gracious volunteers! -->
+  <AndOtherVolunteers>và nhiều tình nguyện viên tận tâm khác!</AndOtherVolunteers>
+
+  <!-- Credits - Currently unused -->
+  <!-- EN: Test lead -->
+  <Credit_TestLead>Trưởng nhóm kiểm thử</Credit_TestLead>
+  <!-- EN: Community donations -->
+  <Credits_TitleCommunity>Đóng góp từ cộng đồng</Credits_TitleCommunity>
+  <!-- EN: Mod donors -->
+  <Credit_ModDonation>Nhà tài trợ bản mod</Credit_ModDonation>
+  <!-- EN: Writing donor -->
+  <Credit_WritingDonation>Nhà tài trợ nội dung</Credit_WritingDonation>
+
+  <!-- Meta -->
+  <!-- EN: Thanks for playing! -->
+  <ThanksForPlaying>Cảm ơn bạn đã chơi!</ThanksForPlaying>
+  <!-- EN: Skip credits -->
+  <SkipCredits>Bỏ qua danh sách thực hiện</SkipCredits>
+
+</LanguageData>

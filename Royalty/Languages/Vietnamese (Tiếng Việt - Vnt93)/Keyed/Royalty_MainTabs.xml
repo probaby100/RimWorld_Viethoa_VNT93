@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+<!-- EN: You can choose one of your {0} to receive {1} {2} from {3_name}.\n\nBy receiving {2}, you gain titles. Titles bring psylink rewards and special permits like military aid. However, {0} with higher titles will also need specific apparel and bedroom furnishings. -->
+  <RoyalFavorTip>Bạn có thể chọn một trong các {0} của mình để nhận {1} {2} từ {3_name}.\n\nKhi nhận {2}, bạn sẽ đạt được các tước vị. Tước vị mang lại phần thưởng liên kết tâm linh và những đặc quyền riêng như viện trợ quân sự. Tuy nhiên, những {0} có tước vị cao hơn cũng sẽ cần trang phục và nội thất phòng ngủ đáp ứng yêu cầu riêng.</RoyalFavorTip>
+
+  <!-- EN: Disabled by royal title {0} -->
+  <WorkDisabledByRoyalTitle>Bị vô hiệu hóa bởi tước vị hoàng gia {0}</WorkDisabledByRoyalTitle>
+
+</LanguageData>

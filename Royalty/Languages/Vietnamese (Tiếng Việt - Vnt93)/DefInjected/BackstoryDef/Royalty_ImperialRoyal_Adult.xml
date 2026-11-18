@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+<!-- EN: [PAWN_nameDef] managed [PAWN_possessive] family's investments in the arts.\n\n[PAWN_pronoun] chose artists to patronize and worked with them to produce the expressions that most glorify [PAWN_possessive] family, the Imperial church, and the Empire itself. -->
+  <ArtsPatron54.description>[PAWN_nameDef] quản lý các khoản đầu tư vào nghệ thuật của gia tộc [PAWN_possessive].\n\n[PAWN_pronoun] tuyển chọn các nghệ sĩ để bảo trợ và cộng tác cùng họ nhằm tạo nên những tác phẩm tôn vinh rực rỡ nhất cho gia tộc [PAWN_possessive], giáo hội Đế Chế và chính Đế Chế.</ArtsPatron54.description>
+  <!-- EN: arts patron -->
+  <ArtsPatron54.title>người bảo trợ nghệ thuật</ArtsPatron54.title>
+  <!-- EN: patron -->
+  <ArtsPatron54.titleShort>người bảo trợ</ArtsPatron54.titleShort>
+  
+  <!-- EN: [PAWN_nameDef]'s family had more children than they had proper titles to inherit. Being of low rank in the birth order, [PAWN_nameDef] was given the honorary title of beastmaster.\n\n[PAWN_nameDef] managed the family's extensive menagerie. While [PAWN_pronoun] never worked hands-on with the beasts, [PAWN_pronoun] connected with them. Few others appreciated [PAWN_objective] the way they did. -->
+  <Beastmaster67.description>Gia tộc của [PAWN_nameDef] có nhiều con hơn số tước vị danh giá có thể truyền lại. Do xếp thứ bậc thấp trong hàng con cái, [PAWN_nameDef] được ban tước hiệu danh dự là chưởng thú.\n\n[PAWN_nameDef] quản lý khu vườn thú rộng lớn của gia tộc. Dù [PAWN_pronoun] chưa bao giờ trực tiếp động tay chăm sóc lũ mãnh thú, [PAWN_pronoun] vẫn thấu cảm sâu sắc với chúng. Hiếm có ai trân trọng [PAWN_objective] theo cách mà bầy thú ấy làm được.</Beastmaster67.description>
+  <!-- EN: beastmaster -->
+  <Beastmaster67.title>chưởng thú</Beastmaster67.title>
+  <!-- EN: beastmaster -->
+  <Beastmaster67.titleShort>chưởng thú</Beastmaster67.titleShort>
+  
+  <!-- EN: [PAWN_nameDef] held the position of landworker in [PAWN_possessive] royal house. [PAWN_pronoun] managed the family's lands and all the resources on them - both agricultural and mineral.\n\nThough [PAWN_pronoun] would never work the machines [PAWN_objective]self, managing these enterprises required learning the methods of farming and mining in detail. -->
+  <Landworker98.description>[PAWN_nameDef] giữ chức tổng quản điền sản trong gia tộc hoàng gia [PAWN_possessive]. [PAWN_pronoun] quản lý đất đai cùng toàn bộ tài nguyên trên đó — cả nông nghiệp lẫn khoáng sản.\n\nDù [PAWN_pronoun] chưa bao giờ phải để chính [PAWN_objective] trực tiếp đứng máy, việc điều hành các cơ nghiệp này đòi hỏi phải học hỏi tường tận các phương pháp canh tác và khai khoáng.</Landworker98.description>
+  <!-- EN: landworker -->
+  <Landworker98.title>tổng quản điền sản</Landworker98.title>
+  <!-- EN: landworker -->
+  <Landworker98.titleShort>quản điền sản</Landworker98.titleShort>
+  
+  <!-- EN: When [PAWN_nameDef]'s family's ally was killed, and [PAWN_possessive] young son inherited his throne, [PAWN_nameDef] was appointed as regent to rule in the child's stead.\n\n[PAWN_pronoun] oversaw diverse matters of house and title, from finances to war to greedy relatives intent on usurping the throne. [PAWN_nameDef] never abused [PAWN_possessive] position. -->
+  <Regent9.description>Khi đồng minh của gia tộc [PAWN_nameDef] bị sát hại, còn người con trai nhỏ tuổi [PAWN_possessive] kế vị ngai vàng của vị đó, [PAWN_nameDef] được chỉ định làm nhiếp chính để cai trị thay cho đứa trẻ.\n\n[PAWN_pronoun] trông coi đủ mọi đại sự của vương thất và tước vị, từ tài chính, chiến tranh cho tới việc dẹp yên đám họ hàng tham lam mưu toan soán ngôi. [PAWN_nameDef] chưa bao giờ lạm dụng chức quyền [PAWN_possessive].</Regent9.description>
+  <!-- EN: regent -->
+  <Regent9.title>nhiếp chính</Regent9.title>
+  <!-- EN: regent -->
+  <Regent9.titleShort>nhiếp chính</Regent9.titleShort>
+  
+  <!-- EN: As soon as [PAWN_pronoun] was old enough, [PAWN_nameDef] was given the post of spymaster for [PAWN_possessive] house. [PAWN_possessive] cold, calculating nature made [PAWN_objective] a natural at the arts of blade, poison, and betrayal. -->
+  <Spymaster41.description>Ngay khi [PAWN_pronoun] vừa đến tuổi trưởng thành, [PAWN_nameDef] đã được trao chức thủ lĩnh gián điệp cho gia tộc [PAWN_possessive]. Bản tính lạnh lùng và đầy toan tính [PAWN_possessive] khiến [PAWN_objective] trở thành bậc thầy bẩm sinh trong nghệ thuật của dao găm, độc dược và sự phản bội.</Spymaster41.description>
+  <!-- EN: spymaster -->
+  <Spymaster41.title>trùm gián điệp</Spymaster41.title>
+  <!-- EN: spymaster -->
+  <Spymaster41.titleShort>trùm gián điệp</Spymaster41.titleShort>
+  
+  <!-- EN: [PAWN_nameDef] was warmaster to a mid-level royal house. [PAWN_pronoun] oversaw military aspects of the family's strategy.\n\nOn the rare occasion a battle occurred, [PAWN_nameDef] directed the military commanders. -->
+  <Warmaster54.description>[PAWN_nameDef] giữ chức thống soái cho một gia tộc hoàng gia tầm trung. [PAWN_pronoun] phụ trách các khía cạnh quân sự trong chiến lược của cả gia tộc.\n\nVào những dịp hiếm hoi khi chiến tranh nổ ra, [PAWN_nameDef] trực tiếp chỉ huy các tướng lĩnh quân đội.</Warmaster54.description>
+  <!-- EN: warmaster -->
+  <Warmaster54.title>thống soái</Warmaster54.title>
+  <!-- EN: warmaster -->
+  <Warmaster54.titleShort>thống soái</Warmaster54.titleShort>
+  
+</LanguageData>

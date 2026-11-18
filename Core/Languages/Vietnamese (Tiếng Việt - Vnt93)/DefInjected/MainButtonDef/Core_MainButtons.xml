@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+<!-- EN: animals -->
+  <Animals.label>Chăn nuôi</Animals.label>
+  <!-- EN: Configure how the colony's tame animals should be treated. -->
+  <Animals.description>Thiết lập cách chăm sóc và đối xử với các vật nuôi đã thuần hóa của khu thuộc địa.</Animals.description>
+
+  <!-- EN: architect -->
+  <Architect.label>kiến trúc</Architect.label>
+  <!-- EN: Designate where to build, farm, store items, and so on. -->
+  <Architect.description>Chỉ định vị trí xây dựng, trồng trọt, cất giữ vật phẩm và nhiều việc khác.</Architect.description>
+
+  <!-- EN: assign -->
+  <Assign.label>phân công</Assign.label>
+  <!-- EN: Assign behaviors to colonists like what they should wear, what drugs to take, or how to respond to enemies. -->
+  <Assign.description>Phân công thói quen cho dân thuộc địa như trang phục nên mặc, chất kích thích nên dùng, hoặc cách phản ứng trước kẻ địch.</Assign.description>
+
+  <!-- EN: factions -->
+  <Factions.label>phe phái</Factions.label>
+  <!-- EN: Review the other factions on this world and their relationships. -->
+  <Factions.description>Xem lại các phe phái khác trên thế giới này cùng mối quan hệ với họ.</Factions.description>
+
+  <!-- EN: history -->
+  <History.label>lịch sử</History.label>
+  <!-- EN: Review historical records. -->
+  <History.description>Xem lại các ghi chép lịch sử.</History.description>
+
+  <!-- EN: inspect -->
+  <Inspect.label>kiểm tra</Inspect.label>
+
+  <!-- EN: menu -->
+  <Menu.label>bảng chọn</Menu.label>
+  <!-- EN: Change options, save, load, or quit the game. -->
+  <Menu.description>Thay đổi tùy chọn, lưu, tải hoặc thoát trò chơi.</Menu.description>
+
+  <!-- EN: quests -->
+  <Quests.label>nhiệm vụ</Quests.label>
+  <!-- EN: View available, active, and historical quests. -->
+  <Quests.description>Xem các nhiệm vụ khả dụng, đang thực hiện và đã qua.</Quests.description>
+
+  <!-- EN: research -->
+  <Research.label>Nghiên cứu</Research.label>
+  <!-- EN: Examine and decide on research projects. -->
+  <Research.description>Xem xét và quyết định các dự án nghiên cứu.</Research.description>
+
+  <!-- EN: schedule -->
+  <Schedule.label>lịch trình</Schedule.label>
+  <!-- EN: Schedule colonists' activities to certain times of day, and set their allowed areas. -->
+  <Schedule.description>Lên lịch hoạt động cho dân thuộc địa theo từng khung giờ trong ngày và thiết lập vùng hoạt động cho họ.</Schedule.description>
+
+  <!-- EN: wildlife -->
+  <Wildlife.label>thú hoang</Wildlife.label>
+  <!-- EN: List wild animals in the area and designate them for hunting or taming. -->
+  <Wildlife.description>Liệt kê các loài động vật hoang dã trong khu vực và chỉ định săn bắt hoặc thuần hóa chúng.</Wildlife.description>
+
+  <!-- EN: work -->
+  <Work.label>công việc</Work.label>
+  <!-- EN: Choose which colonist does what kinds of work, and in what order. -->
+  <Work.description>Chọn xem dân thuộc địa nào sẽ làm loại công việc gì và theo thứ tự ưu tiên nào.</Work.description>
+
+  <!-- EN: world -->
+  <World.label>thế giới</World.label>
+  <!-- EN: Examine the world map, form, and manage caravans. -->
+  <World.description>Xem xét bản đồ thế giới, lập và quản lý các đoàn lữ hành.</World.description>
+  
+</LanguageData>

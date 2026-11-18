@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+<!-- EN: acolyte -->
+  <Acolyte.label>hầu cận hoàng gia</Acolyte.label>
+  <!-- EN: The title of acolyte is the title of senior learners in the psychic cult, and encompasses a wide range of practical positions. Some acolytes are purely students, learning to lead troops, manage societies, or use psycasts in specialized schools. Others come from wealthy families and might own city buildings or farm complexes.\n\nDuring wartime, an acolyte might lead a platoon of troops, captain a small frigate, or serve their liege as an advisor. -->
+  <Acolyte.description>Tước vị hầu cận hoàng gia là danh hiệu dành cho các học viên cao cấp trong giáo đoàn tâm linh, bao gồm nhiều vị trí thực tiễn đa dạng. Một số hầu cận hoàng gia đơn thuần là học viên, theo học cách chỉ huy binh sĩ, quản lý xã hội hoặc sử dụng kỹ năng tâm linh tại các học viện chuyên biệt. Những người khác xuất thân từ các gia tộc giàu có và có thể sở hữu nhiều công trình đô thị hoặc tổ hợp trang trại.\n\nTrong thời chiến, một hầu cận hoàng gia có thể chỉ huy một trung đội binh lính, làm thuyền trưởng một tàu hộ tống nhỏ, hoặc phụng sự lãnh chúa của mình với vai trò cố vấn.</Acolyte.description>
+  
+  <!-- EN: baron -->
+  <Baron.label>nam tước</Baron.label>
+  <!-- EN: The title of baron is the lowest of the psychic lords who can act as a semi-independent ruler. Most barons are subordinate to a higher lord. The baron is obliged to provide both personal service as a warrior or advisor, and economic support like money and troops.\n\nIn the Empire, a baron will typically own a city sector, mining colony, or similar outfit. At wartime, a baron may captain a capital ship in name, or control a regiment of soldiers. -->
+  <Baron.description>Tước vị nam tước là cấp bậc thấp nhất trong hàng ngũ các lãnh chúa tâm linh có quyền cai trị bán tự chủ. Phần lớn nam tước đều phụ thuộc vào một lãnh chúa cấp cao hơn. Nam tước có nghĩa vụ vừa phải đích thân phục vụ với tư cách chiến binh hoặc cố vấn, vừa phải đóng góp hỗ trợ kinh tế như tiền bạc và binh lực.\n\nTrong Đế Chế, một nam tước thường sở hữu một phân khu đô thị, thuộc địa khai mỏ hoặc cơ sở tương tự. Vào thời chiến, một nam tước có thể giữ chức hạm trưởng trên danh nghĩa của một chiến hạm chủ lực, hoặc chỉ huy một trung đoàn binh sĩ.</Baron.description>
+  
+  <!-- EN: consul -->
+  <Consul.label>quan chấp chính</Consul.label>
+  <!-- EN: The Imperial title of consul is a lower level of high nobility.\n\nIn the Empire, consuls control planets. At war, a consul can usually field an army-sized force of multiple divisions, supported by several fleets. Some command from a super-capital ship or control space-based megastructures. -->
+  <Consul.description>Tước vị quan chấp chính của Đế Chế là bậc thấp hơn trong hàng ngũ đại quý tộc.\n\nTrong Đế Chế, các quan chấp chính kiểm soát cả những hành tinh. Khi có chiến tranh, một quan chấp chính thường có thể triển khai một lực lượng quy mô quân đoàn gồm nhiều sư đoàn, được nhiều hạm đội yểm trợ. Một số người chỉ huy từ trên siêu chiến hạm chủ lực hoặc điều khiển các siêu công trình ngoài không gian.</Consul.description>
+  
+  <!-- EN: archon -->
+  <Count.label>đại chấp chính tinh hệ</Count.label>
+  <!-- EN: The title of archon is middle rank among the independent members of the psychic cult.\n\nIn peacetime, an archon may rule to a city or colony. A successful archon might have a small personal fleet, possibly including capital ships. -->
+  <Count.description>Tước vị đại chấp chính tinh hệ là cấp bậc trung lưu trong hàng ngũ các thành viên tự chủ của giáo đoàn tâm linh.\n\nVào thời bình, một đại chấp chính tinh hệ có thể cai quản một thành phố hoặc khu thuộc địa. Một đại chấp chính tinh hệ thành đạt có thể sở hữu một hạm đội tư nhân nhỏ, thậm chí bao gồm cả chiến hạm chủ lực.</Count.description>
+  
+  <!-- EN: dominus -->
+  <Duke.label>đại tổng trấn</Duke.label>
+  <!-- EN: The Imperial title of dominus is the highest of the middle-ranked independent rulers.\n\nIn the Empire, domini control provinces, mega-cities, or moons. At war, a dominus can field a division-level force, or a fleet with capital ships and dozens of support craft. -->
+  <Duke.description>Tước vị đại tổng trấn của Đế Chế là cấp bậc cao nhất trong số các nhà cai trị tự chủ bậc trung.\n\nTrong Đế Chế, các đại tổng trấn kiểm soát các tỉnh bang, siêu đô thị hoặc mặt trăng. Vào thời chiến, một đại tổng trấn có thể điều động một lực lượng cấp sư đoàn, hoặc một hạm đội gồm các chiến hạm chủ lực cùng hàng chục tàu hỗ trợ.</Duke.description>
+  
+  <!-- EN: emperor -->
+  <Emperor.label>hoàng đế</Emperor.label>
+  <!-- EN: The Imperial title of emperor indicates sovereign dominion over the entire Empire, all its peoples, planets, and fleets. All other lords swear fealty to a high lord, while the Emperor swears fealty to no one. However, even the Emperor depends on the support of lower nobles to remain in power. -->
+  <Emperor.description>Tước vị hoàng đế của Đế Chế biểu thị quyền tối cao đối với toàn bộ Đế Chế, mọi thần dân, hành tinh và hạm đội của nó. Mọi lãnh chúa khác đều phải tuyên thệ trung thành với một lãnh chúa cấp cao hơn, trong khi Hoàng Đế không tuyên thệ trung thành với bất kỳ ai. Tuy nhiên, ngay cả Hoàng Đế cũng phải dựa vào sự ủng hộ của các quý tộc cấp dưới mới có thể giữ vững ngôi vị.</Emperor.description>
+  <!-- EN: empress -->
+  <Emperor.labelFemale>nữ hoàng</Emperor.labelFemale>
+  
+  <!-- EN: freeholder -->
+  <Freeholder.label>công dân tự do</Freeholder.label>
+  <!-- EN: The Imperial title of freeholder is used by the Empire to signifies a fully-respected individual. Most Imperial citizens earn it while young through volunteer work or military service. The title is also offered to outsiders who act with honor in the eyes of the Empire. -->
+  <Freeholder.description>Tước vị công dân tự do được Đế Chế sử dụng để biểu thị một cá nhân được tôn trọng trọn vẹn. Phần lớn công dân Đế Chế đạt được tước vị này khi còn trẻ thông qua hoạt động tình nguyện hoặc phục vụ quân ngũ. Tước vị này cũng được ban cho những người ngoài hành động danh dự dưới con mắt của Đế Chế.</Freeholder.description>
+  
+  <!-- EN: knight -->
+  <Knight.label>hiệp sĩ đế chế</Knight.label>
+  <!-- EN: The title of knight is held by agents of the psychic cult who have fully passed their training, but who have not ascended to higher leadership roles. Many knights never advance further, and spend their lives as respected warriors, advisors, or commanders.\n\nIn war, some knights lead troop companies and assault squadrons, while psychic-focused knights engage in espionage, sabotage, and battlefield psychic combat. -->
+  <Knight.description>Tước vị hiệp sĩ đế chế do những đặc vụ của giáo đoàn tâm linh nắm giữ sau khi đã hoàn tất đầy đủ khóa huấn luyện, nhưng chưa thăng lên các vai trò lãnh đạo cao hơn. Nhiều hiệp sĩ đế chế không bao giờ thăng tiến thêm nữa, và dành cả đời làm những chiến binh, cố vấn hoặc chỉ huy được kính trọng.\n\nTrong chiến tranh, một số hiệp sĩ đế chế chỉ huy các đại đội bộ binh và phi đội xung kích, trong khi những hiệp sĩ chuyên sâu về tâm linh tham gia hoạt động gián điệp, phá hoại và tác chiến tâm linh trên chiến trường.</Knight.description>
+  
+  <!-- EN: praetor -->
+  <Praetor.label>thống đốc đế chế</Praetor.label>
+  <!-- EN: The title of praetor denotes a member of the psychic cult who carries out field missions in a more senior role than a mere knight. Praetors often act alone, but may also command knights and lower members.\n\nDuring peacetime, a praetor will usually manage a city district, asteroid sector, or agricultural region. During war, they take authority over the smallest independent combat units - terrestrial troop cohorts, or space-borne destroyers or combat groups. -->
+  <Praetor.description>Tước vị thống đốc đế chế dùng để chỉ một thành viên của giáo đoàn tâm linh đảm nhận các nhiệm vụ thực địa ở vị trí cao cấp hơn hẳn một hiệp sĩ đơn thuần. Các thống đốc đế chế thường hành động đơn độc, nhưng cũng có thể chỉ huy các hiệp sĩ cùng những thành viên cấp dưới.\n\nVào thời bình, một thống đốc đế chế thường quản lý một khu phố đô thị, phân khu tiểu hành tinh hoặc vùng nông nghiệp. Vào thời chiến, họ nắm quyền chỉ huy đơn vị tác chiến độc lập nhỏ nhất — các đội quân bộ binh mặt đất, hoặc tàu khu trục không gian hay các cụm chiến đấu.</Praetor.description>
+  
+  <!-- EN: stellarch -->
+  <Stellarch.label>thống lĩnh tinh hệ</Stellarch.label>
+  <!-- EN: The Imperial title of stellarch represents dominion over an entire star system.\n\nIn the Empire, since interstellar travel times are years long, stellarchs rule their systems with a great degree of independence. They each swear fealty to the Emperor, but since the Emperor may be many light-years away, a stellarch may go years or decades without interacting with him. -->
+  <Stellarch.description>Tước vị thống lĩnh tinh hệ của Đế Chế đại diện cho quyền thống trị trên toàn bộ một hệ sao.\n\nTrong Đế Chế, vì thời gian du hành liên sao kéo dài hàng năm trời, các thống lĩnh tinh hệ cai quản hệ sao của họ với mức độ tự chủ rất cao. Mỗi người đều tuyên thệ trung thành với Hoàng Đế, nhưng vì Hoàng Đế có thể ở cách xa nhiều năm ánh sáng, một thống lĩnh tinh hệ có thể trải qua nhiều năm hay thậm chí hàng thập kỷ mà không hề tiếp xúc với ngài.</Stellarch.description>
+  
+  <!-- EN: novice -->
+  <Yeoman.label>tùy tùng đế chế</Yeoman.label>
+  <!-- EN: The Imperial title of novice is held by those who have recently been initiated into the ranks of the psychic cult. It gives the holder the right to use low-level psychic abilities as part of their learning.\n\nThis title is often held by senior soldiers, warskiff pilots, spies, advisors, diplomats, intrusion operatives, and other key individuals. Many important people spend their entire lives as novices. -->
+  <Yeoman.description>Tước vị tùy tùng đế chế do những người vừa mới được tiếp nhận vào hàng ngũ giáo đoàn tâm linh nắm giữ. Tước vị này trao cho người sở hữu quyền sử dụng các năng lực tâm linh cấp thấp như một phần trong quá trình rèn luyện của họ.\n\nTước vị này thường do các binh sĩ kỳ cựu, phi công tàu chiến nhỏ, gián điệp, cố vấn, nhà ngoại giao, đặc vụ xâm nhập và nhiều nhân vật chủ chốt khác nắm giữ. Nhiều người quan trọng gắn bó cả đời với tước vị tùy tùng đế chế.</Yeoman.description>
+  
+</LanguageData>

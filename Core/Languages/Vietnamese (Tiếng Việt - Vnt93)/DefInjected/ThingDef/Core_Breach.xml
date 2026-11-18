@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+<!-- EN: breach axe -->
+  <MeleeWeapon_BreachAxe.label>rìu phá tường</MeleeWeapon_BreachAxe.label>
+  <!-- EN: A combined blade and tool-head attached to a sturdy haft. While slightly less effective than other weapons against human enemies, it excels at tearing down walls, doors, and other structures thanks to its integrated tool-head. -->
+  <MeleeWeapon_BreachAxe.description>Một lưỡi rìu kết hợp cùng đầu búa phá công trình gắn trên một chiếc cán chắc chắn. Dù kém hiệu quả hơn đôi chút so với các vũ khí khác khi đối đầu kẻ địch là con người, nó lại cực kỳ xuất sắc trong việc phá sập tường, cửa và các công trình khác nhờ phần đầu dụng cụ tích hợp.</MeleeWeapon_BreachAxe.description>
+  <!-- EN: handle -->
+  <MeleeWeapon_BreachAxe.tools.handle.label>cán rìu</MeleeWeapon_BreachAxe.tools.handle.label>
+  <!-- EN: head -->
+  <MeleeWeapon_BreachAxe.tools.head.label>đầu rìu</MeleeWeapon_BreachAxe.tools.head.label>
+  
+</LanguageData>

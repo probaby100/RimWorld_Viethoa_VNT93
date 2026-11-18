@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+<!-- EN: remove porcupine quills -->
+  <RemovePorcupineQuill.label>nhổ gai nhím</RemovePorcupineQuill.label>
+  <!-- EN: Remove porcupine quills. -->
+  <RemovePorcupineQuill.description>Nhổ bỏ gai nhím.</RemovePorcupineQuill.description>
+  <!-- EN: Removing quills. -->
+  <RemovePorcupineQuill.jobString>Đang nhổ gai.</RemovePorcupineQuill.jobString>
+  
+</LanguageData>

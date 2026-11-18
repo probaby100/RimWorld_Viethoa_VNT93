@@ -1,0 +1,89 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+<!-- EN: band node -->
+  <BandNode.label>trạm dải băng</BandNode.label>
+  <!-- EN: A mechanoid-band signal amplifier. Band nodes must be tuned to a specific mechanitor. This will add 1 bandwidth to that mechanitor's total bandwidth, allowing them to control more mechanoids.\n\nOnce a band node is constructed, it can be quickly tuned to a mechanitor. However, retuning a band node to a different mechanitor takes significantly longer. -->
+  <BandNode.description>Một bộ khuếch đại tín hiệu dải băng cơ giới. Trạm dải băng phải được hiệu chỉnh cho một người điều khiển robot cơ giới cụ thể. Việc này sẽ cộng thêm 1 băng thông cơ giới vào tổng băng thông của người điều khiển robot cơ giới đó, cho phép họ kiểm soát nhiều thực thể cơ giới hơn.\n\nSau khi trạm dải băng được xây dựng xong, nó có thể được hiệu chỉnh nhanh chóng cho một người điều khiển robot cơ giới. Tuy nhiên, việc hiệu chỉnh lại trạm dải băng sang một người điều khiển robot cơ giới khác sẽ mất nhiều thời gian hơn đáng kể.</BandNode.description>
+  
+  <!-- EN: mechband antenna -->
+  <BurnoutMechlinkBooster.label>ăng-ten dải băng cơ giới</BurnoutMechlinkBooster.label>
+  <!-- EN: A mech-band signaling device. When activated, it puts out a powerful mech signal pulse, which will attract an ultra-heavy feral mechanoid to attack with its escorts. If you can defeat it, you can collect special technologies from its corpse. The signal pulse burns out the transmitter, so this building can only be used once. -->
+  <BurnoutMechlinkBooster.description>Một thiết bị truyền tín hiệu dải băng cơ giới. Khi được kích hoạt, nó phát ra một xung tín hiệu cơ giới mạnh mẽ, thu hút một thực thể cơ giới hoang dã siêu nặng cùng đội hộ tống của nó tới tấn công. Nếu đánh bại được nó, bạn có thể thu thập các công nghệ đặc biệt từ xác của nó. Xung tín hiệu sẽ làm cháy hỏng bộ phát, nên công trình này chỉ có thể sử dụng một lần.</BurnoutMechlinkBooster.description>
+  <!-- EN: Summon warqueen threat -->
+  <BurnoutMechlinkBooster.comps.CompUsable.useLabel>Triệu gọi mối đe dọa siêu cơ giới nữ chúa</BurnoutMechlinkBooster.comps.CompUsable.useLabel>
+  
+  <!-- EN: gene assembler -->
+  <GeneAssembler.label>máy lắp ghép gen</GeneAssembler.label>
+  <!-- EN: A workbench for creating implantable xenogerms from genepacks stored in nearby gene banks. Genepacks are not consumed in this process and can be reused. -->
+  <GeneAssembler.description>Một bàn chế tạo dùng để tạo ra các phôi gen cấy ghép từ những gói gen được lưu trữ trong các ngân hàng gen gần đó. Các gói gen không bị tiêu hao trong quá trình này và có thể tái sử dụng.</GeneAssembler.description>
+  
+  <!-- EN: gene bank -->
+  <GeneBank.label>ngân hàng gen</GeneBank.label>
+  <!-- EN: This building can store genepacks and make them usable to create new xenogerms, when placed near a gene assembler. Large gene libraries require many gene banks.\n\nWhen powered, gene banks prevent genepacks from deteriorating and will slowly repair deterioration. -->
+  <GeneBank.description>Công trình này có thể lưu trữ các gói gen và giúp chúng khả dụng để tạo ra phôi gen cấy ghép mới khi được đặt gần máy lắp ghép gen. Các thư viện gen lớn sẽ đòi hỏi nhiều ngân hàng gen.\n\nKhi được cấp điện, ngân hàng gen sẽ ngăn các gói gen xuống cấp và từ từ sửa chữa phần hư hại.</GeneBank.description>
+  
+  <!-- EN: gene extractor -->
+  <GeneExtractor.label>máy trích xuất gen</GeneExtractor.label>
+  <!-- EN: An automated surgery machine that can extract a person's genes and create a genepack from them. The extracted genes will be randomly selected from the person's xenogenes and germline genes. You can force someone into the machine, but they won't like it.\n\nExtracting a person's genes while their genes are currently regrowing will kill them. Otherwise, gene extraction causes no lasting harm.\n\nGenes that require archite capsules are too complex to be extracted. -->
+  <GeneExtractor.description>Một cỗ máy phẫu thuật tự động có thể trích xuất gen của một người và tạo ra một gói gen từ đó. Các gen được trích xuất sẽ được chọn ngẫu nhiên từ gen ngoại sinh và gen nội sinh dòng mầm của người đó. Bạn có thể ép ai đó bước vào cỗ máy, nhưng họ sẽ không thích điều đó.\n\nViệc trích xuất gen của một người trong khi gen của họ đang tái sinh sẽ giết chết họ. Nếu không, quá trình trích xuất gen sẽ không gây ra tổn hại lâu dài nào.\n\nNhững gen đòi hỏi viên nang nano Archite quá phức tạp để có thể trích xuất.</GeneExtractor.description>
+  
+  <!-- EN: gene processor -->
+  <GeneProcessor.label>bộ xử lý gen</GeneProcessor.label>
+  <!-- EN: A genetic analysis and processing system. Placed near a gene assembler, it increases the maximum genetic complexity of the xenogerms you can assemble. Building multiple gene processors will increase the genetic complexity limit further. -->
+  <GeneProcessor.description>Một hệ thống phân tích và xử lý di truyền. Khi đặt gần máy lắp ghép gen, nó làm tăng độ phức tạp di truyền tối đa của các phôi gen cấy ghép mà bạn có thể lắp ghép. Xây dựng nhiều bộ xử lý gen sẽ tiếp tục nâng cao giới hạn độ phức tạp di truyền hơn nữa.</GeneProcessor.description>
+  <!-- EN: Gene complexity increase -->
+  <GeneProcessor.comps.CompInspectStringGeneProcessor.inspectString>Tăng độ phức tạp gen</GeneProcessor.comps.CompInspectStringGeneProcessor.inspectString>
+  
+  <!-- EN: growth vat -->
+  <GrowthVat.label>bồn nuôi tăng trưởng</GrowthVat.label>
+  <!-- EN: A vat of fluid which can gestate an embryo or accelerate a child's growth.\n\nWhile growing or gestating, the vat must be fed with a constant supply of nutrition to provide the feedstock for growth. Gestating an embryo takes twice the nutrition of accelerating a child's growth.\n\nEmbryos are gestated for 9 days before a baby is formed. There is a risk of health complications.\n\nChild growth can only be accelerated up to age 18, but not beyond. While growing, a child's skills will slowly increase. Children raised in growth vats will have lower skills and gain fewer passions than normal.\n\nThe device uses chemical injections, electrical stimulation, and simple mechanite treatments to push the body to grow. Growth vats are often used to quickly manufacture engineered workers or warriors. -->
+  <GrowthVat.description>Một chiếc bồn chứa chất lỏng có thể nuôi cấy phôi thai hoặc đẩy nhanh sự phát triển của trẻ em.\n\nTrong khi nuôi lớn hoặc thai nghén, bồn phải được cung cấp dinh dưỡng liên tục để làm nguồn dưỡng chất cho sự phát triển. Việc nuôi cấy một phôi thai tiêu tốn lượng dinh dưỡng gấp đôi so với việc đẩy nhanh sự phát triển của trẻ em.\n\nPhôi thai được nuôi cấy trong 9 ngày trước khi hình thành một trẻ sơ sinh. Quá trình này có nguy cơ gặp biến chứng sức khỏe.\n\nSự phát triển của trẻ em chỉ có thể được đẩy nhanh tối đa đến 18 tuổi, chứ không vượt quá mức đó. Trong khi phát triển, các kỹ năng của đứa trẻ sẽ tăng chậm. Trẻ em được nuôi lớn trong bồn nuôi tăng trưởng sẽ có kỹ năng thấp hơn và có ít niềm đam mê hơn bình thường.\n\nThiết bị này sử dụng các mũi tiêm hóa chất, kích thích điện và liệu pháp robot nano đơn giản để thúc đẩy cơ thể lớn lên. Bồn nuôi tăng trưởng thường được dùng để nhanh chóng sản xuất ra những công nhân hoặc chiến binh được cải biến di truyền.</GrowthVat.description>
+  
+  <!-- EN: mechband dish -->
+  <MechbandDish.label>chảo thu phát dải băng cơ giới</MechbandDish.label>
+  <!-- EN: A mech-band signaling device more powerful than the normal mechband antenna. When activated, it puts out an ultra-powerful mech signal pulse, which will attract a mechanoid commander to attack with its escorts. If you can defeat it, you can collect special technologies from its corpse. The signal pulse burns out the dish, so this building can only be used once. -->
+  <MechbandDish.description>Một thiết bị truyền tín hiệu dải băng cơ giới mạnh hơn so với ăng-ten dải băng cơ giới thông thường. Khi được kích hoạt, nó phát ra một xung tín hiệu cơ giới siêu mạnh, thu hút một chỉ huy cơ giới cùng đội hộ tống của nó tới tấn công. Nếu đánh bại được nó, bạn có thể thu thập các công nghệ đặc biệt từ xác của nó. Xung tín hiệu sẽ làm cháy hỏng chảo thu phát, nên công trình này chỉ có thể sử dụng một lần.</MechbandDish.description>
+  <!-- EN: Summon apocriton threat -->
+  <MechbandDish.comps.CompUsable.useLabel>Triệu gọi mối đe dọa siêu cơ giới Apocriton</MechbandDish.comps.CompUsable.useLabel>
+  
+  <!-- EN: mech booster -->
+  <MechBooster.label>máy tăng cường cơ giới</MechBooster.label>
+  <!-- EN: A remote energy and computation enhancement device. Any friendly mechanoids in its effect radius will move and work faster. -->
+  <MechBooster.description>Một thiết bị tăng cường năng lượng và tính toán từ xa. Mọi thực thể cơ giới thân thiện trong bán kính tác dụng của nó sẽ di chuyển và làm việc nhanh hơn.</MechBooster.description>
+  
+  <!-- EN: pollution pump -->
+  <PollutionPump.label>bơm lọc ô nhiễm</PollutionPump.label>
+  <!-- EN: A groundwater-filtering pump which slowly cleans polluted terrain. The extracted pollution is formed into toxic wastepacks which must be hauled away. -->
+  <PollutionPump.description>Một máy bơm lọc nước ngầm giúp từ từ làm sạch địa hình bị ô nhiễm. Lượng ô nhiễm được tách ra sẽ đóng thành các túi chất thải độc cần phải khuân vác đi nơi khác.</PollutionPump.description>
+  
+  <!-- EN: blood torch -->
+  <SanguphageMeetingTorch.label>ngọn đuốc máu</SanguphageMeetingTorch.label>
+  <!-- EN: A specially-treated wooden torch that produces a red light over a large area. Sanguophages gather around torches like these during their ceremonial meetings. The sanguine glow is particularly pleasing to individuals with the bloodfeeder gene. It can be automatically refueled with wood, and produces a small amount of heat. -->
+  <SanguphageMeetingTorch.description>Một ngọn đuốc gỗ được xử lý đặc biệt, tỏa ra ánh sáng đỏ trên một khu vực rộng lớn. Các huyết tộc Sanguophage tụ tập quanh những ngọn đuốc như thế này trong các buổi họp mặt nghi lễ của họ. Ánh sáng đỏ thẫm đặc biệt làm hài lòng những cá nhân mang gen hút máu. Có thể tự động tiếp nhiên liệu bằng gỗ, và tạo ra một lượng nhiệt nhỏ.</SanguphageMeetingTorch.description>
+  
+  <!-- EN: crashed shuttle -->
+  <ShuttleCrashed_Exitable.label>tàu con thoi gặp nạn</ShuttleCrashed_Exitable.label>
+  <!-- EN: A spacer-tech uranium-powered shuttle designed for transit between surface and orbit, or between moons of a planetary system. To prevent unsanctioned use, the shuttle is locked to the pilot's bio-signature. Destroying the shuttle will yield a shuttle engine and other valuable resources. -->
+  <ShuttleCrashed_Exitable.description>Một chiếc tàu con thoi chạy bằng urani thuộc công nghệ du hành vũ trụ, được thiết kế để di chuyển qua lại giữa bề mặt và quỹ đạo, hoặc giữa các mặt trăng trong cùng một hệ hành tinh. Để ngăn chặn việc sử dụng trái phép, tàu con thoi được khóa theo dấu hiệu sinh học của phi công. Phá hủy tàu con thoi sẽ thu được một động cơ tàu con thoi cùng các tài nguyên giá trị khác.</ShuttleCrashed_Exitable.description>
+  
+  <!-- EN: crashed mechanitor ship -->
+  <ShuttleCrashed_Exitable_Mechanitor.label>phi thuyền của người điều khiển robot cơ giới gặp nạn</ShuttleCrashed_Exitable_Mechanitor.label>
+  <!-- EN: A short-range ship used by a mechanitor to transport mechs for low-orbit or planetary travel. -->
+  <ShuttleCrashed_Exitable_Mechanitor.description>Một con tàu tầm ngắn được người điều khiển robot cơ giới sử dụng để vận chuyển robot cơ giới cho các chuyến du hành quỹ đạo tầm thấp hoặc liên hành tinh.</ShuttleCrashed_Exitable_Mechanitor.description>
+  
+  <!-- EN: toxifier generator -->
+  <ToxifierGenerator.label>máy phát điện xả độc</ToxifierGenerator.label>
+  <!-- EN: This electrical generator very slowly pollutes the terrain in a radius around it while producing energy. If all terrain in the radius is polluted, the generator will shut down. -->
+  <ToxifierGenerator.description>Máy phát điện này rất chậm rãi làm ô nhiễm địa hình trong một bán kính xung quanh nó trong lúc tạo ra năng lượng. Nếu toàn bộ địa hình trong bán kính đều đã bị ô nhiễm, máy phát điện sẽ tự tắt.</ToxifierGenerator.description>
+  
+  <!-- EN: IED tox trap -->
+  <TrapIED_ToxGas.label>bẫy nổ tự chế khí độc</TrapIED_ToxGas.label>
+  <!-- EN: A pair of tox gas shells connected to a trigger which detonates on touch or bullet impact. Since it is hidden in the surrounding terrain, it cannot be placed adjacent to other traps. Animals can sense these when calm. -->
+  <TrapIED_ToxGas.description>Một cặp đạn cối khí độc được nối với bộ kích hoạt sẽ phát nổ khi chạm phải hoặc bị đạn bắn trúng. Vì được ngụy trang ẩn vào địa hình xung quanh, nó không thể đặt sát cạnh các bẫy khác. Động vật có thể cảm nhận được những chiếc bẫy này khi ở trạng thái bình tĩnh.</TrapIED_ToxGas.description>
+  
+  <!-- EN: wastepack atomizer -->
+  <WastepackAtomizer.label>máy phân rã chất thải</WastepackAtomizer.label>
+  <!-- EN: A glittertech device that deconstructs toxic wastepacks into inert gases using advanced molecular processes. The process requires considerable amounts of power. -->
+  <WastepackAtomizer.description>Một thiết bị công nghệ thế giới hào nhoáng dùng các quy trình phân tử tiên tiến để phân hủy túi chất thải độc thành khí trơ. Quá trình này đòi hỏi lượng điện năng đáng kể.</WastepackAtomizer.description>
+  
+</LanguageData>

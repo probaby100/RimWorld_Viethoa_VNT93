@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+<!-- EN: centipede blaster -->
+  <Mech_CentipedeBlaster.label>cơ giới rết xung năng</Mech_CentipedeBlaster.label>
+  
+  <!-- EN: centipede burner -->
+  <Mech_CentipedeBurner.label>cơ giới rết hỏa ngục</Mech_CentipedeBurner.label>
+  
+  <!-- EN: centipede gunner -->
+  <Mech_CentipedeGunner.label>cơ giới rết súng máy</Mech_CentipedeGunner.label>
+  
+  <!-- EN: lancer -->
+  <Mech_Lancer.label>cơ giới xung kích</Mech_Lancer.label>
+  <Mech_Lancer.labelPlural>cơ giới xung kích</Mech_Lancer.labelPlural>
+  
+  <!-- EN: pikeman -->
+  <Mech_Pikeman.label>cơ giới pháo kích</Mech_Pikeman.label>
+  <!-- EN: pikemen -->
+  <Mech_Pikeman.labelPlural>cơ giới pháo kích</Mech_Pikeman.labelPlural>
+  
+  <!-- EN: scyther -->
+  <Mech_Scyther.label>cơ giới lưỡi hái</Mech_Scyther.label>
+  <Mech_Scyther.labelPlural>cơ giới lưỡi hái</Mech_Scyther.labelPlural>
+  
+</LanguageData>

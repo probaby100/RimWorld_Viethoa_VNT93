@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+<!-- EN: hive queen -->
+  <HiveQueen.label>chúa tổ côn trùng</HiveQueen.label>
+  <!-- EN: The birth mother of an insect megahive. Under suitable conditions, several distinct insect hives will merge together and produce a hive queen. The queen quickly grows in size, becoming trapped in her own burrow. -->
+  <HiveQueen.description>Mẹ sinh sản của một đại tổ côn trùng. Trong điều kiện thích hợp, nhiều tổ côn trùng riêng biệt sẽ hợp nhất lại và tạo ra một chúa tổ côn trùng. Chúa tổ côn trùng nhanh chóng phát triển về kích thước, khiến nó bị mắc kẹt ngay trong chính hang của mình.</HiveQueen.description>
+  <!-- EN: Hive queen -->
+  <HiveQueen.comps.CompLetterOnRevealed.label>Chúa tổ côn trùng</HiveQueen.comps.CompLetterOnRevealed.label>
+  <!-- EN: You've discovered the center of the nest. It's guarded by a massive insect queen! -->
+  <HiveQueen.comps.CompLetterOnRevealed.text>Bạn đã phát hiện ra trung tâm của bầy tổ. Nơi này đang được canh giữ bởi một chúa tổ côn trùng khổng lồ!</HiveQueen.comps.CompLetterOnRevealed.text>
+  <!-- EN: head claw -->
+  <HiveQueen.tools.head_claw.label>càng đầu</HiveQueen.tools.head_claw.label>
+  <!-- EN: head -->
+  <HiveQueen.tools.head.label>đầu</HiveQueen.tools.head.label>
+
+  <!-- EN: larva -->
+  <Larva.label>ấu trùng</Larva.label>
+  <!-- EN: The juvenile form of larger bioengineered insects. Larva maintain and expand hives using an acidic secretion. If provoked, they defend themselves by spewing sludge. -->
+  <Larva.description>Dạng chưa trưởng thành của các loài côn trùng biến đổi gen cỡ lớn. Ấu trùng duy trì và mở rộng tổ bằng một loại dịch tiết có tính axit. Nếu bị khiêu khích, chúng tự vệ bằng cách phun ra chất bùn nhầy.</Larva.description>
+  <!-- EN: mandibles -->
+  <Larva.tools.mandibles.label>hàm kìm</Larva.tools.mandibles.label>
+  <!-- EN: head -->
+  <Larva.tools.head.label>đầu</Larva.tools.head.label>
+
+  <!-- EN: locust -->
+  <Locust.label>châu chấu</Locust.label>
+  <!-- EN: A bioengineered insect capable of flying short distances. Specialized chemical receptors allow locusts to effectively forage for food. While relatively weak on their own, swarms of locusts can be deadly. -->
+  <Locust.description>Một loài côn trùng biến đổi gen có khả năng bay quãng đường ngắn. Các cơ quan thụ cảm hóa học chuyên biệt giúp châu chấu kiếm ăn hiệu quả. Tuy từng cá thể tương đối yếu ớt, nhưng cả đàn châu chấu có thể trở thành mối đe dọa chết người.</Locust.description>
+  <!-- EN: mandibles -->
+  <Locust.tools.mandibles.label>hàm kìm</Locust.tools.mandibles.label>
+  <!-- EN: head -->
+  <Locust.tools.head.label>đầu</Locust.tools.head.label>
+  
+</LanguageData>

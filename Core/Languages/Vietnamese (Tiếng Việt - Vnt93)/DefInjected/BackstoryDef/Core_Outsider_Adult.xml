@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+<!-- EN: Worn out by the pressures of social interaction, [PAWN_nameDef] left [PAWN_possessive] crowded city to live a simple life in the wilderness. There, [PAWN_pronoun] spent [PAWN_possessive] days alone, tending [PAWN_possessive] garden and crafting the simple tools [PAWN_pronoun] needed to survive. -->
+  <Hermit82.description>Mệt mỏi vì áp lực giao tiếp xã hội, [PAWN_nameDef] rời bỏ thành phố đông đúc [PAWN_possessive] để sống một cuộc đời giản dị nơi hoang dã. Tại đó, [PAWN_pronoun] dành những ngày tháng [PAWN_possessive] trong cảnh cô độc, chăm sóc khu vườn [PAWN_possessive] và chế tác những công cụ đơn giản mà [PAWN_pronoun] cần để sinh tồn.</Hermit82.description>
+  <!-- EN: hermit -->
+  <Hermit82.title>ẩn sĩ</Hermit82.title>
+  <!-- EN: hermit -->
+  <Hermit82.titleShort>ẩn sĩ</Hermit82.titleShort>
+  
+</LanguageData>

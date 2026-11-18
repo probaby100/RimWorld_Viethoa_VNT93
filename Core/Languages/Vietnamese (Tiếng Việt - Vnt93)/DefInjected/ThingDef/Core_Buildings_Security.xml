@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+<!-- EN: barricade -->
+  <Barricade.label>rào chắn</Barricade.label>
+  <!-- EN: A waist-high barrier for use as cover from incoming shots. Barricades are ugly, but provide better cover than other low objects. Barricades will block certain kinds of animals the same way that fences do. -->
+  <Barricade.description>Một rào cản cao ngang thắt lưng dùng làm vật che chắn trước làn đạn lao tới. Rào chắn trông xấu xí, nhưng mang lại khả năng che chắn tốt hơn các vật thể thấp khác. Rào chắn sẽ chặn một số loài động vật nhất định giống như hàng rào.</Barricade.description>
+  
+  <!-- EN: sandbags -->
+  <Sandbags.label>bao cát</Sandbags.label>
+  <!-- EN: Bags of locally-sourced dirt or sand, stacked for use as cover. Sandbags are ugly, but provide better cover than other low objects. -->
+  <Sandbags.description>Những bao đựng đất hoặc cát lấy tại chỗ, được xếp chồng lên nhau để làm vật che chắn. Bao cát trông xấu xí, nhưng mang lại khả năng che chắn tốt hơn các vật thể thấp khác.</Sandbags.description>
+  
+  <!-- EN: IED antigrain warhead trap -->
+  <TrapIED_AntigrainWarhead.label>bẫy nổ tự chế đầu đạn phản hạt</TrapIED_AntigrainWarhead.label>
+  <!-- EN: An antimatter-powered antigrain warhead connected to a trigger which detonates on touch or bullet impact. Since it is hidden in the surrounding terrain, it cannot be placed adjacent to other traps. Animals can sense these when calm. -->
+  <TrapIED_AntigrainWarhead.description>Một đầu đạn phản hạt chạy bằng phản vật chất được nối với bộ kích hoạt sẽ phát nổ khi chạm phải hoặc bị đạn bắn trúng. Vì được ngụy trang ẩn vào địa hình xung quanh, nó không thể đặt sát cạnh các bẫy khác. Động vật có thể cảm nhận được những chiếc bẫy này khi ở trạng thái bình tĩnh.</TrapIED_AntigrainWarhead.description>
+  
+  <!-- EN: IED EMP trap -->
+  <TrapIED_EMP.label>bẫy nổ tự chế EMP</TrapIED_EMP.label>
+  <!-- EN: A pair of EMP shells connected to a trigger which detonates on touch or bullet impact. The explosion can paralyze mechanoids for a few seconds. Since it is hidden in the surrounding terrain, it cannot be placed adjacent to other traps. Animals can sense these when calm. -->
+  <TrapIED_EMP.description>Một cặp đạn cối EMP được nối với bộ kích hoạt sẽ phát nổ khi chạm phải hoặc bị đạn bắn trúng. Vụ nổ có thể làm tê liệt các đơn vị cơ giới trong vài giây. Vì được ngụy trang ẩn vào địa hình xung quanh, nó không thể đặt sát cạnh các bẫy khác. Động vật có thể cảm nhận được những chiếc bẫy này khi ở trạng thái bình tĩnh.</TrapIED_EMP.description>
+  
+  <!-- EN: IED firefoam trap -->
+  <TrapIED_Firefoam.label>bẫy nổ tự chế bọt chữa cháy</TrapIED_Firefoam.label>
+  <!-- EN: A pair of firefoam shells connected to a trigger which detonates on touch or bullet impact. Since it is hidden in the surrounding terrain, it cannot be placed adjacent to other traps. Animals can sense these when calm. -->
+  <TrapIED_Firefoam.description>Một cặp đạn cối bọt chữa cháy được nối với bộ kích hoạt sẽ phát nổ khi chạm phải hoặc bị đạn bắn trúng. Vì được ngụy trang ẩn vào địa hình xung quanh, nó không thể đặt sát cạnh các bẫy khác. Động vật có thể cảm nhận được những chiếc bẫy này khi ở trạng thái bình tĩnh.</TrapIED_Firefoam.description>
+  
+  <!-- EN: IED trap -->
+  <TrapIED_HighExplosive.label>bẫy nổ tự chế</TrapIED_HighExplosive.label>
+  <!-- EN: A pair of high-explosive shells connected to a trigger which detonates on touch or bullet impact. Since it is hidden in the surrounding terrain, it cannot be placed adjacent to other traps. Animals can sense these when calm. -->
+  <TrapIED_HighExplosive.description>Một cặp đạn cối nổ mạnh được nối với bộ kích hoạt sẽ phát nổ khi chạm phải hoặc bị đạn bắn trúng. Vì được ngụy trang ẩn vào địa hình xung quanh, nó không thể đặt sát cạnh các bẫy khác. Động vật có thể cảm nhận được những chiếc bẫy này khi ở trạng thái bình tĩnh.</TrapIED_HighExplosive.description>
+  
+  <!-- EN: IED incendiary trap -->
+  <TrapIED_Incendiary.label>bẫy nổ tự chế gây cháy</TrapIED_Incendiary.label>
+  <!-- EN: A pair of incendiary shells connected to a trigger which detonates on touch or bullet impact. Since it is hidden in the surrounding terrain, it cannot be placed adjacent to other traps. Animals can sense these when calm. -->
+  <TrapIED_Incendiary.description>Một cặp đạn cối gây cháy được nối với bộ kích hoạt sẽ phát nổ khi chạm phải hoặc bị đạn bắn trúng. Vì được ngụy trang ẩn vào địa hình xung quanh, nó không thể đặt sát cạnh các bẫy khác. Động vật có thể cảm nhận được những chiếc bẫy này khi ở trạng thái bình tĩnh.</TrapIED_Incendiary.description>
+  
+  <!-- EN: IED smoke trap -->
+  <TrapIED_Smoke.label>bẫy nổ tự chế khói</TrapIED_Smoke.label>
+  <!-- EN: A pair of smoke shells connected to a trigger which detonates on touch or bullet impact. Since it is hidden in the surrounding terrain, it cannot be placed adjacent to other traps. Animals can sense these when calm. -->
+  <TrapIED_Smoke.description>Một cặp đạn cối khói được nối với bộ kích hoạt sẽ phát nổ khi chạm phải hoặc bị đạn bắn trúng. Vì được ngụy trang ẩn vào địa hình xung quanh, nó không thể đặt sát cạnh các bẫy khác. Động vật có thể cảm nhận được những chiếc bẫy này khi ở trạng thái bình tĩnh.</TrapIED_Smoke.description>
+  
+  <!-- EN: spike trap -->
+  <TrapSpike.label>bẫy chông nhọn</TrapSpike.label>
+  <!-- EN: Five spikes under tension, connected to a touch-activated trigger. When the victim disturbs the trigger, the spikes spring forth and strike the victim. Since it is hidden in the surrounding terrain, it cannot be placed adjacent to other traps. Animals can sense these when calm. -->
+  <TrapSpike.description>Năm mũi chông nhọn nén dưới lực căng, nối với bộ kích hoạt bằng chạm. Khi nạn nhân chạm vào bộ kích hoạt, các mũi chông sẽ bật vọt ra và đâm trúng nạn nhân. Vì được ngụy trang ẩn vào địa hình xung quanh, nó không thể đặt sát cạnh các bẫy khác. Động vật có thể cảm nhận được những chiếc bẫy này khi ở trạng thái bình tĩnh.</TrapSpike.description>
+  
+</LanguageData>

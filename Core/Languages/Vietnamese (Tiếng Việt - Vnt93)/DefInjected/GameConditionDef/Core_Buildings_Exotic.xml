@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+<!-- EN: psychic droner -->
+  <PsychicDroner.label>máy phát nhiễu tâm linh</PsychicDroner.label>
+  <!-- EN: A psychic droner tuned to the {0} gender is driving {0}s mad. -->
+  <PsychicDroner.description>Một máy phát nhiễu tâm linh được điều chỉnh theo giới tính {0} đang khiến những cá thể giới {0} phát điên.</PsychicDroner.description>
+  <!-- EN: A psychic droner machine has begun affecting this region. -->
+  <PsychicDroner.letterText>Một cỗ máy phát nhiễu tâm linh đã bắt đầu gây ảnh hưởng lên khu vực này.</PsychicDroner.letterText>
+  
+</LanguageData>

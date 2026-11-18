@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+<!-- EN: [PAWN_nameDef] spent most of [PAWN_possessive] childhood behind bars. Following an unsuccessful escape attempt, [PAWN_pronoun] was pressed into the military. -->
+  <Delinquent13.description>[PAWN_nameDef] đã trải qua phần lớn tuổi thơ [PAWN_possessive] sau song sắt. Sau một lần vượt ngục bất thành, [PAWN_pronoun] bị ép phải gia nhập quân đội.</Delinquent13.description>
+  <!-- EN: delinquent -->
+  <Delinquent13.title>thiếu niên phạm pháp</Delinquent13.title>
+  <!-- EN: delinquent -->
+  <Delinquent13.titleShort>phạm pháp</Delinquent13.titleShort>
+  
+  <!-- EN: [PAWN_nameDef] had a knack for machinery. [PAWN_pronoun] supplemented [PAWN_possessive] family's income by repairing and modifying black market weapons. -->
+  <Machinist56.description>[PAWN_nameDef] có năng khiếu về máy móc. [PAWN_pronoun] kiếm thêm thu nhập cho gia đình [PAWN_possessive] bằng cách sửa chữa và độ chế các loại vũ khí chợ đen.</Machinist56.description>
+  <!-- EN: machinist -->
+  <Machinist56.title>thợ cơ khí</Machinist56.title>
+  <!-- EN: machinist -->
+  <Machinist56.titleShort>thợ cơ khí</Machinist56.titleShort>
+  
+  <!-- EN: [PAWN_nameDef] was levied from [PAWN_possessive] family at a young age to become a soldier. [PAWN_pronoun] lived in barracks with other military kids, learning about duty, weapons, pain, and victory.\n\nThe trainers sometimes let the kids escape the base to enjoy the wider world. They wanted soldiers who can think independently. -->
+  <MilitaryCadet46.description>[PAWN_nameDef] bị tách khỏi gia đình [PAWN_possessive] từ nhỏ để đào tạo làm binh sĩ. [PAWN_pronoun] sống trong doanh trại cùng những đứa trẻ quân ngũ khác, học về bổn phận, vũ khí, nỗi đau và chiến thắng.\n\nĐôi khi các huấn luyện viên vẫn thả cho bọn trẻ trốn khỏi căn cứ để trải nghiệm thế giới rộng lớn bên ngoài. Họ muốn rèn ra những người lính biết tư duy độc lập.</MilitaryCadet46.description>
+  <!-- EN: military cadet -->
+  <MilitaryCadet46.title>học viên quân sự</MilitaryCadet46.title>
+  <!-- EN: cadet -->
+  <MilitaryCadet46.titleShort>học viên</MilitaryCadet46.titleShort>
+  
+  <!-- EN: [PAWN_nameDef] was kidnapped by a rival family and held for ransom. To pass the time in captivity, [PAWN_pronoun] read books and practiced martial arts. [PAWN_nameDef] had few opportunities to develop [PAWN_possessive] social skills. -->
+  <PoliticalCaptive7.description>[PAWN_nameDef] bị một gia tộc kình địch bắt cóc và giam giữ đòi tiền chuộc. Để giết thời gian trong cảnh bị giam cầm, [PAWN_pronoun] đọc sách và tập võ nghệ. [PAWN_nameDef] có rất ít cơ hội để phát triển kỹ năng giao tiếp [PAWN_possessive].</PoliticalCaptive7.description>
+  <!-- EN: political captive -->
+  <PoliticalCaptive7.title>con tin chính trị</PoliticalCaptive7.title>
+  <!-- EN: captive -->
+  <PoliticalCaptive7.titleShort>con tin</PoliticalCaptive7.titleShort>
+  
+  <!-- EN: [PAWN_nameDef] came from a wealthy and influential bloodline. [PAWN_possessive] expensive education included lessons on dueling, leadership, and military strategy. -->
+  <RichKid61.description>[PAWN_nameDef] xuất thân từ một huyết thống giàu sang và đầy quyền thế. Nền giáo dục đắt đỏ [PAWN_possessive] bao gồm cả những bài học về quyết đấu, năng lực lãnh đạo và chiến lược quân sự.</RichKid61.description>
+  <!-- EN: rich kid -->
+  <RichKid61.title>con nhà giàu</RichKid61.title>
+  <!-- EN: rich kid -->
+  <RichKid61.titleShort>con nhà giàu</RichKid61.titleShort>
+  
+  <!-- EN: [PAWN_nameDef] was born to low-ranked servants on an ancient starship. The ship's machine persona was like a third parent to [PAWN_objective], and the parts crafting crew [PAWN_pronoun] worked for was like a second family.\n\n[PAWN_nameDef] rarely saw plants or animals, and still finds them unnerving to touch. -->
+  <ShipBoy89.description>[PAWN_nameDef] sinh ra trong gia đình những người hầu cấp thấp trên một phi thuyền liên sao cổ đại. Trí tuệ nhân cách máy của con tàu giống như người cha mẹ thứ ba đối với [PAWN_objective], còn tổ thợ chế tạo phụ tùng mà [PAWN_pronoun] làm việc cùng lại chẳng khác nào gia đình thứ hai.\n\n[PAWN_nameDef] hiếm khi được nhìn thấy cây cối hay động vật, và tới tận bây giờ vẫn thấy rờn rợn khi chạm vào chúng.</ShipBoy89.description>
+  <!-- EN: ship boy -->
+  <ShipBoy89.title>tiểu đồng phi thuyền</ShipBoy89.title>
+  <!-- EN: ship girl -->
+  <ShipBoy89.titleFemale>nữ tỳ phi thuyền</ShipBoy89.titleFemale>
+  <!-- EN: ship boy -->
+  <ShipBoy89.titleShort>tiểu đồng tàu</ShipBoy89.titleShort>
+  <!-- EN: ship girl -->
+  <ShipBoy89.titleShortFemale>nữ tỳ tàu</ShipBoy89.titleShortFemale>
+  
+  <!-- EN: [PAWN_nameDef] was raised on the ancient starship where [PAWN_possessive] parents were stationed. [PAWN_pronoun] learned the basics of firearm operations and maintenance from the soldiers on board. [PAWN_nameDef] became accustomed to a strict routine and frequent discipline. -->
+  <SoldiersKid55.description>[PAWN_nameDef] được nuôi nấng trên một phi thuyền liên sao cổ đại nơi cha mẹ [PAWN_possessive] đóng quân. [PAWN_pronoun] học được những kiến thức cơ bản về vận hành và bảo dưỡng súng đạn từ các binh sĩ trên tàu. [PAWN_nameDef] đã quen với lịch trình nghiêm ngặt và kỷ luật thép hằng ngày.</SoldiersKid55.description>
+  <!-- EN: soldier's kid -->
+  <SoldiersKid55.title>con nhà binh</SoldiersKid55.title>
+  <!-- EN: soldier kid -->
+  <SoldiersKid55.titleShort>con nhà binh</SoldiersKid55.titleShort>
+  
+  <!-- EN: [PAWN_nameDef] belonged to a gang of street thieves. [PAWN_possessive] days were spent picking pockets, settling disputes over territory, or high on whatever drugs [PAWN_pronoun] could get [PAWN_possessive] hands on. -->
+  <StreetRat81.description>[PAWN_nameDef] từng thuộc về một băng trộm cắp đường phố. Những ngày tháng [PAWN_possessive] trôi qua với việc móc túi, giải quyết tranh chấp địa bàn, hoặc phê pha đủ thứ chất kích thích mà [PAWN_pronoun] chạm tay [PAWN_possessive] tới được.</StreetRat81.description>
+  <!-- EN: street rat -->
+  <StreetRat81.title>tiểu tặc đường phố</StreetRat81.title>
+  <!-- EN: street rat -->
+  <StreetRat81.titleShort>tiểu tặc</StreetRat81.titleShort>
+  
+</LanguageData>

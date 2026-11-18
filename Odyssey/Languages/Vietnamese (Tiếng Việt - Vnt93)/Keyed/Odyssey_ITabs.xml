@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+<!-- Fishing -->
+  <!-- EN: do X times -->
+  <FishRepeatMode_RepeatCount>làm X lần</FishRepeatMode_RepeatCount>
+  <!-- EN: do until you have X -->
+  <FishRepeatMode_TargetCount>làm đến khi đủ X</FishRepeatMode_TargetCount>
+  <!-- EN: do forever -->
+  <FishRepeatMode_Forever>làm liên tục</FishRepeatMode_Forever>
+  <!-- EN: Fish population -->
+  <FishPopulation>Số lượng cá</FishPopulation>
+  <!-- EN: How many fish are in this body of water. Larger bodies of water have more fish and will recover fish populations faster. -->
+  <FishPopulationDesc>Số lượng cá đang có trong vùng nước này. Những vùng nước lớn hơn sẽ có nhiều cá hơn và phục hồi quần thể cá nhanh hơn.</FishPopulationDesc>
+  <!-- EN: Minimum population -->
+  <MinimumPopulation>Số lượng tối thiểu</MinimumPopulation>
+  <!-- EN: Colonists won't fish if the fish population is under this limit. Fishing yields are lower if there are less than 300 fish. -->
+  <MinimumPopulationDesc>Dân thuộc địa sẽ không câu cá nếu số lượng cá thấp hơn giới hạn này. Sản lượng câu cá sẽ giảm nếu có ít hơn 300 con cá.</MinimumPopulationDesc>
+  <!-- EN: uncommon -->
+  <Uncommon>hiếm gặp</Uncommon>
+  <!-- EN: When toggled off, colonists will avoid catching this fish. -->
+  <ToggleFishAvoid>Khi tắt, dân thuộc địa sẽ tránh bắt loài cá này.</ToggleFishAvoid>
+  
+</LanguageData>

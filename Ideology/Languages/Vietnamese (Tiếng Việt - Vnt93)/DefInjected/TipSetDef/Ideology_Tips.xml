@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+<!-- EN: Slaves work slower than normal colonists due to lack of motivation. -->
+  <IdeoligionTips.SlaveWorkEfficiency>Nô lệ làm việc chậm hơn dân thuộc địa bình thường do thiếu động lực.</IdeoligionTips.SlaveWorkEfficiency>
+  <!-- EN: Terror-inducing buildings affect anyone within a 5-cell radius. -->
+  <IdeoligionTips.TerrorRadius>Các công trình gây nỗi kinh hoàng tác động lên bất kỳ ai trong bán kính 5 ô.</IdeoligionTips.TerrorRadius>
+  <!-- EN: Sleep accelerators increase colonists' sleep quality, but also increase hunger rate. -->
+  <IdeoligionTips.SleepAcceleratorNaps>Máy gia tốc giấc ngủ giúp tăng chất lượng giấc ngủ của dân thuộc địa, nhưng đồng thời cũng làm tăng tốc độ đói.</IdeoligionTips.SleepAcceleratorNaps>
+  
+</LanguageData>

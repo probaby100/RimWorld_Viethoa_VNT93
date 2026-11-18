@@ -1,0 +1,96 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+<!-- EN: blood rain -->
+  <BloodRain.label>mưa máu cuồng nộ</BloodRain.label>
+  <!-- EN: A turgid blood-like psychofluid that falls from the sky. Anyone exposed to it feels a growing anger that eventually becomes a berserk rage. -->
+  <BloodRain.description>Một thứ chất lỏng tâm linh đặc quánh tựa như máu rơi xuống từ bầu trời. Bất kỳ ai tiếp xúc với nó đều cảm thấy cơn giận dữ ngày càng lớn dần và cuối cùng trở thành cơn cuồng loạn.</BloodRain.description>
+
+  <!-- EN: chimera -->
+  <Chimera.label>quái thú chắp vá</Chimera.label>
+
+  <!-- EN: corrupted obelisk -->
+  <CorruptedObelisk.label>trụ tâm linh tha hóa</CorruptedObelisk.label>
+
+  <!-- EN: deathpall -->
+  <Deathpall.label>sương mù gọi xác</Deathpall.label>
+  <!-- EN: A corpse-gray cloud composed of microscopic self-powered archites created by some unknown superintelligence. When they land on dead flesh, they enter the body and reanimate it to create a shambling imitation of life. -->
+  <Deathpall.description>Một đám mây màu xám xác chết được tạo thành từ những hạt nano Archite tự cấp nguồn do một siêu trí tuệ bí ẩn nào đó chế tạo ra. Khi bám xuống xác chết, chúng xâm nhập vào cơ thể và kích hoạt lại để biến cái xác thành một bản sao vật vờ của sự sống.</Deathpall.description>
+
+  <!-- EN: devourer -->
+  <Devourer.label>quái thú nuốt chửng</Devourer.label>
+
+  <!-- EN: dreadmeld -->
+  <Dreadmeld.label>khối quái thịt hợp nhất</Dreadmeld.label>
+
+  <!-- EN: fleshbeast -->
+  <Fleshbeasts.label>quái thú thịt</Fleshbeasts.label>
+  <!-- EN: Hideous creatures composed of masses of cancerous flesh. Some contain multiple nervous systems, allowing them to split into smaller fleshbeasts. -->
+  <Fleshbeasts.description>Những sinh vật gớm ghiếc được cấu thành từ các khối thịt ung thư. Một số cá thể chứa nhiều hệ thần kinh, cho phép chúng phân tách thành các quái thú thịt nhỏ hơn.</Fleshbeasts.description>
+
+  <!-- EN: fleshmass heart -->
+  <FleshmassHeart.label>trái tim khối thịt</FleshmassHeart.label>
+
+  <!-- EN: fleshmass nucleus -->
+  <FleshmassNucleus.label>hạt nhân khối thịt</FleshmassNucleus.label>
+
+  <!-- EN: ghoul -->
+  <Ghoul.label>quái nhân Ghoul</Ghoul.label>
+  <!-- EN: A person implanted with an archotech shard and twisted by dark psychic influences into a jittering murder machine. -->
+  <Ghoul.description>Một người bị cấy mảnh Archotech vào cơ thể và bị các luồng ảnh hưởng tâm linh hắc ám làm biến chất thành một cỗ máy giết chóc run rẩy điên dại.</Ghoul.description>
+
+  <!-- EN: golden cube -->
+  <GoldenCube.label>khối lập phương vàng</GoldenCube.label>
+
+  <!-- EN: gorehulk -->
+  <Gorehulk.label>quái khổng lồ gai máu</Gorehulk.label>
+
+  <!-- EN: harbinger tree -->
+  <HarbingerTree.label>cây ăn xác</HarbingerTree.label>
+
+  <!-- EN: metalhorror -->
+  <Metalhorror.label>quái vật kim loại ký sinh</Metalhorror.label>
+
+  <!-- EN: nociosphere -->
+  <Nociosphere.label>khối cầu đau đớn</Nociosphere.label>
+
+  <!-- EN: noctol -->
+  <Noctol.label>quái bóng đêm</Noctol.label>
+
+  <!-- EN: noctolith -->
+  <Noctolith.label>trụ đá bóng đêm</Noctolith.label>
+
+  <!-- EN: pit gate -->
+  <PitGate.label>cổng vực sâu</PitGate.label>
+
+  <!-- EN: revenant -->
+  <Revenant.label>bóng ma thôi miên</Revenant.label>
+
+  <!-- EN: shambler -->
+  <Shambler.label>thây ma vật vờ</Shambler.label>
+  <!-- EN: Corpses reanimated by microscopic archites. Shamblers are slow, mindless, and will attack relentlessly. Unless captured, shamblers die from metabolic exhaustion after several days. -->
+  <Shambler.description>Những xác chết bị các hạt nano Archite kích hoạt lại. Thây ma vật vờ chậm chạp, vô tri và sẽ tấn công không ngừng nghỉ. Trừ khi bị bắt nhốt, thây ma vật vờ sẽ chết vì cạn kiệt chuyển hóa sau vài ngày.</Shambler.description>
+
+  <!-- EN: sightstealer -->
+  <Sightstealer.label>quái tàng hình Sightstealer</Sightstealer.label>
+
+  <!-- EN: twisted obelisk -->
+  <TwistedObelisk.label>trụ tâm linh vặn xoắn</TwistedObelisk.label>
+
+  <!-- EN: unnatural corpse -->
+  <UnnaturalCorpse.label>thi thể dị thường</UnnaturalCorpse.label>
+  <!-- EN: An odd corpse that feels waxy and warm to the touch. Something is deeply unsettling about it. -->
+  <UnnaturalCorpse.description>Một cái xác kỳ lạ cho cảm giác trơn bóng như sáp và ấm áp khi chạm vào. Có điều gì đó ở nó gây bất an sâu sắc.</UnnaturalCorpse.description>
+
+  <!-- EN: void monolith -->
+  <VoidMonolith.label>cột đá hư không</VoidMonolith.label>
+
+  <!-- EN: void node -->
+  <VoidNode.label>nút hư không</VoidNode.label>
+
+  <!-- EN: void structure -->
+  <VoidStructure.label>cấu trúc hư không</VoidStructure.label>
+
+  <!-- EN: warped obelisk -->
+  <WarpedObelisk.label>trụ tâm linh biến dạng</WarpedObelisk.label>
+  
+</LanguageData>

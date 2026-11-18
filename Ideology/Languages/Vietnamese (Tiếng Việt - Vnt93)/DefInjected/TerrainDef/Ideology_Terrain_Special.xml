@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+<!-- EN: fungal gravel -->
+  <FungalGravel.label>đất sỏi trồng nấm</FungalGravel.label>
+  <!-- EN: A spreadable form of gravel for growing fungal crops underground. It must be placed under overhead mountain so the dank coolness of the depths can nourish the fungal spores. -->
+  <FungalGravel.description>Một loại đất sỏi có thể rải ra để trồng các loại cây nấm dưới lòng đất. Nó phải được đặt dưới trần núi đá để hơi mát ẩm thấp nơi sâu thẳm nuôi dưỡng các bào tử nấm.</FungalGravel.description>
+  
+</LanguageData>

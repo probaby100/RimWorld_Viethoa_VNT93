@@ -1,0 +1,216 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+<!-- Mechanitor -->
+  <!-- EN: Mech(s) gone feral -->
+  <LetterLabelMechsFeral>Robot cơ giới mất kiểm soát</LetterLabelMechsFeral>
+  <!-- EN: Some mech(s) which were wandering without an overseer have linked with ancient planet-wide mech control signals. They have joined {0} and become hostile, and appear to be trying to fight their way off the map.\n\nFeral mechanoids cannot be resurrected at a gestator when killed.\n\nThese mechs are involved:\n\n{1} -->
+  <LetterMechsFeral>Một số robot cơ giới lang thang không có người điều khiển đã kết nối với tín hiệu điều khiển cơ giới cổ đại phủ khắp hành tinh. Chúng đã gia nhập {0}, trở nên thù địch và dường như đang tìm cách chiến đấu để thoát khỏi bản đồ.\n\nRobot cơ giới mất kiểm soát sẽ không thể được hồi sinh tại bồn nuôi cấy cơ giới sau khi bị tiêu diệt.\n\nNhững robot cơ giới liên quan gồm:\n\n{1}</LetterMechsFeral>
+  <!-- EN: Mechlink installed -->
+  <LetterLabelMechlinkInstalled>Đã cấy chip liên kết cơ giới</LetterLabelMechlinkInstalled>
+  <!-- EN: {PAWN_labelShort} has installed a mechlink! {PAWN_pronoun} is now a mechanitor and can create and control mechanoids.\n\nResearch basic mechtech to get started.\n\n(*SectionTitle)Creating mechs:(/SectionTitle) Your mechanitor can create mechs at a production building called a mech gestator.\n\n(*SectionTitle)About bandwidth:(/SectionTitle) Mechanitors can control as many mechs as their total bandwidth allows. Select {PAWN_labelShort} and look at {PAWN_possessive} 'Bandwidth' readout to see how much bandwidth {PAWN_pronoun} is currently using and how much {PAWN_pronoun} has available. Bandwidth can be increased with certain apparel and by building band node buildings.\n\n(*SectionTitle)About control groups:(/SectionTitle) Mechanitors control mechs in groups. Each control group can be set to one of these modes:\n\n- Work\n- Escort\n- Recharge\n- Dormant self-charge\n\nTo learn more about what each mode does, select the work mode icon on one of {PAWN_labelShort}'s control groups and hover over the different work orders. The maximum number of control groups can be increased with apparel and implants.\n\n(*SectionTitle)About threat calling:(/SectionTitle) Mechanitors can signal ancient leader mechs to attack in order to obtain rare items from them. You must do this to improve your mechanitor past certain limits, but beware the danger. -->
+  <LetterMechlinkInstalled>{PAWN_labelShort} đã cấy ghép thành công chip liên kết cơ giới! Hiện tại, {PAWN_pronoun} đã trở thành người điều khiển robot cơ giới và có thể chế tạo cũng như chỉ huy robot cơ giới.\n\nHãy nghiên cứu công nghệ cơ giới cơ bản để bắt đầu.\n\n(*SectionTitle)Chế tạo robot cơ giới:(/SectionTitle) Người điều khiển robot cơ giới của bạn có thể chế tạo robot cơ giới tại công trình sản xuất có tên là bồn nuôi cấy cơ giới.\n\n(*SectionTitle)Về băng thông cơ giới:(/SectionTitle) Người điều khiển robot cơ giới có thể chỉ huy số lượng robot cơ giới tối đa theo tổng băng thông cơ giới cho phép. Hãy chọn {PAWN_labelShort} và xem mục chỉ số 'Băng thông cơ giới' {PAWN_possessive} để biết {PAWN_pronoun} hiện đang sử dụng bao nhiêu và {PAWN_pronoun} còn trống bao nhiêu băng thông cơ giới. Băng thông cơ giới có thể được tăng thêm nhờ một số trang phục nhất định và bằng cách xây dựng các công trình trạm dải băng.\n\n(*SectionTitle)Về các nhóm điều khiển:(/SectionTitle) Người điều khiển robot cơ giới chỉ huy robot cơ giới theo từng nhóm. Mỗi nhóm điều khiển có thể được đặt ở một trong các chế độ sau:\n\n- Làm việc\n- Hộ tống\n- Sạc năng lượng\n- Tự sạc khi ngủ đông\n\nĐể tìm hiểu tác dụng của từng chế độ, hãy chọn biểu tượng chế độ làm việc trên một trong các nhóm điều khiển của {PAWN_labelShort} rồi di chuột qua từng lệnh hoạt động khác nhau. Số lượng nhóm điều khiển tối đa có thể được tăng thêm thông qua trang phục và bộ cấy ghép.\n\n(*SectionTitle)Về việc triệu gọi mối đe dọa:(/SectionTitle) Người điều khiển robot cơ giới có thể phát tín hiệu dẫn dụ các robot cơ giới thủ lĩnh cổ đại tới tấn công nhằm thu thập những vật phẩm hiếm từ chúng. Bạn bắt buộc phải làm điều này để nâng cấp người điều khiển robot cơ giới vượt qua một số giới hạn nhất định, nhưng hãy cẩn thận với mối nguy hiểm đi kèm.</LetterMechlinkInstalled>
+
+  <!-- EN: This happened because of -->
+  <MentalStateReason_Gene>Điều này xảy ra do</MentalStateReason_Gene>
+
+  <!-- EN: {0} summoned -->
+  <LetterLabelBossgroupSummoned>Đã triệu gọi {0}</LetterLabelBossgroupSummoned>
+  <!-- EN: Attracted by your mech-band signals, an ultra-heavy mech from {0} will arrive soon. Be prepared. -->
+  <LetterBossgroupSummoned>Bị thu hút bởi tín hiệu dải băng cơ giới của bạn, một robot cơ giới siêu nặng từ {0} sẽ sớm kéo đến. Hãy chuẩn bị sẵn sàng.</LetterBossgroupSummoned>
+
+  <!-- EN: {0} arrived -->
+  <LetterLabelBossgroupArrived>{0} đã kéo đến</LetterLabelBossgroupArrived>
+  <!-- EN: An ultra-heavy mech from {0} has come to eradicate you, along with escorts.\n\n{1}\n\nThe assault group is composed of the following {3}:\n\n{4}\n\nThey will prepare for a while before attacking. -->
+  <LetterBossgroupArrived>Một robot cơ giới siêu nặng từ {0} đã đến để tiêu diệt bạn cùng với đội hộ tống.\n\n{1}\n\nĐội xung kích gồm các {3} sau đây:\n\n{4}\n\nChúng sẽ chuẩn bị một lát trước khi mở đợt tấn công.</LetterBossgroupArrived>
+
+  <!-- EN: Summon {LEADER_label} available -->
+  <LetterLabelCommsConsoleSpawned>Có thể triệu gọi {LEADER_label}</LetterLabelCommsConsoleSpawned>
+  <!-- EN: A mechanitor can use the {PARENT_label} to summon a dangerous and hostile {LEADER_label} mechanoid. Be prepared, {LEADER_label} mechanoids are extremely powerful.\n\nIf you defeat the {LEADER_label}, it will drop the following items:\n\n{REWARDSLIST} -->
+  <LetterCommsConsoleSpawned>Một người điều khiển robot cơ giới có thể sử dụng {PARENT_label} để triệu gọi robot cơ giới {LEADER_label} đầy nguy hiểm và thù địch. Hãy chuẩn bị kỹ càng, vì các robot cơ giới {LEADER_label} vô cùng hùng mạnh.\n\nNếu đánh bại {LEADER_label}, nó sẽ rơi ra các vật phẩm sau:\n\n{REWARDSLIST}</LetterCommsConsoleSpawned>
+
+  <!-- EN: Summon {LEADER_label} possible -->
+  <LetterLabelBossgroupCallerUnlocked>Đã mở khóa triệu gọi {LEADER_label}</LetterLabelBossgroupCallerUnlocked>
+  <!-- EN: You can now build a {PARENT_label} which a mechanitor can use to summon a {LEADER_label}. If you defeat the {LEADER_label}, it will drop the following items:\n\n{REWARDSLIST} -->
+  <LetterBossgroupCallerUnlocked>Giờ đây bạn có thể xây dựng {PARENT_label} để người điều khiển robot cơ giới sử dụng nhằm triệu gọi {LEADER_label}. Nếu đánh bại {LEADER_label}, nó sẽ rơi ra các vật phẩm sau:\n\n{REWARDSLIST}</LetterBossgroupCallerUnlocked>
+
+  <!-- EN: {PAWN_nameDef}'s mechlink available -->
+  <LetterLabelMechanitorCasketOpened>Có thể thu thập chip liên kết cơ giới của {PAWN_nameDef}</LetterLabelMechanitorCasketOpened>
+  <!-- EN: You have found the corpse of an ancient mechanitor!\n\nExtract {PAWN_possessive} mechlink by selecting a colonist and right-clicking the corpse. -->
+  <LetterMechanitorCasketOpened>Bạn đã tìm thấy thi thể của một người điều khiển robot cơ giới cổ đại!\n\nHãy trích xuất chip liên kết cơ giới {PAWN_possessive} bằng cách chọn một người định cư rồi nhấp chuột phải vào thi thể.</LetterMechanitorCasketOpened>
+  <!-- EN: Mechanitor casket found -->
+  <LetterLabelMechanitorCasketFound>Phát hiện buồng ngủ đông của người điều khiển robot cơ giới</LetterLabelMechanitorCasketFound>
+  <!-- EN: You have discovered a mechanitor's cryptosleep casket!\n\nOpen it to find them inside. -->
+  <LetterMechanitorCasketFound>Bạn đã phát hiện một buồng ngủ đông của người điều khiển robot cơ giới!\n\nHãy mở nó ra để xem bên trong có ai.</LetterMechanitorCasketFound>
+
+  <!-- Pawns lost because map closed (including mechs) -->
+  <!-- EN: Your caravan has been lost. The following people, animals and mechanoids have been lost with it -->
+  <LetterPawnsLostIncMechsBecauseMapClosed_Caravan>Đoàn lữ hành của bạn đã mất tích. Những người, động vật và robot cơ giới sau đây đã mất tích cùng với đoàn</LetterPawnsLostIncMechsBecauseMapClosed_Caravan>
+  <!-- EN: The following people, animals and mechanoids have been abandoned -->
+  <LetterPawnsLostIncMechsBecauseMapClosed_Home>Những người, động vật và robot cơ giới sau đây đã bị bỏ lại</LetterPawnsLostIncMechsBecauseMapClosed_Home>
+
+
+  <!-- Children -->
+  <!-- EN: {0_nameDef} became a child -->
+  <LetterLabelBecameChild>{0_nameDef} đã thành trẻ em</LetterLabelBecameChild>
+  <!-- EN: {0_nameDef} became an adult -->
+  <LetterLabelBecameAdult>{0_nameDef} đã trưởng thành</LetterLabelBecameAdult>
+  <!-- EN: Baby {0_nameDef} has grown up and become a child! {0_pronoun} is now old enough to do the following work: -->
+  <LetterBecameChild>Bé {0_nameDef} đã lớn và trở thành trẻ em! Hiện tại, {0_pronoun} đã đủ tuổi để thực hiện những công việc sau:</LetterBecameChild>
+  <!-- EN: Children can do various types of work. As they get older, they become able to do more work types.\n\nThey also do various child-specific recreational activities.\n\nChildren need to wear special child-sized apparel. -->
+  <LetterBecameChildChanges>Trẻ em có thể làm nhiều loại công việc khác nhau. Khi lớn hơn, chúng sẽ có thể đảm nhận thêm nhiều loại công việc hơn nữa.\n\nChúng cũng tham gia vào nhiều hoạt động giải trí dành riêng cho trẻ em.\n\nTrẻ em cần mặc trang phục kích cỡ riêng dành cho trẻ em.</LetterBecameChildChanges>
+  <!-- EN: By tradition {0_nameDef}, {0_parentage}, is a {0_legalStatus}, but exceptions can be made....  Should {0_nameDef} remain a {0_legalStatus}? -->
+  <LetterChildLegalStatus>Theo truyền thống, {0_nameDef}, {0_parentage}, là một {0_legalStatus}, nhưng vẫn có thể có ngoại lệ... Liệu {0_nameDef} có nên tiếp tục là một {0_legalStatus} không?</LetterChildLegalStatus>
+  <!-- EN: {0_labelShort} has decided to become a follower of the ideoligion {1_name}. -->
+  <LetterChildFollowIdeo>{0_labelShort} đã quyết định trở thành tín đồ của hệ tư tưởng {1_name}.</LetterChildFollowIdeo>
+  <!-- EN: {0_nameDef}'s slave status has already changed since {0_possessive} birthday. -->
+  <CannotChangeChildStatusReason>Thân phận nô lệ của {0_nameDef} đã thay đổi kể từ sinh nhật {0_possessive}.</CannotChangeChildStatusReason>
+  <!-- EN: enslave -->
+  <Enslave>bắt làm nô lệ</Enslave>
+  <!-- EN: emancipate -->
+  <Emancipate>trả tự do</Emancipate>
+  <!-- EN: remain {0} -->
+  <RemainX>giữ nguyên {0}</RemainX>
+  <!-- EN: {BABY_nameDef} adopted -->
+  <LetterLabelAdopted>Đã nhận nuôi {BABY_nameDef}</LetterLabelAdopted>
+  <!-- EN: {BABY_nameDef}, a baby, has been adopted by your colony. You may want to assign colonists to the 'childcare' work type to take care of {BABY_objective}. -->
+  <LetterTextAdopted>{BABY_nameDef}, một đứa trẻ sơ sinh, đã được khu định cư của bạn nhận nuôi. Bạn có thể muốn chỉ định người định cư vào loại công việc 'Chăm Trẻ' để chăm sóc {BABY_objective}.</LetterTextAdopted>
+
+  <!-- EN: {0_nameDef}'s baby prep -->
+  <LetterLabelThirdTrimester>Chuẩn bị đón con cho {0_nameDef}</LetterLabelThirdTrimester>
+  <!-- EN: {0_nameDef} is due to give birth in less than 6 days. You can prepare for the baby:\n\n- Build a birth room with a clean floor and good bed.\n- Get a skilled doctor ready.\n- In the work tab, assign at least one person to childcare\n- Prepare a food source for the baby. {0_nameDef} can breastfeed the baby, or you can feed them baby food, milk, or insect jelly.\n- Build a crib. High quality cribs will make a baby happy.\n\nYou can make baby food at a stove or campfire. -->
+  <LetterTextThirdTrimester>{0_nameDef} dự kiến sẽ sinh con trong chưa đầy 6 ngày nữa. Bạn có thể chuẩn bị sẵn sàng cho đứa trẻ:\n\n- Xây dựng một phòng sinh với sàn sạch sẽ và giường tốt.\n- Chuẩn bị sẵn một Bác Sĩ có tay nghề.\n- Trong thẻ công việc, hãy chỉ định ít nhất một người làm công việc Chăm Trẻ\n- Chuẩn bị nguồn thức ăn cho trẻ sơ sinh. {0_nameDef} có thể cho trẻ bú mẹ, hoặc bạn có thể cho trẻ ăn bột trẻ em, sữa hoặc thạch côn trùng.\n- Đóng một chiếc nôi. Nôi có chất lượng cao sẽ giúp trẻ sơ sinh vui vẻ.\n\nBạn có thể chế biến bột trẻ em tại bếp nấu hoặc đống lửa trại.</LetterTextThirdTrimester>
+
+  <!-- EN: {0} vat birth -->
+  <LetterVatBirth>Chào đời từ bồn nuôi: {0}</LetterVatBirth>
+  <!-- EN: The embryo of {0_nameDef} and {1_nameDef} has finished gestating in a growth vat and has become a healthy baby! -->
+  <LetterVatHealthyBaby>Phôi thai của {0_nameDef} và {1_nameDef} đã hoàn tất quá trình nuôi dưỡng trong bồn nuôi tăng trưởng và chào đời thành một em bé khỏe mạnh!</LetterVatHealthyBaby>
+  <!-- EN: An embryo has finished gestating in a growth vat and become a healthy baby! -->
+  <LetterVatHealthyBabyNoParents>Một phôi thai đã hoàn tất quá trình nuôi dưỡng trong bồn nuôi tăng trưởng và chào đời thành một em bé khỏe mạnh!</LetterVatHealthyBabyNoParents>
+  <!-- EN: The embryo of {0_nameDef} and {1_nameDef} has finished gestating in a growth vat and has become a baby. Unfortunately, the baby is sick. -->
+  <LetterVatInfantIllness>Phôi thai của {0_nameDef} và {1_nameDef} đã hoàn tất quá trình nuôi dưỡng trong bồn nuôi tăng trưởng và chào đời thành một em bé. Không may là em bé bị ốm.</LetterVatInfantIllness>
+  <!-- EN: An embryo has finished gestating in a growth vat and become a baby. Unfortunately, the baby is sick. -->
+  <LetterVatInfantIllnessNoParents>Một phôi thai đã hoàn tất quá trình nuôi dưỡng trong bồn nuôi tăng trưởng và chào đời thành một em bé. Không may là em bé bị ốm.</LetterVatInfantIllnessNoParents>
+  <!-- EN: The baby formed in a growth vat from the embryo of {0_nameDef} and {1_nameDef} was stillborn. -->
+  <LetterVatStillborn>Em bé hình thành trong bồn nuôi tăng trưởng từ phôi thai của {0_nameDef} và {1_nameDef} đã bị thai lưu.</LetterVatStillborn>
+  <!-- EN: The baby formed in a growth vat was stillborn. -->
+  <LetterVatSillbornNoParents>Em bé hình thành trong bồn nuôi tăng trưởng đã bị thai lưu.</LetterVatSillbornNoParents>
+  <!-- EN: {0_labelShort} in labor! -->
+  <LetterColonistPregnancyLaborLabel>{0_labelShort} đang chuyển dạ!</LetterColonistPregnancyLaborLabel>
+  <!-- EN: {0_labelShort} is about to give birth! She's going to have contractions for a few hours before delivering a baby. The labor may go through several stages of different levels of difficulty and danger.\n\nTo improve the baby's chances, gather a doctor and others to help with the birth. Select {0_labelShort} and press 'Gather for birth' to start the procedure. -->
+  <LetterColonistPregnancyLabor>{0_labelShort} sắp sinh con rồi! Cô ấy sẽ có những cơn co thắt trong vài giờ trước khi sinh em bé. Quá trình chuyển dạ có thể trải qua nhiều giai đoạn với mức độ khó khăn và nguy hiểm khác nhau.\n\nĐể tăng cơ hội an toàn cho em bé, hãy tập hợp một bác sĩ và những người khác để hỗ trợ ca sinh. Hãy chọn {0_labelShort} và nhấn 'Tập hợp hỗ trợ sinh nở' để bắt đầu quy trình.</LetterColonistPregnancyLabor>
+<!-- EN: {0_labelShort} has died due to complications after giving birth. -->
+  <LetterPartColonistDiedAfterChildbirth>{0_labelShort} đã qua đời do biến chứng sau khi sinh con.</LetterPartColonistDiedAfterChildbirth>
+  <!-- EN: The baby was created from in vitro fertilization and has the genetic makeup of {0_labelShort} and {1_labelShort}. -->
+  <LetterPartSurrogacy>Em bé được tạo ra nhờ thụ tinh trong ống nghiệm và mang cấu trúc di truyền của {0_labelShort} và {1_labelShort}.</LetterPartSurrogacy>
+  <!-- EN: The baby shows signs of genetic abnormalities due to inbreeding. -->
+  <InbredBabyBorn>Em bé có dấu hiệu dị tật di truyền do cận huyết.</InbredBabyBorn>
+
+  <!-- EN: {0_nameDef} has already been named. -->
+  <BabyAlreadyNamed>{0_nameDef} đã được đặt tên rồi.</BabyAlreadyNamed>
+  <!-- EN: name baby -->
+  <NameBaby>đặt tên cho bé</NameBaby>
+  <!-- EN: immediately -->
+  <Immediately>ngay lập tức</Immediately>
+  <!-- EN: within -->
+  <Within>trong vòng</Within>
+  <!-- EN: The baby has been given the temporary name {0_nameFull}. -->
+  <LetterPartTempBabyName>Em bé đã được đặt tên tạm thời là {0_nameFull}.</LetterPartTempBabyName>
+  <!-- EN: You can change it until {0} after birth. -->
+  <LetterPartLiveBirthNameDeadline>Bạn có thể đổi tên này trong vòng {0} sau khi sinh.</LetterPartLiveBirthNameDeadline>
+  <!-- EN: Would you like to give the baby another name? -->
+  <LetterPartStillbirthNameDeadline>Bạn có muốn đặt cho em bé một cái tên khác không?</LetterPartStillbirthNameDeadline>
+  <!-- EN: The baby was given the temporary name {0_nameFull}. You can change it as long as the baby is less than {1} old. -->
+  <LetterPartNameBabyAdopt>Em bé đã được đặt tên tạm thời là {0_nameFull}. Bạn có thể đổi tên miễn là em bé dưới {1} tuổi.</LetterPartNameBabyAdopt>
+
+  <!-- EN: Growth moment for {PAWNNAME} -->
+  <BirthdayGrowthMoment>Cột mốc phát triển của {PAWNNAME}</BirthdayGrowthMoment>
+  <!-- EN: {0_nameFull} has reached the biological age of {1} and has experienced a growth moment! -->
+  <BirthdayBiologicalGrowthMoment>{0_nameFull} đã đạt đến độ tuổi sinh học {1} và bước vào một cột mốc phát triển!</BirthdayBiologicalGrowthMoment>
+  <!-- EN: {0_nameDef} is now old enough to do the following work -->
+  <BirthdayBiologicalAgeWorkTypes>{0_nameDef} hiện đã đủ tuổi để thực hiện những công việc sau</BirthdayBiologicalAgeWorkTypes>
+  <!-- EN: Choose 1 skill for {0_nameDef} to increase {0_possessive} passion for -->
+  <BirthdayPickPassion>Chọn 1 kỹ năng cho {0_nameDef} để gia tăng niềm đam mê {0_possessive}</BirthdayPickPassion>
+  <!-- EN: Choose {1} skills for {0_nameDef} to increase {0_possessive} passion for -->
+  <BirthdayPickPassions>Chọn {1} kỹ năng cho {0_nameDef} để gia tăng niềm đam mê {0_possessive}</BirthdayPickPassions>
+  <!-- EN: Choose a trait for {0_nameDef} to gain -->
+  <BirthdayPickTrait>Chọn một tính cách để {0_nameDef} nhận được</BirthdayPickTrait>
+  <!-- EN: When this growth moment happened, {0_nameDef} was at growth tier {1}. Children at higher growth tiers get more trait and passion options to choose from, and more passions overall. Satisfying the learning need helps the child gain growth tiers faster. Growth tiers are reset after each growth moment. -->
+  <BirthdayGrowthTier>Khi cột mốc phát triển này diễn ra, {0_nameDef} đang ở bậc phát triển {1}. Trẻ em ở bậc phát triển cao hơn sẽ nhận được nhiều lựa chọn tính cách và đam mê hơn, cũng như có nhiều đam mê hơn nói chung. Việc đáp ứng nhu cầu học tập sẽ giúp trẻ tăng bậc phát triển nhanh hơn. Bậc phát triển sẽ được đặt lại sau mỗi cột mốc phát triển.</BirthdayGrowthTier>
+  <!-- EN: Open this letter to choose how {0_nameDef} will grow. -->
+  <BirthdayChooseHowPawnWillGrow>Mở bức thư này để chọn hướng phát triển cho {0_nameDef}.</BirthdayChooseHowPawnWillGrow>
+
+  <!-- EN: Passion was increased for {0}. -->
+  <BirthdayPassionArchive>Đã tăng niềm đam mê đối với {0}.</BirthdayPassionArchive>
+  <!-- EN: The trait {0} was gained. -->
+  <BirthdayTraitArchive>Đã nhận được tính cách {0}.</BirthdayTraitArchive>
+  <!-- EN: No trait -->
+  <BirthdayNoTraitChoice>Không chọn tính cách</BirthdayNoTraitChoice>
+  <!-- EN: {0} does not gain a trait. -->
+  <BirthdayNoTraitChoiceTooltip>{0} không nhận thêm tính cách nào.</BirthdayNoTraitChoiceTooltip>
+
+  <!-- EN: Make choices to close -->
+  <BirthdayMakeChoices>Đưa ra lựa chọn để đóng</BirthdayMakeChoices>
+  <!-- EN: {0} has gained the nickname {1}. -->
+  <BirthdayNickname>{0} đã có biệt danh mới là {1}.</BirthdayNickname>
+  <!-- EN: Select a trait. -->
+  <SelectATrait>Chọn một tính cách.</SelectATrait>
+  <!-- EN: Select a passion. -->
+  <SelectPassionSingular>Chọn một niềm đam mê.</SelectPassionSingular>
+  <!-- EN: Select {0} passions. -->
+  <SelectPassionsPlural>Chọn {0} niềm đam mê.</SelectPassionsPlural>
+  <!-- EN: Later -->
+  <Later>Để sau</Later>
+
+  <!-- EN: Mechlink available -->
+  <LetterLabelMechlinkAvailable>Có thể nhận chip liên kết cơ giới</LetterLabelMechlinkAvailable>
+  <!-- EN: An opportunity to acquire the unique mechlink implant has become available via the quest '{0}'.\n\nInstalling a mechlink will turn a colonist into a mechanitor. Mechanitors can create, control, and manipulate mechanoids for use in work and in combat. -->
+  <LetterMechlinkAvailable>Cơ hội thu thập bộ cấy ghép chip liên kết cơ giới độc nhất đã xuất hiện thông qua nhiệm vụ '{0}'.\n\nViệc cấy ghép chip liên kết cơ giới sẽ biến một người định cư thành người điều khiển robot cơ giới. Người điều khiển robot cơ giới có thể chế tạo, chỉ huy và điều phối robot cơ giới để phục vụ lao động cũng như chiến đấu.</LetterMechlinkAvailable>
+
+  <!-- Genes -->
+  <!-- EN: Xenogerm implantation ordered -->
+  <LetterLabelXenogermOrderedImplanted>Đã ra lệnh cấy ghép phôi gen</LetterLabelXenogermOrderedImplanted>
+  <!-- EN: You have ordered a xenogerm be implanted in {PAWN_nameDef}. This procedure requires a medical bed and {MEDICINENEEDED} medicine.{BEDINFO}{MEDICINEINFO}\n\nYou can cancel this procedure by going to {PAWN_nameDef}'s health -> operations tab. -->
+  <LetterXenogermOrderedImplanted>Bạn đã ra lệnh cấy ghép một phôi gen cấy ghép vào cơ thể {PAWN_nameDef}. Quy trình này đòi hỏi một giường y tế và {MEDICINENEEDED} thuốc.{BEDINFO}{MEDICINEINFO}\n\nBạn có thể hủy bỏ quy trình này bằng cách vào thẻ sức khỏe -> phẫu thuật của {PAWN_nameDef}.</LetterXenogermOrderedImplanted>
+  <!-- EN: \n\nYou do not have any medical beds available for {PAWN_nameDef}. Consider marking a bed as medical. -->
+  <XenogermOrderedImplantedBedNeeded>\n\nBạn hiện không có giường y tế nào khả dụng cho {PAWN_nameDef}. Hãy cân nhắc đánh dấu một chiếc giường làm giường y tế.</XenogermOrderedImplantedBedNeeded>
+  <!-- EN: \n\nYou do not have enough medicine to implant the xenogerm. Implanting cannot begin until you get {MEDICINENEEDED} medicine. -->
+  <XenogermOrderedImplantedMedicineNeeded>\n\nBạn không có đủ thuốc để cấy ghép phôi gen cấy ghép. Quá trình cấy ghép sẽ chưa thể bắt đầu cho đến khi bạn có đủ {MEDICINENEEDED} thuốc.</XenogermOrderedImplantedMedicineNeeded>
+  <!-- EN: Involuntary deathrest -->
+  <LetterLabelInvoluntaryDeathrest>Ngủ Đông Hồi Huyết ngoài ý muốn</LetterLabelInvoluntaryDeathrest>
+  <!-- EN: Regeneration coma -->
+  <LetterLabelRegenerationComa>Hôn mê tái sinh</LetterLabelRegenerationComa>
+  <!-- EN: {PAWN_nameDef}'s deathless gene has prevented {PAWN_objective} from dying. {HEDIFFINFO} -->
+  <LetterTextInvoluntaryDeathrestOrComa>Gen bất tử của {PAWN_nameDef} đã ngăn {PAWN_objective} khỏi cái chết. {HEDIFFINFO}</LetterTextInvoluntaryDeathrestOrComa>
+  <!-- EN: Instead, {PAWN_pronoun} has fallen into a deathrest. -->
+  <LetterTextDeathrest>Thay vào đó, {PAWN_pronoun} đã rơi vào trạng thái Ngủ Đông Hồi Huyết.</LetterTextDeathrest>
+  <!-- EN: Instead, {PAWN_pronoun} has fallen into a regeneration coma. -->
+  <LetterTextRegenerationComa>Thay vào đó, {PAWN_pronoun} đã rơi vào trạng thái hôn mê tái sinh.</LetterTextRegenerationComa>
+  <!-- EN: Due to the neural shock of traumatic deathrest, {PAWN_nameDef} has lost {XPLOSS} XP in {PAWN_possessive} {SKILL} skill. -->
+  <DeathrestLostSkill>Do sốc thần kinh từ quá trình Ngủ Đông Hồi Huyết mang tính chấn thương, {PAWN_nameDef} đã mất {XPLOSS} điểm kinh nghiệm ở kỹ năng {SKILL} {PAWN_possessive}.</DeathrestLostSkill>
+  <!-- EN: Lethal damage taken. -->
+  <DeathrestLethalDamage>Đã chịu sát thương chí mạng.</DeathrestLethalDamage>
+
+  <!-- EN: Xenogerm implantation -->
+  <LetterLabelSanguophageWaitingToReimplant>Cấy ghép phôi gen</LetterLabelSanguophageWaitingToReimplant>
+  <!-- EN: As thanks for allowing {PAWN_objective} and {PAWN_possessive} fellow sanguophages meet here, {PAWN_nameDef} is willing to share a copy of {PAWN_possessive} xenogerm with one of your colonists. This will turn your colonist into a sanguophage.\n\nTo accept, select a colonist and right click on {PAWN_nameDef}.\n\nIf no colonists have claimed the reward in {DURATION}, the sanguophages will leave. -->
+  <LetterTextSanguophageWaitingToReimplant>Để cảm ơn việc bạn đã cho phép {PAWN_objective} cùng những đồng loại huyết tộc Sanguophage {PAWN_possessive} gặp gỡ tại đây, {PAWN_nameDef} sẵn sàng chia sẻ một bản sao phôi gen cấy ghép {PAWN_possessive} cho một người định cư của bạn. Điều này sẽ biến người định cư đó thành huyết tộc Sanguophage.\n\nĐể chấp nhận, hãy chọn một người định cư và nhấp chuột phải vào {PAWN_nameDef}.\n\nNếu không có người định cư nào nhận phần thưởng này trong vòng {DURATION}, nhóm huyết tộc Sanguophage sẽ rời đi.</LetterTextSanguophageWaitingToReimplant>
+
+  <!-- EN: Genes reimplanted -->
+  <LetterLabelGenesImplanted>Đã cấy ghép lại gen</LetterLabelGenesImplanted>
+  <!-- EN: {CASTER_nameDef} has implanted a copy of {CASTER_possessive} xenogerm into {TARGET_nameDef}, passing all xenogenes onto {TARGET_objective}.\n\n{TARGET_nameDef} will be in a xenogermination coma for the next {COMADURATION} while {TARGET_possessive} body adjusts to the changes.\n\n{CASTER_nameDef} will suffer from gene loss shock for the next {SHOCKDURATION}. {CASTER_possessive} genes will also need to regrow. This process takes time. If {CASTER_nameDef} implants {CASTER_possessive} xenogerm again before {CASTER_possessive} genes have regrown, {CASTER_pronoun} will die. -->
+  <LetterTextGenesImplanted>{CASTER_nameDef} đã cấy ghép một bản sao phôi gen cấy ghép {CASTER_possessive} vào {TARGET_nameDef}, truyền toàn bộ các gen ngoại sinh sang cho {TARGET_objective}.\n\n{TARGET_nameDef} sẽ rơi vào trạng thái hôn mê cấy phôi gen trong {COMADURATION} tới trong khi cơ thể {TARGET_possessive} thích nghi với những thay đổi.\n\n{CASTER_nameDef} sẽ phải chịu cơn sốc mất gen trong {SHOCKDURATION} tới. Ngoài ra, các gen {CASTER_possessive} cũng sẽ cần phải tái sinh lại. Quá trình này đòi hỏi nhiều thời gian. Nếu {CASTER_nameDef} cấy ghép phôi gen cấy ghép {CASTER_possessive} thêm lần nữa trước khi các gen {CASTER_possessive} kịp tái sinh, {CASTER_pronoun} sẽ chết.</LetterTextGenesImplanted>
+
+  <!-- EN: A baby named {PAWN_nameDef} from {PAWN_factionName} is crashing in a transport pod nearby.\n\nYou may choose to adopt {PAWN_objective} with the 'adopt' command or ignore {PAWN_objective}. -->
+  <RefugeePodCrashBaby>Một em bé tên là {PAWN_nameDef} đến từ {PAWN_factionName} đang rơi xuống trong một khoang vận chuyển gần đây.\n\nBạn có thể chọn nhận nuôi {PAWN_objective} bằng lệnh 'nhận nuôi' hoặc bỏ qua {PAWN_objective}.</RefugeePodCrashBaby>
+  <!-- EN: The body of {PAWN_nameDef}'s deceased parent is contained within the transport pod as well. -->
+  <RefugeePodCrashBabyHasParent>Thi thể cha hoặc mẹ đã khuất của {PAWN_nameDef} cũng nằm ở bên trong khoang vận chuyển.</RefugeePodCrashBabyHasParent>
+
+  <!-- EN: Instinctively seeking a mate, {BONDPAWN_nameDef} has formed a psychically-bonded romantic relationship with {OTHERPAWN_nameDef}. {OTHERPAWN_nameDef} will benefit psychologically from the connection to {BONDPAWN_nameDef}, but if they are separated onto different world tiles, both will suffer from psychic stress. If one dies, the other will be driven to madness. -->
+  <LetterPsychicBondCreated>Theo bản năng tìm kiếm bạn đời, {BONDPAWN_nameDef} đã hình thành mối quan hệ tình cảm gắn kết tâm linh với {OTHERPAWN_nameDef}. {OTHERPAWN_nameDef} sẽ nhận được lợi ích tâm lý từ sự kết nối với {BONDPAWN_nameDef}, nhưng nếu hai người bị tách sang các ô bản đồ thế giới khác nhau, cả hai đều sẽ chịu áp lực tâm linh. Nếu một người chết, người còn lại sẽ phát điên.</LetterPsychicBondCreated>
+
+  <!-- EN: Psychic bond -->
+  <LetterPsychicBondCreatedLovinLabel>Gắn kết tâm linh</LetterPsychicBondCreatedLovinLabel>
+  <!-- EN: {BONDPAWN_nameDef} has formed a psychically-bonded romantic relationship with {OTHERPAWN_nameDef}. {OTHERPAWN_nameDef} will benefit psychologically from the connection to {BONDPAWN_nameDef}, but if they are separated onto different world tiles, both will suffer from psychic stress. If one dies, the other will be driven to madness. -->
+  <LetterPsychicBondCreatedLovinText>{BONDPAWN_nameDef} đã hình thành mối quan hệ tình cảm gắn kết tâm linh với {OTHERPAWN_nameDef}. {OTHERPAWN_nameDef} sẽ nhận được lợi ích tâm lý từ sự kết nối với {BONDPAWN_nameDef}, nhưng nếu hai người bị tách sang các ô bản đồ thế giới khác nhau, cả hai đều sẽ chịu áp lực tâm linh. Nếu một người chết, người còn lại sẽ phát điên.</LetterPsychicBondCreatedLovinText>
+
+</LanguageData>

@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+<!-- EN: failed consolation by {0} -->
+  <CounselFailed.stages.failed_consolation_by.label>lời an ủi bất thành của {0}</CounselFailed.stages.failed_consolation_by.label>
+  <!-- EN: Somehow, that attempt at helping made things even worse. -->
+  <CounselFailed.stages.failed_consolation_by.description>Chẳng hiểu sao, nỗ lực giúp đỡ đó lại khiến mọi chuyện trở nên tệ hơn.</CounselFailed.stages.failed_consolation_by.description>
+  
+  <!-- EN: counselled by {0} -->
+  <Counselled.stages.counselled_by.label>được {0} khuyên giải</Counselled.stages.counselled_by.label>
+  <!-- EN: I received counseling about something that's been bothering me. -->
+  <Counselled.stages.counselled_by.description>Tôi đã được khuyên giải về một chuyện khiến tôi bận tâm bấy lâu nay.</Counselled.stages.counselled_by.description>
+  
+  <!-- EN: counselled by {0} -->
+  <Counselled_MoodBoost.stages.counselled_by.label>được {0} khuyên giải</Counselled_MoodBoost.stages.counselled_by.label>
+  <!-- EN: I received counseling from someone. It felt nice to be listened to. -->
+  <Counselled_MoodBoost.stages.counselled_by.description>Tôi đã được ai đó khuyên giải. Thật dễ chịu khi có người lắng nghe mình.</Counselled_MoodBoost.stages.counselled_by.description>
+  
+  <!-- EN: failed to convert {0} -->
+  <FailedConvertAbilityInitiator.stages.failed_to_convert.label>cải đạo {0} thất bại</FailedConvertAbilityInitiator.stages.failed_to_convert.label>
+  <!-- EN: I tried to convert someone and it didn't work out. Awkward. -->
+  <FailedConvertAbilityInitiator.stages.failed_to_convert.description>Tôi đã cố cải đạo cho một người nhưng không thành công. Thật ngại quá đi mất.</FailedConvertAbilityInitiator.stages.failed_to_convert.description>
+  
+  <!-- EN: {0} tried to convert me -->
+  <FailedConvertAbilityRecipient.stages.tried_to_convert_me.label>{0} đã cố cải đạo tôi</FailedConvertAbilityRecipient.stages.tried_to_convert_me.label>
+  <!-- EN: Someone tried to convert me. I wish they'd just leave me alone. -->
+  <FailedConvertAbilityRecipient.stages.tried_to_convert_me.description>Có người đã cố cải đạo tôi. Ước gì họ cứ để yên cho tôi.</FailedConvertAbilityRecipient.stages.tried_to_convert_me.description>
+  
+  <!-- EN: tended by {0} -->
+  <TendedByMedicalSpecialist.stages.tended_by.label>được {0} chăm sóc y tế</TendedByMedicalSpecialist.stages.tended_by.label>
+  <!-- EN: I received medical aid from one who carries the special healer status of my ideoligion. -->
+  <TendedByMedicalSpecialist.stages.tended_by.description>Tôi đã được cứu chữa bởi một người mang danh vị thầy thuốc đặc biệt trong hệ tư tưởng tín ngưỡng của mình.</TendedByMedicalSpecialist.stages.tended_by.description>
+  
+  <!-- EN: will diminished -->
+  <WillDiminished.stages.will_diminished.label>ý chí bị suy giảm</WillDiminished.stages.will_diminished.label>
+  
+</LanguageData>

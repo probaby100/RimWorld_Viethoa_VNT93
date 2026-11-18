@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+<!-- EN: anomaly research -->
+  <AllowAnomalyResearch.label>nghiên cứu dị thường</AllowAnomalyResearch.label>
+  <!-- EN: Allow books with information that advances anomaly research. -->
+  <AllowAnomalyResearch.description>Cho phép những cuốn sách chứa thông tin giúp thúc đẩy nghiên cứu dị thường.</AllowAnomalyResearch.description>
+  
+  <!-- EN: allow unnatural corpses -->
+  <AllowCorpsesUnnatural.label>cho phép thi thể dị thường</AllowCorpsesUnnatural.label>
+  <!-- EN: Allow strange and unnatural dead bodies. -->
+  <AllowCorpsesUnnatural.description>Cho phép những thi thể kỳ lạ và dị thường.</AllowCorpsesUnnatural.description>
+  
+</LanguageData>

@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+<!-- EN: {0} hurls some epithets into the microphone and disconnects. -->
+  <FactionGreetingHostile>{0} buông vài lời thóa mạ vào micro rồi ngắt kết nối.</FactionGreetingHostile>
+  <!-- EN: {0} demands that you make a gesture of goodwill, like bringing gifts to one of {0_possessive} settlements or releasing {0_possessive} faction's prisoners unharmed. Until then, {0_pronoun} is unwilling to talk.\n\nMuttering an insult, {0_pronoun} disconnects. -->
+  <FactionGreetingHostileAppreciative>{0} yêu cầu bạn thể hiện thiện chí, chẳng hạn như mang quà tới một khu định cư {0_possessive} hoặc thả tù nhân thuộc phe {0_possessive} một cách bình an vô sự. Cho đến lúc đó, {0_pronoun} chưa muốn nói chuyện.\n\nLẩm bẩm buông lời lăng mạ, {0_pronoun} ngắt kết nối.</FactionGreetingHostileAppreciative>
+  <!-- EN: {0} greets {NEGOTIATOR_labelShort} and asks what business you want to handle. -->
+  <FactionGreetingWary>{0} chào hỏi {NEGOTIATOR_labelShort} một cách dè chừng và hỏi bạn cần bàn chuyện gì.</FactionGreetingWary>
+  <!-- EN: {0} greets {NEGOTIATOR_labelShort} warmly and asks what {LEADER_pronoun} can do to help you. -->
+  <FactionGreetingWarm>{0} niềm nở chào hỏi {NEGOTIATOR_labelShort} và hỏi xem {LEADER_pronoun} có thể giúp gì cho bạn.</FactionGreetingWarm>
+
+  <!-- EN: won't do {0} -->
+  <WorkTypeDisablesOption>không làm {0}</WorkTypeDisablesOption>
+  <!-- EN: Disconnect -->
+  <Disconnect>Ngắt kết nối</Disconnect>
+
+  <!-- Gift offer -->
+  <!-- EN: Offer gift -->
+  <OfferGift>Tặng quà</OfferGift>
+  <!-- EN: must be ally -->
+  <MustBeAlly>phải là đồng minh</MustBeAlly>
+  <!-- EN: need {0} goodwill -->
+  <NeedGoodwill>cần {0} điểm hảo cảm</NeedGoodwill>
+  <!-- EN: need {0} silver near trade beacons -->
+  <NeedSilverLaunchable>cần {0} bạc gần cột tín hiệu giao thương</NeedSilverLaunchable>
+  <!-- EN: not enough silver -->
+  <NotEnoughSilver>không đủ bạc</NotEnoughSilver>
+  <!-- EN: {0} silver for {1} goodwill -->
+  <SilverForGoodwill>{0} bạc đổi {1} điểm hảo cảm</SilverForGoodwill>
+  <!-- EN: {0} thanks you.\n\n(Goodwill improved by {1}) -->
+  <SilverGiftSent>{0} cảm ơn bạn.\n\n(Điểm hảo cảm tăng thêm {1})</SilverGiftSent>
+
+  <!-- Trade caravan request -->
+  <!-- EN: Request a trade caravan (cost: {0} goodwill) -->
+  <RequestTrader>Yêu cầu đoàn lữ hành giao thương (tốn: {0} điểm hảo cảm)</RequestTrader>
+  <!-- EN: {0} asks what kind of trade caravan you want. -->
+  <ChooseTraderKind>{0} hỏi bạn muốn loại đoàn lữ hành giao thương nào.</ChooseTraderKind>
+  <!-- EN: {0} agrees to send you a trade caravan. It will arrive within a few days. -->
+  <TraderSent>{0} đồng ý cử cho bạn một đoàn lữ hành giao thương. Họ sẽ tới nơi trong vòng vài ngày.</TraderSent>
+  <!-- EN: wait {0} -->
+  <WaitTime>chờ {0}</WaitTime>
+
+  <!-- Orbital trade request -->
+  <!-- EN: Request orbital trader (cost: {0} goodwill) -->
+  <RequestOrbitalTrader>Yêu cầu thương nhân quỹ đạo (tốn: {0} điểm hảo cảm)</RequestOrbitalTrader>
+  <!-- EN: {0} asks what kind of orbital trader you want. -->
+  <ChooseOrbitalTraderKind>{0} hỏi bạn muốn loại thương nhân quỹ đạo nào.</ChooseOrbitalTraderKind>
+  <!-- EN: {0} will ask an orbital trader to visit you. It will arrive within a few hours. -->
+  <OrbitalTraderSent>{0} sẽ đề nghị một thương nhân quỹ đạo ghé thăm bạn. Họ sẽ tới nơi trong vòng vài giờ.</OrbitalTraderSent>
+  
+  <!-- AI core request -->
+  <!-- EN: Request the location of a {0} (cost: {1} silver) -->
+  <RequestAICoreInformation>Yêu cầu vị trí của {0} (tốn: {1} bạc)</RequestAICoreInformation>
+  <!-- EN: {0} sends the requested information and wishes you good luck. -->
+  <RequestAICoreInformationResult>{0} gửi tới thông tin bạn yêu cầu và chúc bạn may mắn.</RequestAICoreInformationResult>
+  <!-- EN: no more locations known -->
+  <NoKnownAICore>không còn biết thêm vị trí nào</NoKnownAICore>  
+  
+  <!-- Military aid request -->
+  <!-- EN: Request immediate military aid (cost: {0} goodwill) -->
+  <RequestMilitaryAid>Yêu cầu chi viện quân sự ngay lập tức (tốn: {0} điểm hảo cảm)</RequestMilitaryAid>
+  <!-- EN: {0} will not help you fight other factions who are not their enemies. This includes some who are currently threatening you, {1}. Do you still want to call for aid? -->
+  <MilitaryAidConfirmMutualEnemy>{0} sẽ không giúp bạn chiến đấu với các phe khác không phải kẻ thù của họ. Điều này bao gồm một số kẻ hiện đang đe dọa bạn, như {1}. Bạn vẫn muốn gọi chi viện chứ?</MilitaryAidConfirmMutualEnemy>
+  <!-- EN: Yes, call them anyway. -->
+  <CallConfirm>Có, cứ gọi họ tới.</CallConfirm>
+  <!-- EN: No, never mind. -->
+  <CallCancel>Không, thôi bỏ đi.</CallCancel>
+  <!-- EN: {0} agrees to send fighters to help you. -->
+  <MilitaryAidSent>{0} đồng ý cử chiến binh tới giúp bạn.</MilitaryAidSent>
+  <!-- EN: {0} apologizes and says they won't be able to arrive in time.\n\n(This faction's technology level is too low for transport pods) -->
+  <CantSendMilitaryAidInTime>{0} xin lỗi và nói rằng họ không thể tới kịp lúc.\n\n(Cấp công nghệ của phe này quá thấp để sử dụng kén vận tải phóng đi)</CantSendMilitaryAidInTime>
+  <!-- EN: hostile visitors present -->
+  <HostileVisitorsPresent>có khách thù địch đang hiện diện</HostileVisitorsPresent>
+
+</LanguageData>

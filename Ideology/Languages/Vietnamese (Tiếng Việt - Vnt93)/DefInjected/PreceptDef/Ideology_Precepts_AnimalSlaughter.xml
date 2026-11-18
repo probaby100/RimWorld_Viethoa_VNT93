@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+<!-- EN: disapproved -->
+  <AnimalSlaughter_Disapproved.label>không tán thành</AnimalSlaughter_Disapproved.label>
+  <!-- EN: To slaughter an animal is an ugly thing. -->
+  <AnimalSlaughter_Disapproved.description>Giết mổ động vật là một việc xấu xa.</AnimalSlaughter_Disapproved.description>
+  <!-- EN: Someone slaughtered an animal -->
+  <AnimalSlaughter_Disapproved.comps.1.description>Có người đã giết mổ một con vật</AnimalSlaughter_Disapproved.comps.1.description>
+
+  <!-- EN: horrible -->
+  <AnimalSlaughter_Horrible.label>kinh khủng</AnimalSlaughter_Horrible.label>
+  <!-- EN: To slaughter an animal is a horrible thing. -->
+  <AnimalSlaughter_Horrible.description>Giết mổ động vật là một việc kinh khủng.</AnimalSlaughter_Horrible.description>
+  <!-- EN: Someone slaughtered an animal -->
+  <AnimalSlaughter_Horrible.comps.1.description>Có người đã giết mổ một con vật</AnimalSlaughter_Horrible.comps.1.description>
+
+  <!-- EN: prohibited -->
+  <AnimalSlaughter_Prohibited.label>cấm đoán</AnimalSlaughter_Prohibited.label>
+  <!-- EN: Slaughtering animals is absolutely prohibited. -->
+  <AnimalSlaughter_Prohibited.description>Nghiêm cấm tuyệt đối việc giết mổ động vật.</AnimalSlaughter_Prohibited.description>
+  <!-- EN: Someone slaughtered an animal -->
+  <AnimalSlaughter_Prohibited.comps.1.description>Có người đã giết mổ một con vật</AnimalSlaughter_Prohibited.comps.1.description>
+  <!-- EN: Slaughter animal -->
+  <AnimalSlaughter_Prohibited.comps.2.description>Giết mổ động vật</AnimalSlaughter_Prohibited.comps.2.description>
+  
+</LanguageData>
