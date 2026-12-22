@@ -204,7 +204,7 @@
   
   <Smithing.label>Rèn Đúc</Smithing.label>
   <!-- EN: Create weapons and tools from raw materials, either as a blacksmith or by machining. Also repair mechanoids, if the colonist is a mechanitor. -->
-  <Smithing.description>Chế tạo vũ khí và công cụ từ nguyên liệu thô, bằng cách rèn hoặc gia công cơ khí. Cũng sửa chữa robot cơ giới, nếu dân thuộc địa là người điều khiển robot cơ giới.</Smithing.description>
+  <Smithing.description>Chế tạo vũ khí và công cụ từ nguyên liệu thô, bằng cách rèn hoặc gia công cơ khí. Cũng sửa chữa các cỗ máy cơ giới, nếu dân thuộc địa là người điều khiển robot cơ giới.</Smithing.description>
   <!-- EN: smithing -->
   <Smithing.gerundLabel>rèn đúc</Smithing.gerundLabel>
   <!-- EN: smith -->

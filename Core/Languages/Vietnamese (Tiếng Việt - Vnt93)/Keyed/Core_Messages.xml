@@ -340,38 +340,38 @@
   <MessageRescueeDidntJoin>[PAWN_nameDef] đã bình phục và quyết định rời đi.</MessageRescueeDidntJoin>
   
   <!-- EN: Some transport pods are unreachable. -->
-  <MessageTransporterUnreachable>Một số kén vận tải phóng đi không thể tiếp cận được.</MessageTransporterUnreachable>
+  <MessageTransporterUnreachable>Một số kén vận tải không thể tiếp cận được.</MessageTransporterUnreachable>
   <!-- EN: All pod launchers connected to the selected transport pods must be adjacent. -->
-  <MessageTransportersNotAdjacent>Tất cả bệ phóng kén vận tải nối với các kén vận tải phóng đi đang chọn đều phải nằm kề nhau.</MessageTransportersNotAdjacent>
+  <MessageTransportersNotAdjacent>Tất cả bệ phóng kén vận tải nối với các kén vận tải đang chọn đều phải nằm kề nhau.</MessageTransportersNotAdjacent>
   
   <!-- EN: The loading process has been canceled because one of the transport pods has been destroyed. -->
-  <MessageTransportersLoadCanceled_TransporterDestroyed>Quá trình chất hàng đã bị hủy vì một kén vận tải phóng đi đã bị phá hủy.</MessageTransportersLoadCanceled_TransporterDestroyed>
+  <MessageTransportersLoadCanceled_TransporterDestroyed>Quá trình chất hàng đã bị hủy vì một kén vận tải đã bị phá hủy.</MessageTransportersLoadCanceled_TransporterDestroyed>
   <!-- EN: The loading process has been canceled because the shuttle has been destroyed. -->
   <MessageTransporterSingleLoadCanceled_TransporterDestroyed>Quá trình chất hàng đã bị hủy vì tàu con thoi đã bị phá hủy.</MessageTransporterSingleLoadCanceled_TransporterDestroyed>
   <!-- EN: The loading process has been canceled because one of the pod launchers has been destroyed. -->
   <MessageTransportersLoadCanceled_FuelingPortGiverDeSpawned>Quá trình chất hàng đã bị hủy vì một bệ phóng kén vận tải đã bị phá hủy.</MessageTransportersLoadCanceled_FuelingPortGiverDeSpawned>
   
   <!-- EN: Assigned items and people will now be loaded into the transport pods. -->
-  <MessageTransportersLoadingProcessStarted>Những người và vật phẩm được chỉ định giờ sẽ được đưa lên các kén vận tải phóng đi.</MessageTransportersLoadingProcessStarted>
+  <MessageTransportersLoadingProcessStarted>Những người và vật phẩm được chỉ định giờ sẽ được đưa lên các kén vận tải.</MessageTransportersLoadingProcessStarted>
   <!-- EN: Assigned items and people will now be loaded into the transport pod. -->
-  <MessageTransporterSingleLoadingProcessStarted>Những người và vật phẩm được chỉ định giờ sẽ được đưa lên kén vận tải phóng đi.</MessageTransporterSingleLoadingProcessStarted>
+  <MessageTransporterSingleLoadingProcessStarted>Những người và vật phẩm được chỉ định giờ sẽ được đưa lên kén vận tải.</MessageTransporterSingleLoadingProcessStarted>
   <!-- EN: Assigned items and people will now be loaded into the shuttle. -->
   <MessageShuttleLoadingProcessStarted>Những người và vật phẩm được chỉ định giờ sẽ được đưa lên tàu con thoi.</MessageShuttleLoadingProcessStarted>
 
   <!-- EN: Your transport pods have arrived. -->
-  <MessageTransportPodsArrived>Các kén vận tải phóng đi của bạn đã tới nơi.</MessageTransportPodsArrived>
+  <MessageTransportPodsArrived>Các kén vận tải của bạn đã tới nơi.</MessageTransportPodsArrived>
   <!-- EN: Your transport pods have arrived, but since there were no colonists inside, the contents are lost. -->
-  <MessageTransportPodsArrivedAndLost>Các kén vận tải phóng đi của bạn đã tới nơi, nhưng vì không có dân thuộc địa nào bên trong nên mọi thứ bên trong đều đã mất hết.</MessageTransportPodsArrivedAndLost>
+  <MessageTransportPodsArrivedAndLost>Các kén vận tải của bạn đã tới nơi, nhưng vì không có dân thuộc địa nào bên trong nên mọi thứ bên trong đều đã mất hết.</MessageTransportPodsArrivedAndLost>
   <!-- EN: Your transport pods have arrived. The contents have been added to {0}. -->
-  <MessageTransportPodsArrivedAndAddedToCaravan>Các kén vận tải phóng đi của bạn đã tới nơi. Mọi người và hàng hóa bên trong đã được nhập vào {0}.</MessageTransportPodsArrivedAndAddedToCaravan>
+  <MessageTransportPodsArrivedAndAddedToCaravan>Các kén vận tải của bạn đã tới nơi. Mọi người và hàng hóa bên trong đã được nhập vào {0}.</MessageTransportPodsArrivedAndAddedToCaravan>
   
   <!-- EN: Transport pod loading complete. Launch when ready. -->
-  <MessageFinishedLoadingTransporters>Đã chất xong hàng lên kén vận tải phóng đi. Có thể phóng ngay khi sẵn sàng.</MessageFinishedLoadingTransporters>
+  <MessageFinishedLoadingTransporters>Đã chất xong hàng lên kén vận tải. Có thể phóng ngay khi sẵn sàng.</MessageFinishedLoadingTransporters>
   <!-- EN: {SHUTTLE_label} is loaded with required cargo and can launch when ready. -->
   <MessageFinishedLoadingShuttle>{SHUTTLE_label} đã được chất đủ số hàng hóa yêu cầu và có thể cất cánh ngay khi sẵn sàng.</MessageFinishedLoadingShuttle>
 
   <!-- EN: Your {1} can't finish loading the transport pods because some items or people became unavailable ({2_labelShort}). -->
-  <MessageCantLoadMoreIntoTransporters>{1} của bạn không thể hoàn tất việc chất hàng lên các kén vận tải phóng đi vì một số người hoặc vật phẩm không còn khả dụng ({2_labelShort}).</MessageCantLoadMoreIntoTransporters>
+  <MessageCantLoadMoreIntoTransporters>{1} của bạn không thể hoàn tất việc chất hàng lên các kén vận tải vì một số người hoặc vật phẩm không còn khả dụng ({2_labelShort}).</MessageCantLoadMoreIntoTransporters>
   <!-- EN: Your {1} can't finish loading the shuttle because some items or people became unavailable ({2_labelShort}). -->
   <MessageCantLoadMoreIntoShuttle>{1} của bạn không thể hoàn tất việc chất hàng lên tàu con thoi vì một số người hoặc vật phẩm không còn khả dụng ({2_labelShort}).</MessageCantLoadMoreIntoShuttle>
   <!-- EN: Your {1} can't finish entering the {0} because some items or people became unavailable ({2_labelShort}). -->
@@ -382,7 +382,7 @@
   <!-- EN: {OBJECT_labelCap} is not a valid destination. -->
   <MessageWorldObjectIsInvalid>{OBJECT_labelCap} không phải là điểm đến hợp lệ.</MessageWorldObjectIsInvalid>
   <!-- EN: Each pod launcher would need at least {0}x chemfuel to send transport pods that far. -->
-  <MessageTransportPodsDestinationIsTooFar>Mỗi bệ phóng kén vận tải sẽ cần ít nhất {0}x nhiên liệu hóa học để đưa kén vận tải phóng đi xa tới mức đó.</MessageTransportPodsDestinationIsTooFar>
+  <MessageTransportPodsDestinationIsTooFar>Mỗi bệ phóng kén vận tải sẽ cần ít nhất {0}x nhiên liệu hóa học để phóng kén vận tải đi xa tới mức đó.</MessageTransportPodsDestinationIsTooFar>
   
   <!-- EN: The caravan has been reformed. -->
   <MessageReformedCaravan>Đoàn lữ hành đã được tập hợp lại.</MessageReformedCaravan>
@@ -620,7 +620,7 @@
   <MessageEnterCooldownBlocksEntering>Quá nguy hiểm để quay lại trong vòng {0}.</MessageEnterCooldownBlocksEntering>
 
   <!-- EN: {0_labelShort} can now freely use "{1}". -->
-  <MessagePermitCooldownFinished>{0_labelShort} giờ đây có thể tự do sử dụng "{1}".</MessagePermitCooldownFinished>
+  <MessagePermitCooldownFinished>{0_labelShort} giờ đây có thể sử dụng miễn phí "{1}".</MessagePermitCooldownFinished>
 
   <!-- EN: {PREDATOR} is hunting {PREY_definite} ({PREY_kindBase}) for food! -->
   <MessagePredatorHuntingPlayerAnimal>{PREDATOR} đang săn đuổi {PREY_definite} ({PREY_kindBase}) để ăn thịt!</MessagePredatorHuntingPlayerAnimal>
@@ -849,9 +849,9 @@
   <MessageLodgersCantFarskip>Không thể dịch chuyển: Người tị nạn</MessageLodgersCantFarskip>
   
   <!-- EN: {HACKER_nameDef}'s hacking has been detected. {HACKER_pronoun} has been locked out for {DURATION}. -->
-  <MessageHackerLockedOut>Hành vi xâm nhập của {HACKER_nameDef} đã bị phát hiện. Hiện tại, {HACKER_pronoun} đã bị khóa ngoài trong {DURATION}.</MessageHackerLockedOut>
+  <MessageHackerLockedOut>Hành vi xâm nhập của {HACKER_nameDef} đã bị phát hiện. Hiện tại, {HACKER_pronoun} đã bị khóa quyền truy cập trong {DURATION}.</MessageHackerLockedOut>
   <!-- EN: {HACKER_nameDef}'s hacking has been detected. {HACKER_pronoun} has been locked out permanently. -->
-  <MessageHackerLockedOutPermanently>Hành vi xâm nhập của {HACKER_nameDef} đã bị phát hiện. Hiện tại, {HACKER_pronoun} đã bị khóa ngoài vĩnh viễn.</MessageHackerLockedOutPermanently>
+  <MessageHackerLockedOutPermanently>Hành vi xâm nhập của {HACKER_nameDef} đã bị phát hiện. Hiện tại, {HACKER_pronoun} đã bị khóa quyền truy cập vĩnh viễn.</MessageHackerLockedOutPermanently>
   <!-- EN: {0_labelShort} can be hacked again. -->
   <MessageHackableUnlocked>{0_labelShort} có thể được xâm nhập lại.</MessageHackableUnlocked>
 

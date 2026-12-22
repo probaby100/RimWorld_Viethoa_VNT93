@@ -38,9 +38,9 @@
   <!-- EN: Golden cube study complete -->
   <GoldenCube.comps.CompStudyUnlocks.studyNotes.1.label>Hoàn thành nghiên cứu khối lập phương vàng</GoldenCube.comps.CompStudyUnlocks.studyNotes.1.label>
   <!-- EN: {PAWN_nameDef}'s investigation of the golden cube has revealed that it can be deactivated using an archotech shard. Doing so will destroy the cube, breaking its psychic hold over your colonists.\n\nHowever, the psychic whiplash from the cube's destruction will send any cube-interested people into a berserk rage. Those in caravans will abandon your colony entirely.\n\nSelect the golden cube to deactivate it. -->
-  <GoldenCube.comps.CompStudyUnlocks.studyNotes.1.text>Cuộc điều tra của {PAWN_nameDef} về khối lập phương vàng đã phát hiện rằng có thể vô hiệu hóa nó bằng một mảnh Archotech. Làm vậy sẽ phá hủy khối lập phương và giải trừ sự chi phối tâm linh của nó lên dân thuộc địa của bạn.\n\nTuy nhiên, đòn phản chấn tâm linh khi phá hủy khối lập phương sẽ đẩy bất kỳ ai đang bị nó thu hút vào cơn cuồng loạn. Những người đang ở trong các đoàn lữ hành sẽ từ bỏ khu thuộc địa của bạn hoàn toàn.\n\nHãy chọn khối lập phương vàng để vô hiệu hóa nó.</GoldenCube.comps.CompStudyUnlocks.studyNotes.1.text>
+  <GoldenCube.comps.CompStudyUnlocks.studyNotes.1.text>Cuộc điều tra của {PAWN_nameDef} về khối lập phương vàng đã phát hiện rằng có thể vô hiệu hóa nó bằng một mảnh vỡ hắc ám Archotech. Làm vậy sẽ phá hủy khối lập phương và giải trừ sự chi phối tâm linh của nó lên dân thuộc địa của bạn.\n\nTuy nhiên, đòn phản chấn tâm linh khi phá hủy khối lập phương sẽ đẩy bất kỳ ai đang bị nó thu hút vào cơn cuồng loạn. Những người đang ở trong các đoàn lữ hành sẽ từ bỏ khu thuộc địa của bạn hoàn toàn.\n\nHãy chọn khối lập phương vàng để vô hiệu hóa nó.</GoldenCube.comps.CompStudyUnlocks.studyNotes.1.text>
   <!-- EN: Destroy the golden cube, breaking its psychic hold. This will cause any cube-interested people to enter a temporary berserk rage. If they're in a caravan, they will be permanently lost.\n\nRequires 1 shard. -->
-  <GoldenCube.comps.CompGoldenCube.activateDescString>Phá hủy khối lập phương vàng, giải trừ sự chi phối tâm linh của nó. Việc này sẽ khiến bất kỳ ai đang bị khối lập phương thu hút rơi vào cơn cuồng loạn tạm thời. Nếu họ đang ở trong một đoàn lữ hành, họ sẽ mất tích vĩnh viễn.\n\nCần 1 mảnh vỡ.</GoldenCube.comps.CompGoldenCube.activateDescString>
+  <GoldenCube.comps.CompGoldenCube.activateDescString>Phá hủy khối lập phương vàng, giải trừ sự chi phối tâm linh của nó. Việc này sẽ khiến bất kỳ ai đang bị khối lập phương thu hút rơi vào cơn cuồng loạn tạm thời. Nếu họ đang ở trong một đoàn lữ hành, họ sẽ mất tích vĩnh viễn.\n\nCần 1 mảnh vỡ hắc ám.</GoldenCube.comps.CompGoldenCube.activateDescString>
   <!-- EN: Deactivate golden cube -->
   <GoldenCube.comps.CompGoldenCube.activateLabelString>Vô hiệu hóa khối lập phương vàng</GoldenCube.comps.CompGoldenCube.activateLabelString>
   <!-- EN: deactivating {0}: {1}s -->
@@ -51,9 +51,6 @@
   <GoldenCube.comps.CompGoldenCube.guiLabelString>Chọn người thực hiện vô hiệu hóa thứ này.</GoldenCube.comps.CompGoldenCube.guiLabelString>
   <!-- EN: deactivate -->
   <GoldenCube.comps.CompGoldenCube.jobString>vô hiệu hóa</GoldenCube.comps.CompGoldenCube.jobString>
-  <GoldenCube.comps.CompGoldenCube.letterDeactivatedAppend>Những người sau đây đã hồi phục khỏi sự chi phối tâm linh của khối lập phương:</GoldenCube.comps.CompGoldenCube.letterDeactivatedAppend>
-  <GoldenCube.comps.CompGoldenCube.letterDeactivatedDesc>{PAWN_nameDef} đã vô hiệu hóa khối lập phương vàng. Mất đi sức mạnh thôi thúc ban đầu, khối lập phương đã tan rã thành một đống vàng nhỏ.</GoldenCube.comps.CompGoldenCube.letterDeactivatedDesc>
-  <GoldenCube.comps.CompGoldenCube.letterDeactivatedLabel>Khối lập phương vàng đã bị vô hiệu hóa</GoldenCube.comps.CompGoldenCube.letterDeactivatedLabel>
 
   <!-- EN: gray flesh sample -->
   <GrayFleshSample.label>mẫu thịt xám</GrayFleshSample.label>
@@ -131,7 +128,7 @@
   <!-- EN: Smash {0_label} -->
   <RevenantSpine.comps.CompUsable.useLabel>Đập nát {0_label}</RevenantSpine.comps.CompUsable.useLabel>
   <!-- EN: {PAWN_nameDef} smashed the revenant spine. It dissolved to reveal a shard of dark archotechnology. -->
-  <RevenantSpine.comps.CompUsable.useMessage>{PAWN_nameDef} đã đập nát xương sống bóng ma thôi miên. Nó tan rã và để lộ ra một mảnh công nghệ Archotech hắc ám.</RevenantSpine.comps.CompUsable.useMessage>
+  <RevenantSpine.comps.CompUsable.useMessage>{PAWN_nameDef} đã đập nát xương sống bóng ma thôi miên. Nó tan rã và để lộ ra một mảnh vỡ hắc ám của công nghệ Archotech.</RevenantSpine.comps.CompUsable.useMessage>
   <!-- EN: Smash the revenant spine to prevent it reforming into a new revenant. -->
   <RevenantSpine.comps.CompRevenantSpine.activateDescString>Đập nát xương sống bóng ma thôi miên để ngăn nó tái sinh thành một con bóng ma thôi miên mới.</RevenantSpine.comps.CompRevenantSpine.activateDescString>
   <!-- EN: Smash... -->
@@ -142,8 +139,8 @@
   <RevenantSpine.comps.CompRevenantSpine.guiLabelString>Chọn người thực hiện</RevenantSpine.comps.CompRevenantSpine.guiLabelString>
 
   <!-- EN: shard -->
-  <Shard.label>mảnh vỡ</Shard.label>
+  <Shard.label>mảnh vỡ hắc ám</Shard.label>
   <!-- EN: A scavenged fragment of dark archotechnology. Originally created by a hyperintelligent archotech mind, this shard is packed with technology beyond human comprehension. It is capable of manipulating psychic flows, inducing archotech influences and more esoteric outcomes. While it is useless by itself, it can be built into devices that harness its power to produce exotic effects. -->
-  <Shard.description>Một mảnh vỡ công nghệ Archotech hắc ám thu nhặt được. Vốn được chế tạo bởi một trí tuệ siêu việt Archotech, mảnh vỡ này chứa đựng công nghệ vượt xa tầm hiểu biết của nhân loại. Nó có khả năng thao túng các luồng tâm linh, kích hoạt những ảnh hưởng Archotech và nhiều hệ quả huyền bí khác. Dù tự thân nó không dùng được vào việc gì, nhưng nó có thể được lắp vào các thiết bị để khai thác nguồn sức mạnh ấy nhằm tạo ra những hiệu ứng kỳ dị.</Shard.description>
+  <Shard.description>Một mảnh vỡ hắc ám của công nghệ Archotech thu nhặt được. Vốn được chế tạo bởi một trí tuệ siêu việt Archotech, mảnh vỡ hắc ám này chứa đựng công nghệ vượt xa tầm hiểu biết của nhân loại. Nó có khả năng thao túng các luồng tâm linh, kích hoạt những ảnh hưởng Archotech và nhiều hệ quả huyền bí khác. Dù tự thân nó không dùng được vào việc gì, nhưng nó có thể được lắp vào các thiết bị để khai thác nguồn sức mạnh ấy nhằm tạo ra những hiệu ứng kỳ dị.</Shard.description>
   
 </LanguageData>

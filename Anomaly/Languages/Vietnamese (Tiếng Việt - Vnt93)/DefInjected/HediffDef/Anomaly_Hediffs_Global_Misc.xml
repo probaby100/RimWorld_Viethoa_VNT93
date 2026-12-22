@@ -301,14 +301,14 @@
   <Regeneration.stages.impossible.label>phi thường</Regeneration.stages.impossible.label>
   
   <!-- EN: revenant hypnosis -->
-  <RevenantHypnosis.label>thôi miên của bóng ma thôi miên</RevenantHypnosis.label>
+  <RevenantHypnosis.label>thôi miên của Revenant</RevenantHypnosis.label>
   <!-- EN: This person has been hypnotized by a revenant and remains linked to it. They ramble about nightmarish creatures while their unblinking eyes stare at invisible horrors.\n\nAfter hypnotizing a victim, the revenant will hibernate somewhere on the same map as its victim.\n\nKilling the revenant will end the hypnosis. A hidden revenant can be revealed by disruptor flares, explosives, EMP, firefoam, or fire. -->
-  <RevenantHypnosis.description>Người này đã bị một bóng ma thôi miên khống chế và vẫn còn duy trì liên kết với nó. Họ lẩm bẩm không ngừng về những sinh vật ác mộng trong khi đôi mắt mở trừng trừng không chớp nhìn vào những nỗi kinh hoàng vô hình.\n\nSau khi thôi miên nạn nhân, bóng ma thôi miên sẽ tìm một nơi nào đó trên cùng bản đồ với nạn nhân để ngủ đông.\n\nTiêu diệt bóng ma thôi miên sẽ chấm dứt trạng thái thôi miên. Một bóng ma thôi miên đang ẩn thân có thể bị lộ diện bằng pháo sáng gây nhiễu, chất nổ, xung EMP, bọt dập lửa hoặc lửa.</RevenantHypnosis.description>
+  <RevenantHypnosis.description>Người này đã bị một bóng ma thôi miên khống chế và vẫn còn duy trì liên kết với nó. Họ lẩm bẩm không ngừng về những sinh vật ác mộng trong khi đôi mắt mở trừng trừng không chớp nhìn vào những nỗi kinh hoàng vô hình.\n\nSau khi thôi miên nạn nhân, bóng ma thôi miên sẽ tìm một nơi nào đó trên cùng bản đồ với nạn nhân để ngủ đông.\n\nTiêu diệt bóng ma thôi miên sẽ chấm dứt trạng thái thôi miên. Một bóng ma thôi miên đang ẩn thân có thể bị lộ diện bằng pháo sáng xung nhiễu, chất nổ, xung EMP, bọt chữa cháy hoặc lửa.</RevenantHypnosis.description>
   
   <!-- EN: shard holder -->
-  <ShardHolder.label>vật mang mảnh vỡ</ShardHolder.label>
+  <ShardHolder.label>vật mang mảnh vỡ hắc ám</ShardHolder.label>
   <!-- EN: This creature will drop a shard when defeated. This text is visible in dev mode only. -->
-  <ShardHolder.description>Sinh vật này sẽ làm rơi một mảnh vỡ khi bị đánh bại. Dòng chữ này chỉ hiển thị trong chế độ nhà phát triển.</ShardHolder.description>
+  <ShardHolder.description>Sinh vật này sẽ làm rơi một mảnh vỡ hắc ám khi bị đánh bại. Dòng chữ này chỉ hiển thị trong chế độ nhà phát triển.</ShardHolder.description>
   
   <!-- EN: sleep suppression -->
   <SleepSuppression.label>ức chế giấc ngủ</SleepSuppression.label>

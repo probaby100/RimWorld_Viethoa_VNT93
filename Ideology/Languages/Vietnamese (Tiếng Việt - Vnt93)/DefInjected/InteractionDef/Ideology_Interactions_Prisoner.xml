@@ -99,9 +99,9 @@
     <li>disillusionment->sẽ không thể sống sót chỉ bằng sức riêng [RECIPIENT_possessive]</li>
     <li>disillusionment->không còn lựa chọn nào khác ngoài việc đầu hàng</li>
     <li>givein->chịu khuất phục trước</li>
-    <li>givein->giao nộp bản thân [RECIPIENT_objective] cho</li>
-    <li>givein->đầu hàng chính bản thân [RECIPIENT_objective] trước</li>
-    <li>givein->đặt bản thân [RECIPIENT_objective] dưới quyền của</li>
+    <li>givein->đem bản thân [RECIPIENT_objective] quy hàng trước</li>
+    <li>givein->buông xuôi chính [RECIPIENT_objective] để đầu hàng</li>
+    <li>givein->đặt bản thân [RECIPIENT_objective] dưới quyền quản lý của</li>
   </ReduceWill.logRulesInitiator.rulesStrings>
   
 </LanguageData>

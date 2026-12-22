@@ -39,7 +39,7 @@
   <HarbingerTreeProvoked.letterText>Một cây ăn xác vừa đâm chồi ở gần đây. Loài cây xù xì gân guốc này mọc lớp vỏ ngoài tựa như thịt sống, và có thể ăn xác chết lẫn thịt sống đặt gần đó. Nếu được nuôi dưỡng đầy đủ, rặng cây sẽ tiếp tục sinh sôi.\n\nTrong một truyền thuyết bộ lạc, những cái cây này là sứ giả của một vị thần vô hình cai quản đại dương đen thẳm vô tận. Truyền thuyết ấy khép lại khi vị thần vô hình trỗi dậy từ mặt nước và xé toạc bầu trời.</HarbingerTreeProvoked.letterText>
 
   <!-- EN: metalhorror implantation -->
-  <MetalhorrorImplantation.label>ký sinh quái vật kim loại ký sinh</MetalhorrorImplantation.label>
+  <MetalhorrorImplantation.label>cấy mầm quái vật kim loại ký sinh</MetalhorrorImplantation.label>
 
   <!-- EN: mysterious cargo cube -->
   <MysteriousCargoCube.label>kiện hàng bí ẩn chứa khối lập phương</MysteriousCargoCube.label>
@@ -55,7 +55,7 @@
   <!-- EN: Nociosphere -->
   <Nociosphere.letterLabel>Khối cầu đau đớn</Nociosphere.letterLabel>
   <!-- EN: A strange metallic sphere has appeared. It hurts to be near it.\n\nYou could attack it, though you're not sure how it might defend itself. Or, you could capture it using a holding platform and learn to make use of its power.\n\nIt seems quiet for now, but it is gaining energy over time. You can suppress the sphere when it is captured to a holding platform, reducing its energy. -->
-  <Nociosphere.letterText>Một khối cầu kim loại kỳ lạ vừa xuất hiện. Chỉ cần lại gần nó thôi cũng đủ khiến người ta đau đớn.\n\nBạn có thể tấn công nó, dù chẳng rõ nó sẽ tự vệ bằng cách nào. Hoặc bạn có thể bắt giữ nó bằng bệ giam giữ thực thể rồi tìm cách khai thác sức mạnh của nó.\n\nHiện tại nó có vẻ khá yên ắng, nhưng nó đang tích tụ năng lượng theo thời gian. Bạn có thể trấn áp khối cầu sau khi đã bắt giữ nó lên bệ giam giữ thực thể để làm giảm mức năng lượng của nó.</Nociosphere.letterText>
+  <Nociosphere.letterText>Một khối cầu kim loại kỳ lạ vừa xuất hiện. Chỉ cần lại gần nó thôi cũng đủ khiến người ta đau đớn.\n\nBạn có thể tấn công nó, dù chẳng rõ nó sẽ tự vệ bằng cách nào. Hoặc bạn có thể bắt giữ nó bằng bệ giam giữ thực thể rồi tìm cách khai thác sức mạnh của nó.\n\nHiện tại nó có vẻ khá yên ắng, nhưng nó đang tích tụ năng lượng theo thời gian. Bạn có thể chế ngự khối cầu sau khi đã bắt giữ nó lên bệ giam giữ thực thể để làm giảm mức năng lượng của nó.</Nociosphere.letterText>
 
   <!-- EN: pit gate -->
   <PitGate.label>cổng vực sâu</PitGate.label>
@@ -69,7 +69,7 @@
   <!-- EN: Revenant spine humming -->
   <RevenantEmergence.letterLabel>Xương sống bóng ma thôi miên phát tiếng ngân</RevenantEmergence.letterLabel>
   <!-- EN: The revenant spine is becoming more active and emitting an ominous hum. Destroy it or restrain it on a holding platform before it's too late. -->
-  <RevenantEmergence.letterText>Đốt xương sống của bóng ma thôi miên đang trở nên hiếu động hơn và phát ra tiếng ngân rờn rợn đầy điềm gở. Hãy tiêu hủy nó hoặc khống chế nó trên một bệ giam giữ thực thể trước khi quá muộn.</RevenantEmergence.letterText>
+  <RevenantEmergence.letterText>Xương sống của bóng ma thôi miên đang hoạt động mạnh hơn và phát ra tiếng ngân rờn rợn đầy điềm gở. Hãy tiêu hủy nó hoặc khống chế nó trên một bệ giam giữ thực thể trước khi quá muộn.</RevenantEmergence.letterText>
 
   <!-- EN: unnatural corpse arrival -->
   <UnnaturalCorpseArrival.label>thi thể dị thường xuất hiện</UnnaturalCorpseArrival.label>
@@ -82,20 +82,20 @@
   <!-- EN: Warped obelisk -->
   <WarpedObelisk_Abductor.letterLabel>Trụ tâm linh biến dạng</WarpedObelisk_Abductor.letterLabel>
   <!-- EN: A mysterious obelisk has crashed nearby.\n\nThe obelisk hums with putrid psychic energy, gradually intensifying as it approaches some dangerous limit. You can send colonists to suppress the obelisk to prevent it from activating.\n\nYou can also mark the obelisk for study to try to learn its purpose and perhaps make use of it.\n\nYou can always attack the obelisk to destroy it, but doing so may unleash unnatural and dangerous phenomena. -->
-  <WarpedObelisk_Abductor.letterText>Một khối trụ tâm linh bí ẩn vừa lao xuống gần đây.\n\nKhối trụ tâm linh ngân vang thứ năng lượng tâm linh thối rữa, dần tăng cường độ khi tiến sát tới một giới hạn nguy hiểm nào đó. Bạn có thể cử dân thuộc địa ra trấn áp khối trụ tâm linh để ngăn nó kích hoạt.\n\nBạn cũng có thể đánh dấu khối trụ tâm linh để nghiên cứu nhằm tìm hiểu mục đích của nó và biết đâu có thể tận dụng nó.\n\nBạn luôn có thể tấn công để phá hủy khối trụ tâm linh, nhưng làm vậy có thể giải phóng ra những hiện tượng dị thường và đầy nguy hiểm.</WarpedObelisk_Abductor.letterText>
+  <WarpedObelisk_Abductor.letterText>Một khối trụ tâm linh bí ẩn vừa lao xuống gần đây.\n\nKhối trụ tâm linh ngân vang thứ năng lượng tâm linh thối rữa, dần tăng cường độ khi tiến sát tới một giới hạn nguy hiểm nào đó. Bạn có thể cử dân thuộc địa ra chế ngự khối trụ tâm linh để ngăn nó kích hoạt.\n\nBạn cũng có thể đánh dấu khối trụ tâm linh để nghiên cứu nhằm tìm hiểu mục đích của nó và biết đâu có thể tận dụng nó.\n\nBạn luôn có thể tấn công để phá hủy khối trụ tâm linh, nhưng làm vậy có thể giải phóng ra những hiện tượng dị thường và đầy nguy hiểm.</WarpedObelisk_Abductor.letterText>
 
   <!-- EN: corrupted obelisk -->
   <WarpedObelisk_Duplicator.label>trụ tâm linh tha hóa</WarpedObelisk_Duplicator.label>
   <!-- EN: Corrupted obelisk -->
   <WarpedObelisk_Duplicator.letterLabel>Trụ tâm linh tha hóa</WarpedObelisk_Duplicator.letterLabel>
   <!-- EN: A mysterious obelisk has crashed nearby.\n\nThe obelisk hums with putrid psychic energy, gradually intensifying as it approaches some dangerous limit. You can send colonists to suppress the obelisk to prevent it from activating.\n\nYou can also mark the obelisk for study to try to learn its purpose and perhaps make use of it.\n\nYou can always attack the obelisk to destroy it, but doing so may unleash unnatural and dangerous phenomena. -->
-  <WarpedObelisk_Duplicator.letterText>Một khối trụ tâm linh bí ẩn vừa lao xuống gần đây.\n\nKhối trụ tâm linh ngân vang thứ năng lượng tâm linh thối rữa, dần tăng cường độ khi tiến sát tới một giới hạn nguy hiểm nào đó. Bạn có thể cử dân thuộc địa ra trấn áp khối trụ tâm linh để ngăn nó kích hoạt.\n\nBạn cũng có thể đánh dấu khối trụ tâm linh để nghiên cứu nhằm tìm hiểu mục đích của nó và biết đâu có thể tận dụng nó.\n\nBạn luôn có thể tấn công để phá hủy khối trụ tâm linh, nhưng làm vậy có thể giải phóng ra những hiện tượng dị thường và đầy nguy hiểm.</WarpedObelisk_Duplicator.letterText>
+  <WarpedObelisk_Duplicator.letterText>Một khối trụ tâm linh bí ẩn vừa lao xuống gần đây.\n\nKhối trụ tâm linh ngân vang thứ năng lượng tâm linh thối rữa, dần tăng cường độ khi tiến sát tới một giới hạn nguy hiểm nào đó. Bạn có thể cử dân thuộc địa ra chế ngự khối trụ tâm linh để ngăn nó kích hoạt.\n\nBạn cũng có thể đánh dấu khối trụ tâm linh để nghiên cứu nhằm tìm hiểu mục đích của nó và biết đâu có thể tận dụng nó.\n\nBạn luôn có thể tấn công để phá hủy khối trụ tâm linh, nhưng làm vậy có thể giải phóng ra những hiện tượng dị thường và đầy nguy hiểm.</WarpedObelisk_Duplicator.letterText>
 
   <!-- EN: twisted obelisk -->
   <WarpedObelisk_Mutator.label>trụ tâm linh vặn xoắn</WarpedObelisk_Mutator.label>
   <!-- EN: Twisted obelisk -->
   <WarpedObelisk_Mutator.letterLabel>Trụ tâm linh vặn xoắn</WarpedObelisk_Mutator.letterLabel>
   <!-- EN: A mysterious obelisk has crashed nearby.\n\nThe obelisk hums with putrid psychic energy, gradually intensifying as it approaches some dangerous limit. You can send colonists to suppress the obelisk to prevent it from activating.\n\nYou can also mark the obelisk for study to try to learn its purpose and perhaps make use of it.\n\nYou can always attack the obelisk to destroy it, but doing so may unleash unnatural and dangerous phenomena. -->
-  <WarpedObelisk_Mutator.letterText>Một khối trụ tâm linh bí ẩn vừa lao xuống gần đây.\n\nKhối trụ tâm linh ngân vang thứ năng lượng tâm linh thối rữa, dần tăng cường độ khi tiến sát tới một giới hạn nguy hiểm nào đó. Bạn có thể cử dân thuộc địa ra trấn áp khối trụ tâm linh để ngăn nó kích hoạt.\n\nBạn cũng có thể đánh dấu khối trụ tâm linh để nghiên cứu nhằm tìm hiểu mục đích của nó và biết đâu có thể tận dụng nó.\n\nBạn luôn có thể tấn công để phá hủy khối trụ tâm linh, nhưng làm vậy có thể giải phóng ra những hiện tượng dị thường và đầy nguy hiểm.</WarpedObelisk_Mutator.letterText>
+  <WarpedObelisk_Mutator.letterText>Một khối trụ tâm linh bí ẩn vừa lao xuống gần đây.\n\nKhối trụ tâm linh ngân vang thứ năng lượng tâm linh thối rữa, dần tăng cường độ khi tiến sát tới một giới hạn nguy hiểm nào đó. Bạn có thể cử dân thuộc địa ra chế ngự khối trụ tâm linh để ngăn nó kích hoạt.\n\nBạn cũng có thể đánh dấu khối trụ tâm linh để nghiên cứu nhằm tìm hiểu mục đích của nó và biết đâu có thể tận dụng nó.\n\nBạn luôn có thể tấn công để phá hủy khối trụ tâm linh, nhưng làm vậy có thể giải phóng ra những hiện tượng dị thường và đầy nguy hiểm.</WarpedObelisk_Mutator.letterText>
   
 </LanguageData>

@@ -7,7 +7,7 @@
   <!-- EN: Disable children -->
   <Difficulty_NoBabiesOrChildren_Label>Tắt trẻ em</Difficulty_NoBabiesOrChildren_Label>
   <!-- EN: Humans can't become pregnant. Human babies and children will never appear unless you choose them as starting colonists. -->
-  <Difficulty_NoBabiesOrChildren_Info>Con người không thể mang thai. Trẻ sơ sinh và trẻ em loài người sẽ không bao giờ xuất hiện trừ khi bạn chọn họ làm người định cư khởi đầu.</Difficulty_NoBabiesOrChildren_Info>
+  <Difficulty_NoBabiesOrChildren_Info>Con người không thể mang thai. Trẻ sơ sinh và trẻ em loài người sẽ không bao giờ xuất hiện trừ khi bạn chọn họ làm dân thuộc địa khởi đầu.</Difficulty_NoBabiesOrChildren_Info>
   <!-- EN: Child aging rate -->
   <Difficulty_ChildAgingRate_Label>Tốc độ lớn lên của trẻ em</Difficulty_ChildAgingRate_Label>
   <!-- EN: Adjust the rate at which babies and children will age. Between ages 11 and 20, the child's aging rate will smoothly transition to the adult aging rate. -->

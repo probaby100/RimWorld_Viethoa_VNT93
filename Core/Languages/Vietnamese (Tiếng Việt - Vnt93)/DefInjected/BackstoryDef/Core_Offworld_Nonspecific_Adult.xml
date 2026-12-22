@@ -26,7 +26,7 @@
   <!-- EN: bartender -->
   <Bartender62.title>người pha chế</Bartender62.title>
   <!-- EN: barkeep -->
-  <Bartender62.titleShort>pha chế</Bartender62.titleShort>
+  <Bartender62.titleShort>người pha chế</Bartender62.titleShort>
   
   <!-- EN: [PAWN_nameDef] protected whoever paid [PAWN_objective]. [PAWN_pronoun] gained proficiency in many different combat forms, and was known for [PAWN_possessive] ruthlessness against those who crossed [PAWN_objective]. -->
   <Bodyguard58.description>[PAWN_nameDef] bảo vệ bất cứ ai trả tiền cho [PAWN_objective]. [PAWN_pronoun] tinh thông nhiều hình thức chiến đấu khác nhau và nổi danh nhờ sự tàn nhẫn [PAWN_possessive] đối với bất kỳ kẻ nào dám cản đường [PAWN_objective].</Bodyguard58.description>
@@ -40,7 +40,7 @@
   <!-- EN: cave explorer -->
   <CaveExplorer45.title>người thám hiểm hang động</CaveExplorer45.title>
   <!-- EN: cave explorer -->
-  <CaveExplorer45.titleShort>thám hiểm hang</CaveExplorer45.titleShort>
+  <CaveExplorer45.titleShort>nhà thám hiểm</CaveExplorer45.titleShort>
   
   <!-- EN: [PAWN_nameDef] was the star chef at a high-class coreworld restaurant. [PAWN_pronoun] was famous among patrons for [PAWN_possessive] creative culinary specialties, and infamous among the kitchen staff for [PAWN_possessive] casual disdain for grunt work. -->
   <Chef52.description>[PAWN_nameDef] từng là đầu bếp ngôi sao tại một nhà hàng thượng hạng ở thế giới trung tâm. [PAWN_pronoun] nổi tiếng trong giới thực khách nhờ những món đặc sản đầy sáng tạo [PAWN_possessive], nhưng lại mang tiếng xấu trong đội ngũ nhân viên bếp vì thái độ xem thường thẳng thừng [PAWN_possessive] đối với những việc vặt nặng nhọc.</Chef52.description>
@@ -130,7 +130,7 @@
   <!-- EN: evangelist -->
   <Evangelist39.title>nhà truyền giáo</Evangelist39.title>
   <!-- EN: evangelist -->
-  <Evangelist39.titleShort>truyền giáo</Evangelist39.titleShort>
+  <Evangelist39.titleShort>nhà truyền giáo</Evangelist39.titleShort>
   
   <!-- EN: [PAWN_nameDef] was an explosive engineer employed in mines. [PAWN_pronoun] took [PAWN_possessive] job very seriously and was well-versed in the technicalities - so much so that [PAWN_pronoun] refused to demean [PAWN_objective]self by helping with the clean-up once [PAWN_possessive] carefully-calculated explosion was complete. -->
   <ExplosivesExpert26.description>[PAWN_nameDef] là một kỹ sư chất nổ làm việc tại các khu mỏ. [PAWN_pronoun] rất nghiêm túc với công việc [PAWN_possessive] và thông thạo mọi chi tiết kỹ thuật - đến mức [PAWN_pronoun] kiên quyết không tự hạ thấp chính [PAWN_objective] bằng cách phụ dọn dẹp sau khi vụ nổ được tính toán kỹ lưỡng [PAWN_possessive] đã hoàn tất.</ExplosivesExpert26.description>
@@ -258,7 +258,7 @@
   <!-- EN: paramedic -->
   <Paramedic45.title>nhân viên cấp cứu</Paramedic45.title>
   <!-- EN: paramedic -->
-  <Paramedic45.titleShort>cấp cứu</Paramedic45.titleShort>
+  <Paramedic45.titleShort>nhân viên cấp cứu</Paramedic45.titleShort>
   
   <!-- EN: [PAWN_nameDef] kept the peace as a line officer in a municipal social enforcement unit.\n\n[PAWN_pronoun] was trained in de-escalation, physical control, shooting, and other police skills. -->
   <Policeman45.description>[PAWN_nameDef] giữ gìn trật tự với vai trò sĩ quan tuyến đầu trong một đơn vị thực thi an ninh đô thị.\n\n[PAWN_pronoun] được huấn luyện về kỹ năng hạ nhiệt xung đột, khống chế đối tượng, bắn súng và các nghiệp vụ cảnh sát khác.</Policeman45.description>
@@ -290,21 +290,21 @@
   <!-- EN: ranger -->
   <Ranger96.title>người truy dấu</Ranger96.title>
   <!-- EN: ranger -->
-  <Ranger96.titleShort>truy dấu</Ranger96.titleShort>
+  <Ranger96.titleShort>kiểm lâm</Ranger96.titleShort>
   
   <!-- EN: [PAWN_nameDef] was part of a revered order of martial artists, infamous both for their skill in combat and for their practice of refusing to treat their wounded.\n\n[PAWN_pronoun] traveled [PAWN_possessive] homeworld, judging the young people [PAWN_pronoun] met to determine if they might be suitable for training. -->
   <Recruiter14.description>[PAWN_nameDef] từng thuộc về một giáo đoàn võ sư được kính nể, vừa nổi danh với kỹ năng chiến đấu thượng thừa, vừa khét tiếng vì lệ không chữa trị cho người bị thương.\n\n[PAWN_pronoun] đã đi khắp quê hương [PAWN_possessive], đánh giá những thanh niên mà [PAWN_pronoun] bắt gặp để xem liệu họ có phù hợp theo học hay không.</Recruiter14.description>
   <!-- EN: recruiter -->
   <Recruiter14.title>người tuyển mộ</Recruiter14.title>
   <!-- EN: recruiter -->
-  <Recruiter14.titleShort>tuyển mộ</Recruiter14.titleShort>
+  <Recruiter14.titleShort>người tuyển mộ</Recruiter14.titleShort>
   
   <!-- EN: [PAWN_nameDef] slaughtered animals for a living. Others looked down on this work as filthy, but the skills required to manage and cleanly slaughter large numbers of animals were never simple. -->
   <Slaughterer58.description>[PAWN_nameDef] kiếm sống bằng nghề giết mổ gia súc. Người ngoài coi thường công việc này là dơ bẩn, nhưng những kỹ năng cần thiết để quản lý và giết mổ gọn gàng số lượng lớn vật nuôi chưa bao giờ là chuyện đơn giản.</Slaughterer58.description>
   <!-- EN: slaughterer -->
   <Slaughterer58.title>thợ giết mổ</Slaughterer58.title>
   <!-- EN: slaughterer -->
-  <Slaughterer58.titleShort>giết mổ</Slaughterer58.titleShort>
+  <Slaughterer58.titleShort>đồ tể</Slaughterer58.titleShort>
   
   <!-- EN: [PAWN_nameDef] was educated in the liberal arts and taught at a public school. [PAWN_pronoun] was widely knowledgeable and well-liked by [PAWN_possessive] students. -->
   <Teacher20.description>[PAWN_nameDef] được đào tạo về giáo dục khai phóng và giảng dạy tại một trường công lập. [PAWN_pronoun] hiểu biết sâu rộng và rất được các học trò [PAWN_possessive] yêu mến.</Teacher20.description>
@@ -318,13 +318,13 @@
   <!-- EN: torturer -->
   <Torturer37.title>kẻ tra khảo</Torturer37.title>
   <!-- EN: torturer -->
-  <Torturer37.titleShort>tra khảo</Torturer37.titleShort>
+  <Torturer37.titleShort>kẻ tra tấn</Torturer37.titleShort>
   
   <!-- EN: [PAWN_nameDef] treated sick and injured animals for a living. Seeing their suffering affected [PAWN_possessive] stance on the practice of eating meat, and for many years [PAWN_pronoun] lived as a vegetarian. -->
   <Veterinarian99.description>[PAWN_nameDef] kiếm sống bằng nghề chữa trị cho thú vật đau ốm và bị thương. Việc chứng kiến nỗi đau đớn của chúng đã tác động đến quan điểm [PAWN_possessive] về chuyện ăn thịt, khiến [PAWN_pronoun] ăn chay ròng rã suốt nhiều năm trời.</Veterinarian99.description>
   <!-- EN: veterinarian -->
   <Veterinarian99.title>bác sĩ thú y</Veterinarian99.title>
   <!-- EN: vet -->
-  <Veterinarian99.titleShort>thú y</Veterinarian99.titleShort>
+  <Veterinarian99.titleShort>bác sĩ thú y</Veterinarian99.titleShort>
   
 </LanguageData>

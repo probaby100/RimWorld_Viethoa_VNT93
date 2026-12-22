@@ -23,7 +23,7 @@
   <!-- EN: Mental state: Humanity break -->
   <HumanityBreak.baseInspectLine>Trạng thái tinh thần: Đứt gãy nhân tính</HumanityBreak.baseInspectLine>
   <!-- EN: {PAWN_nameDef} has relinquished {PAWN_possessive} remaining ties to humanity and embraced {PAWN_possessive} ideology's worship of the void. {PAWN_possessive} concern for health, family, friendship, and love have been broken.\n\n{PAWN_nameDef} is now inhumanized, and will suffer a breakdown as {PAWN_pronoun} tries to grapple with {PAWN_possessive} new mental alignment. -->
-  <HumanityBreak.beginLetter>{PAWN_nameDef} đã từ bỏ mọi sợi dây gắn kết cuối cùng với nhân loại {PAWN_possessive}, chuyển sang đón nhận nghi thức tôn thờ hư không trong hệ tư tưởng {PAWN_possessive}. Mối quan tâm đến sức khỏe, gia đình, tình bạn và tình yêu {PAWN_possessive} đã hoàn toàn tan vỡ.\n\nGiờ đây {PAWN_nameDef} đã trở nên phi nhân tính, và sẽ phải chịu đựng một cơn suy sụp khi {PAWN_pronoun} cố gắng vật lộn với định hướng tinh thần mới {PAWN_possessive}.</HumanityBreak.beginLetter>
+  <HumanityBreak.beginLetter>{PAWN_nameDef} đã từ bỏ những sợi dây gắn kết còn lại {PAWN_possessive} với nhân tính, chuyển sang đón nhận nghi thức tôn thờ Hư Không trong hệ tư tưởng {PAWN_possessive}. Mối quan tâm {PAWN_possessive} đối với sức khỏe, gia đình, tình bạn và tình yêu đã hoàn toàn tan vỡ.\n\nGiờ đây {PAWN_nameDef} đã trở nên phi nhân tính, và sẽ phải chịu đựng một cơn suy sụp khi {PAWN_pronoun} cố gắng vật lộn với định hướng tinh thần mới {PAWN_possessive}.</HumanityBreak.beginLetter>
   <!-- EN: manhunter -->
   <ManhunterBloodRain.label>săn người</ManhunterBloodRain.label>
   <!-- EN: Maddened: Manhunter -->

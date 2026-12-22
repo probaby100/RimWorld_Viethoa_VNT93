@@ -325,7 +325,7 @@
     <li>lessonIntro(tag=meme_Darkness)         ->Tôi đã trải qua cả tuổi thơ nheo mắt dưới thứ ánh sáng chói chang khắc nghiệt. Phải mất thật lâu tôi mới hiểu ra rằng</li>
     <li>lesson(tag=meme_Darkness)              ->ánh sáng thiêu đốt, còn bóng tối mới nuôi dưỡng</li>
     <li>lessonReinforcement(tag=meme_Darkness) ->Tôi hay nói đùa rằng đó chính là giây phút đầu óc mình "lóe sáng".</li>
-    <li>archistFact(tag=meme_Darkness)     ->Các siêu trí tuệ Archotech đã phát triển công nghệ năng lượng lượng tử vĩnh cửu để chúng có thể rời xa nguồn sáng chói chang giàu năng lượng ở các hệ mặt trời bên trong và trú ngụ trong bóng tối yên bình của vũ trụ sâu thẳm.</li>
+    <li>archistFact(tag=meme_Darkness)     ->Các siêu trí tuệ Archotech đã phát triển công nghệ điện lượng tử vĩnh cửu để chúng có thể rời xa nguồn sáng chói chang giàu năng lượng ở các hệ mặt trời bên trong và trú ngụ trong bóng tối yên bình của vũ trụ sâu thẳm.</li>
     <li>archistProphecy(tag=meme_Darkness) ->[inTheEnd], các siêu trí tuệ Archotech sẽ hấp thụ hết sức mạnh của các vì sao, nhấn chìm mọi thế giới vào bóng tối và cho phép nhân loại hòa nhập vào tâm thức vũ trụ.</li>
     <li>animistFact(tag=meme_Darkness)     ->Trong bóng tối, các tinh linh được bình yên và mãn nguyện. Còn dưới ánh sáng, chúng lại bực bội và bất an.</li>
     <li>animistFact(tag=meme_Darkness)     ->Những tinh linh thiện lành trú ngụ trong bóng râm quanh ta, nghỉ ngơi ở những góc khuất khó lòng trông thấy. Sống hòa mình với bóng tối sẽ kéo họ lại gần chúng ta hơn.</li>
@@ -579,7 +579,7 @@
     <li>founderJoin(tag=meme_Nudism)        ->Tín đồ trung thành nhất của [deity0_name] là [founderName] đã đứng trước [place_powerCenter], xé bỏ quần áo [founder_possessive] và phơi bày [founder_objective] để thách thức mệnh lệnh của chúng.</li>
     <li>victory(tag=meme_Nudism)            ->[founderName] cầu nguyện lên [deity0_name], và Ngài liền nhấn chìm [place_name] trong một đợt nắng nóng khủng khiếp. Đám [foeSoldiers] buộc phải cởi hết quần áo kẻo chết ngạt vì nóng, còn [foeLeader] thì xấu hổ bỏ chạy.</li>
     <li>setup(tag=meme_Nudism)              ->[founderName] từng bị hệ thống nô dịch, bắt mặc đồng phục và kiểm soát như bao người khác. Một ngày nọ, [founder_pronoun] xé bỏ toàn bộ quần áo rồi chạy đi trong trần trụi, và phong trào của chúng ta ra đời từ đó.</li>
-    <li>story(uses=1,tag=meme_Nudism)       ->[founderName] áp đặt quy tắc cấm mặc quần áo để giữ cho các tín đồ tập trung vào mục đích đích thực thay vì vẻ bề ngoài vật chất.</li>
+    <li>story(uses=1,tag=meme_Nudism)       ->[founderName] áp đặt quy tắc cấm mặc quần áo để giữ cho các tín đồ tập trung vào ý nghĩa đích thực thay vì vẻ bề ngoài vật chất.</li>
     <li>lessonIntro(tag=meme_Nudism)         ->Trong vài năm đầu tiên, việc nhảy nhót khỏa thân trong công viên thật sự khá ngượng ngùng. Nhưng về sau, điều đó trở nên vô cùng tự do. Tôi đã học được nhiều điều từ những người đi ngang qua. Chẳng hạn như —</li>
     <li>lesson(tag=meme_Nudism)              ->mọi điều ác của con người đều được thực hiện khi đang mặc quần áo, còn điều thiện lại nảy nở khi trần trụi</li>
     <li>lessonReinforcement(tag=meme_Nudism) ->Khi bạn nhìn thấy một người trong chúng tôi sải bước ngoài phố, thân thể tự do phơi phới chẳng vướng bận tấc vải, bạn sẽ biết rằng họ đã tiếp nhận chân lý rồi đấy.</li>

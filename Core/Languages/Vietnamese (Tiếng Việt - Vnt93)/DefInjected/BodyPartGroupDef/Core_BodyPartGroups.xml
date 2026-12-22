@@ -13,7 +13,7 @@
   <Feet.label>bàn chân</Feet.label>
   
   <!-- EN: front left claws -->
-  <FrontLeftClaws.label>vuốt trước trái</FrontLeftClaws.label>
+  <FrontLeftClaws.label>móng vuốt trước trái</FrontLeftClaws.label>
   <!-- EN: claws -->
   <FrontLeftClaws.labelShort>vuốt</FrontLeftClaws.labelShort>
   
@@ -28,7 +28,7 @@
   <FrontLeftPaw.labelShort>bàn chân</FrontLeftPaw.labelShort>
   
   <!-- EN: front right claws -->
-  <FrontRightClaws.label>vuốt trước phải</FrontRightClaws.label>
+  <FrontRightClaws.label>móng vuốt trước phải</FrontRightClaws.label>
   <!-- EN: claws -->
   <FrontRightClaws.labelShort>vuốt</FrontRightClaws.labelShort>
   

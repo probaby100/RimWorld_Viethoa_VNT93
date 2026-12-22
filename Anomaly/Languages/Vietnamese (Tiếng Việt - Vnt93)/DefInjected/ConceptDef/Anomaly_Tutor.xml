@@ -18,7 +18,7 @@
   <!-- EN: containing entities -->
   <ContainingEntities.label>giam giữ thực thể</ContainingEntities.label>
   <!-- EN: It's best to hold entities in secure chambers with high CONTAINMENT STRENGTH or they'll soon escape. Containment strength is increased by:\n\n - Strong walls and doors\n - Good lighting\n - Electric inhibitors (needs research)\n - Bioferrite plate floors (needs research)\n\nOpen the entity's 'Entity' tab to configure how your colonists will interact with it. -->
-  <ContainingEntities.helpText>Tốt nhất hãy giam giữ các thực thể trong những căn phòng kiên cố có ĐỘ KIÊN CỐ GIAM GIỮ cao, nếu không chúng sẽ sớm trốn thoát. Độ kiên cố giam giữ được tăng lên nhờ:\n\n - Tường và cửa vững chắc\n - Ánh sáng đầy đủ\n - Bộ ức chế điện (cần nghiên cứu)\n - Sàn tấm sắt sinh học (cần nghiên cứu)\n\nHãy mở thẻ 'Thực thể' của thực thể đó để thiết lập cách dân thuộc địa của bạn tương tác với nó.</ContainingEntities.helpText>
+  <ContainingEntities.helpText>Tốt nhất hãy giam giữ các thực thể trong những căn phòng kiên cố có ĐỘ KIÊN CỐ GIAM GIỮ cao, nếu không chúng sẽ sớm trốn thoát. Độ kiên cố giam giữ được tăng lên nhờ:\n\n - Tường và cửa vững chắc\n - Ánh sáng đầy đủ\n - Bộ ức chế điện (cần nghiên cứu)\n - Sàn tấm lát sắt sinh học (cần nghiên cứu)\n\nHãy mở thẻ 'Thực thể' của thực thể đó để thiết lập cách dân thuộc địa của bạn tương tác với nó.</ContainingEntities.helpText>
 
   <!-- EN: entity codex -->
   <EntityCodex.label>Sổ Tay Thực Thể Dị Thường</EntityCodex.label>
@@ -33,7 +33,7 @@
   <!-- EN: suppressing entities -->
   <SuppressingEntities.label>chế ngự thực thể</SuppressingEntities.label>
   <!-- EN: Some entities become more active over time, even in captivity. If an entity's activity bar fills completely, it will do something extremely dangerous.\n\nTo prevent full activation, you must periodically SUPPRESS it. Wardens will suppress entities. -->
-  <SuppressingEntities.helpText>Một số thực thể sẽ trở nên năng động hơn theo thời gian, ngay cả khi bị giam cầm. Nếu thanh mức độ hoạt động của một thực thể đầy hoàn toàn, nó sẽ gây ra chuyện cực kỳ nguy hiểm.\n\nĐể ngăn chặn kích hoạt toàn phần, bạn phải định kỳ CHẾ NGỰ nó. Các Cai Ngục sẽ đảm nhận việc chế ngự thực thể.</SuppressingEntities.helpText>
+  <SuppressingEntities.helpText>Một số thực thể sẽ hoạt động mạnh hơn theo thời gian, ngay cả khi bị giam cầm. Nếu thanh mức độ hoạt động của một thực thể đầy hoàn toàn, nó sẽ gây ra chuyện cực kỳ nguy hiểm.\n\nĐể ngăn chặn kích hoạt toàn phần, bạn phải định kỳ CHẾ NGỰ nó. Các Cai Ngục sẽ đảm nhận việc chế ngự thực thể.</SuppressingEntities.helpText>
 
   <!-- EN: void provocation -->
   <VoidProvocation.label>khiêu khích hư không</VoidProvocation.label>

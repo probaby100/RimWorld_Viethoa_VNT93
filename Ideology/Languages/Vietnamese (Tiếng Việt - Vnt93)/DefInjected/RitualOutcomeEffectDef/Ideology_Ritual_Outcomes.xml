@@ -241,7 +241,7 @@
   <!-- EN: Every 2% increase in quality will grow a patch of Gauranlen moss around the tree, beautifying the area. -->
   <ConnectToTree.extraPredictedOutcomeDescriptions.1>Mỗi 2% chất lượng tăng thêm sẽ mọc ra một vạt rêu Gauranlen quanh gốc cây, giúp làm đẹp khu vực xung quanh.</ConnectToTree.extraPredictedOutcomeDescriptions.1>
 <!-- EN: If it goes well, target's ideoligion certainty will be reduced or they will convert. If it goes badly, they will gain certainty in their old beliefs. -->
-  <Conversion.description>Nếu diễn ra suôn sẻ, độ kiên định với hệ tư tưởng tín ngưỡng của đối tượng sẽ giảm xuống hoặc họ sẽ cải đạo. Nếu diễn ra tệ hại, họ sẽ càng thêm vững tin vào đức tin cũ của mình.</Conversion.description>
+  <Conversion.description>Nếu diễn ra suôn sẻ, độ vững tin vào hệ tư tưởng tín ngưỡng của đối tượng sẽ giảm xuống hoặc họ sẽ cải đạo. Nếu diễn ra tệ hại, họ sẽ càng thêm vững tin vào đức tin cũ của mình.</Conversion.description>
   <!-- EN: room impressiveness -->
   <Conversion.comps.0.label>độ ấn tượng của phòng</Conversion.comps.0.label>
   <!-- EN: participant count -->

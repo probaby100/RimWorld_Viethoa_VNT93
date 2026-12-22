@@ -32,19 +32,19 @@
   -->
   <Combat_Deflect.rulePack.rulesStrings>
     <li>r_logentry(p=0.5)->[INITIATOR_definite] [damaged_past] [atMaybe] vào [recipient_part0_label] của [RECIPIENT_definite][deflected_result].</li>
-    <li>r_logentry(p=0.3)->[INITIATOR_definite] [damaged_past] [atMaybe] vào [RECIPIENT_definite] bằng [implement] [skillAdvMaybe][deflected_result].</li>
-    <li>r_logentry(p=0.3)->[INITIATOR_definite] [damaged_past] [atMaybe] vào [RECIPIENT_definite] [skillAdvMaybe][deflected_result].</li>
+    <li>r_logentry(p=0.3)->[INITIATOR_definite] [damaged_past] [atMaybe] vào [RECIPIENT_definite] bằng [implement][skillAdvMaybe][deflected_result].</li>
+    <li>r_logentry(p=0.3)->[INITIATOR_definite] [damaged_past] [atMaybe] vào [RECIPIENT_definite][skillAdvMaybe][deflected_result].</li>
     <li>r_logentry(p=0.1)->[INITIATOR_definite], [skillDescMelee], [damaged_past] vào [recipient_part0_label] của [RECIPIENT_definite][deflected_result].</li>
-    <li>r_logentry(p=0.1)->[INITIATOR_definite] đánh trúng [RECIPIENT_definite] bằng một cú [damaged_inf] từ [implement][deflected_result].</li>
-    <li>r_logentry(p=0.1)->[INITIATOR_definite] dùng [implement] để [damaged_inf] [RECIPIENT_definite] [skillAdvMaybe][deflected_result].</li>
+    <li>r_logentry(p=0.1)->[INITIATOR_definite] tung đòn vào [RECIPIENT_definite] bằng một cú [damaged_inf] từ [implement][deflected_result].</li>
+    <li>r_logentry(p=0.1)->[INITIATOR_definite] dùng [implement] để [damaged_inf] [RECIPIENT_definite][skillAdvMaybe][deflected_result].</li>
     <li>skillAdvMaybe-></li>
-    <li>skillAdvMaybe->[skillAdv]</li>
+    <li>skillAdvMaybe-> [skillAdv]</li>
     <li>atMaybe-></li>
-    <li>atMaybe->nhắm</li>
-    <li>deflected_result->, nhưng [TOOL_label] [deflected] ra [harmlessly_opt]</li>
-    <li>deflected_result->, [deflecting] [harmlessly_opt] khỏi lớp giáp [RECIPIENT_possessive]</li>
+    <li>atMaybe->ngay</li>
+    <li>deflected_result->, nhưng [TOOL_label] [deflected] ra[harmlessly_opt]</li>
+    <li>deflected_result->, [deflecting][harmlessly_opt] khỏi lớp giáp [RECIPIENT_possessive]</li>
     <li>harmlessly_opt(p=4)-></li>
-    <li>harmlessly_opt->[harmlessly]</li>
+    <li>harmlessly_opt-> [harmlessly]</li>
     <li>harmlessly->một cách vô hại</li>
     <li>harmlessly->vô ích chẳng ăn thua</li>
     <li>deflected->đã bật</li>
@@ -91,10 +91,10 @@
     <li>result->but the attack was cleverly avoided</li>
   -->
   <Combat_Dodge.rulePack.rulesStrings>
-    <li>r_logentry(p=0.5)->[RECIPIENT_definite] đã [skillAdvMaybe] né được đòn [damaged_inf] từ [implement] của [INITIATOR_definite].</li>
-    <li>r_logentry(p=0.5)->[RECIPIENT_definite] đã [skillAdvMaybe] né được đòn [damaged_inf] của [INITIATOR_definite].</li>
+    <li>r_logentry(p=0.5)->[RECIPIENT_definite] đã né được đòn [damaged_inf] do [INITIATOR_definite] tung ra bằng [implement][skillAdvMaybe].</li>
+    <li>r_logentry(p=0.5)->[RECIPIENT_definite] đã né được đòn [damaged_inf] của [INITIATOR_definite][skillAdvMaybe].</li>
     <li>skillAdvMaybe-></li>
-    <li>skillAdvMaybe->[skillAdv]</li>
+    <li>skillAdvMaybe-> [skillAdv]</li>
     <li>result->nhưng [RECIPIENT_definite] đã nhảy vọt tránh khỏi đường đòn</li>
     <li>result->nhưng đã bị động tác giả của [RECIPIENT_definite] đánh lừa</li>
     <li>result->nhưng đòn tấn công ấy đã được hóa giải khéo léo</li>
@@ -130,19 +130,19 @@
     <li>r_logentry(p=0.2)->[INITIATOR_definite], [skillDescMelee], [damaged_past] vào [recipient_part0_label] của [RECIPIENT_definite] [strikeAdv].</li>
     <li>r_logentry(p=0.4)->[INITIATOR_definite] [destroyed_past] [destroyed_targets] của [RECIPIENT_definite].</li>
     <li>r_logentry(p=0.4)->[INITIATOR_definite] [destroyed_past] [destroyed_targets] của [RECIPIENT_definite] [destroyed_suffix].</li>
-    <li>r_logentry(p=0.4)->[INITIATOR_definite] dùng [implement] [destroyed_past] [destroyed_targets] của [RECIPIENT_definite].</li>
-    <li>r_logentry(p=1,recipient_part_count==0)->[INITIATOR_definite] dùng [implement] [damaged_past] [RECIPIENT_definite].</li>
-    <li>r_logentry(p=0.4,recipient_part_count==0)->[INITIATOR_definite] [skillAdv] dùng [implement] [damaged_past] [RECIPIENT_definite].</li>
+    <li>r_logentry(p=0.4)->[INITIATOR_definite] [destroyed_past] [destroyed_targets] của [RECIPIENT_definite] bằng [implement].</li>
+    <li>r_logentry(p=1,recipient_part_count==0)->[INITIATOR_definite] [damaged_past] [RECIPIENT_definite] bằng [implement].</li>
+    <li>r_logentry(p=0.4,recipient_part_count==0)->[INITIATOR_definite] [damaged_past] [RECIPIENT_definite] bằng [implement] [skillAdv].</li>
     <li>result(p=1,recipient_part_damaged_count==0)->[destroyed_present] [destroyed_targets] [RECIPIENT_possessive]</li>
     <li>result(p=1,recipient_part_destroyed_count==0)->[damaged_present] [damaged_targets] [RECIPIENT_possessive]</li>
     <li>result(p=1)->[destroyed_present] [destroyed_targets] [RECIPIENT_possessive] và [damaged_present] [damaged_targets] [RECIPIENT_possessive]</li>
-    <li>action(p=1.0)->[INITIATOR_definite] dùng [implement] [damaged_past] [RECIPIENT_definite]</li>
+    <li>action(p=1.0)->[INITIATOR_definite] [damaged_past] [RECIPIENT_definite] bằng [implement]</li>
     <li>action(p=0.3)->[INITIATOR_definite] [damaged_past] [RECIPIENT_definite]</li>
     <li>action(p=0.3)->[INITIATOR_definite], [skillDescMelee], [damaged_past] [RECIPIENT_definite]</li>
     <li>action(p=0.3)->[INITIATOR_definite] dùng [implement] tung cho [RECIPIENT_definite] một cú [damaged_inf]</li>
     <li>action(p=0.3)->[INITIATOR_definite], [skillDescMelee], dùng [implement] tung cho [RECIPIENT_definite] một cú [damaged_inf]</li>
     <li>action(p=0.3)->[INITIATOR_definite] dùng [implement] để [damaged_inf] [RECIPIENT_definite]</li>
-    <li>action(p=0.3)->[INITIATOR_definite] [skillAdv] dùng [implement] để [damaged_inf] [RECIPIENT_definite]</li>
+    <li>action(p=0.3)->[INITIATOR_definite] dùng [implement] để [damaged_inf] [RECIPIENT_definite] [skillAdv]</li>
   </Combat_Hit.rulePack.rulesStrings>
 <!-- EN:
     <li>r_logentry(p=0.3)->[RECIPIENT_definite] avoided [INITIATOR_definite]'s [WEAPON_label] [damaged_inf].</li>
@@ -168,9 +168,9 @@
     <li>r_logentry(p=0.3)->[INITIATOR_definite] đã dùng [implement] tung ra cú [damaged_inf] nhưng trượt khỏi [RECIPIENT_definite].</li>
     <li>r_logentry(p=0.3)->[INITIATOR_definite] [failtype] khi đang cố dùng [implement] để [damaged_inf] [RECIPIENT_definite].</li>
     <li>r_logentry(p=0.3)->[INITIATOR_definite] [failtype] khi đang cố [damaged_inf] [RECIPIENT_definite].</li>
-    <li>r_logentry(p=0.3)->[INITIATOR_definite] đã [skillAdvMaybe] cố [damaged_inf] [RECIPIENT_definite], nhưng lại [failtype].</li>
+    <li>r_logentry(p=0.3)->[INITIATOR_definite] đã cố [damaged_inf] [RECIPIENT_definite][skillAdvMaybe], nhưng lại [failtype].</li>
     <li>skillAdvMaybe-></li>
-    <li>skillAdvMaybe->[skillAdv]</li>
+    <li>skillAdvMaybe-> [skillAdv]</li>
     <li>failtype(p=5)->đánh hụt</li>
     <li>failtype->loạng choạng</li>
     <li>failtype->vấp chân</li>

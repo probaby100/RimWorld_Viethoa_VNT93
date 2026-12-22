@@ -45,7 +45,6 @@
   <Mechanoid.label>tổ cơ giới</Mechanoid.label>
   <!-- EN: Killer machines of unknown origin. Hidden in ancient structures, under mounds of dust, or at the bottom of the ocean, mechanoids can self-maintain for thousands of years. This group of mechs seems to be unified in purpose, but not well-coordinated in action. While local scholars believe they're autonomous weapons left over from an ancient war, tribal legends describe them as the demonic servants of a sleeping god. -->
   <Mechanoid.description>Những cỗ máy sát nhân không rõ nguồn gốc. Ẩn mình trong các công trình cổ đại, dưới những gò bụi hay tận đáy đại dương, các robot cơ giới có thể tự duy trì hoạt động suốt hàng nghìn năm. Nhóm cơ giới này dường như có chung một mục đích, nhưng lại thiếu sự phối hợp ăn ý trong hành động. Trong khi giới học giả địa phương tin rằng chúng là vũ khí tự hành sót lại từ một cuộc chiến cổ đại, các truyền thuyết bộ lạc lại mô tả chúng như những tôi tớ quỷ dữ của một vị thần đang say ngủ.</Mechanoid.description>
-  <Mechanoid.fixedName>Tổ Cơ Giới</Mechanoid.fixedName>
   <!-- EN: leader -->
   <Mechanoid.leaderTitle>thủ lĩnh</Mechanoid.leaderTitle>
   <!-- EN: {0} from {1} are attacking your {2}. -->

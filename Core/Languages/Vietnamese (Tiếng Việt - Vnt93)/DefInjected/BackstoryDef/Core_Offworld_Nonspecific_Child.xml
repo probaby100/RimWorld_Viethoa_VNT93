@@ -22,7 +22,7 @@
   <ComaChild93.titleShort>trẻ hôn mê</ComaChild93.titleShort>
   
   <!-- EN: [PAWN_nameDef] was born into a powerful cult which shunned advanced technology and believed that all illness could be cured by cleansing the soul through sacred art.\n\nAfter [PAWN_possessive] first glimpse of the outside world, [PAWN_pronoun] decided to run away. -->
-  <CultChild3.description>[PAWN_nameDef] sinh ra trong một giáo phái hùng mạnh luôn xa lánh công nghệ tiên tiến và tin rằng mọi bệnh tật đều có thể chữa khỏi bằng cách thanh tẩy linh hồn thông qua nghệ thuật thiêng liêng.\n\nSau cái nhìn đầu tiên ra thế giới bên ngoài [PAWN_possessive], [PAWN_pronoun] quyết định bỏ trốn.</CultChild3.description>
+  <CultChild3.description>[PAWN_nameDef] sinh ra trong một giáo phái hùng mạnh luôn xa lánh công nghệ tiên tiến và tin rằng mọi bệnh tật đều có thể chữa khỏi bằng cách thanh tẩy linh hồn thông qua nghệ thuật thiêng liêng.\n\nSau cái nhìn đầu tiên [PAWN_possessive] về thế giới bên ngoài, [PAWN_pronoun] quyết định bỏ trốn.</CultChild3.description>
   <!-- EN: cult child -->
   <CultChild3.title>đứa trẻ giáo phái</CultChild3.title>
   <!-- EN: cult kid -->
@@ -57,7 +57,7 @@
   <Mute34.titleShort>người câm</Mute34.titleShort>
   
   <!-- EN: [PAWN_nameDef] was raised in an illegal underground organ farm. [PAWN_possessive] body was used to grow organic implants for wounded mercenaries. Though [PAWN_possessive] upbringing has left [PAWN_objective] haunted, it has also given [PAWN_objective] a unique understanding of human biology. -->
-  <OrganFarm67.description>[PAWN_nameDef] bị nuôi lớn trong một trang trại nội tạng ngầm bất hợp pháp. Cơ thể [PAWN_possessive] bị lợi dụng để nuôi cấy các bộ phận cấy ghép sinh học cho những lính đánh thuê bị thương. Dù quá khứ nuôi dưỡng [PAWN_possessive] đã khiến [PAWN_objective] mãi bị ám ảnh, nó cũng mang lại cho [PAWN_objective] sự am hiểu độc đáo về sinh học con người.</OrganFarm67.description>
+  <OrganFarm67.description>[PAWN_nameDef] bị nuôi lớn trong một trang trại nội tạng ngầm bất hợp pháp. Cơ thể [PAWN_possessive] bị lợi dụng để nuôi cấy các bộ phận cấy ghép sinh học cho những lính đánh thuê bị thương. Dù hoàn cảnh lớn lên [PAWN_possessive] đã khiến [PAWN_objective] mãi bị ám ảnh, nó cũng mang lại cho [PAWN_objective] sự am hiểu độc đáo về sinh học con người.</OrganFarm67.description>
   <!-- EN: organ farm -->
   <OrganFarm67.title>vật nuôi lấy tạng</OrganFarm67.title>
   <!-- EN: organ farm -->
@@ -85,7 +85,7 @@
   <SicklyChild55.titleShort>người bệnh</SicklyChild55.titleShort>
   
   <!-- EN: As a child, [PAWN_nameDef] was addicted to reading. [PAWN_pronoun] would spend all day in [PAWN_possessive] local library with [PAWN_possessive] nose in a book. When budget cuts forced the library to close, [PAWN_nameDef] was distraught. [PAWN_pronoun] decided to fill the gap by writing [PAWN_possessive] own stories instead. -->
-  <StoryWriter67.description>Khi còn nhỏ, [PAWN_nameDef] say mê đọc sách như điếu đổ. [PAWN_pronoun] có thể ngồi cả ngày tại thư viện địa phương [PAWN_possessive], suốt ngày vùi đầu [PAWN_possessive] vào những cuốn sách. Khi việc cắt giảm ngân sách buộc thư viện phải đóng cửa, [PAWN_nameDef] vô cùng suy sụp. [PAWN_pronoun] quyết định tự khỏa lấp khoảng trống đó bằng cách tự viết nên những câu chuyện riêng [PAWN_possessive].</StoryWriter67.description>
+  <StoryWriter67.description>Khi còn nhỏ, [PAWN_nameDef] say mê đọc sách như điếu đổ. [PAWN_pronoun] có thể ngồi lì cả ngày tại thư viện địa phương [PAWN_possessive], mải mê vùi đầu vào đống sách [PAWN_possessive]. Khi việc cắt giảm ngân sách buộc thư viện phải đóng cửa, [PAWN_nameDef] vô cùng suy sụp. [PAWN_pronoun] quyết định tự khỏa lấp khoảng trống đó bằng cách tự viết nên những câu chuyện riêng [PAWN_possessive].</StoryWriter67.description>
   <!-- EN: story writer -->
   <StoryWriter67.title>tác giả truyện</StoryWriter67.title>
   <!-- EN: writer -->
@@ -94,9 +94,9 @@
   <!-- EN: [PAWN_nameDef] wasn't made as a person, but as an instrument of destruction. Grown in a bioweapons facility and taught combat during [PAWN_possessive] accelerated growth, [PAWN_nameDef] still has a proclivity for combat of all kinds and an aversion to human contact. -->
   <VatgrownSoldier8.description>[PAWN_nameDef] không được tạo ra như một con người, mà như một công cụ hủy diệt. Được nuôi dưỡng trong một cơ sở vũ khí sinh học và được nhồi nhét kỹ năng chiến đấu suốt quá trình tăng trưởng cấp tốc [PAWN_possessive], đến tận bây giờ [PAWN_nameDef] vẫn mang thiên hướng khao khát đủ mọi hình thức giao chiến và ghét tiếp xúc với con người.</VatgrownSoldier8.description>
   <!-- EN: vatgrown soldier -->
-  <VatgrownSoldier8.title>binh sĩ nuôi bồn</VatgrownSoldier8.title>
+  <VatgrownSoldier8.title>binh sĩ bồn nuôi</VatgrownSoldier8.title>
   <!-- EN: vatgrown -->
-  <VatgrownSoldier8.titleShort>nuôi bồn</VatgrownSoldier8.titleShort>
+  <VatgrownSoldier8.titleShort>người bồn nuôi</VatgrownSoldier8.titleShort>
   
   <!-- EN: War broke out in [PAWN_nameDef]'s home when [PAWN_pronoun] was a baby. [PAWN_possessive] parents fled with [PAWN_objective], seeking safety wherever they could find it. [PAWN_nameDef]'s earliest memories are of being taught how to defend [PAWN_objective]self.\n\nThe violence and destruction [PAWN_pronoun] witnessed left [PAWN_objective] scarred for life. -->
   <WarRefugee51.description>Chiến tranh nổ ra ngay tại quê hương của [PAWN_nameDef] khi [PAWN_pronoun] mới chỉ là một đứa trẻ sơ sinh. Cha mẹ [PAWN_possessive] đã ôm [PAWN_objective] chạy trốn, tìm kiếm chốn dung thân an toàn ở bất cứ đâu có thể. Những ký ức đầu đời của [PAWN_nameDef] là những bài học về cách tự bảo vệ chính [PAWN_objective].\n\nCảnh bạo lực và tàn phá mà [PAWN_pronoun] từng chứng kiến đã để lại cho [PAWN_objective] vết sẹo tâm lý suốt đời.</WarRefugee51.description>

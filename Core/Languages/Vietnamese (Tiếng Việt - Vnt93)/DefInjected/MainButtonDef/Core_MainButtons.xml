@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <LanguageData>
 <!-- EN: animals -->
-  <Animals.label>Chăn nuôi</Animals.label>
+  <Animals.label>động vật</Animals.label>
   <!-- EN: Configure how the colony's tame animals should be treated. -->
   <Animals.description>Thiết lập cách chăm sóc và đối xử với các vật nuôi đã thuần hóa của khu thuộc địa.</Animals.description>
 

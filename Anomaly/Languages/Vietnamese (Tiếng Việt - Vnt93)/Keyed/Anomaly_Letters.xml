@@ -4,7 +4,7 @@
   <!-- EN: Rehumanized -->
   <ReHumanizedLabel>Phục hồi nhân tính</ReHumanizedLabel>
   <!-- EN: {0_nameDef} has regained {0_possessive} connection to humanity. {0_nameDef}'s 'inhumanized' health condition has been removed. -->
-  <ReHumanizedText>{0_nameDef} đã lấy lại được mối liên kết với nhân tính {0_possessive}. Tình trạng sức khỏe 'phi nhân tính' của {0_nameDef} đã được xóa bỏ.</ReHumanizedText>
+  <ReHumanizedText>{0_nameDef} đã lấy lại được mối liên kết {0_possessive} với nhân tính. Tình trạng sức khỏe 'phi nhân tính' của {0_nameDef} đã được xóa bỏ.</ReHumanizedText>
   <!-- EN: Warning from {0_nameDef} -->
   <WarningFromLabel>Cảnh báo từ {0_nameDef}</WarningFromLabel>
 
@@ -12,7 +12,7 @@
   <!-- EN: Cultist hate chanters -->
   <HateChantersLabel>Tín đồ tà giáo tụng kinh oán hận</HateChantersLabel>
   <!-- EN: Cultist hate chanters have arrived. They intend to perform a hate chant ritual to force psychic rage into your colonists and drive them mad. The chant will grow louder and louder until the cultists are stopped. -->
-  <HateChantersText>Các tín đồ tà giáo tụng kinh oán hận đã kéo đến. Chúng dự định thực hiện một nghi lễ tụng kinh oán hận để dồn cơn cuồng nộ tâm linh vào người định cư của bạn và khiến họ phát điên. Tiếng tụng kinh sẽ ngày càng vang lớn cho đến khi đám tín đồ bị ngăn chặn.</HateChantersText>
+  <HateChantersText>Các tín đồ tà giáo tụng kinh oán hận đã kéo đến. Chúng dự định thực hiện một nghi lễ tụng kinh oán hận để dồn cơn cuồng nộ tâm linh vào dân thuộc địa của bạn và khiến họ phát điên. Tiếng tụng kinh sẽ ngày càng vang lớn cho đến khi đám tín đồ bị ngăn chặn.</HateChantersText>
   <!-- EN: Cultists attacking -->
   <HateChantersAttackingLabel>Tín đồ tà giáo đang tấn công</HateChantersAttackingLabel>
   <!-- EN: The cultists have ended their hate chant and have begun to come out of their ritual trance.\n\nPrepare to defend. -->
@@ -51,7 +51,7 @@
   <!-- EN: {0_nameDef} has completed {RITUAL_definite} ritual. Expect a herd of animals shortly. -->
   <SummonAnimalsSuccessText>{0_nameDef} đã hoàn tất nghi lễ {RITUAL_definite}. Hãy đón chờ một đàn động vật sắp kéo đến.</SummonAnimalsSuccessText>
   <!-- EN: {0_nameDef} has completed {RITUAL_definite} ritual but something has gone terribly wrong! The ritual has attracted scaria-infected manhunting animals. Prepare for their arrival! -->
-  <SummonAnimalsFailureText>{0_nameDef} đã hoàn tất nghi lễ {RITUAL_definite} nhưng có sự cố nghiêm trọng đã xảy ra! Nghi lễ đã thu hút một bầy thú hóa điên nhiễm bệnh dại Scaria săn lùng con người. Hãy chuẩn bị nghênh chiến!</SummonAnimalsFailureText>
+  <SummonAnimalsFailureText>{0_nameDef} đã hoàn tất nghi lễ {RITUAL_definite} nhưng có sự cố nghiêm trọng đã xảy ra! Nghi lễ đã thu hút một bầy thú hóa điên nhiễm bệnh điên Scaria săn lùng con người. Hãy chuẩn bị nghênh chiến!</SummonAnimalsFailureText>
 
   <!-- EN: {0_nameDef} has successfully completed {RITUAL_definite} ritual. Prepare for their arrival. -->
   <SummonShamblersCompleteText>{0_nameDef} đã thực hiện thành công nghi lễ {RITUAL_definite}. Hãy chuẩn bị đón chờ sự xuất hiện của chúng.</SummonShamblersCompleteText>
@@ -122,7 +122,7 @@
   <!-- EN: Structures activated -->
   <VoidAwakeningStageTwoStructuresActivatedLabel>Các cấu trúc đã được kích hoạt</VoidAwakeningStageTwoStructuresActivatedLabel>
   <!-- EN: As the second structure is activated, the darkness begins to intensify. An unnatural darkness will soon descend. Make sure your colony is prepared. Stockpile resources, build lights, craft disruptor flares, and reinforce defenses. Only those in the light will be safe.\n\nMore twisted structures will appear soon. -->
-  <VoidAwakeningStageOneStructuresActivatedText>Khi cấu trúc thứ hai được kích hoạt, bóng tối bắt đầu đặc quánh lại. Một bóng tối dị thường sẽ sớm giáng xuống. Hãy đảm bảo khu thuộc địa của bạn đã sẵn sàng. Tích trữ tài nguyên, xây dựng nguồn sáng, chế tạo pháo sáng gây nhiễu và củng cố hệ thống phòng thủ. Chỉ những ai đứng trong vùng sáng mới được an toàn.\n\nNhiều cấu trúc vặn vẹo khác sẽ sớm xuất hiện.</VoidAwakeningStageOneStructuresActivatedText>
+  <VoidAwakeningStageOneStructuresActivatedText>Khi cấu trúc thứ hai được kích hoạt, bóng tối bắt đầu đặc quánh lại. Một bóng tối dị thường sẽ sớm giáng xuống. Hãy đảm bảo khu thuộc địa của bạn đã sẵn sàng. Tích trữ tài nguyên, xây dựng nguồn sáng, chế tạo pháo sáng xung nhiễu và củng cố hệ thống phòng thủ. Chỉ những ai đứng trong vùng sáng mới được an toàn.\n\nNhiều cấu trúc vặn vẹo khác sẽ sớm xuất hiện.</VoidAwakeningStageOneStructuresActivatedText>
   <!-- EN: All void structures have been activated. The space around the void monolith has begun to shimmer. Get ready. -->
   <VoidAwakeningStageTwoStructuresActivatedText>Tất cả cấu trúc Hư Không đã được kích hoạt. Không gian xung quanh cột đá Hư Không đã bắt đầu rung rinh mờ ảo. Hãy chuẩn bị sẵn sàng.</VoidAwakeningStageTwoStructuresActivatedText>
   <!-- EN: {STUDIER_nameDef} teleported -->
@@ -188,7 +188,7 @@
   <!-- EN: Distress signal -->
   <DistressSignalLabel>Tín hiệu cầu cứu</DistressSignalLabel>
   <!-- EN: You've intercepted a distress signal from a nearby camp of {FACTION_name}.\n\nThe frantic voice begs for immediate assistance defending against a threat. They offer everything at their camp in return for help, including shards of powerful archotechnology.\n\nAs the voice tries to explain the nature of the threat, the signal goes dead. -->
-  <DistressSignalText>Bạn vừa thu được một tín hiệu cầu cứu từ một khu trại gần đây của {FACTION_name}.\n\nGiọng nói hoảng loạn khẩn cầu được chi viện khẩn cấp để chống lại một mối đe dọa. Họ hứa sẽ giao nộp mọi thứ trong trại để đổi lấy sự giúp đỡ, bao gồm cả những mảnh công nghệ Archotech uy lực.\n\nNgay khi giọng nói đó cố gắng giải thích bản chất của mối đe dọa, tín hiệu bỗng ngắt hẳn.</DistressSignalText>
+  <DistressSignalText>Bạn vừa thu được một tín hiệu cầu cứu từ một khu trại gần đây của {FACTION_name}.\n\nGiọng nói hoảng loạn khẩn cầu được chi viện khẩn cấp để chống lại một mối đe dọa. Họ hứa sẽ giao nộp mọi thứ trong trại để đổi lấy sự giúp đỡ, bao gồm cả những mảnh vỡ hắc ám Archotech uy lực.\n\nNgay khi giọng nói đó cố gắng giải thích bản chất của mối đe dọa, tín hiệu bỗng ngắt hẳn.</DistressSignalText>
   <!-- EN: Ambush -->
   <DistressSignalAmbushLabel>Phục kích</DistressSignalAmbushLabel>
   <!-- EN: Fleshbeasts are emerging from a nearby pit burrow! -->

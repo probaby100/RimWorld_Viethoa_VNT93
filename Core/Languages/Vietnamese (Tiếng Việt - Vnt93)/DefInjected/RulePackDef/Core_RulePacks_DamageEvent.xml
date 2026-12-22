@@ -102,7 +102,7 @@
   <DamageEvent_PowerBeam.rulePack.rulesStrings>
     <li>damage_source->[sky] như xé toạc trút cơn thịnh nộ xuống</li>
     <li>damage_source->Một chùm tia mang [power] kinh hoàng [damaged_past]</li>
-    <li>damage_source->Một cột [light] giáng xuống [damaged_past]</li>
+    <li>damage_source->Một cột [light] từ trên cao [damaged_past]</li>
     <li>sky->Bầu trời</li>
     <li>sky->Tầng mây</li>
     <li>sky->Thiên khung</li>
@@ -168,7 +168,7 @@
     <li>damaged_present->đục thủng</li>
     <li>damaged_present->đâm xuyên</li>
     <li>damaged_present->xuyên thủng</li>
-    <li>damaged_present->chọc thẳng vào</li>
+    <li>damaged_present->chọc thẳng</li>
     <li>destroyed_present->xé nát tan tành</li>
     <li>destroyed_present->xé vụn</li>
     <li>destroyed_present->rạch toác</li>

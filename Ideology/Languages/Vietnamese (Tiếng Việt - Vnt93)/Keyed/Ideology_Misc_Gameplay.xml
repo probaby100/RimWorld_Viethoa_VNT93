@@ -637,7 +637,7 @@
   <!-- EN: One of these conditions will be healed -->
   <HealingCycleOneWillHeal>Một trong các tình trạng sau sẽ được chữa khỏi</HealingCycleOneWillHeal>
   <!-- EN: Missing required research -->
-  <MissingRequiredResearch>Thiếu công nghệ nghiên cứu yêu cầu</MissingRequiredResearch>
+  <MissingRequiredResearch>Thiếu nghiên cứu yêu cầu</MissingRequiredResearch>
   <!-- EN: Requires -->
   <BiosculpterRequiresIngredients>Yêu cầu</BiosculpterRequiresIngredients>
   <!-- EN: On completion of the {CYCLE} cycle, the following will occur -->

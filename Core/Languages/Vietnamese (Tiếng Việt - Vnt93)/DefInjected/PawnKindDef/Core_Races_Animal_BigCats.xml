@@ -2,82 +2,15 @@
 <LanguageData>
 <!-- EN: cougar -->
   <Cougar.label>báo sư tử</Cougar.label>
-  <Cougar.labelFemale>báo sư tử cái</Cougar.labelFemale>
-  <Cougar.labelFemalePlural>báo sư tử cái</Cougar.labelFemalePlural>
-  <Cougar.labelMale>báo sư tử đực</Cougar.labelMale>
-  <Cougar.labelMalePlural>báo sư tử đực</Cougar.labelMalePlural>
-  <Cougar.labelPlural>báo sư tử</Cougar.labelPlural>
-  <Cougar.lifeStages.0.label>báo sư tử non</Cougar.lifeStages.0.label>
-  <Cougar.lifeStages.0.labelFemale>báo sư tử non</Cougar.lifeStages.0.labelFemale>
-  <Cougar.lifeStages.0.labelFemalePlural>báo sư tử non</Cougar.lifeStages.0.labelFemalePlural>
-  <Cougar.lifeStages.0.labelMale>báo sư tử non</Cougar.lifeStages.0.labelMale>
-  <Cougar.lifeStages.0.labelMalePlural>báo sư tử non</Cougar.lifeStages.0.labelMalePlural>
-  <Cougar.lifeStages.0.labelPlural>báo sư tử non</Cougar.lifeStages.0.labelPlural>
-  <Cougar.lifeStages.1.label>báo sư tử tơ</Cougar.lifeStages.1.label>
-  <Cougar.lifeStages.1.labelFemale>báo sư tử cái tơ</Cougar.lifeStages.1.labelFemale>
-  <Cougar.lifeStages.1.labelFemalePlural>báo sư tử cái tơ</Cougar.lifeStages.1.labelFemalePlural>
-  <Cougar.lifeStages.1.labelMale>báo sư tử đực tơ</Cougar.lifeStages.1.labelMale>
-  <Cougar.lifeStages.1.labelMalePlural>báo sư tử đực tơ</Cougar.lifeStages.1.labelMalePlural>
-  <Cougar.lifeStages.1.labelPlural>báo sư tử tơ</Cougar.lifeStages.1.labelPlural>
-  <Cougar.lifeStages.2.label>báo sư tử</Cougar.lifeStages.2.label>
-  <Cougar.lifeStages.2.labelFemale>báo sư tử cái</Cougar.lifeStages.2.labelFemale>
-  <Cougar.lifeStages.2.labelFemalePlural>báo sư tử cái</Cougar.lifeStages.2.labelFemalePlural>
-  <Cougar.lifeStages.2.labelMale>báo sư tử đực</Cougar.lifeStages.2.labelMale>
-  <Cougar.lifeStages.2.labelMalePlural>báo sư tử đực</Cougar.lifeStages.2.labelMalePlural>
-  <Cougar.lifeStages.2.labelPlural>báo sư tử</Cougar.lifeStages.2.labelPlural>
   
   <!-- EN: lynx -->
   <Lynx.label>linh miêu</Lynx.label>
-  <Lynx.labelFemale>linh miêu cái</Lynx.labelFemale>
-  <Lynx.labelFemalePlural>linh miêu cái</Lynx.labelFemalePlural>
-  <Lynx.labelMale>linh miêu đực</Lynx.labelMale>
-  <Lynx.labelMalePlural>linh miêu đực</Lynx.labelMalePlural>
   <!-- EN: lynx -->
   <Lynx.labelPlural>linh miêu</Lynx.labelPlural>
   <!-- EN: lynx kitten -->
   <Lynx.lifeStages.lynx_kitten.label>linh miêu non</Lynx.lifeStages.lynx_kitten.label>
-  <Lynx.lifeStages.lynx_kitten.labelFemale>linh miêu non</Lynx.lifeStages.lynx_kitten.labelFemale>
-  <Lynx.lifeStages.lynx_kitten.labelFemalePlural>linh miêu non</Lynx.lifeStages.lynx_kitten.labelFemalePlural>
-  <Lynx.lifeStages.lynx_kitten.labelMale>linh miêu non</Lynx.lifeStages.lynx_kitten.labelMale>
-  <Lynx.lifeStages.lynx_kitten.labelMalePlural>linh miêu non</Lynx.lifeStages.lynx_kitten.labelMalePlural>
-  <Lynx.lifeStages.lynx_kitten.labelPlural>linh miêu non</Lynx.lifeStages.lynx_kitten.labelPlural>
-  <Lynx.lifeStages.1.label>linh miêu tơ</Lynx.lifeStages.1.label>
-  <Lynx.lifeStages.1.labelFemale>linh miêu cái tơ</Lynx.lifeStages.1.labelFemale>
-  <Lynx.lifeStages.1.labelFemalePlural>linh miêu cái tơ</Lynx.lifeStages.1.labelFemalePlural>
-  <Lynx.lifeStages.1.labelMale>linh miêu đực tơ</Lynx.lifeStages.1.labelMale>
-  <Lynx.lifeStages.1.labelMalePlural>linh miêu đực tơ</Lynx.lifeStages.1.labelMalePlural>
-  <Lynx.lifeStages.1.labelPlural>linh miêu tơ</Lynx.lifeStages.1.labelPlural>
-  <Lynx.lifeStages.2.label>linh miêu</Lynx.lifeStages.2.label>
-  <Lynx.lifeStages.2.labelFemale>linh miêu cái</Lynx.lifeStages.2.labelFemale>
-  <Lynx.lifeStages.2.labelFemalePlural>linh miêu cái</Lynx.lifeStages.2.labelFemalePlural>
-  <Lynx.lifeStages.2.labelMale>linh miêu đực</Lynx.lifeStages.2.labelMale>
-  <Lynx.lifeStages.2.labelMalePlural>linh miêu đực</Lynx.lifeStages.2.labelMalePlural>
-  <Lynx.lifeStages.2.labelPlural>linh miêu</Lynx.lifeStages.2.labelPlural>
   
   <!-- EN: panther -->
   <Panther.label>báo đen</Panther.label>
-  <Panther.labelFemale>báo đen cái</Panther.labelFemale>
-  <Panther.labelFemalePlural>báo đen cái</Panther.labelFemalePlural>
-  <Panther.labelMale>báo đen đực</Panther.labelMale>
-  <Panther.labelMalePlural>báo đen đực</Panther.labelMalePlural>
-  <Panther.labelPlural>báo đen</Panther.labelPlural>
-  <Panther.lifeStages.0.label>báo đen non</Panther.lifeStages.0.label>
-  <Panther.lifeStages.0.labelFemale>báo đen non</Panther.lifeStages.0.labelFemale>
-  <Panther.lifeStages.0.labelFemalePlural>báo đen non</Panther.lifeStages.0.labelFemalePlural>
-  <Panther.lifeStages.0.labelMale>báo đen non</Panther.lifeStages.0.labelMale>
-  <Panther.lifeStages.0.labelMalePlural>báo đen non</Panther.lifeStages.0.labelMalePlural>
-  <Panther.lifeStages.0.labelPlural>báo đen non</Panther.lifeStages.0.labelPlural>
-  <Panther.lifeStages.1.label>báo đen tơ</Panther.lifeStages.1.label>
-  <Panther.lifeStages.1.labelFemale>báo đen cái tơ</Panther.lifeStages.1.labelFemale>
-  <Panther.lifeStages.1.labelFemalePlural>báo đen cái tơ</Panther.lifeStages.1.labelFemalePlural>
-  <Panther.lifeStages.1.labelMale>báo đen đực tơ</Panther.lifeStages.1.labelMale>
-  <Panther.lifeStages.1.labelMalePlural>báo đen đực tơ</Panther.lifeStages.1.labelMalePlural>
-  <Panther.lifeStages.1.labelPlural>báo đen tơ</Panther.lifeStages.1.labelPlural>
-  <Panther.lifeStages.2.label>báo đen</Panther.lifeStages.2.label>
-  <Panther.lifeStages.2.labelFemale>báo đen cái</Panther.lifeStages.2.labelFemale>
-  <Panther.lifeStages.2.labelFemalePlural>báo đen cái</Panther.lifeStages.2.labelFemalePlural>
-  <Panther.lifeStages.2.labelMale>báo đen đực</Panther.lifeStages.2.labelMale>
-  <Panther.lifeStages.2.labelMalePlural>báo đen đực</Panther.lifeStages.2.labelMalePlural>
-  <Panther.lifeStages.2.labelPlural>báo đen</Panther.lifeStages.2.labelPlural>
   
 </LanguageData>

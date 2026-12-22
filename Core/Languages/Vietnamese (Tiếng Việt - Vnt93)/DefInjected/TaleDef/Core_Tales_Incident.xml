@@ -694,7 +694,7 @@
     <li>behavior->đang tràn tới</li>
     <li>behavior->đang tiến sát</li>
     <li>behavior->di chuyển nhanh vun vút</li>
-    <li>behavior->xoáy tít cuồn cuộn</li>
+    <li>behavior->cuồn cuộn xoay tít</li>
     <li>circumstance_phrase->cuốn theo đất đá và mảnh vỡ</li>
     <li>circumstance_phrase->băng ngang qua một [TerrainFeature]</li>
     <li>circumstance_phrase->che khuất mù mịt một [TerrainFeature]</li>
@@ -743,7 +743,7 @@
     <li>behavior->đang tràn tới</li>
     <li>behavior->đang tiến sát</li>
     <li>behavior->di chuyển nhanh vun vút</li>
-    <li>behavior->xoáy tít cuồn cuộn</li>
+    <li>behavior->cuồn cuộn xoay tít</li>
     <li>circumstance_phrase->cuốn theo đất đá và mảnh vỡ</li>
     <li>circumstance_phrase->băng ngang qua một [TerrainFeature]</li>
     <li>circumstance_phrase->che khuất mù mịt một [TerrainFeature]</li>

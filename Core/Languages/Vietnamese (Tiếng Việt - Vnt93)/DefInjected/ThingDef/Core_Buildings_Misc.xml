@@ -105,7 +105,7 @@
   <!-- EN: pod launcher -->
   <PodLauncher.label>bệ phóng kén vận tải</PodLauncher.label>
   <!-- EN: A fueling port for launching one transport pod. Pod launchers can launch as a group - but the launchers must be placed adjacent to each other. -->
-  <PodLauncher.description>Một cổng tiếp nhiên liệu để phóng một kén vận tải phóng đi. Các bệ phóng kén có thể phóng theo nhóm - nhưng các bệ phóng phải được đặt sát cạnh nhau.</PodLauncher.description>
+  <PodLauncher.description>Một cổng tiếp nhiên liệu để phóng một kén vận tải. Các bệ phóng kén có thể phóng theo nhóm - nhưng các bệ phóng phải được đặt sát cạnh nhau.</PodLauncher.description>
   
   <!-- EN: sarcophagus -->
   <Sarcophagus.label>quan tài chạm khắc</Sarcophagus.label>
@@ -128,7 +128,7 @@
   <ToolCabinet.description>Tăng tốc độ làm việc khi đặt gần bàn chế tạo. Một bàn chế tạo có thể sử dụng tối đa hai tủ dụng cụ.</ToolCabinet.description>
   
   <!-- EN: transport pod -->
-  <TransportPod.label>kén vận tải phóng đi</TransportPod.label>
+  <TransportPod.label>kén vận tải</TransportPod.label>
   <!-- EN: A launchable cargo pod capable of carrying people, items, or animals. Can be used for sending gifts, transporting people or supplies, surprise attacks, or reinforcing battles. -->
   <TransportPod.description>Một khoang chở hàng có thể phóng đi, đủ khả năng chở người, vật phẩm hoặc động vật. Có thể dùng để gửi quà, vận chuyển người hoặc nhu yếu phẩm, tập kích bất ngờ hoặc chi viện cho các trận chiến.</TransportPod.description>
   

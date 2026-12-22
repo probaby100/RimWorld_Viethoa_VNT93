@@ -76,7 +76,7 @@
   <!-- EN: There can be only one leader. This will dismiss {PAWN_labelShort} from their {OTHERROLE_labelDef} role, which will make {PAWN_objective} upset. -->
   <ChooseRoleConfirmAssignReplaceLeader>Chỉ có thể có một thủ lĩnh. Việc này sẽ bãi nhiệm {PAWN_labelShort} khỏi vai trò {OTHERROLE_labelDef}, khiến {PAWN_objective} bực bội.</ChooseRoleConfirmAssignReplaceLeader>
   <!-- EN: You're about to dismiss {PAWN_labelShort} from the role of {ROLE_labelIndef}. This will upset {PAWN_objective}. -->
-  <ChooseRoleConfirmUnassign>Bạn sắp bãi nhiệm {PAWN_labelShort} khỏi vai trò {ROLE_labelIndef}. Việc này sẽ khiến {PAWN_objective} bực bội.</ChooseRoleConfirmUnassign>
+  <ChooseRoleConfirmUnassign>Bạn sắp bãi nhiệm {PAWN_labelShort} khỏi cương vị {ROLE_labelIndef}. Việc này sẽ khiến {PAWN_objective} bực bội.</ChooseRoleConfirmUnassign>
   <!-- EN: {PAWN_labelShort} will gain the following abilities -->
   <ChooseRoleListAbilities>{PAWN_labelShort} sẽ nhận được các khả năng sau</ChooseRoleListAbilities>
   <!-- EN: The {ROLE_label} role requires the following apparel -->
@@ -125,7 +125,7 @@
   <!-- EN: {PAWN_nameDef}'s ideoligion -->
   <AbilityIdeoConvertBreakdownPawnIdeo>Hệ tư tưởng tín ngưỡng của {PAWN_nameDef}</AbilityIdeoConvertBreakdownPawnIdeo>
   <!-- EN: {MEME} vs {TRAIT} trait -->
-  <AbilityIdeoConvertBreakdownMemeVsTrait>{MEME} đối nghịch tính cách {TRAIT}</AbilityIdeoConvertBreakdownMemeVsTrait>
+  <AbilityIdeoConvertBreakdownMemeVsTrait>{MEME} với tính cách {TRAIT}</AbilityIdeoConvertBreakdownMemeVsTrait>
 
   <!-- EN: {PAWN_labelShort} was already counselled recently. -->
   <AbilityCantApplyAlreadyCounselled>{PAWN_labelShort} mới được khuyên giải gần đây rồi.</AbilityCantApplyAlreadyCounselled>

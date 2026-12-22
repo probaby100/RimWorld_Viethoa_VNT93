@@ -21,7 +21,7 @@
     <li>circumstance_phrase->trong khi nút Hư Không phát ra thứ ánh sáng ma mị</li>
     <li>circumstance_phrase->trong tiếng thì thầm vọng lại của Hư Không ở hậu cảnh</li>
     <li>desc_sentence->Thứ kim loại xám xịt ép chặt lấy không gian từ mọi phía.</li>
-    <li>desc_sentence->Những người định cư khác hiện lên [side_position], đang thấp thỏm chờ ngày trở về của [PAWN_nameDef].</li>
+    <li>desc_sentence->Những dân thuộc địa khác hiện lên [side_position], đang thấp thỏm chờ ngày trở về của [PAWN_nameDef].</li>
     <li>desc_sentence->Khuôn mặt của [PAWN_nameDef] để lộ rõ rằng [PAWN_pronoun] đang dằn vặt trước lựa chọn bày ra trước mắt [PAWN_objective].</li>
   </ClosedTheVoid.rulePack.rulesStrings>
   
@@ -49,7 +49,7 @@
     <li>circumstance_phrase->với nụ cười rợn người trên môi</li>
     <li>desc_sentence->[PAWN_nameDef] tỏa ra luồng khí tức quyền năng đầy điềm gở, như một minh chứng cho bản khế ước [PAWN_possessive] với Hư Không.</li>
     <li>desc_sentence->Đôi mắt của [PAWN_nameDef] bắt đầu ánh lên thứ hào quang dị giới.</li>
-    <li>desc_sentence->Những người định cư khác hiện lên [side_position], đầy hoài nghi về sự sáng suốt trong lựa chọn của [PAWN_nameDef].</li>
+    <li>desc_sentence->Những dân thuộc địa khác hiện lên [side_position], đầy hoài nghi về sự sáng suốt trong lựa chọn của [PAWN_nameDef].</li>
   </EmbracedTheVoid.rulePack.rulesStrings>
   
   <!-- EN: performed a psychic ritual -->

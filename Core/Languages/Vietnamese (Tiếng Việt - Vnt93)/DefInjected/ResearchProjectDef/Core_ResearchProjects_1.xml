@@ -84,7 +84,7 @@
 <!-- EN: complex furniture -->
   <ComplexFurniture.label>nội thất phức tạp</ComplexFurniture.label>
   <!-- EN: Build complex furniture like beds, end tables, dining chairs, armchairs, dressers, tool cabinets, billiards tables, and poker tables, vents, sarcophagi, and more. -->
-  <ComplexFurniture.description>Xây dựng các món nội thất phức tạp như giường, tủ đầu giường, ghế ăn, ghế bành, tủ ngăn kéo, tủ dụng cụ, bàn bi-a, bàn bài poker, lỗ thông hơi, quan tài đá và nhiều thứ khác.</ComplexFurniture.description>
+  <ComplexFurniture.description>Xây dựng các món nội thất phức tạp như giường, tủ đầu giường, ghế ăn, ghế bành, tủ ngăn kéo, tủ dụng cụ, bàn bi-a, bàn bài poker, lỗ thông hơi, quan tài chạm khắc và nhiều thứ khác.</ComplexFurniture.description>
   <!-- EN:
     <li>subject->carpentry</li>
     <li>subject_story->studied woodcarving under a master carpenter</li>
@@ -288,14 +288,14 @@
   -->
   <PsychiteRefining.generalRules.rulesStrings>
     <li>subject->sản xuất chất kích thích Psychite</li>
-    <li>subject_story->đã dùng công việc giảng dạy tại trường đại học [ANYPAWN_possessive] làm vỏ bọc cho hoạt động buôn bán chất kích thích [ANYPAWN_possessive]</li>
+    <li>subject_story->đã dùng công việc giảng dạy đại học [ANYPAWN_possessive] làm vỏ bọc cho hoạt động buôn bán chất kích thích [ANYPAWN_possessive]</li>
     <li>subject_story->đã lập nên một cộng đồng nơi người ta trộn liều nhẹ Flake vào thức ăn</li>
     <li>subject_story->đã vận động hành lang để hợp pháp hóa Yayo trên một thế giới đô thị đặc lân cận</li>
     <li>subject_gerund->tinh chế Psychite</li>
   </PsychiteRefining.generalRules.rulesStrings>
   
   <!-- EN: psychoid brewing -->
-  <PsychoidBrewing.label>pha chế lá psychoid</PsychoidBrewing.label>
+  <PsychoidBrewing.label>pha chế lá Psychoid</PsychoidBrewing.label>
   <!-- EN: Prepare psychoid leaves into a mildly euphoria-inducing and addictive tea at the campfire or cooking stove. -->
   <PsychoidBrewing.description>Chế biến lá Psychoid thành một loại trà gây nghiện và mang lại cảm giác hưng phấn nhẹ tại lửa trại hoặc bếp nấu.</PsychoidBrewing.description>
   <!-- EN:

@@ -21,12 +21,12 @@
   <!-- EN: The following visitors feel ignored and are becoming increasingly upset -->
   <CreepJoinerTimeoutDesc>Những vị khách sau cảm thấy bị phớt lờ và đang ngày càng tỏ ra khó chịu</CreepJoinerTimeoutDesc>
   <!-- EN: Select a colonist and right-click on the visitor.\n\nAct quickly... they don't like being ignored. -->
-  <CreepJoinerTimeoutDescAppended>Hãy chọn một người định cư rồi nhấp chuột phải vào vị khách đó.\n\nHành động nhanh lên... họ không thích bị phớt lờ đâu.</CreepJoinerTimeoutDescAppended>
+  <CreepJoinerTimeoutDescAppended>Hãy chọn một dân thuộc địa rồi nhấp chuột phải vào vị khách đó.\n\nHành động nhanh lên... họ không thích bị phớt lờ đâu.</CreepJoinerTimeoutDescAppended>
 
   <!-- EN: Undercave unstable -->
   <Alert_UndercaveUnstable>Hang sâu lòng đất bất ổn</Alert_UndercaveUnstable>
   <!-- EN: The undercave has become unstable and will collapse soon.\n\nGet your colonists out before it's too late. -->
-  <Alert_UndercaveUnstableDesc>Hang sâu lòng đất đã trở nên bất ổn và sẽ sớm sụp đổ.\n\nHãy đưa toàn bộ người định cư ra ngoài trước khi quá muộn.</Alert_UndercaveUnstableDesc>
+  <Alert_UndercaveUnstableDesc>Hang sâu lòng đất đã trở nên bất ổn và sẽ sớm sụp đổ.\n\nHãy đưa toàn bộ dân thuộc địa ra ngoài trước khi quá muộn.</Alert_UndercaveUnstableDesc>
 
   <!-- EN: Cultist psychic ritual -->
   <Alert_CultistPsychicRitual>Tín đồ tà giáo làm nghi lễ tâm linh hắc ám</Alert_CultistPsychicRitual>
@@ -89,7 +89,7 @@
   <!-- EN: Gray flesh -->
   <AlertGrayFleshSample>Mẫu thịt xám</AlertGrayFleshSample>
   <!-- EN: You've discovered a strip of fleshy tissue. Analyze it to learn more about the biosignature. -->
-  <AlertGrayFleshSampleDesc>Bạn đã phát hiện một mảnh mô thịt xám. Hãy phân tích nó để tìm hiểu thêm về dấu ấn sinh học.</AlertGrayFleshSampleDesc>
+  <AlertGrayFleshSampleDesc>Bạn đã phát hiện một mảnh mô thịt xám. Hãy phân tích nó để tìm hiểu thêm về dấu hiệu sinh học.</AlertGrayFleshSampleDesc>
   <!-- EN: Neural lump -->
   <AlertNeuralLump>Khối mô thần kinh</AlertNeuralLump>
   <!-- EN: A fleshmass nerve bundle has dropped a neural lump. Analyze it to learn how to kill the fleshmass heart. -->

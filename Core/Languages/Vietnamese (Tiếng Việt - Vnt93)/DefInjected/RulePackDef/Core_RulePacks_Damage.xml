@@ -110,13 +110,13 @@
     <li>damaged_present->làm hư hại</li>
     <li>damaged_present->làm bị thương</li>
     <li>damaged_present->làm tổn hại</li>
-    <li>destroyed_past->đã thiêu thành tro</li>
+    <li>destroyed_past->đã đốt cháy rụi</li>
     <li>destroyed_past->đã thiêu rụi hoàn toàn</li>
     <li>destroyed_past->đã thiêu cháy đen</li>
     <li>destroyed_past->đã thiêu hủy hoàn toàn</li>
     <li>destroyed_past->đã hủy diệt trong biển lửa</li>
     <li>destroyed_past->đã kích nổ bùng cháy</li>
-    <li>destroyed_present->thiêu thành tro</li>
+    <li>destroyed_present->đốt cháy rụi</li>
     <li>destroyed_present->thiêu rụi hoàn toàn</li>
     <li>destroyed_present->thiêu cháy đen</li>
     <li>destroyed_present->thiêu hủy hoàn toàn</li>
@@ -130,7 +130,7 @@
     <li>destroyed_past->damaged_past</li>
   -->
   <Damage_Smoke.rulePack.rulesStrings>
-    <li>damaged_past->đã phả khói mù mịt vào</li>
+    <li>damaged_past->đã phả khói mù mịt lên</li>
     <li>damaged_past->đã bao phủ sương khói lên</li>
     <li>damaged_past->đã phủ mây khói mù lên</li>
     <li>destroyed_past->đã nhấn chìm trong màn khói mù mịt</li>

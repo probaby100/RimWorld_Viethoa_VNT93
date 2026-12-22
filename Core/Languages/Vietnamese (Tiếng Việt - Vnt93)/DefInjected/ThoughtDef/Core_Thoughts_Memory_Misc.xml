@@ -34,7 +34,7 @@
   <ColonistBanishedToDie.stages.colonist_banished_to_death.description>Chúng ta đã đuổi một người đi theo cách mà họ gần như chẳng có cơ hội sống sót nào.</ColonistBanishedToDie.stages.colonist_banished_to_death.description>
   
   <!-- EN: Colonist prisoner escaped -->
-  <ColonyPrisonerEscaped.stages.Colonist_prisoner_escaped.label>Tù nhân thuộc địa bỏ trốn</ColonyPrisonerEscaped.stages.Colonist_prisoner_escaped.label>
+  <ColonyPrisonerEscaped.stages.Colonist_prisoner_escaped.label>Tù nhân là dân thuộc địa bỏ trốn</ColonyPrisonerEscaped.stages.Colonist_prisoner_escaped.label>
   <!-- EN: Can't we keep control of our own people? I feel like anything could happen to me here. -->
   <ColonyPrisonerEscaped.stages.Colonist_prisoner_escaped.description>Chẳng lẽ chúng ta không thể kiểm soát nổi người của chính mình sao? Tôi cảm thấy ở đây chuyện gì cũng có thể xảy ra với mình.</ColonyPrisonerEscaped.stages.Colonist_prisoner_escaped.description>
   
@@ -54,7 +54,7 @@
   <!-- EN: defeated mech cluster -->
   <DefeatedMechCluster.stages.defeated_mech_cluster.label>đã tiêu diệt cụm cơ giới</DefeatedMechCluster.stages.defeated_mech_cluster.label>
   <!-- EN: Blood beats metal, you damn machines! -->
-  <DefeatedMechCluster.stages.defeated_mech_cluster.description>Máu thịt chiến thắng kim loại, lũ máy móc chết tiệt!</DefeatedMechCluster.stages.defeated_mech_cluster.description>
+  <DefeatedMechCluster.stages.defeated_mech_cluster.description>Máu thịt thắng kim loại, lũ máy móc khốn kiếp!</DefeatedMechCluster.stages.defeated_mech_cluster.description>
   
   <!-- EN: denied joining -->
   <DeniedJoining.stages.denied_joining.label>từ chối cho gia nhập</DeniedJoining.stages.denied_joining.label>

@@ -1,16 +1,16 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <LanguageData>
 <!-- EN: animal personhood agreement -->
-  <AnimalPersonhood_AnimalPersonhood.label>đồng thuận bình quyền động vật</AnimalPersonhood_AnimalPersonhood.label>
+  <AnimalPersonhood_AnimalPersonhood.label>đồng thuận bình đẳng động vật</AnimalPersonhood_AnimalPersonhood.label>
   
   <!-- EN: cannibalism agreement -->
   <Cannibal_Cannibal.label>đồng thuận ăn thịt người</Cannibal_Cannibal.label>
   
   <!-- EN: cannibal vs flesh purity -->
-  <Cannibal_FleshPurity.label>ăn thịt người đối lập thuần khiết thể xác</Cannibal_FleshPurity.label>
+  <Cannibal_FleshPurity.label>ăn thịt người tương hợp thuần khiết thể xác</Cannibal_FleshPurity.label>
   
   <!-- EN: cannibal vs pain is virtue -->
-  <Cannibal_PainIsVirtue.label>ăn thịt người đối lập đau đớn là đức hạnh</Cannibal_PainIsVirtue.label>
+  <Cannibal_PainIsVirtue.label>ăn thịt người tương hợp đau đớn là đức hạnh</Cannibal_PainIsVirtue.label>
   
   <!-- EN: collectivist agreement -->
   <Collectivist_Collectivist.label>đồng thuận chủ nghĩa tập thể</Collectivist_Collectivist.label>
@@ -19,13 +19,13 @@
   <Collectivist_Individualist.label>chủ nghĩa tập thể đối lập chủ nghĩa cá nhân</Collectivist_Individualist.label>
   
   <!-- EN: female supremacy agreement -->
-  <FemaleSupremacy_FemaleSupremacy.label>đồng thuận nữ quyền thượng tôn</FemaleSupremacy_FemaleSupremacy.label>
+  <FemaleSupremacy_FemaleSupremacy.label>đồng thuận nữ quyền tối thượng</FemaleSupremacy_FemaleSupremacy.label>
   
   <!-- EN: female supremacy vs individualist -->
-  <FemaleSupremacy_Individualist.label>nữ quyền thượng tôn đối lập chủ nghĩa cá nhân</FemaleSupremacy_Individualist.label>
+  <FemaleSupremacy_Individualist.label>nữ quyền tối thượng đối lập chủ nghĩa cá nhân</FemaleSupremacy_Individualist.label>
   
   <!-- EN: female supremacy vs male supremacy -->
-  <FemaleSupremacy_MaleSupremacy.label>nữ quyền thượng tôn đối lập nam quyền thượng tôn</FemaleSupremacy_MaleSupremacy.label>
+  <FemaleSupremacy_MaleSupremacy.label>nữ quyền tối thượng đối lập nam quyền tối thượng</FemaleSupremacy_MaleSupremacy.label>
   
   <!-- EN: flesh purity agreement -->
   <FleshPurity_FleshPurity.label>đồng thuận thuần khiết thể xác</FleshPurity_FleshPurity.label>
@@ -43,16 +43,16 @@
   <HighLife_HighLife.label>đồng thuận đời sống phê pha</HighLife_HighLife.label>
   
   <!-- EN: human primacy vs animal personhood -->
-  <HumanPrimacy_AnimalPersonhood.label>nhân loại tối thượng đối lập bình quyền động vật</HumanPrimacy_AnimalPersonhood.label>
+  <HumanPrimacy_AnimalPersonhood.label>nhân loại tối thượng đối lập bình đẳng động vật</HumanPrimacy_AnimalPersonhood.label>
   
   <!-- EN: human primacy vs flesh purity -->
-  <HumanPrimacy_FleshPurity.label>nhân loại tối thượng đối lập thuần khiết thể xác</HumanPrimacy_FleshPurity.label>
+  <HumanPrimacy_FleshPurity.label>nhân loại tối thượng tương hợp thuần khiết thể xác</HumanPrimacy_FleshPurity.label>
   
   <!-- EN: human primacy agreement -->
   <HumanPrimacy_HumanPrimacy.label>đồng thuận nhân loại tối thượng</HumanPrimacy_HumanPrimacy.label>
   
   <!-- EN: human primacy vs transhumanist -->
-  <HumanPrimacy_Transhumanist.label>nhân loại tối thượng đối lập chủ nghĩa siêu nhân hóa</HumanPrimacy_Transhumanist.label>
+  <HumanPrimacy_Transhumanist.label>nhân loại tối thượng tương hợp chủ nghĩa siêu nhân hóa</HumanPrimacy_Transhumanist.label>
   
   <!-- EN: individualist vs cannibal -->
   <Individualist_Cannibal.label>chủ nghĩa cá nhân đối lập ăn thịt người</Individualist_Cannibal.label>
@@ -67,13 +67,13 @@
   <Loyalist_All.label>lòng trung thành</Loyalist_All.label>
   
   <!-- EN: male supremacy vs individualist -->
-  <MaleSupremacy_Individualist.label>nam quyền thượng tôn đối lập chủ nghĩa cá nhân</MaleSupremacy_Individualist.label>
+  <MaleSupremacy_Individualist.label>nam quyền tối thượng đối lập chủ nghĩa cá nhân</MaleSupremacy_Individualist.label>
   
   <!-- EN: male supremacy agreement -->
-  <MaleSupremacy_MaleSupremacy.label>đồng thuận nam quyền thượng tôn</MaleSupremacy_MaleSupremacy.label>
+  <MaleSupremacy_MaleSupremacy.label>đồng thuận nam quyền tối thượng</MaleSupremacy_MaleSupremacy.label>
   
   <!-- EN: nature primacy vs animal personhood -->
-  <NaturePrimacy_AnimalPersonhood.label>tự nhiên tối thượng đối lập bình quyền động vật</NaturePrimacy_AnimalPersonhood.label>
+  <NaturePrimacy_AnimalPersonhood.label>tự nhiên tối thượng tương hợp bình đẳng động vật</NaturePrimacy_AnimalPersonhood.label>
   
   <!-- EN: nature primacy vs human primacy -->
   <NaturePrimacy_HumanPrimacy.label>tự nhiên tối thượng đối lập nhân loại tối thượng</NaturePrimacy_HumanPrimacy.label>
@@ -94,7 +94,7 @@
   <Raider_All.label>kẻ cướp bóc</Raider_All.label>
   
   <!-- EN: rancher vs animal personhood -->
-  <Rancher_AnimalPersonhood.label>chủ trang trại chăn nuôi đối lập bình quyền động vật</Rancher_AnimalPersonhood.label>
+  <Rancher_AnimalPersonhood.label>chủ trang trại chăn nuôi đối lập bình đẳng động vật</Rancher_AnimalPersonhood.label>
   
   <!-- EN: rancher vs nature primacy -->
   <Rancher_NaturePrimacy.label>chủ trang trại chăn nuôi đối lập tự nhiên tối thượng</Rancher_NaturePrimacy.label>
@@ -103,7 +103,7 @@
   <SameIdeo.label>cùng theo {0_name}</SameIdeo.label>
   
   <!-- EN: supremacist -->
-  <Supremacist_All.label>chủ nghĩa bá quyền</Supremacist_All.label>
+  <Supremacist_All.label>bá quyền tối thượng</Supremacist_All.label>
   
   <!-- EN: transhumanist agreement -->
   <Transhumanist_Transhumanist.label>đồng thuận chủ nghĩa siêu nhân hóa</Transhumanist_Transhumanist.label>

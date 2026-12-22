@@ -6,7 +6,7 @@
     <li>joinerFactionInfo-></li>
   -->
   <Util_JoinerDropIn.questDescriptionRules.rulesStrings>
-    <li>rewardDescription->một [joiner_title] [joiner_age] tuổi tên là [joiner_nameDef] sẽ đáp xuống bằng kén vận tải phóng đi.[joinerFactionInfo][joiner_relationInfo]</li>
+    <li>rewardDescription->một [joiner_title] [joiner_age] tuổi tên là [joiner_nameDef] sẽ đáp xuống bằng kén vận tải.[joinerFactionInfo][joiner_relationInfo]</li>
     <li>joinerFactionInfo(priority=1)-> [joiner_pronoun] là thành viên của [joiner_factionName].</li>
     <li>joinerFactionInfo-></li>
   </Util_JoinerDropIn.questDescriptionRules.rulesStrings>
@@ -22,7 +22,7 @@
     <li>rewardDescription->transport pods with the following resources will arrive (total value [itemPodsTotalMarketValue_money]):\n\n[itemPodsContents]</li>
   -->
   <Util_SendItemPods.questDescriptionRules.rulesStrings>
-    <li>rewardDescription->các kén vận tải phóng đi chở những tài nguyên sau sẽ được gửi tới (tổng giá trị [itemPodsTotalMarketValue_money]):\n\n[itemPodsContents]</li>
+    <li>rewardDescription->các kén vận tải chở những tài nguyên sau sẽ được gửi tới (tổng giá trị [itemPodsTotalMarketValue_money]):\n\n[itemPodsContents]</li>
   </Util_SendItemPods.questDescriptionRules.rulesStrings>
   
 </LanguageData>

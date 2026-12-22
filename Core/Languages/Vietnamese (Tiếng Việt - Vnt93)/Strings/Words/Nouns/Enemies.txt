@@ -1,4 +1,3 @@
-// Kho từ: Danh từ kẻ địch
 thảo khấu
 tội phạm
 kẻ tập kích
@@ -8,8 +7,8 @@ kẻ cướp
 giặc cướp
 kẻ lừa đảo
 kẻ bất lương
-tên trộm
-tên cướp giật
+kẻ trộm
+kẻ cướp giật
 kẻ khủng bố
 kẻ man rợ
 kẻ ăn thịt người

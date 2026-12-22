@@ -6,9 +6,9 @@
   <GravcoreAbandonedSettlementRaid_Reinforcements>Nhiều quân tiếp viện đang trên đường tới và sẽ đến nơi trong vài ngày tới. Hãy chuẩn bị nghênh chiến, hoặc rút lui trước khi chúng tới.</GravcoreAbandonedSettlementRaid_Reinforcements>
 
   <!-- EN: Relay defense response -->
-  <GravcoreMechRelayRaidLetterLabel>Phản ứng phòng vệ bộ tiếp sóng</GravcoreMechRelayRaidLetterLabel>
+  <GravcoreMechRelayRaidLetterLabel>Phản ứng phòng vệ trạm tiếp sóng</GravcoreMechRelayRaidLetterLabel>
   <!-- EN: Mechanoids are arriving to defend the relay!\n\nThey are arriving by transport pod and will attack immediately. -->
-  <GravcoreMechRelayRaidLetterText>Cơ Giới đang kéo đến để bảo vệ bộ tiếp sóng!\n\nChúng đang đáp xuống bằng kén vận tải và sẽ tấn công ngay lập tức.</GravcoreMechRelayRaidLetterText>
+  <GravcoreMechRelayRaidLetterText>Cơ Giới đang kéo đến để bảo vệ trạm tiếp sóng!\n\nChúng đang đáp xuống bằng kén vận tải và sẽ tấn công ngay lập tức.</GravcoreMechRelayRaidLetterText>
 
   <!-- EN: Amongst the remnants of the crashed mechanoid platform, a still-intact grav engine hums with energy.\n\nYou can build gravship substructure around the engine to create a new gravship. The engine pushes against gravity, levitating the ship and allowing long-distance travel.\n\nLaunch a gravship by researching basic gravtech, then building fuel tanks, thrusters, and a pilot console.\n\nLaunching a gravship will abandon your current map unless you build a grav anchor first.\n\n  - Research unlocked: Basic gravtech\n  - Flooring unlocked: Gravship substructure -->
   <GravEngineInspectedLetterContents>Giữa đống tàn tích của trạm Cơ Giới bị rơi, một động cơ phản trọng lực vẫn còn nguyên vẹn đang ngân rung đầy năng lượng.\n\nBạn có thể xây dựng cấu trúc nền tàu phản trọng lực xung quanh động cơ để tạo ra một con tàu phản trọng lực mới. Động cơ đẩy ngược lại trọng lực, nâng bổng con tàu lên không trung và cho phép di chuyển đường dài.\n\nĐể phóng tàu phản trọng lực, hãy nghiên cứu công nghệ phản trọng lực cơ bản, sau đó chế tạo các bình nhiên liệu, động cơ đẩy và một bàn điều khiển bay.\n\nViệc phóng tàu phản trọng lực sẽ bỏ lại bản đồ hiện tại của bạn trừ khi bạn xây dựng một mỏ neo phản trọng lực trước.\n\n  - Nghiên cứu đã mở khóa: Công nghệ phản trọng lực cơ bản\n  - Sàn đã mở khóa: Cấu trúc nền tàu phản trọng lực</GravEngineInspectedLetterContents>
@@ -28,7 +28,7 @@
   <!-- EN: Ancient reactor -->
   <AncientReactorArrivedLetter>Lò phản ứng cổ đại</AncientReactorArrivedLetter>
   <!-- EN: An ancient reactor is hidden within nearby ruins. The reactor is damaged and leaking, covering the region in toxic fallout. Locate and disable the reactor to obtain a gravcore and stop the fallout. -->
-  <AncientReactorArrivedLetterText>Một lò phản ứng cổ đại đang ẩn giấu trong tàn tích gần đây. Lò phản ứng này đã bị hư hại và rò rỉ, phủ kín cả khu vực trong lớp bụi phóng xạ độc. Hãy xác định vị trí và vô hiệu hóa lò phản ứng để thu được một lõi phản trọng lực và chấm dứt bụi phóng xạ.</AncientReactorArrivedLetterText>
+  <AncientReactorArrivedLetterText>Một lò phản ứng cổ đại đang ẩn giấu trong tàn tích gần đó. Lò phản ứng này đã bị hư hại và rò rỉ, phủ kín cả khu vực trong lớp bụi phóng xạ độc. Hãy xác định vị trí và vô hiệu hóa lò phản ứng để thu được một lõi phản trọng lực và chấm dứt bụi phóng xạ.</AncientReactorArrivedLetterText>
 
   <!-- Frozen Terraformer -->
   <!-- EN: Ancient terraformer -->

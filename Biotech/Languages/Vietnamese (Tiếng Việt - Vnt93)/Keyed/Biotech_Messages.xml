@@ -17,7 +17,7 @@
   <!-- EN: {0_labelShort} has no available xenogenes to implant. -->
   <MessagePawnHasNoXenogenes>{0_labelShort} không có gen ngoại sinh khả dụng để cấy ghép.</MessagePawnHasNoXenogenes>
   <!-- EN: Xenogerms can only be implanted into colonists, prisoners, and slaves. -->
-  <MessageCanOnlyTargetColonistsPrisonersAndSlaves>Phôi gen cấy ghép chỉ có thể được cấy vào người định cư, tù nhân và nô lệ.</MessageCanOnlyTargetColonistsPrisonersAndSlaves>
+  <MessageCanOnlyTargetColonistsPrisonersAndSlaves>Phôi gen chỉ có thể được cấy vào dân thuộc địa, tù nhân và nô lệ.</MessageCanOnlyTargetColonistsPrisonersAndSlaves>
   <!-- EN: Cannot implant in temporary faction members. -->
   <MessageCannotImplantInTempFactionMembers>Không thể cấy ghép vào thành viên tạm thời của phe.</MessageCannotImplantInTempFactionMembers>
   <!-- EN: A xenogerm has been completed. -->
@@ -27,7 +27,7 @@
   <!-- EN: Absorbing {PAWN_nameDef}'s xenogerm will anger {0}. -->
   <MessageAbsorbingXenogermWillAngerFaction>Việc hấp thụ phôi gen cấy ghép của {PAWN_nameDef} sẽ chọc giận {0}.</MessageAbsorbingXenogermWillAngerFaction>
   <!-- EN: {ABILITY_label} can only be used on colonists, prisoners, and slaves. -->
-  <MessageCannotUseOnOtherFactions>{ABILITY_label} chỉ có thể được sử dụng lên người định cư, tù nhân và nô lệ.</MessageCannotUseOnOtherFactions>
+  <MessageCannotUseOnOtherFactions>{ABILITY_label} chỉ có thể được sử dụng lên dân thuộc địa, tù nhân và nô lệ.</MessageCannotUseOnOtherFactions>
   <!-- EN: {0_labelShort} refuses to become a disliked xenotype. -->
   <MessageCannotBecomeNonPreferredXenotype>{0_labelShort} từ chối trở thành một chủng gen bị ghét bỏ.</MessageCannotBecomeNonPreferredXenotype>
 
@@ -37,7 +37,7 @@
   <MessageCaravanRemovingEscortingMech>Tự động gỡ {MECH_nameDef} khỏi đoàn lữ hành vì nó đang hộ tống {OVERSEER_nameDef}</MessageCaravanRemovingEscortingMech>
 
   <!-- EN: {0} was a mechanitor. You can remove {0_possessive} {1_label} and use it on a colonist. -->
-  <MessageMechanitorCasketOpened>{0} từng là một người điều khiển robot cơ giới. Bạn có thể tháo {1_label} {0_possessive} ra và dùng cho một người định cư.</MessageMechanitorCasketOpened>
+  <MessageMechanitorCasketOpened>{0} từng là một người điều khiển robot cơ giới. Bạn có thể tháo {1_label} {0_possessive} ra và dùng cho một dân thuộc địa.</MessageMechanitorCasketOpened>
 
   <!-- EN: Some prisoners' interaction mode required a bloodfeeder. Since the last bloodfeeder is gone, their interaction modes have reset to "No interaction". -->
   <MessageNoBloodfeedersPrisonerInteractionReset>Chế độ tương tác của một số tù nhân đòi hỏi phải có kẻ hút máu. Vì kẻ hút máu cuối cùng đã không còn nữa, chế độ tương tác với họ đã được đặt lại thành "Không tương tác".</MessageNoBloodfeedersPrisonerInteractionReset>
@@ -66,7 +66,7 @@
   <MessagePlantDiedOfRot_PollutedTerrain>{0} đã thối rữa do địa hình bị ô nhiễm.</MessagePlantDiedOfRot_PollutedTerrain>
 
   <!-- EN: {PAWN_nameDef} must be downed before you can force {PAWN_objective} to reimplant {PAWN_possessive} xenogerm. -->
-  <MessageTargetMustBeDownedToForceReimplant>{PAWN_nameDef} phải bị đánh gục trước khi bạn có thể ép {PAWN_objective} cấy lại phôi gen cấy ghép {PAWN_possessive}.</MessageTargetMustBeDownedToForceReimplant>
+  <MessageTargetMustBeDownedToForceReimplant>{PAWN_nameDef} phải bị đánh gục trước khi bạn có thể ép {PAWN_objective} cấy lại phôi gen {PAWN_possessive}.</MessageTargetMustBeDownedToForceReimplant>
 
   <!-- EN: {0_nameDef} is only {1} years old. {2} work can only be done from age {3}. -->
   <MessageWorkTypeDisabledAge>{0_nameDef} mới chỉ {1} tuổi. Công việc {2} chỉ có thể thực hiện từ năm {3} tuổi.</MessageWorkTypeDisabledAge>
@@ -116,7 +116,7 @@
   <!-- EN: {PAWN_nameDef}'s brain has been destroyed by the subcore ripscanner. -->
   <MessagePawnKilledRipscanner>Não của {PAWN_nameDef} đã bị máy quét phân tách lõi phá hủy.</MessagePawnKilledRipscanner>
   <!-- EN: Subcore softscanner completed for {PAWN_nameDef}. -->
-  <MessageSubcoreSoftscannerCompleted>Quá trình quét mềm lõi cơ giới cho {PAWN_nameDef} đã hoàn tất.</MessageSubcoreSoftscannerCompleted>
+  <MessageSubcoreSoftscannerCompleted>Máy quét lõi bảo toàn đã hoàn tất quá trình quét cho {PAWN_nameDef}.</MessageSubcoreSoftscannerCompleted>
 
   <!-- EN: Cannot resurrect dessicated corpses. -->
   <MessageCannotResurrectDessicatedCorpse>Không thể hồi sinh các xác khô.</MessageCannotResurrectDessicatedCorpse>
@@ -162,5 +162,5 @@
   <CombinedGenesExceedMetabolismLimits>Các gen được kết hợp đã vượt quá giới hạn hiệu suất trao đổi chất.</CombinedGenesExceedMetabolismLimits>
 
   <!-- EN: Starting colonists must be capable of violence in tutorial mode. -->
-  <MessageStartingPawnCapableOfViolence>Trong chế độ hướng dẫn, người định cư khởi đầu phải có khả năng dùng bạo lực.</MessageStartingPawnCapableOfViolence>
+  <MessageStartingPawnCapableOfViolence>Trong chế độ hướng dẫn, dân thuộc địa khởi đầu phải có khả năng dùng bạo lực.</MessageStartingPawnCapableOfViolence>
 </LanguageData>

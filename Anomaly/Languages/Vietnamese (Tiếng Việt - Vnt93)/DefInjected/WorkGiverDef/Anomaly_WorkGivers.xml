@@ -1,11 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <LanguageData>
 <!-- EN: suppress entity activity -->
-  <ActivitySuppression.label>kìm hãm hoạt động thực thể</ActivitySuppression.label>
+  <ActivitySuppression.label>chế ngự hoạt động thực thể</ActivitySuppression.label>
   <!-- EN: suppressing -->
-  <ActivitySuppression.gerund>kìm hãm</ActivitySuppression.gerund>
+  <ActivitySuppression.gerund>chế ngự</ActivitySuppression.gerund>
   <!-- EN: suppress -->
-  <ActivitySuppression.verb>kìm hãm</ActivitySuppression.verb>
+  <ActivitySuppression.verb>chế ngự</ActivitySuppression.verb>
   
   <!-- EN: make things at bioferrite shaper -->
   <DoBillsBioferriteShaper.label>chế tạo tại bàn tạo hình sắt sinh học</DoBillsBioferriteShaper.label>
@@ -57,11 +57,11 @@
   <ReleaseEntity.verb>thả</ReleaseEntity.verb>
   
   <!-- EN: study -->
-  <StudyInteract.label>nghiên cứu</StudyInteract.label>
+  <StudyInteract.label>nghiên cứu dị thường</StudyInteract.label>
   <!-- EN: studying -->
-  <StudyInteract.gerund>nghiên cứu</StudyInteract.gerund>
+  <StudyInteract.gerund>nghiên cứu dị thường</StudyInteract.gerund>
   <!-- EN: study -->
-  <StudyInteract.verb>nghiên cứu</StudyInteract.verb>
+  <StudyInteract.verb>nghiên cứu dị thường</StudyInteract.verb>
   
   <!-- EN: take bioferrite out of bioferrite harvester -->
   <TakeBioferriteOutOfHarvester.label>lấy sắt sinh học ra khỏi máy thu hoạch sắt sinh học</TakeBioferriteOutOfHarvester.label>

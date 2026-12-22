@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+  
+  <!-- EN: biotech tab -->
+  <Architect_Biotech.label>thẻ sinh học</Architect_Biotech.label>
+  <!-- EN: Key bindings for the "Biotech" section of the Architect menu -->
+  <Architect_Biotech.description>Phím tắt cho mục "Sinh học" trong menu Kiến trúc</Architect_Biotech.description>
+  
+</LanguageData>

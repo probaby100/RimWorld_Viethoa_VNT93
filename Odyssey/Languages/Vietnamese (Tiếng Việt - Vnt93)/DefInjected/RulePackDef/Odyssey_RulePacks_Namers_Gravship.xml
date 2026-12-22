@@ -101,12 +101,12 @@
     <li>r_name(p=1)->[ship_word] [narrative_name]</li>
     <li>r_name(p=0.5)->[ship_prefix] [ship_word] [Color]</li>
     <li>r_name(p=0.5)->[ship_prefix] [ship_word] [AdjectiveBadass]</li>
-    <li>r_name(p=0.5)->[ship_prefix] [bird] [AdjectiveBadass]</li>
+    <li>r_name(p=0.5)->[ship_prefix] Tàu [bird] [AdjectiveBadass]</li>
     <li>r_name(p=0.5)->[ship_prefix] [ship_word] [AdjectiveFriendly]</li>
-    <li>r_name(p=0.5)->[ship_prefix] [AnimalBadass] [flying_adjective]</li>
+    <li>r_name(p=0.5)->[ship_prefix] Tàu [AnimalBadass] [flying_adjective]</li>
     <li>r_name(p=0.5)->[storyname]</li>
     <li>r_name(p=0.2)->[greekmyth_noun] [Color]</li>
-    <li>r_name(p=0.2)->[ship_prefix] [greekmyth_noun]</li>
+    <li>r_name(p=0.2)->[ship_prefix] Tàu [greekmyth_noun]</li>
     <li>ship_prefix(p=2)->Chiếc</li>
     <li>ship_prefix(p=2)-></li>
     <li>narrative_name->[thing_badass] [AdjectiveNatural]</li>
@@ -190,7 +190,7 @@
     <li>ship_word->Tàu Chở Hàng</li>
     <li>ship_word->Tàu Phế Liệu</li>
     <li>ship_word->Chiến Thuyền Ba Tầng Chèo</li>
-    <li>ship_word->Ngọn Gió Tây</li>
+    <li>ship_word->Thuyền Gió Tây</li>
   </NamerGravship.rulePack.rulesStrings>
   
 </LanguageData>

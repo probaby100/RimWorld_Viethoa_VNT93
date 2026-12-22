@@ -5,7 +5,7 @@
   <!-- EN: A greatbow with customized parts. -->
   <Bow_Great_Unique.description>Một cây cung lớn với các bộ phận tùy chỉnh.</Bow_Great_Unique.description>
   <!-- EN: charge -->
-  <Bow_Great_Unique.comps.CompEquippableAbilityReloadable.chargeNoun>lượng nạp</Bow_Great_Unique.comps.CompEquippableAbilityReloadable.chargeNoun>
+  <Bow_Great_Unique.comps.CompEquippableAbilityReloadable.chargeNoun>lượt nạp</Bow_Great_Unique.comps.CompEquippableAbilityReloadable.chargeNoun>
   <!-- EN: on cooldown -->
   <Bow_Great_Unique.comps.CompEquippableAbilityReloadable.cooldownGerund>đang hồi chiêu</Bow_Great_Unique.comps.CompEquippableAbilityReloadable.cooldownGerund>
   <!-- EN: greatbow -->
@@ -22,7 +22,7 @@
   <!-- EN: An assault rifle with customized parts. -->
   <Gun_AssaultRifle_Unique.description>Một khẩu súng trường tấn công với các bộ phận tùy chỉnh.</Gun_AssaultRifle_Unique.description>
   <!-- EN: charge -->
-  <Gun_AssaultRifle_Unique.comps.CompEquippableAbilityReloadable.chargeNoun>lượng nạp</Gun_AssaultRifle_Unique.comps.CompEquippableAbilityReloadable.chargeNoun>
+  <Gun_AssaultRifle_Unique.comps.CompEquippableAbilityReloadable.chargeNoun>lượt nạp</Gun_AssaultRifle_Unique.comps.CompEquippableAbilityReloadable.chargeNoun>
   <!-- EN: on cooldown -->
   <Gun_AssaultRifle_Unique.comps.CompEquippableAbilityReloadable.cooldownGerund>đang hồi chiêu</Gun_AssaultRifle_Unique.comps.CompEquippableAbilityReloadable.cooldownGerund>
   <!-- EN: assault rifle -->
@@ -49,7 +49,7 @@
   <!-- EN: A beam repeater with customized parts. -->
   <Gun_BeamRepeater_Unique.description>Một khẩu súng liên thanh chùm tia với các bộ phận tùy chỉnh.</Gun_BeamRepeater_Unique.description>
   <!-- EN: charge -->
-  <Gun_BeamRepeater_Unique.comps.CompEquippableAbilityReloadable.chargeNoun>lượng nạp</Gun_BeamRepeater_Unique.comps.CompEquippableAbilityReloadable.chargeNoun>
+  <Gun_BeamRepeater_Unique.comps.CompEquippableAbilityReloadable.chargeNoun>lượt nạp</Gun_BeamRepeater_Unique.comps.CompEquippableAbilityReloadable.chargeNoun>
   <!-- EN: on cooldown -->
   <Gun_BeamRepeater_Unique.comps.CompEquippableAbilityReloadable.cooldownGerund>đang hồi chiêu</Gun_BeamRepeater_Unique.comps.CompEquippableAbilityReloadable.cooldownGerund>
   <!-- EN: repeater -->
@@ -68,7 +68,7 @@
   <!-- EN: A bolt-action rifle with customized parts. -->
   <Gun_BoltActionRifle_Unique.description>Một khẩu súng trường khóa nòng với các bộ phận tùy chỉnh.</Gun_BoltActionRifle_Unique.description>
   <!-- EN: charge -->
-  <Gun_BoltActionRifle_Unique.comps.CompEquippableAbilityReloadable.chargeNoun>lượng nạp</Gun_BoltActionRifle_Unique.comps.CompEquippableAbilityReloadable.chargeNoun>
+  <Gun_BoltActionRifle_Unique.comps.CompEquippableAbilityReloadable.chargeNoun>lượt nạp</Gun_BoltActionRifle_Unique.comps.CompEquippableAbilityReloadable.chargeNoun>
   <!-- EN: on cooldown -->
   <Gun_BoltActionRifle_Unique.comps.CompEquippableAbilityReloadable.cooldownGerund>đang hồi chiêu</Gun_BoltActionRifle_Unique.comps.CompEquippableAbilityReloadable.cooldownGerund>
   <!-- EN: bolt-action rifle -->
@@ -94,7 +94,7 @@
   <!-- EN: A chain shotgun with customized parts. -->
   <Gun_ChainShotgun_Unique.description>Một khẩu súng hoa cải liên thanh với các bộ phận tùy chỉnh.</Gun_ChainShotgun_Unique.description>
   <!-- EN: charge -->
-  <Gun_ChainShotgun_Unique.comps.CompEquippableAbilityReloadable.chargeNoun>lượng nạp</Gun_ChainShotgun_Unique.comps.CompEquippableAbilityReloadable.chargeNoun>
+  <Gun_ChainShotgun_Unique.comps.CompEquippableAbilityReloadable.chargeNoun>lượt nạp</Gun_ChainShotgun_Unique.comps.CompEquippableAbilityReloadable.chargeNoun>
   <!-- EN: on cooldown -->
   <Gun_ChainShotgun_Unique.comps.CompEquippableAbilityReloadable.cooldownGerund>đang hồi chiêu</Gun_ChainShotgun_Unique.comps.CompEquippableAbilityReloadable.cooldownGerund>
   <!-- EN: chain shotgun -->
@@ -123,7 +123,7 @@
   <!-- EN: A charge lance with customized parts. -->
   <Gun_ChargeLance_Unique.description>Một cây thương xung năng với các bộ phận tùy chỉnh.</Gun_ChargeLance_Unique.description>
   <!-- EN: charge -->
-  <Gun_ChargeLance_Unique.comps.CompEquippableAbilityReloadable.chargeNoun>lượng nạp</Gun_ChargeLance_Unique.comps.CompEquippableAbilityReloadable.chargeNoun>
+  <Gun_ChargeLance_Unique.comps.CompEquippableAbilityReloadable.chargeNoun>lượt nạp</Gun_ChargeLance_Unique.comps.CompEquippableAbilityReloadable.chargeNoun>
   <!-- EN: on cooldown -->
   <Gun_ChargeLance_Unique.comps.CompEquippableAbilityReloadable.cooldownGerund>đang hồi chiêu</Gun_ChargeLance_Unique.comps.CompEquippableAbilityReloadable.cooldownGerund>
   <!-- EN: charge lance -->
@@ -138,7 +138,7 @@
   <!-- EN: A charge rifle with customized parts. -->
   <Gun_ChargeRifle_Unique.description>Một khẩu súng trường xung năng với các bộ phận tùy chỉnh.</Gun_ChargeRifle_Unique.description>
   <!-- EN: charge -->
-  <Gun_ChargeRifle_Unique.comps.CompEquippableAbilityReloadable.chargeNoun>lượng nạp</Gun_ChargeRifle_Unique.comps.CompEquippableAbilityReloadable.chargeNoun>
+  <Gun_ChargeRifle_Unique.comps.CompEquippableAbilityReloadable.chargeNoun>lượt nạp</Gun_ChargeRifle_Unique.comps.CompEquippableAbilityReloadable.chargeNoun>
   <!-- EN: on cooldown -->
   <Gun_ChargeRifle_Unique.comps.CompEquippableAbilityReloadable.cooldownGerund>đang hồi chiêu</Gun_ChargeRifle_Unique.comps.CompEquippableAbilityReloadable.cooldownGerund>
   <!-- EN: charge rifle -->
@@ -155,7 +155,7 @@
   <!-- EN: A heavy SMG with customized parts. -->
   <Gun_HeavySMG_Unique.description>Một khẩu tiểu liên hạng nặng với các bộ phận tùy chỉnh.</Gun_HeavySMG_Unique.description>
   <!-- EN: charge -->
-  <Gun_HeavySMG_Unique.comps.CompEquippableAbilityReloadable.chargeNoun>lượng nạp</Gun_HeavySMG_Unique.comps.CompEquippableAbilityReloadable.chargeNoun>
+  <Gun_HeavySMG_Unique.comps.CompEquippableAbilityReloadable.chargeNoun>lượt nạp</Gun_HeavySMG_Unique.comps.CompEquippableAbilityReloadable.chargeNoun>
   <!-- EN: on cooldown -->
   <Gun_HeavySMG_Unique.comps.CompEquippableAbilityReloadable.cooldownGerund>đang hồi chiêu</Gun_HeavySMG_Unique.comps.CompEquippableAbilityReloadable.cooldownGerund>
   <!-- EN: heavy SMG -->
@@ -175,7 +175,7 @@
   <!-- EN: A hellcat rifle with customized parts. -->
   <Gun_HellcatRifle_Unique.description>Một khẩu súng trường Hellcat với các bộ phận tùy chỉnh.</Gun_HellcatRifle_Unique.description>
   <!-- EN: burner charge -->
-  <Gun_HellcatRifle_Unique.comps.CompEquippableAbilityReloadable.chargeNoun>lượng nạp đầu đốt</Gun_HellcatRifle_Unique.comps.CompEquippableAbilityReloadable.chargeNoun>
+  <Gun_HellcatRifle_Unique.comps.CompEquippableAbilityReloadable.chargeNoun>lượt nạp đầu đốt</Gun_HellcatRifle_Unique.comps.CompEquippableAbilityReloadable.chargeNoun>
   <!-- EN: on cooldown -->
   <Gun_HellcatRifle_Unique.comps.CompEquippableAbilityReloadable.cooldownGerund>đang hồi chiêu</Gun_HellcatRifle_Unique.comps.CompEquippableAbilityReloadable.cooldownGerund>
   <!-- EN: hellcat rifle -->
@@ -202,7 +202,7 @@
   <!-- EN: An LMG with customized parts. -->
   <Gun_LMG_Unique.description>Một khẩu súng máy hạng nhẹ với các bộ phận tùy chỉnh.</Gun_LMG_Unique.description>
   <!-- EN: charge -->
-  <Gun_LMG_Unique.comps.CompEquippableAbilityReloadable.chargeNoun>lượng nạp</Gun_LMG_Unique.comps.CompEquippableAbilityReloadable.chargeNoun>
+  <Gun_LMG_Unique.comps.CompEquippableAbilityReloadable.chargeNoun>lượt nạp</Gun_LMG_Unique.comps.CompEquippableAbilityReloadable.chargeNoun>
   <!-- EN: on cooldown -->
   <Gun_LMG_Unique.comps.CompEquippableAbilityReloadable.cooldownGerund>đang hồi chiêu</Gun_LMG_Unique.comps.CompEquippableAbilityReloadable.cooldownGerund>
   <!-- EN: LMG -->
@@ -223,7 +223,7 @@
   <!-- EN: A minigun with customized parts. -->
   <Gun_Minigun_Unique.description>Một khẩu súng máy nòng xoay với các bộ phận tùy chỉnh.</Gun_Minigun_Unique.description>
   <!-- EN: charge -->
-  <Gun_Minigun_Unique.comps.CompEquippableAbilityReloadable.chargeNoun>lượng nạp</Gun_Minigun_Unique.comps.CompEquippableAbilityReloadable.chargeNoun>
+  <Gun_Minigun_Unique.comps.CompEquippableAbilityReloadable.chargeNoun>lượt nạp</Gun_Minigun_Unique.comps.CompEquippableAbilityReloadable.chargeNoun>
   <!-- EN: on cooldown -->
   <Gun_Minigun_Unique.comps.CompEquippableAbilityReloadable.cooldownGerund>đang hồi chiêu</Gun_Minigun_Unique.comps.CompEquippableAbilityReloadable.cooldownGerund>
   <!-- EN: minigun -->
@@ -242,7 +242,7 @@
   <!-- EN: A revolver with customized parts. -->
   <Gun_Revolver_Unique.description>Một khẩu súng lục ổ quay với các bộ phận tùy chỉnh.</Gun_Revolver_Unique.description>
   <!-- EN: charge -->
-  <Gun_Revolver_Unique.comps.CompEquippableAbilityReloadable.chargeNoun>lượng nạp</Gun_Revolver_Unique.comps.CompEquippableAbilityReloadable.chargeNoun>
+  <Gun_Revolver_Unique.comps.CompEquippableAbilityReloadable.chargeNoun>lượt nạp</Gun_Revolver_Unique.comps.CompEquippableAbilityReloadable.chargeNoun>
   <!-- EN: on cooldown -->
   <Gun_Revolver_Unique.comps.CompEquippableAbilityReloadable.cooldownGerund>đang hồi chiêu</Gun_Revolver_Unique.comps.CompEquippableAbilityReloadable.cooldownGerund>
   <!-- EN: revolver -->
@@ -264,7 +264,7 @@
   <!-- EN: A sniper rifle with customized parts. -->
   <Gun_SniperRifle_Unique.description>Một khẩu súng trường bắn tỉa với các bộ phận tùy chỉnh.</Gun_SniperRifle_Unique.description>
   <!-- EN: charge -->
-  <Gun_SniperRifle_Unique.comps.CompEquippableAbilityReloadable.chargeNoun>lượng nạp</Gun_SniperRifle_Unique.comps.CompEquippableAbilityReloadable.chargeNoun>
+  <Gun_SniperRifle_Unique.comps.CompEquippableAbilityReloadable.chargeNoun>lượt nạp</Gun_SniperRifle_Unique.comps.CompEquippableAbilityReloadable.chargeNoun>
   <!-- EN: on cooldown -->
   <Gun_SniperRifle_Unique.comps.CompEquippableAbilityReloadable.cooldownGerund>đang hồi chiêu</Gun_SniperRifle_Unique.comps.CompEquippableAbilityReloadable.cooldownGerund>
   <!-- EN: sniper rifle -->

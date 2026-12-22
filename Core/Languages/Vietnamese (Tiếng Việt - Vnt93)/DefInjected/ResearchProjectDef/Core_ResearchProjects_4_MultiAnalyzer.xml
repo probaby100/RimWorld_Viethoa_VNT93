@@ -101,7 +101,7 @@
     <li>subject->bàn chế tạo tinh xảo công nghệ cao</li>
     <li>subject_story->đã dành nhiều năm chế tạo linh kiện cao cấp chỉ để làm bàn chế tạo tinh xảo nhằm sản xuất ra nhiều linh kiện cao cấp hơn nữa</li>
     <li>subject_story->đã đem đổi tất cả mọi thứ để xây dựng một chiếc bàn chế tạo tinh xảo</li>
-    <li>subject_story->đã chế tạo ra những kỳ công công nghệ mà dân làng hoang dã tôn thờ như phép thuật</li>
+    <li>subject_story->đã chế tạo ra những kỳ tích công nghệ mà dân làng hoang dã tôn thờ như phép thuật</li>
     <li>subject_gerund->chế tạo các công trình công nghệ cao</li>
     <li>subject_gerund->xây dựng các trạm chế tạo tinh xảo công nghệ cao</li>
   </Fabrication.generalRules.rulesStrings>
@@ -190,7 +190,7 @@
   <!-- EN: uranium slug turret -->
   <SniperTurret.label>tháp pháo đạn thanh urani</SniperTurret.label>
   <!-- EN: Produce the armor-penetrating uranium slug turret. It fires uranium slugs which tear through plasteel like paper, but it's less effective at close range. -->
-  <SniperTurret.description>Chế tạo tháp pháo đạn thanh urani xuyên giáp. Nó bắn ra những viên đạn thanh urani xé toạc thép nhựa mỏng như giấy, nhưng kém hiệu quả ở cự ly gần.</SniperTurret.description>
+  <SniperTurret.description>Chế tạo tháp pháo đạn thanh urani xuyên giáp. Nó bắn ra những viên đạn thanh urani xé toạc thép nhựa dễ như xé giấy, nhưng kém hiệu quả ở cự ly gần.</SniperTurret.description>
   <!-- EN:
     <li>subject->sniper turrets</li>
     <li>subject_story->led the clean-up after the war, collecting spent radioactive uranium slugs from the front line</li>

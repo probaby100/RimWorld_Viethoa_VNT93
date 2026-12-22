@@ -68,7 +68,7 @@
   <!-- EN: gay -->
   <Gay.degreeDatas.gay.label>đồng tính</Gay.degreeDatas.gay.label>
   <!-- EN: {PAWN_nameDef} is romantically attracted to people of {PAWN_possessive} own gender. -->
-  <Gay.degreeDatas.gay.description>{PAWN_nameDef} bị thu hút về mặt tình cảm bởi những người cùng giới {PAWN_possessive}.</Gay.degreeDatas.gay.description>
+  <Gay.degreeDatas.gay.description>Xu hướng tình cảm {PAWN_possessive} khiến {PAWN_nameDef} bị thu hút bởi những người cùng giới.</Gay.degreeDatas.gay.description>
   
   <!-- EN: gourmand -->
   <Gourmand.degreeDatas.gourmand.label>tâm hồn ăn uống</Gourmand.degreeDatas.gourmand.label>
@@ -137,7 +137,7 @@
   <!-- EN: too smart -->
   <TooSmart.degreeDatas.too_smart.label>quá thông minh</TooSmart.degreeDatas.too_smart.label>
   <!-- EN: {PAWN_nameDef} is too smart for {PAWN_possessive} own good. {PAWN_pronoun} learns everything much faster than everyone, but can be quite eccentric. -->
-  <TooSmart.degreeDatas.too_smart.description>{PAWN_nameDef} sở hữu trí thông minh {PAWN_possessive} vượt quá mức có lợi cho bản thân. {PAWN_pronoun} học mọi thứ nhanh hơn hẳn mọi người, nhưng có thể khá lập dị.</TooSmart.degreeDatas.too_smart.description>
+  <TooSmart.degreeDatas.too_smart.description>Trí thông minh {PAWN_possessive} vượt quá mức có lợi cho chính {PAWN_nameDef}. {PAWN_pronoun} học mọi thứ nhanh hơn hẳn mọi người, nhưng có thể khá lập dị.</TooSmart.degreeDatas.too_smart.description>
   
   <!-- EN: tortured artist -->
   <TorturedArtist.degreeDatas.tortured_artist.label>nghệ sĩ đau khổ</TorturedArtist.degreeDatas.tortured_artist.label>

@@ -31,7 +31,7 @@
     <li>circumstance_phrase->trong lúc hí hoáy ghi chép vào cuốn sổ tay</li>
     <li>circumstance_phrase->trong lúc tra cứu một cuốn sách cổ</li>
     <li>desc_sentence->Ở phía xa hậu cảnh, những chiếc máy thu hoạch sắt sinh học đang cần mẫn vận hành không ngừng.</li>
-    <li>desc_sentence->Nỗi say mê sâu sắc của người định cư này dành cho [ENTITY_nameDef] lộ rõ mồn một.</li>
+    <li>desc_sentence->Nỗi say mê sâu sắc của dân thuộc địa này dành cho [ENTITY_nameDef] lộ rõ mồn một.</li>
     <li>desc_sentence->[STUDIER_nameDef] hoàn toàn đắm chìm vào công cuộc nghiên cứu riêng [STUDIER_possessive] về [ENTITY_nameDef], dốc sức giải mã những bí mật của nó.</li>
     <li>desc_sentence->[ENTITY_nameDef] chỉ có thể bị kìm giữ tại chỗ nhờ hoạt động liên tục không ngơi nghỉ của các bộ ức chế điện.</li>
     <li>desc_sentence->[ENTITY_nameDef] dường như chẳng mảy may phản ứng trước mọi nỗ lực của [STUDIER_nameDef].</li>

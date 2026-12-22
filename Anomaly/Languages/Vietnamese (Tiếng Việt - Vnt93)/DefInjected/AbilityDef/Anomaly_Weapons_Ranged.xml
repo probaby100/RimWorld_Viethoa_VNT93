@@ -3,11 +3,11 @@
 <!-- EN: bioferrite burner -->
   <HellcatBurner.label>đầu đốt sắt sinh học</HellcatBurner.label>
   <!-- EN: Expend a pressurized bioferrite charge to create a burst of flame. -->
-  <HellcatBurner.description>Tiêu hao một lượng nạp sắt sinh học nén áp để tạo ra một luồng lửa phụt mạnh.</HellcatBurner.description>
+  <HellcatBurner.description>Tiêu hao một lượt nạp sắt sinh học nén áp để tạo ra một luồng lửa phụt mạnh.</HellcatBurner.description>
   
   <!-- EN: incinerator burner -->
   <IncineratorBurner.label>đầu đốt súng phun lửa hạng nặng</IncineratorBurner.label>
   <!-- EN: Expend a pressurized bioferrite charge to create a massive cone of flame. -->
-  <IncineratorBurner.description>Tiêu hao một lượng nạp sắt sinh học nén áp để tạo ra một luồng lửa hình nón khổng lồ.</IncineratorBurner.description>
+  <IncineratorBurner.description>Tiêu hao một lượt nạp sắt sinh học nén áp để tạo ra một luồng lửa hình nón khổng lồ.</IncineratorBurner.description>
   
 </LanguageData>

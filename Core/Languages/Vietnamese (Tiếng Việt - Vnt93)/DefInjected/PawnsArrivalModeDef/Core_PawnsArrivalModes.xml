@@ -5,21 +5,21 @@
   <!-- EN: A group of friendly {0} from {1} have dropped in right on top of you! -->
   <CenterDrop.textFriendly>Một nhóm {0} thân thiện từ {1} đã đáp thẳng ngay trên đầu bạn!</CenterDrop.textFriendly>
   <!-- EN: {0_pawnsPluralDef} will arrive in transport pods right on top of you. -->
-  <CenterDrop.textWillArrive>{0_pawnsPluralDef} sẽ tới bằng kén vận tải phóng đi ngay trên đầu bạn.</CenterDrop.textWillArrive>
+  <CenterDrop.textWillArrive>{0_pawnsPluralDef} sẽ tới bằng kén vận tải ngay trên đầu bạn.</CenterDrop.textWillArrive>
   
   <!-- EN: A group of {0} from {1} have arrived in transport pods nearby. -->
-  <EdgeDrop.textEnemy>Một nhóm {0} từ {1} đã tới gần đây bằng kén vận tải phóng đi.</EdgeDrop.textEnemy>
+  <EdgeDrop.textEnemy>Một nhóm {0} từ {1} đã tới gần đây bằng kén vận tải.</EdgeDrop.textEnemy>
   <!-- EN: A group of friendly {0} from {1} have arrived in transport pods nearby. -->
-  <EdgeDrop.textFriendly>Một nhóm {0} thân thiện từ {1} đã tới gần đây bằng kén vận tải phóng đi.</EdgeDrop.textFriendly>
+  <EdgeDrop.textFriendly>Một nhóm {0} thân thiện từ {1} đã tới gần đây bằng kén vận tải.</EdgeDrop.textFriendly>
   <!-- EN: {0_pawnsPluralDef} will arrive in transport pods. -->
-  <EdgeDrop.textWillArrive>{0_pawnsPluralDef} sẽ tới bằng kén vận tải phóng đi.</EdgeDrop.textWillArrive>
+  <EdgeDrop.textWillArrive>{0_pawnsPluralDef} sẽ tới bằng kén vận tải.</EdgeDrop.textWillArrive>
   
   <!-- EN: Several separate groups of {0} from {1} have arrived in transport pods nearby. -->
-  <EdgeDropGroups.textEnemy>Nhiều nhóm {0} tách lẻ từ {1} đã tới gần đây bằng kén vận tải phóng đi.</EdgeDropGroups.textEnemy>
+  <EdgeDropGroups.textEnemy>Nhiều nhóm {0} tách lẻ từ {1} đã tới gần đây bằng kén vận tải.</EdgeDropGroups.textEnemy>
   <!-- EN: Several separate groups of friendly {0} from {1} have arrived in transport pods nearby. -->
-  <EdgeDropGroups.textFriendly>Nhiều nhóm {0} thân thiện tách lẻ từ {1} đã tới gần đây bằng kén vận tải phóng đi.</EdgeDropGroups.textFriendly>
+  <EdgeDropGroups.textFriendly>Nhiều nhóm {0} thân thiện tách lẻ từ {1} đã tới gần đây bằng kén vận tải.</EdgeDropGroups.textFriendly>
   <!-- EN: Several separate groups of {0_pawnsPluralDef} will arrive in transport pods. -->
-  <EdgeDropGroups.textWillArrive>Nhiều nhóm {0_pawnsPluralDef} tách lẻ sẽ tới bằng kén vận tải phóng đi.</EdgeDropGroups.textWillArrive>
+  <EdgeDropGroups.textWillArrive>Nhiều nhóm {0_pawnsPluralDef} tách lẻ sẽ tới bằng kén vận tải.</EdgeDropGroups.textWillArrive>
   
   <!-- EN: A group of {0} from {1} have arrived nearby. -->
   <EdgeWalkIn.textEnemy>Một nhóm {0} từ {1} đã tới gần đây.</EdgeWalkIn.textEnemy>
@@ -53,17 +53,17 @@
   <MechClusterDrop.textWillArrive>Cụm cơ giới sẽ tới bằng kén đổ bộ.</MechClusterDrop.textWillArrive>
   
   <!-- EN: A group of {0} from {1} have arrived in transport pods. Their pods went haywire and are landing scattered all over the area! -->
-  <RandomDrop.textEnemy>Một nhóm {0} từ {1} đã tới bằng kén vận tải phóng đi. Các kén của chúng bị mất kiểm soát và đang đáp rải rác khắp khu vực!</RandomDrop.textEnemy>
+  <RandomDrop.textEnemy>Một nhóm {0} từ {1} đã tới bằng kén vận tải. Các kén của chúng bị mất kiểm soát và đang đáp rải rác khắp khu vực!</RandomDrop.textEnemy>
   <!-- EN: A group of friendly {0} from {1} have arrived in transport pods. Their pods went haywire and are landing scattered all over the area! -->
-  <RandomDrop.textFriendly>Một nhóm {0} thân thiện từ {1} đã tới bằng kén vận tải phóng đi. Các kén của họ bị mất kiểm soát và đang đáp rải rác khắp khu vực!</RandomDrop.textFriendly>
+  <RandomDrop.textFriendly>Một nhóm {0} thân thiện từ {1} đã tới bằng kén vận tải. Các kén của họ bị mất kiểm soát và đang đáp rải rác khắp khu vực!</RandomDrop.textFriendly>
   <!-- EN: {0_pawnsPluralDef} will arrive in transport pods. -->
-  <RandomDrop.textWillArrive>{0_pawnsPluralDef} sẽ tới bằng kén vận tải phóng đi.</RandomDrop.textWillArrive>
+  <RandomDrop.textWillArrive>{0_pawnsPluralDef} sẽ tới bằng kén vận tải.</RandomDrop.textWillArrive>
   
   <!-- EN: A group of {0} from {1} have arrived in transport pods nearby. -->
-  <SpecificDropDebug.textEnemy>Một nhóm {0} từ {1} đã tới gần đây bằng kén vận tải phóng đi.</SpecificDropDebug.textEnemy>
+  <SpecificDropDebug.textEnemy>Một nhóm {0} từ {1} đã tới gần đây bằng kén vận tải.</SpecificDropDebug.textEnemy>
   <!-- EN: A group of friendly {0} from {1} have arrived in transport pods nearby. -->
-  <SpecificDropDebug.textFriendly>Một nhóm {0} thân thiện từ {1} đã tới gần đây bằng kén vận tải phóng đi.</SpecificDropDebug.textFriendly>
+  <SpecificDropDebug.textFriendly>Một nhóm {0} thân thiện từ {1} đã tới gần đây bằng kén vận tải.</SpecificDropDebug.textFriendly>
   <!-- EN: {0_pawnsPluralDef} will arrive in transport pods. -->
-  <SpecificDropDebug.textWillArrive>{0_pawnsPluralDef} sẽ tới bằng kén vận tải phóng đi.</SpecificDropDebug.textWillArrive>
+  <SpecificDropDebug.textWillArrive>{0_pawnsPluralDef} sẽ tới bằng kén vận tải.</SpecificDropDebug.textWillArrive>
   
 </LanguageData>

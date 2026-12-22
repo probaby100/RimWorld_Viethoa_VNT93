@@ -142,11 +142,11 @@
   <!-- EN: Weapons -->
   <IdeoWeapons>Vũ khí</IdeoWeapons>
   <!-- EN: Swap noble and despised -->
-  <SwapNobleAndDespised>Hoán đổi cao quý và khinh miệt</SwapNobleAndDespised>
+  <SwapNobleAndDespised>Hoán đổi cao quý và khinh ghét</SwapNobleAndDespised>
   <!-- EN: noble -->
   <Noble>cao quý</Noble>
   <!-- EN: despised -->
-  <Despised>bị khinh miệt</Despised>
+  <Despised>bị khinh ghét</Despised>
   <!-- EN: Unlocked craftables -->
   <UnlockedRecipes>Đồ chế tác được mở khóa</UnlockedRecipes>
   <!-- EN: Start with research -->

@@ -13,7 +13,7 @@
   <Structure_BlueIce.label>xanh băng</Structure_BlueIce.label>
   
   <!-- EN: pastel blue -->
-  <Structure_BluePastel.label>xanh lam nhạt</Structure_BluePastel.label>
+  <Structure_BluePastel.label>xanh lam phấn</Structure_BluePastel.label>
   
   <!-- EN: sky blue -->
   <Structure_BlueSky.label>xanh da trời</Structure_BlueSky.label>
@@ -76,7 +76,7 @@
   <Structure_GreenMuddy.label>xanh lục bùn</Structure_GreenMuddy.label>
   
   <!-- EN: pastel green -->
-  <Structure_GreenPastel.label>xanh lục nhạt</Structure_GreenPastel.label>
+  <Structure_GreenPastel.label>xanh lục phấn</Structure_GreenPastel.label>
   
   <!-- EN: pine green -->
   <Structure_GreenPine.label>xanh lá thông</Structure_GreenPine.label>
@@ -129,10 +129,10 @@
   <Structure_Orange.label>cam</Structure_Orange.label>
   
   <!-- EN: pastel orange -->
-  <Structure_OrangePastel.label>cam nhạt</Structure_OrangePastel.label>
+  <Structure_OrangePastel.label>cam phấn</Structure_OrangePastel.label>
   
   <!-- EN: pastel pink -->
-  <Structure_Pink.label>hồng nhạt</Structure_Pink.label>
+  <Structure_Pink.label>hồng phấn</Structure_Pink.label>
   
   <!-- EN: plum -->
   <Structure_Plum.label>tím mận</Structure_Plum.label>
@@ -153,7 +153,7 @@
   <Structure_Red.label>đỏ</Structure_Red.label>
   
   <!-- EN: pastel red -->
-  <Structure_RedPastel.label>đỏ nhạt</Structure_RedPastel.label>
+  <Structure_RedPastel.label>đỏ phấn</Structure_RedPastel.label>
   
   <!-- EN: subtle red -->
   <Structure_RedSubtle.label>đỏ phớt</Structure_RedSubtle.label>
@@ -186,6 +186,6 @@
   <Structure_White.label>trắng</Structure_White.label>
   
   <!-- EN: pastel yellow -->
-  <Structure_YellowPastel.label>vàng nhạt</Structure_YellowPastel.label>
+  <Structure_YellowPastel.label>vàng phấn</Structure_YellowPastel.label>
   
 </LanguageData>

@@ -6,7 +6,7 @@
     <li>discoveryDesc(discovered==true)->determined the location</li>
   -->
   <OpportunitySite_AncientComplex_Mechanitor.questDescriptionRules.rulesStrings>
-    <li>questDescription->Bạn [discoveryDesc] một khu phức hợp cổ đại gần đây có chứa di hài của một người điều khiển robot cơ giới đã qua đời từ lâu.\n\nNgười điều khiển robot cơ giới có thể chế tạo, chỉ huy và vận dụng robot cơ giới để làm việc cũng như chiến đấu. Nếu đột nhập vào khu phức hợp và thu hồi thi thể của người điều khiển robot cơ giới đó, bạn có thể chiết xuất chip liên kết cơ giới của họ để biến một dân thuộc địa của mình thành người điều khiển robot cơ giới.\n\nHãy cảnh giác - những công trình dạng này có thể ẩn chứa nhiều mối đe dọa khác nhau, và hoạt động của bạn tại khu phức hợp có thể thu hút sự chú ý không mong muốn.</li>
+    <li>questDescription->Bạn [discoveryDesc] một khu phức hợp cổ đại gần đây có chứa di hài của một người điều khiển robot cơ giới đã qua đời từ lâu.\n\nNgười điều khiển robot cơ giới có thể chế tạo, chỉ huy và vận dụng các cỗ máy cơ giới để làm việc cũng như chiến đấu. Nếu đột nhập vào khu phức hợp và thu hồi thi thể của người điều khiển robot cơ giới đó, bạn có thể chiết xuất chip liên kết cơ giới của họ để biến một dân thuộc địa của mình thành người điều khiển robot cơ giới.\n\nHãy cảnh giác - những công trình dạng này có thể ẩn chứa nhiều mối đe dọa khác nhau, và hoạt động của bạn tại khu phức hợp có thể thu hút sự chú ý không mong muốn.</li>
     <li>discoveryDesc(discovered==false)->vừa biết thông tin về</li>
     <li>discoveryDesc(discovered==true)->đã xác định được vị trí của</li>
   </OpportunitySite_AncientComplex_Mechanitor.questDescriptionRules.rulesStrings>

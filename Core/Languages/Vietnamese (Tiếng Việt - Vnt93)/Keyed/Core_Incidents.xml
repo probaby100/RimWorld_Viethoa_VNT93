@@ -31,7 +31,7 @@
   <!-- EN: Transport pod crash -->
   <LetterLabelRefugeePodCrash>Vụ rơi kén vận tải</LetterLabelRefugeePodCrash>
   <!-- EN: {PAWN_titleIndef} named {PAWN_nameDef} is crashing in a transport pod nearby. If {PAWN_pronoun} survives the impact, {PAWN_pronoun} will be badly wounded. -->
-  <RefugeePodCrash>{PAWN_titleIndef} tên {PAWN_nameDef} đang rơi xuống gần đây trong một kén vận tải phóng đi. Nếu {PAWN_pronoun} sống sót sau cú va chạm, {PAWN_pronoun} sẽ bị thương nặng.</RefugeePodCrash>
+  <RefugeePodCrash>{PAWN_titleIndef} tên {PAWN_nameDef} đang rơi xuống gần đây trong một kén vận tải. Nếu {PAWN_pronoun} sống sót sau cú va chạm, {PAWN_pronoun} sẽ bị thương nặng.</RefugeePodCrash>
   <!-- EN: {PAWN_nameDef} is a child of {AGE}. -->
   <RefugeePodCrash_Child>{PAWN_nameDef} là một đứa trẻ ở độ tuổi {AGE}.</RefugeePodCrash_Child>
   <!-- EN: {PAWN_nameDef} is not affiliated with any faction. You can rescue {PAWN_objective} and hope {PAWN_pronoun} joins freely, or capture {PAWN_objective} for recruitment or slavery purposes. -->
@@ -44,7 +44,7 @@
   <!-- EN: Wanderer joins: {PAWN_nameDef} -->
   <LetterLabelWandererJoins>Người lang thang gia nhập: {PAWN_nameDef}</LetterLabelWandererJoins>
   <!-- EN: A {PAWN_title} named {PAWN_nameDef} has arrived and wants to join the colony.\n\n[PAWN_pronoun] is willing to contribute, but will not leave voluntarily, claiming to have nowhere else to go. You can choose to turn {PAWN_objective} down and send {PAWN_objective} away. However, your colonists will be disturbed at sending someone away in need. -->
-  <LetterWandererJoins>{PAWN_title} tên {PAWN_nameDef} vừa đến và muốn gia nhập thuộc địa.\n\n[PAWN_pronoun] sẵn lòng đóng góp công sức, nhưng sẽ không tự ý rời đi vì cho rằng mình chẳng còn nơi nào khác để tới. Bạn có thể chọn từ chối {PAWN_objective} và đuổi {PAWN_objective} đi. Tuy nhiên, các dân thuộc địa của bạn sẽ cảm thấy áy náy khi phải xua đuổi một người đang cần giúp đỡ.</LetterWandererJoins>
+  <LetterWandererJoins>Một {PAWN_title} tên {PAWN_nameDef} vừa đến và muốn gia nhập thuộc địa.\n\n[PAWN_pronoun] sẵn lòng đóng góp công sức, nhưng sẽ không tự ý rời đi vì cho rằng mình chẳng còn nơi nào khác để tới. Bạn có thể chọn từ chối {PAWN_objective} và đuổi {PAWN_objective} đi. Tuy nhiên, các dân thuộc địa của bạn sẽ cảm thấy áy náy khi phải xua đuổi một người đang cần giúp đỡ.</LetterWandererJoins>
 
   <!-- EN: Cargo pods -->
   <LetterLabelCargoPodCrash>Kén hàng tiếp tế</LetterLabelCargoPodCrash>
@@ -72,7 +72,7 @@
   <TraderArrivalNoFaction>Họ không thuộc bất kỳ phe phái nào.</TraderArrivalNoFaction>
 
   <!-- EN: A {PAWN_title} from {1} is passing by. {PAWN_pronoun} is named {PAWN_nameFull}. -->
-  <SingleTravelerPassing>{PAWN_title} đến từ {1} đang đi ngang qua. Tên của {PAWN_pronoun} là {PAWN_nameFull}.</SingleTravelerPassing>
+  <SingleTravelerPassing>Một {PAWN_title} đến từ {1} đang đi ngang qua. Tên của {PAWN_pronoun} là {PAWN_nameFull}.</SingleTravelerPassing>
   <!-- EN: A group of travelers from {0} are passing by. -->
   <GroupTravelersPassing>Một nhóm lữ khách đến từ {0} đang đi ngang qua.</GroupTravelersPassing>
 
@@ -207,7 +207,7 @@
 
   <!-- Caravan demand -->
   <!-- EN: Caravan demand by {0} -->
-  <CaravanDemandTitle>Yêu sách chặn cướp đối với {0}</CaravanDemandTitle>
+  <CaravanDemandTitle>Yêu sách chặn cướp từ {0}</CaravanDemandTitle>
   <!-- EN: {0} has been ambushed by a group of {2} {4} from {1}. They will attack unless you give them:\n\n{3} -->
   <CaravanDemand>Một nhóm {2} {4} đến từ {1} đã phục kích {0}. Chúng sẽ tấn công trừ phi bạn giao nộp cho chúng:\n\n{3}</CaravanDemand>
   <!-- EN: Give and pass -->

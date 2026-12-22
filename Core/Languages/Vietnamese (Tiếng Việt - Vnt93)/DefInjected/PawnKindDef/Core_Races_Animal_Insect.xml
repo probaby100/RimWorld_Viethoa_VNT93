@@ -2,80 +2,11 @@
 <LanguageData>
 <!-- EN: megascarab -->
   <Megascarab.label>bọ hung lớn</Megascarab.label>
-  <Megascarab.labelFemale>bọ hung lớn</Megascarab.labelFemale>
-  <Megascarab.labelFemalePlural>bọ hung lớn</Megascarab.labelFemalePlural>
-  <Megascarab.labelMale>bọ hung lớn</Megascarab.labelMale>
-  <Megascarab.labelMalePlural>bọ hung lớn</Megascarab.labelMalePlural>
-  <Megascarab.labelPlural>bọ hung lớn</Megascarab.labelPlural>
-  <Megascarab.lifeStages.0.label>ấu trùng bọ hung lớn</Megascarab.lifeStages.0.label>
-  <Megascarab.lifeStages.0.labelFemale>ấu trùng bọ hung lớn</Megascarab.lifeStages.0.labelFemale>
-  <Megascarab.lifeStages.0.labelFemalePlural>ấu trùng bọ hung lớn</Megascarab.lifeStages.0.labelFemalePlural>
-  <Megascarab.lifeStages.0.labelMale>ấu trùng bọ hung lớn</Megascarab.lifeStages.0.labelMale>
-  <Megascarab.lifeStages.0.labelMalePlural>ấu trùng bọ hung lớn</Megascarab.lifeStages.0.labelMalePlural>
-  <Megascarab.lifeStages.0.labelPlural>ấu trùng bọ hung lớn</Megascarab.lifeStages.0.labelPlural>
-  <Megascarab.lifeStages.1.label>bọ hung lớn chưa trưởng thành</Megascarab.lifeStages.1.label>
-  <Megascarab.lifeStages.1.labelFemale>bọ hung lớn chưa trưởng thành</Megascarab.lifeStages.1.labelFemale>
-  <Megascarab.lifeStages.1.labelFemalePlural>bọ hung lớn chưa trưởng thành</Megascarab.lifeStages.1.labelFemalePlural>
-  <Megascarab.lifeStages.1.labelMale>bọ hung lớn chưa trưởng thành</Megascarab.lifeStages.1.labelMale>
-  <Megascarab.lifeStages.1.labelMalePlural>bọ hung lớn chưa trưởng thành</Megascarab.lifeStages.1.labelMalePlural>
-  <Megascarab.lifeStages.1.labelPlural>bọ hung lớn chưa trưởng thành</Megascarab.lifeStages.1.labelPlural>
-  <Megascarab.lifeStages.2.label>bọ hung lớn</Megascarab.lifeStages.2.label>
-  <Megascarab.lifeStages.2.labelFemale>bọ hung lớn</Megascarab.lifeStages.2.labelFemale>
-  <Megascarab.lifeStages.2.labelFemalePlural>bọ hung lớn</Megascarab.lifeStages.2.labelFemalePlural>
-  <Megascarab.lifeStages.2.labelMale>bọ hung lớn</Megascarab.lifeStages.2.labelMale>
-  <Megascarab.lifeStages.2.labelMalePlural>bọ hung lớn</Megascarab.lifeStages.2.labelMalePlural>
-  <Megascarab.lifeStages.2.labelPlural>bọ hung lớn</Megascarab.lifeStages.2.labelPlural>
   
   <!-- EN: megaspider -->
   <Megaspider.label>nhện khổng lồ</Megaspider.label>
-  <Megaspider.labelFemale>nhện khổng lồ</Megaspider.labelFemale>
-  <Megaspider.labelFemalePlural>nhện khổng lồ</Megaspider.labelFemalePlural>
-  <Megaspider.labelMale>nhện khổng lồ</Megaspider.labelMale>
-  <Megaspider.labelMalePlural>nhện khổng lồ</Megaspider.labelMalePlural>
-  <Megaspider.labelPlural>nhện khổng lồ</Megaspider.labelPlural>
-  <Megaspider.lifeStages.0.label>ấu trùng nhện khổng lồ</Megaspider.lifeStages.0.label>
-  <Megaspider.lifeStages.0.labelFemale>ấu trùng nhện khổng lồ</Megaspider.lifeStages.0.labelFemale>
-  <Megaspider.lifeStages.0.labelFemalePlural>ấu trùng nhện khổng lồ</Megaspider.lifeStages.0.labelFemalePlural>
-  <Megaspider.lifeStages.0.labelMale>ấu trùng nhện khổng lồ</Megaspider.lifeStages.0.labelMale>
-  <Megaspider.lifeStages.0.labelMalePlural>ấu trùng nhện khổng lồ</Megaspider.lifeStages.0.labelMalePlural>
-  <Megaspider.lifeStages.0.labelPlural>ấu trùng nhện khổng lồ</Megaspider.lifeStages.0.labelPlural>
-  <Megaspider.lifeStages.1.label>nhện khổng lồ chưa trưởng thành</Megaspider.lifeStages.1.label>
-  <Megaspider.lifeStages.1.labelFemale>nhện khổng lồ chưa trưởng thành</Megaspider.lifeStages.1.labelFemale>
-  <Megaspider.lifeStages.1.labelFemalePlural>nhện khổng lồ chưa trưởng thành</Megaspider.lifeStages.1.labelFemalePlural>
-  <Megaspider.lifeStages.1.labelMale>nhện khổng lồ chưa trưởng thành</Megaspider.lifeStages.1.labelMale>
-  <Megaspider.lifeStages.1.labelMalePlural>nhện khổng lồ chưa trưởng thành</Megaspider.lifeStages.1.labelMalePlural>
-  <Megaspider.lifeStages.1.labelPlural>nhện khổng lồ chưa trưởng thành</Megaspider.lifeStages.1.labelPlural>
-  <Megaspider.lifeStages.2.label>nhện khổng lồ</Megaspider.lifeStages.2.label>
-  <Megaspider.lifeStages.2.labelFemale>nhện khổng lồ</Megaspider.lifeStages.2.labelFemale>
-  <Megaspider.lifeStages.2.labelFemalePlural>nhện khổng lồ</Megaspider.lifeStages.2.labelFemalePlural>
-  <Megaspider.lifeStages.2.labelMale>nhện khổng lồ</Megaspider.lifeStages.2.labelMale>
-  <Megaspider.lifeStages.2.labelMalePlural>nhện khổng lồ</Megaspider.lifeStages.2.labelMalePlural>
-  <Megaspider.lifeStages.2.labelPlural>nhện khổng lồ</Megaspider.lifeStages.2.labelPlural>
   
   <!-- EN: spelopede -->
   <Spelopede.label>bọ càng hang</Spelopede.label>
-  <Spelopede.labelFemale>bọ càng hang</Spelopede.labelFemale>
-  <Spelopede.labelFemalePlural>bọ càng hang</Spelopede.labelFemalePlural>
-  <Spelopede.labelMale>bọ càng hang</Spelopede.labelMale>
-  <Spelopede.labelMalePlural>bọ càng hang</Spelopede.labelMalePlural>
-  <Spelopede.labelPlural>bọ càng hang</Spelopede.labelPlural>
-  <Spelopede.lifeStages.0.label>ấu trùng bọ càng hang</Spelopede.lifeStages.0.label>
-  <Spelopede.lifeStages.0.labelFemale>ấu trùng bọ càng hang</Spelopede.lifeStages.0.labelFemale>
-  <Spelopede.lifeStages.0.labelFemalePlural>ấu trùng bọ càng hang</Spelopede.lifeStages.0.labelFemalePlural>
-  <Spelopede.lifeStages.0.labelMale>ấu trùng bọ càng hang</Spelopede.lifeStages.0.labelMale>
-  <Spelopede.lifeStages.0.labelMalePlural>ấu trùng bọ càng hang</Spelopede.lifeStages.0.labelMalePlural>
-  <Spelopede.lifeStages.0.labelPlural>ấu trùng bọ càng hang</Spelopede.lifeStages.0.labelPlural>
-  <Spelopede.lifeStages.1.label>bọ càng hang chưa trưởng thành</Spelopede.lifeStages.1.label>
-  <Spelopede.lifeStages.1.labelFemale>bọ càng hang chưa trưởng thành</Spelopede.lifeStages.1.labelFemale>
-  <Spelopede.lifeStages.1.labelFemalePlural>bọ càng hang chưa trưởng thành</Spelopede.lifeStages.1.labelFemalePlural>
-  <Spelopede.lifeStages.1.labelMale>bọ càng hang chưa trưởng thành</Spelopede.lifeStages.1.labelMale>
-  <Spelopede.lifeStages.1.labelMalePlural>bọ càng hang chưa trưởng thành</Spelopede.lifeStages.1.labelMalePlural>
-  <Spelopede.lifeStages.1.labelPlural>bọ càng hang chưa trưởng thành</Spelopede.lifeStages.1.labelPlural>
-  <Spelopede.lifeStages.2.label>bọ càng hang</Spelopede.lifeStages.2.label>
-  <Spelopede.lifeStages.2.labelFemale>bọ càng hang</Spelopede.lifeStages.2.labelFemale>
-  <Spelopede.lifeStages.2.labelFemalePlural>bọ càng hang</Spelopede.lifeStages.2.labelFemalePlural>
-  <Spelopede.lifeStages.2.labelMale>bọ càng hang</Spelopede.lifeStages.2.labelMale>
-  <Spelopede.lifeStages.2.labelMalePlural>bọ càng hang</Spelopede.lifeStages.2.labelMalePlural>
-  <Spelopede.lifeStages.2.labelPlural>bọ càng hang</Spelopede.lifeStages.2.labelPlural>
   
 </LanguageData>

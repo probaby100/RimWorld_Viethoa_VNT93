@@ -140,7 +140,7 @@
   <!-- EN: Build complex gravship parts. -->
   <StandardGravtech.description>Chế tạo các bộ phận tàu phản trọng lực phức tạp.</StandardGravtech.description>
   <!-- EN: You now have the technology to build large thrusters. These require vacstone blocks which can be obtained from orbital asteroids.\n\nYou can travel to orbital locations using transport pods, shuttles, or a gravship. Make sure to equip your colonists with vacsuits or other advanced armors to survive in space. -->
-  <StandardGravtech.discoveredLetterText>Giờ đây bạn đã nắm giữ công nghệ chế tạo động cơ đẩy cỡ lớn. Loại động cơ này đòi hỏi gạch đá chân không vốn có thể khai thác từ các tiểu hành tinh trên quỹ đạo.\n\nBạn có thể di chuyển tới các địa điểm trên quỹ đạo bằng kén vận tải phóng đi, tàu con thoi hoặc tàu phản trọng lực. Hãy đảm bảo trang bị cho dân thuộc địa của bạn những bộ đồ chân không hoặc các bộ giáp tân tiến khác để sinh tồn ngoài không gian.</StandardGravtech.discoveredLetterText>
+  <StandardGravtech.discoveredLetterText>Giờ đây bạn đã nắm giữ công nghệ chế tạo động cơ đẩy cỡ lớn. Loại động cơ này đòi hỏi gạch đá chân không vốn có thể khai thác từ các tiểu hành tinh trên quỹ đạo.\n\nBạn có thể di chuyển tới các địa điểm trên quỹ đạo bằng kén vận tải, tàu con thoi hoặc tàu phản trọng lực. Hãy đảm bảo trang bị cho dân thuộc địa của bạn những bộ đồ chân không hoặc các bộ giáp tân tiến khác để sinh tồn ngoài không gian.</StandardGravtech.discoveredLetterText>
   <!-- EN: About: Getting vacstone -->
   <StandardGravtech.discoveredLetterTitle>Về việc: Thu thập đá chân không</StandardGravtech.discoveredLetterTitle>
   <!-- EN:

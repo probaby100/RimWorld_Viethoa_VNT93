@@ -424,7 +424,7 @@
     <li>specificHorrorStory->Xuyên suốt câu chuyện, khái niệm về các chiều không gian song song xuất hiện liên tục, khi các nhân vật chạm trán những thực thể tồn tại ngay sau tấm màn che của nhận thức, cùng hiện hữu trong một thực tại giao cắt với thế giới chúng ta nhưng vẫn ẩn khỏi tầm mắt.</li>
     <li>specificHorrorStory->Cuốn sách đi sâu vào bản tường trình rợn tóc gáy về "Horax", một siêu trí tuệ máy móc đã tự dịch chuyển qua một chiều không gian ẩn giấu để tiến vào nơi gọi là Hư Không.</li>
     <li>specificHorrorStory->Một chương sách trình bày giả thuyết rằng một siêu trí tuệ ở phương xa có thể thao túng nhận thức con người bằng sức mạnh tâm linh, uốn nắn tư duy của một cá nhân sao cho đồng nhất với khuôn mẫu tâm trí của nó.</li>
-    <li>specificHorrorStory->Nhân vật chính kể lại cảm giác tâm trí [ANYPAWN_possessive] bị một nguồn lực tâm linh gở gụm phát ra từ chốn vô định cưỡng ép đấu nối lại.</li>
+    <li>specificHorrorStory->Nhân vật chính kể lại cảm giác tâm trí [ANYPAWN_possessive] bị một nguồn lực tâm linh đầy điềm gở phát ra từ chốn vô định cưỡng ép đấu nối lại.</li>
     <li>entities->lũ ác quỷ</li>
     <li>entities->những xác chết biết đi</li>
     <li>entities->những con quái vật chuyên đi tìm nỗi đau</li>

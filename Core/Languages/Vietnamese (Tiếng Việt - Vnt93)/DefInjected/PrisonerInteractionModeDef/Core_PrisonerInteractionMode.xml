@@ -8,7 +8,7 @@
   <!-- EN: execute -->
   <Execution.label>hành quyết</Execution.label>
   <!-- EN: A warden will execute the prisoner on the spot by cutting. This can affect the mood of other prisoners and colonists. -->
-  <Execution.description>Một cai ngục sẽ hành quyết tù nhân ngay tại chỗ bằng cách cắt. Việc này có thể ảnh hưởng đến tâm trạng của các tù nhân khác và dân thuộc địa.</Execution.description>
+  <Execution.description>Một cai ngục sẽ hành quyết tù nhân ngay tại chỗ bằng dao cắt. Việc này có thể ảnh hưởng đến tâm trạng của các tù nhân khác và dân thuộc địa.</Execution.description>
 
   <!-- EN: maintain only -->
   <MaintainOnly.label>chỉ duy trì nhu cầu cơ bản</MaintainOnly.label>

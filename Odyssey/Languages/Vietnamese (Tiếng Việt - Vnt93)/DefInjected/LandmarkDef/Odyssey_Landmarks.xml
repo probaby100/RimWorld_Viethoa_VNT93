@@ -13,7 +13,7 @@
   <AncientGarrison.label>đồn trú cổ đại</AncientGarrison.label>
 
   <!-- EN: ancient vent -->
-  <AncientHeatVent.label>miệng thoát khí cổ đại</AncientHeatVent.label>
+  <AncientHeatVent.label>lỗ thông nhiệt cổ đại</AncientHeatVent.label>
 
   <!-- EN: infested settlement -->
   <AncientInfestedSettlement.label>khu định cư bị xâm nhiễm</AncientInfestedSettlement.label>
@@ -25,10 +25,10 @@
   <AncientQuarry.label>mỏ đá cổ đại</AncientQuarry.label>
 
   <!-- EN: ancient vent -->
-  <AncientSmokeVent.label>miệng thoát khí cổ đại</AncientSmokeVent.label>
+  <AncientSmokeVent.label>lỗ thông khói cổ đại</AncientSmokeVent.label>
 
   <!-- EN: ancient vent -->
-  <AncientToxVent.label>miệng thoát khí cổ đại</AncientToxVent.label>
+  <AncientToxVent.label>lỗ thông khí độc cổ đại</AncientToxVent.label>
 
   <!-- EN: ancient warehouse -->
   <AncientWarehouse.label>nhà kho cổ đại</AncientWarehouse.label>
@@ -43,7 +43,7 @@
   <Bay.label>vịnh biển</Bay.label>
 
   <!-- EN: cavern -->
-  <Cavern.label>hang động</Cavern.label>
+  <Cavern.label>động ngầm lớn</Cavern.label>
 
   <!-- EN: chasm -->
   <Chasm.label>hẻm vực</Chasm.label>
@@ -58,7 +58,7 @@
   <CoastalIsland.label>đảo ven biển</CoastalIsland.label>
 
   <!-- EN: bay -->
-  <Cove.label>vịnh biển</Cove.label>
+  <Cove.label>vũng vịnh nhỏ</Cove.label>
 
   <!-- EN: crevasse -->
   <Crevasse.label>khe nứt</Crevasse.label>
@@ -94,10 +94,10 @@
   <Lake.label>hồ nước</Lake.label>
 
   <!-- EN: lake -->
-  <LakeWithIsland.label>hồ nước</LakeWithIsland.label>
+  <LakeWithIsland.label>hồ có đảo</LakeWithIsland.label>
 
   <!-- EN: lake -->
-  <LakeWithIslands.label>hồ nước</LakeWithIslands.label>
+  <LakeWithIslands.label>hồ có đảo</LakeWithIslands.label>
 
   <!-- EN: lava lake -->
   <LavaCrater.label>hồ dung nham</LavaCrater.label>
@@ -118,7 +118,7 @@
   <Plateau.label>cao nguyên</Plateau.label>
 
   <!-- EN: lake -->
-  <Pond.label>hồ nước</Pond.label>
+  <Pond.label>ao nước</Pond.label>
 
   <!-- EN: ruins -->
   <Ruins.label>tàn tích</Ruins.label>

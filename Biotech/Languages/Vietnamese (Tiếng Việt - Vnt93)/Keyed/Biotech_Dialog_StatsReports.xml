@@ -39,9 +39,9 @@
   <StatsReport_DeathrestConnectionLimit_Desc>Số lượng tối đa công trình loại này có thể kết nối với một người khi họ đang Ngủ Đông Hồi Huyết. Con số này còn bị giới hạn bởi sức chứa Ngủ Đông Hồi Huyết của người đó.</StatsReport_DeathrestConnectionLimit_Desc>
 
   <!-- EN: Growth tier -->
-  <StatsReport_GrowthTier>Cấp tăng trưởng</StatsReport_GrowthTier>
+  <StatsReport_GrowthTier>Bậc phát triển</StatsReport_GrowthTier>
   <!-- EN: Children progress through growth tiers over time. The higher the learning need, the faster the progress. When a growth moment comes (at age 7, 10, and 13), the child's growth tier determines how many trait and passion options you can choose from. Growth tier resets after each growth moment. -->
-  <StatsReport_GrowthTierDesc>Trẻ em sẽ tiến qua các cấp tăng trưởng theo thời gian. Nhu cầu học tập càng được đáp ứng cao, tiến độ càng nhanh. Khi đến một cột mốc tăng trưởng (ở tuổi 7, 10 và 13), cấp tăng trưởng của trẻ sẽ quyết định số lượng lựa chọn tính cách và đam mê bạn có thể chọn. Cấp tăng trưởng sẽ được đặt lại sau mỗi cột mốc tăng trưởng.</StatsReport_GrowthTierDesc>
+  <StatsReport_GrowthTierDesc>Trẻ em sẽ tiến qua các bậc phát triển theo thời gian. Nhu cầu học tập càng được đáp ứng cao, tiến độ càng nhanh. Khi đến một cột mốc phát triển (ở tuổi 7, 10 và 13), bậc phát triển của trẻ sẽ quyết định số lượng lựa chọn tính cách và đam mê bạn có thể chọn. Bậc phát triển sẽ được đặt lại sau mỗi cột mốc phát triển.</StatsReport_GrowthTierDesc>
 
   <!-- EN: Life stage -->
   <StatsReport_DevelopmentStage>Giai đoạn sinh trưởng</StatsReport_DevelopmentStage>
@@ -131,10 +131,10 @@
   <!-- EN: Carriers cannot build a tolerance to {0_label}. -->
   <GeneToleranceBuildupImmune>Người mang gen không thể tích lũy độ dung nạp đối với {0_label}.</GeneToleranceBuildupImmune>
   <!-- EN: Carriers build a tolerance to {0_label} {1} as quickly. -->
-  <GeneToleranceBuildupFactor>Người mang gen tích lũy độ dung nạp với {0_label} nhanh ở mức {1}.</GeneToleranceBuildupFactor>
+  <GeneToleranceBuildupFactor>Người mang gen tích lũy độ dung nạp đối với {0_label} ở tốc độ bằng {1} mức bình thường.</GeneToleranceBuildupFactor>
   <!-- EN: Carriers cannot overdose on {0_label}. -->
   <GeneOverdoseImmune>Người mang gen không thể sốc quá liều {0_label}.</GeneOverdoseImmune>
   <!-- EN: Carriers are {1} as likely to overdose on {0_label}. -->
-  <GeneOverdoseFactor>Người mang gen có xác suất ở mức {1} dẫn đến sốc quá liều {0_label}.</GeneOverdoseFactor>
+  <GeneOverdoseFactor>Người mang gen có nguy cơ sốc quá liều {0_label} bằng {1} mức bình thường.</GeneOverdoseFactor>
 
 </LanguageData>

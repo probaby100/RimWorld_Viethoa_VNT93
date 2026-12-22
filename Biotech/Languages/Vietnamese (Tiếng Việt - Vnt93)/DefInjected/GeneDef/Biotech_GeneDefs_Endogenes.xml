@@ -196,9 +196,9 @@
 <!-- EN: trotter hands -->
   <Hands_Pig.label>bàn tay móng lợn</Hands_Pig.label>
   <!-- EN: Carriers of this gene have hands that partially resemble pig trotters. This reduces their ability to manipulate objects. -->
-  <Hands_Pig.description>Người mang gen này có đôi bàn tay hơi giống chân giò lợn. Điều này làm giảm khả năng thao tác với các vật thể của họ.</Hands_Pig.description>
+  <Hands_Pig.description>Người mang gen này có đôi bàn tay hơi giống móng guốc lợn. Điều này làm giảm khả năng thao tác với các vật thể của họ.</Hands_Pig.description>
   <!-- EN: trot -->
-  <Hands_Pig.symbolPack.prefixSymbols.0.symbol>chân giò</Hands_Pig.symbolPack.prefixSymbols.0.symbol>
+  <Hands_Pig.symbolPack.prefixSymbols.0.symbol>móng guốc</Hands_Pig.symbolPack.prefixSymbols.0.symbol>
   <!-- EN: pig -->
   <Hands_Pig.symbolPack.prefixSymbols.1.symbol>lợn</Hands_Pig.symbolPack.prefixSymbols.1.symbol>
   <!-- EN: pork -->
@@ -218,7 +218,7 @@
   <!-- EN: hog -->
   <Hands_Pig.symbolPack.suffixSymbols.4.symbol>heo béo</Hands_Pig.symbolPack.suffixSymbols.4.symbol>
   <!-- EN: trotter -->
-  <Hands_Pig.symbolPack.wholeNameSymbols.0.symbol>móng giò</Hands_Pig.symbolPack.wholeNameSymbols.0.symbol>
+  <Hands_Pig.symbolPack.wholeNameSymbols.0.symbol>móng guốc</Hands_Pig.symbolPack.wholeNameSymbols.0.symbol>
   
   <!-- EN: gaunt head -->
   <Head_Gaunt.label>đầu hốc hác</Head_Gaunt.label>

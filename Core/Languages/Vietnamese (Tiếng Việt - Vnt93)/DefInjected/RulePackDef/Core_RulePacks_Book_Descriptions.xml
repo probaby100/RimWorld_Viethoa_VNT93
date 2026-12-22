@@ -1183,7 +1183,7 @@
     <li>learning_story-> sinh sống trong những tòa tháp chọc trời của [urbworld], nơi kiến thức về [subject] vốn rất phổ biến</li>
     <li>learning_story-> lớn lên tại vùng đất chết ngoại vi của [ruinworld], học cách làm chủ [subject] để sinh tồn</li>
     <li>calltoadventure-> cảm thấy cuộc đời [ANYPAWN_possessive] quá đỗi tù đọng. Rồi một ngày kia, [ANYPAWN_pronoun] tìm thấy [subject]</li>
-    <li>calltoadventure-> từng được giao phó tự tay gây dựng một khu định cư mới chỉ có mình [ANYPAWN_possessive] xoay quanh [subject]</li>
+    <li>calltoadventure-> từng được giao phó tự mình gây dựng khu định cư mới [ANYPAWN_possessive] xoay quanh [subject]</li>
     <li>calltoadventure-> chịu tang khi người anh chị lớn qua đời, để lại [ANYPAWN_objective] trở thành chuyên viên [subject] duy nhất của gia đình</li>
     <li>calltoadventure-> nghe phong thanh về một thuộc địa bị bỏ hoang của thế giới hào nhoáng từng chuyên tâm nghiên cứu [subject]</li>
     <li>calltoadventure-> đang đi trên tàu tuần dương mặt trời thì bị bọn cướp từ [feudalworld] bắt cóc. Nhờ danh tiếng chuyên gia [subject], bọn chúng đã đòi món tiền chuộc khổng lồ</li>
@@ -1329,7 +1329,7 @@
     <li>smells->ngào ngạt</li>
     <li>smells->thoang thoảng</li>
     <li>scent->men rượu nồng như đáy thùng ủ nho</li>
-    <li>scent->hương quyến rũ bạn đời hoàn mỹ Highmate</li>
+    <li>scent->mùi quyến rũ của bạn đời hoàn mỹ Highmate</li>
     <li>scent->nhũ hương</li>
     <li>scent->gỗ đàn hương</li>
     <li>scent->dịch ngọt chuột nổ</li>
@@ -2094,9 +2094,9 @@
     <li>textbook(p=6)->sách</li>
     <li>textbook->sách bài tập</li>
     <li>textbook->sách tham khảo</li>
-    <li>textbook->tập tài liệu tổng hợp</li>
+    <li>textbook->tài liệu tổng hợp</li>
     <li>textbook->sách chỉ dẫn</li>
-    <li>textbook->tập sách nhỏ</li>
+    <li>textbook->sách mỏng</li>
     <li>textbook->đề cương môn học</li>
     <li>textbook->giáo trình</li>
     <li>textbook->tài liệu tra cứu</li>

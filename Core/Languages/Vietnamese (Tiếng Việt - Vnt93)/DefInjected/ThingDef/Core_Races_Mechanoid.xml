@@ -39,7 +39,7 @@
   <!-- EN: pikeman -->
   <Mech_Pikeman.label>cơ giới pháo kích</Mech_Pikeman.label>
   <!-- EN: A clunky multi-legged combat mechanoid specialized as a long-range weapons platform. While effective at distance, it is weak in close-range fights and in melee combat.\n\nVeterans of mechanoid wars know that often, the safest place to be around a pikeman is touching it. -->
-  <Mech_Pikeman.description>Một đơn vị cơ giới chiến đấu nhiều chân thô kệch, chuyên dụng làm bệ vũ khí tầm xa. Dù hiệu quả ở khoảng cách xa, nó rất yếu trong các cuộc đọ súng tầm gần lẫn cận chiến.\n\nCác cựu binh trong những cuộc chiến cơ giới đều biết rằng thông thường, chỗ an toàn nhất khi ở gần một con cơ giới pháo kích chính là áp sát ngay sát người nó.</Mech_Pikeman.description>
+  <Mech_Pikeman.description>Một đơn vị cơ giới chiến đấu nhiều chân thô kệch, chuyên dụng làm bệ vũ khí tầm xa. Dù hiệu quả ở khoảng cách xa, nó rất yếu trong các cuộc đọ súng tầm gần lẫn cận chiến.\n\nCác cựu binh trong những cuộc chiến cơ giới đều biết rằng thông thường, chỗ an toàn nhất khi ở gần một con cơ giới pháo kích chính là đứng áp sát người nó.</Mech_Pikeman.description>
   <!-- EN: front left leg -->
   <Mech_Pikeman.tools.front_left_leg.label>chân trước trái</Mech_Pikeman.tools.front_left_leg.label>
   <!-- EN: leg -->

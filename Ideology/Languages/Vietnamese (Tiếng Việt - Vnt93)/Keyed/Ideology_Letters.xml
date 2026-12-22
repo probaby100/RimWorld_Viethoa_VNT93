@@ -49,9 +49,9 @@
   <LetterLabelRoleInactiveDesc>Số lượng {0} trong thuộc địa của bạn đã giảm xuống còn {1}. Vai trò {ROLE_labelDef} không còn hiệu lực nữa. Vai trò này sẽ khả dụng trở lại khi số lượng {0} đạt tới {2}.</LetterLabelRoleInactiveDesc>
 
   <!-- EN: {PAWN_labelShort}'s {ROLE_labelIndef} role lost -->
-  <LetterLabelRoleLost>Mất vai trò {ROLE_labelIndef} của {PAWN_labelShort}</LetterLabelRoleLost>
+  <LetterLabelRoleLost>Mất cương vị {ROLE_labelIndef} của {PAWN_labelShort}</LetterLabelRoleLost>
   <!-- EN: {PAWN_labelShort} no longer holds the role of {ROLE_labelIndef}. Reason: -->
-  <LetterRoleLostDesc>{PAWN_labelShort} không còn nắm giữ vai trò {ROLE_labelIndef} nữa. Lý do:</LetterRoleLostDesc>
+  <LetterRoleLostDesc>{PAWN_labelShort} không còn đảm nhiệm cương vị {ROLE_labelIndef} nữa. Lý do:</LetterRoleLostDesc>
   <!-- EN: {PAWN_pronoun} was unassigned. -->
   <LetterRoleLostReasonUnassignedDesc>Vì {PAWN_pronoun} đã bị gỡ phân công.</LetterRoleLostReasonUnassignedDesc>
   <!-- EN: Role became inactive due to low {0} count. -->

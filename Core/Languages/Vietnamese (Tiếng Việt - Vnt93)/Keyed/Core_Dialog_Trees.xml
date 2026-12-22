@@ -20,19 +20,19 @@
   <!-- EN: must be ally -->
   <MustBeAlly>phải là đồng minh</MustBeAlly>
   <!-- EN: need {0} goodwill -->
-  <NeedGoodwill>cần {0} điểm hảo cảm</NeedGoodwill>
+  <NeedGoodwill>cần {0} thiện cảm</NeedGoodwill>
   <!-- EN: need {0} silver near trade beacons -->
   <NeedSilverLaunchable>cần {0} bạc gần cột tín hiệu giao thương</NeedSilverLaunchable>
   <!-- EN: not enough silver -->
   <NotEnoughSilver>không đủ bạc</NotEnoughSilver>
   <!-- EN: {0} silver for {1} goodwill -->
-  <SilverForGoodwill>{0} bạc đổi {1} điểm hảo cảm</SilverForGoodwill>
+  <SilverForGoodwill>{0} bạc đổi {1} thiện cảm</SilverForGoodwill>
   <!-- EN: {0} thanks you.\n\n(Goodwill improved by {1}) -->
-  <SilverGiftSent>{0} cảm ơn bạn.\n\n(Điểm hảo cảm tăng thêm {1})</SilverGiftSent>
+  <SilverGiftSent>{0} cảm ơn bạn.\n\n(Thiện cảm tăng thêm {1})</SilverGiftSent>
 
   <!-- Trade caravan request -->
   <!-- EN: Request a trade caravan (cost: {0} goodwill) -->
-  <RequestTrader>Yêu cầu đoàn lữ hành giao thương (tốn: {0} điểm hảo cảm)</RequestTrader>
+  <RequestTrader>Yêu cầu đoàn lữ hành giao thương (tốn: {0} thiện cảm)</RequestTrader>
   <!-- EN: {0} asks what kind of trade caravan you want. -->
   <ChooseTraderKind>{0} hỏi bạn muốn loại đoàn lữ hành giao thương nào.</ChooseTraderKind>
   <!-- EN: {0} agrees to send you a trade caravan. It will arrive within a few days. -->
@@ -42,7 +42,7 @@
 
   <!-- Orbital trade request -->
   <!-- EN: Request orbital trader (cost: {0} goodwill) -->
-  <RequestOrbitalTrader>Yêu cầu thương nhân quỹ đạo (tốn: {0} điểm hảo cảm)</RequestOrbitalTrader>
+  <RequestOrbitalTrader>Yêu cầu thương nhân quỹ đạo (tốn: {0} thiện cảm)</RequestOrbitalTrader>
   <!-- EN: {0} asks what kind of orbital trader you want. -->
   <ChooseOrbitalTraderKind>{0} hỏi bạn muốn loại thương nhân quỹ đạo nào.</ChooseOrbitalTraderKind>
   <!-- EN: {0} will ask an orbital trader to visit you. It will arrive within a few hours. -->
@@ -58,7 +58,7 @@
   
   <!-- Military aid request -->
   <!-- EN: Request immediate military aid (cost: {0} goodwill) -->
-  <RequestMilitaryAid>Yêu cầu chi viện quân sự ngay lập tức (tốn: {0} điểm hảo cảm)</RequestMilitaryAid>
+  <RequestMilitaryAid>Yêu cầu chi viện quân sự ngay lập tức (tốn: {0} thiện cảm)</RequestMilitaryAid>
   <!-- EN: {0} will not help you fight other factions who are not their enemies. This includes some who are currently threatening you, {1}. Do you still want to call for aid? -->
   <MilitaryAidConfirmMutualEnemy>{0} sẽ không giúp bạn chiến đấu với các phe khác không phải kẻ thù của họ. Điều này bao gồm một số kẻ hiện đang đe dọa bạn, như {1}. Bạn vẫn muốn gọi chi viện chứ?</MilitaryAidConfirmMutualEnemy>
   <!-- EN: Yes, call them anyway. -->
@@ -68,7 +68,7 @@
   <!-- EN: {0} agrees to send fighters to help you. -->
   <MilitaryAidSent>{0} đồng ý cử chiến binh tới giúp bạn.</MilitaryAidSent>
   <!-- EN: {0} apologizes and says they won't be able to arrive in time.\n\n(This faction's technology level is too low for transport pods) -->
-  <CantSendMilitaryAidInTime>{0} xin lỗi và nói rằng họ không thể tới kịp lúc.\n\n(Cấp công nghệ của phe này quá thấp để sử dụng kén vận tải phóng đi)</CantSendMilitaryAidInTime>
+  <CantSendMilitaryAidInTime>{0} xin lỗi và nói rằng họ không thể tới kịp lúc.\n\n(Cấp công nghệ của phe này quá thấp để sử dụng kén vận tải)</CantSendMilitaryAidInTime>
   <!-- EN: hostile visitors present -->
   <HostileVisitorsPresent>có khách thù địch đang hiện diện</HostileVisitorsPresent>
 

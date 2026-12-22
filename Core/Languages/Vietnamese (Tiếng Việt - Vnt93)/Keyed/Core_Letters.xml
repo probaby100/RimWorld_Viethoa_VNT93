@@ -20,27 +20,27 @@
   <!-- EN: Relations with {0} have broken down completely. They are now hostile to you. -->
   <LetterRelationsChange_Hostile>Quan hệ với {0} đã hoàn toàn đổ vỡ. Giờ đây họ coi bạn là kẻ thù.</LetterRelationsChange_Hostile>  
   <!-- EN: They will conduct periodic raids on your colony and caravans, and refuse to trade with you. If you want to improve relations, you can still offer them gifts using caravans or transport pods.\n\nThis happened because goodwill ({0}) has fallen below {1}. In order to restore neutral relations, goodwill must reach {2} again. -->
-  <LetterRelationsChange_HostileGoodwillDescription>Họ sẽ định kỳ tổ chức tập kích thuộc địa và các đoàn lữ hành của bạn, đồng thời từ chối giao thương với bạn. Nếu muốn cải thiện quan hệ, bạn vẫn có thể tặng quà cho họ thông qua đoàn lữ hành hoặc kén vận tải phóng đi.\n\nĐiều này xảy ra vì điểm hảo cảm ({0}) đã tụt xuống dưới {1}. Để khôi phục quan hệ trung lập, điểm hảo cảm phải đạt lại mức {2}.</LetterRelationsChange_HostileGoodwillDescription>
+  <LetterRelationsChange_HostileGoodwillDescription>Họ sẽ định kỳ tổ chức tập kích thuộc địa và các đoàn lữ hành của bạn, đồng thời từ chối giao thương với bạn. Nếu muốn cải thiện quan hệ, bạn vẫn có thể tặng quà cho họ thông qua đoàn lữ hành hoặc kén vận tải.\n\nĐiều này xảy ra vì thiện cảm ({0}) đã tụt xuống dưới {1}. Để khôi phục quan hệ trung lập, thiện cảm phải đạt lại mức {2}.</LetterRelationsChange_HostileGoodwillDescription>
   <!-- EN: They will conduct periodic raids on your colony and caravans, and refuse to trade with you.\n\nThis happened because goodwill ({0}) has fallen below {1}. In order to restore neutral relations, goodwill must reach {2} again. -->
-  <LetterRelationsChange_HostileGoodwillDescription_NoGifting>Họ sẽ định kỳ tổ chức tập kích thuộc địa và các đoàn lữ hành của bạn, đồng thời từ chối giao thương với bạn.\n\nĐiều này xảy ra vì điểm hảo cảm ({0}) đã tụt xuống dưới {1}. Để khôi phục quan hệ trung lập, điểm hảo cảm phải đạt lại mức {2}.</LetterRelationsChange_HostileGoodwillDescription_NoGifting>
+  <LetterRelationsChange_HostileGoodwillDescription_NoGifting>Họ sẽ định kỳ tổ chức tập kích thuộc địa và các đoàn lữ hành của bạn, đồng thời từ chối giao thương với bạn.\n\nĐiều này xảy ra vì thiện cảm ({0}) đã tụt xuống dưới {1}. Để khôi phục quan hệ trung lập, thiện cảm phải đạt lại mức {2}.</LetterRelationsChange_HostileGoodwillDescription_NoGifting>
 
   <!-- EN: Relations with {0} have warmed. They now consider you neutral and will no longer attack you. -->
   <LetterRelationsChange_NeutralFromHostile>Quan hệ với {0} đã ấm lên trở lại. Giờ đây họ coi bạn là trung lập và sẽ không còn tấn công bạn nữa.</LetterRelationsChange_NeutralFromHostile>
   <!-- EN: This happened because goodwill ({1}) has risen past {2}. If goodwill falls below {3}, {0} will become hostile again. If goodwill rises above {4}, they will become your ally and fight for you. -->
-  <LetterRelationsChange_NeutralFromHostileGoodwillDescription>Điều này xảy ra vì điểm hảo cảm ({1}) đã tăng vượt quá {2}. Nếu điểm hảo cảm tụt xuống dưới {3}, {0} sẽ lại trở nên thù địch. Nếu điểm hảo cảm tăng lên trên {4}, họ sẽ trở thành đồng minh và chiến đấu giúp bạn.</LetterRelationsChange_NeutralFromHostileGoodwillDescription>
+  <LetterRelationsChange_NeutralFromHostileGoodwillDescription>Điều này xảy ra vì thiện cảm ({1}) đã tăng vượt quá {2}. Nếu thiện cảm tụt xuống dưới {3}, {0} sẽ lại trở nên thù địch. Nếu thiện cảm tăng lên trên {4}, họ sẽ trở thành đồng minh và chiến đấu giúp bạn.</LetterRelationsChange_NeutralFromHostileGoodwillDescription>
   
   <!-- EN: Relations with {0} have cooled. They now consider you neutral instead of allied. -->
   <LetterRelationsChange_NeutralFromAlly>Quan hệ với {0} đã nguội lạnh đi. Giờ đây họ coi bạn là trung lập thay vì đồng minh.</LetterRelationsChange_NeutralFromAlly>
   <!-- EN: While they will still interact peacefully with you, they will no longer send fighters to help you when you are under threat.\n\nThis happened because goodwill ({1}) has fallen below {2}. If goodwill falls below {3}, {0} will become hostile. If goodwill rises above {4}, they will become allied once again. -->
-  <LetterRelationsChange_NeutralFromAllyGoodwillDescription>Dù vẫn giữ tương tác hòa bình với bạn, họ sẽ không còn cử chiến binh tới hỗ trợ khi bạn gặp nguy hiểm nữa.\n\nĐiều này xảy ra vì điểm hảo cảm ({1}) đã tụt xuống dưới {2}. Nếu điểm hảo cảm tụt xuống dưới {3}, {0} sẽ trở thành kẻ thù. Nếu điểm hảo cảm vượt lên trên {4}, họ sẽ trở lại làm đồng minh một lần nữa.</LetterRelationsChange_NeutralFromAllyGoodwillDescription>
+  <LetterRelationsChange_NeutralFromAllyGoodwillDescription>Dù vẫn giữ tương tác hòa bình với bạn, họ sẽ không còn cử chiến binh tới hỗ trợ khi bạn gặp nguy hiểm nữa.\n\nĐiều này xảy ra vì thiện cảm ({1}) đã tụt xuống dưới {2}. Nếu thiện cảm tụt xuống dưới {3}, {0} sẽ trở thành kẻ thù. Nếu thiện cảm vượt lên trên {4}, họ sẽ trở lại làm đồng minh một lần nữa.</LetterRelationsChange_NeutralFromAllyGoodwillDescription>
   
   <!-- EN: Relations with {0} have become very close. They now consider you an ally. -->
   <LetterRelationsChange_Ally>Quan hệ với {0} đã trở nên vô cùng thân thiết. Giờ đây họ coi bạn là đồng minh.</LetterRelationsChange_Ally>
   <!-- EN: Allies will sometimes arrive to help fight your enemies when you are under attack. You can also call them for help at any time, at a cost of goodwill.\n\nYou've become allies because your goodwill ({0}) has risen past {1}. If goodwill falls below {2}, relations will return to neutral. -->
-  <LetterRelationsChange_AllyGoodwillDescription>Đồng minh đôi khi sẽ tự tìm tới giúp bạn đánh đuổi kẻ thù khi bị tấn công. Bạn cũng có thể gọi họ chi viện bất cứ lúc nào, với cái giá là điểm hảo cảm.\n\nHai bên đã trở thành đồng minh vì điểm hảo cảm ({0}) vượt quá {1}. Nếu điểm hảo cảm tụt xuống dưới {2}, quan hệ sẽ quay về mức trung lập.</LetterRelationsChange_AllyGoodwillDescription>
+  <LetterRelationsChange_AllyGoodwillDescription>Đồng minh đôi khi sẽ tự tìm tới giúp bạn đánh đuổi kẻ thù khi bị tấn công. Bạn cũng có thể gọi họ chi viện bất cứ lúc nào, với cái giá là thiện cảm.\n\nHai bên đã trở thành đồng minh vì thiện cảm ({0}) vượt quá {1}. Nếu thiện cảm tụt xuống dưới {2}, quan hệ sẽ quay về mức trung lập.</LetterRelationsChange_AllyGoodwillDescription>
 
   <!-- EN: goodwill -->
-  <goodwill>điểm hảo cảm</goodwill>
+  <goodwill>thiện cảm</goodwill>
   <!-- EN: Neutral -->
   <Neutral>Trung lập</Neutral>
   <!-- EN: neutral -->
@@ -261,7 +261,7 @@
 
   <!-- Drug binge -->
   <!-- EN: {0} binge -->
-  <LetterLabelDrugBinge>Cơn nghiện ngập {0}</LetterLabelDrugBinge>
+  <LetterLabelDrugBinge>Lên cơn dùng vô độ {0}</LetterLabelDrugBinge>
   <!-- EN: {2_label} is binging on {1}. -->
   <LetterDrugBinge>{2_label} đang sa đà dùng liên tục {1}.</LetterDrugBinge>
 
@@ -287,7 +287,7 @@
   <!-- EN: Attack begun -->
   <LetterLabelTransportPodsLandedInEnemyBase>Bắt đầu tấn công</LetterLabelTransportPodsLandedInEnemyBase>
   <!-- EN: Your transport pods have arrived at {0}. -->
-  <LetterTransportPodsLandedInEnemyBase>Các kén vận tải phóng đi của bạn đã tới {0}.</LetterTransportPodsLandedInEnemyBase>
+  <LetterTransportPodsLandedInEnemyBase>Các kén vận tải của bạn đã tới {0}.</LetterTransportPodsLandedInEnemyBase>
   <!-- EN: The shuttle has arrived at {0}. -->
   <LetterShuttleLandedInEnemyBase>Tàu con thoi đã tới {0}.</LetterShuttleLandedInEnemyBase>
 
@@ -429,7 +429,7 @@
 
   <!-- Disease -->
   <!-- EN: {0} blocked {1} on -->
-  <LetterDisease_Blocked>{0} đã ngăn chặn {1} trên</LetterDisease_Blocked>
+  <LetterDisease_Blocked>{0} đã ngăn chặn {1} ở</LetterDisease_Blocked>
   <!-- EN: Disease: {0} -->
   <LetterLabelTraitDisease>Bệnh tật: {0}</LetterLabelTraitDisease>
   <!-- EN: {PAWN_label} has gotten sick from {1}.\n\nEnsure you have a medical bed and a doctor. Make sure that {PAWN_pronoun} gets proper treatment and spends as much time in bed as possible. -->
@@ -463,7 +463,7 @@
   <!-- EN: Pods arrived -->
   <LetterLabelQuestDropPodsArrived>Kén hàng đã tới</LetterLabelQuestDropPodsArrived>
   <!-- EN: Transport pods with the following contents have arrived:\n\n{0} -->
-  <LetterQuestDropPodsArrived>Các kén vận tải phóng đi chở theo những thứ sau đã tới:\n\n{0}</LetterQuestDropPodsArrived>
+  <LetterQuestDropPodsArrived>Các kén vận tải chở theo những thứ sau đã tới:\n\n{0}</LetterQuestDropPodsArrived>
 
   <!-- Quest items added to caravan inventory -->
   <!-- EN: {CARAVAN_label} received items -->
@@ -512,7 +512,7 @@
   <LetterLabelPawnsKidnapped>{PAWN_nameDef} bị bắt cóc</LetterLabelPawnsKidnapped>
   <!-- EN: {PAWN_nameDef} has been kidnapped by {FACTION_name}!
 \nHowever, {PAWN_pronoun} is not lost forever. An opportunity to rescue {PAWN_objective} may present itself in the coming days or years. -->
-  <LetterPawnsKidnapped>{PAWN_nameDef} đã bị {FACTION_name} bắt cóc!\nTuy nhiên, {PAWN_pronoun} chưa hẳn đã mất tích vĩnh viễn. Cơ hội để giải cứu {PAWN_objective} có thể sẽ xuất hiện trong những ngày hoặc năm tới.</LetterPawnsKidnapped>
+  <LetterPawnsKidnapped>{PAWN_nameDef} đã bị {FACTION_name} bắt cóc!\n\nTuy nhiên, {PAWN_pronoun} chưa hẳn đã mất tích vĩnh viễn. Cơ hội để giải cứu {PAWN_objective} có thể sẽ xuất hiện trong những ngày hoặc năm tới.</LetterPawnsKidnapped>
   
   <!-- Techprints -->
   <!-- EN: Techprint applied: {PROJECT_label} -->
@@ -549,7 +549,7 @@
   <LetterBladelinkWeaponBondedLabel>Liên kết ý thức: {PAWN_labelShort}</LetterBladelinkWeaponBondedLabel>
   <!-- EN: {PAWN_labelShort} has established a bond with the persona of {WEAPON_labelShort}.
 \nFrom now on, {WEAPON_labelShort} will refuse to be wielded by anyone except {PAWN_labelShort}. -->
-  <LetterBladelinkWeaponBonded>{PAWN_labelShort} đã thiết lập liên kết với ý thức của {WEAPON_labelShort}.\nTừ giờ trở đi, {WEAPON_labelShort} sẽ từ chối nằm trong tay bất kỳ ai ngoại trừ {PAWN_labelShort}.</LetterBladelinkWeaponBonded>
+  <LetterBladelinkWeaponBonded>{PAWN_labelShort} đã thiết lập liên kết với ý thức của {WEAPON_labelShort}.\n\nTừ giờ trở đi, {WEAPON_labelShort} sẽ từ chối nằm trong tay bất kỳ ai ngoại trừ {PAWN_labelShort}.</LetterBladelinkWeaponBonded>
   
   <!-- Mech cluster -->
   <!-- EN: Mechanoids arrived -->

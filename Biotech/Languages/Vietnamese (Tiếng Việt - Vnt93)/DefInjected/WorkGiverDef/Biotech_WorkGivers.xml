@@ -24,9 +24,9 @@
   <!-- EN: carry to mother -->
   <CarryToBreastfeed.label>bế đến cho mẹ</CarryToBreastfeed.label>
   <!-- EN: getting mother to breastfeed -->
-  <CarryToBreastfeed.gerund>đưa cho mẹ bú sữa</CarryToBreastfeed.gerund>
+  <CarryToBreastfeed.gerund>nhờ mẹ cho bú</CarryToBreastfeed.gerund>
   <!-- EN: get mother to breastfeed -->
-  <CarryToBreastfeed.verb>đưa cho mẹ bú sữa</CarryToBreastfeed.verb>
+  <CarryToBreastfeed.verb>nhờ mẹ cho bú</CarryToBreastfeed.verb>
   
   <!-- EN: carry to gene extractor -->
   <CarryToGeneExtractor.label>đưa vào máy trích xuất gen</CarryToGeneExtractor.label>
@@ -85,7 +85,7 @@
   <DoBillsMechGestator.verb>làm việc tại</DoBillsMechGestator.verb>
   
   <!-- EN: make things at subcore encoder -->
-  <DoBillsSubcoreEncoder.label>chế tạo tại bộ mã hóa lõi cơ giới</DoBillsSubcoreEncoder.label>
+  <DoBillsSubcoreEncoder.label>chế tạo tại bàn mã hóa lõi</DoBillsSubcoreEncoder.label>
   <!-- EN: working at -->
   <DoBillsSubcoreEncoder.gerund>làm việc tại</DoBillsSubcoreEncoder.gerund>
   <!-- EN: work -->

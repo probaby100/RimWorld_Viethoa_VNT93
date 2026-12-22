@@ -39,7 +39,7 @@
   <!-- EN: {PAWN_nameDef} hypnotized -->
   <LetterLabelPawnHypnotized>{PAWN_nameDef} bị thôi miên</LetterLabelPawnHypnotized>
   <!-- EN: {PAWN_nameDef} has been hypnotized by a revenant and is now rambling incoherently about nightmarish images and ideas.\n\nKilling the revenant will end the hypnosis.\n\nThe revenant uses psychic powers to twist the perceptions of those around it, making itself invisible. However, it can still be hunted by following the black smears that it leaves. The revenant will be revealed if hit by explosive weapons, firefoam, EMPs, fire, or disruptor flares.\n\nIf not killed, the revenant will continue to hypnotize new victims. -->
-  <LetterPawnHypnotized>{PAWN_nameDef} đã bị một bóng ma thôi miên Revenant thôi miên và hiện đang lảm nhảm vô nghĩa về những hình ảnh và ý niệm ác mộng.\n\nTiêu diệt bóng ma thôi miên sẽ chấm dứt trạng thái thôi miên.\n\nBóng ma thôi miên sử dụng sức mạnh tâm linh để bóp méo nhận thức của những người xung quanh, khiến bản thân nó trở nên vô hình. Tuy nhiên, vẫn có thể săn lùng nó bằng cách lần theo những vệt chất nhờn đen mà nó để lại. Bóng ma thôi miên sẽ bị lộ diện nếu trúng vũ khí nổ, bọt dập lửa, xung EMP, lửa hoặc pháo sáng gây nhiễu.\n\nNếu không bị tiêu diệt, bóng ma thôi miên sẽ tiếp tục thôi miên những nạn nhân mới.</LetterPawnHypnotized>
+  <LetterPawnHypnotized>{PAWN_nameDef} đã bị một Revenant thôi miên và hiện đang lảm nhảm vô nghĩa về những hình ảnh và ý niệm ác mộng.\n\nTiêu diệt bóng ma thôi miên sẽ chấm dứt trạng thái thôi miên.\n\nBóng ma thôi miên sử dụng sức mạnh tâm linh để bóp méo nhận thức của những người xung quanh, khiến bản thân nó trở nên vô hình. Tuy nhiên, vẫn có thể săn lùng nó bằng cách lần theo những vệt chất nhờn đen mà nó để lại. Bóng ma thôi miên sẽ bị lộ diện nếu trúng vũ khí nổ, bọt chữa cháy, xung EMP, lửa hoặc pháo sáng xung nhiễu.\n\nNếu không bị tiêu diệt, bóng ma thôi miên sẽ tiếp tục thôi miên những nạn nhân mới.</LetterPawnHypnotized>
   <!-- EN: Revenant flesh chunk -->
   <LetterRevenantFleshChunkLabel>Mảnh thịt bóng ma thôi miên</LetterRevenantFleshChunkLabel>
   <!-- EN: The wounded revenant left behind a piece of itself. You can analyze this flesh chunk to learn how to track the revenant. -->
@@ -223,10 +223,10 @@
   <!-- EN: Fully activate the warped obelisk. -->
   <ObeliskActivateDesc>Kích hoạt hoàn toàn trụ tâm linh biến dạng.</ObeliskActivateDesc>
   <!-- EN: Warning: The warped obelisk is unstable. Fully activating it will provoke a dangerous response and will cause the obelisk to self-destruct. -->
-  <ObeliskActivateDescWarning>Cảnh báo: Trụ tâm linh biến dạng đang bất ổn. Việc kích hoạt hoàn toàn nó sẽ chọc giận một phản ứng nguy hiểm và khiến trụ tâm linh tự phát nổ.</ObeliskActivateDescWarning>
+  <ObeliskActivateDescWarning>Cảnh báo: Trụ tâm linh biến dạng đang bất ổn. Việc kích hoạt hoàn toàn nó sẽ gây ra một phản ứng nguy hiểm và khiến trụ tâm linh tự phát nổ.</ObeliskActivateDescWarning>
 
   <!-- EN: Requires {0} shards to disable -->
-  <ObeliskDeactivateMissingShards>Cần {0} mảnh vỡ để vô hiệu hóa</ObeliskDeactivateMissingShards>
+  <ObeliskDeactivateMissingShards>Cần {0} mảnh vỡ hắc ám để vô hiệu hóa</ObeliskDeactivateMissingShards>
 
   <!-- Activity / Supression -->
   <!-- EN: Activity level -->
@@ -459,7 +459,7 @@
 
   <!-- Fleshmass Heart -->
   <!-- EN: Invulnerable. Analyze fleshmass neural lumps to destroy this. -->
-  <FleshmassHeartInvulnerable>Bất khả xâm phạm. Hãy phân tích các u hạch thần kinh khối thịt để phá hủy thứ này.</FleshmassHeartInvulnerable>
+  <FleshmassHeartInvulnerable>Bất khả xâm phạm. Hãy phân tích các khối mô thần kinh khối thịt để phá hủy thứ này.</FleshmassHeartInvulnerable>
   <!-- EN: Growing fleshmass. -->
   <FleshmassHeartGrowing>Đang phát triển khối thịt.</FleshmassHeartGrowing>
   <!-- EN: Collecting biomass for next growth spurt... -->
@@ -473,9 +473,9 @@
   <!-- EN: The fleshmass heart has grown a new nerve bundle. -->
   <NerveBundleGrewMessage>Trái tim khối thịt đã mọc ra một bó dây thần kinh mới.</NerveBundleGrewMessage>
   <!-- EN: The nerve bundle has dropped a neural lump. Analyze it to learn more about the fleshmass heart. -->
-  <NeuralLumpDroppedMessage>Bó dây thần kinh đã rụng ra một u hạch thần kinh. Hãy phân tích nó để tìm hiểu thêm về trái tim khối thịt.</NeuralLumpDroppedMessage>
+  <NeuralLumpDroppedMessage>Bó dây thần kinh đã rụng ra một khối mô thần kinh. Hãy phân tích nó để tìm hiểu thêm về trái tim khối thịt.</NeuralLumpDroppedMessage>
   <!-- EN: Must collect and analyze fleshmass neural lumps. Lumps analyzed -->
-  <DestroyHeartDisabled>Phải thu thập và phân tích các u hạch thần kinh khối thịt. Số u hạch đã phân tích</DestroyHeartDisabled>
+  <DestroyHeartDisabled>Phải thu thập và phân tích các khối mô thần kinh khối thịt. Số khối đã phân tích</DestroyHeartDisabled>
   <!-- EN: A fleshmass spitter is attacking! -->
   <SpitterAttacking>Một ổ phun axit khối thịt đang tấn công!</SpitterAttacking>
   <!-- EN: Gathering acid. Ready in -->
@@ -503,7 +503,7 @@
   <HighestSkill>Kỹ năng cao nhất</HighestSkill>
 
   <!-- EN: {0} dropped a shard of dark archotechnology. You can collect and make use of it. -->
-  <MessageShardDropped>{0} đã làm rơi một mảnh công nghệ Archotech hắc ám. Bạn có thể nhặt lấy và sử dụng nó.</MessageShardDropped>
+  <MessageShardDropped>{0} đã làm rơi một mảnh vỡ hắc ám. Bạn có thể nhặt lấy và sử dụng nó.</MessageShardDropped>
 
   <!-- Blood rain -->
   <!-- EN: The blood rain has driven {0_nameIndef} into a berserk rage! -->
@@ -549,17 +549,17 @@
   <!-- EN: Unnatural corpse study progress -->
   <UnnaturalCorpseStudyLetter>Tiến triển nghiên cứu thi thể dị thường</UnnaturalCorpseStudyLetter>
   <!-- EN: Your investigation of the unnatural corpse has revealed more about the body. An archotech shard at its core psychically links it with {VICTIM_nameDef}. It will rebuild itself if destroyed, and teleport any distance to be near {VICTIM_nameDef}. \n\n{RESEARCHER_nameDef} thinks that there may be a way to permanently destroy the corpse but will need to study it further.\n\nStudy the corpse more to learn how to destroy it. -->
-  <UnnaturalCorpseStudyLetterDesc>Cuộc điều tra của bạn về thi thể dị thường đã hé lộ thêm nhiều thông tin về cái xác này. Một mảnh Archotech nằm sâu bên trong lõi của nó đã liên kết nó về mặt tâm linh với {VICTIM_nameDef}. Nó sẽ tự tái tạo nếu bị phá hủy, và dịch chuyển bất chấp mọi khoảng cách để đến gần {VICTIM_nameDef}.\n\n{RESEARCHER_nameDef} cho rằng có thể có cách để tiêu hủy vĩnh viễn thi thể này nhưng sẽ cần phải nghiên cứu thêm.\n\nHãy nghiên cứu thi thể này nhiều hơn để tìm ra cách tiêu hủy nó.</UnnaturalCorpseStudyLetterDesc>
+  <UnnaturalCorpseStudyLetterDesc>Cuộc điều tra của bạn về thi thể dị thường đã hé lộ thêm nhiều thông tin về cái xác này. Một mảnh vỡ hắc ám Archotech nằm sâu bên trong lõi của nó đã liên kết nó về mặt tâm linh với {VICTIM_nameDef}. Nó sẽ tự tái tạo nếu bị phá hủy, và dịch chuyển bất chấp mọi khoảng cách để đến gần {VICTIM_nameDef}.\n\n{RESEARCHER_nameDef} cho rằng có thể có cách để tiêu hủy vĩnh viễn thi thể này nhưng sẽ cần phải nghiên cứu thêm.\n\nHãy nghiên cứu thi thể này nhiều hơn để tìm ra cách tiêu hủy nó.</UnnaturalCorpseStudyLetterDesc>
 
   <!-- EN: Unnatural corpse study complete -->
   <UnnaturalCorpseStudyCompletedLetter>Hoàn tất nghiên cứu thi thể dị thường</UnnaturalCorpseStudyCompletedLetter>
   <!-- EN: Your investigation of the unnatural corpse has revealed how to safely remove the archotech shard. Doing so will stop it from psychically tormenting {VICTIM_nameDef}. However, it will also prevent further study of the corpse. -->
-  <UnnaturalCorpseStudyCompletedLetterDesc>Cuộc điều tra của bạn về thi thể dị thường đã tiết lộ cách tháo gỡ an toàn mảnh Archotech. Làm vậy sẽ ngăn nó tiếp tục hành hạ {VICTIM_nameDef} về mặt tâm linh. Tuy nhiên, điều đó cũng sẽ chấm dứt việc nghiên cứu thêm về thi thể này.</UnnaturalCorpseStudyCompletedLetterDesc>
+  <UnnaturalCorpseStudyCompletedLetterDesc>Cuộc điều tra của bạn về thi thể dị thường đã tiết lộ cách tháo gỡ an toàn mảnh vỡ hắc ám Archotech. Làm vậy sẽ ngăn nó tiếp tục hành hạ {VICTIM_nameDef} về mặt tâm linh. Tuy nhiên, điều đó cũng sẽ chấm dứt việc nghiên cứu thêm về thi thể này.</UnnaturalCorpseStudyCompletedLetterDesc>
 
   <!-- EN: Corpse shard -->
-  <UnnaturalCorpseDeactivatedLetter>Mảnh vỡ trong thi thể</UnnaturalCorpseDeactivatedLetter>
+  <UnnaturalCorpseDeactivatedLetter>Mảnh vỡ hắc ám trong thi thể</UnnaturalCorpseDeactivatedLetter>
   <!-- EN: {PAWN_nameDef} extracted an archotech shard from the unnatural corpse, the corpse then began to violently bloat and exploded into gore. -->
-  <UnnaturalCorpseDeactivatedLetterDesc>{PAWN_nameDef} đã trích xuất được một mảnh Archotech ra khỏi thi thể dị thường, cái xác sau đó bắt đầu trương phình dữ dội rồi nổ tung thành đống thịt nát.</UnnaturalCorpseDeactivatedLetterDesc>
+  <UnnaturalCorpseDeactivatedLetterDesc>{PAWN_nameDef} đã trích xuất được một mảnh vỡ hắc ám Archotech ra khỏi thi thể dị thường, cái xác sau đó bắt đầu trương phình dữ dội rồi nổ tung thành đống thịt nát.</UnnaturalCorpseDeactivatedLetterDesc>
   <!-- EN: {PAWN_nameDef} is feeling better already. -->
   <UnnaturalCorpseDeactivatedLetterDescAppended>{PAWN_nameDef} đã cảm thấy dễ chịu hơn hẳn rồi.</UnnaturalCorpseDeactivatedLetterDescAppended>
 
@@ -598,9 +598,9 @@
   <!-- EN: {PAWN_labelShort}'s obsession with the golden cube has intensified. -->
   <MessageGoldenCubeSeverityIncreased>Nỗi ám ảnh của {PAWN_labelShort} đối với khối lập phương vàng đã trở nên sâu sắc hơn.</MessageGoldenCubeSeverityIncreased>
   <!-- EN: {PAWN_labelShort} is experiencing cube withdrawal. -->
-  <MessageGoldenCubeWithdrawal>{PAWN_labelShort} đang trải qua cơn nghiện thiếu khối lập phương.</MessageGoldenCubeWithdrawal>
+  <MessageGoldenCubeWithdrawal>{PAWN_labelShort} đang trải qua hội chứng cai khối lập phương.</MessageGoldenCubeWithdrawal>
   <!-- EN: {PAWN_labelShort}'s cube withdrawal has worsened. -->
-  <MessageGoldenCubeWithdrawalIncreased>Cơn nghiện thiếu khối lập phương của {PAWN_labelShort} đã trở nên trầm trọng hơn.</MessageGoldenCubeWithdrawalIncreased>
+  <MessageGoldenCubeWithdrawalIncreased>Hội chứng cai khối lập phương của {PAWN_labelShort} đã trở nên trầm trọng hơn.</MessageGoldenCubeWithdrawalIncreased>
   <!-- EN: {PAWN_labelShort} has become intrigued by the golden cube. -->
   <MessageGoldenCubeInterest>{PAWN_labelShort} đã trở nên hứng thú với khối lập phương vàng.</MessageGoldenCubeInterest>
   <!-- EN: {PAWN_labelShort} is enraged that {PAWN_possessive} cube sculpture was removed. {PAWN_pronoun} might become violent. -->
@@ -612,7 +612,7 @@
   <!-- EN: Cube coma: {PAWN_labelShort} -->
   <LetterLabelGoldenCubeComa>Hôn mê vì khối lập phương: {PAWN_labelShort}</LetterLabelGoldenCubeComa>
   <!-- EN: {PAWN_labelShort}'s cube withdrawal has sent {PAWN_objective} into a coma. {PAWN_pronoun} will remain in a coma until the golden cube's psychic link has completely dissipated. -->
-  <LetterGoldenCubeComa>Cơn nghiện thiếu khối lập phương của {PAWN_labelShort} đã đẩy {PAWN_objective} vào trạng thái hôn mê. {PAWN_pronoun} sẽ tiếp tục hôn mê cho đến khi liên kết tâm linh của khối lập phương vàng tan biến hoàn toàn.</LetterGoldenCubeComa>
+  <LetterGoldenCubeComa>Hội chứng cai khối lập phương của {PAWN_labelShort} đã đẩy {PAWN_objective} vào trạng thái hôn mê. {PAWN_pronoun} sẽ tiếp tục hôn mê cho đến khi liên kết tâm linh của khối lập phương vàng tan biến hoàn toàn.</LetterGoldenCubeComa>
 
   <!-- EN: Deactivating the golden cube will cause any cube-interested people to enter a violent berserk rage. Any cube-interested people in caravans will be permanently lost. -->
   <CubeDeactivationConfirmation>Việc vô hiệu hóa khối lập phương vàng sẽ khiến bất kỳ ai đang bị khối lập phương thu hút rơi vào cơn cuồng loạn điên dại dữ dội. Bất kỳ ai bị khối lập phương thu hút đang ở trong đoàn lữ hành sẽ biến mất vĩnh viễn.</CubeDeactivationConfirmation>

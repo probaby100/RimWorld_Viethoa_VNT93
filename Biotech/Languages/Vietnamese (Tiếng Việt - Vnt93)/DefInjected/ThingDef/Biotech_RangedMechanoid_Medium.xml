@@ -24,7 +24,7 @@
   <!-- EN: toxic needle gun -->
   <Gun_ToxicNeedle.label>súng bắn kim độc</Gun_ToxicNeedle.label>
   <!-- EN: A mechanoid-built gun that fires toxin-infused metal needles. It can fire long distances and will poison the target in addition to doing physical damage. -->
-  <Gun_ToxicNeedle.description>Một khẩu súng do cơ giới chế tạo chuyên bắn ra những mũi kim kim loại tẩm độc tố. Nó có thể bắn ở khoảng cách xa và sẽ đầu độc mục tiêu bên cạnh việc gây sát thương vật lý.</Gun_ToxicNeedle.description>
+  <Gun_ToxicNeedle.description>Một khẩu súng do cơ giới chế tạo chuyên bắn ra những mũi kim bằng kim loại tẩm độc tố. Nó có thể bắn ở khoảng cách xa và sẽ đầu độc mục tiêu bên cạnh việc gây sát thương vật lý.</Gun_ToxicNeedle.description>
   <!-- EN: barrel -->
   <Gun_ToxicNeedle.tools.barrel.label>nòng súng</Gun_ToxicNeedle.tools.barrel.label>
   <!-- EN: toxic needle gun -->

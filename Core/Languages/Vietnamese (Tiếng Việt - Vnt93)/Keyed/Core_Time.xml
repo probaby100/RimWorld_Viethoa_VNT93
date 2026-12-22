@@ -5,9 +5,9 @@
   <!-- EN: h -->
   <LetterHour>g</LetterHour>
   <!-- EN: m -->
-  <LetterMinute>p</LetterMinute>
+  <LetterMinute>ph</LetterMinute>
   <!-- EN: s -->
-  <LetterSecond>gy</LetterSecond>
+  <LetterSecond>s</LetterSecond>
   <!-- EN: y -->
   <LetterYear>n</LetterYear>
 

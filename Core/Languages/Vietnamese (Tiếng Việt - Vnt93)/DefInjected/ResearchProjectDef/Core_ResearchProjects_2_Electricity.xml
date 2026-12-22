@@ -3,7 +3,7 @@
 <!-- EN: air conditioning -->
   <AirConditioning.label>điều hòa không khí</AirConditioning.label>
   <!-- EN: Build coolers to make people comfortable in hot weather, or to construct freezers for storing perishable goods. -->
-  <AirConditioning.description>Xây dựng máy làm lạnh để giúp mọi người thấy dễ chịu khi trời nóng, hoặc dựng phòng đông lạnh để bảo quản hàng hóa dễ hỏng.</AirConditioning.description>
+  <AirConditioning.description>Xây dựng máy làm mát để giúp mọi người thấy dễ chịu khi trời nóng, hoặc dựng phòng đông lạnh để bảo quản hàng hóa dễ hỏng.</AirConditioning.description>
   <!-- EN:
     <li>subject->air conditioning</li>
     <li>subject_story->visited the hottest town on the planet</li>
@@ -207,7 +207,7 @@
   <!-- EN: gas operation -->
   <GasOperation.label>cơ chế trích khí</GasOperation.label>
   <!-- EN: Craft high-power guns like chain shotguns, LMGs, and heavy SMGs. -->
-  <GasOperation.description>Chế tạo các loại súng uy lực cao như súng hoa cải liên thanh, súng máy nhẹ và tiểu liên hạng nặng.</GasOperation.description>
+  <GasOperation.description>Chế tạo các loại súng uy lực cao như súng hoa cải liên thanh, súng máy hạng nhẹ và tiểu liên hạng nặng.</GasOperation.description>
   <!-- EN:
     <li>subject->heavy weaponry</li>
     <li>subject->high-power firearms</li>
@@ -249,7 +249,7 @@
   <!-- EN: gunsmithing -->
   <Gunsmithing.label>chế tạo súng</Gunsmithing.label>
   <!-- EN: Craft simple manually-operated guns like revolvers, pump shotguns, bolt-action rifles, and incendiary launchers. -->
-  <Gunsmithing.description>Chế tạo các loại súng nạp đạn thủ công đơn giản như súng lục ổ quay, súng hoa cải nạp tay, súng trường khóa nòng và súng phóng đạn cháy.</Gunsmithing.description>
+  <Gunsmithing.description>Chế tạo các loại súng nạp đạn thủ công đơn giản như súng lục ổ quay, súng hoa cải nạp tay, súng trường khóa nòng và súng phóng lựu gây cháy.</Gunsmithing.description>
   <!-- EN:
     <li>subject->simple firearms</li>
     <li>subject_story->built a unique 12-shot revolver and won shoot-out after shoot-out</li>
@@ -307,7 +307,7 @@
   </Hydroponics.generalRules.rulesStrings>
   
   <!-- EN: IEDs -->
-  <IEDs.label>Bẫy Nổ Tự Chế IED</IEDs.label>
+  <IEDs.label>bẫy nổ tự chế IED</IEDs.label>
   <!-- EN: Build improvised traps from any kind of mortar shell. -->
   <IEDs.description>Chế tạo những cái bẫy nổ tự chế từ bất kỳ loại đạn cối nào.</IEDs.description>
   <!-- EN:
@@ -371,7 +371,7 @@
   <!-- EN: nutrient paste -->
   <NutrientPaste.label>súp dinh dưỡng nghiền</NutrientPaste.label>
   <!-- EN: Build nutrient paste dispensers which efficiently produce edible meals from raw nutritive feedstocks, while requiring no labor at all. -->
-  <NutrientPaste.description>Xây dựng máy ép súp dinh dưỡng giúp chế biến hiệu quả các bữa ăn ăn được từ nguồn nguyên liệu thô giàu dinh dưỡng mà hoàn toàn không tốn sức lao động.</NutrientPaste.description>
+  <NutrientPaste.description>Xây dựng máy ép súp dinh dưỡng giúp chế biến hiệu quả các suất ăn dùng được từ nguồn nguyên liệu thô giàu dinh dưỡng mà hoàn toàn không tốn sức lao động.</NutrientPaste.description>
   <!-- EN:
     <li>subject->nutrient paste</li>
     <li>subject_story->worked in a factory canteen and devised nutrient paste as a way to avoid all labor</li>

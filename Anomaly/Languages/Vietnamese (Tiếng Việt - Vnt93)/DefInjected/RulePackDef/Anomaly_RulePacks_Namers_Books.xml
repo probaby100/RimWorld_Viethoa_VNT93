@@ -190,9 +190,9 @@
   -->
   <Namer_Tome.rulePack.rulesStrings>
     <li>title->[maybeThe] [bookEvil] về [nounEvilUncountable]</li>
-    <li>title->[maybeThe] [bookEvil] về loài [nounEvilCountable]</li>
+    <li>title->[maybeThe] [bookEvil] về những [nounEvilCountable]</li>
     <li>title->[maybeThe] [bookEvil] của [nounEvilCountable]</li>
-    <li>title->[maybeThe] Loài [nounEvilCountable] [inThe] [placeEvil]</li>
+    <li>title->[maybeThe] Những [nounEvilCountable] [inThe] [placeEvil]</li>
     <li>title->[maybeThe] [bookEvil] về [ANYPAWN_nameIndef]</li>
     <li>title->[maybeThe] [nounEvilAny] [inThe] [placeEvil]</li>
     <li>title->[maybeThe] [nounEvilAny] của [ANYPAWN_nameIndef]</li>
@@ -233,7 +233,7 @@
     <li>bookEvil->Mảnh Chép</li>
     <li>bookEvil->Tàn Tích</li>
     <li>inThe->trong</li>
-    <li>inThe->giữa lòng</li>
+    <li>inThe->bên trong</li>
     <li>inThe->bên dưới</li>
     <li>inThe->dưới đáy</li>
     <li>inThe->bên rìa</li>

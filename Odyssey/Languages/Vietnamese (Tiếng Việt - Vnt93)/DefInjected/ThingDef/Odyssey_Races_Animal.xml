@@ -228,7 +228,7 @@
   <!-- EN: panda -->
   <Panda.label>gấu trúc</Panda.label>
   <!-- EN: A slow lumbering herbivore. Pandas are admired by many for their clumsy charm, making them common pets on urbworlds. On the rim, pandas are rarely seen outside of captivity. -->
-  <Panda.description>Một loài ăn cỏ chậm chạp, bước đi nặng nề. Gấu trúc được nhiều người yêu mến nhờ vẻ đáng yêu vụng về, khiến chúng trở thành thú cưng phổ biến trên các thế giới đô thị đặc. Ở vùng biên giới, gấu trúc hiếm khi được nhìn thấy bên ngoài môi trường nuôi nhốt.</Panda.description>
+  <Panda.description>Một loài ăn cỏ chậm chạp, bước đi nặng nề. Gấu trúc được nhiều người yêu mến nhờ vẻ đáng yêu vụng về, khiến chúng trở thành thú cưng phổ biến trên các thế giới đô thị đặc. Ở vùng rìa, gấu trúc hiếm khi được nhìn thấy bên ngoài môi trường nuôi nhốt.</Panda.description>
   <!-- EN: left claw -->
   <Panda.tools.left_claw.label>vuốt trái</Panda.tools.left_claw.label>
   <!-- EN: claw -->

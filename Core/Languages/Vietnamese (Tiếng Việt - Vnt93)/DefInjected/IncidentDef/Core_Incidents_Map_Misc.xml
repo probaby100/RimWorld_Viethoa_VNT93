@@ -14,7 +14,6 @@
   <ColdSnap.label>đợt giá rét</ColdSnap.label>
   <!-- EN: Cold snap -->
   <ColdSnap.letterLabel>Đợt giá rét</ColdSnap.letterLabel>
-  <ColdSnap.letterText>Một đợt giá rét bất thường đã ập tới.\n\nĐợt giá rét có thể nhanh chóng gây chết người do hạ thân nhiệt. Hãy nhớ xây dựng không gian có sưởi ấm để sinh tồn, mặc trang phục phù hợp và cố gắng thu hoạch cây trồng trước khi chúng bị đóng băng rồi chết.</ColdSnap.letterText>
 
   <!-- EN: crop blight -->
   <CropBlight.label>bệnh rụi cây trồng</CropBlight.label>
@@ -26,13 +25,11 @@
   <Flashstorm.label>bão sét</Flashstorm.label>
   <!-- EN: Flashstorm -->
   <Flashstorm.letterLabel>Bão sét</Flashstorm.letterLabel>
-  <Flashstorm.letterText>Một cơn bão sét cục bộ kỳ quái đang giáng sét liên tiếp xuống một khu vực nhỏ. Điều này có thể gây ra những đám cháy lớn.</Flashstorm.letterText>
 
   <!-- EN: heat wave -->
   <HeatWave.label>đợt nắng nóng</HeatWave.label>
   <!-- EN: Heat wave -->
   <HeatWave.letterLabel>Đợt nắng nóng</HeatWave.letterLabel>
-  <HeatWave.letterText>Một đợt nắng nóng bất thường đã bắt đầu.\n\nĐợt nắng nóng có thể gây ra sốc nhiệt chết người. Hãy giữ mát bằng cách lắp đặt bình làm mát bay hơi hoặc máy làm mát chạy điện, hoặc di chuyển xuống sâu dưới lòng đất nơi đất đá mát mẻ tự nhiên.</HeatWave.letterText>
 
   <!-- EN: herd migration -->
   <HerdMigration.label>bầy thú di cư</HerdMigration.label>
@@ -78,18 +75,14 @@
   <ToxicFallout.label>bụi phóng xạ độc</ToxicFallout.label>
   <!-- EN: Toxic fallout -->
   <ToxicFallout.letterLabel>Bụi phóng xạ độc</ToxicFallout.letterLabel>
-  <ToxicFallout.letterText>Một vụ cháy hóa chất ở xa đã giải phóng một đám mây khí độc bao trùm toàn bộ khu vực này.\n\nBất kỳ người hay sinh vật nào không ở dưới mái che sẽ bị nhiễm bệnh dần dần do lớp bụi độc từ khí quyển lắng xuống.\n\nTình trạng này sẽ kéo dài từ vài ngày cho tới gần một quý.</ToxicFallout.letterText>
 
   <!-- EN: volcanic winter -->
   <VolcanicWinter.label>mùa đông núi lửa</VolcanicWinter.label>
   <!-- EN: Volcanic winter -->
   <VolcanicWinter.letterLabel>Mùa đông núi lửa</VolcanicWinter.letterLabel>
-  <VolcanicWinter.letterText>Một ngọn núi lửa hoặc đám cháy nào đó ở xa đã bắt đầu phun một lượng tro bụi khổng lồ vào bầu khí quyển.\n\nTro bụi trong khí quyển sẽ che khuất ánh mặt trời. Nhiệt độ sẽ giảm xuống và cây cối sẽ còi cọc do thiếu ánh sáng mặt trời. Hiện tượng này có thể qua đi sau vài tuần, hoặc có thể kéo dài nhiều quý.</VolcanicWinter.letterText>
 
   <!-- EN: wanderer join -->
   <WandererJoin.label>người lang thang gia nhập</WandererJoin.label>
-  <WandererJoin.letterLabel>Người lang thang {PAWN_nameDef} gia nhập</WandererJoin.letterLabel>
-  <WandererJoin.letterText>Một {PAWN_title} tên là {PAWN_nameDef} đã tìm đến đây và gia nhập. {PAWN_pronoun} là một {PAWN_title}.\n\n{PAWN_pronoun} sẵn sàng góp sức giúp đỡ nhưng sẽ không tự ý rời đi. Nếu bạn không chào đón {PAWN_nameDef}, bạn có thể trục xuất {PAWN_objective}, bán {PAWN_objective} cho kẻ buôn nô lệ hoặc thẳng tay giết chết. Tuy nhiên, những người khác có thể sẽ bất bình vì điều đó.</WandererJoin.letterText>
 
   <!-- EN: wild man wanders in -->
   <WildManWandersIn.label>người hoang dã lạc vào</WildManWandersIn.label>

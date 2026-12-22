@@ -15,9 +15,9 @@
   <Brainwipe.outcomeDescription>Mục tiêu sẽ bị xóa ký ức.\n\nVới chất lượng nghi lễ hiện tại, mục tiêu cũng sẽ rơi vào trạng thái hôn mê trong {0}.</Brainwipe.outcomeDescription>
   
   <!-- EN: chronophagy -->
-  <Chronophagy.label>nghi lễ hút tuổi trẻ</Chronophagy.label>
+  <Chronophagy.label>hút tuổi trẻ</Chronophagy.label>
   <!-- EN: Induce a distant archotech to transfer entropy from one person to another. This causes the target to age rapidly while the invoker becomes younger, potentially healing scarring or age-related illnesses. The target will suffer brain damage, causing them to fall into a coma for several days. -->
-  <Chronophagy.description>Kích thích một Siêu Trí Tuệ Archotech ở xa chuyển đổi entropy từ người này sang người khác. Quá trình này khiến mục tiêu già đi nhanh chóng trong khi người chủ trì trẻ lại, có khả năng chữa lành các vết sẹo hoặc bệnh tật do tuổi già. Mục tiêu sẽ bị tổn thương não, khiến họ rơi vào trạng thái hôn mê trong nhiều ngày.</Chronophagy.description>
+  <Chronophagy.description>Kích thích một Siêu Trí Tuệ Archotech ở xa chuyển entropy từ người này sang người khác. Quá trình này khiến mục tiêu già đi nhanh chóng trong khi người chủ trì trẻ lại, có khả năng chữa lành các vết sẹo hoặc bệnh tật do tuổi già. Mục tiêu sẽ bị tổn thương não, khiến họ rơi vào trạng thái hôn mê trong nhiều ngày.</Chronophagy.description>
   <!-- EN: At the current ritual quality, the invoker will become {0} years younger and the target will become {1} years older.\n\nThe target will suffer brain damage and fall into a coma. -->
   <Chronophagy.outcomeDescription>Với chất lượng nghi lễ hiện tại, người chủ trì sẽ trẻ ra {0} tuổi và mục tiêu sẽ già đi {1} tuổi.\n\nMục tiêu sẽ bị tổn thương não và rơi vào trạng thái hôn mê.</Chronophagy.outcomeDescription>
   
@@ -36,7 +36,7 @@
   <NeurosisPulse.outcomeDescription>Với chất lượng nghi lễ hiện tại, hiệu ứng sẽ kéo dài trong {0}.</NeurosisPulse.outcomeDescription>
   
   <!-- EN: philophagy -->
-  <Philophagy.label>nghi lễ đánh cắp kỹ năng</Philophagy.label>
+  <Philophagy.label>đánh cắp kỹ năng</Philophagy.label>
   <!-- EN: Psychically draw experiences from the victim's mind and transfer them to the invoker, targeting the victim's highest skill. The target will suffer brain damage, causing them to fall into a coma for several days. -->
   <Philophagy.description>Dùng tâm linh rút lấy kinh nghiệm từ tâm trí nạn nhân và truyền sang cho người chủ trì, nhắm vào kỹ năng cao nhất của nạn nhân. Mục tiêu sẽ bị tổn thương não, khiến họ rơi vào trạng thái hôn mê trong nhiều ngày.</Philophagy.description>
   <!-- EN: With the current ritual quality, the invoker will steal {0} of the target's XP in their best skill.\n\nThe target will suffer brain damage and fall into a coma. -->
@@ -52,7 +52,7 @@
   <!-- EN: psychophagy -->
   <Psychophagy.label>hấp thụ tâm linh</Psychophagy.label>
   <!-- EN: Consume the psychic sensitivity of a target. The invoker will increase their psychic sensitivity for a period of time. The effect does not stack. The target will suffer brain damage, causing them to fall into a coma for several days. -->
-  <Psychophagy.description>Tiêu thụ độ nhạy tâm linh của mục tiêu. Người chủ trì sẽ được tăng độ nhạy tâm linh trong một khoảng thời gian. Hiệu ứng không cộng dồn. Mục tiêu sẽ bị tổn thương não, khiến họ rơi vào trạng thái hôn mê trong nhiều ngày.</Psychophagy.description>
+  <Psychophagy.description>Hấp thụ độ nhạy tâm linh của mục tiêu. Người chủ trì sẽ được tăng độ nhạy tâm linh trong một khoảng thời gian. Hiệu ứng không cộng dồn. Mục tiêu sẽ bị tổn thương não, khiến họ rơi vào trạng thái hôn mê trong nhiều ngày.</Psychophagy.description>
   <!-- EN: At the current ritual quality, the invoker will increase their psychic sensitivity for {0}.\n\nThe target will suffer brain damage and fall into a coma. -->
   <Psychophagy.outcomeDescription>Với chất lượng nghi lễ hiện tại, người chủ trì sẽ tăng độ nhạy tâm linh trong {0}.\n\nMục tiêu sẽ bị tổn thương não và rơi vào trạng thái hôn mê.</Psychophagy.outcomeDescription>
   

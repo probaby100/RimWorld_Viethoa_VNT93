@@ -20,7 +20,7 @@
   <!-- EN: conversion ritual -->
   <ConversionRitual.label>nghi lễ cải đạo</ConversionRitual.label>
   <!-- EN: Try to persuade someone to adopt your beliefs. If it goes well, they will lose some certainty in their ideoligion and may convert. If it backfires, they will gain certainty in their old beliefs.\n\nTo start this ritual at a specific place, select a ritual spot or matching altar/ideogram. -->
-  <ConversionRitual.description>Cố gắng thuyết phục ai đó chấp nhận niềm tin của bạn. Nếu diễn ra suôn sẻ, họ sẽ suy giảm phần nào độ vững tin vào hệ tư tưởng tín ngưỡng của mình và có thể cải đạo. Nếu phản tác dụng, họ sẽ càng củng cố độ vững tin vào niềm tin cũ.\n\nĐể bắt đầu nghi lễ này tại một vị trí cụ thể, hãy chọn một điểm hành lễ hoặc bàn thờ/biểu tượng tín ngưỡng phù hợp.</ConversionRitual.description>
+  <ConversionRitual.description>Cố gắng thuyết phục ai đó chấp nhận niềm tin của bạn. Nếu diễn ra suôn sẻ, họ sẽ suy giảm phần nào độ vững tin vào hệ tư tưởng tín ngưỡng của mình và có thể cải đạo. Nếu phản tác dụng, họ sẽ càng củng cố độ vững tin vào niềm tin cũ.\n\nĐể bắt đầu nghi lễ này tại một vị trí cụ thể, hãy chọn một điểm hành lễ hoặc bàn thờ/biểu tượng tư tưởng phù hợp.</ConversionRitual.description>
   
   <!-- EN: convert -->
   <Convert.label>cải đạo</Convert.label>

@@ -132,13 +132,13 @@
     <li>beggarSingle->lữ khách</li>
     <li>beggarPlural->những [beggarSingle]</li>
     <li>seekingSingle->tìm kiếm</li>
-    <li>seekingSingle->xin</li>
+    <li>seekingSingle->khẩn cầu</li>
     <li>seekingSingle->mong muốn</li>
     <li>seekingSingle->khát khao</li>
     <li>seekingSingle->cần</li>
     <li>seekingSingle->hy vọng có</li>
     <li>seekingPlural->tìm kiếm</li>
-    <li>seekingPlural->xin</li>
+    <li>seekingPlural->khẩn cầu</li>
     <li>seekingPlural->mong muốn</li>
     <li>seekingPlural->hy vọng có</li>
     <li>seekingPlural->khát khao</li>

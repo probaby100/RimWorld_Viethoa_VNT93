@@ -144,12 +144,12 @@
     <li>subject_gerund->crafting toxic gas weapons</li>
   -->
   <ToxGas.generalRules.rulesStrings>
-    <li>subject->vũ khí khí độc</li>
+    <li>subject->vũ khí tỏa khí độc</li>
     <li>subject->chiến tranh hóa học</li>
     <li>subject_story->từng mơ về một thứ vũ khí có thể chấm dứt mọi cuộc chiến tranh</li>
     <li>subject_story->đã trốn các lớp đạo đức học để tập trung thực hành thêm môn hóa học</li>
     <li>subject_story->đã nghiên cứu công nghệ điều khiển mây cho chế độ chuyên chế trên một thế giới chết chóc</li>
-    <li>subject_gerund->chế tạo vũ khí khí độc</li>
+    <li>subject_gerund->chế tạo vũ khí tỏa khí độc</li>
   </ToxGas.generalRules.rulesStrings>
 
   <!-- EN: toxifier generator -->

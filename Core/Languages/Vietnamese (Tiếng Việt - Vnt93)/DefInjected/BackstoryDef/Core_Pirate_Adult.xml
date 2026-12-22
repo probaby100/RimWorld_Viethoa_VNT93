@@ -35,9 +35,9 @@
   <!-- EN: [PAWN_nameDef] was a warrior in an Imperial navy. [PAWN_possessive] job was to punch into enemy starships, gun down the crew, and capture the ship intact. And [PAWN_pronoun] was good at it. -->
   <SpaceMarine16.description>[PAWN_nameDef] từng là chiến binh trong hải quân Đế Quốc. Nhiệm vụ [PAWN_possessive] là đột kích xuyên vào phi thuyền địch, bắn hạ toàn bộ thủy thủ đoàn và chiếm giữ con tàu nguyên vẹn. Và [PAWN_pronoun] cực kỳ giỏi việc đó.</SpaceMarine16.description>
   <!-- EN: space marine -->
-  <SpaceMarine16.title>lính thủy không gian</SpaceMarine16.title>
+  <SpaceMarine16.title>thủy quân lục chiến không gian</SpaceMarine16.title>
   <!-- EN: marine -->
-  <SpaceMarine16.titleShort>lính thủy</SpaceMarine16.titleShort>
+  <SpaceMarine16.titleShort>lính thủy đánh bộ</SpaceMarine16.titleShort>
   
   <!-- EN: Piracy appears everywhere that governments are weak and society spread thin. [PAWN_nameDef] was part of this age-old part of human existence, extorting and smashing peaceful trade ships for profit. -->
   <SpacePirate55.description>Nạn cướp bóc luôn nảy sinh ở bất cứ nơi nào chính quyền suy yếu và xã hội phân tán mỏng manh. [PAWN_nameDef] từng góp mặt trong cái nghề cổ xưa này của nhân loại, tống tiền và đánh phá các tàu buôn hòa bình để trục lợi.</SpacePirate55.description>

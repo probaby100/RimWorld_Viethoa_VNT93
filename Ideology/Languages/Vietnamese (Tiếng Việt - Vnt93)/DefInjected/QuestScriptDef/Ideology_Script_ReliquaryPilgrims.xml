@@ -19,7 +19,7 @@
   <ReliquaryPilgrims.questContentRules.rulesStrings>
     <li>pilgrimsArrivedLetterLabel->[pilgrimSingularOrPlural][factionAdj] đã đến</li>
     <li>pilgrimsArrivedLetterText->[questDescription]</li>
-    <li>delayedRewardLetterText->[pawns0_nameDef] cảm ơn bạn đã cho phép [pawns0_objective][andFollowers] đến chiêm bái [relic_name] vào ngày [venerateDate]. Để đáp tạ, [pawns0_nameDef] đang gửi tặng bạn những vật phẩm sau qua kén thả đồ (tổng giá trị [rewardsMarketValue_money]):\n\n[rewards].</li>
+    <li>delayedRewardLetterText->[pawns0_nameDef] cảm ơn bạn đã cho phép [pawns0_objective][andFollowers] đến chiêm bái [relic_name] vào [venerateDate]. Để đáp tạ, [pawns0_nameDef] đang gửi tặng bạn những vật phẩm sau qua kén thả đồ (tổng giá trị [rewardsMarketValue_money]):\n\n[rewards].</li>
     <li>pilgrimsLeavingMessage->[pilgrimsLabelSingularOrPlural] [hasHave] hoàn tất việc chiêm bái [relic_name] và giờ [areIs] rời đi.</li>
     <li>pilgrimsLeftMessage->[pilgrimsLabelSingularOrPlural] [hasHave] rời khỏi bản đồ.</li>
     <li>areIs(pilgrimCount==1)->đang</li>

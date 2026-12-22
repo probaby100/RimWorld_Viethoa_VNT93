@@ -3,6 +3,6 @@
 <!-- EN: mech work speed offset -->
   <WorkSpeedGlobalOffsetMech.label>chỉ số cộng thêm tốc độ làm việc cơ giới</WorkSpeedGlobalOffsetMech.label>
   <!-- EN: A work speed offset applied to a mechanitor's mechs. -->
-  <WorkSpeedGlobalOffsetMech.description>Mức điều chỉnh tốc độ làm việc được áp dụng cho các robot cơ giới của một người điều khiển robot cơ giới.</WorkSpeedGlobalOffsetMech.description>
+  <WorkSpeedGlobalOffsetMech.description>Mức điều chỉnh tốc độ làm việc được áp dụng cho các cỗ máy thuộc quyền một người điều khiển robot cơ giới.</WorkSpeedGlobalOffsetMech.description>
   
 </LanguageData>

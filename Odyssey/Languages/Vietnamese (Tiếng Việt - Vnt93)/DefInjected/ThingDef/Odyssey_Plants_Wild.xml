@@ -21,7 +21,7 @@
   <Plant_Bush_Leafless.description>Một bụi cây thấp. Thường thì không biết nói chuyện.</Plant_Bush_Leafless.description>
 
   <!-- EN: fireweed -->
-  <Plant_Fireweed.label>cỏ hỏa thảo</Plant_Fireweed.label>
+  <Plant_Fireweed.label>cỏ lửa</Plant_Fireweed.label>
   <!-- EN: A low-lying plant that produces clusters of purple flowers. It is common in alpine environments. -->
   <Plant_Fireweed.description>Một loài cây thân thấp mọc ra từng chùm hoa màu tím. Loài cây này phổ biến ở vùng núi cao.</Plant_Fireweed.description>
 
@@ -41,9 +41,9 @@
   <Plant_NightRafflesia.description>Là họ hàng xa của hoa đại vương khổng lồ, loài cây này đã thích nghi để sinh trưởng mạnh mẽ ở những nơi tối tăm. Vẻ đẹp của nó bị làm lu mờ bởi mùi xạ hương nồng nặc và mùi trứng thối.</Plant_NightRafflesia.description>
 
   <!-- EN: psilocap -->
-  <Plant_Psilocap.label>nấm psilocap</Plant_Psilocap.label>
+  <Plant_Psilocap.label>nấm Psilocap</Plant_Psilocap.label>
   <!-- EN: A fungus that gives off hallucinogenic spores. Standing next to them is enough to produce mild hallucinations. Psilocaps can be harvested and ingested to produce a vivid sensory experience that increases the user's mood. -->
-  <Plant_Psilocap.description>Một loài nấm phát tán ra bào tử gây ảo giác. Chỉ cần đứng cạnh chúng cũng đủ để gây ra ảo giác nhẹ. Có thể thu hoạch và ăn nấm psilocap để tạo ra trải nghiệm giác quan sống động giúp cải thiện tâm trạng của người dùng.</Plant_Psilocap.description>
+  <Plant_Psilocap.description>Một loài nấm phát tán ra bào tử gây ảo giác. Chỉ cần đứng cạnh chúng cũng đủ để gây ra ảo giác nhẹ. Có thể thu hoạch và ăn nấm Psilocap để tạo ra trải nghiệm giác quan sống động giúp cải thiện tâm trạng của người dùng.</Plant_Psilocap.description>
 
   <!-- EN: thornvine -->
   <Plant_Thornvine.label>dây leo gai</Plant_Thornvine.label>

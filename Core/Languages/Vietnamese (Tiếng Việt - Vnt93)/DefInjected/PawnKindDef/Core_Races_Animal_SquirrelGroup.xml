@@ -2,132 +2,17 @@
 <LanguageData>
 <!-- EN: boomrat -->
   <Boomrat.label>chuột nổ</Boomrat.label>
-  <Boomrat.labelFemale>chuột nổ cái</Boomrat.labelFemale>
-  <Boomrat.labelFemalePlural>chuột nổ cái</Boomrat.labelFemalePlural>
-  <Boomrat.labelMale>chuột nổ đực</Boomrat.labelMale>
-  <Boomrat.labelMalePlural>chuột nổ đực</Boomrat.labelMalePlural>
-  <Boomrat.labelPlural>chuột nổ</Boomrat.labelPlural>
-  <Boomrat.lifeStages.0.label>chuột nổ non</Boomrat.lifeStages.0.label>
-  <Boomrat.lifeStages.0.labelFemale>chuột nổ non</Boomrat.lifeStages.0.labelFemale>
-  <Boomrat.lifeStages.0.labelFemalePlural>chuột nổ non</Boomrat.lifeStages.0.labelFemalePlural>
-  <Boomrat.lifeStages.0.labelMale>chuột nổ non</Boomrat.lifeStages.0.labelMale>
-  <Boomrat.lifeStages.0.labelMalePlural>chuột nổ non</Boomrat.lifeStages.0.labelMalePlural>
-  <Boomrat.lifeStages.0.labelPlural>chuột nổ non</Boomrat.lifeStages.0.labelPlural>
-  <Boomrat.lifeStages.1.label>chuột nổ tơ</Boomrat.lifeStages.1.label>
-  <Boomrat.lifeStages.1.labelFemale>chuột nổ cái tơ</Boomrat.lifeStages.1.labelFemale>
-  <Boomrat.lifeStages.1.labelFemalePlural>chuột nổ cái tơ</Boomrat.lifeStages.1.labelFemalePlural>
-  <Boomrat.lifeStages.1.labelMale>chuột nổ đực tơ</Boomrat.lifeStages.1.labelMale>
-  <Boomrat.lifeStages.1.labelMalePlural>chuột nổ đực tơ</Boomrat.lifeStages.1.labelMalePlural>
-  <Boomrat.lifeStages.1.labelPlural>chuột nổ tơ</Boomrat.lifeStages.1.labelPlural>
-  <Boomrat.lifeStages.2.label>chuột nổ</Boomrat.lifeStages.2.label>
-  <Boomrat.lifeStages.2.labelFemale>chuột nổ cái</Boomrat.lifeStages.2.labelFemale>
-  <Boomrat.lifeStages.2.labelFemalePlural>chuột nổ cái</Boomrat.lifeStages.2.labelFemalePlural>
-  <Boomrat.lifeStages.2.labelMale>chuột nổ đực</Boomrat.lifeStages.2.labelMale>
-  <Boomrat.lifeStages.2.labelMalePlural>chuột nổ đực</Boomrat.lifeStages.2.labelMalePlural>
-  <Boomrat.lifeStages.2.labelPlural>chuột nổ</Boomrat.lifeStages.2.labelPlural>
   
   <!-- EN: iguana -->
   <Iguana.label>cự đà</Iguana.label>
-  <Iguana.labelFemale>cự đà cái</Iguana.labelFemale>
-  <Iguana.labelFemalePlural>cự đà cái</Iguana.labelFemalePlural>
-  <Iguana.labelMale>cự đà đực</Iguana.labelMale>
-  <Iguana.labelMalePlural>cự đà đực</Iguana.labelMalePlural>
-  <Iguana.labelPlural>cự đà</Iguana.labelPlural>
-  <Iguana.lifeStages.0.label>cự đà non</Iguana.lifeStages.0.label>
-  <Iguana.lifeStages.0.labelFemale>cự đà non</Iguana.lifeStages.0.labelFemale>
-  <Iguana.lifeStages.0.labelFemalePlural>cự đà non</Iguana.lifeStages.0.labelFemalePlural>
-  <Iguana.lifeStages.0.labelMale>cự đà non</Iguana.lifeStages.0.labelMale>
-  <Iguana.lifeStages.0.labelMalePlural>cự đà non</Iguana.lifeStages.0.labelMalePlural>
-  <Iguana.lifeStages.0.labelPlural>cự đà non</Iguana.lifeStages.0.labelPlural>
-  <Iguana.lifeStages.1.label>cự đà tơ</Iguana.lifeStages.1.label>
-  <Iguana.lifeStages.1.labelFemale>cự đà cái tơ</Iguana.lifeStages.1.labelFemale>
-  <Iguana.lifeStages.1.labelFemalePlural>cự đà cái tơ</Iguana.lifeStages.1.labelFemalePlural>
-  <Iguana.lifeStages.1.labelMale>cự đà đực tơ</Iguana.lifeStages.1.labelMale>
-  <Iguana.lifeStages.1.labelMalePlural>cự đà đực tơ</Iguana.lifeStages.1.labelMalePlural>
-  <Iguana.lifeStages.1.labelPlural>cự đà tơ</Iguana.lifeStages.1.labelPlural>
-  <Iguana.lifeStages.2.label>cự đà</Iguana.lifeStages.2.label>
-  <Iguana.lifeStages.2.labelFemale>cự đà cái</Iguana.lifeStages.2.labelFemale>
-  <Iguana.lifeStages.2.labelFemalePlural>cự đà cái</Iguana.lifeStages.2.labelFemalePlural>
-  <Iguana.lifeStages.2.labelMale>cự đà đực</Iguana.lifeStages.2.labelMale>
-  <Iguana.lifeStages.2.labelMalePlural>cự đà đực</Iguana.lifeStages.2.labelMalePlural>
-  <Iguana.lifeStages.2.labelPlural>cự đà</Iguana.lifeStages.2.labelPlural>
   
   <!-- EN: raccoon -->
   <Raccoon.label>gấu mèo</Raccoon.label>
-  <Raccoon.labelFemale>gấu mèo cái</Raccoon.labelFemale>
-  <Raccoon.labelFemalePlural>gấu mèo cái</Raccoon.labelFemalePlural>
-  <Raccoon.labelMale>gấu mèo đực</Raccoon.labelMale>
-  <Raccoon.labelMalePlural>gấu mèo đực</Raccoon.labelMalePlural>
-  <Raccoon.labelPlural>gấu mèo</Raccoon.labelPlural>
-  <Raccoon.lifeStages.0.label>gấu mèo non</Raccoon.lifeStages.0.label>
-  <Raccoon.lifeStages.0.labelFemale>gấu mèo non</Raccoon.lifeStages.0.labelFemale>
-  <Raccoon.lifeStages.0.labelFemalePlural>gấu mèo non</Raccoon.lifeStages.0.labelFemalePlural>
-  <Raccoon.lifeStages.0.labelMale>gấu mèo non</Raccoon.lifeStages.0.labelMale>
-  <Raccoon.lifeStages.0.labelMalePlural>gấu mèo non</Raccoon.lifeStages.0.labelMalePlural>
-  <Raccoon.lifeStages.0.labelPlural>gấu mèo non</Raccoon.lifeStages.0.labelPlural>
-  <Raccoon.lifeStages.1.label>gấu mèo tơ</Raccoon.lifeStages.1.label>
-  <Raccoon.lifeStages.1.labelFemale>gấu mèo cái tơ</Raccoon.lifeStages.1.labelFemale>
-  <Raccoon.lifeStages.1.labelFemalePlural>gấu mèo cái tơ</Raccoon.lifeStages.1.labelFemalePlural>
-  <Raccoon.lifeStages.1.labelMale>gấu mèo đực tơ</Raccoon.lifeStages.1.labelMale>
-  <Raccoon.lifeStages.1.labelMalePlural>gấu mèo đực tơ</Raccoon.lifeStages.1.labelMalePlural>
-  <Raccoon.lifeStages.1.labelPlural>gấu mèo tơ</Raccoon.lifeStages.1.labelPlural>
-  <Raccoon.lifeStages.2.label>gấu mèo</Raccoon.lifeStages.2.label>
-  <Raccoon.lifeStages.2.labelFemale>gấu mèo cái</Raccoon.lifeStages.2.labelFemale>
-  <Raccoon.lifeStages.2.labelFemalePlural>gấu mèo cái</Raccoon.lifeStages.2.labelFemalePlural>
-  <Raccoon.lifeStages.2.labelMale>gấu mèo đực</Raccoon.lifeStages.2.labelMale>
-  <Raccoon.lifeStages.2.labelMalePlural>gấu mèo đực</Raccoon.lifeStages.2.labelMalePlural>
-  <Raccoon.lifeStages.2.labelPlural>gấu mèo</Raccoon.lifeStages.2.labelPlural>
   
   <!-- EN: rat -->
   <Rat.label>chuột</Rat.label>
-  <Rat.labelFemale>chuột cái</Rat.labelFemale>
-  <Rat.labelFemalePlural>chuột cái</Rat.labelFemalePlural>
-  <Rat.labelMale>chuột đực</Rat.labelMale>
-  <Rat.labelMalePlural>chuột đực</Rat.labelMalePlural>
-  <Rat.labelPlural>chuột</Rat.labelPlural>
-  <Rat.lifeStages.0.label>chuột non</Rat.lifeStages.0.label>
-  <Rat.lifeStages.0.labelFemale>chuột non</Rat.lifeStages.0.labelFemale>
-  <Rat.lifeStages.0.labelFemalePlural>chuột non</Rat.lifeStages.0.labelFemalePlural>
-  <Rat.lifeStages.0.labelMale>chuột non</Rat.lifeStages.0.labelMale>
-  <Rat.lifeStages.0.labelMalePlural>chuột non</Rat.lifeStages.0.labelMalePlural>
-  <Rat.lifeStages.0.labelPlural>chuột non</Rat.lifeStages.0.labelPlural>
-  <Rat.lifeStages.1.label>chuột tơ</Rat.lifeStages.1.label>
-  <Rat.lifeStages.1.labelFemale>chuột cái tơ</Rat.lifeStages.1.labelFemale>
-  <Rat.lifeStages.1.labelFemalePlural>chuột cái tơ</Rat.lifeStages.1.labelFemalePlural>
-  <Rat.lifeStages.1.labelMale>chuột đực tơ</Rat.lifeStages.1.labelMale>
-  <Rat.lifeStages.1.labelMalePlural>chuột đực tơ</Rat.lifeStages.1.labelMalePlural>
-  <Rat.lifeStages.1.labelPlural>chuột tơ</Rat.lifeStages.1.labelPlural>
-  <Rat.lifeStages.2.label>chuột</Rat.lifeStages.2.label>
-  <Rat.lifeStages.2.labelFemale>chuột cái</Rat.lifeStages.2.labelFemale>
-  <Rat.lifeStages.2.labelFemalePlural>chuột cái</Rat.lifeStages.2.labelFemalePlural>
-  <Rat.lifeStages.2.labelMale>chuột đực</Rat.lifeStages.2.labelMale>
-  <Rat.lifeStages.2.labelMalePlural>chuột đực</Rat.lifeStages.2.labelMalePlural>
-  <Rat.lifeStages.2.labelPlural>chuột</Rat.lifeStages.2.labelPlural>
   
   <!-- EN: squirrel -->
   <Squirrel.label>sóc</Squirrel.label>
-  <Squirrel.labelFemale>sóc cái</Squirrel.labelFemale>
-  <Squirrel.labelFemalePlural>sóc cái</Squirrel.labelFemalePlural>
-  <Squirrel.labelMale>sóc đực</Squirrel.labelMale>
-  <Squirrel.labelMalePlural>sóc đực</Squirrel.labelMalePlural>
-  <Squirrel.labelPlural>sóc</Squirrel.labelPlural>
-  <Squirrel.lifeStages.0.label>sóc non</Squirrel.lifeStages.0.label>
-  <Squirrel.lifeStages.0.labelFemale>sóc non</Squirrel.lifeStages.0.labelFemale>
-  <Squirrel.lifeStages.0.labelFemalePlural>sóc non</Squirrel.lifeStages.0.labelFemalePlural>
-  <Squirrel.lifeStages.0.labelMale>sóc non</Squirrel.lifeStages.0.labelMale>
-  <Squirrel.lifeStages.0.labelMalePlural>sóc non</Squirrel.lifeStages.0.labelMalePlural>
-  <Squirrel.lifeStages.0.labelPlural>sóc non</Squirrel.lifeStages.0.labelPlural>
-  <Squirrel.lifeStages.1.label>sóc tơ</Squirrel.lifeStages.1.label>
-  <Squirrel.lifeStages.1.labelFemale>sóc cái tơ</Squirrel.lifeStages.1.labelFemale>
-  <Squirrel.lifeStages.1.labelFemalePlural>sóc cái tơ</Squirrel.lifeStages.1.labelFemalePlural>
-  <Squirrel.lifeStages.1.labelMale>sóc đực tơ</Squirrel.lifeStages.1.labelMale>
-  <Squirrel.lifeStages.1.labelMalePlural>sóc đực tơ</Squirrel.lifeStages.1.labelMalePlural>
-  <Squirrel.lifeStages.1.labelPlural>sóc tơ</Squirrel.lifeStages.1.labelPlural>
-  <Squirrel.lifeStages.2.label>sóc</Squirrel.lifeStages.2.label>
-  <Squirrel.lifeStages.2.labelFemale>sóc cái</Squirrel.lifeStages.2.labelFemale>
-  <Squirrel.lifeStages.2.labelFemalePlural>sóc cái</Squirrel.lifeStages.2.labelFemalePlural>
-  <Squirrel.lifeStages.2.labelMale>sóc đực</Squirrel.lifeStages.2.labelMale>
-  <Squirrel.lifeStages.2.labelMalePlural>sóc đực</Squirrel.lifeStages.2.labelMalePlural>
-  <Squirrel.lifeStages.2.labelPlural>sóc</Squirrel.lifeStages.2.labelPlural>
   
 </LanguageData>

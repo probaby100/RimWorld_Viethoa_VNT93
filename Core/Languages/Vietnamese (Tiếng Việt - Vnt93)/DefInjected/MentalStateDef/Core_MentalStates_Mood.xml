@@ -6,7 +6,6 @@
   <BedroomTantrum.baseInspectLine>Trạng thái tinh thần: Đập phá điên cuồng</BedroomTantrum.baseInspectLine>
   <!-- EN: {0} is having a tantrum.\n\n[PAWN_pronoun] is going to smash things in [PAWN_possessive] room. -->
   <BedroomTantrum.beginLetter>{0} đang nổi cơn đập phá điên cuồng.\n\n[PAWN_pronoun] sắp đập nát đồ đạc trong căn phòng [PAWN_possessive].</BedroomTantrum.beginLetter>
-  <BedroomTantrum.beginLetterLabel>đập phá điên cuồng</BedroomTantrum.beginLetterLabel>
   <!-- EN: {0} is no longer having a tantrum. -->
   <BedroomTantrum.recoveryMessage>{0} không còn nổi cơn đập phá điên cuồng nữa.</BedroomTantrum.recoveryMessage>
   <!-- EN: berserk -->
@@ -15,7 +14,6 @@
   <Berserk.baseInspectLine>Trạng thái tinh thần: Cuồng loạn</Berserk.baseInspectLine>
   <!-- EN: {0} has gone berserk.\n\n[PAWN_pronoun] will attack anyone [PAWN_pronoun] sees. -->
   <Berserk.beginLetter>{0} đã hóa cuồng loạn.\n\n[PAWN_pronoun] sẽ tấn công bất kỳ ai mà [PAWN_pronoun] nhìn thấy.</Berserk.beginLetter>
-  <Berserk.beginLetterLabel>cuồng loạn</Berserk.beginLetterLabel>
   <!-- EN: {0}'s berserk rage has come to an end. -->
   <Berserk.recoveryMessage>Cơn cuồng loạn của {0} đã chấm dứt.</Berserk.recoveryMessage>
   <!-- EN: berserk -->
@@ -50,7 +48,6 @@
   <CorpseObsession.baseInspectLine>Trạng thái tinh thần: Ám ảnh thi thể</CorpseObsession.baseInspectLine>
   <!-- EN: {0} has broken inside and become obsessed with corpses.\n\n[PAWN_pronoun] is going to find a corpse and present it for all to see. -->
   <CorpseObsession.beginLetter>{0} đã suy sụp từ bên trong và trở nên ám ảnh với thi thể.\n\n[PAWN_pronoun] sắp đi tìm một thi thể rồi bày ra trước mặt cho mọi người cùng thấy.</CorpseObsession.beginLetter>
-  <CorpseObsession.beginLetterLabel>ám ảnh thi thể</CorpseObsession.beginLetterLabel>
   <!-- EN: {0} is no longer having a corpse obsession. -->
   <CorpseObsession.recoveryMessage>{0} không còn ám ảnh thi thể nữa.</CorpseObsession.recoveryMessage>
   <!-- EN: fire starting spree -->
@@ -59,7 +56,6 @@
   <FireStartingSpree.baseInspectLine>Trạng thái tinh thần: Cơn điên phóng hỏa</FireStartingSpree.baseInspectLine>
   <!-- EN: {0} is on a fire starting spree.\n\n[PAWN_pronoun] will wander around for a while, randomly starting fires. -->
   <FireStartingSpree.beginLetter>{0} đang lên cơn phóng hỏa.\n\n[PAWN_pronoun] sẽ đi lang thang một lúc và châm lửa đốt bừa bãi khắp nơi.</FireStartingSpree.beginLetter>
-  <FireStartingSpree.beginLetterLabel>cơn điên phóng hỏa</FireStartingSpree.beginLetterLabel>
   <!-- EN: {0} is no longer on a fire starting spree. -->
   <FireStartingSpree.recoveryMessage>{0} đã ngừng cơn điên phóng hỏa.</FireStartingSpree.recoveryMessage>
   <!-- EN: giving up and leaving -->
@@ -78,7 +74,6 @@
   <InsultingSpree.baseInspectLine>Trạng thái tinh thần: Cơn điên chửi bới</InsultingSpree.baseInspectLine>
   <!-- EN: {0} is on an insulting spree.\n\n[PAWN_pronoun] will wander around, randomly insulting others. -->
   <InsultingSpree.beginLetter>{0} đang lên cơn điên chửi bới.\n\n[PAWN_pronoun] sẽ đi lang thang xung quanh và chửi rủa bừa bãi mọi người.</InsultingSpree.beginLetter>
-  <InsultingSpree.beginLetterLabel>cơn điên chửi bới</InsultingSpree.beginLetterLabel>
   <!-- EN: {0} is no longer on an insulting spree. -->
   <InsultingSpree.recoveryMessage>{0} đã chấm dứt cơn điên chửi bới.</InsultingSpree.recoveryMessage>
 <!-- EN: inducing prisoner to escape -->
@@ -97,7 +92,6 @@
   <MurderousRage.baseInspectLine>Trạng thái tinh thần: Cơn điên giết người</MurderousRage.baseInspectLine>
   <!-- EN: {0} has flown into a murderous rage.\n\n[PAWN_pronoun] has decided to kill {1}. -->
   <MurderousRage.beginLetter>{0} đã nổi cơn điên giết người.\n\n[PAWN_pronoun] đã quyết định sát hại {1}.</MurderousRage.beginLetter>
-  <MurderousRage.beginLetterLabel>cơn điên giết người</MurderousRage.beginLetterLabel>
   <!-- EN: {0} is no longer in a murderous rage. -->
   <MurderousRage.recoveryMessage>{0} không còn trong cơn điên giết người nữa.</MurderousRage.recoveryMessage>
   <!-- EN: sadistic rage -->
@@ -106,7 +100,6 @@
   <SadisticRage.baseInspectLine>Trạng thái tinh thần: Cơn điên bạo ngược</SadisticRage.baseInspectLine>
   <!-- EN: {0} has flown into a sadistic rage.\n\n[PAWN_pronoun] is going to vent [PAWN_possessive] anger on the prisoners. -->
   <SadisticRage.beginLetter>{0} đã nổi cơn điên bạo ngược.\n\n[PAWN_pronoun] sắp trút lên đầu các tù nhân toàn bộ cơn giận [PAWN_possessive].</SadisticRage.beginLetter>
-  <SadisticRage.beginLetterLabel>cơn điên bạo ngược</SadisticRage.beginLetterLabel>
   <!-- EN: {0} is no longer in a sadistic rage. -->
   <SadisticRage.recoveryMessage>{0} không còn trong cơn điên bạo ngược nữa.</SadisticRage.recoveryMessage>
   <!-- EN: slaughterer -->
@@ -115,7 +108,6 @@
   <Slaughterer.baseInspectLine>Trạng thái tinh thần: Kẻ đồ sát thú nuôi</Slaughterer.baseInspectLine>
   <!-- EN: {0} has had a mental breakdown and is going to vent [PAWN_possessive] anger on your animals. -->
   <Slaughterer.beginLetter>{0} đã suy sụp tinh thần và sắp trút lên bầy thú nuôi của bạn toàn bộ cơn giận [PAWN_possessive].</Slaughterer.beginLetter>
-  <Slaughterer.beginLetterLabel>kẻ đồ sát thú nuôi</Slaughterer.beginLetterLabel>
   <!-- EN: {0} is no longer slaughtering random animals. -->
   <Slaughterer.recoveryMessage>{0} không còn tàn sát bừa bãi động vật nữa.</Slaughterer.recoveryMessage>
   <!-- EN: tantrum -->
@@ -124,7 +116,6 @@
   <Tantrum.baseInspectLine>Trạng thái tinh thần: Đập phá điên cuồng</Tantrum.baseInspectLine>
   <!-- EN: {0} is having a tantrum.\n\n[PAWN_pronoun] will smash up random furniture, items and structures. -->
   <Tantrum.beginLetter>{0} đang nổi cơn đập phá điên cuồng.\n\n[PAWN_pronoun] sẽ đập nát bừa bãi đồ nội thất, vật phẩm và các công trình.</Tantrum.beginLetter>
-  <Tantrum.beginLetterLabel>đập phá điên cuồng</Tantrum.beginLetterLabel>
   <!-- EN: {0} is no longer having a tantrum. -->
   <Tantrum.recoveryMessage>{0} không còn nổi cơn đập phá điên cuồng nữa.</Tantrum.recoveryMessage>
   <!-- EN: insulting spree -->
@@ -133,15 +124,12 @@
   <TargetedInsultingSpree.baseInspectLine>Trạng thái tinh thần: Cơn điên chửi bới nhắm vào {0}</TargetedInsultingSpree.baseInspectLine>
   <!-- EN: {0} has fixated [PAWN_possessive] rage on {1}.\n\n[PAWN_pronoun] will follow {1} around, hurling insults. -->
   <TargetedInsultingSpree.beginLetter>{0} đã dồn cơn thịnh nộ [PAWN_possessive], trút thẳng vào {1}.\n\n[PAWN_pronoun] sẽ bám theo {1} khắp nơi để buông lời lăng mạ.</TargetedInsultingSpree.beginLetter>
-  <TargetedInsultingSpree.beginLetterLabel>cơn điên chửi bới</TargetedInsultingSpree.beginLetterLabel>
-  <TargetedInsultingSpree.recoveryMessage />
   <!-- EN: tantrum -->
   <TargetedTantrum.label>đập phá điên cuồng</TargetedTantrum.label>
   <!-- EN: Mental state: Tantrum -->
   <TargetedTantrum.baseInspectLine>Trạng thái tinh thần: Đập phá điên cuồng</TargetedTantrum.baseInspectLine>
   <!-- EN: {0} is having a tantrum.\n\n[PAWN_pronoun] is going to destroy {1}. -->
   <TargetedTantrum.beginLetter>{0} đang nổi cơn đập phá điên cuồng.\n\n[PAWN_pronoun] sắp phá hủy {1}.</TargetedTantrum.beginLetter>
-  <TargetedTantrum.beginLetterLabel>đập phá điên cuồng</TargetedTantrum.beginLetterLabel>
   <!-- EN: {0} is no longer having a tantrum. -->
   <TargetedTantrum.recoveryMessage>{0} không còn nổi cơn đập phá điên cuồng nữa.</TargetedTantrum.recoveryMessage>
   <!-- EN: sitting alone -->

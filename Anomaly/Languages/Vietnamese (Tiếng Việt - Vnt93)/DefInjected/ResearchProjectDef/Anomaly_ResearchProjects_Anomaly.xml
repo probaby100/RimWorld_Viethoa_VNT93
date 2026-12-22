@@ -47,7 +47,7 @@
   <!-- EN: void provocation -->
   <BasicPsychicRituals.label>khiêu khích hư không</BasicPsychicRituals.label>
   <!-- EN: Build a psychic ritual spot and perform psychic rituals. Use the void provocation ritual to discover new entities. -->
-  <BasicPsychicRituals.description>Xây dựng điểm cử hành nghi lễ tâm linh hắc ám và thực hiện các nghi lễ tâm linh hắc ám. Dùng nghi lễ khiêu khích hư không để khám phá thêm các thực thể mới.</BasicPsychicRituals.description>
+  <BasicPsychicRituals.description>Xây dựng điểm nghi lễ tâm linh hắc ám và thực hiện các nghi lễ tâm linh hắc ám. Dùng nghi lễ khiêu khích hư không để khám phá thêm các thực thể mới.</BasicPsychicRituals.description>
   <!-- EN:
     <li>subject->psychic rituals</li>
     <li>subject_story->studied the rituals of Horax cultists</li>
@@ -72,9 +72,9 @@
   </BasicPsychicRituals.generalRules.rulesStrings>
 
   <!-- EN: bioferrite extraction -->
-  <BioferriteExtraction.label>chiết xuất sắt sinh học</BioferriteExtraction.label>
+  <BioferriteExtraction.label>trích xuất sắt sinh học</BioferriteExtraction.label>
   <!-- EN: Extract bioferrite directly from captured entities. Use it to craft weapons and apparel at a crafting spot or bioferrite shaper. -->
-  <BioferriteExtraction.description>Chiết xuất sắt sinh học trực tiếp từ các thực thể bị bắt giữ. Dùng nó để chế tạo vũ khí và trang phục tại điểm chế tác thủ công hoặc bàn tạo hình sắt sinh học.</BioferriteExtraction.description>
+  <BioferriteExtraction.description>Trích xuất sắt sinh học trực tiếp từ các thực thể bị bắt giữ. Dùng nó để chế tạo vũ khí và trang phục tại điểm chế tác thủ công hoặc bàn tạo hình sắt sinh học.</BioferriteExtraction.description>
   <!-- EN:
     <li>subject->bioferrite extraction</li>
     <li>subject_story->extracted an organic compound from a rapidly mutating flesh sample</li>
@@ -84,12 +84,12 @@
     <li>subject_gerund->extracting bioferrite</li>
   -->
   <BioferriteExtraction.generalRules.rulesStrings>
-    <li>subject->chiết xuất sắt sinh học</li>
+    <li>subject->trích xuất sắt sinh học</li>
     <li>subject_story->đã chiết xuất một hợp chất hữu cơ từ một mẫu thịt đang đột biến nhanh chóng</li>
     <li>subject_story->đã lột và đun sôi phần thịt của một cây ăn xác</li>
     <li>subject_story->đã điều tra các báo cáo về một hiện tượng Archotech</li>
     <li>subject_story->đã phát hiện ra một loại kim loại hữu cơ hoàn toàn mới</li>
-    <li>subject_gerund->chiết xuất sắt sinh học</li>
+    <li>subject_gerund->trích xuất sắt sinh học</li>
   </BioferriteExtraction.generalRules.rulesStrings>
 <!-- EN: bioferrite generator -->
   <BioferriteGenerator.label>máy phát điện sắt sinh học</BioferriteGenerator.label>
@@ -119,7 +119,7 @@
   <!-- EN: bioferrite harvester -->
   <BioferriteHarvesting.label>máy thu hoạch sắt sinh học</BioferriteHarvesting.label>
   <!-- EN: Build bioferrite harvesters that automatically extract bioferrite from captured entities. Produces more bioferrite than manual extraction. -->
-  <BioferriteHarvesting.description>Xây dựng máy thu hoạch sắt sinh học tự động chiết xuất sắt sinh học từ các thực thể bị bắt giữ. Sản lượng sắt sinh học thu được nhiều hơn so với chiết xuất thủ công.</BioferriteHarvesting.description>
+  <BioferriteHarvesting.description>Xây dựng máy thu hoạch sắt sinh học tự động trích xuất sắt sinh học từ các thực thể bị bắt giữ. Sản lượng sắt sinh học thu được nhiều hơn so với trích xuất thủ công.</BioferriteHarvesting.description>
   <!-- EN:
     <li>subject->bioferrite</li>
     <li>subject_story->investigated an exotic metal-like fibrous substance</li>
@@ -248,7 +248,7 @@
   </Brainwipe.generalRules.rulesStrings>
 
   <!-- EN: chronophagy -->
-  <Chronophagy.label>nghi lễ hút tuổi trẻ</Chronophagy.label>
+  <Chronophagy.label>hút tuổi trẻ</Chronophagy.label>
   <!-- EN: Perform a psychic ritual that causes a target to age rapidly. The ritual invoker will become younger in the process. The target will suffer brain damage as a result, which may be lethal for elderly targets. -->
   <Chronophagy.description>Thực hiện một nghi lễ tâm linh hắc ám khiến mục tiêu bị lão hóa nhanh chóng. Người chủ trì nghi lễ sẽ trở nên trẻ trung hơn trong quá trình này. Hậu quả là mục tiêu sẽ bị tổn thương não, điều có thể gây chết người đối với những mục tiêu cao tuổi.</Chronophagy.description>
   <!-- EN:
@@ -360,7 +360,7 @@
     <li>subject_story->đã nghiên cứu các bơm ion trong màng tế bào</li>
     <li>subject_story->đã nghiên cứu đời sống của loài lươn điện Trái Đất quý hiếm</li>
     <li>subject_story->đã kích thích các hạt nano Archite và nghiên cứu sản lượng tỏa nhiệt của chúng</li>
-    <li>subject_story->đã xây dựng học thuyết về tiềm năng năng lượng của công nghệ Archotech</li>
+    <li>subject_story->đã xây dựng học thuyết về tiềm lực năng lượng của công nghệ Archotech</li>
     <li>subject_gerund->thu hoạch điện từ các thực thể</li>
     <li>subject_gerund->xây dựng máy thu hoạch điện sinh học</li>
   </Electroharvester.generalRules.rulesStrings>
@@ -382,7 +382,7 @@
     <li>subject_story->từng làm việc trong một cơ sở nghiên cứu trên thế giới nhà tù</li>
     <li>subject_story->từng bị giam cầm trên một thế giới nhà tù</li>
     <li>subject_story->từng phối hợp cùng một phong trào du kích để đột nhập các cơ sở giam giữ</li>
-    <li>subject_story->đã xây dựng các nhà máy đóng gói thịt trong chuỗi cơ sở của thế giới khủng long</li>
+    <li>subject_story->đã xây dựng các nhà máy đóng gói thịt trong chuỗi các thế giới khủng long</li>
     <li>subject_gerund->giam giữ các thực thể</li>
     <li>subject_gerund->xây dựng cơ sở giam giữ thực thể</li>
   </EntityContainment.generalRules.rulesStrings>
@@ -390,7 +390,7 @@
   <!-- EN: frenzy inducer -->
   <FrenzyInducer.label>máy kích động cuồng nhiệt</FrenzyInducer.label>
   <!-- EN: Build shard-powered structures that generate a frenetic psychic field to make anyone nearby move and work faster. However, the unstable emotional energy creates a tendency towards violence, irritating anyone nearby. -->
-  <FrenzyInducer.description>Xây dựng các công trình chạy bằng mảnh vỡ Archotech tạo ra một trường tâm linh cuồng nhiệt khiến bất kỳ ai ở gần đều di chuyển và làm việc nhanh hơn. Tuy nhiên, nguồn năng lượng cảm xúc bất ổn đó tạo ra xu hướng bạo lực, khiến bất kỳ ai ở gần cũng trở nên cáu gắt.</FrenzyInducer.description>
+  <FrenzyInducer.description>Xây dựng các công trình chạy bằng mảnh vỡ hắc ám Archotech tạo ra một trường tâm linh cuồng nhiệt khiến bất kỳ ai ở gần đều di chuyển và làm việc nhanh hơn. Tuy nhiên, nguồn năng lượng cảm xúc bất ổn đó tạo ra xu hướng bạo lực, khiến bất kỳ ai ở gần cũng trở nên cáu gắt.</FrenzyInducer.description>
   <!-- EN:
     <li>subject->archotech frenzy inducers</li>
     <li>subject_story->worked as a motivational therapist</li>
@@ -432,7 +432,7 @@
   <!-- EN: ghoul infusion -->
   <GhoulInfusion.label>cấy ghép hóa quái nhân Ghoul</GhoulInfusion.label>
   <!-- EN: Perform a surgery that infuses a living person with an archotech shard, transforming them into a terrifying ghoul. Ghouls are strong melee combatants but are incapable of doing work. Ghouls will go mad if they are not fed enough raw meat. -->
-  <GhoulInfusion.description>Thực hiện ca phẫu thuật cấy thấm một mảnh vỡ Archotech vào người sống, biến đổi họ thành một quái nhân Ghoul đáng sợ. Quái nhân Ghoul là những chiến binh cận chiến dũng mãnh nhưng hoàn toàn không thể lao động. Quái nhân Ghoul sẽ phát điên nếu không được cho ăn đủ thịt sống.</GhoulInfusion.description>
+  <GhoulInfusion.description>Thực hiện ca phẫu thuật cấy thấm một mảnh vỡ hắc ám Archotech vào người sống, biến đổi họ thành một quái nhân Ghoul đáng sợ. Quái nhân Ghoul là những chiến binh cận chiến dũng mãnh nhưng hoàn toàn không thể lao động. Quái nhân Ghoul sẽ phát điên nếu không được cho ăn đủ thịt sống.</GhoulInfusion.description>
   <!-- EN:
     <li>subject->ghoul creation</li>
     <li>subject_story->supplied condemned prisonworld inhabitants for urbworld conflicts</li>
@@ -475,7 +475,7 @@
   <!-- EN: insanity weaponry -->
   <InsanityWeaponry.label>vũ khí gây điên loạn</InsanityWeaponry.label>
   <!-- EN: Restructure archotech shards into limited-use weapons that shock, manipulate, and destroy enemies using archotechnology. -->
-  <InsanityWeaponry.description>Tái cấu trúc các mảnh vỡ Archotech thành những vũ khí giới hạn số lần dùng có thể gây sốc, thao túng và tiêu diệt kẻ địch bằng công nghệ Archotech.</InsanityWeaponry.description>
+  <InsanityWeaponry.description>Tái cấu trúc các mảnh vỡ hắc ám Archotech thành những vũ khí giới hạn số lần dùng có thể gây sốc, thao túng và tiêu diệt kẻ địch bằng công nghệ Archotech.</InsanityWeaponry.description>
   <!-- EN:
     <li>subject->archotech insanity weaponry</li>
     <li>subject_story->explored psychological warfare for [ANYPAWN_possessive] dissertation</li>
@@ -558,7 +558,7 @@
   <!-- EN: mutation weaponry -->
   <MutationWeaponry.label>vũ khí gây đột biến</MutationWeaponry.label>
   <!-- EN: Restructure archotech shards into limited-use weapons that twist living targets into terrifying creatures. -->
-  <MutationWeaponry.description>Tái cấu trúc các mảnh vỡ Archotech thành những vũ khí giới hạn số lần dùng có thể vặn xoắn các mục tiêu sống thành những sinh vật đáng sợ.</MutationWeaponry.description>
+  <MutationWeaponry.description>Tái cấu trúc các mảnh vỡ hắc ám Archotech thành những vũ khí giới hạn số lần dùng có thể vặn xoắn các mục tiêu sống thành những sinh vật đáng sợ.</MutationWeaponry.description>
   <!-- EN:
     <li>subject->mutation induction</li>
     <li>subject->archotech mutation weaponry</li>
@@ -608,7 +608,7 @@
   </NeurosisPulse.generalRules.rulesStrings>
 
   <!-- EN: philophagy -->
-  <Philophagy.label>nghi lễ đánh cắp kỹ năng</Philophagy.label>
+  <Philophagy.label>đánh cắp kỹ năng</Philophagy.label>
   <!-- EN: Perform a psychic ritual that drains experience from a victim and gives it to the invoker. The process will dull the target's mind, weakening their skills and causing brain damage. -->
   <Philophagy.description>Thực hiện một nghi lễ tâm linh hắc ám hút cạn kinh nghiệm từ một nạn nhân rồi truyền sang cho người chủ trì nghi lễ. Quá trình này sẽ làm trì độn tâm trí của mục tiêu, làm suy yếu kỹ năng và gây tổn thương não.</Philophagy.description>
   <!-- EN:
@@ -773,7 +773,7 @@
   <!-- EN: sleep suppressor -->
   <SleepSuppressor.label>máy ức chế giấc ngủ</SleepSuppressor.label>
   <!-- EN: Build shard-powered structures that stimulate those nearby to prevent fatigue. The device will irritate anyone nearby. -->
-  <SleepSuppressor.description>Xây dựng các công trình chạy bằng mảnh vỡ Archotech giúp kích thích những người ở gần để ngăn ngừa mệt mỏi. Thiết bị này sẽ khiến bất kỳ ai ở gần trở nên cáu gắt.</SleepSuppressor.description>
+  <SleepSuppressor.description>Xây dựng các công trình chạy bằng mảnh vỡ hắc ám Archotech giúp kích thích những người ở gần để ngăn ngừa mệt mỏi. Thiết bị này sẽ khiến bất kỳ ai ở gần trở nên cáu gắt.</SleepSuppressor.description>
   <!-- EN:
     <li>subject->sleep suppression</li>
     <li>subject_story->studied sleep deprivation in factory workers</li>

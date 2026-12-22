@@ -57,8 +57,8 @@
   <Site.label>địa điểm</Site.label>
   
   <!-- EN: transport pods -->
-  <TravellingTransporters.label>kén vận tải phóng đi</TravellingTransporters.label>
+  <TravellingTransporters.label>kén vận tải</TravellingTransporters.label>
   <!-- EN: Transport pods in flight. -->
-  <TravellingTransporters.description>Các kén vận tải phóng đi đang bay trên không.</TravellingTransporters.description>
+  <TravellingTransporters.description>Các kén vận tải đang bay trên không.</TravellingTransporters.description>
   
 </LanguageData>

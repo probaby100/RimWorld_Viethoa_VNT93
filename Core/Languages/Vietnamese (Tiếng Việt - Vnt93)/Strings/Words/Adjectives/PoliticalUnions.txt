@@ -1,4 +1,3 @@
-// Kho từ: Tính từ liên minh chính trị (54 từ)
 dân chủ
 quốc gia
 cộng hòa
@@ -29,7 +28,7 @@ không quân chủ
 đồng thuận
 nhân dân
 dân túy
-của nhân dân
+quốc dân
 chung
 cộng đồng
 cấp tiến
@@ -37,8 +36,8 @@ xã hội
 bảo thủ
 nguyên tắc
 đạo đức
-của dân chúng
-của nhân loại
+dân chúng
+nhân loại
 minh bạch
 trật tự
 tự chủ
@@ -49,7 +48,7 @@ hữu cơ
 vững mạnh
 kiên cố
 toàn vẹn
-của hành tinh
+toàn hành tinh
 hành tinh
 thế giới
-của thế giới
+toàn thế giới

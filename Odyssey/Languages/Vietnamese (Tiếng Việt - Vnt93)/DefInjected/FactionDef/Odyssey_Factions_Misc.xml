@@ -9,9 +9,9 @@
   <!-- EN: {0} from {1} are attacking your {2}. -->
   <Salvagers.messageDefendersAttacking>{0} của {1} đang tấn công {2} của bạn.</Salvagers.messageDefendersAttacking>
   <!-- EN: pirate -->
-  <Salvagers.pawnSingular>tên cướp</Salvagers.pawnSingular>
+  <Salvagers.pawnSingular>kẻ trục vớt</Salvagers.pawnSingular>
   <!-- EN: pirates -->
-  <Salvagers.pawnsPlural>bọn cướp</Salvagers.pawnsPlural>
+  <Salvagers.pawnsPlural>kẻ trục vớt</Salvagers.pawnsPlural>
 
   <!-- EN: traders guild -->
   <TradersGuild.label>hiệp hội thương nhân</TradersGuild.label>

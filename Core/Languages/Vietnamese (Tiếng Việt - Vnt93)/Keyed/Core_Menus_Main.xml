@@ -75,7 +75,7 @@
   <LearnMore>Tìm hiểu thêm</LearnMore>
 
   <!-- EN: Warning: This is an unstable development build. This means we are running design experiments and doing technical development.\n\nSome things will be temporarily unbalanced on purpose. This is a classic game design method where we deliberately go too far with a balance change in order to better understand balance boundaries. We can then use that information to decide on the final balance points.\n\nThere will also be bugs, including game-breaking ones. Save compatibility may break any time.\n\nIf you're okay with all of this, thanks for testing! If you don't want to be subject to our experiments, please play the latest stable version. -->
-  <DevBuildWarning>Cảnh báo: Đây là phiên bản thử nghiệm chưa ổn định. Nghĩa là chúng tôi đang tiến hành các thử nghiệm thiết kế và phát triển kỹ thuật.\n\nMột số yếu tố sẽ tạm thời bị chỉnh lệch cân bằng có chủ đích. Đây là phương pháp thiết kế game quen thuộc: cố tình đẩy thay đổi đi quá xa để hiểu rõ ranh giới cân bằng, từ đó xác định thông số tối ưu cuối cùng.\n\nSẽ có lỗi phát sinh, thậm chí là lỗi làm hỏng trải nghiệm. Khả năng tương thích file lưu cũng có thể đứt gãy bất cứ lúc nào.\n\nNếu bạn sẵn sàng chấp nhận, xin cảm ơn đã tham gia thử nghiệm! Còn nếu không muốn chịu ảnh hưởng bởi các thử nghiệm này, vui lòng chơi phiên bản ổn định mới nhất.</DevBuildWarning>
+  <DevBuildWarning>Cảnh báo: Đây là phiên bản thử nghiệm chưa ổn định. Nghĩa là chúng tôi đang tiến hành các thử nghiệm thiết kế và phát triển kỹ thuật.\n\nMột số yếu tố sẽ tạm thời bị chỉnh lệch cân bằng có chủ đích. Đây là phương pháp thiết kế game quen thuộc: cố tình đẩy thay đổi đi quá xa để hiểu rõ ranh giới cân bằng, từ đó xác định thông số tối ưu cuối cùng.\n\nSẽ có lỗi phát sinh, thậm chí là lỗi làm hỏng trải nghiệm. Khả năng tương thích tệp lưu cũng có thể đứt gãy bất cứ lúc nào.\n\nNếu bạn sẵn sàng chấp nhận, xin cảm ơn đã tham gia thử nghiệm! Còn nếu không muốn chịu ảnh hưởng bởi các thử nghiệm này, vui lòng chơi phiên bản ổn định mới nhất.</DevBuildWarning>
 
   <!-- EN: Review world -->
   <ReviewWorld>Xem lại thế giới</ReviewWorld>
@@ -242,7 +242,7 @@
   <!-- EN: Game versions -->
   <ModTargetVersion>Phiên bản game</ModTargetVersion>
   <!-- EN: Mod version -->
-  <ModVersion>Phiên bản bản mod</ModVersion>
+  <ModVersion>Phiên bản mod</ModVersion>
   <!-- EN: ID -->
   <ModPackageId>Mã ID</ModPackageId>
   <!-- EN: This must be loaded before: {0}. -->
@@ -668,7 +668,7 @@
   <!-- EN: none -->
   <NoneLower>không có</NoneLower>
   <!-- EN: Adulthood -->
-  <Adulthood>Tuổi trưởng thành</Adulthood>
+  <Adulthood>Thành niên</Adulthood>
   <!-- EN: Childhood -->
   <Childhood>Thời thơ ấu</Childhood>
   <!-- EN: male -->

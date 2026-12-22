@@ -3,7 +3,7 @@
 <!-- EN: Assign to group -->
   <DesignatorMechControlGroup>Phân vào nhóm</DesignatorMechControlGroup>
   <!-- EN: Assign the selected mech(s) to another control group under their current mechanitor overseer. -->
-  <DesignatorMechControlGroupDesc>Phân công các robot cơ giới được chọn sang một nhóm điều khiển khác thuộc người điều khiển robot cơ giới hiện tại của chúng.</DesignatorMechControlGroupDesc>
+  <DesignatorMechControlGroupDesc>Phân công các cỗ máy được chọn sang một nhóm điều khiển khác thuộc người điều khiển robot cơ giới hiện tại của chúng.</DesignatorMechControlGroupDesc>
   <!-- EN: However, a {0} can build this. -->
   <MechCanBuildThis>Tuy nhiên, một {0} có thể xây công trình này.</MechCanBuildThis>
 

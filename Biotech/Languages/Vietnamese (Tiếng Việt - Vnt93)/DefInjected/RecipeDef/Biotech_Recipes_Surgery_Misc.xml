@@ -38,11 +38,11 @@
   <ImplantIUD.successfullyRemovedHediffMessage>{0} đã đặt vòng tránh thai thành công cho {1}.</ImplantIUD.successfullyRemovedHediffMessage>
 
   <!-- EN: implant xenogerm -->
-  <ImplantXenogerm.label>cấy ghép phôi gen cấy ghép</ImplantXenogerm.label>
+  <ImplantXenogerm.label>cấy ghép phôi gen</ImplantXenogerm.label>
   <!-- EN: Implant a xenogerm into a patient. This replaces any previous xenogerm they may have had. -->
-  <ImplantXenogerm.description>Cấy một phôi gen cấy ghép vào bệnh nhân. Việc này sẽ thay thế mọi phôi gen cấy ghép trước đó mà họ từng có.</ImplantXenogerm.description>
+  <ImplantXenogerm.description>Cấy một phôi gen vào bệnh nhân. Việc này sẽ thay thế mọi phôi gen trước đó mà họ từng có.</ImplantXenogerm.description>
   <!-- EN: Implanting xenogerm. -->
-  <ImplantXenogerm.jobString>Đang cấy ghép phôi gen cấy ghép.</ImplantXenogerm.jobString>
+  <ImplantXenogerm.jobString>Đang cấy ghép phôi gen.</ImplantXenogerm.jobString>
 
   <!-- EN: remove IUD -->
   <RemoveIUD.label>tháo vòng tránh thai</RemoveIUD.label>

@@ -1,4 +1,3 @@
-// Kho từ: Danh từ động vật (lô 1/2)
 bò Muffalo
 chuột nổ
 bọ hung lớn
@@ -34,7 +33,7 @@ sâu bướm
 báo săn
 gà
 tinh tinh
-sóc chinchilla
+chuột chinchilla
 trai biển
 gián
 cá tuyết
@@ -48,16 +47,16 @@ khủng long
 chó
 cá heo
 lừa
-bồ câu
+chim cu gáy
 đại bàng
 thú lông nhím
 lươn
 voi
-nai sừng tấm
+nai sừng xám
 đà điểu emu
 chim ưng
 chồn sương
-chim sẻ
+chim sẻ thông
 hồng hạc
 cáo
 ếch
@@ -81,7 +80,7 @@ cá trích
 hà mã
 ong bắp cày
 ngựa
-con người
+người
 chim ruồi
 linh cẩu
 cò quăm
@@ -91,7 +90,7 @@ chim giẻ cùi
 chim giẻ cùi lam
 chuột túi
 gấu túi
-rồng komodo
+rồng Komodo
 vượn cáo
 báo hoa mai
 sư tử
@@ -113,7 +112,7 @@ khỉ
 nai sừng tấm
 chuột nhắt
 muỗi
-con la thồ
+la thồ
 kỳ lân biển
 kỳ giông nước
 bạch tuộc
@@ -139,7 +138,7 @@ gấu mèo
 cừu đực
 chuột
 quạ đen
-tuần lộc
+tuần lộc phương bắc
 tê giác
 kỳ giông
 cá hồi

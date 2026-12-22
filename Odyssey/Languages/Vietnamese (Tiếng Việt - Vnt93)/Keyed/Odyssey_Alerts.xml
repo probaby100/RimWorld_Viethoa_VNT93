@@ -24,7 +24,7 @@
   <!-- EN: Stabilizers remaining -->
   <RelayStabilizersRemainingAlertLabel>Số bộ ổn định còn lại</RelayStabilizersRemainingAlertLabel>
   <!-- EN: The relay is currently protected by nearby stabilizers. Destroy or hack them to destabilize it. -->
-  <RelayStabilizersRemainingAlertDescription>Bộ tiếp sóng hiện đang được bảo vệ bởi các bộ ổn định ở gần đó. Hãy phá hủy hoặc xâm nhập chúng để làm mất ổn định nó.</RelayStabilizersRemainingAlertDescription>
+  <RelayStabilizersRemainingAlertDescription>Trạm tiếp sóng hiện đang được bảo vệ bởi các bộ ổn định ở gần đó. Hãy phá hủy hoặc xâm nhập chúng để làm mất ổn định nó.</RelayStabilizersRemainingAlertDescription>
 
   <!-- Scanner -->
   <!-- EN: Protect the scanner -->

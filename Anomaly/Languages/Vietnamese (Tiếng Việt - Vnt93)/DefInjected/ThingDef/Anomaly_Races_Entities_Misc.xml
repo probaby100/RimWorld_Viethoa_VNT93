@@ -3,7 +3,7 @@
 <!-- EN: chimera -->
   <Chimera.label>quái thú chắp vá</Chimera.label>
   <!-- EN: A huge creature that resembles a disfigured combination of a bear and other animals. It is vicious without limit.\n\nIt's not known if this is a combination of natural animals or a poor imitation of animal life created by an insane machine mind. -->
-  <Chimera.description>Một sinh vật khổng lồ trông như sự kết hợp biến dạng giữa gấu và nhiều loài động vật khác. Nó hung dữ không có điểm dừng.\n\nKhông rõ đây là sự chắp ghép từ các loài động vật tự nhiên hay chỉ là một bản sao vụng về về sự sống động vật do một tâm trí máy móc điên loạn tạo ra.</Chimera.description>
+  <Chimera.description>Một sinh vật khổng lồ trông như sự kết hợp biến dạng giữa gấu và nhiều loài động vật khác. Nó hung dữ không có điểm dừng.\n\nKhông rõ đây là sự chắp ghép từ các loài động vật tự nhiên hay chỉ là một bản sao vụng về mô phỏng sự sống động vật do một tâm trí máy móc điên loạn tạo ra.</Chimera.description>
   <!-- EN: chimera -->
   <Chimera.comps.CompChimera.simpleAnimalLabel>quái thú chắp vá</Chimera.comps.CompChimera.simpleAnimalLabel>
   <!-- EN: left claw -->

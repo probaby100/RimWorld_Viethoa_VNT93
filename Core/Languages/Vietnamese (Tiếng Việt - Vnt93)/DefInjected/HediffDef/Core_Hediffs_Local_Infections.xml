@@ -110,7 +110,7 @@
   <!-- EN: Scaria: {PAWN_nameDef} -->
   <ScariaInfection.comps.HediffComp_GiveHediff.letterLabel>Bệnh điên Scaria: {PAWN_nameDef}</ScariaInfection.comps.HediffComp_GiveHediff.letterLabel>
   <!-- EN: {PAWN_nameDef} has developed scaria from {PAWN_possessive} infection, driving {PAWN_objective} into a berserk rage. Scaria can be cured with a special medical operation, but {PAWN_nameDef} must first be downed. -->
-  <ScariaInfection.comps.HediffComp_GiveHediff.letterText>{PAWN_nameDef} đã phát triển thành bệnh điên Scaria từ tình trạng nhiễm trùng {PAWN_possessive}, khiến {PAWN_objective} nổi điên cuồng loạn. Bệnh điên Scaria có thể được chữa khỏi bằng một ca phẫu thuật y tế đặc biệt, nhưng trước tiên phải làm {PAWN_nameDef} gục ngã.</ScariaInfection.comps.HediffComp_GiveHediff.letterText>
+  <ScariaInfection.comps.HediffComp_GiveHediff.letterText>{PAWN_nameDef} đã phát bệnh điên Scaria từ tình trạng nhiễm trùng {PAWN_possessive}, khiến {PAWN_objective} nổi điên cuồng loạn. Bệnh điên Scaria có thể được chữa khỏi bằng một ca phẫu thuật y tế đặc biệt, nhưng trước tiên phải làm {PAWN_nameDef} gục ngã.</ScariaInfection.comps.HediffComp_GiveHediff.letterText>
   <!-- EN: a scaria infection -->
   <ScariaInfection.labelNoun>tình trạng nhiễm bệnh điên Scaria</ScariaInfection.labelNoun>
   <!-- EN: minor -->

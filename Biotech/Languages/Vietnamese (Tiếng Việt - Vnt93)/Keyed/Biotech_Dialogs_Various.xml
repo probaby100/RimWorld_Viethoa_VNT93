@@ -18,7 +18,7 @@
   <!-- EN: Do you really want to permanently disassemble {0}?\n\nPermanently disassembling {0} will recover -->
   <ConfirmDisassemblingMech>Bạn có thực sự muốn tháo dỡ vĩnh viễn {0} không?\n\nTháo dỡ vĩnh viễn {0} sẽ thu hồi được</ConfirmDisassemblingMech>
   <!-- EN: A mechanitor must be capable of smithing to create mechanoids.\n\nAre you sure you want to continue? -->
-  <ConfirmInstallMechlink_Smithing>Một người điều khiển robot cơ giới phải có khả năng làm công việc Rèn Đúc mới có thể tạo ra robot cơ giới.\n\nBạn có chắc chắn muốn tiếp tục không?</ConfirmInstallMechlink_Smithing>
+  <ConfirmInstallMechlink_Smithing>Một người điều khiển robot cơ giới phải có khả năng làm công việc Rèn Đúc mới có thể chế tạo các cỗ máy cơ giới.\n\nBạn có chắc chắn muốn tiếp tục không?</ConfirmInstallMechlink_Smithing>
   <!-- EN: A mechanitor must be capable of intellectual tasks to unlock mechanitor research.\n\nAre you sure you want to continue? -->
   <ConfirmInstallMechlink_Intellectual>Một người điều khiển robot cơ giới phải có khả năng làm các công việc Trí Thức để mở khóa nghiên cứu của người điều khiển robot cơ giới.\n\nBạn có chắc chắn muốn tiếp tục không?</ConfirmInstallMechlink_Intellectual>
   <!-- EN: insufficient bandwidth -->
@@ -34,7 +34,7 @@
 
   <!-- Mech gestator -->
   <!-- EN: Gestation cycles completed -->
-  <GestationCyclesCompleted>Số chu trình thai nghén cơ giới đã hoàn tất</GestationCyclesCompleted>
+  <GestationCyclesCompleted>Số chu trình nuôi cấy cơ giới đã hoàn tất</GestationCyclesCompleted>
   <!-- EN: Gathered ingredients -->
   <FormerIngredients>Nguyên liệu đã thu thập</FormerIngredients>
 
@@ -76,7 +76,7 @@
   <!-- EN: Select xenogerm -->
   <SelectXenogerm>Chọn phôi gen cấy ghép</SelectXenogerm>
   <!-- EN: Warning: {PAWN_nameDef}'s genes are currently regrowing. If {PAWN_pronoun} implants {PAWN_possessive} xenogerm before {PAWN_possessive} genes are fully regrown, it will kill {PAWN_objective}.\n\nAre you sure you wish to continue? -->
-  <WarningPawnWillDieFromReimplanting>Cảnh báo: Các gen của {PAWN_nameDef} hiện đang tái sinh trở lại. Nếu {PAWN_pronoun} cấy ghép phôi gen cấy ghép {PAWN_possessive} trước khi các gen {PAWN_possessive} kịp tái sinh hoàn toàn, việc đó sẽ giết chết {PAWN_objective}.\n\nBạn có chắc chắn muốn tiếp tục không?</WarningPawnWillDieFromReimplanting>
+  <WarningPawnWillDieFromReimplanting>Cảnh báo: Các gen của {PAWN_nameDef} hiện đang tái sinh trở lại. Nếu {PAWN_pronoun} cấy ghép phôi gen {PAWN_possessive} trước khi các gen {PAWN_possessive} kịp tái sinh hoàn toàn, việc đó sẽ giết chết {PAWN_objective}.\n\nBạn có chắc chắn muốn tiếp tục không?</WarningPawnWillDieFromReimplanting>
   <!-- EN: Not enough archite capsules. -->
   <NotEnoughArchites>Không đủ viên nang nano Archite.</NotEnoughArchites>
   <!-- EN: Xenogenes are genes derived from an implanted xenogerm. If the xenogerm is removed or replaced, the xenogenes go with it. Since xenogenes are not part of the organism's own germline DNA, they are not passed to children. -->
@@ -108,7 +108,7 @@
   <!-- EN: Assembling xenogerms with archite genes requires {0_label} research. -->
   <AssemblingRequiresResearch>Việc lắp ghép các phôi gen cấy ghép có gen Archite đòi hỏi phải nghiên cứu {0_label}.</AssemblingRequiresResearch>
   <!-- EN: You are currently combining a {XENOGERMNAME} xenogerm. If you start combining a new xenogerm, it will cancel your current xenogerm.\n\nAre you sure you want to continue? -->
-  <ConfirmStartNewXenogerm>Bạn hiện đang kết hợp một phôi gen cấy ghép {XENOGERMNAME}. Nếu bạn bắt đầu kết hợp một phôi gen cấy ghép mới, phôi gen cấy ghép hiện tại của bạn sẽ bị hủy bỏ.\n\nBạn có chắc chắn muốn tiếp tục không?</ConfirmStartNewXenogerm>
+  <ConfirmStartNewXenogerm>Bạn hiện đang kết hợp một phôi gen cấy ghép {XENOGERMNAME}. Nếu bạn bắt đầu kết hợp một phôi gen mới, phôi gen hiện tại của bạn sẽ bị hủy bỏ.\n\nBạn có chắc chắn muốn tiếp tục không?</ConfirmStartNewXenogerm>
   <!-- EN: Select at least one gene to randomize a name for this xenotype. -->
   <SelectAGeneToRandomizeName>Chọn ít nhất một gen để tạo tên ngẫu nhiên cho chủng gen này.</SelectAGeneToRandomizeName>
   <!-- EN: Select at least one gene to choose a name for this xenotype. -->
@@ -162,7 +162,7 @@
   <!-- EN: Of the following genes, only one will apply and the others will be suppressed -->
   <GeneOneActive>Trong số các gen sau, chỉ một gen có hiệu lực và các gen còn lại sẽ bị ức chế</GeneOneActive>
   <!-- EN: Changing xenotype will randomize this colonist.\n\nContinue anyway? -->
-  <WarnChangingXenotypeWillRandomizePawn>Việc thay đổi chủng gen sẽ tạo lại ngẫu nhiên người định cư này.\n\nVẫn tiếp tục chứ?</WarnChangingXenotypeWillRandomizePawn>
+  <WarnChangingXenotypeWillRandomizePawn>Việc thay đổi chủng gen sẽ tạo lại ngẫu nhiên dân thuộc địa này.\n\nVẫn tiếp tục chứ?</WarnChangingXenotypeWillRandomizePawn>
   <!-- EN: Delete this xenotype. -->
   <DeleteThisXenotype>Xóa chủng gen này.</DeleteThisXenotype>
   <!-- EN: Ignore restrictions -->
@@ -182,9 +182,9 @@
   <!-- EN: Ignoring restrictions allows you to create impossible gene combinations by exceeding biostat limits. It also gives you access to powerful archite genes, which can make the game very easy.\n\nAre you sure you want to ignore restrictions? -->
   <IgnoreRestrictionsConfirmation>Việc bỏ qua giới hạn cho phép bạn tạo ra những tổ hợp gen bất khả thi bằng cách vượt quá các giới hạn chỉ số sinh học. Nó cũng cho phép bạn sử dụng các gen Archite mạnh mẽ, điều này có thể làm trò chơi trở nên rất dễ dàng.\n\nBạn có chắc chắn muốn bỏ qua các giới hạn không?</IgnoreRestrictionsConfirmation>
   <!-- EN: Colonists will always be within this developmental stage's age range when generated. -->
-  <DevelopmentalAgeSelectionDesc>Người định cư khi được tạo ra sẽ luôn nằm trong độ tuổi của giai đoạn phát triển này.</DevelopmentalAgeSelectionDesc>
+  <DevelopmentalAgeSelectionDesc>Dân thuộc địa khi được tạo ra sẽ luôn nằm trong độ tuổi của giai đoạn phát triển này.</DevelopmentalAgeSelectionDesc>
   <!-- EN: Colonists will always carry the genes defined by this xenotype. -->
-  <XenotypeSelectionDesc>Người định cư sẽ luôn mang các gen được định nghĩa bởi chủng gen này.</XenotypeSelectionDesc>
+  <XenotypeSelectionDesc>Dân thuộc địa sẽ luôn mang các gen được định nghĩa bởi chủng gen này.</XenotypeSelectionDesc>
   <!-- EN: Save and apply -->
   <SaveAndApply>Lưu và áp dụng</SaveAndApply>
   <!-- EN: Load custom -->
@@ -289,7 +289,7 @@
   <PawnIsDead>{PAWN_nameDef} đã chết.</PawnIsDead>
 
   <!-- EN: Placing {PAWN_nameDef} into cryptosleep will strain {PAWN_possessive} psychic bond with {BOND_nameDef}, causing stress to both partners.\n\nAre you sure you want to continue? -->
-  <PsychicBondDistanceWillBeActive_Cryptosleep>Việc đưa {PAWN_nameDef} vào buồng ngủ đông sẽ làm căng thẳng mối gắn kết tâm linh {PAWN_possessive} với {BOND_nameDef}, gây áp lực tinh thần lên cả hai người.\n\nBạn có chắc chắn muốn tiếp tục không?</PsychicBondDistanceWillBeActive_Cryptosleep>
+  <PsychicBondDistanceWillBeActive_Cryptosleep>Việc đưa {PAWN_nameDef} vào kén ngủ đông sẽ làm căng thẳng mối gắn kết tâm linh {PAWN_possessive} với {BOND_nameDef}, gây áp lực tinh thần lên cả hai người.\n\nBạn có chắc chắn muốn tiếp tục không?</PsychicBondDistanceWillBeActive_Cryptosleep>
   <!-- EN: Someone in this caravan is psychically bonded by their partner is not coming with them. These people will be stressed if separated from their bond-partners -->
   <PsychicBondDistanceWillBeActive_Caravan>Có người trong đoàn lữ hành này đang có gắn kết tâm linh nhưng bạn đời gắn kết lại không đi cùng họ. Những người này sẽ bị căng thẳng nếu phải tách rời khỏi bạn đời gắn kết của mình</PsychicBondDistanceWillBeActive_Caravan>
   <!-- EN: partner {0_nameFull} -->
@@ -358,6 +358,6 @@
 
   <!-- Abandon home (including mechs) -->
   <!-- EN: Some of your colonists, animals or mechanoids are in this area. Are you sure you want to abandon it?\n\nThe following people, animals and mechs will be left behind:\n\n{0} -->
-  <ConfirmAbandonHomeWithColonyPawnsIncMechs>Một số người định cư, động vật hoặc robot cơ giới của bạn đang ở trong khu vực này. Bạn có chắc chắn muốn từ bỏ nó không?\n\nNhững người, động vật và robot cơ giới sau đây sẽ bị bỏ lại:\n\n{0}</ConfirmAbandonHomeWithColonyPawnsIncMechs>
+  <ConfirmAbandonHomeWithColonyPawnsIncMechs>Một số dân thuộc địa, động vật hoặc robot cơ giới của bạn đang ở trong khu vực này. Bạn có chắc chắn muốn từ bỏ nó không?\n\nNhững người, động vật và robot cơ giới sau đây sẽ bị bỏ lại:\n\n{0}</ConfirmAbandonHomeWithColonyPawnsIncMechs>
 
 </LanguageData>

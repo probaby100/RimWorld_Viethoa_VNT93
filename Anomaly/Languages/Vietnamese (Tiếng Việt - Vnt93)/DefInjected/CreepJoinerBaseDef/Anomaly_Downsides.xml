@@ -17,7 +17,7 @@
   <EntityJailbreaker.label>kẻ giải thoát thực thể</EntityJailbreaker.label>
   
   <!-- EN: leaves -->
-  <Leaves.label>rời đi</Leaves.label>
+  <Leaves.label>tự ý bỏ đi</Leaves.label>
   <!-- EN: {PAWN_nameDef} thanks you for your hospitality, but says that it is time for {PAWN_objective} to move on. -->
   <Leaves.letterDesc>{PAWN_nameDef} cảm ơn lòng hiếu khách của bạn, nhưng nói rằng đã đến lúc {PAWN_objective} phải lên đường.</Leaves.letterDesc>
   <!-- EN: {PAWN_nameDef} departure -->
@@ -35,7 +35,7 @@
   <!-- EN: psychic agony -->
   <PsychicAgony.label>đau đớn tâm linh</PsychicAgony.label>
   <!-- EN: {PAWN_nameDef} has involuntarily released a wave of psychic suffering! {PAWN_pronoun} tried to prevent it, but was unable to do so.\n\nNearby creatures will experience intense pain. The effects will linger for several days. -->
-  <PsychicAgony.letterDesc>{PAWN_nameDef} đã vô tình giải phóng một làn sóng đau đớn tâm linh! {PAWN_pronoun} đã cố gắng ngăn lại nhưng không thể.\n\nNhững sinh vật ở gần sẽ phải chịu đựng cơn đau dữ dội. Tác động này sẽ kéo dài âm ỉ trong vài ngày.</PsychicAgony.letterDesc>
+  <PsychicAgony.letterDesc>{PAWN_nameDef} đã mất tự chủ và giải phóng một làn sóng đau đớn tâm linh! {PAWN_pronoun} đã cố gắng ngăn lại nhưng không thể.\n\nNhững sinh vật ở gần sẽ phải chịu đựng cơn đau dữ dội. Tác động này sẽ kéo dài âm ỉ trong vài ngày.</PsychicAgony.letterDesc>
   <!-- EN: Psychic agony -->
   <PsychicAgony.letterLabel>Đau đớn tâm linh</PsychicAgony.letterLabel>
   <!-- EN: {SURGEON_nameDef} detected a faint but painful psychic presence emanating from {PAWN_nameDef} but failed to understand what was causing it. -->

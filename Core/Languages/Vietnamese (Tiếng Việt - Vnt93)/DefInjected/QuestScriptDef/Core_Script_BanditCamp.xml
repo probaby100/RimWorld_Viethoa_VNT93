@@ -37,7 +37,7 @@
     <li>bandit->tay liều mạng</li>
     <li>bandit->kẻ đào tẩu</li>
     <li>bandit->quân cướp bóc</li>
-    <li>bandit->bọn cướp</li>
+    <li>bandit->kẻ cướp</li>
     <li>bandit->lũ thảo khấu</li>
   </OpportunitySite_BanditCamp.questNameRules.rulesStrings>
   <!-- EN: Quest expired: [resolvedQuestName] -->
@@ -55,6 +55,6 @@
   <!-- EN: [asker_faction_royalFavorLabel] -->
   <OpportunitySite_BanditCamp.LetterLabelFavorReceiver.slateRef>[asker_faction_royalFavorLabel]</OpportunitySite_BanditCamp.LetterLabelFavorReceiver.slateRef>
   <!-- EN: These colonists participated in the victory for the quest [resolvedQuestName]. [asker_definite] wants to know who should receive the [royalFavorReward_amount] [asker_faction_royalFavorLabel] for this service. -->
-  <OpportunitySite_BanditCamp.LetterTextFavorReceiver.slateRef>Những người định cư sau đây đã góp công vào thắng lợi của nhiệm vụ [resolvedQuestName]. [asker_definite] muốn biết ai sẽ là người nhận [royalFavorReward_amount] [asker_faction_royalFavorLabel] cho chiến công này.</OpportunitySite_BanditCamp.LetterTextFavorReceiver.slateRef>
+  <OpportunitySite_BanditCamp.LetterTextFavorReceiver.slateRef>Những dân thuộc địa sau đây đã góp công vào thắng lợi của nhiệm vụ [resolvedQuestName]. [asker_definite] muốn biết ai sẽ là người nhận [royalFavorReward_amount] [asker_faction_royalFavorLabel] cho chiến công này.</OpportunitySite_BanditCamp.LetterTextFavorReceiver.slateRef>
   
 </LanguageData>

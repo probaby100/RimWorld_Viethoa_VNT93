@@ -15,18 +15,18 @@
   <FarmAnimalsWanderIn.letterInfoText>Một đàn gia súc tò mò đã đi lạc vào khu vực này vì bị thu hút bởi bầu không khí náo nhiệt.</FarmAnimalsWanderIn.letterInfoText>
 
   <!-- EN: gauranlen pod sprout -->
-  <GauranlenTreePod.label>mầm cây Gauranlen đâm chồi</GauranlenTreePod.label>
+  <GauranlenTreePod.label>kén cây Gauranlen nảy mầm</GauranlenTreePod.label>
   <!-- EN: a Gauranlen pod will sprout at a random location on the map, if it can. -->
-  <GauranlenTreePod.effectDesc>một bầu mầm cây Gauranlen sẽ đâm chồi tại một vị trí ngẫu nhiên trên bản đồ, nếu điều kiện cho phép.</GauranlenTreePod.effectDesc>
+  <GauranlenTreePod.effectDesc>một kén cây Gauranlen sẽ nảy mầm tại một vị trí ngẫu nhiên trên bản đồ, nếu điều kiện cho phép.</GauranlenTreePod.effectDesc>
   <!-- EN: A Gauranlen pod sprouted nearby. -->
-  <GauranlenTreePod.letterInfoText>Một bầu mầm cây Gauranlen vừa đâm chồi gần đây.</GauranlenTreePod.letterInfoText>
+  <GauranlenTreePod.letterInfoText>Một kén cây Gauranlen vừa nảy mầm gần đây.</GauranlenTreePod.letterInfoText>
 
   <!-- EN: insect jelly -->
-  <InsectJellyTunnels.label>sữa chúa côn trùng</InsectJellyTunnels.label>
+  <InsectJellyTunnels.label>thạch côn trùng</InsectJellyTunnels.label>
   <!-- EN: insect jelly deposits will be deposited from underground. -->
-  <InsectJellyTunnels.effectDesc>các ụ sữa chúa côn trùng sẽ trồi lên từ dưới lòng đất.</InsectJellyTunnels.effectDesc>
+  <InsectJellyTunnels.effectDesc>các ụ thạch côn trùng sẽ trồi lên từ dưới lòng đất.</InsectJellyTunnels.effectDesc>
   <!-- EN: A giant insect colony underground has deposited some insect jelly. -->
-  <InsectJellyTunnels.letterInfoText>Một tổ côn trùng khổng lồ dưới lòng đất đã đùn lên một lượng sữa chúa côn trùng.</InsectJellyTunnels.letterInfoText>
+  <InsectJellyTunnels.letterInfoText>Một tổ côn trùng khổng lồ dưới lòng đất đã đùn lên một lượng thạch côn trùng.</InsectJellyTunnels.letterInfoText>
 
   <!-- EN: nearby faction goodwill -->
   <NearbyFactionGoodwill.label>thiện cảm với phe phái lân cận</NearbyFactionGoodwill.label>

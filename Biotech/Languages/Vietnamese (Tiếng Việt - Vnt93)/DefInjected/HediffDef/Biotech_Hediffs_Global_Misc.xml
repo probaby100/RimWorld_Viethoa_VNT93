@@ -9,25 +9,25 @@
   <!-- EN: that are life threatening without exceptional medical care and glitterworld medicine. -->
   <InfantIllness.comps.HediffComp_RandomizeSeverityPhases.phases.0.descriptionExtra>có thể đe dọa tính mạng nếu không được chăm sóc y tế xuất sắc và dùng thuốc y tế tối tân.</InfantIllness.comps.HediffComp_RandomizeSeverityPhases.phases.0.descriptionExtra>
   <!-- EN: grave -->
-  <InfantIllness.comps.HediffComp_RandomizeSeverityPhases.phases.0.labelPrefix>nguy kịch</InfantIllness.comps.HediffComp_RandomizeSeverityPhases.phases.0.labelPrefix>
+  <InfantIllness.comps.HediffComp_RandomizeSeverityPhases.phases.0.labelPrefix>thể nguy kịch</InfantIllness.comps.HediffComp_RandomizeSeverityPhases.phases.0.labelPrefix>
   <!-- EN: that are life threatening without good medical care and standard medicine. -->
   <InfantIllness.comps.HediffComp_RandomizeSeverityPhases.phases.1.descriptionExtra>có thể đe dọa tính mạng nếu không được chăm sóc y tế tốt và dùng thuốc y tế công nghiệp.</InfantIllness.comps.HediffComp_RandomizeSeverityPhases.phases.1.descriptionExtra>
   <!-- EN: bad -->
-  <InfantIllness.comps.HediffComp_RandomizeSeverityPhases.phases.1.labelPrefix>nặng</InfantIllness.comps.HediffComp_RandomizeSeverityPhases.phases.1.labelPrefix>
+  <InfantIllness.comps.HediffComp_RandomizeSeverityPhases.phases.1.labelPrefix>thể nặng</InfantIllness.comps.HediffComp_RandomizeSeverityPhases.phases.1.labelPrefix>
   <!-- EN: that can be life threatening without basic medicine and tending. -->
   <InfantIllness.comps.HediffComp_RandomizeSeverityPhases.phases.2.descriptionExtra>có thể đe dọa tính mạng nếu không có thuốc men cơ bản và sự chăm sóc.</InfantIllness.comps.HediffComp_RandomizeSeverityPhases.phases.2.descriptionExtra>
   <!-- EN: common -->
-  <InfantIllness.comps.HediffComp_RandomizeSeverityPhases.phases.2.labelPrefix>thông thường</InfantIllness.comps.HediffComp_RandomizeSeverityPhases.phases.2.labelPrefix>
+  <InfantIllness.comps.HediffComp_RandomizeSeverityPhases.phases.2.labelPrefix>thể thông thường</InfantIllness.comps.HediffComp_RandomizeSeverityPhases.phases.2.labelPrefix>
   <!-- EN: which make the baby slightly ill but, at this rate, they will recover on their own. -->
   <InfantIllness.comps.HediffComp_RandomizeSeverityPhases.phases.3.descriptionExtra>khiến em bé hơi mệt nhưng với tiến triển này, bé sẽ tự bình phục.</InfantIllness.comps.HediffComp_RandomizeSeverityPhases.phases.3.descriptionExtra>
   <!-- EN: mild -->
-  <InfantIllness.comps.HediffComp_RandomizeSeverityPhases.phases.3.labelPrefix>nhẹ</InfantIllness.comps.HediffComp_RandomizeSeverityPhases.phases.3.labelPrefix>
+  <InfantIllness.comps.HediffComp_RandomizeSeverityPhases.phases.3.labelPrefix>thể nhẹ</InfantIllness.comps.HediffComp_RandomizeSeverityPhases.phases.3.labelPrefix>
   <!-- EN: Effects of various birth complications -->
   <InfantIllness.descriptionShort>Ảnh hưởng từ nhiều biến chứng khi sinh</InfantIllness.descriptionShort>
   <!-- EN: minor -->
   <InfantIllness.stages.minor.label>nhẹ</InfantIllness.stages.minor.label>
   <!-- EN: major -->
-  <InfantIllness.stages.major.label>vừa</InfantIllness.stages.major.label>
+  <InfantIllness.stages.major.label>nghiêm trọng</InfantIllness.stages.major.label>
   <!-- EN: extreme -->
   <InfantIllness.stages.extreme-0.label>cực độ</InfantIllness.stages.extreme-0.label>
   <!-- EN: extreme -->

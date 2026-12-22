@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <LanguageData>
 <!-- EN: attacked building -->
-  <AttackedBuilding.label>đã tấn công công trình</AttackedBuilding.label>
+  <AttackedBuilding.label>đã đánh phá công trình</AttackedBuilding.label>
   
   <!-- EN: debug event -->
   <DebugGoodwill.label>sự kiện gỡ lỗi</DebugGoodwill.label>

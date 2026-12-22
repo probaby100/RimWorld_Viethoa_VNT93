@@ -24,9 +24,9 @@
   <!-- EN: Tilling, hoeing, guiding ox carts, pushing wheelbarrows. Digging ditches, planting seeds, predicting the harvest.\n\nMedieval-level farmers aren't educated in the usual sense, but they know a lot about growing plants without technology. That said, such a life can leave one  incapable of participating in technology-driven activities. -->
   <MedievalFarmOaf58.description>Cày ải, cuốc đất, đánh xe bò, đẩy xe cút kít. Đào mương, gieo hạt, dự đoán mùa màng.\n\nNông dân thời trung cổ không được học hành theo nghĩa thông thường, nhưng họ am hiểu rất nhiều về việc trồng trọt không cần công nghệ. Dẫu vậy, cuộc sống như thế có thể khiến con người ta hoàn toàn không thể tham gia vào những hoạt động dựa trên công nghệ.</MedievalFarmOaf58.description>
   <!-- EN: medieval farm oaf -->
-  <MedievalFarmOaf58.title>nông phu khờ trung cổ</MedievalFarmOaf58.title>
+  <MedievalFarmOaf58.title>nông dân khờ trung cổ</MedievalFarmOaf58.title>
   <!-- EN: oaf -->
-  <MedievalFarmOaf58.titleShort>gã khờ</MedievalFarmOaf58.titleShort>
+  <MedievalFarmOaf58.titleShort>kẻ khờ</MedievalFarmOaf58.titleShort>
   
   <!-- EN: [PAWN_nameDef] was a lord on a pre-industrial planet. [PAWN_pronoun] went to parties, managed the underlings, and even learned some swordplay.\n\n[PAWN_possessive] soft hands did not hold a tool once during that entire time. Now, [PAWN_pronoun] considers manual labor to be beneath [PAWN_objective]. -->
   <MedievalLord57.description>[PAWN_nameDef] từng là lãnh chúa trên một hành tinh tiền công nghiệp. [PAWN_pronoun] tham dự tiệc tùng, quản lý thuộc hạ và thậm chí còn học đôi chút kiếm thuật.\n\nĐôi bàn tay mềm mại [PAWN_possessive] chưa từng cầm qua lấy một món dụng cụ nào suốt quãng thời gian đó. Giờ đây, [PAWN_pronoun] coi lao động chân tay là thứ việc hạ đẳng không xứng với [PAWN_objective].</MedievalLord57.description>

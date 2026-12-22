@@ -73,7 +73,7 @@
   <!-- EN: implant genes -->
   <ReimplantXenogerm.label>cấy ghép gen</ReimplantXenogerm.label>
   <!-- EN: Implant this person's xenogenes into a willing subject using a special injector organ. If this person's genes are currently regrowing, they will implant their xenogerm and die in the process.\n\nWhen implanted, a xenogerm will overwrite the target's xenogenes. Germline genes will be unaffected. -->
-  <ReimplantXenogerm.description>Cấy ghép các gen ngoại sinh của người này vào một đối tượng tự nguyện thông qua một cơ quan tiêm đặc biệt. Nếu các gen của người cấy hiện đang tái sinh, họ sẽ cấy ghép phôi gen cấy ghép của mình và chết ngay trong quá trình đó.\n\nKhi được cấy ghép, phôi gen cấy ghép sẽ ghi đè lên các gen ngoại sinh của mục tiêu. Các gen nội sinh dòng mầm sẽ không bị ảnh hưởng.</ReimplantXenogerm.description>
+  <ReimplantXenogerm.description>Cấy ghép các gen ngoại sinh của người này vào một đối tượng tự nguyện thông qua một cơ quan tiêm đặc biệt. Nếu các gen của người cấy hiện đang tái sinh, họ sẽ cấy ghép phôi gen của mình và chết ngay trong quá trình đó.\n\nKhi được cấy vào, phôi gen sẽ ghi đè lên các gen ngoại sinh của mục tiêu. Các gen nội sinh dòng mầm sẽ không bị ảnh hưởng.</ReimplantXenogerm.description>
   
   <!-- EN: resurrect -->
   <Resurrect.label>hồi sinh</Resurrect.label>

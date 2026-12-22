@@ -29,7 +29,7 @@
   <!-- EN: Heal all fresh wounds, blood loss, and one random infectious disease. -->
   <BiosculpterPod.comps.CompBiosculpterPod_MedicCycle.description>Chữa lành tất cả các vết thương mới, tình trạng mất máu và một bệnh truyền nhiễm ngẫu nhiên.</BiosculpterPod.comps.CompBiosculpterPod_MedicCycle.description>
   <!-- EN: bioregeneration -->
-  <BiosculpterPod.comps.CompBiosculpterPod_RegenerationCycle.label>tái tạo sinh học</BiosculpterPod.comps.CompBiosculpterPod_RegenerationCycle.label>
+  <BiosculpterPod.comps.CompBiosculpterPod_RegenerationCycle.label>tái sinh sinh học</BiosculpterPod.comps.CompBiosculpterPod_RegenerationCycle.label>
   <!-- EN: Heal all fresh wounds, heal one random permanent injury, and restore small missing body parts like fingers and toes. -->
   <BiosculpterPod.comps.CompBiosculpterPod_RegenerationCycle.description>Chữa lành tất cả các vết thương mới, chữa lành một thương tật vĩnh viễn ngẫu nhiên và khôi phục các bộ phận cơ thể nhỏ bị mất như ngón tay và ngón chân.</BiosculpterPod.comps.CompBiosculpterPod_RegenerationCycle.description>
   <!-- EN: age reversal -->

@@ -249,7 +249,7 @@
     <li>intro->Đấng [deity0_type], [deity0_name], đã tỏ lộ chân thân của [deity0_objective] trước dân chúng [place_name] để họ thấu hiểu [memeConcept] và dẫn lối cho họ.</li>
     <li>intro->[deity0_name] đã dẫn dắt nhân loại đến [place_name] và giúp họ an cư lạc nghiệp tại đó.</li>
     <li>intro->Trên vùng [place_summary] [place_name], mỗi dịp [ritualName], dân chúng đều tìm đến [altarName] tại [altarRoomLabel] của [deity0_name] và cầu nguyện với [memeConcept] khắc ghi trong tim.</li>
-    <li>conflict->Một [foeLeader] trỗi dậy và đe dọa tiêu diệt chính [deity0_name] — bản thân [deity0_objective] — bằng thứ vũ khí [place_massWeapon].</li>
+    <li>conflict->Một [foeLeader] trỗi dậy và đe dọa tiêu diệt đích thân [deity0_name] — tức chính [deity0_objective] — bằng thứ vũ khí [place_massWeapon].</li>
     <li>conflict->Một [foeLeader] độc ác cùng đội quân [foeSoldiers] [foeLeader_possessive] đã bắt các tín đồ thờ phụng [deity0_name] làm nô lệ.</li>
     <li>conflict->Rồi [foeLeader] kéo đến. Đội quân [foeSoldiers] [foeLeader_possessive] đã sát hại nhiều tín đồ của [deity0_name] bằng [place_personalWeapon].</li>
     <li>conflict->Một toán [foeSoldiers] nổi lên dưới trướng một [foeLeader] tàn bạo. Chúng vây hãm [memberNamePlural] trong một [place_community] duy nhất.</li>

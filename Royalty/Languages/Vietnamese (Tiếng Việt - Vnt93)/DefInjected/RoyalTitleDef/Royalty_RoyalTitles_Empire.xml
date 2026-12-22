@@ -9,6 +9,8 @@
   <Baron.label>nam tước</Baron.label>
   <!-- EN: The title of baron is the lowest of the psychic lords who can act as a semi-independent ruler. Most barons are subordinate to a higher lord. The baron is obliged to provide both personal service as a warrior or advisor, and economic support like money and troops.\n\nIn the Empire, a baron will typically own a city sector, mining colony, or similar outfit. At wartime, a baron may captain a capital ship in name, or control a regiment of soldiers. -->
   <Baron.description>Tước vị nam tước là cấp bậc thấp nhất trong hàng ngũ các lãnh chúa tâm linh có quyền cai trị bán tự chủ. Phần lớn nam tước đều phụ thuộc vào một lãnh chúa cấp cao hơn. Nam tước có nghĩa vụ vừa phải đích thân phục vụ với tư cách chiến binh hoặc cố vấn, vừa phải đóng góp hỗ trợ kinh tế như tiền bạc và binh lực.\n\nTrong Đế Chế, một nam tước thường sở hữu một phân khu đô thị, thuộc địa khai mỏ hoặc cơ sở tương tự. Vào thời chiến, một nam tước có thể giữ chức hạm trưởng trên danh nghĩa của một chiến hạm chủ lực, hoặc chỉ huy một trung đoàn binh sĩ.</Baron.description>
+  <!-- EN: baroness -->
+  <Baron.labelFemale>nữ tước</Baron.labelFemale>
   
   <!-- EN: consul -->
   <Consul.label>quan chấp chính</Consul.label>
@@ -18,7 +20,7 @@
   <!-- EN: archon -->
   <Count.label>đại chấp chính tinh hệ</Count.label>
   <!-- EN: The title of archon is middle rank among the independent members of the psychic cult.\n\nIn peacetime, an archon may rule to a city or colony. A successful archon might have a small personal fleet, possibly including capital ships. -->
-  <Count.description>Tước vị đại chấp chính tinh hệ là cấp bậc trung lưu trong hàng ngũ các thành viên tự chủ của giáo đoàn tâm linh.\n\nVào thời bình, một đại chấp chính tinh hệ có thể cai quản một thành phố hoặc khu thuộc địa. Một đại chấp chính tinh hệ thành đạt có thể sở hữu một hạm đội tư nhân nhỏ, thậm chí bao gồm cả chiến hạm chủ lực.</Count.description>
+  <Count.description>Tước vị đại chấp chính tinh hệ là cấp bậc tầm trung trong hàng ngũ các thành viên tự chủ của giáo đoàn tâm linh.\n\nVào thời bình, một đại chấp chính tinh hệ có thể cai quản một thành phố hoặc khu thuộc địa. Một đại chấp chính tinh hệ thành đạt có thể sở hữu một hạm đội tư nhân nhỏ, thậm chí bao gồm cả chiến hạm chủ lực.</Count.description>
   
   <!-- EN: dominus -->
   <Duke.label>đại tổng trấn</Duke.label>
@@ -41,6 +43,8 @@
   <Knight.label>hiệp sĩ đế chế</Knight.label>
   <!-- EN: The title of knight is held by agents of the psychic cult who have fully passed their training, but who have not ascended to higher leadership roles. Many knights never advance further, and spend their lives as respected warriors, advisors, or commanders.\n\nIn war, some knights lead troop companies and assault squadrons, while psychic-focused knights engage in espionage, sabotage, and battlefield psychic combat. -->
   <Knight.description>Tước vị hiệp sĩ đế chế do những đặc vụ của giáo đoàn tâm linh nắm giữ sau khi đã hoàn tất đầy đủ khóa huấn luyện, nhưng chưa thăng lên các vai trò lãnh đạo cao hơn. Nhiều hiệp sĩ đế chế không bao giờ thăng tiến thêm nữa, và dành cả đời làm những chiến binh, cố vấn hoặc chỉ huy được kính trọng.\n\nTrong chiến tranh, một số hiệp sĩ đế chế chỉ huy các đại đội bộ binh và phi đội xung kích, trong khi những hiệp sĩ chuyên sâu về tâm linh tham gia hoạt động gián điệp, phá hoại và tác chiến tâm linh trên chiến trường.</Knight.description>
+  <!-- EN: dame -->
+  <Knight.labelFemale>nữ hiệp sĩ đế chế</Knight.labelFemale>
   
   <!-- EN: praetor -->
   <Praetor.label>thống đốc đế chế</Praetor.label>

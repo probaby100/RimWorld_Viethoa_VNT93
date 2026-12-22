@@ -144,7 +144,7 @@
     <li>baby->đứa bé</li>
     <li>circumstance_phrase->[CHILD_nameFull], đứa bé còn dính đầy máu và đang cất tiếng khóc</li>
     <li>circumstance_phrase->[CHILD_nameFull], đứa bé đang tỏa ra ánh sáng màu [Color] dịu nhẹ</li>
-    <li>circumstance_phrase->[CHILD_nameFull], đứa bé đã cố tự kéo lấy bản thân [CHILD_objective] bò đi xung quanh</li>
+    <li>circumstance_phrase->[CHILD_nameFull], đứa bé đã cố rướn người [CHILD_objective] bò trườn xung quanh</li>
     <li>circumstance_phrase->[CHILD_nameFull], đứa bé đang đưa mắt nhìn quanh với vẻ mặt thanh thản lạ kỳ</li>
     <li>desc_sentence->[Quantity_adjphrase] [Animal] đang ngủ say bình yên gần đó.</li>
     <li>desc_sentence->[Quantity_adjphrase] [PersonJob] đang hướng mắt chiêm ngưỡng cảnh tượng này.</li>

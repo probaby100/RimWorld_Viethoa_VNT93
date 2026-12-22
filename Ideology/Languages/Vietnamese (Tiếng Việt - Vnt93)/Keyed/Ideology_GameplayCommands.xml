@@ -27,7 +27,7 @@
   <!-- EN: Select connected tree -->
   <CommandSelectConnectedTree>Chọn cây đã kết nối</CommandSelectConnectedTree>
   <!-- EN: Create healing pod -->
-  <CommandHealInHealingPod>Tạo kén chữa lành</CommandHealInHealingPod>
+  <CommandHealInHealingPod>Tạo kén hồi phục</CommandHealInHealingPod>
   <!-- EN: If this creature is injured, it will return to its connected Gauranlen tree and enter a woody healing pod. After {DAYS} days, the dryad will emerge with its wounds healed. -->
-  <CommandHealInHealingPodDesc>Nếu sinh vật này bị thương, nó sẽ quay về cây cộng sinh Gauranlen đang kết nối và chui vào một kén chữa lành bằng gỗ. Sau {DAYS} ngày, Dryad sẽ chui ra với các vết thương đã lành hẳn.</CommandHealInHealingPodDesc>
+  <CommandHealInHealingPodDesc>Nếu sinh vật này bị thương, nó sẽ quay về cây cộng sinh Gauranlen đang kết nối và chui vào một kén hồi phục bằng gỗ. Sau {DAYS} ngày, Dryad sẽ chui ra với các vết thương đã lành hẳn.</CommandHealInHealingPodDesc>
 </LanguageData>

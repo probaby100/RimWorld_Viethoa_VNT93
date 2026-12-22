@@ -3,6 +3,6 @@
 <!-- EN: mechanitor ship (crashing) -->
   <ShuttleCrashing_Mechanitor.label>phi thuyền của người điều khiển robot cơ giới (đang lao xuống)</ShuttleCrashing_Mechanitor.label>
   <!-- EN: A short-range ship used by a mechanitor to transport mechs for low-orbit or planetary travel. -->
-  <ShuttleCrashing_Mechanitor.description>Một con tàu tầm ngắn được người điều khiển robot cơ giới sử dụng để vận chuyển robot cơ giới cho các chuyến du hành quỹ đạo tầm thấp hoặc liên hành tinh.</ShuttleCrashing_Mechanitor.description>
+  <ShuttleCrashing_Mechanitor.description>Một con tàu tầm ngắn được người điều khiển robot cơ giới sử dụng để vận chuyển đội hình cơ giới trong các chuyến di chuyển trên quỹ đạo tầm thấp hoặc trong phạm vi hành tinh.</ShuttleCrashing_Mechanitor.description>
   
 </LanguageData>

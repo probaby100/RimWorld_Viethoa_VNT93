@@ -69,7 +69,7 @@
   <!-- EN: crashed mechanitor ship -->
   <ShuttleCrashed_Exitable_Mechanitor.label>phi thuyền của người điều khiển robot cơ giới gặp nạn</ShuttleCrashed_Exitable_Mechanitor.label>
   <!-- EN: A short-range ship used by a mechanitor to transport mechs for low-orbit or planetary travel. -->
-  <ShuttleCrashed_Exitable_Mechanitor.description>Một con tàu tầm ngắn được người điều khiển robot cơ giới sử dụng để vận chuyển robot cơ giới cho các chuyến du hành quỹ đạo tầm thấp hoặc liên hành tinh.</ShuttleCrashed_Exitable_Mechanitor.description>
+  <ShuttleCrashed_Exitable_Mechanitor.description>Một con tàu tầm ngắn được người điều khiển robot cơ giới sử dụng để vận chuyển đội hình cơ giới trong các chuyến di chuyển trên quỹ đạo tầm thấp hoặc trong phạm vi hành tinh.</ShuttleCrashed_Exitable_Mechanitor.description>
   
   <!-- EN: toxifier generator -->
   <ToxifierGenerator.label>máy phát điện xả độc</ToxifierGenerator.label>

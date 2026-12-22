@@ -3,7 +3,7 @@
 <!-- EN: atmospheric heater -->
   <AtmosphericHeater.label>máy sưởi khí quyển</AtmosphericHeater.label>
   <!-- EN: A thermal projection device powered by scavenged shards of dark archotechnology. The device burns bioferrite to agitate gas molecules in the atmosphere, raising the local outdoor temperature. The building itself also produces huge amounts of waste heat. -->
-  <AtmosphericHeater.description>Một thiết bị phát nhiệt vận hành bằng những mảnh vỡ thu nhặt được của công nghệ Archotech hắc ám. Thiết bị đốt sắt sinh học để kích động các phân tử khí trong bầu khí quyển, làm tăng nhiệt độ ngoài trời tại địa phương. Bản thân công trình này cũng tỏa ra một lượng nhiệt thải khổng lồ.</AtmosphericHeater.description>
+  <AtmosphericHeater.description>Một thiết bị phát nhiệt vận hành bằng những mảnh vỡ hắc ám thu nhặt được của công nghệ Archotech. Thiết bị đốt sắt sinh học để kích động các phân tử khí trong bầu khí quyển, làm tăng nhiệt độ ngoài trời tại địa phương. Bản thân công trình này cũng tỏa ra một lượng nhiệt thải khổng lồ.</AtmosphericHeater.description>
   <!-- EN: Target outdoor temperature -->
   <AtmosphericHeater.comps.Comp_AtmosphericHeater.inspectString>Nhiệt độ ngoài trời mục tiêu</AtmosphericHeater.comps.Comp_AtmosphericHeater.inspectString>
 
@@ -83,7 +83,7 @@
   <!-- EN: frenzy inducer -->
   <FrenzyInducer.label>máy kích động cuồng nhiệt</FrenzyInducer.label>
   <!-- EN: A scavenged archotech shard mounted in an electrical stimulation frame. The device creates a frenzied psychic vibration in the local area which stimulates everyone nearby to move and work faster. However, any mental breaks they have are guaranteed to be violent. -->
-  <FrenzyInducer.description>Một mảnh vỡ Archotech thu nhặt được lắp trong khung kích thích điện. Thiết bị tạo ra dao động tâm linh cuồng nhiệt trong khu vực lân cận, kích thích mọi người ở gần di chuyển và làm việc nhanh hơn. Tuy nhiên, bất kỳ cơn suy sụp tinh thần nào xảy ra với họ chắc chắn sẽ mang tính bạo lực.</FrenzyInducer.description>
+  <FrenzyInducer.description>Một mảnh vỡ hắc ám Archotech thu nhặt được lắp trong khung kích thích điện. Thiết bị tạo ra dao động tâm linh cuồng nhiệt trong khu vực lân cận, kích thích mọi người ở gần di chuyển và làm việc nhanh hơn. Tuy nhiên, bất kỳ cơn suy sụp tinh thần nào xảy ra với họ chắc chắn sẽ mang tính bạo lực.</FrenzyInducer.description>
 
   <!-- EN: gray box -->
   <GrayBox.label>hộp xám</GrayBox.label>
@@ -151,7 +151,7 @@
   <!-- EN: noctolith -->
   <Noctolith.label>trụ đá bóng đêm</Noctolith.label>
   <!-- EN: A twisted pillar of jagged blade-like structures made of dark, oily metal. It pulses with energy, powered by dark archotechnology at its core.\n\nIf you destroy the pillar, you can recover a shard of dark archotech. -->
-  <Noctolith.description>Một cột trụ xoắn vặn cấu thành từ những kết cấu sắc nhọn như lưỡi đao làm bằng kim loại tối màu bóng dầu. Nó phát xung năng lượng, vận hành bằng công nghệ Archotech hắc ám bên trong lõi.\n\nNếu bạn phá hủy cột trụ này, bạn có thể thu hồi một mảnh Archotech hắc ám.</Noctolith.description>
+  <Noctolith.description>Một cột trụ xoắn vặn cấu thành từ những kết cấu sắc nhọn như lưỡi đao làm bằng kim loại tối màu bóng dầu. Nó phát xung năng lượng, vận hành bằng công nghệ Archotech hắc ám bên trong lõi.\n\nNếu bạn phá hủy cột trụ này, bạn có thể thu hồi một mảnh vỡ hắc ám Archotech.</Noctolith.description>
   <!-- EN: Contains: Unknown\nDestroy noctoliths to end the unnatural darkness. -->
   <Noctolith.comps.CompInspectString.inspectString>Chứa: Không rõ\nHãy phá hủy các trụ đá bóng đêm để chấm dứt bóng tối dị thường.</Noctolith.comps.CompInspectString.inspectString>
 
@@ -190,7 +190,7 @@
 <!-- EN: proximity detector -->
   <ProximityDetector.label>cảm biến phát hiện tiếp cận</ProximityDetector.label>
   <!-- EN: A scanner capable of detecting invisible creatures. The device raises an alarm when it detects the presence of psychically invisible biosignatures within its radius. -->
-  <ProximityDetector.description>Một máy quét có khả năng phát hiện các sinh vật tàng hình. Thiết bị sẽ phát báo động khi phát hiện sự hiện diện của các dấu ấn sinh học tàng hình tâm linh trong bán kính hoạt động của nó.</ProximityDetector.description>
+  <ProximityDetector.description>Một máy quét có khả năng phát hiện các sinh vật tàng hình. Thiết bị sẽ phát báo động khi phát hiện sự hiện diện của các dấu hiệu sinh học tàng hình tâm linh trong bán kính hoạt động của nó.</ProximityDetector.description>
 
   <!-- EN: sand cube sculpture -->
   <SandCubeSculpture.label>tượng khối lập phương bằng cát</SandCubeSculpture.label>
@@ -208,14 +208,14 @@
   <SecurityDoor.description>Một cánh cửa được gia cố hạng nặng. Nó đóng mở chậm và cần điện năng, nhưng lại cực kỳ kiên cố. Đây là lựa chọn tuyệt vời nếu bạn muốn ngăn thứ gì đó nguy hiểm ở bên ngoài - hoặc nhốt chặt nó ở bên trong. Cánh cửa đòi hỏi phải có tường ở hai bên để hoạt động.</SecurityDoor.description>
 
   <!-- EN: shard inhibitor -->
-  <ShardInhibitor.label>bộ ức chế mảnh vỡ</ShardInhibitor.label>
+  <ShardInhibitor.label>bộ ức chế mảnh vỡ hắc ám</ShardInhibitor.label>
   <!-- EN: A shard of dark archotechnology that resonates with psychic energy, increasing the containment strength of any holding platform or spot within its radius.\n\nThe effect does not stack. -->
-  <ShardInhibitor.description>Một mảnh vỡ của công nghệ Archotech hắc ám cộng hưởng với năng lượng tâm linh, giúp tăng độ kiên cố giam giữ của bất kỳ bệ giam giữ thực thể hay điểm giam giữ tạm nào nằm trong bán kính ảnh hưởng của nó.\n\nHiệu ứng này không cộng dồn.</ShardInhibitor.description>
+  <ShardInhibitor.description>Một mảnh vỡ hắc ám của công nghệ Archotech cộng hưởng với năng lượng tâm linh, giúp tăng độ kiên cố giam giữ của bất kỳ bệ giam giữ thực thể hay điểm giam giữ tạm nào nằm trong bán kính ảnh hưởng của nó.\n\nHiệu ứng này không cộng dồn.</ShardInhibitor.description>
 
   <!-- EN: sleep suppressor -->
   <SleepSuppressor.label>máy ức chế giấc ngủ</SleepSuppressor.label>
   <!-- EN: A scavenged archotech shard mounted in an electrical control frame. The device creates a psychic pulsation in the local area which alters the brain chemistry of those nearby, halting the buildup of fatigue toxins and removing the need for sleep. However, it also irritates anyone nearby. -->
-  <SleepSuppressor.description>Một mảnh vỡ Archotech thu nhặt được lắp trong khung điều khiển điện tử. Thiết bị tạo ra xung động tâm linh trong khu vực lân cận, làm thay đổi hóa chất não bộ của những người ở gần, ngăn chặn sự tích tụ độc tố gây mệt mỏi và loại bỏ nhu cầu ngủ. Tuy nhiên, nó cũng gây khó chịu cho bất kỳ ai ở gần.</SleepSuppressor.description>
+  <SleepSuppressor.description>Một mảnh vỡ hắc ám Archotech thu nhặt được lắp trong khung điều khiển điện tử. Thiết bị tạo ra xung động tâm linh trong khu vực lân cận, làm thay đổi hóa chất não bộ của những người ở gần, ngăn chặn sự tích tụ độc tố gây mệt mỏi và loại bỏ nhu cầu ngủ. Tuy nhiên, nó cũng gây khó chịu cho bất kỳ ai ở gần.</SleepSuppressor.description>
 
   <!-- EN: stone cube sculpture -->
   <StoneCubeSculpture.label>tượng khối lập phương bằng đá</StoneCubeSculpture.label>

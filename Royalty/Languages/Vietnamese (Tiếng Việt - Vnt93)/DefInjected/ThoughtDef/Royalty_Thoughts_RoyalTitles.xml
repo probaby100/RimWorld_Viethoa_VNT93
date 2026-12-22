@@ -21,7 +21,7 @@
   <TitleApparelRequirementNotMet.stages.want_specific_apparel.description>{TITLE_indefinite} như tôi phải được khoác lên mình trang phục tương xứng với địa vị:\n\n{0}</TitleApparelRequirementNotMet.stages.want_specific_apparel.description>
   
   <!-- EN: undignified bedroom -->
-  <TitleBedroomRequirementsNotMet.stages.undignified_bedroom.label>phòng ngủ thiếu tôn nghiêm</TitleBedroomRequirementsNotMet.stages.undignified_bedroom.label>
+  <TitleBedroomRequirementsNotMet.stages.undignified_bedroom.label>phòng ngủ thiếu trang trọng</TitleBedroomRequirementsNotMet.stages.undignified_bedroom.label>
   <!-- EN: {TITLE_indefinite} like myself deserves a bedroom that meets these requirements:\n\n{0} -->
   <TitleBedroomRequirementsNotMet.stages.undignified_bedroom.description>{TITLE_indefinite} như tôi xứng đáng có một phòng ngủ đáp ứng những yêu cầu sau:\n\n{0}</TitleBedroomRequirementsNotMet.stages.undignified_bedroom.description>
   
@@ -36,7 +36,7 @@
   <TitleNoThroneRoom.stages.no_throne_room.description>Là quý tộc mà không có phòng ngai vàng thì ra thể thống gì?</TitleNoThroneRoom.stages.no_throne_room.description>
   
   <!-- EN: undignified throneroom -->
-  <TitleThroneroomRequirementsNotMet.stages.undignified_throneroom.label>phòng ngai vàng thiếu tôn nghiêm</TitleThroneroomRequirementsNotMet.stages.undignified_throneroom.label>
+  <TitleThroneroomRequirementsNotMet.stages.undignified_throneroom.label>phòng ngai vàng thiếu trang trọng</TitleThroneroomRequirementsNotMet.stages.undignified_throneroom.label>
   <!-- EN: I am {TITLE_indefinite} and I should have these items in my throneroom:\n\n{0} -->
   <TitleThroneroomRequirementsNotMet.stages.undignified_throneroom.description>Tôi là {TITLE_indefinite} và tôi phải có những vật phẩm sau trong phòng ngai vàng của mình:\n\n{0}</TitleThroneroomRequirementsNotMet.stages.undignified_throneroom.description>
   

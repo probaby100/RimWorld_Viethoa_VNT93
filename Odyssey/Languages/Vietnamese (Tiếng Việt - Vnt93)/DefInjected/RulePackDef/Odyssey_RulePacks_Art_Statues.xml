@@ -231,19 +231,19 @@
     <li>statueFaceDesc->[SUBJECT_indefinite] có [facialFeature].</li>
     <li>statueFaceDesc->Bức tượng có [facialFeature].</li>
     <li>statueFaceDesc->Đáng chú ý là bức tượng có [facialFeature].</li>
-    <li>facialLook->niềm vui chân thực</li>
-    <li>facialLook->nỗi kinh hoàng tột độ</li>
-    <li>facialLook->sự ngây ngất tột độ</li>
-    <li>facialLook->niềm hạnh phúc thuần khiết</li>
-    <li>facialLook->sự bàng hoàng và ngượng ngùng</li>
-    <li>facialLook->nét thích thú</li>
-    <li>facialLook->nỗi đau buồn khôn xiết</li>
-    <li>facialLook->sự trầm tư sâu lắng</li>
-    <li>facialLook->vẻ bối rối</li>
-    <li>facialLook->niềm tự hào và mãn nguyện</li>
-    <li>facialLook->sự hóm hỉnh</li>
-    <li>facialLook->vẻ ghê tởm</li>
-    <li>facialLook->thái độ thách thức</li>
+    <li>facialLook->vui sướng chân thực</li>
+    <li>facialLook->kinh hoàng tột độ</li>
+    <li>facialLook->ngây ngất tột độ</li>
+    <li>facialLook->hạnh phúc thuần khiết</li>
+    <li>facialLook->bàng hoàng và ngượng ngùng</li>
+    <li>facialLook->thích thú</li>
+    <li>facialLook->đau buồn khôn xiết</li>
+    <li>facialLook->trầm tư sâu lắng</li>
+    <li>facialLook->bối rối</li>
+    <li>facialLook->tự hào và mãn nguyện</li>
+    <li>facialLook->hóm hỉnh</li>
+    <li>facialLook->ghê tởm</li>
+    <li>facialLook->thách thức</li>
     <li>facialFeature->một nụ cười nhếch mép tinh nghịch</li>
     <li>facialFeature->đôi lông mày cau lại</li>
     <li>facialFeature->một bên lông mày nhướn cao như đang chất vấn nghệ sĩ</li>
@@ -412,16 +412,16 @@
     <li>r_statue_name->[SUBJECT_indefinite] [statueAdj]</li>
     <li>r_statue_name->[SUBJECT_indefinite], kẻ [statueAdj]</li>
     <li>r_statue_name->[subjectNoun] [statueAdj]</li>
-    <li>r_statue_name->Tượng [subjectNoun] [statueAdj]</li>
+    <li>r_statue_name->[subjectNoun] [statueAdj]</li>
     <li>r_statue_name->Hình tượng của [statueIdea]</li>
     <li>r_statue_name->[statueIdea] và [subjectNoun]</li>
     <li>r_statue_name->[subjectNoun] của [SUBJECT_indefinite]</li>
     <li>r_statue_name->[SUBJECT_indefinite] - [subjectNoun]</li>
-    <li>r_statue_name->Bức tượng [subjectNoun]</li>
+    <li>r_statue_name->[subjectNoun]</li>
     <li>r_statue_name->[subjectNoun] của [statueIdea]</li>
     <li>r_statue_name->[SUBJECT_indefinite] và [talktopicheavyfile]</li>
     <li>statueAdj(p=5)->[AdjectiveAny]</li>
-    <li>statueAdj->được chạm khắc</li>
+    <li>statueAdj->được đục đẽo</li>
     <li>statueAdj->tĩnh lặng</li>
     <li>statueAdj->vĩnh cửu</li>
     <li>statueAdj->hoàn mỹ</li>
@@ -456,7 +456,7 @@
     <li>subjectNoun->Người Trầm Tư</li>
     <li>subjectNoun->Hình Dạng</li>
     <li>subjectNoun->Thiên Sứ</li>
-    <li>subjectNoun->Bức Tượng</li>
+    <li>subjectNoun->Pho Tượng</li>
     <li>subjectNoun->Ảo Ảnh</li>
     <li>statueIdea(p=3)->[ConceptPositive]</li>
     <li>statueIdea(p=3)->[ConceptBadass]</li>

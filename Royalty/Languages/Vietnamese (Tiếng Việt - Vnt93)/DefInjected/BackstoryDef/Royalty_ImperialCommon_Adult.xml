@@ -95,14 +95,14 @@
   <MenagerieKeeper1.titleShort>chăm vườn thú</MenagerieKeeper1.titleShort>
   
   <!-- EN: [PAWN_nameDef] crafted watches, medals, machined jewelry and other complex curios for royal patrons. -->
-  <OrnamentMaker56.description>[PAWN_nameDef] chế tác đồng hồ, huy chương, trang sức gia công tinh xảo và nhiều cổ vật cầu kỳ khác cho các vị bảo trợ hoàng gia.</OrnamentMaker56.description>
+  <OrnamentMaker56.description>[PAWN_nameDef] chế tác đồng hồ, huy chương, trang sức gia công tinh xảo và nhiều món đồ mỹ nghệ cầu kỳ khác cho các vị bảo trợ hoàng gia.</OrnamentMaker56.description>
   <!-- EN: ornament maker -->
   <OrnamentMaker56.title>thợ kim hoàn</OrnamentMaker56.title>
   <!-- EN: ornamenter -->
   <OrnamentMaker56.titleShort>kim hoàn</OrnamentMaker56.titleShort>
   
   <!-- EN: [PAWN_nameDef] was a mining engineer for a major planetary mining corporation. [PAWN_pronoun] work kept [PAWN_objective] underground for weeks at a time, and [PAWN_pronoun] grew to appreciate the darkness. -->
-  <PlanetaryMiner64.description>[PAWN_nameDef] từng là kỹ sư khai mỏ cho một tập đoàn khai khoáng cấp hành tinh lớn. Trong công việc ấy, [PAWN_pronoun] buộc phải chôn chân [PAWN_objective] dưới lòng đất suốt nhiều tuần liền, và dần dà [PAWN_pronoun] lại sinh lòng yêu thích bóng tối.</PlanetaryMiner64.description>
+  <PlanetaryMiner64.description>[PAWN_nameDef] từng là kỹ sư khai mỏ cho một tập đoàn khai khoáng cấp hành tinh lớn. Công việc của [PAWN_pronoun] buộc [PAWN_objective] phải ở dưới lòng đất suốt nhiều tuần liền, và dần dà [PAWN_pronoun] lại sinh lòng yêu thích bóng tối.</PlanetaryMiner64.description>
   <!-- EN: planetary miner -->
   <PlanetaryMiner64.title>thợ mỏ hành tinh</PlanetaryMiner64.title>
   <!-- EN: miner -->

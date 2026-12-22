@@ -1,9 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <LanguageData>
 <!-- EN: animals learning factor -->
-  <AnimalsLearningFactor.label>hệ số học kỹ năng động vật</AnimalsLearningFactor.label>
+  <AnimalsLearningFactor.label>hệ số học kỹ năng chăn nuôi</AnimalsLearningFactor.label>
   <!-- EN: A multiplier on the learning rate for animals skill. -->
-  <AnimalsLearningFactor.description>Hệ số nhân lên tốc độ học kỹ năng động vật.</AnimalsLearningFactor.description>
+  <AnimalsLearningFactor.description>Hệ số nhân lên tốc độ học kỹ năng Chăn Nuôi.</AnimalsLearningFactor.description>
   
   <!-- EN: bed hunger rate multiplier -->
   <BedHungerRateFactor.label>hệ số tốc độ đói trên giường</BedHungerRateFactor.label>
@@ -26,7 +26,7 @@
   <!-- EN: min comfortable temperature -->
   <ComfyTemperatureMin.label>nhiệt độ dễ chịu tối thiểu</ComfyTemperatureMin.label>
   <!-- EN: Below this temperature, characters will be unhappy.\n\nSignificantly below this temperature, they will develop hypothermia and frostbite and eventually die. -->
-  <ComfyTemperatureMin.description>Dưới mức nhiệt độ này, nhân vật sẽ cảm thấy khó chịu.\n\nNếu thấp hơn đáng kể so với mức này, họ sẽ bị hạ thân nhiệt, tê cóng và cuối cùng sẽ chết.</ComfyTemperatureMin.description>
+  <ComfyTemperatureMin.description>Dưới mức nhiệt độ này, nhân vật sẽ cảm thấy khó chịu.\n\nNếu thấp hơn đáng kể so với mức này, họ sẽ bị hạ thân nhiệt, bỏng lạnh và cuối cùng sẽ chết.</ComfyTemperatureMin.description>
   
   <!-- EN: crawl speed -->
   <CrawlSpeed.label>tốc độ bò</CrawlSpeed.label>
@@ -125,7 +125,7 @@
   <!-- EN: minimum handling skill -->
   <MinimumHandlingSkill.label>kỹ năng thuần hóa tối thiểu</MinimumHandlingSkill.label>
   <!-- EN: This creature cannot be tamed, trained, or commanded by anyone with less than this skill in animals. -->
-  <MinimumHandlingSkill.description>Sinh vật này không thể bị thuần hóa, huấn luyện hay ra lệnh bởi bất kỳ ai có kỹ năng Động vật thấp hơn mức này.</MinimumHandlingSkill.description>
+  <MinimumHandlingSkill.description>Không ai có kỹ năng Chăn Nuôi thấp hơn mức này có thể thuần hóa, huấn luyện hay ra lệnh cho sinh vật này.</MinimumHandlingSkill.description>
   
   <!-- EN: move speed -->
   <MoveSpeed.label>tốc độ di chuyển</MoveSpeed.label>
@@ -152,9 +152,9 @@
   <PsychicEntropyRecoveryRate.formatString>{0}/giây</PsychicEntropyRecoveryRate.formatString>
   
   <!-- EN: psychic sensitivity -->
-  <PsychicSensitivity.label>độ nhạy cảm tâm linh</PsychicSensitivity.label>
+  <PsychicSensitivity.label>độ nhạy tâm linh</PsychicSensitivity.label>
   <!-- EN: More sensitive people suffer more from negative psychic effects, and benefit more from positive ones. Higher psychic sensitivity also increases neural heat limit. -->
-  <PsychicSensitivity.description>Người càng nhạy cảm càng chịu tác động nặng nề hơn từ các hiệu ứng tâm linh tiêu cực, và hưởng lợi nhiều hơn từ các hiệu ứng tích cực. Độ nhạy cảm tâm linh cao hơn cũng làm tăng giới hạn nhiệt thần kinh.</PsychicSensitivity.description>
+  <PsychicSensitivity.description>Người càng nhạy cảm càng chịu tác động nặng nề hơn từ các hiệu ứng tâm linh tiêu cực, và hưởng lợi nhiều hơn từ các hiệu ứng tích cực. Độ nhạy tâm linh cao hơn cũng làm tăng giới hạn nhiệt thần kinh.</PsychicSensitivity.description>
   
   <!-- EN: sleep fall rate -->
   <RestFallRateFactor.label>tốc độ giảm nhu cầu ngủ</RestFallRateFactor.label>

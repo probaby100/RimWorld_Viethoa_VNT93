@@ -68,7 +68,7 @@
   <Execution_Required.comps.7.eventLabel>đã hành quyết ai đó</Execution_Required.comps.7.eventLabel>
 
   <!-- EN: respected if guilty -->
-  <Execution_RespectedIfGuilty.label>được kính trọng nếu có tội</Execution_RespectedIfGuilty.label>
+  <Execution_RespectedIfGuilty.label>được đề cao nếu có tội</Execution_RespectedIfGuilty.label>
   <!-- EN: Executing prisoners is acceptable. If the prisoner is guilty, it is cause for great happiness. -->
   <Execution_RespectedIfGuilty.description>Việc hành quyết tù nhân là có thể chấp nhận được. Nếu tù nhân có tội, đó là lý do để vô cùng vui sướng.</Execution_RespectedIfGuilty.description>
   <!-- EN: executed someone -->

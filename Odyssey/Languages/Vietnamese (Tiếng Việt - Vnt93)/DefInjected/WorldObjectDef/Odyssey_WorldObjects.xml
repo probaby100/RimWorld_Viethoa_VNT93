@@ -8,12 +8,12 @@
   <!-- EN: basic asteroid -->
   <AsteroidBasic.label>tiểu hành tinh cơ bản</AsteroidBasic.label>
   <!-- EN: A vacstone asteroid that was towed into orbit around the planet as part of a mining operation long ago. Most of the valuable resources have been depleted from this asteroid.\n\nThis location can be reached using transport pods, shuttles, or a gravship. -->
-  <AsteroidBasic.description>Một tiểu hành tinh đá chân không từng được kéo vào quỹ đạo quanh hành tinh trong một chiến dịch khai thác mỏ từ rất lâu về trước. Phần lớn tài nguyên giá trị trên tiểu hành tinh này đều đã bị khai thác cạn kiệt.\n\nCó thể tiếp cận vị trí này bằng kén vận tải phóng đi, tàu con thoi hoặc tàu phản trọng lực.</AsteroidBasic.description>
+  <AsteroidBasic.description>Một tiểu hành tinh đá chân không từng được kéo vào quỹ đạo quanh hành tinh trong một chiến dịch khai thác mỏ từ rất lâu về trước. Phần lớn tài nguyên giá trị trên tiểu hành tinh này đều đã bị khai thác cạn kiệt.\n\nCó thể tiếp cận vị trí này bằng kén vận tải, tàu con thoi hoặc tàu phản trọng lực.</AsteroidBasic.description>
   
   <!-- EN: asteroid mining site -->
   <AsteroidMiningSite.label>điểm khai thác tiểu hành tinh</AsteroidMiningSite.label>
   <!-- EN: A vacstone asteroid that was towed into orbit around the planet as part of a mining operation long ago. This asteroid has only been partially mined.\n\nThis location can be reached using transport pods, shuttles, or a gravship. -->
-  <AsteroidMiningSite.description>Một tiểu hành tinh đá chân không từng được kéo vào quỹ đạo quanh hành tinh trong một chiến dịch khai thác mỏ từ rất lâu về trước. Tiểu hành tinh này mới chỉ được khai thác một phần.\n\nCó thể tiếp cận vị trí này bằng kén vận tải phóng đi, tàu con thoi hoặc tàu phản trọng lực.</AsteroidMiningSite.description>
+  <AsteroidMiningSite.description>Một tiểu hành tinh đá chân không từng được kéo vào quỹ đạo quanh hành tinh trong một chiến dịch khai thác mỏ từ rất lâu về trước. Tiểu hành tinh này mới chỉ được khai thác một phần.\n\nCó thể tiếp cận vị trí này bằng kén vận tải, tàu con thoi hoặc tàu phản trọng lực.</AsteroidMiningSite.description>
   
   <!-- EN: claimable site -->
   <ClaimableSite.label>địa điểm có thể tiếp quản</ClaimableSite.label>
@@ -42,7 +42,7 @@
   <!-- EN: orbital item stash -->
   <OrbitalItemStash.label>kho vật phẩm quỹ đạo</OrbitalItemStash.label>
   <!-- EN: A vacstone asteroid that was towed into orbit around the planet as part of a mining operation long ago. Most of the valuable resources have been depleted from this asteroid.\n\nThis location can be reached using transport pods, shuttles, or a gravship. -->
-  <OrbitalItemStash.description>Một tiểu hành tinh đá chân không từng được kéo vào quỹ đạo quanh hành tinh trong một chiến dịch khai thác mỏ từ rất lâu về trước. Phần lớn tài nguyên giá trị trên tiểu hành tinh này đều đã bị khai thác cạn kiệt.\n\nCó thể tiếp cận vị trí này bằng kén vận tải phóng đi, tàu con thoi hoặc tàu phản trọng lực.</OrbitalItemStash.description>
+  <OrbitalItemStash.description>Một tiểu hành tinh đá chân không từng được kéo vào quỹ đạo quanh hành tinh trong một chiến dịch khai thác mỏ từ rất lâu về trước. Phần lớn tài nguyên giá trị trên tiểu hành tinh này đều đã bị khai thác cạn kiệt.\n\nCó thể tiếp cận vị trí này bằng kén vận tải, tàu con thoi hoặc tàu phản trọng lực.</OrbitalItemStash.description>
   
   <!-- EN: passenger shuttle -->
   <PassengerShuttle.label>tàu con thoi chở khách</PassengerShuttle.label>
@@ -55,7 +55,7 @@
   <!-- EN: orbital settlement -->
   <SpaceSettlement.label>khu định cư quỹ đạo</SpaceSettlement.label>
   <!-- EN: An orbital platform controlled by another human faction. They won't appreciate visitors.\n\nThese platforms have long-range automatic weapon systems capable of destroying incoming ships. They can only safely be approached by a gravship with a signal jammer. -->
-  <SpaceSettlement.description>Một trạm nền tảng quỹ đạo do một phe con người khác kiểm soát. Họ sẽ không hoan nghênh người lạ ghé thăm.\n\nNhững trạm nền tảng này được trang bị hệ thống vũ khí tự động tầm xa đủ sức phá hủy các con tàu tiến lại gần. Chỉ có tàu phản trọng lực được lắp thiết bị gây nhiễu tín hiệu mới có thể tiếp cận an toàn.</SpaceSettlement.description>
+  <SpaceSettlement.description>Một trạm quỹ đạo do một phe con người khác kiểm soát. Họ sẽ không hoan nghênh người lạ ghé thăm.\n\nNhững trạm quỹ đạo này được trang bị hệ thống vũ khí tự động tầm xa đủ sức phá hủy các con tàu tiến lại gần. Chỉ có tàu phản trọng lực được lắp thiết bị gây nhiễu tín hiệu mới có thể tiếp cận an toàn.</SpaceSettlement.description>
   
   <!-- EN: space site -->
   <SpaceSite.label>địa điểm không gian</SpaceSite.label>

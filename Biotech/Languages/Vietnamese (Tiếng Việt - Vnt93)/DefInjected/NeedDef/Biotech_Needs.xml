@@ -6,14 +6,14 @@
   <Deathrest.description>Những người mang gen Ngủ Đông Hồi Huyết buộc phải Ngủ Đông Hồi Huyết sau mỗi vài ngày hoặc vài quý. Ngủ Đông Hồi Huyết có nghĩa là bước vào trạng thái hôn mê tái tạo kéo dài nhiều ngày, trong suốt thời gian đó người ngủ trông như đã chết.\n\nNhiều loại công trình đặc biệt có thể kết nối với người đang Ngủ Đông Hồi Huyết và mang lại cho họ các hiệu ứng có lợi khi tỉnh dậy.\n\nNhịn Ngủ Đông Hồi Huyết quá lâu sẽ gây ra tình trạng kiệt sức vì thiếu ngủ đông hồi huyết, làm suy giảm nghiêm trọng các năng lực thể chất của một người.</Deathrest.description>
   
   <!-- EN: kill satiety -->
-  <KillThirst.label>cơn khát giết chóc</KillThirst.label>
+  <KillThirst.label>độ thỏa mãn giết chóc</KillThirst.label>
   <!-- EN: Kill satiety fulfills a built-in desire to do violence at close range to human victims. If it isn't satiated, the person will become very unhappy. -->
   <KillThirst.description>Sự thỏa mãn cơn khát giết chóc đáp ứng khao khát bẩm sinh muốn gây bạo lực ở cự ly gần lên nạn nhân là con người. Nếu không được thỏa mãn, người đó sẽ trở nên rất bất mãn.</KillThirst.description>
   
   <!-- EN: learning -->
   <Learning.label>học tập</Learning.label>
   <!-- EN: Children need new lessons and experiences to grow up well, and will become unhappy without them.\n\nChildren will only do learning activities when their schedule is set to Recreation or Anything.\n\nActivities that fulfill a child's desire to learn include:\n{ACTIVITIES}\n\nA satisfied learning need helps children gain growth tiers faster, giving them more passions and choices during growth moments. -->
-  <Learning.description>Trẻ em cần những bài học và trải nghiệm mới để khôn lớn khỏe mạnh, và sẽ trở nên không vui nếu thiếu chúng.\n\nTrẻ em sẽ chỉ tham gia các hoạt động học tập khi lịch trình được đặt ở chế độ Giải Trí hoặc Bất Kỳ.\n\nCác hoạt động đáp ứng mong muốn học hỏi của trẻ bao gồm:\n{ACTIVITIES}\n\nNhu cầu học tập được thỏa mãn sẽ giúp trẻ tăng bậc phát triển nhanh hơn, mang lại nhiều đam mê và lựa chọn hơn trong các cột mốc phát triển.</Learning.description>
+  <Learning.description>Trẻ em cần những bài học và trải nghiệm mới để khôn lớn khỏe mạnh, và sẽ trở nên không vui nếu thiếu chúng.\n\nTrẻ em sẽ chỉ tham gia các hoạt động học tập khi lịch trình được đặt ở chế độ Giải trí hoặc Tùy ý.\n\nCác hoạt động đáp ứng mong muốn học hỏi của trẻ bao gồm:\n{ACTIVITIES}\n\nNhu cầu học tập được thỏa mãn sẽ giúp trẻ tăng bậc phát triển nhanh hơn, mang lại nhiều đam mê và lựa chọn hơn trong các cột mốc phát triển.</Learning.description>
   
   <!-- EN: energy -->
   <MechEnergy.label>năng lượng</MechEnergy.label>

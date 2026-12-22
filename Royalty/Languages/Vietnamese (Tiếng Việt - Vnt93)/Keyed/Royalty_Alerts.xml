@@ -26,7 +26,7 @@
   <RoyalNoAcceptableFoodDesc>Một người của bạn có tước vị hoàng gia với các yêu cầu riêng về ăn uống. Nhưng hiện không có loại thức ăn nào đáp ứng được những yêu cầu này.</RoyalNoAcceptableFoodDesc>
 
   <!-- EN: {0} days until requirement begins -->
-  <RoomRequirementGracePeriodDesc>Còn {0} ngày nữa trước khi yêu cầu bắt đầu áp dụng</RoomRequirementGracePeriodDesc>
+  <RoomRequirementGracePeriodDesc>{0} ngày nữa yêu cầu sẽ bắt đầu áp dụng</RoomRequirementGracePeriodDesc>
 
   <!-- EN: Throne not usable -->
   <ThroneroomInvalidConfiguration>Ngai vàng không sử dụng được</ThroneroomInvalidConfiguration>

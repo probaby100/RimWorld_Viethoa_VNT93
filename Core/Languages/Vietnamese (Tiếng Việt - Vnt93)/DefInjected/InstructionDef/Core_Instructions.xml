@@ -40,14 +40,14 @@
   <!-- EN: Please place a horseshoes pin somewhere near the room. -->
   <BuildHorseshoesPin.rejectInputMessage>Vui lòng đặt một cọc ném móng ngựa ở đâu đó gần căn phòng.</BuildHorseshoesPin.rejectInputMessage>
   <!-- EN: Your colonists need sources of recreation or they'll get sad over time.\n\nBuild a HORSESHOES pin outside, near the room. -->
-  <BuildHorseshoesPin.text>Dân thuộc địa của bạn cần các nguồn giải trí, nếu không họ sẽ dần trở nên buồn bã theo thời gian.\n\nHãy xây một cọc NÉM MÓNG NGỰA ở bên ngoài, gần căn phòng.</BuildHorseshoesPin.text>
+  <BuildHorseshoesPin.text>Dân thuộc địa của bạn cần các nguồn giải trí, nếu không họ sẽ dần trở nên buồn bã theo thời gian.\n\nHãy xây một CỌC NÉM MÓNG NGỰA ở bên ngoài, gần căn phòng.</BuildHorseshoesPin.text>
 
   <!-- EN: Build a door over one wall -->
   <BuildRoomDoor.onMapInstruction>Xây một cánh cửa trên một bức tường</BuildRoomDoor.onMapInstruction>
   <!-- EN: Please build a wooden door over one of your room walls. -->
   <BuildRoomDoor.rejectInputMessage>Vui lòng xây một cánh cửa gỗ lên một trong các bức tường phòng của bạn.</BuildRoomDoor.rejectInputMessage>
   <!-- EN: Now just place a DOOR over any one of the room walls.\n\nDOOR is right beside WALL in the ARCHITECT menu. -->
-  <BuildRoomDoor.text>Bây giờ chỉ cần đặt một CÁNH CỬA lên bất kỳ bức tường nào của căn phòng.\n\nCỬA nằm ngay bên cạnh TƯỜNG trong bảng chọn KIẾN TRÚC.</BuildRoomDoor.text>
+  <BuildRoomDoor.text>Bây giờ chỉ cần đặt một cánh CỬA lên bất kỳ bức tường nào của căn phòng.\n\nCỬA nằm ngay bên cạnh TƯỜNG trong bảng chọn KIẾN TRÚC.</BuildRoomDoor.text>
 
   <!-- EN: Build walls -->
   <BuildRoomWalls.onMapInstruction>Xây tường</BuildRoomWalls.onMapInstruction>
@@ -80,7 +80,7 @@
   <!-- EN: Please open the 'Work' tab and change some settings. -->
   <ChangeWorkSettings.rejectInputMessage>Vui lòng mở thẻ 'Công việc' và thay đổi một vài thiết lập.</ChangeWorkSettings.rejectInputMessage>
   <!-- EN: You can control who does what kinds of work using the checkboxes. Colonists will do tasks in order, from left to right.\n\nTry changing some settings now.\n\nBeware - Colonists always follow their work priorities, even if this makes them do dumb things! Setting up a smart work regime is an important skill in RimWorld. So set the work settings carefully, and review them often! -->
-  <ChangeWorkSettings.text>Bạn có thể kiểm soát ai làm loại công việc nào bằng các ô đánh dấu. Dân thuộc địa sẽ thực hiện các nhiệm vụ theo thứ tự từ trái sang phải.\n\nHãy thử thay đổi một vài thiết lập ngay bây giờ.\n\nCẩn thận — Dân thuộc địa luôn tuân thủ mức ưu tiên công việc của họ, ngay cả khi điều đó khiến họ làm những việc ngớ ngẩn! Xây dựng một chế độ phân công công việc thông minh là một kỹ năng quan trọng trong RimWorld. Vì vậy hãy thiết lập công việc cẩn thận và thường xuyên kiểm tra lại!</ChangeWorkSettings.text>
+  <ChangeWorkSettings.text>Bạn có thể kiểm soát ai làm loại công việc nào bằng các ô đánh dấu. Dân thuộc địa sẽ thực hiện các nhiệm vụ theo thứ tự từ trái sang phải.\n\nHãy thử thay đổi một vài thiết lập ngay bây giờ.\n\nCẩn thận — Dân thuộc địa luôn tuân thủ mức ưu tiên công việc của họ, ngay cả khi điều đó khiến họ làm những việc ngớ ngẩn! Xây dựng một chế độ sắp xếp công việc thông minh là một kỹ năng quan trọng trong RimWorld. Vì vậy hãy thiết lập công việc cẩn thận và thường xuyên kiểm tra lại!</ChangeWorkSettings.text>
 
   <!-- EN: Please choose a temperate forest (light green color) site with no landmarks, no mixed biomes, and no hills. -->
   <ChooseLandingSite.rejectInputMessage>Vui lòng chọn một vị trí rừng ôn đới (màu xanh lá nhạt) không có địa danh nổi bật, không có quần xã pha trộn và không có đồi núi.</ChooseLandingSite.rejectInputMessage>
@@ -127,7 +127,7 @@
   <!-- EN: Please expand the build roof area a bit, just for practice. -->
   <ExpandAreaBuildRoof.rejectInputMessage>Vui lòng mở rộng vùng lợp mái một chút để thực hành.</ExpandAreaBuildRoof.rejectInputMessage>
   <!-- EN: The BUILD ROOF AREA defines where your colonists will try to build roofs.\n\nIt auto-fills when you enclose a new room.\n\nSelect the EXPAND BUILD ROOF AREA tool and drag out the shape of a porch roof on the front of the house. -->
-  <ExpandAreaBuildRoof.text>VÙNG LỢP MÁI xác định khu vực mà dân thuộc địa sẽ cố gắng lợp mái.\n\nVùng này sẽ tự động lấp đầy khi bạn xây kín một căn phòng mới.\n\nHãy chọn công cụ MỞ RỘNG VÙNG LỢP MÁI và kéo tạo hình một mái hiên ở phía trước ngôi nhà.</ExpandAreaBuildRoof.text>
+  <ExpandAreaBuildRoof.text>VÙNG LỢP MÁI xác định khu vực mà dân thuộc địa sẽ cố gắng lợp mái.\n\nVùng này sẽ tự động lấp đầy khi bạn xây kín một căn phòng mới.\n\nHãy chọn công cụ VÙNG LỢP MÁI và kéo tạo hình một mái hiên ở phía trước ngôi nhà.</ExpandAreaBuildRoof.text>
 
   <!-- EN: Please expand the home area a bit, just for practice. -->
   <ExpandAreaHome.rejectInputMessage>Vui lòng mở rộng vùng cư trú một chút để thực hành.</ExpandAreaHome.rejectInputMessage>

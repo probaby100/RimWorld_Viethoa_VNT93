@@ -1,4 +1,3 @@
-// Kho từ: Chữ số La Mã nhỏ (15 mục giữ nguyên chuẩn quốc tế)
 I
 II
 III

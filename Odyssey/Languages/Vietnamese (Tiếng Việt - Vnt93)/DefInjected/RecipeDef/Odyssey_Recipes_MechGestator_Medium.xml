@@ -3,7 +3,7 @@
 <!-- EN: gestate cyclops -->
   <Cyclops.label>nuôi cấy robot một mắt Cyclops</Cyclops.label>
   <!-- EN: Gestate a cyclops mechanoid. -->
-  <Cyclops.description>Nuôi cấy một robot một mắt Cyclops cơ giới.</Cyclops.description>
+  <Cyclops.description>Nuôi cấy một đơn vị robot một mắt Cyclops.</Cyclops.description>
   <!-- EN: Gestating mech. -->
   <Cyclops.jobString>Đang nuôi cấy cơ giới.</Cyclops.jobString>
   

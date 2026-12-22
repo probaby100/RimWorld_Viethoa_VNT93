@@ -103,7 +103,7 @@
   <!-- EN: Gives hemogen supply. -->
   <Hemogenic.customEffectDescriptions.0>Cung cấp nguồn dự trữ tinh chất máu.</Hemogenic.customEffectDescriptions.0>
   <!-- EN: A reserve of biological strength which can be gained and spent in a variety of ways.\n\nHemogen can be increased by bloodfeeding from a human or consuming hemogen packs. You can obtain hemogen packs using the 'extract hemogen pack' medical operation on a non-hemogenic human.\n\nIf hemogen reaches zero, {PAWN_nameDef} will become very unhappy. -->
-  <Hemogenic.resourceDescription>Một nguồn dự trữ sinh lực có thể được thu thập và tiêu hao theo nhiều cách khác nhau.\n\nLượng tinh chất máu có thể được tăng thêm bằng cách hút máu từ người khác hoặc sử dụng các túi tinh chất máu. Bạn có thể thu được túi tinh chất máu bằng phẫu thuật y tế 'trích xuất túi tinh chất máu' trên một người không mang gen tinh chất máu.\n\nNếu tinh chất máu về mức không, {PAWN_nameDef} sẽ trở nên vô cùng buồn bực.</Hemogenic.resourceDescription>
+  <Hemogenic.resourceDescription>Một nguồn dự trữ sinh lực có thể được thu thập và tiêu hao theo nhiều cách khác nhau.\n\nLượng tinh chất máu có thể được tăng thêm bằng cách hút máu từ người khác hoặc sử dụng các túi tinh chất máu. Bạn có thể thu được túi tinh chất máu bằng phẫu thuật y tế 'rút túi tinh chất máu' trên một người không mang gen tinh chất máu.\n\nNếu tinh chất máu về mức không, {PAWN_nameDef} sẽ trở nên vô cùng buồn bực.</Hemogenic.resourceDescription>
   <!-- EN: hemogen -->
   <Hemogenic.resourceLabel>tinh chất máu</Hemogenic.resourceLabel>
   <!-- EN: hemo -->

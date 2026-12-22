@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <LanguageData>
 <!-- EN: suppressing TargetC. -->
-  <ActivitySuppression.reportString>đang kìm hãm TargetC.</ActivitySuppression.reportString>
+  <ActivitySuppression.reportString>đang chế ngự TargetC.</ActivitySuppression.reportString>
   
   <!-- EN: interrogating TargetA. -->
   <PrisonerInterrogateIdentity.reportString>đang thẩm vấn TargetA.</PrisonerInterrogateIdentity.reportString>

@@ -37,7 +37,7 @@
   <!-- EN: pirate -->
   <Pirate.pawnSingular>tên cướp</Pirate.pawnSingular>
   <!-- EN: pirates -->
-  <Pirate.pawnsPlural>bọn cướp</Pirate.pawnsPlural>
+  <Pirate.pawnsPlural>kẻ cướp</Pirate.pawnsPlural>
 
   <!-- EN: gentle tribe -->
   <TribeCivil.label>Bộ lạc ôn hòa</TribeCivil.label>
@@ -67,8 +67,8 @@
 
   <!-- EN: savage tribe -->
   <TribeSavage.label>bộ lạc man rợ</TribeSavage.label>
-  <!-- EN: These people have been here a very long time. Maybe their ancestors crashed here a thousand years ago. Maybe they survived some cataclysm that destroyed a technological civilization here. In any case, the tribals are mostly nomadic people who live off the land using primitive tools and weapons.\n\nDespite their apparent technological weakness, the tribals can be dangerous enemies and valuable friends because of their skill with low-tech warfare, their numbers, and their hardiness.\n\nThis particular tribe is driven by a blood-and-honor culture; you will not be able to ally with them! -->
-  <TribeSavage.description>Những người này đã ở đây từ rất lâu rồi. Có thể tổ tiên họ đã rơi phi thuyền xuống đây từ một nghìn năm trước. Cũng có thể họ là những người sống sót sau một đại họa từng hủy diệt nền văn minh công nghệ tại nơi này. Dù thế nào đi nữa, dân bộ lạc phần lớn là những người du mục sống nương tựa vào đất đai bằng công cụ và vũ khí thô sơ.\n\nBất chấp sự yếu kém rõ rệt về mặt công nghệ, các bộ lạc vẫn có thể trở thành kẻ thù nguy hiểm hoặc những người bạn quý giá nhờ kỹ năng tác chiến công nghệ thấp, quân số đông đảo và sức bền bỉ dẻo dai.\n\nBộ lạc này bị chi phối bởi nền văn hóa máu và danh dự; bạn sẽ không thể nào kết làm đồng minh với họ!</TribeSavage.description>
+  <!-- EN: These people have been here a very long time. Maybe their ancestors crashed here a thousand years ago. Maybe they survived some cataclysm that destroyed a technological civilization here. In any case, the tribals are mostly nomadic people who live off the land using primitive tools and weapons.\n\nDespite their apparent technological weakness, the tribals can be dangerous enemies because of their skill with low-tech warfare, their numbers, and their hardiness.\n\nThis particular tribe is driven by a blood-and-honor culture; you will not be able to ally with them! -->
+  <TribeSavage.description>Những người này đã ở đây từ rất lâu rồi. Có thể tổ tiên họ đã rơi phi thuyền xuống đây từ một nghìn năm trước. Cũng có thể họ là những người sống sót sau một đại họa từng hủy diệt nền văn minh công nghệ tại nơi này. Dù thế nào đi nữa, dân bộ lạc phần lớn là những người du mục sống nương tựa vào đất đai bằng công cụ và vũ khí thô sơ.\n\nBất chấp sự yếu kém rõ rệt về mặt công nghệ, các bộ lạc vẫn có thể trở thành kẻ thù nguy hiểm nhờ kỹ năng tác chiến công nghệ thấp, quân số đông đảo và sức bền bỉ dẻo dai.\n\nBộ lạc này bị chi phối bởi nền văn hóa máu và danh dự; bạn sẽ không thể nào kết làm đồng minh với họ!</TribeSavage.description>
   <!-- EN: chief -->
   <TribeSavage.leaderTitle>tù trưởng</TribeSavage.leaderTitle>
   <!-- EN: {0} from {1} are attacking your {2}. -->

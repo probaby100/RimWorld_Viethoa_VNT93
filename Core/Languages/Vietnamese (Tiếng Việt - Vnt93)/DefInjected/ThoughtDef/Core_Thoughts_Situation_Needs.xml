@@ -169,7 +169,7 @@
   <!-- EN: How long have I been underground? I need to get out in the fresh air and spend some time under the sky. -->
   <NeedOutdoors.stages.trapped_underground.description>Tôi đã ở dưới lòng đất bao lâu rồi nhỉ? Tôi cần ra ngoài hít thở không khí trong lành và tận hưởng chút thời gian dưới bầu trời.</NeedOutdoors.stages.trapped_underground.description>
   <!-- EN: cabin fever -->
-  <NeedOutdoors.stages.cabin_fever.label>cuồng bức trong nhà</NeedOutdoors.stages.cabin_fever.label>
+  <NeedOutdoors.stages.cabin_fever.label>ngột ngạt trong nhà</NeedOutdoors.stages.cabin_fever.label>
   <!-- EN: I've spent so long indoors I feel like the roof is pressing in. I need to get out and see the sky. -->
   <NeedOutdoors.stages.cabin_fever.description>Tôi đã ở trong nhà quá lâu đến mức có cảm giác như mái nhà đang ép xuống vậy. Tôi cần ra ngoài và ngắm nhìn bầu trời.</NeedOutdoors.stages.cabin_fever.description>
   <!-- EN: trapped indoors -->

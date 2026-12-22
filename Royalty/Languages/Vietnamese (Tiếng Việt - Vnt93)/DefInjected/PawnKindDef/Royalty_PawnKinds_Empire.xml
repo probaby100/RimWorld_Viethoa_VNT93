@@ -36,7 +36,7 @@
   <!-- EN: baron -->
   <Empire_Royal_Baron.label>nam tước</Empire_Royal_Baron.label>
   <!-- EN: baroness -->
-  <Empire_Royal_Baron.labelFemale>nữ nam tước</Empire_Royal_Baron.labelFemale>
+  <Empire_Royal_Baron.labelFemale>nữ tước</Empire_Royal_Baron.labelFemale>
   
   <!-- EN: bestower -->
   <Empire_Royal_Bestower.label>đặc sứ phong tước</Empire_Royal_Bestower.label>
@@ -46,11 +46,9 @@
   
   <!-- EN: archon -->
   <Empire_Royal_Count.label>đại chấp chính tinh hệ</Empire_Royal_Count.label>
-  <Empire_Royal_Count.labelFemale>nữ đại chấp chính tinh hệ</Empire_Royal_Count.labelFemale>
   
   <!-- EN: dominus -->
   <Empire_Royal_Duke.label>đại tổng trấn</Empire_Royal_Duke.label>
-  <Empire_Royal_Duke.labelFemale>nữ đại tổng trấn</Empire_Royal_Duke.labelFemale>
   
   <!-- EN: knight -->
   <Empire_Royal_Knight.label>hiệp sĩ đế chế</Empire_Royal_Knight.label>

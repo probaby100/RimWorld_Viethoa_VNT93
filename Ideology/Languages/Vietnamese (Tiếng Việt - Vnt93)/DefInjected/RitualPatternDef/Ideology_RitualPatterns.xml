@@ -3,48 +3,48 @@
 <!-- EN: A ritualistic burning of a hated symbol. Participants will gather around a sacrificial structure, light it on fire, and celebrate as it burns to ash. -->
   <BurnCircle.descOverride>Một nghi thức thiêu hủy biểu tượng bị căm ghét. Những người tham dự sẽ tụ tập quanh một công trình tế lễ, châm lửa đốt nó và ăn mừng khi nó cháy thành tro.</BurnCircle.descOverride>
   <!-- EN: Every year on {DATE}, {MEMBERS} can have a special celebration. -->
-  <BurnCircle.ritualExpectedDesc>Hằng năm vào ngày {DATE}, {MEMBERS} có thể tổ chức một buổi lễ kỷ niệm đặc biệt.</BurnCircle.ritualExpectedDesc>
+  <BurnCircle.ritualExpectedDesc>Hằng năm vào {DATE}, {MEMBERS} có thể tổ chức một buổi lễ kỷ niệm đặc biệt.</BurnCircle.ritualExpectedDesc>
   <!-- EN: symbol burning -->
   <BurnCircle.shortDescOverride>lễ đốt biểu tượng</BurnCircle.shortDescOverride>
 
   <!-- EN: Every year on {DATE}, {MEMBERS} can have a special celebration. -->
-  <CelebrationPartyChat.ritualExpectedDesc>Hằng năm vào ngày {DATE}, {MEMBERS} có thể tổ chức một buổi lễ kỷ niệm đặc biệt.</CelebrationPartyChat.ritualExpectedDesc>
+  <CelebrationPartyChat.ritualExpectedDesc>Hằng năm vào {DATE}, {MEMBERS} có thể tổ chức một buổi lễ kỷ niệm đặc biệt.</CelebrationPartyChat.ritualExpectedDesc>
 
   <!-- EN: A dance party with drums. Participants will gather, socialize, play drums, and dance to have fun and connect with each other. -->
   <CelebrationPartyDanceDrum.descOverride>Một bữa tiệc khiêu vũ cùng tiếng trống. Những người tham dự sẽ tụ họp, giao lưu, đánh trống và nhảy múa để vui chơi cũng như gắn kết với nhau.</CelebrationPartyDanceDrum.descOverride>
   <!-- EN: Every year on {DATE}, {MEMBERS} can have a special celebration. -->
-  <CelebrationPartyDanceDrum.ritualExpectedDesc>Hằng năm vào ngày {DATE}, {MEMBERS} có thể tổ chức một buổi lễ kỷ niệm đặc biệt.</CelebrationPartyDanceDrum.ritualExpectedDesc>
+  <CelebrationPartyDanceDrum.ritualExpectedDesc>Hằng năm vào {DATE}, {MEMBERS} có thể tổ chức một buổi lễ kỷ niệm đặc biệt.</CelebrationPartyDanceDrum.ritualExpectedDesc>
   <!-- EN: drum party -->
   <CelebrationPartyDanceDrum.shortDescOverride>tiệc trống hội</CelebrationPartyDanceDrum.shortDescOverride>
 
   <!-- EN: A dance party with loud music. Participants will gather, socialize, and dance to have fun and connect with each other. -->
   <CelebrationPartyDanceTech.descOverride>Một bữa tiệc khiêu vũ với âm nhạc sôi động. Những người tham dự sẽ tụ họp, giao lưu và nhảy múa để vui chơi cũng như gắn kết với nhau.</CelebrationPartyDanceTech.descOverride>
   <!-- EN: Every year on {DATE}, {MEMBERS} can have a special celebration. -->
-  <CelebrationPartyDanceTech.ritualExpectedDesc>Hằng năm vào ngày {DATE}, {MEMBERS} có thể tổ chức một buổi lễ kỷ niệm đặc biệt.</CelebrationPartyDanceTech.ritualExpectedDesc>
+  <CelebrationPartyDanceTech.ritualExpectedDesc>Hằng năm vào {DATE}, {MEMBERS} có thể tổ chức một buổi lễ kỷ niệm đặc biệt.</CelebrationPartyDanceTech.ritualExpectedDesc>
   <!-- EN: dance party -->
   <CelebrationPartyDanceTech.shortDescOverride>tiệc khiêu vũ</CelebrationPartyDanceTech.shortDescOverride>
 
   <!-- EN: A social ritual where people release skylanterns. Participants will assemble wooden skylanterns while socializing, then release them and watch them drift away. -->
   <CelebrationSkyLanterns.descOverride>Một nghi lễ cộng đồng nơi mọi người cùng thả đèn trời. Những người tham dự sẽ vừa trò chuyện vừa ghép những chiếc đèn trời bằng gỗ, sau đó thả chúng lên không trung và ngắm nhìn chúng trôi xa.</CelebrationSkyLanterns.descOverride>
   <!-- EN: Every year on {DATE}, {MEMBERS} can have a special celebration. -->
-  <CelebrationSkyLanterns.ritualExpectedDesc>Hằng năm vào ngày {DATE}, {MEMBERS} có thể tổ chức một buổi lễ kỷ niệm đặc biệt.</CelebrationSkyLanterns.ritualExpectedDesc>
+  <CelebrationSkyLanterns.ritualExpectedDesc>Hằng năm vào {DATE}, {MEMBERS} có thể tổ chức một buổi lễ kỷ niệm đặc biệt.</CelebrationSkyLanterns.ritualExpectedDesc>
   <!-- EN: skylantern festival -->
   <CelebrationSkyLanterns.shortDescOverride>lễ hội thả đèn trời</CelebrationSkyLanterns.shortDescOverride>
 
   <!-- EN: A party around a Christmas tree. Participants will gather around a Christmas tree and make merry. -->
   <CelebrationTree.descOverride>Một bữa tiệc quây quần quanh cây thông giáng sinh. Những người tham dự sẽ tụ họp bên cây thông giáng sinh và cùng nhau vui vầy.</CelebrationTree.descOverride>
   <!-- EN: Every year on {DATE}, {MEMBERS} can have a special celebration. -->
-  <CelebrationTree.ritualExpectedDesc>Hằng năm vào ngày {DATE}, {MEMBERS} có thể tổ chức một buổi lễ kỷ niệm đặc biệt.</CelebrationTree.ritualExpectedDesc>
+  <CelebrationTree.ritualExpectedDesc>Hằng năm vào {DATE}, {MEMBERS} có thể tổ chức một buổi lễ kỷ niệm đặc biệt.</CelebrationTree.ritualExpectedDesc>
   <!-- EN: christmas tree party -->
   <CelebrationTree.shortDescOverride>tiệc cây thông giáng sinh</CelebrationTree.shortDescOverride>
 
   <!-- EN: In case of success, their certainty will be reduced or they will convert immediately. If it backfires, their certainty in own beliefs will increase. -->
-  <Conversion.ritualExplanation>Trong trường hợp thành công, độ kiên định của họ sẽ bị giảm đi hoặc họ sẽ cải đạo ngay lập tức. Nếu phản tác dụng, niềm tin của họ vào tín ngưỡng cũ sẽ càng gia tăng.</Conversion.ritualExplanation>
+  <Conversion.ritualExplanation>Trong trường hợp thành công, độ vững tin của họ sẽ bị giảm đi hoặc họ sẽ cải đạo ngay lập tức. Nếu phản tác dụng, niềm tin của họ vào tín ngưỡng cũ sẽ càng gia tăng.</Conversion.ritualExplanation>
 
   <!-- EN: A ritualistic flesh-eating meal. Participants gather around a platter of human flesh and bloodily feast on it. -->
   <FeastCannibal.descOverride>Một bữa tiệc nghi lễ ăn thịt đồng loại. Những người tham dự quây quần quanh một mâm tiệc chứa đầy thịt người và thưởng thức bữa tiệc đẫm máu ấy.</FeastCannibal.descOverride>
   <!-- EN: Every year on {DATE}, {MEMBERS} can have a special celebration. -->
-  <FeastCannibal.ritualExpectedDesc>Hằng năm vào ngày {DATE}, {MEMBERS} có thể tổ chức một buổi lễ kỷ niệm đặc biệt.</FeastCannibal.ritualExpectedDesc>
+  <FeastCannibal.ritualExpectedDesc>Hằng năm vào {DATE}, {MEMBERS} có thể tổ chức một buổi lễ kỷ niệm đặc biệt.</FeastCannibal.ritualExpectedDesc>
   <!-- EN: cannibal feast -->
   <FeastCannibal.shortDescOverride>tiệc ăn thịt người</FeastCannibal.shortDescOverride>
 
@@ -61,21 +61,21 @@
   <!-- EN: A ritualistic animal sacrifice. The organizer will give a speech to excite the crowd, then cut the animal's throat. Once the animal is dead, the organizer will speak some finishing words. -->
   <SacrificeAnimal.descOverride>Một nghi lễ hiến tế động vật. Người chủ trì sẽ đọc diễn văn khuấy động đám đông, sau đó cứa cổ con vật. Khi con vật đã chết, người chủ trì sẽ nói vài lời kết thúc nghi lễ.</SacrificeAnimal.descOverride>
   <!-- EN: Every year on {DATE}, {MEMBERS} can have a special celebration. -->
-  <SacrificeAnimal.ritualExpectedDesc>Hằng năm vào ngày {DATE}, {MEMBERS} có thể tổ chức một buổi lễ kỷ niệm đặc biệt.</SacrificeAnimal.ritualExpectedDesc>
+  <SacrificeAnimal.ritualExpectedDesc>Hằng năm vào {DATE}, {MEMBERS} có thể tổ chức một buổi lễ kỷ niệm đặc biệt.</SacrificeAnimal.ritualExpectedDesc>
   <!-- EN: animal sacrifice -->
   <SacrificeAnimal.shortDescOverride>nghi lễ hiến tế động vật</SacrificeAnimal.shortDescOverride>
 
   <!-- EN: A ritualistic prisoner sacrifice. The organizer will give a speech to excite the crowd, then cut the prisoner's throat. Once the prisoner is dead, organizer will speak some finishing words. -->
   <SacrificePrisoner.descOverride>Một nghi lễ hiến tế tù nhân. Người chủ trì sẽ đọc diễn văn khuấy động đám đông, sau đó cứa cổ tù nhân. Khi tù nhân đã chết, người chủ trì sẽ nói vài lời kết thúc nghi lễ.</SacrificePrisoner.descOverride>
   <!-- EN: Every year on {DATE}, {MEMBERS} can have a special celebration. -->
-  <SacrificePrisoner.ritualExpectedDesc>Hằng năm vào ngày {DATE}, {MEMBERS} có thể tổ chức một buổi lễ kỷ niệm đặc biệt.</SacrificePrisoner.ritualExpectedDesc>
+  <SacrificePrisoner.ritualExpectedDesc>Hằng năm vào {DATE}, {MEMBERS} có thể tổ chức một buổi lễ kỷ niệm đặc biệt.</SacrificePrisoner.ritualExpectedDesc>
   <!-- EN: prisoner sacrifice -->
   <SacrificePrisoner.shortDescOverride>nghi lễ hiến tế tù nhân</SacrificePrisoner.shortDescOverride>
 
   <!-- EN: A ritualistic smoking of large amounts of smokeleaf. Participants will gather around a burnbong or incense shrine, light it on fire, and celebrate while inhaling the fumes. -->
   <SmokeCircle.descOverride>Một nghi lễ hút lượng lớn lá khói. Những người tham dự sẽ tụ tập quanh bồn đốt lá khói hoặc bệ thờ đốt hương, châm lửa và cùng vui vầy trong khi hít làn khói tỏa ra.</SmokeCircle.descOverride>
   <!-- EN: Every year on {DATE}, {MEMBERS} can have a special celebration. -->
-  <SmokeCircle.ritualExpectedDesc>Hằng năm vào ngày {DATE}, {MEMBERS} có thể tổ chức một buổi lễ kỷ niệm đặc biệt.</SmokeCircle.ritualExpectedDesc>
+  <SmokeCircle.ritualExpectedDesc>Hằng năm vào {DATE}, {MEMBERS} có thể tổ chức một buổi lễ kỷ niệm đặc biệt.</SmokeCircle.ritualExpectedDesc>
   <!-- EN: smokeleaf circle -->
   <SmokeCircle.shortDescOverride>vòng tròn lá khói</SmokeCircle.shortDescOverride>
   

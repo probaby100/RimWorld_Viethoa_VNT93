@@ -360,7 +360,7 @@
   <!-- EN: studied {0_labelShort} -->
   <QuestRequiredThingStudied>đã nghiên cứu {0_labelShort}</QuestRequiredThingStudied>
   <!-- EN: cannot accept {GERUND} {LAYER} -->
-  <QuestRequiredLayer>không thể nhận khi {GERUND} {LAYER}</QuestRequiredLayer>
+  <QuestRequiredLayer>không thể nhận khi ở {GERUND} {LAYER}</QuestRequiredLayer>
   <!-- EN: cannot accept in space -->
   <QuestNotSpace>không thể nhận ở ngoài không gian</QuestNotSpace>
 

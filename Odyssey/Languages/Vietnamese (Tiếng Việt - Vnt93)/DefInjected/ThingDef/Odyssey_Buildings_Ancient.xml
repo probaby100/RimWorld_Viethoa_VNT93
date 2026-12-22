@@ -180,7 +180,7 @@
   <AncientShelf.description>Một chiếc kệ đồ cổ đại. Trên đó chẳng có gì đáng chú ý.</AncientShelf.description>
 
   <!-- EN: cracked shower -->
-  <AncientShower.label>vòi tắm hoa sen bị nứt</AncientShower.label>
+  <AncientShower.label>buồng tắm bị nứt</AncientShower.label>
   <!-- EN: A broken shower stall. The plumbing is corroded and the ceramics are shattered. -->
   <AncientShower.description>Một buồng tắm đứng bị hư hỏng. Hệ thống ống nước đã ăn mòn và lớp gốm sứ đã vỡ vụn.</AncientShower.description>
 
@@ -254,12 +254,12 @@
   <AncientTableTailorHand.description>Một chiếc bàn may đơn sơ với gỗ mục nát và kim khâu rỉ sét. Chẳng còn thứ gì dùng được sót lại.</AncientTableTailorHand.description>
 
   <!-- EN: ancient tunneler claw -->
-  <AncientTunnelerClaw.label>càng robot đào hầm cổ đại</AncientTunnelerClaw.label>
+  <AncientTunnelerClaw.label>càng cơ giới đào hầm cổ đại</AncientTunnelerClaw.label>
   <!-- EN: The claw of an ancient mining mechanoid. All the parts are degraded to uselessness. -->
   <AncientTunnelerClaw.description>Phần càng của một cơ giới khai mỏ cổ đại. Mọi linh kiện đều đã xuống cấp đến mức vô dụng.</AncientTunnelerClaw.description>
 
   <!-- EN: ancient tunneler husk -->
-  <AncientTunnelerHusk.label>vỏ xác robot đào hầm cổ đại</AncientTunnelerHusk.label>
+  <AncientTunnelerHusk.label>vỏ xác cơ giới đào hầm cổ đại</AncientTunnelerHusk.label>
   <!-- EN: The remains of an ancient mining mechanoid. Its complex parts are all degraded to uselessness. -->
   <AncientTunnelerHusk.description>Phần xác còn sót lại của một cơ giới khai mỏ cổ đại. Các linh kiện phức tạp của nó đều đã xuống cấp đến mức vô dụng.</AncientTunnelerHusk.description>
 
@@ -269,9 +269,9 @@
   <AncientTV.description>Một chiếc tivi vỡ nát. Màn hình đã bể toang và toàn bộ linh kiện điện tử đã bị tháo sạch.</AncientTV.description>
 
   <!-- EN: broken uranium slug turret -->
-  <AncientUraniumSlugTurret.label>tháp pháo đạn uranium bị hỏng</AncientUraniumSlugTurret.label>
+  <AncientUraniumSlugTurret.label>tháp pháo đạn thanh urani bị hỏng</AncientUraniumSlugTurret.label>
   <!-- EN: A heavy turret designed to fire uranium slugs. The mechanism is smashed and the ammo is depleted. -->
-  <AncientUraniumSlugTurret.description>Một tháp pháo hạng nặng được thiết kế để bắn đạn uranium. Cơ cấu máy móc đã bị đập nát và đạn dược cũng đã cạn sạch.</AncientUraniumSlugTurret.description>
+  <AncientUraniumSlugTurret.description>Một tháp pháo hạng nặng được thiết kế để bắn đạn thanh urani. Cơ cấu máy móc đã bị đập nát và đạn dược cũng đã cạn sạch.</AncientUraniumSlugTurret.description>
 
   <!-- EN: ancient wind turbine -->
   <AncientWindTurbineBody.label>tua-bin gió cổ đại</AncientWindTurbineBody.label>

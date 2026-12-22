@@ -46,7 +46,7 @@
   <!-- EN: steel -->
   <Steel.label>thép</Steel.label>
   <!-- EN: An iron-carbon metal alloy used for building a huge variety of structures, weapons, and machines. -->
-  <Steel.description>Một hợp kim kim loại sắt-cacbon được dùng để xây dựng đủ loại công trình, vũ khí và máy móc.</Steel.description>
+  <Steel.description>Một hợp kim sắt-cacbon được dùng để xây dựng đủ loại công trình, vũ khí và máy móc.</Steel.description>
   <Steel.stuffProps.stuffAdjective>thép</Steel.stuffProps.stuffAdjective>
 
   <!-- EN: synthread -->

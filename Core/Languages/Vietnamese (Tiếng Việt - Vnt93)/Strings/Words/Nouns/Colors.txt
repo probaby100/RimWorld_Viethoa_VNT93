@@ -1,6 +1,6 @@
-// Kho từ: Danh từ màu sắc cơ bản
 
 // Chỉ dùng màu cơ bản, không dùng các sắc quá cầu kỳ
+
 
 đỏ
 xanh dương

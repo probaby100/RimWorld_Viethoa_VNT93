@@ -21,14 +21,13 @@
   <GeneticDrugNeed.description>Người này mang chứng lệ thuộc sinh hóa bẩm sinh do di truyền đối với một loại chất kích thích cụ thể. Nếu không dùng liều đều đặn, cơ thể họ không thể duy trì trạng thái khỏe mạnh, sức khỏe và tâm trạng sẽ suy sụp dần cho đến khi chết.\n\nCó hiệu lực sau độ tuổi: 13.</GeneticDrugNeed.description>
   <!-- EN: deficiency -->
   <GeneticDrugNeed.stages.deficiency.label>thiếu hụt</GeneticDrugNeed.stages.deficiency.label>
-  <GeneticDrugNeed.stages.deficiency.overrideLabel>hôn mê</GeneticDrugNeed.stages.deficiency.overrideLabel>
   <!-- EN: deficiency coma -->
   <GeneticDrugNeed.stages.3.overrideLabel>hôn mê do thiếu chất</GeneticDrugNeed.stages.3.overrideLabel>
   
   <!-- EN: hemogen craving -->
   <HemogenCraving.label>cơn thèm tinh chất máu</HemogenCraving.label>
   <!-- EN: Due to a lack of hemogen, this person's body is breaking down hemogen reserves in their bone marrow. This causes disorientation and a painful craving for human blood. -->
-  <HemogenCraving.description>Do thiếu hụt Tinh Chất Máu, cơ thể người này đang phải phân giải nguồn dự trữ tinh chất máu trong tủy xương. Điều này gây ra tình trạng mất phương hướng và cơn thèm khát máu người đầy đau đớn.</HemogenCraving.description>
+  <HemogenCraving.description>Do thiếu hụt tinh chất máu, cơ thể người này đang phải phân giải nguồn dự trữ tinh chất máu trong tủy xương. Điều này gây ra tình trạng mất phương hướng và cơn thèm khát máu người đầy đau đớn.</HemogenCraving.description>
   <!-- EN: minor -->
   <HemogenCraving.stages.minor.label>nhẹ</HemogenCraving.stages.minor.label>
   <!-- EN: moderate -->
@@ -67,7 +66,7 @@
   <!-- EN: Scanning sickness -->
   <ScanningSickness.label>Hội chứng sau quét</ScanningSickness.label>
   <!-- EN: This person was scanned by a softscanner to produce a mechanoid subcore. The high-energy scanning device has caused disturbances in their brain chemistry which will take time to resolve themselves. There won't be any long-term damage. -->
-  <ScanningSickness.description>Người này vừa bị quét bởi máy quét mềm để tạo ra một lõi phụ cơ giới. Thiết bị quét năng lượng cao đã gây rối loạn sinh hóa não bộ và sẽ cần thời gian để tự hồi phục. Sẽ không có tổn thương lâu dài nào để lại.</ScanningSickness.description>
+  <ScanningSickness.description>Người này vừa được quét bằng máy quét lõi bảo toàn để tạo ra một lõi cơ giới. Thiết bị quét năng lượng cao đã gây rối loạn sinh hóa não bộ và cần thời gian để tự hồi phục. Sẽ không để lại tổn thương lâu dài nào.</ScanningSickness.description>
   
   <!-- EN: vat growing -->
   <VatGrowing.label>tăng trưởng trong bồn</VatGrowing.label>
@@ -82,7 +81,7 @@
   <!-- EN: xenogermination coma -->
   <XenogerminationComa.label>hôn mê tích hợp phôi gen</XenogerminationComa.label>
   <!-- EN: A xenogerm was implanted in this person. The xenogerm needs time to integrate itself into the host and modify the genes and chemistry of various tissues throughout the body. During this time, the person cannot safely wake up, so the xenogerm keeps them in a coma.\n\nThe duration of this coma can be reduced by implanting a xenogerm with better medical facilities and more skilled doctors. -->
-  <XenogerminationComa.description>Một phôi gen cấy ghép đã được đưa vào cơ thể người này. Phôi gen cần thời gian để tích hợp vào vật chủ và tái cấu trúc gen cũng như thành phần hóa sinh của nhiều loại mô khắp cơ thể. Trong thời gian này, người được cấy không thể tỉnh dậy an toàn nên phôi gen sẽ duy trì họ ở trạng thái hôn mê.\n\nThời gian hôn mê này có thể rút ngắn nếu thực hiện cấy phôi gen với cơ sở y tế tốt hơn và bác sĩ có tay nghề cao hơn.</XenogerminationComa.description>
+  <XenogerminationComa.description>Một phôi gen đã được cấy vào cơ thể người này. Phôi gen cần thời gian để tích hợp vào vật chủ và tái cấu trúc gen cũng như thành phần hóa sinh của nhiều loại mô khắp cơ thể. Trong thời gian này, người được cấy không thể tỉnh dậy an toàn nên phôi gen sẽ duy trì họ ở trạng thái hôn mê.\n\nThời gian hôn mê này có thể rút ngắn nếu thực hiện cấy phôi gen với cơ sở y tế tốt hơn và bác sĩ có tay nghề cao hơn.</XenogerminationComa.description>
   
   <!-- EN: gene loss shock -->
   <XenogermLossShock.label>sốc mất gen</XenogermLossShock.label>

@@ -1,4 +1,3 @@
-// Kho từ: Danh từ các loại cây gỗ
 sồi
 dương
 thông
@@ -11,7 +10,7 @@ dương lá rung
 dẻ gai
 bạch dương
 anh đào
-hạt dẻ
+dẻ
 dương bông
 du núi
 lãnh sam

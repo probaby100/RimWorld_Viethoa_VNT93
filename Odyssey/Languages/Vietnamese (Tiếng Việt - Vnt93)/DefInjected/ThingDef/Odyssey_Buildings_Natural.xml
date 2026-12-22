@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <LanguageData>
 <!-- EN: ancient light -->
-  <AncientEmergencyLight_Blue.label>đèn cổ đại</AncientEmergencyLight_Blue.label>
+  <AncientEmergencyLight_Blue.label>đèn cổ đại ánh xanh</AncientEmergencyLight_Blue.label>
   <!-- EN: An ancient light containing a long-lasting battery. -->
   <AncientEmergencyLight_Blue.description>Một chiếc đèn cổ đại có chứa pin dùng lâu dài.</AncientEmergencyLight_Blue.description>
 
@@ -38,7 +38,7 @@
   <!-- EN: sulfur spout -->
   <GeothermalVent.label>cột phun lưu huỳnh</GeothermalVent.label>
   <!-- EN: A naturally-occurring break in the ground from which volcanic gases escape. These vents bring nutrients to the surface from deep underground. Collectively, the fumes they spew are enough to block out the sun. -->
-  <GeothermalVent.description>Một vết nứt tự nhiên trên mặt đất nơi các loại khí núi lửa thoát ra. Những miệng phun này mang dưỡng chất từ sâu dưới lòng đất lên bề mặt. Tính tổng thể, lượng khí độc mà chúng phun ra đủ để che khuất ánh mặt trời.</GeothermalVent.description>
+  <GeothermalVent.description>Một vết nứt tự nhiên trên mặt đất nơi các loại khí núi lửa thoát ra. Những miệng phun này mang dưỡng chất từ sâu dưới lòng đất lên bề mặt. Tính tổng thể, lượng khói khí mà chúng phun ra đủ để che khuất ánh mặt trời.</GeothermalVent.description>
 
   <!-- EN: cave entrance -->
   <InsectLairEntrance.label>cửa hang</InsectLairEntrance.label>

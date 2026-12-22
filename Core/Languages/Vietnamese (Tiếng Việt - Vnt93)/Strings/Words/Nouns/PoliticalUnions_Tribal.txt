@@ -1,4 +1,3 @@
-// Kho từ: Danh từ liên minh chính trị (phe bộ lạc)
 // Dùng chung với dân ngoại vi
 liên minh
 quốc gia

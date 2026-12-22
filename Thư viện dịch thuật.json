@@ -3276,7 +3276,7 @@
     "id": "rw-194",
     "termEnZh": "Transport pod",
     "termZh": "运输舱",
-    "translationVi": "kén vận tải phóng đi",
+    "translationVi": "kén vận tải",
     "shortUiVi": "Kén vận tải",
     "category": "Vật phẩm",
     "defType": "Core / ThingDef",
@@ -3285,7 +3285,7 @@
     "addedAt": "Mặc định (Core + 5 DLCs)",
     "priority": "core",
     "uiFixed": true,
-    "updatedAt": "2026-11-14 (v5 Full Logic Sync: Lowercase + Clean Labels + Split Gender)",
+    "updatedAt": "2026-11-23 (v6.1 Audit Sync)",
     "deprecatedVi": []
   },
   {
@@ -3586,18 +3586,21 @@
   {
     "id": "rw-213",
     "termEnZh": "Proximity activator",
-    "termZh": "接近警报器",
-    "translationVi": "cảm biến phát hiện tàng hình",
-    "shortUiVi": "Cảm biến tàng hình",
+    "termZh": "接近触发器",
+    "translationVi": "bộ kích hoạt tiệm cận",
+    "shortUiVi": "Kích hoạt tiệm cận",
     "category": "Vật phẩm",
-    "defType": "Anomaly / ThingDef",
+    "defType": "Royalty / ThingDef",
     "xmlCase": "lower",
-    "description": "Thiết bị phát báo động khi có thực thể tàng hình tới gần.",
+    "description": "Thiết bị báo động tiệm cận của cụm cơ giới ngủ đông trong DLC Royalty; phát hiện mối đe dọa giống người sẽ đánh thức cơ giới xung quanh.",
     "addedAt": "Mặc định (Core + 5 DLCs)",
     "priority": "standard",
     "uiFixed": true,
-    "updatedAt": "2026-11-14 (v5 Full Logic Sync: Lowercase + Clean Labels + Split Gender)",
-    "deprecatedVi": []
+    "updatedAt": "2026-11-23 (v6.1 Audit Sync)",
+    "deprecatedVi": [],
+    "aliasesEn": [
+      "ActivatorProximity"
+    ]
   },
   {
     "id": "rw-214",
@@ -6425,7 +6428,7 @@
     "id": "rw-383",
     "termEnZh": "Chronophagy",
     "termZh": "噬时仪式",
-    "translationVi": "nghi lễ hút tuổi trẻ",
+    "translationVi": "hút tuổi trẻ",
     "shortUiVi": "Hút tuổi trẻ",
     "category": "Kỹ năng / Chức năng",
     "defType": "Anomaly / PsychicRitualDef",
@@ -6444,7 +6447,7 @@
     "id": "rw-384",
     "termEnZh": "Philophagy",
     "termZh": "噬智仪式",
-    "translationVi": "nghi lễ đánh cắp kỹ năng",
+    "translationVi": "đánh cắp kỹ năng",
     "shortUiVi": "Cướp kỹ năng",
     "category": "Kỹ năng / Chức năng",
     "defType": "Anomaly / PsychicRitualDef",
@@ -7097,21 +7100,24 @@
   },
   {
     "id": "rw-421",
-    "termEnZh": "Yeoman",
-    "termZh": "扈从",
+    "termEnZh": "Novice",
+    "termZh": "新晋者",
     "translationVi": "tùy tùng đế chế",
     "shortUiVi": "Tùy tùng",
     "category": "Xưng hô / Thành ngữ",
     "defType": "Royalty / RoyalTitleDef",
     "xmlCase": "lower",
-    "description": "Bậc tước vị thứ hai của Đế Chế, bắt đầu được trao Liên Kết Tâm Linh cấp 1.",
+    "description": "Bậc tước vị thứ hai của Đế Chế (mã Def nội bộ là Yeoman, nhãn gốc EN từ bản 1.5.4241+ là novice), bắt đầu được trao Liên Kết Tâm Linh cấp 1.",
     "addedAt": "Mặc định (Core + 5 DLCs)",
     "priority": "core",
     "uiFixed": true,
-    "updatedAt": "2026-11-14 (v5 Full Logic Sync: Lowercase + Clean Labels + Split Gender)",
+    "updatedAt": "2026-11-23 (v6.1 Audit Sync)",
     "deprecatedVi": [
       "Cận Binh Tự Do",
       "Hộ Tùng"
+    ],
+    "aliasesEn": [
+      "Yeoman"
     ]
   },
   {
@@ -7135,19 +7141,22 @@
   },
   {
     "id": "rw-423",
-    "termEnZh": "Knight",
+    "termEnZh": "Knight (Male .label)",
     "termZh": "骑士",
     "translationVi": "hiệp sĩ đế chế",
     "shortUiVi": "Hiệp sĩ",
     "category": "Xưng hô / Thành ngữ",
     "defType": "Royalty / RoyalTitleDef",
     "xmlCase": "lower",
-    "description": "Tước hiệu quý tộc bậc trung (nữ 'Dame': Nữ Hiệp Sĩ).",
+    "description": "Thẻ <Knight.label> (Nam): hiệp sĩ đế chế (cặp với <Knight.labelFemale>: nữ hiệp sĩ đế chế).",
     "addedAt": "Mặc định (Core + 5 DLCs)",
     "priority": "core",
     "uiFixed": true,
-    "updatedAt": "2026-11-14 (v5 Full Logic Sync: Lowercase + Clean Labels + Split Gender)",
-    "deprecatedVi": []
+    "updatedAt": "2026-11-23 (v6.1 Audit Sync)",
+    "deprecatedVi": [],
+    "aliasesEn": [
+      "Knight"
+    ]
   },
   {
     "id": "rw-424",
@@ -7170,35 +7179,41 @@
   },
   {
     "id": "rw-425",
-    "termEnZh": "Baron",
+    "termEnZh": "Baron (Male .label)",
     "termZh": "男爵",
     "translationVi": "nam tước",
     "shortUiVi": "Nam tước",
     "category": "Xưng hô / Thành ngữ",
     "defType": "Royalty / RoyalTitleDef",
     "xmlCase": "lower",
-    "description": "Tước hiệu đại quý tộc (nữ 'Baroness': Nữ Nam Tước).",
+    "description": "Thẻ <Baron.label> (Nam): nam tước (cặp với <Baron.labelFemale>: nữ tước).",
     "addedAt": "Mặc định (Core + 5 DLCs)",
     "priority": "core",
     "uiFixed": true,
-    "updatedAt": "2026-11-14 (v5 Full Logic Sync: Lowercase + Clean Labels + Split Gender)",
-    "deprecatedVi": []
+    "updatedAt": "2026-11-23 (v6.1 Audit Sync)",
+    "deprecatedVi": [],
+    "aliasesEn": [
+      "Baron"
+    ]
   },
   {
     "id": "rw-426",
-    "termEnZh": "Count",
-    "termZh": "伯爵",
-    "translationVi": "bá tước",
-    "shortUiVi": "Bá tước",
+    "termEnZh": "Dominus",
+    "termZh": "星域领主",
+    "translationVi": "đại tổng trấn",
+    "shortUiVi": "Đại tổng trấn",
     "category": "Xưng hô / Thành ngữ",
     "defType": "Royalty / RoyalTitleDef",
     "xmlCase": "lower",
-    "description": "Tước hiệu quý tộc cao nhất người chơi đạt được (nữ 'Countess': Nữ Bá Tước).",
+    "description": "Tước vị nhà cai trị tự chủ bậc cao của Đế Chế (mã Def nội bộ là Duke, nhãn gốc EN từ bản 1.5.4241+ là dominus).",
     "addedAt": "Mặc định (Core + 5 DLCs)",
     "priority": "core",
     "uiFixed": true,
-    "updatedAt": "2026-11-14 (v5 Full Logic Sync: Lowercase + Clean Labels + Split Gender)",
-    "deprecatedVi": []
+    "updatedAt": "2026-11-23 (v6.1 Audit Sync)",
+    "deprecatedVi": [],
+    "aliasesEn": [
+      "Duke"
+    ]
   },
   {
     "id": "rw-427",
@@ -7209,13 +7224,16 @@
     "category": "Xưng hô / Thành ngữ",
     "defType": "Royalty / RoyalTitleDef",
     "xmlCase": "lower",
-    "description": "Tước vị quý tộc tối cao điều hành hành tinh trong hệ thống Đế Chế.",
+    "description": "Tước vị quý tộc tự chủ bậc trung của Đế Chế (mã Def nội bộ là Count, nhãn gốc EN từ bản 1.5.4241+ là archon; đã thay thế tước Bá tước cũ).",
     "addedAt": "Mặc định (Core + 5 DLCs)",
-    "priority": "standard",
+    "priority": "core",
     "uiFixed": true,
-    "updatedAt": "2026-11-14 (v5 Full Logic Sync: Lowercase + Clean Labels + Split Gender)",
+    "updatedAt": "2026-11-23 (v6.1 Audit Sync)",
     "deprecatedVi": [
       "Chấp Chính Quan Tinh Hệ"
+    ],
+    "aliasesEn": [
+      "Count"
     ]
   },
   {
@@ -8079,13 +8097,13 @@
     "translationVi": "{1} {0}",
     "shortUiVi": "{1} {0}",
     "category": "Kỹ năng / Chức năng",
-    "defType": "Core / Keyed (Misc_Gameplay.xml)",
+    "defType": "Core / Keyed (Misc.xml)",
     "xmlCase": "lower",
     "description": "Khuôn mẫu ghép tên [Đồ vật] + [Chất liệu]: BẮT BUỘC đảo {1} lên trước {0} ('dao găm thép nhựa').",
     "addedAt": "Mặc định (Core + 5 DLCs)",
     "priority": "core",
     "uiFixed": true,
-    "updatedAt": "2026-11-14 (v5 Full Logic Sync: Lowercase + Clean Labels + Split Gender)",
+    "updatedAt": "2026-12-13 (1.7.5028 rev893 Sync)",
     "deprecatedVi": [
       "{0} {1}"
     ]
@@ -8097,13 +8115,13 @@
     "translationVi": "thịt {0}",
     "shortUiVi": "thịt {0}",
     "category": "Kỹ năng / Chức năng",
-    "defType": "Core / Keyed (Misc_Gameplay.xml)",
+    "defType": "Core / Keyed (Misc.xml)",
     "xmlCase": "lower",
     "description": "Khuôn mẫu sinh tên thịt động vật: BẮT BUỘC đảo chữ 'thịt' lên trước {0} ('thịt bò Muffalo').",
     "addedAt": "Mặc định (Core + 5 DLCs)",
     "priority": "core",
     "uiFixed": true,
-    "updatedAt": "2026-11-14 (v5 Full Logic Sync: Lowercase + Clean Labels + Split Gender)",
+    "updatedAt": "2026-12-13 (1.7.5028 rev893 Sync)",
     "deprecatedVi": [
       "{0} thịt"
     ]
@@ -8115,13 +8133,13 @@
     "translationVi": "da {0}",
     "shortUiVi": "da {0}",
     "category": "Kỹ năng / Chức năng",
-    "defType": "Core / Keyed (Misc_Gameplay.xml)",
+    "defType": "Core / CodeTerm",
     "xmlCase": "lower",
-    "description": "Khuôn mẫu sinh tên da thuộc: BẮT BUỘC đảo chữ 'da' lên trước {0} ('da gấu').",
+    "description": "Quy tắc khuôn mẫu đặt tên các ThingDef da thuộc (Leather_*): BẮT BUỘC đặt chữ \"da\" lên trước tên loài (\"da gấu\", \"da sói\"); lưu ý Misc_Gameplay.xml chỉ có MeatLabel và CorpseLabel.",
     "addedAt": "Mặc định (Core + 5 DLCs)",
     "priority": "core",
-    "uiFixed": true,
-    "updatedAt": "2026-11-14 (v5 Full Logic Sync: Lowercase + Clean Labels + Split Gender)",
+    "uiFixed": false,
+    "updatedAt": "2026-11-23 (v6.1 Audit Sync)",
     "deprecatedVi": [
       "{0} da"
     ]
@@ -8133,13 +8151,13 @@
     "translationVi": "xác {0}",
     "shortUiVi": "xác {0}",
     "category": "Kỹ năng / Chức năng",
-    "defType": "Core / Keyed (Misc_Gameplay.xml)",
+    "defType": "Core / Keyed (Misc.xml)",
     "xmlCase": "lower",
     "description": "Khuôn mẫu sinh tên xác chết: BẮT BUỘC đảo chữ 'xác' lên trước {0} ('xác nhện khổng lồ').",
     "addedAt": "Mặc định (Core + 5 DLCs)",
     "priority": "core",
     "uiFixed": true,
-    "updatedAt": "2026-11-14 (v5 Full Logic Sync: Lowercase + Clean Labels + Split Gender)",
+    "updatedAt": "2026-12-13 (1.7.5028 rev893 Sync)",
     "deprecatedVi": [
       "{0} xác"
     ]
@@ -8708,34 +8726,34 @@
   },
   {
     "id": "rw-509",
-    "termEnZh": "DefiniteArticle",
+    "termEnZh": "DefiniteForm",
     "termZh": "{0}",
     "translationVi": "{0}",
     "shortUiVi": "{0}",
     "category": "Kỹ năng / Chức năng",
-    "defType": "Core / Keyed (Misc_Gameplay.xml)",
+    "defType": "Core / Keyed (Grammar.xml)",
     "xmlCase": "lower",
-    "description": "Khuôn mạo từ xác định ('the {0}'): giữ nguyên '{0}', không thêm 'con / cái'; CẤM đặt 'một / tên / con' trước biến *_definite.",
+    "description": "Khuôn mạo từ xác định ('the {0}' -> <DefiniteForm>{0}</DefiniteForm>, đi kèm <DefiniteArticle /> rỗng trong Core_Grammar.xml): giữ nguyên '{0}', không thêm 'con / cái'; CẤM đặt 'một / tên / con' trước biến *_definite.",
     "addedAt": "Bản nâng cấp v5 (Đồng Bộ Logic Engine 100%)",
     "priority": "core",
     "uiFixed": true,
-    "updatedAt": "2026-11-14 (v5 Full Logic Sync: Lowercase + Clean Labels + Split Gender)",
+    "updatedAt": "2026-12-13 (1.7.5028 rev893 Sync)",
     "deprecatedVi": []
   },
   {
     "id": "rw-510",
-    "termEnZh": "IndefiniteArticle",
+    "termEnZh": "IndefiniteForm",
     "termZh": "一个{0}",
     "translationVi": "một {0}",
     "shortUiVi": "một {0}",
     "category": "Kỹ năng / Chức năng",
-    "defType": "Core / Keyed (Misc_Gameplay.xml)",
+    "defType": "Core / Keyed (Grammar.xml)",
     "xmlCase": "lower",
-    "description": "Khuôn mạo từ bất định ('a/an {0}'): dịch 'một {0}'; CẤM viết thêm chữ 'một' trước biến *_indefinite trong câu sự kiện.",
+    "description": "Khuôn mạo từ bất định ('a/an {0}' -> <IndefiniteForm>một {0}</IndefiniteForm>, đi kèm <IndefiniteArticle>một</IndefiniteArticle> trong Core_Grammar.xml): dịch 'một {0}'; CẤM viết thêm chữ 'một' trước biến *_indefinite trong câu sự kiện.",
     "addedAt": "Bản nâng cấp v5 (Đồng Bộ Logic Engine 100%)",
     "priority": "core",
     "uiFixed": true,
-    "updatedAt": "2026-11-14 (v5 Full Logic Sync: Lowercase + Clean Labels + Split Gender)",
+    "updatedAt": "2026-12-13 (1.7.5028 rev893 Sync)",
     "deprecatedVi": []
   },
   {
@@ -8999,6 +9017,82 @@
     "priority": "core",
     "uiFixed": true,
     "updatedAt": "2026-11-14 (v5.1 Anti-Hallucination & Polysemy Shield)",
+    "deprecatedVi": []
+  },
+  {
+    "id": "rw-526",
+    "termEnZh": "Knight (Female .labelFemale)",
+    "aliasesEn": [
+      "Dame"
+    ],
+    "termZh": "女骑士",
+    "translationVi": "nữ hiệp sĩ đế chế",
+    "shortUiVi": "Nữ hiệp sĩ",
+    "category": "Xưng hô / Thành ngữ",
+    "defType": "Royalty / RoyalTitleDef",
+    "xmlCase": "lower",
+    "description": "Thẻ <Knight.labelFemale> (Nữ): nữ hiệp sĩ đế chế.",
+    "addedAt": "2026-11-23 (v6.1 Audit Sync)",
+    "priority": "core",
+    "uiFixed": true,
+    "updatedAt": "2026-11-23 (v6.1 Audit Sync)",
+    "deprecatedVi": []
+  },
+  {
+    "id": "rw-527",
+    "termEnZh": "Baron (Female .labelFemale)",
+    "aliasesEn": [
+      "Baroness"
+    ],
+    "termZh": "女男爵",
+    "translationVi": "nữ tước",
+    "shortUiVi": "Nữ tước",
+    "category": "Xưng hô / Thành ngữ",
+    "defType": "Royalty / RoyalTitleDef",
+    "xmlCase": "lower",
+    "description": "Thẻ <Baron.labelFemale> (Nữ): nữ tước (tránh gọi nữ cư dân là Nam tước).",
+    "addedAt": "2026-11-23 (v6.1 Audit Sync)",
+    "priority": "core",
+    "uiFixed": true,
+    "updatedAt": "2026-11-23 (v6.1 Audit Sync)",
+    "deprecatedVi": []
+  },
+  {
+    "id": "rw-528",
+    "termEnZh": "Proximity detector",
+    "aliasesEn": [
+      "ProximityDetector"
+    ],
+    "termZh": "接近警报器",
+    "translationVi": "cảm biến phát hiện tiếp cận",
+    "shortUiVi": "Cảm biến tàng hình",
+    "category": "Vật phẩm",
+    "defType": "Anomaly / ThingDef",
+    "xmlCase": "lower",
+    "description": "Máy quét phát hiện sinh vật tàng hình tâm linh trong DLC Anomaly (phân biệt với Proximity activator của Royalty).",
+    "addedAt": "2026-11-23 (v6.1 Audit Sync)",
+    "priority": "standard",
+    "uiFixed": true,
+    "updatedAt": "2026-11-23 (v6.1 Audit Sync)",
+    "deprecatedVi": []
+  },
+  {
+    "id": "rw-529",
+    "termEnZh": "Archean tree",
+    "aliasesEn": [
+      "Plant_TreeArchean"
+    ],
+    "termZh": "太古树",
+    "translationVi": "cây cổ sinh Archean",
+    "shortUiVi": "Cây Archean",
+    "category": "Vật phẩm",
+    "defType": "Odyssey / ThingDef",
+    "xmlCase": "lower",
+    "description": "Loài cây công nghệ sinh học cải tạo đất màu mỡ và sinh oxy trong DLC Odyssey; giữ viết Hoa tên riêng Archean đồng bộ với cây Anima, Gauranlen, Polux.",
+    "addedAt": "2026-11-23 (v6.1 Audit Sync)",
+    "priority": "core",
+    "uiFixed": true,
+    "updatedAt": "2026-11-23 (v6.1 Audit Sync)",
     "deprecatedVi": []
   }
 ]

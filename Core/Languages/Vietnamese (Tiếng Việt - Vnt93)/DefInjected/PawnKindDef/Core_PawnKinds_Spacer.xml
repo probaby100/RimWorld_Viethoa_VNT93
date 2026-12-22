@@ -2,11 +2,9 @@
 <LanguageData>
 <!-- EN: ancient soldier -->
   <AncientSoldier.label>chiến binh cổ đại</AncientSoldier.label>
-  <AncientSoldier.labelPlural>chiến binh cổ đại</AncientSoldier.labelPlural>
   
   <!-- EN: space refugee -->
   <SpaceRefugee.label>người tị nạn không gian</SpaceRefugee.label>
-  <SpaceRefugee.labelPlural>người tị nạn không gian</SpaceRefugee.labelPlural>
   
   <!-- EN: space refugee -->
   <SpaceRefugee_Clothed.label>người tị nạn không gian</SpaceRefugee_Clothed.label>

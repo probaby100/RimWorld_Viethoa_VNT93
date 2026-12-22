@@ -1,9 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <LanguageData>
 <!-- EN: activity suppression speed -->
-  <ActivitySuppressionRate.label>tốc độ kìm hãm hoạt động</ActivitySuppressionRate.label>
+  <ActivitySuppressionRate.label>tốc độ chế ngự hoạt động</ActivitySuppressionRate.label>
   <!-- EN: The speed at which this person can suppress unnatural entities. A higher speed means they take less time to suppress each entity. -->
-  <ActivitySuppressionRate.description>Tốc độ người này có thể kìm hãm các thực thể phi tự nhiên. Tốc độ cao hơn nghĩa là họ mất ít thời gian hơn để kìm hãm mỗi thực thể.</ActivitySuppressionRate.description>
+  <ActivitySuppressionRate.description>Tốc độ người này có thể chế ngự các thực thể phi tự nhiên. Tốc độ cao hơn nghĩa là họ mất ít thời gian hơn để chế ngự mỗi thực thể.</ActivitySuppressionRate.description>
   <!-- EN: {0} per hour -->
   <ActivitySuppressionRate.formatString>{0} mỗi giờ</ActivitySuppressionRate.formatString>
   

@@ -217,10 +217,10 @@
   -->
   <Description_Map.rulePack.rulesStrings>
     <li>desc->một tấm bản đồ [physicalDescription], chỉ ra một địa điểm đáng chú ý. [maybe_specialFact] [maybe_authorInfo] [maybe_condition]\n\n[maybe_questInfo]</li>
-    <li>desc->[physicalDescription], tấm [mapType] này [has] [mapContents]. [maybe_specialFact] [maybe_authorInfo] [maybe_condition]\n\n[maybe_questInfo]</li>
-    <li>desc->tấm [mapType] này [physicalDescription] và [has] [mapContents]. [maybe_specialFact] [maybe_authorInfo] [maybe_condition]\n\n[maybe_questInfo]</li>
+    <li>desc->[physicalDescription], [mapType] này [has] [mapContents]. [maybe_specialFact] [maybe_authorInfo] [maybe_condition]\n\n[maybe_questInfo]</li>
+    <li>desc->[mapType] này [physicalDescription] và [has] [mapContents]. [maybe_specialFact] [maybe_authorInfo] [maybe_condition]\n\n[maybe_questInfo]</li>
     <li>desc->một [mapType] chứa đựng [mapContents]. [maybe_specialFact] [maybe_authorInfo] [maybe_condition]\n\n[maybe_questInfo]</li>
-    <li>desc->một tập bản đồ gồm [mapContents]. [maybe_specialFact] [maybe_authorInfo] [maybe_condition]\n\n[maybe_questInfo]</li>
+    <li>desc->một tập bản đồ có [mapContents]. [maybe_specialFact] [maybe_authorInfo] [maybe_condition]\n\n[maybe_questInfo]</li>
     <li>desc->một tấm bản đồ đến từ [place] với [mapContents]. [maybe_specialFact] [maybe_authorInfo] [maybe_condition]\n\n[maybe_questInfo]</li>
     <li>physicalDescription->in trên lớp polymer mỏng chịu nhiệt</li>
     <li>physicalDescription->in laser trên vải siêu bền</li>
@@ -257,7 +257,7 @@
     <li>mapContents->nhiều sơ đồ mới trên từng trang. Một số sơ đồ mô tả rất chi tiết về [mapSubject], trong đó sơ đồ lớn nhất chắc chắn rất [mapSubjectAdj]</li>
     <li>mapContents->sự pha trộn giữa [mapSubject] kỳ ảo và [mapSubject] lịch sử</li>
     <li>mapContents->hàng tá sơ đồ cổ xưa về [mapSubject] [mapSubjectAdj]</li>
-    <li>mapContents->các hình vẽ theo chủ đề. Một bức [depiction] lớn ở chính giữa trông giống một con [Animal], vẽ theo phong cách [artstyle_adj]</li>
+    <li>mapContents->các hình vẽ theo chủ đề. Một [depiction] lớn ở chính giữa trông giống một con [Animal], vẽ theo phong cách [artstyle_adj]</li>
     <li>mapContents->hàng nghìn ký hiệu kỳ lạ, nhiều cái trông giống [mapSubject]. Ký hiệu phổ biến nhất trông như một con [Animal] [emotionalState] vẽ theo phong cách [artstyle_adj]</li>
     <li>mapContents->những dấu hiệu thời gian rõ rệt. Một sơ đồ vẽ bằng nét tay khác thể hiện [mapSubject] cổ xưa tại [place]</li>
     <li>mapContents->sơ đồ chi tiết về [mapSubject] tại [place] và mối liên hệ với [mapSubject] [mapSubjectAdj]</li>
@@ -268,8 +268,8 @@
     <li>mapContents->tọa độ của hàng loạt [mapSubject] [mapSubjectAdj]</li>
     <li>mapContents->những tọa độ được đánh dấu nổi bật bằng bút dạ vàng</li>
     <li>mapContents->bản vẽ các vùng lãnh thổ lân cận. Những ký hiệu thô sơ đánh dấu nơi trú ẩn an toàn và kho giấu đồ</li>
-    <li>mapContents->vị trí các khu bảo tồn [Animal] với số lượng [Quantity_adjphrase]. Những dấu 'X' đỏ cũng đánh dấu nhiều ngôi mộ</li>
-    <li>mapContents->chẳng có gì quan trọng cả. Hoặc ít ra thoạt nhìn là vậy</li>
+    <li>mapContents->vị trí của [Quantity_adjphrase] khu bảo tồn [Animal]. Những dấu 'X' đỏ cũng đánh dấu nhiều ngôi mộ</li>
+    <li>mapContents->nội dung chẳng có gì quan trọng cả. Hoặc ít ra thoạt nhìn là vậy</li>
     <li>mapContents->những đường lưới mờ nhạt. Mỗi góc phần tư đều chứa [mapSubject] [mapSubjectAdj]</li>
     <li>mapContents->[Quantity_adjphrase] [mapSubject] thể hiện theo phong cách [artstyle_adj]. Bên dưới mỗi hình là một con [Animal] [AdjectiveAny]</li>
     <li>maybe_specialFact-></li>
@@ -666,7 +666,7 @@
     <li>direction->phương tây</li>
     <li>direction(p=0.2)->ngầm dưới đất</li>
     <li>direction(p=0.2)->dưới lòng đất</li>
-    <li>mapSubject->những con đường</li>
+    <li>mapSubject->tuyến đường</li>
     <li>mapSubject->lối mòn</li>
     <li>mapSubject->con đường</li>
     <li>mapSubject->hang động</li>
@@ -842,7 +842,7 @@
   -->
   <Namer_Map.rulePack.rulesStrings>
     <li>title(p=2)->[mapNoun] [mapType] Về [subject]</li>
-    <li>title(p=2)->[maybeThe] [map] [mapType]</li>
+    <li>title(p=2)->[maybeThe] [map] - [mapType]</li>
     <li>title(p=2)->[map] [maybeAdjective] Của [ANYPAWN_nameIndef] [maybeAdjective]</li>
     <li>title->[mapNoun] [mapType]: [subject]</li>
     <li>title->[mapNoun] Về [mapSubject] [mapSubjectAdj]</li>
@@ -861,12 +861,12 @@
     <li>map->[mapNoun] Về [mapSubject]</li>
     <li>map->[mapNoun] Về [mapSubject] [mapSubjectAdj]</li>
     <li>mapNoun(p=5)->Bản Đồ</li>
-    <li>mapNoun(p=2)->Tập Bản Đồ</li>
+    <li>mapNoun(p=2)->Địa Đồ</li>
     <li>mapNoun->Niên Giám</li>
     <li>mapNoun->Biểu Đồ</li>
-    <li>mapNoun->Bản Khảo Sát</li>
+    <li>mapNoun->Khảo Sát</li>
     <li>mapNoun->Nghiên Cứu</li>
-    <li>mapNoun->Tập Sách Mỏng</li>
+    <li>mapNoun->Sách Mỏng</li>
     <li>mapType(p=2)->[Animal]</li>
     <li>mapType(p=2)->[TreeType]</li>
     <li>mapType->Đường Đồng Mức</li>

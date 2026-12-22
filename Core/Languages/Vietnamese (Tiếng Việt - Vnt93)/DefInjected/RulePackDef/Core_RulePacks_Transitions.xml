@@ -72,19 +72,19 @@
     <li>everywhere->far and wide</li>
   -->
   <Transition_DiedExplosive.rulePack.rulesStrings>
-    <li>die(p=3)->phát nổ [flavor]</li>
-    <li>die(p=3)->phát nổ [flavorsuffix]</li>
-    <li>die->kích nổ [flavor]</li>
-    <li>die->kích nổ [flavorsuffix]</li>
-    <li>die->nổ tung [flavor]</li>
-    <li>die->nổ tung [flavorsuffix]</li>
-    <li>died(p=3)->đã phát nổ [flavor]</li>
-    <li>died->đã kích nổ [flavor]</li>
-    <li>died->đã nổ tung [flavor]</li>
-    <li>flavor(p=0.2)->thành một [fireball] hóa chất</li>
-    <li>flavor->thành một [fireball] màu [Color]</li>
-    <li>flavor->thành một [fireball] [AdjectiveLarge]</li>
-    <li>flavor(p=4)->thành một [fireball]</li>
+    <li>die(p=3)->phát nổ[flavor]</li>
+    <li>die(p=3)->phát nổ[flavorsuffix]</li>
+    <li>die->kích nổ[flavor]</li>
+    <li>die->kích nổ[flavorsuffix]</li>
+    <li>die->nổ tung[flavor]</li>
+    <li>die->nổ tung[flavorsuffix]</li>
+    <li>died(p=3)->đã phát nổ[flavor]</li>
+    <li>died->đã kích nổ[flavor]</li>
+    <li>died->đã nổ tung[flavor]</li>
+    <li>flavor(p=0.2)-> thành một [fireball] hóa chất</li>
+    <li>flavor-> thành một [fireball] màu [Color]</li>
+    <li>flavor-> thành một [fireball] [AdjectiveLarge]</li>
+    <li>flavor(p=4)-> thành một [fireball]</li>
     <li>flavor(p=4)-></li>
     <li>flavorsuffix->, làm [pieces] văng tung tóe [everywhere]</li>
     <li>flavorsuffix(SUBJECT_flesh!=Mechanoid,p=2)->, làm [Gore] bắn tung tóe [everywhere]</li>

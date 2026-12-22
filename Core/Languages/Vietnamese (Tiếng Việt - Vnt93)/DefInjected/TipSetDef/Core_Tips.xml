@@ -45,7 +45,7 @@
   <!-- EN: EMP bursts instantly break personal shields. -->
   <GameplayTips.EMPDisablesPersonalShields>Xung điện từ EMP phá vỡ ngay lập tức các lá chắn cá nhân.</GameplayTips.EMPDisablesPersonalShields>
   <!-- EN: The hunter stealth stat reduces the chance of animal attacks. It is affected by the hunter's animals and shooting skills. -->
-  <GameplayTips.HunterStealth>Chỉ số ẩn nấp của thợ săn giúp giảm nguy cơ bị động vật tấn công. Chỉ số này chịu ảnh hưởng bởi kỹ năng Thuần Thú và Bắn Súng của thợ săn.</GameplayTips.HunterStealth>
+  <GameplayTips.HunterStealth>Chỉ số ẩn nấp của thợ săn giúp giảm nguy cơ bị động vật tấn công. Chỉ số này chịu ảnh hưởng bởi kỹ năng Chăn Nuôi và Bắn Súng của thợ săn.</GameplayTips.HunterStealth>
   <!-- EN: Animals are more likely to attack when harmed from close range. Long-range, slow-firing weapons are safest for hunting. -->
   <GameplayTips.AnimalsAttackCloseRange>Động vật có xu hướng phản công cao hơn khi bị gây thương tích từ cự ly gần. Những vũ khí tầm xa có tốc độ bắn chậm là an toàn nhất để đi săn.</GameplayTips.AnimalsAttackCloseRange>
   <!-- EN: Entire herds of animals may attack you when you try to hunt them. Accept the risk before hunting, or choose weaker prey. -->

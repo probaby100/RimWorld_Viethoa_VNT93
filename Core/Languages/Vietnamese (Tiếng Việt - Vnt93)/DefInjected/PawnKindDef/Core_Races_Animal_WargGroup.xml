@@ -2,30 +2,9 @@
 <LanguageData>
 <!-- EN: warg -->
   <Warg.label>sói Warg</Warg.label>
-  <Warg.labelFemale>sói Warg cái</Warg.labelFemale>
-  <Warg.labelFemalePlural>sói Warg cái</Warg.labelFemalePlural>
-  <Warg.labelMale>sói Warg đực</Warg.labelMale>
-  <Warg.labelMalePlural>sói Warg đực</Warg.labelMalePlural>
-  <Warg.labelPlural>sói Warg</Warg.labelPlural>
   <!-- EN: warg puppy -->
   <Warg.lifeStages.warg_puppy.label>sói Warg non</Warg.lifeStages.warg_puppy.label>
-  <Warg.lifeStages.warg_puppy.labelFemale>sói Warg non</Warg.lifeStages.warg_puppy.labelFemale>
-  <Warg.lifeStages.warg_puppy.labelFemalePlural>sói Warg non</Warg.lifeStages.warg_puppy.labelFemalePlural>
-  <Warg.lifeStages.warg_puppy.labelMale>sói Warg non</Warg.lifeStages.warg_puppy.labelMale>
-  <Warg.lifeStages.warg_puppy.labelMalePlural>sói Warg non</Warg.lifeStages.warg_puppy.labelMalePlural>
   <!-- EN: warg puppies -->
   <Warg.lifeStages.warg_puppy.labelPlural>sói Warg non</Warg.lifeStages.warg_puppy.labelPlural>
-  <Warg.lifeStages.1.label>sói Warg tơ</Warg.lifeStages.1.label>
-  <Warg.lifeStages.1.labelFemale>sói Warg cái tơ</Warg.lifeStages.1.labelFemale>
-  <Warg.lifeStages.1.labelFemalePlural>sói Warg cái tơ</Warg.lifeStages.1.labelFemalePlural>
-  <Warg.lifeStages.1.labelMale>sói Warg đực tơ</Warg.lifeStages.1.labelMale>
-  <Warg.lifeStages.1.labelMalePlural>sói Warg đực tơ</Warg.lifeStages.1.labelMalePlural>
-  <Warg.lifeStages.1.labelPlural>sói Warg tơ</Warg.lifeStages.1.labelPlural>
-  <Warg.lifeStages.2.label>sói Warg</Warg.lifeStages.2.label>
-  <Warg.lifeStages.2.labelFemale>sói Warg cái</Warg.lifeStages.2.labelFemale>
-  <Warg.lifeStages.2.labelFemalePlural>sói Warg cái</Warg.lifeStages.2.labelFemalePlural>
-  <Warg.lifeStages.2.labelMale>sói Warg đực</Warg.lifeStages.2.labelMale>
-  <Warg.lifeStages.2.labelMalePlural>sói Warg đực</Warg.lifeStages.2.labelMalePlural>
-  <Warg.lifeStages.2.labelPlural>sói Warg</Warg.lifeStages.2.labelPlural>
   
 </LanguageData>

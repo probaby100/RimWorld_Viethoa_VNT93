@@ -45,14 +45,14 @@
     <li>r_logentry->[prefix] [injured] [RECIPIENT_definite].</li>
     <li>r_logentry->[prefix] [destroyed_past] [destroyed_targets] của [RECIPIENT_definite].</li>
     <li>r_logentry->[prefix] [destroyed_past] [destroyed_targets] của [RECIPIENT_definite] [strikeAdv].</li>
-    <li>r_logentry->[prefix] [destroyed_past] [strikeAdv] [destroyed_targets] của [RECIPIENT_definite].</li>
+    <li>r_logentry->[prefix] [destroyed_past] cả [destroyed_targets] của [RECIPIENT_definite] [strikeAdv].</li>
     <li>r_logentry->[prefix] [destroyed_past] [destroyed_targets] của [RECIPIENT_definite] và [damaged_past] [damaged_targets] [RECIPIENT_possessive].</li>
     <li>r_logentry(recipient_part_destroyed_count==0)->[prefix] [damaged_past] [damaged_targets] của [RECIPIENT_definite].</li>
     <li>r_logentry(recipient_part_destroyed_count==0)->[prefix] [damaged_past] [damaged_targets] của [RECIPIENT_definite] [strikeAdv].</li>
-    <li>r_logentry(recipient_part_destroyed_count==0)->[prefix] [damaged_past] [strikeAdv] [damaged_targets] của [RECIPIENT_definite].</li>
+    <li>r_logentry(recipient_part_destroyed_count==0)->[prefix] [damaged_past] cả [damaged_targets] của [RECIPIENT_definite] [strikeAdv].</li>
     <li>r_logentry->[INITIATOR_definite] [damaged_past] [RECIPIENT_definite].</li>
     <li>r_logentry->[INITIATOR_definite] [damaged_past] [RECIPIENT_definite] [strikeAdv].</li>
-    <li>r_logentry->[RECIPIENT_definite] bị [damaged_past].</li>
+    <li>r_logentry->Sức ép vụ nổ [damaged_past] [RECIPIENT_definite].</li>
     <li>r_logentry(p=0.001)->[RECIPIENT_definite] rơi vào tâm một vụ nổ.</li>
     <li>r_logentry(p=0.001)->Một vụ nổ đánh trúng [RECIPIENT_definite].</li>
     <li>blast->vụ nổ</li>
@@ -183,7 +183,7 @@
     <li>damaged_suffix(RECIPIENT_flesh!=Mechanoid)->với vết máu chảy ròng</li>
     <li>damaged_suffix(RECIPIENT_flesh!=Mechanoid)->lộ cả phần thịt bên trong</li>
     <li>to->thành</li>
-    <li>to->biến thành</li>
+    <li>to->ra thành</li>
     <li>missed->bắn trượt</li>
     <li>missed->bắn hụt trong gang tấc</li>
   </Combat_RangedDamage.rulePack.rulesStrings>
@@ -213,25 +213,25 @@
     <li>missed->narrowly missed</li>
   -->
   <Combat_RangedDeflect.rulePack.rulesStrings>
-    <li>r_logentry->[projectile] của [INITIATOR_definite] [damaged_past] [RECIPIENT_definite][damaged_target] [deflected_result].</li>
-    <li>r_logentry(p=2)->[projectile] của [INITIATOR_definite] [missed] [ORIGINALTARGET_definite] rồi [damaged_past] [RECIPIENT_definite][damaged_target_possessive_opt] [deflected_result].</li>
-    <li>r_logentry->[projectile] của [INITIATOR_definite] [damaged_past] [RECIPIENT_definite][damaged_target_possessive_opt] [deflected_result].</li>
-    <li>r_logentry(p=0.2)->[INITIATOR_definite] bắn trúng [RECIPIENT_definite][damaged_target_possessive_opt] bằng [projectile] [deflected_result].</li>
-    <li>r_logentry(p=0.2)->[projectile] của [INITIATOR_definite] găm trúng [RECIPIENT_definite][damaged_target_possessive_opt] [deflected_result].</li>
-    <li>r_logentry(p=0.4)->[INITIATOR_definite] [missed] [ORIGINALTARGET_definite] rồi bắn trúng [RECIPIENT_definite][damaged_target_possessive_opt] bằng [projectile] [deflected_result].</li>
-    <li>r_logentry(p=0.4)->[projectile] của [INITIATOR_definite] [missed] [ORIGINALTARGET_definite] rồi găm trúng [RECIPIENT_definite][damaged_target_possessive_opt] [deflected_result].</li>
-    <li>r_logentry(p=0.2)->[INITIATOR_definite] nhắm vào [ORIGINALTARGET_definite] nhưng lại bắn trúng [RECIPIENT_definite][damaged_target_possessive_opt] bằng [projectile] [deflected_result].</li>
+    <li>r_logentry->[projectile] của [INITIATOR_definite] [damaged_past] [RECIPIENT_definite][damaged_target][deflected_result].</li>
+    <li>r_logentry(p=2)->[projectile] của [INITIATOR_definite] [missed] [ORIGINALTARGET_definite] rồi [damaged_past] [RECIPIENT_definite][damaged_target_possessive_opt][deflected_result].</li>
+    <li>r_logentry->[projectile] của [INITIATOR_definite] [damaged_past] [RECIPIENT_definite][damaged_target_possessive_opt][deflected_result].</li>
+    <li>r_logentry(p=0.2)->[INITIATOR_definite] bắn trúng [RECIPIENT_definite][damaged_target_possessive_opt] bằng [projectile][deflected_result].</li>
+    <li>r_logentry(p=0.2)->[projectile] của [INITIATOR_definite] găm trúng [RECIPIENT_definite][damaged_target_possessive_opt][deflected_result].</li>
+    <li>r_logentry(p=0.4)->[INITIATOR_definite] [missed] [ORIGINALTARGET_definite] rồi bắn trúng [RECIPIENT_definite][damaged_target_possessive_opt] bằng [projectile][deflected_result].</li>
+    <li>r_logentry(p=0.4)->[projectile] của [INITIATOR_definite] [missed] [ORIGINALTARGET_definite] rồi găm trúng [RECIPIENT_definite][damaged_target_possessive_opt][deflected_result].</li>
+    <li>r_logentry(p=0.2)->[INITIATOR_definite] nhắm vào [ORIGINALTARGET_definite] nhưng lại bắn trúng [RECIPIENT_definite][damaged_target_possessive_opt] bằng [projectile][deflected_result].</li>
     <li>projectile(p=0.05)->phát bắn</li>
     <li>damaged_target_possessive_opt-></li>
     <li>damaged_target_possessive_opt(recipient_part_damaged0_outside==True)-> (vào [recipient_part_damaged0_label])</li>
-    <li>deflected_result->nhưng [adverb_deflected]</li>
+    <li>deflected_result-> nhưng [adverb_deflected]</li>
     <li>deflected_result->, [deflected_consequence]</li>
     <li>adverb_deflected_opt(p=4)-></li>
-    <li>adverb_deflected_opt->[adverb_deflected]</li>
+    <li>adverb_deflected_opt-> [adverb_deflected]</li>
     <li>adverb_deflected->hoàn toàn vô hại</li>
     <li>adverb_deflected->chẳng hề hấn gì</li>
-    <li>deflected_consequence->nhưng phát đạn [scraped_past] [adverb_deflected_opt]</li>
-    <li>deflected_consequence->bật [scraped_present] [adverb_deflected_opt] khỏi lớp giáp [RECIPIENT_possessive]</li>
+    <li>deflected_consequence->nhưng phát đạn [scraped_past][adverb_deflected_opt]</li>
+    <li>deflected_consequence->bật [scraped_present][adverb_deflected_opt] khỏi lớp giáp [RECIPIENT_possessive]</li>
     <li>scraped_past->đã dội ngược ra</li>
     <li>scraped_present->dội ngược</li>
     <li>missed->bắn trượt</li>
@@ -275,16 +275,16 @@
     <li>r_logentry(RECIPIENT_missing==True)->[INITIATOR_definite] [shot_a] [projectile].</li>
     <li>r_logentry(RECIPIENT_missing==True)->[INITIATOR_definite] [shot] [WEAPON_label] [INITIATOR_possessive].</li>
     <li>shot_a(p=2)->[verb_shot]</li>
-    <li>shot_a->[verb_shot] [skillAdv]</li>
+    <li>shot_a->ngắm bắn [skillAdv] rồi [verb_shot]</li>
     <li>shot(p=2)->[verb_shot]</li>
-    <li>shot->[verb_shot] [skillAdv]</li>
+    <li>shot->ngắm bắn [skillAdv] rồi [verb_shot]</li>
     <li>shotat->bắn [aburst] về phía</li>
-    <li>shotat->bắn [skillAdv] [aburst] về phía</li>
+    <li>shotat->bắn [aburst] [skillAdv] nhắm vào</li>
     <li>shotat(p=0.5)->tìm cách bắn [aburst] về phía</li>
-    <li>shotat(p=0.3)->bóp cò nhắm bắn</li>
-    <li>shotat(p=0.2)->bóp cò [skillAdv] nhắm bắn</li>
+    <li>shotat(p=0.3)->bóp cò nhắm bắn về phía</li>
+    <li>shotat(p=0.2)->bóp cò bắn [skillAdv] nhắm vào</li>
     <li>shotat->khai hỏa [aburst] về phía</li>
-    <li>shotat->khai hỏa [aburst] [skillAdv] về phía</li>
+    <li>shotat->khai hỏa [aburst] [skillAdv] nhắm vào</li>
     <li>shotat(p=0.5)->lên nòng ngắm bắn [aburst] về phía</li>
     <li>shotat(p=0.5)->ngắm bắn [skillAdv] rồi khai hỏa [aburst] về phía</li>
     <li>shotat(p=0.3)->nổ súng về phía</li>
@@ -326,10 +326,10 @@
     <li>r_logentry->[INITIATOR_definite] đã [threw_a] [projectile] về phía [RECIPIENT_definite].</li>
     <li>r_logentry(RECIPIENT_missing==True)->[INITIATOR_definite] đã [threw] [projectile] [INITIATOR_possessive].</li>
     <li>r_logentry(RECIPIENT_missing==True)->[INITIATOR_definite] đã [threw_a] [projectile].</li>
-    <li>threw_a->[adverb_threw] [verb_threw]</li>
+    <li>threw_a->canh hướng [adverb_threw] rồi [verb_threw]</li>
     <li>threw_a(p=2)->[verb_threw]</li>
     <li>threw(p=2)->[verb_threw]</li>
-    <li>threw->[adverb_threw] [verb_threw]</li>
+    <li>threw->canh hướng [adverb_threw] rồi [verb_threw]</li>
     <li>verb_threw->ném</li>
     <li>verb_threw->quăng</li>
     <li>verb_threw->phóng</li>

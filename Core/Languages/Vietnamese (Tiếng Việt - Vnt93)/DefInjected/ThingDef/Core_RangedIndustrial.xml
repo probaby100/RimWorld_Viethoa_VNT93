@@ -53,7 +53,7 @@
   <!-- EN: autopistol -->
   <Gun_Autopistol.label>súng ngắn tự động</Gun_Autopistol.label>
   <!-- EN: An ancient pattern blowback-operated self-loading pistol. It lacks stopping power and range, but is quick to fire. -->
-  <Gun_Autopistol.description>Một mẫu súng ngắn tự nạp đạn theo cơ chế lùi nòng kiểu cổ. Nó thiếu uy lực triệt hạ và tầm bắn xa, nhưng khai hỏa rất nhanh.</Gun_Autopistol.description>
+  <Gun_Autopistol.description>Một mẫu súng ngắn tự nạp đạn theo cơ chế giật lùi kiểu cổ. Nó thiếu uy lực triệt hạ và tầm bắn xa, nhưng khai hỏa rất nhanh.</Gun_Autopistol.description>
   <!-- EN: grip -->
   <Gun_Autopistol.tools.grip.label>báng cầm</Gun_Autopistol.tools.grip.label>
   <!-- EN: barrel -->

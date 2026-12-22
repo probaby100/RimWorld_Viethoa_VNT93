@@ -3,7 +3,7 @@
 <!-- EN: beautiful -->
   <Beauty.degreeDatas.beautiful.label>tuyệt sắc</Beauty.degreeDatas.beautiful.label>
   <!-- EN: [PAWN_nameDef] is exceptionally beautiful, with an exotic-yet-familiar facial structure and an arresting gaze. People are attracted to [PAWN_objective] before [PAWN_pronoun] even opens [PAWN_possessive] mouth. -->
-  <Beauty.degreeDatas.beautiful.description>[PAWN_nameDef] sở hữu vẻ đẹp xuất chúng, với đường nét khuôn mặt vừa lạ lẫm vừa gần gũi cùng ánh nhìn hút hồn. Mọi người đã bị [PAWN_objective] thu hút ngay cả trước khi [PAWN_pronoun] kịp mở miệng [PAWN_possessive].</Beauty.degreeDatas.beautiful.description>
+  <Beauty.degreeDatas.beautiful.description>[PAWN_nameDef] sở hữu vẻ đẹp xuất chúng, với đường nét khuôn mặt vừa lạ lẫm vừa gần gũi cùng ánh nhìn hút hồn. Mọi người đã bị [PAWN_objective] thu hút bởi sức quyến rũ [PAWN_possessive] ngay cả trước khi [PAWN_pronoun] kịp mở lời.</Beauty.degreeDatas.beautiful.description>
   <!-- EN: pretty -->
   <Beauty.degreeDatas.pretty.label>ưa nhìn</Beauty.degreeDatas.pretty.label>
   <!-- EN: [PAWN_nameDef] has a pretty face, which predisposes people to like [PAWN_objective]. -->

@@ -18,9 +18,9 @@
   <!-- EN: bioferrite burner -->
   <BioferriteBurner.label>đầu đốt sắt sinh học</BioferriteBurner.label>
   <!-- EN: This weapon has a bioferrite-powered flamethrower unit. The burner generates a blast of flame from a pressurized bioferrite charge. Once used, it must be reloaded using bioferrite. -->
-  <BioferriteBurner.description>Vũ khí này được gắn thêm một bộ phun lửa vận hành bằng sắt sinh học. Đầu đốt này phóng ra một luồng lửa từ lượng nạp sắt sinh học nén áp. Sau khi sử dụng, nó phải được nạp lại bằng sắt sinh học.</BioferriteBurner.description>
+  <BioferriteBurner.description>Vũ khí này được gắn thêm một bộ phun lửa vận hành bằng sắt sinh học. Đầu đốt này phóng ra một luồng lửa từ một lượt nạp sắt sinh học nén áp. Sau khi sử dụng, nó phải được nạp lại bằng sắt sinh học.</BioferriteBurner.description>
   <!-- EN: burner charge -->
-  <BioferriteBurner.abilityProps.chargeNoun>lượng nạp đầu đốt</BioferriteBurner.abilityProps.chargeNoun>
+  <BioferriteBurner.abilityProps.chargeNoun>lượt nạp đầu đốt</BioferriteBurner.abilityProps.chargeNoun>
   <!-- EN: on cooldown -->
   <BioferriteBurner.abilityProps.cooldownGerund>đang hồi chiêu</BioferriteBurner.abilityProps.cooldownGerund>
   <!-- EN: fiery -->
@@ -35,7 +35,7 @@
   <!-- EN: birdshot pellets -->
   <BirdshotPellets.label>đạn bi nhỏ</BirdshotPellets.label>
   <!-- EN: This weapon fires shells containing smaller pellets than normal. It's much more accurate at close range, but less effective at long range. -->
-  <BirdshotPellets.description>Vũ khí này bắn ra loại vỏ đạn chứa các viên bi nhỏ hơn bình thường. Nó chính xác hơn nhiều ở cự ly gần, nhưng kém hiệu quả hơn ở cự ly xa.</BirdshotPellets.description>
+  <BirdshotPellets.description>Vũ khí này bắn ra loại đạn chứa các viên bi nhỏ hơn bình thường. Nó chính xác hơn nhiều ở cự ly gần, nhưng kém hiệu quả hơn ở cự ly xa.</BirdshotPellets.description>
   <!-- EN: birdshot -->
   <BirdshotPellets.traitAdjectives.0>đạn ria</BirdshotPellets.traitAdjectives.0>
   <!-- EN: nearshot -->
@@ -84,7 +84,7 @@
   <!-- EN: EMP cannon -->
   <EMPLauncher.label>pháo phụ EMP</EMPLauncher.label>
   <!-- EN: This weapon has an attached EMP shell launcher. The shell emits a burst of electromagnetic energy that stuns electronic targets like turrets and mechanoids. Once fired, it must be reloaded using steel. -->
-  <EMPLauncher.description>Vũ khí này có gắn kèm một ống phóng đạn EMP. Viên đạn sẽ phát ra một luồng năng lượng điện từ làm choáng các mục tiêu điện tử như ụ súng và cỗ máy cơ giới. Sau khi bắn, nó phải được nạp lại bằng thép.</EMPLauncher.description>
+  <EMPLauncher.description>Vũ khí này có gắn kèm một ống phóng đạn EMP. Viên đạn sẽ phát ra một luồng năng lượng điện từ làm choáng các mục tiêu điện tử như tháp pháo và cơ giới. Sau khi bắn, nó phải được nạp lại bằng thép.</EMPLauncher.description>
   <!-- EN: shell -->
   <EMPLauncher.abilityProps.chargeNoun>viên đạn</EMPLauncher.abilityProps.chargeNoun>
   <!-- EN: on cooldown -->
@@ -98,9 +98,9 @@
 <!-- EN: EMP pulser -->
   <EMPPulser.label>bộ phát xung EMP</EMPPulser.label>
   <!-- EN: This weapon can emit a burst of energy centered on the user. The burst will stun nearby electronic targets like mechanoids or turrets. Once used, the pulser takes some time to recharge. -->
-  <EMPPulser.description>Vũ khí này có thể phát ra một luồng năng lượng lấy người dùng làm tâm. Luồng năng lượng sẽ làm choáng các mục tiêu điện tử ở gần như cỗ máy cơ giới hay ụ súng. Sau khi sử dụng, bộ phát xung cần một khoảng thời gian để nạp lại.</EMPPulser.description>
+  <EMPPulser.description>Vũ khí này có thể phát ra một luồng năng lượng lấy người dùng làm tâm. Luồng năng lượng sẽ làm choáng các mục tiêu điện tử ở gần như cơ giới hoặc tháp pháo. Sau khi sử dụng, bộ phát xung cần một khoảng thời gian để nạp lại.</EMPPulser.description>
   <!-- EN: charge -->
-  <EMPPulser.abilityProps.chargeNoun>lượng nạp</EMPPulser.abilityProps.chargeNoun>
+  <EMPPulser.abilityProps.chargeNoun>lượt nạp</EMPPulser.abilityProps.chargeNoun>
   <!-- EN: on cooldown -->
   <EMPPulser.abilityProps.cooldownGerund>đang hồi chiêu</EMPPulser.abilityProps.cooldownGerund>
   <!-- EN: pulse -->
@@ -111,7 +111,7 @@
   <!-- EN: EMP rounds -->
   <EMPRounds.label>đạn EMP</EMPRounds.label>
   <!-- EN: This weapon fires rounds with embedded EMP capacitors, which will temporarily disable electronics and mechanoids. -->
-  <EMPRounds.description>Vũ khí này bắn ra loại đạn tích hợp tụ điện EMP, giúp vô hiệu hóa tạm thời các thiết bị điện tử và cỗ máy cơ giới.</EMPRounds.description>
+  <EMPRounds.description>Vũ khí này bắn ra loại đạn tích hợp tụ điện EMP, giúp vô hiệu hóa tạm thời các thiết bị điện tử và cơ giới.</EMPRounds.description>
   <!-- EN: EMP -->
   <EMPRounds.traitAdjectives.0>xung điện từ</EMPRounds.traitAdjectives.0>
   <!-- EN: electric -->
@@ -228,7 +228,7 @@
   <!-- EN: incendiary pellets -->
   <IncendiaryPellets.label>đạn bi cháy</IncendiaryPellets.label>
   <!-- EN: This weapon fires phosphorus pellets that have a chance to ignite targets. -->
-  <IncendiaryPellets.description>Vũ khí này bắn ra các viên bi phốt pho có khả năng bén lửa lên mục tiêu.</IncendiaryPellets.description>
+  <IncendiaryPellets.description>Vũ khí này bắn ra các viên bi phốt pho có khả năng gây cháy mục tiêu.</IncendiaryPellets.description>
   <!-- EN: red -->
   <IncendiaryPellets.traitAdjectives.0>đỏ rực</IncendiaryPellets.traitAdjectives.0>
   <!-- EN: fiery -->
@@ -432,7 +432,7 @@
   <!-- EN: smoke launcher -->
   <SmokeLauncher.label>ống phóng đạn khói</SmokeLauncher.label>
   <!-- EN: This weapon has an attached smoke shell launcher. The shell releases smoke that obscures incoming shots and prevents turrets from locking on. Once fired, it must be reloaded using steel. -->
-  <SmokeLauncher.description>Vũ khí này có gắn kèm một ống phóng đạn khói. Viên đạn sẽ tỏa ra màn khói che khuất đường đạn bay tới và ngăn ụ súng khóa mục tiêu. Sau khi bắn, nó phải được nạp lại bằng thép.</SmokeLauncher.description>
+  <SmokeLauncher.description>Vũ khí này có gắn kèm một ống phóng đạn khói. Viên đạn sẽ tỏa ra màn khói che khuất đường đạn bay tới và ngăn tháp pháo khóa mục tiêu. Sau khi bắn, nó phải được nạp lại bằng thép.</SmokeLauncher.description>
   <!-- EN: shell -->
   <SmokeLauncher.abilityProps.chargeNoun>viên đạn</SmokeLauncher.abilityProps.chargeNoun>
   <!-- EN: on cooldown -->

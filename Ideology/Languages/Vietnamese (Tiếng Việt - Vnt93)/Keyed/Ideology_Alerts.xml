@@ -71,7 +71,7 @@
   <!-- EN: Ritual opportunity soon -->
   <AlertRitualComing>Sắp tới thời điểm hành lễ</AlertRitualComing>
   <!-- EN: A ritual opportunity is coming soon for following rituals -->
-  <AlertRitualComingDesc>Sắp có cơ hội cử hành nghi lễ cho các nghi lễ sau</AlertRitualComingDesc>
+  <AlertRitualComingDesc>Sắp đến thời điểm cử hành các nghi lễ sau</AlertRitualComingDesc>
   <!-- EN: Opportunities expire after {0} days, and reoccur on the same day each year. -->
   <AlertRitualComingExtra>Cơ hội sẽ hết hạn sau {0} ngày và lặp lại vào cùng ngày đó mỗi năm.</AlertRitualComingExtra>
   <!-- EN: {0} on {1}, {2} before opportunity arises -->
@@ -100,7 +100,7 @@
   <!-- EN: Connector not assigned to plant cutting -->
   <AlertConnectedPawnNotAssignedToPlantCuttingLabel>Người kết nối chưa được giao việc Đốn Cây</AlertConnectedPawnNotAssignedToPlantCuttingLabel>
   <!-- EN: You have Gauranlen trees which are set to be pruned, but their connectors are not assigned to plant cutting.\n\nYou should assign plant cutting work to the following people -->
-  <AlertConnectedPawnNotAssignedToPlantCuttingDesc>Bạn có những cây cộng sinh Gauranlen được thiết lập để cắt tỉa, nhưng người kết nối với chúng chưa được phân công công việc Đốn Cây.\n\nBạn nên giao công việc Đốn Cây cho những người sau</AlertConnectedPawnNotAssignedToPlantCuttingDesc>
+  <AlertConnectedPawnNotAssignedToPlantCuttingDesc>Bạn có những cây cộng sinh Gauranlen được thiết lập để cắt tỉa, nhưng người kết nối với chúng chưa được giao việc Đốn Cây.\n\nBạn nên giao công việc Đốn Cây cho những người sau</AlertConnectedPawnNotAssignedToPlantCuttingDesc>
 
   <!-- EN: Fuel node explodes in {0} -->
   <AlertFuelNodeIgniting>Bồn nhiên liệu nổ sau {0}</AlertFuelNodeIgniting>

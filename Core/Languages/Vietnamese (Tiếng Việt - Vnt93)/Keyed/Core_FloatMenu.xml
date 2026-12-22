@@ -600,7 +600,7 @@
   <CannotRepair>Không thể sửa chữa {0}</CannotRepair>
 
   <!-- EN: Cannot enter -->
-  <CannotEnter>Không thể tiến vào</CannotEnter>
+  <CannotEnter>Không thể vào</CannotEnter>
   
   <!-- EN: Cannot enter {0} -->
   <CannotEnterPortal>Không thể tiến vào {0}</CannotEnterPortal>

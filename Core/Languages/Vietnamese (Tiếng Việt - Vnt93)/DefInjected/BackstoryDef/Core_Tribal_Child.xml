@@ -17,7 +17,7 @@
   <!-- EN: [PAWN_nameDef] had a knack for art. Traders and collectors from many different societies sought to buy [PAWN_possessive] creations. -->
   <BuddingArtist44.description>[PAWN_nameDef] sớm bộc lộ năng khiếu nghệ thuật. Thương nhân và những nhà sưu tầm từ nhiều cộng đồng khác nhau đều tìm mua các tác phẩm [PAWN_possessive].</BuddingArtist44.description>
   <!-- EN: budding artist -->
-  <BuddingArtist44.title>họa sĩ triển vọng</BuddingArtist44.title>
+  <BuddingArtist44.title>nghệ sĩ triển vọng</BuddingArtist44.title>
   <!-- EN: artist -->
   <BuddingArtist44.titleShort>nghệ sĩ</BuddingArtist44.titleShort>
   
@@ -47,7 +47,7 @@
   <!-- EN: fire keeper -->
   <FireKeeper44.title>người giữ lửa</FireKeeper44.title>
   <!-- EN: firekeep -->
-  <FireKeeper44.titleShort>giữ lửa</FireKeeper44.titleShort>
+  <FireKeeper44.titleShort>người giữ lửa</FireKeeper44.titleShort>
   
   <!-- EN: [PAWN_nameDef] tended the muffalo herds, keeping them safe from predators and treating sick animals. It was quiet work, but [PAWN_pronoun] enjoyed being away from people. -->
   <Herder19.description>[PAWN_nameDef] chăm sóc các đàn bò Muffalo, bảo vệ chúng khỏi thú săn mồi và chữa trị cho những con bị ốm. Đó là một công việc lặng lẽ, nhưng [PAWN_pronoun] lại thích được ở cách xa đám đông.</Herder19.description>
@@ -75,14 +75,14 @@
   <!-- EN: scavenger -->
   <Scavenger22.title>kẻ nhặt phế liệu</Scavenger22.title>
   <!-- EN: scavenger -->
-  <Scavenger22.titleShort>nhặt phế liệu</Scavenger22.titleShort>
+  <Scavenger22.titleShort>người nhặt phế liệu</Scavenger22.titleShort>
   
   <!-- EN: [PAWN_nameDef]'s entire tribe was wiped out in a raid. Though [PAWN_pronoun] was adopted by another group, [PAWN_pronoun] was emotionally scarred, and preferred to stay near home, cooking and tending crops. -->
-  <SoleSurvivor21.description>Toàn bộ bộ lạc của [PAWN_nameDef] đã bị xóa sổ trong một cuộc tập kích. Dù [PAWN_pronoun] được một nhóm người khác nhận nuôi, [PAWN_pronoun] vẫn mang vết thương tinh thần sâu sắc và thích quanh quẩn gần nhà để nấu nướng và chăm sóc mùa màng hơn.</SoleSurvivor21.description>
+  <SoleSurvivor21.description>Cả bộ lạc của [PAWN_nameDef] đã bị xóa sổ trong một cuộc tập kích. Dù [PAWN_pronoun] được một nhóm người khác nhận nuôi, [PAWN_pronoun] vẫn mang vết thương tinh thần sâu sắc và thích quanh quẩn gần nhà để nấu nướng và chăm sóc mùa màng hơn.</SoleSurvivor21.description>
   <!-- EN: sole survivor -->
   <SoleSurvivor21.title>người sống sót duy nhất</SoleSurvivor21.title>
   <!-- EN: survivor -->
-  <SoleSurvivor21.titleShort>sống sót</SoleSurvivor21.titleShort>
+  <SoleSurvivor21.titleShort>người sống sót</SoleSurvivor21.titleShort>
   
   <!-- EN: [PAWN_nameDef] grew up in a tribe, running around the village, moving with the muffalo herds, learning essential skills from [PAWN_possessive] parents.\n\n[PAWN_pronoun] never learned to read and never saw a machine that wasn't an ancient ruin. -->
   <TribeChild40.description>[PAWN_nameDef] lớn lên trong một bộ lạc, chạy nhảy khắp ngôi làng, di cư cùng những đàn bò Muffalo và học hỏi các kỹ năng thiết yếu từ cha mẹ [PAWN_possessive].\n\n[PAWN_pronoun] chưa từng học đọc và cũng chưa từng thấy bất kỳ cỗ máy nào không phải là tàn tích cổ đại.</TribeChild40.description>
@@ -96,6 +96,6 @@
   <!-- EN: vengeful child -->
   <VengefulChild43.title>đứa trẻ báo thù</VengefulChild43.title>
   <!-- EN: vengeful -->
-  <VengefulChild43.titleShort>báo thù</VengefulChild43.titleShort>
+  <VengefulChild43.titleShort>kẻ báo thù</VengefulChild43.titleShort>
   
 </LanguageData>

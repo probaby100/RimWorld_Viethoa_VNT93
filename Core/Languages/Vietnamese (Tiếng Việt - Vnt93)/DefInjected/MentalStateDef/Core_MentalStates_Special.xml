@@ -14,7 +14,6 @@
   <Manhunter.baseInspectLine>Hóa điên: Săn người</Manhunter.baseInspectLine>
   <!-- EN: {0} has become a manhunter! -->
   <Manhunter.beginLetter>{0} đã hóa điên săn người!</Manhunter.beginLetter>
-  <Manhunter.beginLetterLabel>săn người</Manhunter.beginLetterLabel>
   <!-- EN: {0}'s manhunting bloodlust has come to an end. -->
   <Manhunter.recoveryMessage>Cơn khát máu săn người của {0} đã chấm dứt.</Manhunter.recoveryMessage>
   <!-- EN: manhunter -->
@@ -23,7 +22,6 @@
   <ManhunterPermanent.baseInspectLine>Hóa điên: Săn người</ManhunterPermanent.baseInspectLine>
   <!-- EN: {0} has become a manhunter! -->
   <ManhunterPermanent.beginLetter>{0} đã hóa điên săn người!</ManhunterPermanent.beginLetter>
-  <ManhunterPermanent.beginLetterLabel>săn người</ManhunterPermanent.beginLetterLabel>
   <!-- EN: {0}'s manhunting bloodlust has come to an end. -->
   <ManhunterPermanent.recoveryMessage>Cơn khát máu săn người của {0} đã chấm dứt.</ManhunterPermanent.recoveryMessage>
   <!-- EN: panic fleeing -->

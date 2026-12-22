@@ -1,4 +1,3 @@
-// Kho từ: Tính từ thân thiện (40 từ)
 thân thiện
 trìu mến
 dễ mến
@@ -8,7 +7,7 @@ thân mật
 nồng hậu
 gần gũi
 hay giúp đỡ
-tình nghĩa láng giềng
+thân tình
 yên bình
 cởi mở
 đồng cảm
@@ -19,7 +18,7 @@ dịu dàng
 nhân từ
 hiền lành
 lịch sự
-như chiến hữu
+gắn bó
 quý mến
 vui vẻ
 nhân hậu

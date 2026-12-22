@@ -52,7 +52,7 @@
   <!-- EN: timeless one -->
   <TimelessOne.label>kẻ vượt thời gian</TimelessOne.label>
   <!-- EN: A teenager is approaching the colony. {PAWN_pronoun} has a strange air of confidence around {PAWN_objective}. -->
-  <TimelessOne.letterLabel>Một thiếu niên đang tiến lại gần thuộc địa. {PAWN_pronoun} mang quanh {PAWN_objective} một phong thái tự tin kỳ lạ.</TimelessOne.letterLabel>
+  <TimelessOne.letterLabel>Một thiếu niên đang tiến lại gần thuộc địa. {PAWN_pronoun} toát ra quanh {PAWN_objective} một phong thái tự tin kỳ lạ.</TimelessOne.letterLabel>
   <!-- EN: {PAWN_nameDef} is barely more than a child but in {PAWN_possessive} thoughtful eyes you sense an ancient wisdom. When {PAWN_pronoun} speaks, the words seem to come from an unnatural knowledge of endless time. {PAWN_pronoun} says that the stars brought {PAWN_objective} here to fulfill {PAWN_possessive} destiny. {PAWN_pronoun} wants to stay with you and help. -->
   <TimelessOne.letterPrompt>{PAWN_nameDef} chỉ vừa lớn hơn một đứa trẻ một chút nhưng trong đôi mắt trầm tư {PAWN_possessive} bạn cảm nhận được một trí tuệ cổ xưa. Khi {PAWN_pronoun} cất lời, từng câu chữ dường như tuôn ra từ một vốn hiểu biết phi tự nhiên về dòng thời gian vô tận. {PAWN_pronoun} nói rằng các vì sao đã đưa {PAWN_objective} tới đây để hoàn thành định mệnh {PAWN_possessive}. {PAWN_pronoun} muốn ở lại với bạn và giúp đỡ.</TimelessOne.letterPrompt>
   

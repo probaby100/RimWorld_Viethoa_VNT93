@@ -3,7 +3,7 @@
 <!-- EN: Bioferrite generator -->
   <BioferriteGenerator.stages.Bioferrite_generator.label>Máy phát điện sắt sinh học</BioferriteGenerator.stages.Bioferrite_generator.label>
   <!-- EN: The buzz of that blasted machine will make me mad. It's like nails on a chalkboard. -->
-  <BioferriteGenerator.stages.Bioferrite_generator.description>Tiếng vo ve của cái máy chết tiệt đó làm tôi phát điên mất. Nghe như tiếng móng tay cào lên bảng vậy.</BioferriteGenerator.stages.Bioferrite_generator.description>
+  <BioferriteGenerator.stages.Bioferrite_generator.description>Tiếng vo ve của cái máy trời đánh đó làm tôi phát điên mất. Nghe như tiếng móng tay cào lên bảng vậy.</BioferriteGenerator.stages.Bioferrite_generator.description>
   
   <!-- EN: blood rage -->
   <BloodRage.stages.blood_rage-0.label>cơn cuồng nộ máu</BloodRage.stages.blood_rage-0.label>
@@ -139,17 +139,17 @@
   <JuggernautSerum.stages.juggernaut_serum.description>Thứ này làm đầu óc tôi rối tung lên. Tôi không thể ngừng nghĩ tới những điều tồi tệ nhất.</JuggernautSerum.stages.juggernaut_serum.description>
   
   <!-- EN: neurosis pulse -->
-  <NeurosisPulse.stages.neurosis_pulse.label>xung động lo âu</NeurosisPulse.stages.neurosis_pulse.label>
+  <NeurosisPulse.stages.neurosis_pulse.label>xung lo âu</NeurosisPulse.stages.neurosis_pulse.label>
   <!-- EN: Leave me alone! I have work to do! -->
   <NeurosisPulse.stages.neurosis_pulse.description>Để tôi yên! Tôi còn có việc phải làm!</NeurosisPulse.stages.neurosis_pulse.description>
   
   <!-- EN: pleasure pulse -->
-  <PleasurePulse.stages.pleasure_pulse.label>xung động khoái cảm</PleasurePulse.stages.pleasure_pulse.label>
+  <PleasurePulse.stages.pleasure_pulse.label>xung khoái cảm</PleasurePulse.stages.pleasure_pulse.label>
   <!-- EN: My body ripples with joy. The world is a soft and fuzzy place. -->
   <PleasurePulse.stages.pleasure_pulse.description>Cơ thể tôi rạo rực niềm vui. Thế giới này thật êm ái và mộng mơ.</PleasurePulse.stages.pleasure_pulse.description>
   
   <!-- EN: Fascinating tome -->
-  <ReadingTome.stages.Fascinating_tome.label>Cuốn sách đầy mê hoặc</ReadingTome.stages.Fascinating_tome.label>
+  <ReadingTome.stages.Fascinating_tome.label>Cuốn ma thư đầy mê hoặc</ReadingTome.stages.Fascinating_tome.label>
   <!-- EN: Its almost as if it's speaking out to me personally. -->
   <ReadingTome.stages.Fascinating_tome.description>Nó gần như thể đang trực tiếp trò chuyện với riêng tôi vậy.</ReadingTome.stages.Fascinating_tome.description>
   
@@ -198,19 +198,19 @@
   <Voidsight.stages.voidsight.description>Huyết thanh khiến tôi nhìn thấy quá nhiều thứ. Những mối liên kết khắp nơi, cảm xúc tuôn trào. Những gương mặt trong bóng tối. Quá nhiều...</Voidsight.stages.voidsight.description>
   
   <!-- EN: dread leather {0} -->
-  <WearingDreadLeather.stages.dread_leather.label>da kinh dị {0}</WearingDreadLeather.stages.dread_leather.label>
+  <WearingDreadLeather.stages.dread_leather.label>{0} da kinh dị</WearingDreadLeather.stages.dread_leather.label>
   <!-- EN: I hate this stuff. It stinks. -->
   <WearingDreadLeather.stages.dread_leather.description>Tôi ghét thứ này. Nó bốc mùi hôi quá.</WearingDreadLeather.stages.dread_leather.description>
   <!-- EN: dread leather {0} (+1) -->
-  <WearingDreadLeather.stages.dread_leather_1.label>da kinh dị {0} (+1)</WearingDreadLeather.stages.dread_leather_1.label>
+  <WearingDreadLeather.stages.dread_leather_1.label>{0} da kinh dị (+1)</WearingDreadLeather.stages.dread_leather_1.label>
   <!-- EN: Two dread leather items. These make me uncomfortable. -->
   <WearingDreadLeather.stages.dread_leather_1.description>Hai món đồ bằng da kinh dị. Những thứ này làm tôi khó chịu.</WearingDreadLeather.stages.dread_leather_1.description>
   <!-- EN: dread leather {0} (+2) -->
-  <WearingDreadLeather.stages.dread_leather_2.label>da kinh dị {0} (+2)</WearingDreadLeather.stages.dread_leather_2.label>
+  <WearingDreadLeather.stages.dread_leather_2.label>{0} da kinh dị (+2)</WearingDreadLeather.stages.dread_leather_2.label>
   <!-- EN: These three dread leather items make me squirm. They smell awful. -->
   <WearingDreadLeather.stages.dread_leather_2.description>Ba món đồ bằng da kinh dị này khiến tôi rùng mình. Chúng có mùi thật kinh khủng.</WearingDreadLeather.stages.dread_leather_2.description>
   <!-- EN: dread leather {0} etc -->
-  <WearingDreadLeather.stages.dread_leather_etc.label>da kinh dị {0} v.v.</WearingDreadLeather.stages.dread_leather_etc.label>
+  <WearingDreadLeather.stages.dread_leather_etc.label>{0} da kinh dị và nhiều món khác</WearingDreadLeather.stages.dread_leather_etc.label>
   <!-- EN: I'm covered in this horrible stuff. -->
   <WearingDreadLeather.stages.dread_leather_etc.description>Tôi bị bao phủ bởi đống đồ kinh khủng này.</WearingDreadLeather.stages.dread_leather_etc.description>
   

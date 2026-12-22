@@ -34,9 +34,9 @@
     <li>asker2(asker_factionLeader==True)->[asker_nameDef]</li>
     <li>asker2(asker_royalInCurrentFaction==True)->ngài [asker_royalTitleInCurrentFaction]</li>
     <li>buildReason->để kỷ niệm [PersonalCharacteristic] của [PersonFamily] [asker_possessive]</li>
-    <li>buildReason->để tôn vinh [PersonalCharacteristic] của chính bản thân [asker_possessive]</li>
+    <li>buildReason->để tôn vinh chính [PersonalCharacteristic] [asker_possessive]</li>
     <li>buildReason->để chế giễu [PersonalCharacteristic] của kẻ địch thủ [asker_possessive]</li>
-    <li>buildReason->để xoa dịu nỗi [ConceptAngsty] trong lòng dân chúng</li>
+    <li>buildReason->để xoa dịu cảm giác về [ConceptAngsty] trong lòng dân chúng</li>
     <li>buildReason->để khẳng định xem [asker_pronoun] [AdjectiveBadass] đến nhường nào</li>
     <li>buildReason->để tưởng niệm những [asker_faction_pawnsPlural] [asker_possessive] đã ngã xuống nơi chiến trường</li>
     <li>buildReason->để vinh danh [PersonFamily] [asker_possessive]</li>

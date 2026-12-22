@@ -16,7 +16,7 @@
   <LavaRockIncoming.label>đá dung nham (đang rơi)</LavaRockIncoming.label>
 
   <!-- EN: passenger shuttle (incoming) -->
-  <PassengerShuttleIncoming.label>tàu con thoi chở khách (đang rơi)</PassengerShuttleIncoming.label>
+  <PassengerShuttleIncoming.label>tàu con thoi chở khách (đang đáp xuống)</PassengerShuttleIncoming.label>
 
   <!-- EN: passenger shuttle (leaving) -->
   <PassengerShuttleLeaving.label>tàu con thoi chở khách (đang rời đi)</PassengerShuttleLeaving.label>

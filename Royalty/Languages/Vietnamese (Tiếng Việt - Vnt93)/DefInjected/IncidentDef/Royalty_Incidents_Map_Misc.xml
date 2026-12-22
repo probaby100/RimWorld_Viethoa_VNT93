@@ -9,7 +9,5 @@
   
   <!-- EN: abasia join -->
   <WandererJoinAbasia.label>người bại liệt gia nhập</WandererJoinAbasia.label>
-  <WandererJoinAbasia.letterLabel>Khoang vận chuyển rơi: {PAWN_nameDef}</WandererJoinAbasia.letterLabel>
-  <WandererJoinAbasia.letterText>Một {PAWN_title} tên là {PAWN_nameDef} đã rơi xuống gần đây trong một khoang vận chuyển.\n\n{PAWN_nameDef} đang mất khả năng đi lại vì {HEDIFF_label}.\n\n{PAWN_pronoun} có thể tự hồi phục sau một số ngày, dù cũng có tỷ lệ nhỏ hồi phục sớm hơn. Cũng có thể chữa khỏi {HEDIFF_label} thông qua một ca phẫu thuật tiêu tốn lượng lớn thuốc y tế tối tân.\n\n[PAWN_pronoun] sẵn sàng đóng góp sau khi [PAWN_pronoun] hồi phục, nhưng sẽ không tự nguyện rời đi. Nếu bạn không muốn thu nhận {PAWN_nameDef}, bạn có thể trục xuất {PAWN_objective}, bán {PAWN_objective} làm nô lệ, hoặc mặc kệ {PAWN_objective} tự sinh tự diệt. Tuy nhiên, các dân thuộc địa khác của bạn có thể sẽ cảm thấy bất an vì điều đó.</WandererJoinAbasia.letterText>
   
 </LanguageData>

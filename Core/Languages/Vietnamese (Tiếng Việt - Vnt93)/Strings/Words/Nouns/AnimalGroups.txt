@@ -1,4 +1,3 @@
-// Kho từ: Danh từ tập hợp động vật (9 từ)
 bầy
 bầy
 bầy
@@ -6,5 +5,5 @@ bầy
 đàn
 đàn
 bầy lũ
-từng đàn
-đàn đông đúc
+bầy đàn
+bầy lớn

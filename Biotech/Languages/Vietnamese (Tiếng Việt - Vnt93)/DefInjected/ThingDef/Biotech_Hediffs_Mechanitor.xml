@@ -3,21 +3,21 @@
 <!-- EN: control sublink (standard) -->
   <ControlSublink.label>liên kết phụ điều khiển (tiêu chuẩn)</ControlSublink.label>
   <!-- EN: A neural implant which gives a mechanitor an additional control group. Additionally, the sublink slightly increases the work speed of any mechanoids controlled by the mechanitor.\n\nThis standard-tier sublink can only increase the control group count up to 3. To go higher, a higher-tier sublink implant must be used.\n\nIt can be self-installed without surgery.\n\nThis implant can be installed up to 3 times to increase its effect. -->
-  <ControlSublink.description>Một bộ cấy ghép thần kinh mang lại cho người điều khiển robot cơ giới thêm một nhóm điều khiển. Ngoài ra, liên kết phụ còn tăng nhẹ tốc độ làm việc của bất kỳ robot cơ giới nào do người điều khiển robot cơ giới kiểm soát.\n\nLiên kết phụ cấp tiêu chuẩn này chỉ có thể tăng số lượng nhóm điều khiển lên tối đa 3. Để nâng cao hơn nữa, phải sử dụng bộ cấy ghép liên kết phụ cấp cao hơn.\n\nNó có thể tự lắp đặt mà không cần phẫu thuật.\n\nBộ cấy ghép này có thể được lắp đặt tối đa 3 lần để tăng hiệu quả.</ControlSublink.description>
+  <ControlSublink.description>Một bộ cấy ghép thần kinh mang lại cho người điều khiển robot cơ giới thêm một nhóm điều khiển. Ngoài ra, liên kết phụ còn tăng nhẹ tốc độ làm việc của bất kỳ cỗ máy nào do người điều khiển robot cơ giới kiểm soát.\n\nLiên kết phụ cấp tiêu chuẩn này chỉ có thể tăng số lượng nhóm điều khiển lên tối đa 3. Để nâng cao hơn nữa, phải sử dụng bộ cấy ghép liên kết phụ cấp cao hơn.\n\nNó có thể tự lắp đặt mà không cần phẫu thuật.\n\nBộ cấy ghép này có thể được lắp đặt tối đa 3 lần để tăng hiệu quả.</ControlSublink.description>
   <!-- EN: Implant sublink -->
   <ControlSublink.comps.CompUsableImplant.useLabel>Cấy liên kết phụ</ControlSublink.comps.CompUsableImplant.useLabel>
   
   <!-- EN: control sublink (high) -->
   <ControlSublinkHigh.label>liên kết phụ điều khiển (cao cấp)</ControlSublinkHigh.label>
   <!-- EN: A neural implant which gives a mechanitor an additional control group. Additionally, the sublink slightly increases the work speed of any mechanoids controlled by the mechanitor.\n\nThis high-tier implant can increase the control group count up to 6.\n\nIt can be self-installed without surgery.\n\nThis implant can be installed up to 3 times to increase its effect. -->
-  <ControlSublinkHigh.description>Một bộ cấy ghép thần kinh mang lại cho người điều khiển robot cơ giới thêm một nhóm điều khiển. Ngoài ra, liên kết phụ còn tăng nhẹ tốc độ làm việc của bất kỳ robot cơ giới nào do người điều khiển robot cơ giới kiểm soát.\n\nBộ cấy ghép cấp cao này có thể tăng số lượng nhóm điều khiển lên tối đa 6.\n\nNó có thể tự lắp đặt mà không cần phẫu thuật.\n\nBộ cấy ghép này có thể được lắp đặt tối đa 3 lần để tăng hiệu quả.</ControlSublinkHigh.description>
+  <ControlSublinkHigh.description>Một bộ cấy ghép thần kinh mang lại cho người điều khiển robot cơ giới thêm một nhóm điều khiển. Ngoài ra, liên kết phụ còn tăng nhẹ tốc độ làm việc của bất kỳ cỗ máy nào do người điều khiển robot cơ giới kiểm soát.\n\nBộ cấy ghép cấp cao này có thể tăng số lượng nhóm điều khiển lên tối đa 6.\n\nNó có thể tự lắp đặt mà không cần phẫu thuật.\n\nBộ cấy ghép này có thể được lắp đặt tối đa 3 lần để tăng hiệu quả.</ControlSublinkHigh.description>
   <!-- EN: Implant high sublink -->
   <ControlSublinkHigh.comps.CompUsableImplant.useLabel>Cấy liên kết phụ cao cấp</ControlSublinkHigh.comps.CompUsableImplant.useLabel>
   
   <!-- EN: mech gestation processor -->
   <MechFormfeeder.label>bộ xử lý nuôi cấy cơ giới</MechFormfeeder.label>
   <!-- EN: An implant which increases the speed at which a mechanitor can produce mechs in a mech gestator. The processor optimizes the behavior of the mechanites in the mech forming tank.\n\nThis implant can be self-installed in the same way as the mechlink.\n\nThis implant can be installed up to 6 times to increase its effect. -->
-  <MechFormfeeder.description>Một bộ cấy ghép giúp tăng tốc độ tạo ra robot cơ giới của người điều khiển robot cơ giới trong bồn nuôi cấy cơ giới. Bộ xử lý này tối ưu hóa hoạt động của các hạt nano cơ giới bên trong bồn định hình.\n\nBộ cấy ghép này có thể tự lắp đặt theo cách tương tự như chip liên kết cơ giới.\n\nBộ cấy ghép này có thể được lắp đặt tối đa 6 lần để tăng hiệu quả.</MechFormfeeder.description>
+  <MechFormfeeder.description>Một bộ cấy ghép giúp tăng tốc độ tạo ra các cỗ máy mới của người điều khiển robot cơ giới trong bồn nuôi cấy cơ giới. Bộ xử lý này tối ưu hóa hoạt động của các hạt nano cơ giới bên trong bồn định hình.\n\nBộ cấy ghép này có thể tự lắp đặt theo cách tương tự như chip liên kết cơ giới.\n\nBộ cấy ghép này có thể được lắp đặt tối đa 6 lần để tăng hiệu quả.</MechFormfeeder.description>
   <!-- EN: Implant {0_label} -->
   <MechFormfeeder.comps.CompUsableImplant.useLabel>Cấy {0_label}</MechFormfeeder.comps.CompUsableImplant.useLabel>
   
@@ -31,14 +31,14 @@
   <!-- EN: remote repairer -->
   <RemoteRepairer.label>bộ sửa chữa từ xa</RemoteRepairer.label>
   <!-- EN: A mechlink upgrade which allows the mechanitor to repair mechs from a distance. The user links with the mechanoid and uses their own brain to psychically guide its self-repair mechanites.\n\nThis implant can be self-installed without surgery.\n\nThis implant can be installed up to 3 times to increase its range. -->
-  <RemoteRepairer.description>Một bản nâng cấp của chip liên kết cơ giới cho phép người điều khiển robot cơ giới sửa chữa robot cơ giới từ xa. Người dùng kết nối với thực thể cơ giới và dùng chính não bộ của mình để điều hướng bằng tâm linh các hạt nano cơ giới tự sửa chữa bên trong nó.\n\nBộ cấy ghép này có thể tự lắp đặt mà không cần phẫu thuật.\n\nBộ cấy ghép này có thể được lắp đặt tối đa 3 lần để tăng tầm hoạt động.</RemoteRepairer.description>
+  <RemoteRepairer.description>Một bản nâng cấp của chip liên kết cơ giới cho phép người điều khiển robot cơ giới sửa chữa các cỗ máy từ xa. Người dùng kết nối với thực thể cơ giới và dùng chính não bộ của mình để điều hướng bằng tâm linh các hạt nano cơ giới tự sửa chữa bên trong nó.\n\nBộ cấy ghép này có thể tự lắp đặt mà không cần phẫu thuật.\n\nBộ cấy ghép này có thể được lắp đặt tối đa 3 lần để tăng tầm hoạt động.</RemoteRepairer.description>
   <!-- EN: Implant {0_label} -->
   <RemoteRepairer.comps.CompUsableImplant.useLabel>Cấy {0_label}</RemoteRepairer.comps.CompUsableImplant.useLabel>
   
   <!-- EN: remote shielder -->
   <RemoteShielder.label>bộ tạo khiên từ xa</RemoteShielder.label>
   <!-- EN: An implant which allows the mechanitor to place a personal defense shield on a mech. The mechanitor must continuously focus on the mech in order to maintain the shield.\n\nPlacing a shield at a distance requires a substantial amount of focused energy. It can be used to save a mech at a critical moment.\n\nThis implant can be self-installed in the same way as the mechlink.\n\nThis implant can be installed up to 3 times to increase its range and shield energy. -->
-  <RemoteShielder.description>Một bộ cấy ghép cho phép người điều khiển robot cơ giới đặt một tấm khiên phòng hộ cá nhân lên một robot cơ giới. Người điều khiển robot cơ giới phải tập trung liên tục vào robot cơ giới đó để duy trì lá khiên.\n\nĐặt lá khiên từ xa đòi hỏi một lượng lớn năng lượng tập trung. Nó có thể dùng để cứu một robot cơ giới vào thời khắc nguy cấp.\n\nBộ cấy ghép này có thể tự lắp đặt theo cách tương tự như chip liên kết cơ giới.\n\nBộ cấy ghép này có thể được lắp đặt tối đa 3 lần để tăng tầm hoạt động và năng lượng khiên.</RemoteShielder.description>
+  <RemoteShielder.description>Một bộ cấy ghép cho phép người điều khiển robot cơ giới đặt một tấm khiên phòng hộ cá nhân lên một cỗ máy. Người điều khiển phải tập trung liên tục vào cỗ máy đó để duy trì lá khiên.\n\nĐặt lá khiên từ xa đòi hỏi một lượng lớn năng lượng tập trung. Nó có thể dùng để cứu một robot cơ giới vào thời khắc nguy cấp.\n\nBộ cấy ghép này có thể tự lắp đặt theo cách tương tự như chip liên kết cơ giới.\n\nBộ cấy ghép này có thể được lắp đặt tối đa 3 lần để tăng tầm hoạt động và năng lượng khiên.</RemoteShielder.description>
   <!-- EN: Implant {0_label} -->
   <RemoteShielder.comps.CompUsableImplant.useLabel>Cấy {0_label}</RemoteShielder.comps.CompUsableImplant.useLabel>
   

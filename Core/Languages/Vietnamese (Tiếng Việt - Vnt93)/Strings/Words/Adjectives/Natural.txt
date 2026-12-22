@@ -1,4 +1,3 @@
-// Kho từ: Tính từ tự nhiên (19 từ)
 // Những tính chất gắn với sự vật tự nhiên (có thể linh hoạt theo ngữ điệu thơ ca)
 // Động vật, bộ phận cơ thể
 

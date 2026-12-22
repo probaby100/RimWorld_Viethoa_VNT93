@@ -4,13 +4,13 @@
     <li>questDescription->A transport pod crashes with a refugee</li>
   -->
   <RefugeePodCrash.questDescriptionRules.rulesStrings>
-    <li>questDescription->Một kén vận tải phóng đi chở theo người tị nạn vừa rơi xuống</li>
+    <li>questDescription->Một kén vận tải chở theo người tị nạn vừa rơi xuống</li>
   </RefugeePodCrash.questDescriptionRules.rulesStrings>
   <!-- EN:
     <li>questName->Transport pod crash</li>
   -->
   <RefugeePodCrash.questNameRules.rulesStrings>
-    <li>questName->Kén vận tải phóng đi rơi xuống</li>
+    <li>questName->Kén vận tải rơi xuống</li>
   </RefugeePodCrash.questNameRules.rulesStrings>
   
 </LanguageData>

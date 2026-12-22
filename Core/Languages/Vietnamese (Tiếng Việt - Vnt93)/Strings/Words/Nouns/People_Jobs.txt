@@ -1,4 +1,3 @@
-// Kho từ: Danh từ nghề nghiệp
 // Dân ngoài hành tinh thông thường
 nông dân
 dân làng

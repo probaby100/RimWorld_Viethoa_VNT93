@@ -21,7 +21,7 @@
   <NegotiationAbility.description>Hiệu quả của người này trong vai trò nhà đàm phán.\n\nChỉ số này ảnh hưởng đến tốc độ chiêu mộ tù nhân, mức độ tác động lên quan hệ phe phái khi tặng quà và kết quả của các cuộc hòa đàm.</NegotiationAbility.description>
   
   <!-- EN: beauty -->
-  <PawnBeauty.label>Độ Đẹp</PawnBeauty.label>
+  <PawnBeauty.label>Độ đẹp</PawnBeauty.label>
   <!-- EN: How physically attractive this person is. This affects social interactions. -->
   <PawnBeauty.description>Mức độ hấp dẫn về ngoại hình của người này. Điều này ảnh hưởng đến các tương tác xã hội.</PawnBeauty.description>
   

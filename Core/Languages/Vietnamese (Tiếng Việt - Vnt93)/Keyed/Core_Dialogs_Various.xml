@@ -669,7 +669,7 @@
   <!-- EN: If purchased, this person will join your colony as a colonist. -->
   <JoinsAsColonistDesc>Nếu được mua, người này sẽ gia nhập khu thuộc địa của bạn với tư cách dân thuộc địa.</JoinsAsColonistDesc>
   <!-- EN: Trading drugs bonus -->
-  <TradingDrugsBonus>Phần thưởng cải thiện giao thương dược phẩm</TradingDrugsBonus>
+  <TradingDrugsBonus>Điểm thưởng giao thương chất kích thích</TradingDrugsBonus>
   <!-- EN: minimum -->
   <minimum>tối thiểu</minimum>
   <!-- EN: Final price -->
@@ -865,23 +865,23 @@
   <!-- EN: Load {0} -->
   <LoadTransporters>Chất hàng lên {0}</LoadTransporters>
   <!-- EN: The assigned people and items are too heavy for the transport pods. -->
-  <TooBigTransportersMassUsage>Những người và vật phẩm được chỉ định quá nặng đối với các kén vận tải phóng đi.</TooBigTransportersMassUsage>
+  <TooBigTransportersMassUsage>Những người và vật phẩm được chỉ định quá nặng đối với các kén vận tải.</TooBigTransportersMassUsage>
   <!-- EN: The assigned people and items are too heavy for the shuttle. -->
   <TooBigTransporterSingleMassUsage>Những người và vật phẩm được chỉ định quá nặng đối với tàu con thoi.</TooBigTransporterSingleMassUsage>
 <!-- EN: You can't send empty transport pods. -->
-  <CantSendEmptyTransportPods>Bạn không thể phóng đi kén vận tải phóng đi rỗng.</CantSendEmptyTransportPods>
+  <CantSendEmptyTransportPods>Bạn không thể phóng đi kén vận tải rỗng.</CantSendEmptyTransportPods>
   <!-- EN: You can't send empty shuttle. -->
   <CantSendEmptyTransporterSingle>Bạn không thể phóng đi tàu con thoi rỗng.</CantSendEmptyTransporterSingle>
   <!-- EN: {1_labelShort} can't reach the transport pods. -->
-  <PawnCantReachTransporters>{1_labelShort} không thể đi tới các kén vận tải phóng đi.</PawnCantReachTransporters>
+  <PawnCantReachTransporters>{1_labelShort} không thể đi tới các kén vận tải.</PawnCantReachTransporters>
   <!-- EN: {1_labelShort} can't reach the shuttle. -->
   <PawnCantReachTransporterSingle>{1_labelShort} không thể đi tới tàu con thoi.</PawnCantReachTransporterSingle>
   <!-- EN: There is no path between the transport pods and the {0}. -->
-  <TransporterItemIsUnreachableSingle>Không có lối đi giữa các kén vận tải phóng đi và {0}.</TransporterItemIsUnreachableSingle>
+  <TransporterItemIsUnreachableSingle>Không có lối đi giữa các kén vận tải và {0}.</TransporterItemIsUnreachableSingle>
   <!-- EN: There is no path between the shuttle and the {0}. -->
   <TransporterSingleItemIsUnreachableSingle>Không có lối đi giữa tàu con thoi và {0}.</TransporterSingleItemIsUnreachableSingle>
   <!-- EN: There is no path between the transport pods and {0}x {1}. -->
-  <TransporterItemIsUnreachableMulti>Không có lối đi giữa các kén vận tải phóng đi và {0}x {1}.</TransporterItemIsUnreachableMulti>
+  <TransporterItemIsUnreachableMulti>Không có lối đi giữa các kén vận tải và {0}x {1}.</TransporterItemIsUnreachableMulti>
   <!-- EN: There is no path between the shuttle and {0}x {1}. -->
   <TransporterSingleItemIsUnreachableMulti>Không có lối đi giữa tàu con thoi và {0}x {1}.</TransporterSingleItemIsUnreachableMulti>
   <!-- EN: Only {0} colonists maximum allowed. -->

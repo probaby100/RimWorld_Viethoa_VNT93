@@ -10,7 +10,7 @@
   <!-- EN: ghoul -->
   <Ghoul.label>quái nhân Ghoul</Ghoul.label>
   <!-- EN: This person has been implanted with an archotech shard, twisting them into a jittering murder machine. Its body is an amalgam of flesh and metal, while its mind cycles between half-conscious stupor and murderous intent.\n\nThey cannot work; they only fight. Ghouls must eat raw meat. If they go hungry, they can turn hostile.\n\nMany find ghouls' constant twitching to be disturbing, even when they aren't killing someone. -->
-  <Ghoul.description>Người này đã bị cấy một mảnh công nghệ Archotech, biến họ thành một cỗ máy giết chóc co giật liên hồi. Cơ thể của nó là sự pha trộn giữa da thịt và kim loại, trong khi tâm trí luân chuyển giữa trạng thái đờ đẫn nửa tỉnh nửa mê và dã tâm sát nhân.\n\nChúng không thể lao động; chúng chỉ biết chiến đấu. Quái nhân Ghoul buộc phải ăn thịt sống. Nếu để chúng bị đói, chúng có thể trở nên thù địch.\n\nNhiều người thấy những cơn co giật liên tục của quái nhân Ghoul thật đáng rợn người, ngay cả khi chúng không đang giết ai.</Ghoul.description>
+  <Ghoul.description>Người này đã bị cấy một mảnh vỡ hắc ám Archotech, biến họ thành một cỗ máy giết chóc co giật liên hồi. Cơ thể của nó là sự pha trộn giữa da thịt và kim loại, trong khi tâm trí luân chuyển giữa trạng thái đờ đẫn nửa tỉnh nửa mê và dã tâm sát nhân.\n\nChúng không thể lao động; chúng chỉ biết chiến đấu. Quái nhân Ghoul buộc phải ăn thịt sống. Nếu để chúng bị đói, chúng có thể trở nên thù địch.\n\nNhiều người thấy những cơn co giật liên tục của quái nhân Ghoul thật đáng rợn người, ngay cả khi chúng không đang giết ai.</Ghoul.description>
   
   <!-- EN: ghoul frenzy -->
   <GhoulFrenzy.label>cơn cuồng nộ của quái nhân Ghoul</GhoulFrenzy.label>
@@ -46,12 +46,12 @@
   <!-- EN: shambler -->
   <Shambler.label>thây ma vật vờ</Shambler.label>
   <!-- EN: This dead creature has been re-animated by corrupted archites. Shamblers are slow and mindless, and will attack relentlessly. After a few days on their feet, shamblers die from metabolic exhaustion. Captured shamblers can't move and thus won't expire. -->
-  <Shambler.description>Các hạt nano Archotech tha hóa đã hồi sinh cái xác này. Thây ma vật vờ di chuyển chậm chạp, mất trí và sẽ tấn công không ngừng nghỉ. Sau vài ngày lang thang, thây ma vật vờ sẽ chết vì suy kiệt chuyển hóa. Những con bị bắt giữ không thể di chuyển nên sẽ không tự phân rã.</Shambler.description>
+  <Shambler.description>Các hạt nano Archite tha hóa đã hồi sinh cái xác này. Thây ma vật vờ di chuyển chậm chạp, mất trí và sẽ tấn công không ngừng nghỉ. Sau vài ngày lang thang, thây ma vật vờ sẽ chết vì suy kiệt chuyển hóa. Những con bị bắt giữ không thể di chuyển nên sẽ không tự phân rã.</Shambler.description>
   
   <!-- EN: shambler corpse -->
   <ShamblerCorpse.label>xác thây ma vật vờ</ShamblerCorpse.label>
   <!-- EN: This creature had previously been re-animated by corrupted archites. -->
-  <ShamblerCorpse.description>Trước đây các hạt nano Archotech tha hóa từng hồi sinh sinh vật này.</ShamblerCorpse.description>
+  <ShamblerCorpse.description>Sinh vật này trước đây từng được các hạt nano Archite tha hóa làm sống lại.</ShamblerCorpse.description>
   <!-- EN: Shambler wounds -->
   <ShamblerCorpse.renderNodeProperties.0.debugLabel>Vết thương thây ma vật vờ</ShamblerCorpse.renderNodeProperties.0.debugLabel>
   <!-- EN: Shambler wounds -->

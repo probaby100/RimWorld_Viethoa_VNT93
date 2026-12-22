@@ -296,7 +296,7 @@
     <li>speechtopic->cuộc đời giống như trò [Game] ra sao</li>
     <li>speechtopic->tâm trí tựa như [Weapon]</li>
     <li>speechtopic->cuộc thám hiểm qua bao [TerrainFeature] cùng [TerrainFeature]</li>
-    <li>speechtopic->những lời hứa hướng về phía [Direction]</li>
+    <li>speechtopic->những lời hứa hướng về [Direction]</li>
     <li>speechtopic->cách sống giống loài [Animal] hơn</li>
     <li>speechtopic->ý nghĩa biểu tượng của [NaturalObject] và [NaturalObject]</li>
     <li>speechtopic->chuyện tất cả mọi người đều là [PersonFamily] và [PersonFamily] của nhau</li>
@@ -312,7 +312,7 @@
     <li>speechtopic->việc khu định cư [AdjectiveBadass] đến nhường nào</li>
     <li>speechtopic->những [TerrainFeature] [AdjectiveNatural]</li>
     <li>speechtopic->tiềm năng [AdjectiveLarge] của khu định cư</li>
-    <li>speechtopic->[PersonalCharacteristic] của từng người định cư</li>
+    <li>speechtopic->[PersonalCharacteristic] của từng dân thuộc địa</li>
     <li>speechtopic->[PersonalCharacteristic] đáng sợ của kẻ thù khu định cư</li>
     <li>speechtopic(p=0.25)->việc gắn kết cùng nhau như một tập thể</li>
     <li>speechtopic(p=0.25)->con đường tiến về phía trước xuyên qua bi kịch</li>

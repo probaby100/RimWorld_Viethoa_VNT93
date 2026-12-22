@@ -1,4 +1,3 @@
-// Kho từ: Từ gốc ngoại lai cho tên bộ lạc (88 từ giữ nguyên âm gốc tiếng Galicia)
 abanqueiro
 abeneiro
 abruño

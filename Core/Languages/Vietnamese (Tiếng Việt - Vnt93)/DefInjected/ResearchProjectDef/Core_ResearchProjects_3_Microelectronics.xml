@@ -241,9 +241,9 @@
   </ShieldBelt.generalRules.rulesStrings>
 
   <!-- EN: transport pod -->
-  <TransportPod.label>kén vận tải phóng đi</TransportPod.label>
+  <TransportPod.label>kén vận tải</TransportPod.label>
   <!-- EN: Construct launchable transport pods that you can use to send people and supplies long distances across the planet's surface. Can be used for raiding, travel, sending gifts, and more. -->
-  <TransportPod.description>Xây dựng các kén vận tải phóng đi có thể dùng để đưa người và nhu yếu phẩm đi xa khắp bề mặt hành tinh. Có thể dùng để tập kích, di chuyển, gửi quà và nhiều mục đích khác.</TransportPod.description>
+  <TransportPod.description>Xây dựng các kén vận tải có thể phóng đi để đưa người và nhu yếu phẩm đi xa khắp bề mặt hành tinh. Có thể dùng để tập kích, di chuyển, gửi quà và nhiều mục đích khác.</TransportPod.description>
   <!-- EN:
     <li>subject->transport pods</li>
     <li>subject_story->landed a pod in the middle of a feral tribe and barely escaped alive</li>
@@ -252,11 +252,11 @@
     <li>subject_gerund->constructing transport pods</li>
   -->
   <TransportPod.generalRules.rulesStrings>
-    <li>subject->kén vận tải phóng đi</li>
+    <li>subject->kén vận tải</li>
     <li>subject_story->đã hạ cánh một chiếc kén xuống ngay giữa bộ lạc hoang dã và suýt chút nữa đã không toàn mạng thoát ra</li>
-    <li>subject_story->đã tiêu cả gia tài để phóng một kén vận tải phóng đi tới chỗ người [ANYPAWN_possessive] thầm thương, bên trong chỉ chở theo một chiếc nhẫn cưới</li>
+    <li>subject_story->đã tiêu cả gia tài để phóng một kén vận tải tới chỗ người thương [ANYPAWN_possessive], bên trong chỉ chở theo một chiếc nhẫn cưới</li>
     <li>subject_story->đã đẩy lùi nạn đói nhờ triển khai kén vận tải một cách sáng suốt</li>
-    <li>subject_gerund->xây dựng kén vận tải phóng đi</li>
+    <li>subject_gerund->xây dựng kén vận tải</li>
   </TransportPod.generalRules.rulesStrings>
   
 </LanguageData>

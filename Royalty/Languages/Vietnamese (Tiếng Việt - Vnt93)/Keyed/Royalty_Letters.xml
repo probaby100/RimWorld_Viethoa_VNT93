@@ -27,7 +27,7 @@
   <!-- EN: To honor {PAWN_labelShort} advancing to the title of {TITLE}, {FACTION_name} has sent {PAWN_objective} the following reward(s): -->
   <LetterRewardsForNewTitle>Để vinh danh việc {PAWN_labelShort} thăng tiến lên tước vị {TITLE}, {FACTION_name} đã gửi cho {PAWN_objective} những phần thưởng sau:</LetterRewardsForNewTitle>
   <!-- EN: Rewards have arrived to your colony via transport pods. -->
-  <LetterRewardsForNewTitleDeliveryBase>Phần thưởng đã được gửi tới khu thuộc địa của bạn bằng kén vận tải phóng đi.</LetterRewardsForNewTitleDeliveryBase>
+  <LetterRewardsForNewTitleDeliveryBase>Phần thưởng đã được gửi tới khu thuộc địa của bạn bằng kén vận tải.</LetterRewardsForNewTitleDeliveryBase>
   <!-- EN: Rewards were delivered directly to {PAWN_labelShort}'s inventory. -->
   <LetterRewardsForNewTitleDeliveryDirect>Phần thưởng đã được chuyển thẳng vào hành trang của {PAWN_labelShort}.</LetterRewardsForNewTitleDeliveryDirect>
 
@@ -60,7 +60,7 @@
   <LetterRoyalTitleFoodRequirements>Tước vị này quy định {PAWN_pronoun} chỉ nên ăn những thức ăn sau:{1}</LetterRoyalTitleFoodRequirements>
 
   <!-- EN: {PAWN_pronoun} will receive the following items via transport pod:{1} -->
-  <LetterRoyalTitleRewardGranted>Qua đó, {PAWN_pronoun} sẽ nhận được những vật phẩm sau qua kén vận tải phóng đi:{1}</LetterRoyalTitleRewardGranted>
+  <LetterRoyalTitleRewardGranted>Qua đó, {PAWN_pronoun} sẽ nhận được những vật phẩm sau qua kén vận tải:{1}</LetterRoyalTitleRewardGranted>
   <!-- EN: {PAWN_labelShort} has gained {1} {FACTION_royalFavorLabel} from {FACTION_name}. -->
   <PeaceTalksRoyalFavorGain>{PAWN_labelShort} đã nhận được {1} {FACTION_royalFavorLabel} từ {FACTION_name}.</PeaceTalksRoyalFavorGain>
 
@@ -106,7 +106,7 @@
   <LetterDecreeMentalBreak>{0_nameIndef}, nhằm giải tỏa căng thẳng {0_possessive}, đã ban hành một sắc lệnh hoàng gia ngông cuồng và hiện đang đòi hỏi nó phải được thi hành.\n\nNếu sắc lệnh không được thực hiện kịp thời, {0_nameIndef} sẽ trở nên rất bất mãn.</LetterDecreeMentalBreak>
   <!-- EN: {0_nameIndef}, in order to affirm {0_possessive} title of {0_bestRoyalTitleIndef}, has issued a decree and is now demanding that it be carried out.
     \nIf it isn't carried out in good time, {0_nameIndef} will become very unhappy. -->
-  <LetterRandomDecree>{0_nameIndef}, để khẳng định tước vị {0_bestRoyalTitleIndef} {0_possessive}, đã ban hành một sắc lệnh và hiện đang đòi hỏi nó phải được thi hành.\n\nNếu sắc lệnh không được thực hiện kịp thời, {0_nameIndef} sẽ trở nên rất bất mãn.</LetterRandomDecree>
+  <LetterRandomDecree>{0_nameIndef}, để khẳng định uy quyền {0_possessive} trên cương vị {0_bestRoyalTitleIndef}, đã ban hành một sắc lệnh và hiện đang đòi hỏi nó phải được thi hành.\n\nNếu sắc lệnh không được thực hiện kịp thời, {0_nameIndef} sẽ trở nên rất bất mãn.</LetterRandomDecree>
   <!-- EN: The decree is titled "{0}". -->
   <LetterDecree_Quest>Sắc lệnh mang tên "{0}".</LetterDecree_Quest>
 
@@ -151,8 +151,8 @@
   <LetterTextShuttleCrashed>Một chiếc tàu con thoi vừa rơi xuống gần đây</LetterTextShuttleCrashed>
 
   <!-- EN: Transport pod crash: {0_nameDef} -->
-  <LetterLabelWandererJoinsAbasia>Kén vận tải phóng đi gặp nạn: {0_nameDef}</LetterLabelWandererJoinsAbasia>
+  <LetterLabelWandererJoinsAbasia>Kén vận tải gặp nạn: {0_nameDef}</LetterLabelWandererJoinsAbasia>
   <!-- EN: A {0_title} named {0_nameDef} is crashing in a transport pod nearby.\n\n{0_nameDef} is suffering from {1_label} and will be unable to walk.\n\n{0_pronoun} will recover naturally after many days. There is also a chance of a lucky quick recovery. {1_label} can also be cured by a special operation which requires a large amount of glitterworld medicine.\n\n{0_pronoun} is willing to contribute once {0_pronoun} has recovered, but will not leave voluntarily. If you don't want {0_nameDef}, you can banish {0_objective}, sell {0_objective} into slavery or leave {0_objective} to die. However, your other colonists may find this disturbing. -->
-  <LetterTextWandererJoinsAbasia>Một {0_title} tên {0_nameDef} đang lao xuống gần đây trong một kén vận tải phóng đi.\n\n{0_nameDef} đang mắc chứng {1_label} và sẽ không thể đi lại được.\n\nSau nhiều ngày, {0_pronoun} sẽ tự hồi phục một cách tự nhiên. Cũng có cơ may gặp vận may để bình phục nhanh chóng. Chứng {1_label} cũng có thể được chữa khỏi bằng một ca phẫu thuật đặc biệt đòi hỏi một lượng lớn thuốc y tế tối tân.\n\nSau khi {0_pronoun} bình phục, {0_pronoun} sẵn lòng đóng góp công sức và sẽ không tự ý rời đi. Nếu không muốn giữ {0_nameDef}, bạn có thể trục xuất {0_objective}, bán {0_objective} làm nô lệ hoặc bỏ mặc {0_objective} cho tới chết. Tuy nhiên, các dân thuộc địa khác có thể thấy điều này rất đáng bất an.</LetterTextWandererJoinsAbasia>
+  <LetterTextWandererJoinsAbasia>Một {0_title} tên {0_nameDef} đang lao xuống gần đây trong một kén vận tải.\n\n{0_nameDef} đang mắc chứng {1_label} và sẽ không thể đi lại được.\n\nSau nhiều ngày, {0_pronoun} sẽ tự hồi phục một cách tự nhiên. Cũng có cơ may gặp vận may để bình phục nhanh chóng. Chứng {1_label} cũng có thể được chữa khỏi bằng một ca phẫu thuật đặc biệt đòi hỏi một lượng lớn thuốc y tế tối tân.\n\nSau khi {0_pronoun} bình phục, {0_pronoun} sẵn lòng đóng góp công sức và sẽ không tự ý rời đi. Nếu không muốn giữ {0_nameDef}, bạn có thể trục xuất {0_objective}, bán {0_objective} làm nô lệ hoặc bỏ mặc {0_objective} cho tới chết. Tuy nhiên, các dân thuộc địa khác có thể thấy điều này rất đáng bất an.</LetterTextWandererJoinsAbasia>
 
 </LanguageData>

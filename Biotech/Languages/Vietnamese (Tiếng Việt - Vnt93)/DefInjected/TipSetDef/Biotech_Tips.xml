@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <LanguageData>
 <!-- EN: Mechanitors can summon powerful mechs. Fight them yourself - or draw them into your enemies. -->
-  <BiotechTips.CallBossgroups>Người điều khiển robot cơ giới có thể triệu hồi những robot cơ giới hùng mạnh. Hãy tự mình giao chiến với chúng — hoặc dụ chúng lao vào kẻ thù của bạn.</BiotechTips.CallBossgroups>
+  <BiotechTips.CallBossgroups>Người điều khiển robot cơ giới có thể triệu hồi những cỗ máy cơ giới hùng mạnh. Hãy tự mình giao chiến với chúng — hoặc dụ chúng lao vào kẻ thù của bạn.</BiotechTips.CallBossgroups>
   <!-- EN: Children can sleep in the same room as parents and other children without any negative mood effect. -->
   <BiotechTips.ChildrenBarracks>Trẻ em có thể ngủ cùng phòng với cha mẹ và những đứa trẻ khác mà không bị bất kỳ ảnh hưởng tiêu cực nào đến tâm trạng.</BiotechTips.ChildrenBarracks>
   <!-- EN: The more polluted nearby world tiles are, the more often you'll get acidic smog. -->

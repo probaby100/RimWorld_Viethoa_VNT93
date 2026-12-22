@@ -21,7 +21,7 @@
   <CaveLakes.description>Có thể tìm thấy các vùng nước nhỏ bên trong những hang động tại khu vực này.</CaveLakes.description>
 
   <!-- EN: cavern -->
-  <Cavern.label>hang động</Cavern.label>
+  <Cavern.label>động ngầm lớn</Cavern.label>
   <!-- EN: A network of caves formed by various geological processes. -->
   <Cavern.description>Một mạng lưới hang động được hình thành từ nhiều quá trình địa chất khác nhau.</Cavern.description>
 
@@ -46,7 +46,7 @@
   <CoastalIsland.description>Một hòn đảo lớn nằm gần bờ.</CoastalIsland.description>
 
   <!-- EN: bay -->
-  <Cove.label>vịnh biển</Cove.label>
+  <Cove.label>vũng vịnh nhỏ</Cove.label>
   <!-- EN: A large indentation in the coastline that provides shelter from strong coastal winds. -->
   <Cove.description>Một vùng lõm lớn ăn sâu vào đường bờ biển giúp che chắn khỏi những cơn gió biển mạnh.</Cove.description>
 
@@ -132,7 +132,7 @@
   <!-- EN: lava lake -->
   <LavaCrater.label>hồ dung nham</LavaCrater.label>
   <!-- EN: A lake of deep lava terrain surrounded by volcanic rock. -->
-  <LavaCrater.description>Một hồ địa hình dung nham sâu được bao quanh bởi đá núi lửa.</LavaCrater.description>
+  <LavaCrater.description>Một hồ dung nham sâu được bao quanh bởi đá núi lửa.</LavaCrater.description>
 
   <!-- EN: lava flow -->
   <LavaFlow.label>dòng chảy dung nham</LavaFlow.label>
@@ -142,7 +142,7 @@
   <!-- EN: lava lake -->
   <LavaLake.label>hồ dung nham</LavaLake.label>
   <!-- EN: A lake of deep lava terrain surrounded by volcanic rock. -->
-  <LavaLake.description>Một hồ địa hình dung nham sâu được bao quanh bởi đá núi lửa.</LavaLake.description>
+  <LavaLake.description>Một hồ dung nham sâu được bao quanh bởi đá núi lửa.</LavaLake.description>
 
   <!-- EN: marshy -->
   <Marshy.label>nhiều đầm lầy</Marshy.label>

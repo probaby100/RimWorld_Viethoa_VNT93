@@ -10,7 +10,7 @@
   <!-- EN: hemogen amplified -->
   <HemogenAmplified.label>khuếch đại tinh chất máu</HemogenAmplified.label>
   <!-- EN: All hemogen gains are multiplied up because this person used a hemogen amplifier while deathresting. This effect lasts until the next deathrest. -->
-  <HemogenAmplified.description>Mọi lượng Tinh Chất Máu thu được đều được nhân lên do người này đã sử dụng máy khuếch đại tinh chất máu trong lúc Ngủ Đông Hồi Huyết. Hiệu ứng này kéo dài đến lần Ngủ Đông Hồi Huyết tiếp theo.</HemogenAmplified.description>
+  <HemogenAmplified.description>Mọi lượng tinh chất máu thu được đều được nhân lên do người này đã sử dụng máy khuếch đại tinh chất máu trong lúc Ngủ Đông Hồi Huyết. Hiệu ứng này kéo dài đến lần Ngủ Đông Hồi Huyết tiếp theo.</HemogenAmplified.description>
   <!-- EN: Lasts until the next deathrest. -->
   <HemogenAmplified.extraTooltip>Kéo dài đến lần Ngủ Đông Hồi Huyết tiếp theo.</HemogenAmplified.extraTooltip>
   

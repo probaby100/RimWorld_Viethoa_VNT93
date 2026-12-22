@@ -3,7 +3,7 @@
 <!-- EN: smokeleaf joint -->
   <SmokeleafJoint.label>điếu lá khói</SmokeleafJoint.label>
   <!-- EN: Smokeleaf leaves prepared in small rolls for smoking. The drug improves mood, but also increases appetite, reduces focus and slows movement. Smokeleaf use can produce a dependency.\n\nJoints can be produced at a crafting spot without equipment, and are a fixture in many traditional low-industriousness cultures. -->
-  <SmokeleafJoint.description>Lá cây lá khói được cuốn thành từng điếu nhỏ để hút. Chất này giúp cải thiện tâm trạng, nhưng cũng làm tăng cảm giác thèm ăn, giảm sự tập trung và làm chậm tốc độ di chuyển. Việc dùng lá khói có thể gây ra chứng lệ thuộc.\n\nĐiếu lá khói có thể được làm tại điểm gia công mà không cần thiết bị gì, và là nét quen thuộc trong nhiều nền văn hóa truyền thống ít công nghiệp hóa.</SmokeleafJoint.description>
+  <SmokeleafJoint.description>Lá khói thô được cuốn thành từng điếu nhỏ để hút. Chất này giúp cải thiện tâm trạng, nhưng cũng làm tăng cảm giác thèm ăn, giảm sự tập trung và làm chậm tốc độ di chuyển. Việc dùng lá khói có thể gây ra chứng lệ thuộc.\n\nĐiếu lá khói có thể được làm tại điểm gia công mà không cần thiết bị gì, và là nét quen thuộc trong nhiều nền văn hóa truyền thống ít công nghiệp hóa.</SmokeleafJoint.description>
   <!-- EN: Smoke {0} -->
   <SmokeleafJoint.ingestible.ingestCommandString>Hút {0}</SmokeleafJoint.ingestible.ingestCommandString>
   <!-- EN: Smoking {0}. -->

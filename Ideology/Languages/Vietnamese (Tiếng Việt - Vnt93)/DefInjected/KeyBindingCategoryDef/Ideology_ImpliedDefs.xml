@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+  
+  <!-- EN: ideology tab -->
+  <Architect_Ideology.label>thẻ hệ tư tưởng</Architect_Ideology.label>
+  <!-- EN: Key bindings for the "Ideology" section of the Architect menu -->
+  <Architect_Ideology.description>Phím tắt cho mục "Hệ tư tưởng" trong menu Kiến trúc</Architect_Ideology.description>
+  
+</LanguageData>

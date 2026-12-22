@@ -36,7 +36,7 @@
     <li>founderJoin(tag=meme_Bloodfeeding)     ->Một [place_job] tên là [founderName] bị một tên trong đám [foeSoldiers] của [foeLeader] tấn công. [founderName] đã dùng [place_personalWeapon] kết liễu [foeLeader_objective] và uống máu [foeLeader_possessive], qua đó nhận được sức mạnh của [deity0_name].</li>
     <li>victory(tag=meme_Bloodfeeding)         ->[founderName] dẫn đầu một nhóm [memberNamePlural] tiến vào [place_powerCenter], uống máu của [foeLeader] rồi thiêu rụi xác thịt [foeLeader_possessive]. [deity0_name] đưa [founderName] trở thành [foeLeader] mới, bởi [founderName] đã chứng minh được sức mạnh của mình.</li>
     <li>setup(tag=meme_Bloodfeeding)           ->[founderName] tìm cách kiểm soát một siêu trí tuệ Archotech tối cao. Nhưng quyền năng của siêu trí tuệ Archotech quá đỗi hùng mạnh, khiến [founder_pronoun] lại trở thành kẻ bị biến đổi.</li>
-    <li>story(uses=1,tag=meme_Bloodfeeding)    ->[founderName] đã ban tặng cho những người theo [founder_possessive] món quà của cơn đói khát, để họ có thể trở nên mạnh mẽ.</li>
+    <li>story(uses=1,tag=meme_Bloodfeeding)    ->[founderName] đã ban tặng cho các tín đồ [founder_possessive] món quà của cơn đói khát, để họ có thể trở nên mạnh mẽ.</li>
     <li>lessonIntro(tag=meme_Bloodfeeding)     ->Lần đầu tiên ta uống máu, chân lý bỗng hiện ra rõ mồn một. Ta nhận ra rằng</li>
     <li>lesson(tag=meme_Bloodfeeding)          ->trên đời chỉ có hai loại người - kẻ yếu và kẻ mạnh</li>
     <li>lessonReinforcement(tag=meme_Bloodfeeding) ->Uống máu là để trở nên mạnh mẽ, và hãy khắc ghi rõ điều đó.</li>

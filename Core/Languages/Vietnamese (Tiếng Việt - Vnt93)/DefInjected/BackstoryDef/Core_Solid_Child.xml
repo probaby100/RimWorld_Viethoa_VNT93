@@ -50,7 +50,7 @@
   <AdventuringChild30.titleShort>nhà thám hiểm</AdventuringChild30.titleShort>
   
   <!-- EN: [PAWN_nameDef] explored all around [PAWN_possessive] family's large estate, uncovering little natural wonders hidden in nearby catacombs, rivers, and caves.\n\nDuring [PAWN_possessive] teenage years, [PAWN_nameDef] made numerous enemies -->
-  <AdventurousYouth70.description>[PAWN_nameDef] thám hiểm khắp vùng điền trang rộng lớn của gia đình [PAWN_possessive], khám phá những kỳ quan thiên nhiên nhỏ bé ẩn giấu trong các hầm mộ, dòng sông và hang động lân cận.\n\nTrong suốt quãng đời thiếu niên [PAWN_possessive], [PAWN_nameDef] đã gây thù chuốc oán với vô số kẻ thù</AdventurousYouth70.description>
+  <AdventurousYouth70.description>[PAWN_nameDef] thám hiểm khắp vùng điền trang rộng lớn thuộc gia đình [PAWN_possessive], khám phá những kỳ quan thiên nhiên nhỏ bé ẩn giấu trong các hầm mộ, dòng sông và hang động lân cận.\n\nTrong suốt quãng đời thiếu niên [PAWN_possessive], [PAWN_nameDef] đã gây thù chuốc oán với vô số người.</AdventurousYouth70.description>
   <!-- EN: adventurous youth -->
   <AdventurousYouth70.title>thanh niên ưa mạo hiểm</AdventurousYouth70.title>
   <!-- EN: adventurer -->
@@ -209,7 +209,7 @@
   <BlessedChild46.titleShort>được ban phước</BlessedChild46.titleShort>
   
   <!-- EN: [PAWN_nameDef] was born into a famously skilled family of bodyguards. [PAWN_possessive] mothers Elena and Victoria forced [PAWN_objective] into many dangerous situations, training [PAWN_objective] to put [PAWN_possessive] client's well-being over [PAWN_possessive] own.\n\n[PAWN_nameDef] was taught about many herbs and natural poisons to help [PAWN_objective] prevent clients from being poisoned. -->
-  <BodyguardTrainee54.description>[PAWN_nameDef] sinh ra trong một gia tộc vệ sĩ nổi tiếng thiện nghệ. Hai người mẹ Elena và Victoria [PAWN_possessive] đã đẩy [PAWN_objective] vào nhiều tình huống hiểm nghèo, rèn giũa [PAWN_objective] phải đặt sự an nguy của thân chủ [PAWN_possessive] lên trên cả mạng sống bản thân [PAWN_possessive].\n\n[PAWN_nameDef] được truyền dạy nhiều kiến thức về thảo dược và độc tố tự nhiên để giúp [PAWN_objective] bảo vệ thân chủ khỏi bị hạ độc.</BodyguardTrainee54.description>
+  <BodyguardTrainee54.description>[PAWN_nameDef] sinh ra trong một gia tộc vệ sĩ nổi tiếng thiện nghệ. Hai người mẹ Elena và Victoria [PAWN_possessive] đã đẩy [PAWN_objective] vào nhiều tình huống hiểm nghèo, rèn giũa [PAWN_objective] phải đặt sự an nguy của thân chủ [PAWN_possessive] lên trên cả tính mạng [PAWN_possessive].\n\n[PAWN_nameDef] được truyền dạy nhiều kiến thức về thảo dược và độc tố tự nhiên để giúp [PAWN_objective] bảo vệ thân chủ khỏi bị hạ độc.</BodyguardTrainee54.description>
   <!-- EN: bodyguard trainee -->
   <BodyguardTrainee54.title>vệ sĩ tập sự</BodyguardTrainee54.title>
   <!-- EN: bodyguard -->
@@ -223,7 +223,7 @@
   <BoneCollector14.titleShort>học trò</BoneCollector14.titleShort>
   
   <!-- EN: [PAWN_nameDef] spent [PAWN_possessive] youth in the library, reading every book [PAWN_pronoun] could about the technical marvels of space travel, the engineering ingenuity of the space-faring pioneers, and the horrible yet fascinating tales of mechanoid wars. [PAWN_pronoun] vowed that one day, [PAWN_pronoun] would see these things for [PAWN_objective]self. -->
-  <Bookworm3.description>[PAWN_nameDef] dành cả thời niên thiếu [PAWN_possessive] trong thư viện, ngấu nghiến mọi cuốn sách mà [PAWN_pronoun] tìm thấy về những kỳ quan kỹ thuật du hành vũ trụ, tài trí cơ khí của các nhà tiên phong không gian, cùng những câu chuyện rùng rợn mà cuốn hút về chiến tranh cơ giới. [PAWN_pronoun] thề rằng một ngày nào đó [PAWN_pronoun] sẽ để chính [PAWN_objective] tận mắt chứng kiến những điều ấy.</Bookworm3.description>
+  <Bookworm3.description>[PAWN_nameDef] dành cả thời niên thiếu [PAWN_possessive] trong thư viện, ngấu nghiến mọi cuốn sách mà [PAWN_pronoun] tìm thấy về những kỳ quan kỹ thuật du hành vũ trụ, tài trí cơ khí của các nhà tiên phong không gian, cùng những câu chuyện rùng rợn mà cuốn hút về chiến tranh cơ giới. [PAWN_pronoun] thề rằng một ngày nào đó [PAWN_pronoun] sẽ tự mình lên đường để chứng kiến những điều ấy bằng chính đôi mắt của [PAWN_objective].</Bookworm3.description>
   <!-- EN: bookworm -->
   <Bookworm3.title>mọt sách</Bookworm3.title>
   <!-- EN: bookworm -->
@@ -439,7 +439,7 @@
   <!-- EN: Born a male named Alex, [PAWN_nameDef] didn't fit in well with the other boys. When very young, [PAWN_pronoun] preferred creative pursuits, such as crafting jewelry, over sports. [PAWN_pronoun] felt [PAWN_pronoun] had the wrong body. Luckily, [PAWN_possessive] family and friends supported [PAWN_possessive] sex reassignment; as a teen, [PAWN_pronoun] underwent surgery to become a female. -->
   <CoreworldStudent50.description>Sinh ra mang hình hài nam giới tên là Alex, [PAWN_nameDef] không mấy hòa hợp với đám con trai khác. Từ thuở nhỏ, [PAWN_pronoun] đã ưa thích những thú vui sáng tạo như chế tác trang sức hơn là thể thao. [PAWN_pronoun] cảm thấy [PAWN_pronoun] đang mắc kẹt trong cơ thể nhầm lẫn. May mắn thay, gia đình cùng bạn bè [PAWN_possessive] đã ủng hộ nguyện vọng chuyển giới [PAWN_possessive]; khi bước vào tuổi thiếu niên, [PAWN_pronoun] trải qua ca phẫu thuật để trở thành phụ nữ.</CoreworldStudent50.description>
   <!-- EN: coreworld student -->
-  <CoreworldStudent50.title>học sinh thế giới lõi</CoreworldStudent50.title>
+  <CoreworldStudent50.title>học sinh thế giới trung tâm</CoreworldStudent50.title>
   <!-- EN: student -->
   <CoreworldStudent50.titleShort>học sinh</CoreworldStudent50.titleShort>
   
@@ -458,7 +458,7 @@
   <CorporateSlave22.titleShort>binh sĩ</CorporateSlave22.titleShort>
   
   <!-- EN: De Dion was bred to become an executive officer for the large space trading corporation that owned [PAWN_possessive] home planet. [PAWN_possessive] family had been working for that corporation for seven generations.\n\nAt age six, [PAWN_pronoun] started to study at the corporate academy, where [PAWN_pronoun] became a loyal follower and a ruthless executive. -->
-  <CorpStudent95.description>De-Dion được nuôi dạy bài bản để trở thành sĩ quan điều hành cho tập đoàn giao thương vũ trụ lớn sở hữu hành tinh quê hương [PAWN_possessive]. Gia tộc [PAWN_possessive] đã phục vụ cho tập đoàn đó suốt bảy thế hệ.\n\nLên sáu tuổi, [PAWN_pronoun] bắt đầu theo học tại học viện tập đoàn, nơi [PAWN_pronoun] trở thành một thuộc cấp trung thành và nhà điều hành tàn nhẫn.</CorpStudent95.description>
+  <CorpStudent95.description>De Dion được nuôi dạy bài bản để trở thành giám đốc điều hành cho tập đoàn giao thương vũ trụ lớn sở hữu hành tinh quê hương [PAWN_possessive]. Gia tộc [PAWN_possessive] đã phục vụ cho tập đoàn đó suốt bảy thế hệ.\n\nLên sáu tuổi, [PAWN_pronoun] bắt đầu theo học tại học viện tập đoàn, nơi [PAWN_pronoun] trở thành một thuộc cấp trung thành và nhà điều hành tàn nhẫn.</CorpStudent95.description>
   <!-- EN: corp student -->
   <CorpStudent95.title>học viên tập đoàn</CorpStudent95.title>
   <!-- EN: student -->
@@ -596,7 +596,7 @@
   <Empath47.titleShort>người thấu cảm</Empath47.titleShort>
   
   <!-- EN: [PAWN_nameDef] grew up on a glitterworld, training in rapier arts and singing. [PAWN_pronoun] spent several years as an energetic teen pop idol.\n\nHowever, [PAWN_pronoun] decided that the music and modeling industries were not paying [PAWN_objective] enough attention, so [PAWN_pronoun] left. -->
-  <EnergeticPopIdol61.description>[PAWN_nameDef] lớn lên trên một thế giới hào nhoáng, rèn luyện kiếm thuật liễu kiếm và thanh nhạc. [PAWN_pronoun] có vài năm hoạt động sôi nổi với tư cách thần tượng nhạc trẻ tuổi thiếu niên tràn đầy năng lượng.\n\nTuy nhiên, [PAWN_pronoun] cho rằng ngành âm nhạc và người mẫu chẳng dành đủ sự quan tâm cho [PAWN_objective], thế nên [PAWN_pronoun] quyết định rời đi.</EnergeticPopIdol61.description>
+  <EnergeticPopIdol61.description>[PAWN_nameDef] lớn lên trên một thế giới hào nhoáng, rèn luyện thuật đấu liễu kiếm và thanh nhạc. [PAWN_pronoun] có vài năm hoạt động sôi nổi với tư cách thần tượng nhạc pop tuổi thiếu niên tràn đầy năng lượng.\n\nTuy nhiên, [PAWN_pronoun] cho rằng ngành âm nhạc và người mẫu chẳng dành đủ sự quan tâm cho [PAWN_objective], thế nên [PAWN_pronoun] quyết định rời đi.</EnergeticPopIdol61.description>
   <!-- EN: energetic pop idol -->
   <EnergeticPopIdol61.title>thần tượng nhạc trẻ năng động</EnergeticPopIdol61.title>
   <!-- EN: pop idol -->
@@ -679,7 +679,7 @@
   <FeralChild85.titleShort>người sống sót</FeralChild85.titleShort>
   
   <!-- EN: Abandoned on an animal planet as a small child with nought but a blanket with a name embroidered on it, [PAWN_nameDef] made [PAWN_objective]self one with the wilderness.\n\nWhen [PAWN_pronoun] was 13, [PAWN_pronoun] encountered a team of mineral surveyors, who "offered" [PAWN_objective] passage off of the planet. -->
-  <FeralChild96.description>Bị bỏ rơi trên một hành tinh muông thú từ thuở còn thơ ấu, bên mình chẳng có gì ngoài tấm chăn thêu sẵn một cái tên, [PAWN_nameDef] đã hòa chính [PAWN_objective] làm một với chốn hoang dã.\n\nKhi [PAWN_pronoun] lên 13 tuổi, [PAWN_pronoun] tình cờ bắt gặp một đội khảo sát khoáng sản, những kẻ đã "hào phóng đề nghị" đưa [PAWN_objective] rời khỏi hành tinh này.</FeralChild96.description>
+  <FeralChild96.description>Bị bỏ rơi trên một hành tinh muông thú từ thuở còn thơ ấu, bên mình chẳng có gì ngoài tấm chăn thêu sẵn một cái tên, [PAWN_nameDef] hòa mình làm một với chốn hoang dã — thiên nhiên trở thành mái nhà duy nhất của [PAWN_objective].\n\nKhi [PAWN_pronoun] lên 13 tuổi, [PAWN_pronoun] tình cờ bắt gặp một đội khảo sát khoáng sản, những kẻ đã "hào phóng đề nghị" đưa [PAWN_objective] rời khỏi hành tinh này.</FeralChild96.description>
   <!-- EN: feral child -->
   <FeralChild96.title>đứa trẻ hoang dã</FeralChild96.title>
   <!-- EN: feral -->
@@ -838,9 +838,9 @@
   <HexCellArtist91.titleShort>nghệ sĩ</HexCellArtist91.titleShort>
   
   <!-- EN: [PAWN_nameDef] was born as low-ranking royalty in a large imperial family.\n\n[PAWN_pronoun] was placed In charge of running [PAWN_possessive] home planet from an early age, and learned important political and cultural skills in that role. -->
-  <HighBaroness37.description>[PAWN_nameDef] sinh ra với thân phận hoàng tộc cấp thấp trong một đại gia tộc đế chế.\n\nTừ khi còn nhỏ, [PAWN_pronoun] đã được giao trọng trách điều hành hành tinh quê hương [PAWN_possessive], qua đó rèn luyện nhiều kỹ năng chính trị và văn hóa quan trọng.</HighBaroness37.description>
+  <HighBaroness37.description>[PAWN_nameDef] sinh ra với thân phận hoàng tộc cấp thấp trong một đại gia tộc đế chế.\n\nTừ khi còn nhỏ, [PAWN_pronoun] đã được giao trọng trách cai quản hành tinh quê hương [PAWN_possessive], qua đó rèn luyện nhiều kỹ năng chính trị và văn hóa quan trọng.</HighBaroness37.description>
   <!-- EN: high baroness -->
-  <HighBaroness37.title>nữ đại nam tước</HighBaroness37.title>
+  <HighBaroness37.title>đại nữ tước</HighBaroness37.title>
   <!-- EN: noble -->
   <HighBaroness37.titleShort>quý tộc</HighBaroness37.titleShort>
   
@@ -901,7 +901,7 @@
   <IndworldUrchin73.titleShort>trẻ bụi đời</IndworldUrchin73.titleShort>
   
   <!-- EN: [PAWN_nameDef] was raised on a world wracked by war.\n\nAt an early age, [PAWN_pronoun] was shown how to use guns and cruelty to project [PAWN_possessive] will. [PAWN_pronoun] later distinguished [PAWN_objective]self by committing atrocities with more enthusiasm than anyone else. -->
-  <Infantry99.description>[PAWN_nameDef] lớn lên trên một thế giới bị chiến tranh tàn phá nặng nề.\n\nNgay từ nhỏ, [PAWN_pronoun] đã được chỉ dạy cách dùng súng đạn và sự tàn nhẫn để áp đặt ý chí [PAWN_possessive]. Về sau, [PAWN_pronoun] khẳng định tên tuổi chính [PAWN_objective] bằng cách thực hiện những hành vi tàn bạo một cách nhiệt thành hơn bất kỳ ai khác.</Infantry99.description>
+  <Infantry99.description>[PAWN_nameDef] lớn lên trên một thế giới bị chiến tranh tàn phá nặng nề.\n\nNgay từ nhỏ, [PAWN_pronoun] đã được chỉ dạy cách dùng súng đạn và sự tàn nhẫn để áp đặt ý chí [PAWN_possessive]. Về sau, [PAWN_pronoun] gây ra những hành vi tàn bạo một cách nhiệt thành hơn bất kỳ ai khác, khiến [PAWN_objective] nổi danh khét tiếng.</Infantry99.description>
   <!-- EN: infantry -->
   <Infantry99.title>bộ binh</Infantry99.title>
   <!-- EN: infantry -->
@@ -914,7 +914,7 @@
   <!-- EN: addict -->
   <JoywireAddict76.titleShort>con nghiện</JoywireAddict76.titleShort>
 <!-- EN: [PAWN_nameDef] was abandoned as a newborn, and grew up among the animals of [PAWN_possessive] homeworld's dense jungles.\n\nWhen [PAWN_pronoun] was a teenager, a traveling doctor found [PAWN_objective] injured near a road, hissing and meowing. [PAWN_pronoun] rescued [PAWN_objective] and took [PAWN_objective] on as an apprentice. -->
-  <JungleKid35.description>[PAWN_nameDef] bị bỏ rơi ngay từ khi mới lọt lòng và lớn lên giữa bầy thú trong những khu rừng rậm rạp trên hành tinh quê hương [PAWN_possessive].\n\nKhi [PAWN_pronoun] đến tuổi thiếu niên, một bác sĩ du hành tìm thấy [PAWN_objective] đang bị thương bên vệ đường, miệng phát ra tiếng rít và kêu meo meo. [PAWN_pronoun] đã cứu lấy [PAWN_objective] và nhận [PAWN_objective] làm học trò.</JungleKid35.description>
+  <JungleKid35.description>[PAWN_nameDef] bị bỏ rơi ngay từ khi mới lọt lòng và lớn lên giữa bầy thú trong những khu rừng rậm rạp trên hành tinh quê hương [PAWN_possessive].\n\nKhi [PAWN_pronoun] đến tuổi thiếu niên, một bác sĩ du hành tìm thấy [PAWN_objective] đang bị thương bên vệ đường, miệng phát ra tiếng rít và kêu meo meo. Vị bác sĩ đã cứu lấy [PAWN_objective], chăm sóc đến khi [PAWN_pronoun] hồi phục và nhận [PAWN_objective] làm học trò.</JungleKid35.description>
   <!-- EN: jungle kid -->
   <JungleKid35.title>đứa trẻ rừng rậm</JungleKid35.title>
   <!-- EN: jungle kid -->
@@ -1147,7 +1147,7 @@
   <!-- EN: naturalist -->
   <Naturalist14.title>người sống theo tự nhiên</Naturalist14.title>
   <!-- EN: naturalist -->
-  <Naturalist14.titleShort>người tự nhiên</Naturalist14.titleShort>
+  <Naturalist14.titleShort>người sống tự nhiên</Naturalist14.titleShort>
   
   <!-- EN: [PAWN_nameDef] was raised and trained by a group of military explorers dedicated to charting pathways through deep space and on remote planets. -->
   <NavyPathfinder53.description>[PAWN_nameDef] được nuôi dạy và huấn luyện bởi một nhóm nhà thám hiểm quân sự chuyên vạch ra các tuyến đường xuyên qua không gian sâu thẳm và trên những hành tinh xa xôi.</NavyPathfinder53.description>
@@ -1271,14 +1271,14 @@
   <!-- EN: pickpocket -->
   <Pickpocket82.title>kẻ móc túi</Pickpocket82.title>
   <!-- EN: pickpocket -->
-  <Pickpocket82.titleShort>móc túi</Pickpocket82.titleShort>
+  <Pickpocket82.titleShort>kẻ móc túi</Pickpocket82.titleShort>
   
   <!-- EN: [PAWN_nameDef]'s father was a starfighter pilot, and [PAWN_pronoun] always idolized the old man.\n\nFrom a young age, [PAWN_pronoun] collected pilot memorabilia and studied pilot books, preparing to join the deep space navy and follow in [PAWN_possessive] father's footsteps. -->
   <PilotFan16.description>Cha của [PAWN_nameDef] từng là một phi công chiến đấu cơ vũ trụ, và [PAWN_pronoun] luôn thần tượng ông.\n\nNgay từ nhỏ, [PAWN_pronoun] đã sưu tầm kỷ vật của phi công và nghiên cứu sách vở hàng không, chuẩn bị gia nhập hải quân không gian sâu để nối bước người cha [PAWN_possessive].</PilotFan16.description>
   <!-- EN: pilot fan -->
   <PilotFan16.title>người hâm mộ phi công</PilotFan16.title>
   <!-- EN: pilot fan -->
-  <PilotFan16.titleShort>mê phi công</PilotFan16.titleShort>
+  <PilotFan16.titleShort>trẻ mê phi công</PilotFan16.titleShort>
   
   <!-- EN: [PAWN_nameDef] was enslaved as a child and forced to fight creatures and other people in an underground fighting arena.\n\n[PAWN_pronoun] showed an affinity for the sport, and eventually bought [PAWN_possessive] own freedom. However, [PAWN_possessive] time in the pits never brought [PAWN_objective] much intellectual stimulation. -->
   <PitGladiator19.description>[PAWN_nameDef] bị bắt làm nô lệ từ nhỏ và bị ép chiến đấu với sinh vật lẫn những người khác trong một đấu trường ngầm.\n\n[PAWN_pronoun] tỏ ra có năng khiếu với bộ môn này, và cuối cùng đã tự mua lại tự do [PAWN_possessive]. Tuy nhiên, quãng thời gian dưới hố đấu [PAWN_possessive] chưa từng mang lại cho [PAWN_objective] nhiều sự kích thích trí tuệ.</PitGladiator19.description>
@@ -1316,7 +1316,7 @@
   <PlagueSurvivor39.titleShort>người sống sót</PlagueSurvivor39.titleShort>
   
   <!-- EN: Abandoned by [PAWN_possessive] parents, [PAWN_nameDef] learned how to survive by [PAWN_objective]self before [PAWN_pronoun] was ten years old. -->
-  <PoorKid18.description>Bị cha mẹ [PAWN_possessive] bỏ rơi, [PAWN_nameDef] đã học cách tự mình sinh tồn cho chính [PAWN_objective] trước khi [PAWN_pronoun] tròn mười tuổi.</PoorKid18.description>
+  <PoorKid18.description>Bị cha mẹ [PAWN_possessive] bỏ rơi, [PAWN_nameDef] đã học cách tự nuôi sống [PAWN_objective] một mình trước khi [PAWN_pronoun] tròn mười tuổi.</PoorKid18.description>
   <!-- EN: poor kid -->
   <PoorKid18.title>đứa trẻ nghèo khổ</PoorKid18.title>
   <!-- EN: poor kid -->
@@ -1329,7 +1329,7 @@
   <!-- EN: scholar -->
   <PowerMadScholar30.titleShort>học giả</PowerMadScholar30.titleShort>
 <!-- EN: Born to an upper-class family, [PAWN_nameDef] grew up with all the best things - the best education, the best social contacts, and of course the best technology money could buy.\n\nUnfortunately, living in such decadence left [PAWN_nameDef] rather spoiled when it came to labor. -->
-  <PrivilegedChild86.description>Sinh ra trong một gia đình thượng lưu, [PAWN_nameDef] lớn lên cùng mọi thứ tốt đẹp nhất - nền giáo dục ưu tú nhất, những mối quan hệ xã hội đỉnh cao nhất, và dĩ nhiên cả những công nghệ tối tân nhất mà tiền bạc có thể mua được.\n\nKhông may thay, việc sống trong nhung lụa sa hoa như vậy đã khiến [PAWN_nameDef] trở nên khá ỷ lại mỗi khi đụng đến lao động.</PrivilegedChild86.description>
+  <PrivilegedChild86.description>Sinh ra trong một gia đình thượng lưu, [PAWN_nameDef] lớn lên cùng mọi thứ tốt đẹp nhất - nền giáo dục ưu tú nhất, những mối quan hệ xã hội đỉnh cao nhất, và dĩ nhiên cả những công nghệ tối tân nhất mà tiền bạc có thể mua được.\n\nKhông may thay, việc sống trong nhung lụa xa hoa như vậy đã khiến [PAWN_nameDef] trở nên khá ỷ lại mỗi khi đụng đến lao động.</PrivilegedChild86.description>
   <!-- EN: privileged child -->
   <PrivilegedChild86.title>đứa trẻ đặc quyền</PrivilegedChild86.title>
   <!-- EN: privileged -->
@@ -1433,7 +1433,7 @@
   <RebelWriter82.titleShort>nhà văn</RebelWriter82.titleShort>
   
   <!-- EN: Growing up on a flourishing glitterworld afforded [PAWN_nameDef] the chance to fully devote [PAWN_objective]self to [PAWN_possessive] studies.\n\nHaving taken a keen interest in genetic modification and neural augmentation from a young age, [PAWN_pronoun] had little time (or desire) for a regular childhood. -->
-  <ReclusiveProdigy96.description>Lớn lên trên một thế giới hào nhoáng phồn thịnh đã mang lại cho [PAWN_nameDef] cơ hội toàn tâm dâng hiến bản thân [PAWN_objective] cho việc học hành [PAWN_possessive].\n\nSớm nảy sinh niềm say mê mãnh liệt với chỉnh sửa gen và cấy ghép tăng cường thần kinh từ thuở nhỏ, [PAWN_pronoun] có rất ít thời gian (hay mong muốn) cho một tuổi thơ bình thường.</ReclusiveProdigy96.description>
+  <ReclusiveProdigy96.description>Lớn lên trên một thế giới hào nhoáng phồn thịnh đã tạo điều kiện cho [PAWN_nameDef], giúp [PAWN_objective] toàn tâm theo đuổi việc học hành [PAWN_possessive].\n\nSớm nảy sinh niềm say mê mãnh liệt với chỉnh sửa gen và cấy ghép tăng cường thần kinh từ thuở nhỏ, [PAWN_pronoun] có rất ít thời gian (hay mong muốn) cho một tuổi thơ bình thường.</ReclusiveProdigy96.description>
   <!-- EN: reclusive prodigy -->
   <ReclusiveProdigy96.title>thần đồng ẩn dật</ReclusiveProdigy96.title>
   <!-- EN: prodigy -->
@@ -1537,7 +1537,7 @@
   <SicklyLiar3.titleShort>kẻ dối trá</SicklyLiar3.titleShort>
   
   <!-- EN: Abandoned as a little girl, [PAWN_nameDef] was found by a farmer. Being infertile [PAWN_objective]self, the farmer kept [PAWN_objective] as a slave. The constant beatings left [PAWN_objective] scarred and unable to handle violence. After many years, [PAWN_pronoun] ran away. -->
-  <SlaveFarmer99.description>Bị bỏ rơi từ khi còn là một bé gái, [PAWN_nameDef] được một người nông dân nhặt về. Bản thân [PAWN_objective] ta vốn vô sinh, nên người nông dân đó giữ [PAWN_objective] lại làm nô lệ. Những trận đòn roi triền miên khiến [PAWN_objective] mang đầy thương tích và chẳng còn chịu nổi bạo lực. Sau nhiều năm, [PAWN_pronoun] đã bỏ trốn.</SlaveFarmer99.description>
+  <SlaveFarmer99.description>Bị bỏ rơi từ khi còn là một bé gái, [PAWN_nameDef] được một người nông dân nhặt về. Bản thân người nông dân đó bị vô sinh không có con cái, nhưng thay vì nhận nuôi [PAWN_objective], kẻ đó lại giữ [PAWN_objective] làm nô lệ. Những trận đòn roi triền miên khiến [PAWN_objective] mang đầy thương tích và chẳng còn chịu nổi bạo lực. Sau nhiều năm, [PAWN_pronoun] đã bỏ trốn.</SlaveFarmer99.description>
   <!-- EN: slave farmer -->
   <SlaveFarmer99.title>nô lệ làm nông</SlaveFarmer99.title>
   <!-- EN: slave -->
@@ -1565,7 +1565,7 @@
   <SoldierExperiment50.titleShort>vật thí nghiệm</SoldierExperiment50.titleShort>
   
   <!-- EN: [PAWN_nameDef]'s entire tribe was wiped out by a mysterious disease.\n\nFound alone and adopted by another band, [PAWN_pronoun] never became close with the other tribe members. [PAWN_pronoun] preferred to stay away from [PAWN_possessive] new home, wandering the woods and tending the animals. -->
-  <SoleSurvivor63.description>Toàn bộ bộ lạc của [PAWN_nameDef] đã bị một căn bệnh bí ẩn xóa sổ.\n\nĐược tìm thấy một mình và nhận nuôi bởi một toán người khác, [PAWN_pronoun] chưa bao giờ gắn bó với các thành viên trong bộ lạc mới. [PAWN_pronoun] thích tránh xa mái nhà mới [PAWN_possessive], lang thang trong rừng sâu và chăm sóc bầy thú.</SoleSurvivor63.description>
+  <SoleSurvivor63.description>Cả bộ lạc của [PAWN_nameDef] đã bị một căn bệnh bí ẩn xóa sổ.\n\nĐược tìm thấy một mình và nhận nuôi bởi một toán người khác, [PAWN_pronoun] chưa bao giờ gắn bó với các thành viên trong bộ lạc mới. [PAWN_pronoun] thích tránh xa mái nhà mới [PAWN_possessive], lang thang trong rừng sâu và chăm sóc bầy thú.</SoleSurvivor63.description>
   <!-- EN: sole survivor -->
   <SoleSurvivor63.title>người sống sót duy nhất</SoleSurvivor63.title>
   <!-- EN: survivor -->
@@ -1655,7 +1655,7 @@
   <Stableboy49.titleShort>trẻ chuồng ngựa</Stableboy49.titleShort>
   
   <!-- EN: Raised on Amen-Ti, glitterworld capital of the Star Empire, [PAWN_nameFull] had an easy childhood.\n\nAs a youth, [PAWN_nameDef] decided that joining the Starforce would be [PAWN_possessive] way of giving back to the Empire. -->
-  <StarforceCadet79.description>Lớn lên tại Amen-Ti, thủ đô thế giới hào nhoáng của Đế chế Tinh Tú, [PAWN_nameFull] có một tuổi thơ êm đềm nhàn hạ.\n\nKhi trưởng thành, [PAWN_nameDef] quyết định gia nhập Lực lượng Tinh Tú sẽ là cách [PAWN_possessive] để đền đáp lại Đế chế.</StarforceCadet79.description>
+  <StarforceCadet79.description>Lớn lên tại Amen-Ti, thủ đô thế giới hào nhoáng của Đế chế Tinh Tú, [PAWN_nameFull] có một tuổi thơ êm đềm nhàn hạ.\n\nThuở thiếu niên, [PAWN_nameDef] quyết định việc gia nhập Lực lượng Tinh Tú sẽ là cách [PAWN_possessive] để đền đáp lại Đế chế.</StarforceCadet79.description>
   <!-- EN: starforce cadet -->
   <StarforceCadet79.title>thiếu sinh quân tinh tú</StarforceCadet79.title>
   <!-- EN: cadet -->
@@ -1700,7 +1700,7 @@
   <!-- EN: street child -->
   <StreetChild4.title>đứa trẻ đường phố</StreetChild4.title>
   <!-- EN: street -->
-  <StreetChild4.titleShort>đường phố</StreetChild4.titleShort>
+  <StreetChild4.titleShort>trẻ đường phố</StreetChild4.titleShort>
   
   <!-- EN: Growing up on the streets and fields of a rimworld, [PAWN_nameDef]'s [PAWN_possessive] only friend was a dog named Rest. The pair scraped by, finding just enough food to survive.\n\nWhen [PAWN_pronoun] was 13 years old, a criminal group took [PAWN_objective] under their wing. -->
   <StreetKid19.description>Lớn lên trên những con phố và cánh đồng của một hành tinh vùng rìa, chú chó [PAWN_possessive] tên là Rest chính là người bạn duy nhất của [PAWN_nameDef]. Cặp đôi này chật vật kiếm sống qua ngày, vừa đủ tìm được thức ăn để tồn tại.\n\nKhi [PAWN_pronoun] tròn 13 tuổi, một băng nhóm tội phạm đã thu nhận [PAWN_objective] dưới trướng chúng.</StreetKid19.description>
@@ -1827,7 +1827,7 @@
   <!-- EN: trader -->
   <TradersChild62.titleShort>thương nhân</TradersChild62.titleShort>
 <!-- EN: [PAWN_nameDef] was involved in a traumatic accident that resulted in [PAWN_objective] killing [PAWN_possessive] own family.\n\nCast out from society, [PAWN_pronoun] was left with only [PAWN_possessive] animal companions and several engineering textbooks to keep [PAWN_objective] company. -->
-  <TragicLoner87.description>[PAWN_nameDef] bị cuốn vào một tai nạn thảm khốc dẫn đến việc [PAWN_objective] vô tình sát hại chính gia đình [PAWN_possessive].\n\nBị xã hội ruồng bỏ, [PAWN_pronoun] chỉ còn lại bầy thú bầu bạn [PAWN_possessive] cùng vài cuốn sách giáo khoa kỹ thuật làm bạn với [PAWN_objective].</TragicLoner87.description>
+  <TragicLoner87.description>[PAWN_nameDef] bị cuốn vào một tai nạn thảm khốc dẫn đến việc [PAWN_objective] vô tình sát hại chính gia đình [PAWN_possessive].\n\nBị xã hội ruồng bỏ, [PAWN_pronoun] chỉ còn lại bầy thú đồng hành [PAWN_possessive] cùng vài cuốn sách giáo khoa kỹ thuật bầu bạn với [PAWN_objective].</TragicLoner87.description>
   <!-- EN: tragic loner -->
   <TragicLoner87.title>kẻ cô độc bi thương</TragicLoner87.title>
   <!-- EN: loner -->
@@ -1852,7 +1852,7 @@
   <!-- EN: traumatized youth -->
   <TraumatizedYouth87.title>thiếu niên sang chấn</TraumatizedYouth87.title>
   <!-- EN: trauma -->
-  <TraumatizedYouth87.titleShort>sang chấn</TraumatizedYouth87.titleShort>
+  <TraumatizedYouth87.titleShort>trẻ sang chấn</TraumatizedYouth87.titleShort>
   
   <!-- EN: Years ago, [PAWN_nameDef]'s tribe stumbled upon an abandoned gun vault. Believing the weapons to be sacred gifts, the shaman would select a child born under superstitious circumstances and assign them the honour of bearing one to defend the village. [PAWN_nameDef] is such a child. -->
   <TribalThunderer45.description>Nhiều năm trước, bộ lạc của [PAWN_nameDef] tình cờ phát hiện ra một hầm chứa súng bỏ hoang. Tin rằng những vũ khí ấy là món quà thiêng liêng, pháp sư bộ lạc thường chọn một đứa trẻ sinh ra dưới điềm báo huyền bí để trao vinh dự mang theo một khẩu nhằm bảo vệ ngôi làng. [PAWN_nameDef] chính là một đứa trẻ như thế.</TribalThunderer45.description>
@@ -1876,7 +1876,7 @@
   <UpperUrbworlder12.titleShort>dân tầng trên</UpperUrbworlder12.titleShort>
   
   <!-- EN: [PAWN_nameDef] grew up on an urbworld military base. [PAWN_pronoun] was too young to fight, but [PAWN_pronoun] learned to make [PAWN_objective]self useful in other ways.\n\n[PAWN_pronoun] became familiar with guns and military equipment, but never really got in touch with the natural world. -->
-  <UrbworldArmyBrat84.description>[PAWN_nameDef] lớn lên tại một căn cứ quân sự trên thế giới đô thị đặc. [PAWN_pronoun] còn quá nhỏ để ra trận, nhưng [PAWN_pronoun] đã học cách khiến bản thân [PAWN_objective] trở nên hữu ích theo nhiều cách khác.\n\n[PAWN_pronoun] trở nên quen thuộc với súng đạn và trang bị quân sự, nhưng chưa bao giờ thực sự tiếp xúc với thế giới tự nhiên.</UrbworldArmyBrat84.description>
+  <UrbworldArmyBrat84.description>[PAWN_nameDef] lớn lên tại một căn cứ quân sự trên thế giới đô thị đặc. [PAWN_pronoun] còn quá nhỏ để ra trận, nhưng [PAWN_pronoun] đã học cách làm những việc khác giúp [PAWN_objective] trở nên hữu ích.\n\n[PAWN_pronoun] trở nên quen thuộc với súng đạn và trang bị quân sự, nhưng chưa bao giờ thực sự tiếp xúc với thế giới tự nhiên.</UrbworldArmyBrat84.description>
   <!-- EN: urbworld army brat -->
   <UrbworldArmyBrat84.title>trẻ nhà binh thế giới đô thị đặc</UrbworldArmyBrat84.title>
   <!-- EN: army brat -->
@@ -1919,28 +1919,28 @@
   <!-- EN: [PAWN_nameDef] was not made as a man, but a cold hearted assassin. [PAWN_pronoun] was bio-engineered by scientists, and trained as a killer. [PAWN_pronoun] was bred to have no emotion, no feelings, and no care for who lives, and who dies. -->
   <VatgrownAssassin20.description>[PAWN_nameDef] không được tạo ra như một con người bình thường, mà là một sát thủ máu lạnh. [PAWN_pronoun] được các nhà khoa học chế tạo bằng kỹ thuật sinh học và huấn luyện thành một kẻ giết người. [PAWN_pronoun] được lai tạo để không có cảm xúc, không tình cảm và chẳng mảy may bận tâm xem ai sống hay ai chết.</VatgrownAssassin20.description>
   <!-- EN: vatgrown assassin -->
-  <VatgrownAssassin20.title>sát thủ bể nuôi</VatgrownAssassin20.title>
+  <VatgrownAssassin20.title>sát thủ bồn nuôi</VatgrownAssassin20.title>
   <!-- EN: clone -->
-  <VatgrownAssassin20.titleShort>nhân bản bể nuôi</VatgrownAssassin20.titleShort>
+  <VatgrownAssassin20.titleShort>nhân bản bồn nuôi</VatgrownAssassin20.titleShort>
   
   <!-- EN: Raised to be a combat medic, [PAWN_nameDef] was trained in firearms as well as medicine. [PAWN_possessive] favorite phrase when coming upon a wounded soldier was, "Life or death?" Most chose life. -->
   <VatgrownMedic53.description>Được nuôi dưỡng để trở thành quân y chiến trường, [PAWN_nameDef] được huấn luyện cả về súng đạn lẫn y tế. Câu cửa miệng yêu thích [PAWN_possessive] mỗi khi tiếp cận một người lính bị thương là: "Sống hay chết?" Phần lớn đều chọn sống.</VatgrownMedic53.description>
   <!-- EN: vatgrown medic -->
-  <VatgrownMedic53.title>quân y bể nuôi</VatgrownMedic53.title>
+  <VatgrownMedic53.title>quân y bồn nuôi</VatgrownMedic53.title>
   <!-- EN: medic -->
   <VatgrownMedic53.titleShort>quân y</VatgrownMedic53.titleShort>
   
   <!-- EN: [PAWN_nameDef] was grown to be a perfect scientist, with a mind perfectly tuned for physics and chemistry.\n\n[PAWN_possessive] creators used [PAWN_objective] as a teaching aid on mind design, hoping [PAWN_pronoun] would eventually grow to be a great mind and continue their research. -->
-  <VatgrownScientist91.description>[PAWN_nameDef] được nuôi cấy để trở thành một nhà khoa học hoàn hảo, với trí óc được tinh chỉnh trọn vẹn cho vật lý và hóa học.\n\nNhững người sáng tạo [PAWN_possessive] đã sử dụng [PAWN_objective] làm giáo cụ minh họa về thiết kế tâm trí, với hy vọng rồi [PAWN_pronoun] sẽ trưởng thành thành một bộ óc vĩ đại và tiếp nối công trình nghiên cứu của họ.</VatgrownScientist91.description>
+  <VatgrownScientist91.description>[PAWN_nameDef] được nuôi cấy để trở thành một nhà khoa học hoàn hảo, với trí óc được tinh chỉnh trọn vẹn cho vật lý và hóa học.\n\nNhững người sáng tạo [PAWN_possessive] đã sử dụng [PAWN_objective] làm giáo cụ minh họa về thiết kế tâm trí, với hy vọng rồi [PAWN_pronoun] sẽ lớn lên trở thành một bộ óc vĩ đại và tiếp nối công trình nghiên cứu của họ.</VatgrownScientist91.description>
   <!-- EN: vatgrown scientist -->
-  <VatgrownScientist91.title>nhà khoa học bể nuôi</VatgrownScientist91.title>
+  <VatgrownScientist91.title>nhà khoa học bồn nuôi</VatgrownScientist91.title>
   <!-- EN: scientist -->
   <VatgrownScientist91.titleShort>nhà khoa học</VatgrownScientist91.titleShort>
   
   <!-- EN: [PAWN_nameDef] was vat-grown as a slave in an illegal urbworld laboratory. As a young child, [PAWN_pronoun] was taught only to cook, clean and serve [PAWN_possessive] masters. For most of [PAWN_possessive] childhood, [PAWN_pronoun] knew nothing else. -->
-  <VatgrownSlavegirl8.description>[PAWN_nameDef] được nuôi cấy trong bể làm nô lệ tại một phòng thí nghiệm phi pháp trên thế giới đô thị đặc. Khi còn nhỏ, [PAWN_pronoun] chỉ được dạy cách nấu ăn, dọn dẹp và phục dịch chủ nhân [PAWN_possessive]. Trong phần lớn tuổi thơ [PAWN_possessive], [PAWN_pronoun] chẳng biết đến điều gì khác.</VatgrownSlavegirl8.description>
+  <VatgrownSlavegirl8.description>[PAWN_nameDef] được tạo ra trong bồn nuôi tăng trưởng để làm nô lệ tại một phòng thí nghiệm phi pháp trên thế giới đô thị đặc. Khi còn nhỏ, [PAWN_pronoun] chỉ được dạy cách nấu ăn, dọn dẹp và phục dịch chủ nhân [PAWN_possessive]. Trong phần lớn tuổi thơ [PAWN_possessive], [PAWN_pronoun] chẳng biết đến điều gì khác.</VatgrownSlavegirl8.description>
   <!-- EN: vatgrown slavegirl -->
-  <VatgrownSlavegirl8.title>nữ nô lệ bể nuôi</VatgrownSlavegirl8.title>
+  <VatgrownSlavegirl8.title>nữ nô lệ bồn nuôi</VatgrownSlavegirl8.title>
   <!-- EN: slave girl -->
   <VatgrownSlavegirl8.titleShort>nữ nô lệ</VatgrownSlavegirl8.titleShort>
   
@@ -1977,7 +1977,7 @@
   <!-- EN: VR addict -->
   <VRAddict29.title>Kẻ nghiện thực tế ảo</VRAddict29.title>
   <!-- EN: VR addict -->
-  <VRAddict29.titleShort>Nghiện thực tế ảo</VRAddict29.titleShort>
+  <VRAddict29.titleShort>Kẻ nghiện thực tế ảo</VRAddict29.titleShort>
   
   <!-- EN: [PAWN_nameDef]'s parents were drafted into a civil war. Growing up surrounded by fighting and death, [PAWN_pronoun] became well-accustomed to tragedy. [PAWN_possessive] expressive side, however, never developed. -->
   <WarChild24.description>Cha mẹ của [PAWN_nameDef] bị tổng động viên vào một cuộc nội chiến. Lớn lên giữa cảnh chém giết và chết chóc, [PAWN_pronoun] dần trở nên quen thuộc với bi kịch. Tuy nhiên, khía cạnh bộc lộ cảm xúc [PAWN_possessive] chưa bao giờ phát triển.</WarChild24.description>
@@ -2035,7 +2035,7 @@
   <WorkCampSlave37.titleShort>nô lệ</WorkCampSlave37.titleShort>
   
   <!-- EN: [PAWN_nameDef] was raised by a world-hopping band of criminals. [PAWN_pronoun] learned not to leave evidence of [PAWN_possessive] presence in case the group had to leave in a hurry. [PAWN_pronoun] also learned about medicine and hand-to-hand combat from [PAWN_possessive] fellow criminals. -->
-  <WorldSlider42.description>[PAWN_nameDef] được nuôi lớn bởi một băng nhóm tội phạm nay đây mai đó qua nhiều thế giới. [PAWN_pronoun] học cách không để lại bất kỳ dấu vết hiện diện nào [PAWN_possessive] phòng trường hợp cả nhóm phải rút lui gấp. [PAWN_pronoun] cũng học được kiến thức y tế và kỹ năng cận chiến từ các đồng bọn [PAWN_possessive].</WorldSlider42.description>
+  <WorldSlider42.description>[PAWN_nameDef] được nuôi lớn bởi một băng nhóm tội phạm nay đây mai đó qua nhiều thế giới. [PAWN_pronoun] học cách không để lại dấu vết hiện diện [PAWN_possessive] phòng trường hợp cả nhóm phải rút lui gấp. [PAWN_pronoun] cũng học được kiến thức y tế và kỹ năng cận chiến từ các đồng bọn [PAWN_possessive].</WorldSlider42.description>
   <!-- EN: world slider -->
   <WorldSlider42.title>kẻ chu du thế giới</WorldSlider42.title>
   <!-- EN: slider -->
@@ -2044,7 +2044,7 @@
   <!-- EN: Born to two medics, [PAWN_nameDef] longed for power. [PAWN_possessive] keen intellect and charisma helped [PAWN_objective] gain the respect of [PAWN_possessive] peers.\n\nDeciding that the best way to gain power was to climb the ranks of the imperial military, [PAWN_pronoun] joined at the youngest possible age. -->
   <YoungMaster23.description>Sinh ra là con của hai quân y, [PAWN_nameDef] luôn khao khát quyền lực. Trí tuệ sắc bén và sức hút [PAWN_possessive] đã giúp [PAWN_objective] giành được sự kính trọng từ bạn bè đồng trang lứa [PAWN_possessive].\n\nQuyết định rằng con đường tốt nhất để nắm quyền lực là thăng tiến trong hàng ngũ quân đội đế chế, [PAWN_pronoun] đã nhập ngũ ngay ở độ tuổi trẻ nhất có thể.</YoungMaster23.description>
   <!-- EN: young master -->
-  <YoungMaster23.title>thiếu chủ trẻ</YoungMaster23.title>
+  <YoungMaster23.title>thiếu chủ</YoungMaster23.title>
   <!-- EN: master -->
   <YoungMaster23.titleShort>thiếu chủ</YoungMaster23.titleShort>
   
@@ -2063,7 +2063,7 @@
   <YoungPsychologist58.titleShort>nhà tâm lý</YoungPsychologist58.titleShort>
   
   <!-- EN: [PAWN_nameDef] was the only child of celebrity sommeliers. [PAWN_possessive] parents expected [PAWN_objective] to take up the family profession, but after [PAWN_possessive] third admission to a youth detention center, this career path became unlikely.\n\nWhile in detention, [PAWN_nameDef] became skilled at making shanks and developed an interest in ornithology. -->
-  <YouthDelinquent30.description>[PAWN_nameDef] là con một của cặp đôi chuyên gia thử rượu vang nổi tiếng. Cha mẹ [PAWN_possessive] kỳ vọng [PAWN_objective] sẽ nối nghiệp gia đình, nhưng sau lần thứ ba [PAWN_possessive] phải vào trại giáo dưỡng thanh thiếu niên, con đường sự nghiệp ấy coi như khép lại.\n\nTrong thời gian bị giam giữ, [PAWN_nameDef] trở nên thành thạo việc mài dao tự chế và nảy sinh niềm hứng thú với điểu cầm học.</YouthDelinquent30.description>
+  <YouthDelinquent30.description>[PAWN_nameDef] là con một của cặp đôi chuyên gia thử rượu vang nổi tiếng. Cha mẹ [PAWN_possessive] kỳ vọng [PAWN_objective] sẽ nối nghiệp gia đình, nhưng sau lần nhập trại giáo dưỡng thanh thiếu niên thứ ba [PAWN_possessive], con đường sự nghiệp ấy coi như khép lại.\n\nTrong thời gian bị giam giữ, [PAWN_nameDef] trở nên thành thạo việc mài dao tự chế và nảy sinh niềm hứng thú với điểu cầm học.</YouthDelinquent30.description>
   <!-- EN: youth delinquent -->
   <YouthDelinquent30.title>thiếu niên phạm pháp</YouthDelinquent30.title>
   <!-- EN: delinquent -->

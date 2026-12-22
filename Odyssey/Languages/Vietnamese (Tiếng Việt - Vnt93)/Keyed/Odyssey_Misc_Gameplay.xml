@@ -120,13 +120,13 @@
   <!-- EN: Landmark -->
   <Landmark>Địa danh</Landmark>
   <!-- EN: {ANIMALKIND_label} habitat -->
-  <AnimalHabitat>Môi trường sống của {ANIMALKIND_label}</AnimalHabitat>
+  <AnimalHabitat>môi trường sống của {ANIMALKIND_label}</AnimalHabitat>
   <!-- EN: {0} grove -->
-  <PlantGrove>Rừng {0}</PlantGrove>
+  <PlantGrove>rừng {0}</PlantGrove>
   <!-- EN: {0} -->
   <WildPlants>{0}</WildPlants>
   <!-- EN: {MINERAL_label} rich -->
-  <MineralRich>Giàu {MINERAL_label}</MineralRich>
+  <MineralRich>giàu {MINERAL_label}</MineralRich>
   <!-- EN: This area has more {MINERAL_label} deposits than normal. -->
   <MineralRichDescription>Khu vực này có nhiều mỏ {MINERAL_label} hơn bình thường.</MineralRichDescription>
 
@@ -215,7 +215,7 @@
   <!-- EN: clearing sand. -->
   <JobClearingSand>đang dọn cát.</JobClearingSand>
   <!-- EN: clearing sand -->
-  <ClearingSandGerund>đang dọn cát</ClearingSandGerund>
+  <ClearingSandGerund>dọn cát</ClearingSandGerund>
 
   <!-- Stockpile -->
   <!-- EN: medicine stockpile -->

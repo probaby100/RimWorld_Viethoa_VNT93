@@ -3,7 +3,7 @@
 <!-- EN: fishing -->
   <Fishing.label>Câu Cá</Fishing.label>
   <!-- EN: Place a 'fishing zone' where your colonists will fish. Larger bodies of water are better for fishing.\n\nFishing reduces the fish population in a body of water.\n\nAvoid overfishing - fewer fish will be caught if a body of water has under 300 fish.\n\nColonists with a high animals skill catch more fish faster. -->
-  <Fishing.helpText>Hãy đặt một 'vùng câu cá' tại nơi bạn muốn dân thuộc địa câu cá. Những vùng nước lớn hơn sẽ câu cá hiệu quả hơn.\n\nViệc câu cá sẽ làm giảm quần thể cá trong vùng nước.\n\nHãy tránh đánh bắt quá mức — số lượng cá câu được sẽ ít hơn nếu một vùng nước có dưới 300 con cá.\n\nDân thuộc địa có kỹ năng Động Vật cao sẽ câu được nhiều cá hơn và nhanh hơn.</Fishing.helpText>
+  <Fishing.helpText>Hãy đặt một 'vùng câu cá' tại nơi bạn muốn dân thuộc địa câu cá. Những vùng nước lớn hơn sẽ câu cá hiệu quả hơn.\n\nViệc câu cá sẽ làm giảm quần thể cá trong vùng nước.\n\nHãy tránh đánh bắt quá mức — số lượng cá câu được sẽ ít hơn nếu một vùng nước có dưới 300 con cá.\n\nDân thuộc địa có kỹ năng Chăn Nuôi cao sẽ câu được nhiều cá hơn và nhanh hơn.</Fishing.helpText>
 
   <!-- EN: gravship -->
   <Gravship.label>tàu phản trọng lực</Gravship.label>

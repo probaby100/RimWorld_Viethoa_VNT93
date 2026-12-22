@@ -16,7 +16,7 @@
   <!-- EN: These colonists are critically stressed and may have an extreme (and possibly violent) mental break at any moment:\n{0} -->
   <BreakRiskExtremeDesc>Những dân thuộc địa này đang căng thẳng đến mức báo động và có thể bị suy sụp tinh thần cực độ (và có thể bạo lực) bất cứ lúc nào:\n{0}</BreakRiskExtremeDesc>
   <!-- EN: Check these colonists' Needs tab to see what's bothering them.\n\nTo make colonists feel better, you can do things like make them fancy meals, give them more recreation hours per day and nicer recreation objects, place them in beautiful environments, have them drink and smoke, and much more. -->
-  <BreakRiskDescEnding>Hãy kiểm tra thẻ Nhu Cầu của những dân thuộc địa này để xem điều gì đang làm họ phiền lòng.\n\nĐể cải thiện tâm trạng cho dân thuộc địa, bạn có thể làm những việc như nấu cho họ bữa ăn ngon hơn, tăng giờ giải trí mỗi ngày và bố trí đồ giải trí đẹp hơn, đặt họ trong môi trường mỹ quan đẹp, cho họ uống rượu hút thuốc, và nhiều cách khác nữa.</BreakRiskDescEnding>
+  <BreakRiskDescEnding>Hãy kiểm tra thẻ Nhu Cầu của những dân thuộc địa này để xem điều gì đang làm họ phiền lòng.\n\nĐể cải thiện tâm trạng cho dân thuộc địa, bạn có thể làm những việc như nấu cho họ bữa ăn ngon hơn, tăng giờ giải trí mỗi ngày và bố trí đồ giải trí đẹp hơn, đặt họ trong môi trường có độ đẹp cao, cho họ uống rượu hút thuốc, và nhiều cách khác nữa.</BreakRiskDescEnding>
 
   <!-- EN: Colonist needs rescue -->
   <ColonistNeedsRescue>Dân thuộc địa cần giải cứu</ColonistNeedsRescue>
@@ -40,7 +40,7 @@
   <!-- EN: Need miner -->
   <NeedMiner>Thiếu thợ mỏ</NeedMiner>
   <!-- EN: You have designated some rocks to be mined, but no colonist has the Mining work type.\n\nAssign a colonist the Mining work type. -->
-  <NeedMinerDesc>Bạn đã chỉ định khai thác một số khối đá, nhưng chưa có dân thuộc địa nào được giao công việc Khai Mỏ.\n\nHãy giao công việc Khai Mỏ cho một dân thuộc địa.</NeedMinerDesc>
+  <NeedMinerDesc>Bạn đã chỉ định khai thác một số khối đá, nhưng chưa có dân thuộc địa nào được giao công việc Đào Mỏ.\n\nHãy giao công việc Đào Mỏ cho một dân thuộc địa.</NeedMinerDesc>
 
   <!-- EN: Need warden -->
   <NeedWarden>Thiếu cai ngục</NeedWarden>

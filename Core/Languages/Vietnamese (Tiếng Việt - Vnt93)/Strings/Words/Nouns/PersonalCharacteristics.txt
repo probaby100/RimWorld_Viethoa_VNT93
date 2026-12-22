@@ -1,4 +1,3 @@
-// Kho từ: Danh từ đặc điểm cá nhân
 quần áo
 gu ăn mặc
 hiểu biết thời trang
@@ -94,3 +93,4 @@ bạn bè
 gia đình
 gia cảnh
 người tình
+

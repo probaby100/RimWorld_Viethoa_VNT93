@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+
+  <!-- EN: floors tab -->
+  <Architect_Floors.label>thẻ sàn nhà</Architect_Floors.label>
+  <!-- EN: Key bindings for the "Floors" section of the Architect menu -->
+  <Architect_Floors.description>Phím tắt cho mục "Sàn nhà" trong menu Kiến trúc</Architect_Floors.description>
+
+  <!-- EN: furniture tab -->
+  <Architect_Furniture.label>thẻ nội thất</Architect_Furniture.label>
+  <!-- EN: Key bindings for the "Furniture" section of the Architect menu -->
+  <Architect_Furniture.description>Phím tắt cho mục "Nội thất" trong menu Kiến trúc</Architect_Furniture.description>
+
+  <!-- EN: recreation tab -->
+  <Architect_Joy.label>thẻ giải trí</Architect_Joy.label>
+  <!-- EN: Key bindings for the "Recreation" section of the Architect menu -->
+  <Architect_Joy.description>Phím tắt cho mục "Giải trí" trong menu Kiến trúc</Architect_Joy.description>
+
+  <!-- EN: misc tab -->
+  <Architect_Misc.label>thẻ khác</Architect_Misc.label>
+  <!-- EN: Key bindings for the "Misc" section of the Architect menu -->
+  <Architect_Misc.description>Phím tắt cho mục "Khác" trong menu Kiến trúc</Architect_Misc.description>
+
+  <!-- EN: orders tab -->
+  <Architect_Orders.label>thẻ mệnh lệnh</Architect_Orders.label>
+  <!-- EN: Key bindings for the "Orders" section of the Architect menu -->
+  <Architect_Orders.description>Phím tắt cho mục "Mệnh lệnh" trong menu Kiến trúc</Architect_Orders.description>
+
+  <!-- EN: power tab -->
+  <Architect_Power.label>thẻ điện năng</Architect_Power.label>
+  <!-- EN: Key bindings for the "Power" section of the Architect menu -->
+  <Architect_Power.description>Phím tắt cho mục "Điện năng" trong menu Kiến trúc</Architect_Power.description>
+
+  <!-- EN: production tab -->
+  <Architect_Production.label>thẻ sản xuất</Architect_Production.label>
+  <!-- EN: Key bindings for the "Production" section of the Architect menu -->
+  <Architect_Production.description>Phím tắt cho mục "Sản xuất" trong menu Kiến trúc</Architect_Production.description>
+
+  <!-- EN: security tab -->
+  <Architect_Security.label>thẻ an ninh</Architect_Security.label>
+  <!-- EN: Key bindings for the "Security" section of the Architect menu -->
+  <Architect_Security.description>Phím tắt cho mục "An ninh" trong menu Kiến trúc</Architect_Security.description>
+
+  <!-- EN: ship tab -->
+  <Architect_Ship.label>thẻ phi thuyền</Architect_Ship.label>
+  <!-- EN: Key bindings for the "Ship" section of the Architect menu -->
+  <Architect_Ship.description>Phím tắt cho mục "Phi thuyền" trong menu Kiến trúc</Architect_Ship.description>
+
+  <!-- EN: structure tab -->
+  <Architect_Structure.label>thẻ kết cấu</Architect_Structure.label>
+  <!-- EN: Key bindings for the "Structure" section of the Architect menu -->
+  <Architect_Structure.description>Phím tắt cho mục "Kết cấu" trong menu Kiến trúc</Architect_Structure.description>
+
+  <!-- EN: temperature tab -->
+  <Architect_Temperature.label>thẻ nhiệt độ</Architect_Temperature.label>
+  <!-- EN: Key bindings for the "Temperature" section of the Architect menu -->
+  <Architect_Temperature.description>Phím tắt cho mục "Nhiệt độ" trong menu Kiến trúc</Architect_Temperature.description>
+
+  <!-- EN: zone tab -->
+  <Architect_Zone.label>thẻ khu vực</Architect_Zone.label>
+  <!-- EN: Key bindings for the "Zone" section of the Architect menu -->
+  <Architect_Zone.description>Phím tắt cho mục "Khu vực" trong menu Kiến trúc</Architect_Zone.description>
+
+</LanguageData>

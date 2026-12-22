@@ -55,7 +55,7 @@
   <!-- EN: innocent prisoner died -->
   <KnowPrisonerDiedInnocent.stages.innocent_prisoner_died.label>tù nhân vô tội qua đời</KnowPrisonerDiedInnocent.stages.innocent_prisoner_died.label>
   <!-- EN: One of our prisoners died despite being harmless. We should be able to take care of our prisoners. If we wanted them dead, we could have at least conducted an orderly execution rather than permit that barbarism. -->
-  <KnowPrisonerDiedInnocent.stages.innocent_prisoner_died.description>Một trong số các tù nhân của chúng ta đã chết dù vô hại. Đáng lẽ chúng ta phải chăm lo được cho tù nhân của mình. Nếu muốn họ chết, ít ra chúng ta cũng nên tiến hành hành quyết đàng hoàng thay vì để xảy ra sự dã man đó.</KnowPrisonerDiedInnocent.stages.innocent_prisoner_died.description>
+  <KnowPrisonerDiedInnocent.stages.innocent_prisoner_died.description>Một trong số các tù nhân của chúng ta đã chết dù vô hại. Đáng lẽ chúng ta phải chăm lo được cho tù nhân của mình. Nếu muốn họ chết, ít ra chúng ta cũng nên tổ chức hành quyết đàng hoàng thay vì để xảy ra sự dã man đó.</KnowPrisonerDiedInnocent.stages.innocent_prisoner_died.description>
   
   <!-- EN: my aunt {0} died -->
   <MyAuntDied.stages.my_aunt_died.label>cô dì {0} của tôi qua đời</MyAuntDied.stages.my_aunt_died.label>

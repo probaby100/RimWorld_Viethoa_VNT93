@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <LanguageData>
 <!-- EN: beauty -->
-  <Beauty.label>Độ Đẹp</Beauty.label>
+  <Beauty.label>Độ đẹp</Beauty.label>
   <!-- EN: How enjoyable an object is to look at.\n\nBeautiful objects fulfill characters' need for beauty. -->
   <Beauty.description>Mức độ dễ chịu của một vật thể khi nhìn vào.\n\nNhững vật thể đẹp giúp đáp ứng nhu cầu về độ đẹp của nhân vật.</Beauty.description>
   

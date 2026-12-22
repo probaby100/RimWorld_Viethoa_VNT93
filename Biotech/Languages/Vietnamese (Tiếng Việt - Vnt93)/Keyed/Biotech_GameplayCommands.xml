@@ -3,7 +3,7 @@
 <!-- EN: Auto-repair -->
   <CommandAutoRepair>Tự động sửa chữa</CommandAutoRepair>
   <!-- EN: If active, a mechanitor will automatically repair this mechanoid. Repairing a mechanoid drains its energy. -->
-  <CommandAutoRepairDesc>Nếu bật, người điều khiển robot cơ giới sẽ tự động sửa chữa robot cơ giới này. Việc sửa chữa robot cơ giới sẽ tiêu hao năng lượng của nó.</CommandAutoRepairDesc>
+  <CommandAutoRepairDesc>Nếu bật, người điều khiển robot cơ giới sẽ tự động sửa chữa cỗ máy này. Việc sửa chữa sẽ tiêu hao năng lượng của robot cơ giới.</CommandAutoRepairDesc>
 
   <!-- EN: {0_labelShort} is deathresting. -->
   <CommandDisabledDeathresting>{0_labelShort} đang Ngủ Đông Hồi Huyết.</CommandDisabledDeathresting>
@@ -16,7 +16,7 @@
   <!-- EN: Select overseer -->
   <CommandSelectOverseer>Chọn người điều khiển</CommandSelectOverseer>
   <!-- EN: Select the mechanitor who is the overseer of this mech. -->
-  <CommandSelectOverseerDesc>Chọn người điều khiển robot cơ giới đang phụ trách robot cơ giới này.</CommandSelectOverseerDesc>
+  <CommandSelectOverseerDesc>Chọn người điều khiển robot cơ giới đang phụ trách cỗ máy này.</CommandSelectOverseerDesc>
   <!-- EN: No overseer. -->
   <CommandSelectOverseerDisabledDesc>Không có người điều khiển.</CommandSelectOverseerDisabledDesc>
 
@@ -33,7 +33,7 @@
   <!-- EN: Toggle auto load {0} -->
   <CommandAutoLoad>Bật/tắt tự động nạp {0}</CommandAutoLoad>
   <!-- EN: If active, colonists will automatically load this with {0}. -->
-  <CommandAutoLoadDesc>Nếu bật, người định cư sẽ tự động nạp {0} vào đây.</CommandAutoLoadDesc>
+  <CommandAutoLoadDesc>Nếu bật, dân thuộc địa sẽ tự động nạp {0} vào đây.</CommandAutoLoadDesc>
 
   <!-- EN: Eject contents -->
   <CommandEjectContents>Đẩy toàn bộ ra ngoài</CommandEjectContents>
@@ -43,7 +43,7 @@
   <!-- EN: Select all mechs -->
   <CommandSelectAllMechs>Chọn tất cả robot cơ giới</CommandSelectAllMechs>
   <!-- EN: Select all mechanoids controlled by this mechanitor. -->
-  <CommandSelectAllMechsDesc>Chọn tất cả robot cơ giới do người điều khiển robot cơ giới này chỉ huy.</CommandSelectAllMechsDesc>
+  <CommandSelectAllMechsDesc>Chọn tất cả các cỗ máy do người điều khiển robot cơ giới này chỉ huy.</CommandSelectAllMechsDesc>
 
   <!-- EN: Turret enabled -->
   <CommandToggleTurret>Bật ụ súng</CommandToggleTurret>
@@ -58,5 +58,5 @@
   <!-- EN: Force xenogerm implantation -->
   <ForceXenogermImplantation>Cưỡng chế cấy phôi gen</ForceXenogermImplantation>
   <!-- EN: Force this person to implant their xenogenes into another individual using a special injector organ. If this person's genes are currently regrowing, they will die in the process.\n\nWhen implanted, a xenogerm will overwrite the target's xenogenes. Germline genes will be unaffected. -->
-  <ForceXenogermImplantationDesc>Buộc người này dùng cơ quan tiêm cấy đặc biệt để cấy các gen ngoại sinh của họ vào một cá thể khác. Nếu các gen của người này hiện đang trong quá trình tái sinh, họ sẽ chết khi thực hiện việc này.\n\nKhi được cấy ghép, phôi gen cấy ghép sẽ ghi đè lên các gen ngoại sinh của mục tiêu. Các gen nội sinh dòng mầm sẽ không bị ảnh hưởng.</ForceXenogermImplantationDesc>
+  <ForceXenogermImplantationDesc>Buộc người này dùng cơ quan tiêm cấy đặc biệt để cấy các gen ngoại sinh của họ vào một cá thể khác. Nếu các gen của người này hiện đang trong quá trình tái sinh, họ sẽ chết khi thực hiện việc này.\n\nKhi được cấy vào, phôi gen sẽ ghi đè lên các gen ngoại sinh của mục tiêu. Các gen nội sinh dòng mầm sẽ không bị ảnh hưởng.</ForceXenogermImplantationDesc>
 </LanguageData>

@@ -7,10 +7,10 @@
     <li>destroyed_past->damaged_past</li>
   -->
   <Damage_MechBandShockwave.rulePack.rulesStrings>
-    <li>damaged_past->giật điện</li>
-    <li>damaged_past->gây sốc điện</li>
-    <li>damaged_past->chích điện</li>
-    <li>destroyed_past->đánh hỏng</li>
+    <li>damaged_past->đã giật điện</li>
+    <li>damaged_past->đã gây sốc điện</li>
+    <li>damaged_past->đã chích điện</li>
+    <li>destroyed_past->đã đánh hỏng</li>
   </Damage_MechBandShockwave.rulePack.rulesStrings>
   
 </LanguageData>

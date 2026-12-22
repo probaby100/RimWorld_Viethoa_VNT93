@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <LanguageData>
 <!-- EN: [PAWN_nameDef] was the only survivor of a ship crash on an unhabited animal world. For many years until [PAWN_possessive] rescue [PAWN_pronoun] scrounged an existence out of whatever [PAWN_pronoun] could find.\n\n[PAWN_possessive] survival skills became razor-sharp, but spending so long alone severely dampened [PAWN_possessive] conversational abilities. -->
-  <Castaway57.description>[PAWN_nameDef] là người sống sót duy nhất sau một vụ rơi phi thuyền xuống một thế giới hoang dã chỉ toàn muông thú. Suốt nhiều năm ròng trước ngày giải cứu [PAWN_possessive], [PAWN_pronoun] phải bòn mót từng thứ mà [PAWN_pronoun] kiếm được để cầm cự qua ngày.\n\nKỹ năng sinh tồn [PAWN_possessive] trở nên sắc bén tột bậc, nhưng quãng thời gian cô độc quá lâu đã làm thui chột nghiêm trọng khả năng giao tiếp [PAWN_possessive].</Castaway57.description>
+  <Castaway57.description>[PAWN_nameDef] là người sống sót duy nhất sau một vụ rơi phi thuyền xuống một thế giới hoang dã chỉ toàn muông thú. Suốt nhiều năm ròng cho đến ngày được giải cứu [PAWN_possessive], [PAWN_pronoun] phải bòn mót từng thứ mà [PAWN_pronoun] kiếm được để cầm cự qua ngày.\n\nKỹ năng sinh tồn [PAWN_possessive] trở nên sắc bén tột bậc, nhưng quãng thời gian cô độc quá lâu đã làm thui chột nghiêm trọng khả năng giao tiếp [PAWN_possessive].</Castaway57.description>
   <!-- EN: castaway -->
   <Castaway57.title>người lưu lạc</Castaway57.title>
   <!-- EN: castaway -->
@@ -52,9 +52,9 @@
   <!-- EN: [PAWN_nameDef] was a high-ranking member of an urbworld crime syndicate.\n\n[PAWN_pronoun] bribed officials, maintained the loyalty of [PAWN_possessive] subordinates, and extracted overdue payments - by any means necessary. -->
   <MafiaBoss17.description>[PAWN_nameDef] từng là thành viên cấp cao của một băng đảng tội phạm có tổ chức trên thế giới đô thị đặc.\n\n[PAWN_pronoun] hối lộ quan chức, duy trì lòng trung thành của đám thuộc hạ [PAWN_possessive] và siết nợ quá hạn - bằng bất kỳ thủ đoạn nào cần thiết.</MafiaBoss17.description>
   <!-- EN: mafia boss -->
-  <MafiaBoss17.title>ông trùm mafia</MafiaBoss17.title>
+  <MafiaBoss17.title>trùm mafia</MafiaBoss17.title>
   <!-- EN: boss -->
-  <MafiaBoss17.titleShort>ông trùm</MafiaBoss17.titleShort>
+  <MafiaBoss17.titleShort>trùm</MafiaBoss17.titleShort>
   
   <!-- EN: [PAWN_nameDef] spent most of [PAWN_possessive] adult life in an insane asylum. [PAWN_possessive] industrial homeworld had a poor understanding of mental illness, and [PAWN_pronoun] was treated more like an animal than a person.\n\nThough [PAWN_pronoun] eventually recovered and was released, [PAWN_possessive] experience dampened many of [PAWN_possessive] basic life skills. -->
   <PsychiatricPatient94.description>Bên trong một viện tâm thần, [PAWN_nameDef] đã trải qua phần lớn tuổi trưởng thành [PAWN_possessive]. Quê hương công nghiệp [PAWN_possessive] hiểu biết vô cùng hạn chế về bệnh lý tâm thần, khiến [PAWN_pronoun] bị đối xử chẳng khác nào thú vật.\n\nTuy cuối cùng [PAWN_pronoun] cũng hồi phục và được trả tự do, những trải nghiệm cay đắng [PAWN_possessive] đã làm mai một nhiều kỹ năng sống cơ bản [PAWN_possessive].</PsychiatricPatient94.description>
@@ -78,7 +78,7 @@
   <SpaceTactician28.titleShort>nhà chiến thuật</SpaceTactician28.titleShort>
   
   <!-- EN: While other passengers pass the years between star systems in cryptosleep sarcophagi, [PAWN_nameDef] had to wake up at periodic intervals to perform inspections, check the navigation systems, and to oil the mechanoids. -->
-  <StarshipJanitor33.description>Trong lúc các hành khách khác ngủ say suốt nhiều năm di chuyển giữa các hệ sao trong những chiếc kén ngủ đông, [PAWN_nameDef] phải thức dậy định kỳ để tiến hành kiểm tra, rà soát hệ thống dẫn đường và tra dầu cho đám Cơ giới.</StarshipJanitor33.description>
+  <StarshipJanitor33.description>Trong lúc các hành khách khác ngủ say suốt nhiều năm di chuyển giữa các hệ sao trong những chiếc kén ngủ đông, [PAWN_nameDef] phải thức dậy định kỳ để tiến hành kiểm tra, rà soát hệ thống dẫn đường và tra dầu cho đám cơ giới.</StarshipJanitor33.description>
   <!-- EN: starship janitor -->
   <StarshipJanitor33.title>lao công phi thuyền</StarshipJanitor33.title>
   <!-- EN: janitor -->
@@ -89,7 +89,7 @@
   <!-- EN: taxonomist -->
   <Taxonomist0.title>nhà phân loại học</Taxonomist0.title>
   <!-- EN: taxonomist -->
-  <Taxonomist0.titleShort>phân loại học</Taxonomist0.titleShort>
+  <Taxonomist0.titleShort>nhà phân loại học</Taxonomist0.titleShort>
   
   <!-- EN: [PAWN_nameDef] worked as a mindless construction drone on a massive urbworld. Though [PAWN_pronoun] is now freed from the brutal social experiments to which [PAWN_pronoun] was subjected, [PAWN_pronoun] remains incapable of creative thought and leadership. -->
   <UrbworldDrone32.description>[PAWN_nameDef] từng làm công nhân xây dựng vô tri như một con ong thợ trên một thế giới đô thị đặc khổng lồ. Dù giờ đây [PAWN_pronoun] đã thoát khỏi những thí nghiệm xã hội tàn khốc mà [PAWN_pronoun] từng phải gánh chịu, [PAWN_pronoun] vẫn hoàn toàn mất khả năng tư duy sáng tạo và lãnh đạo.</UrbworldDrone32.description>
@@ -110,6 +110,6 @@
   <!-- EN: urbworld rebel -->
   <UrbworldRebel56.title>quân nổi dậy thế giới đô thị đặc</UrbworldRebel56.title>
   <!-- EN: rebel -->
-  <UrbworldRebel56.titleShort>nổi dậy</UrbworldRebel56.titleShort>
+  <UrbworldRebel56.titleShort>quân nổi dậy</UrbworldRebel56.titleShort>
   
 </LanguageData>

@@ -1,11 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <LanguageData>
 <!-- EN: [PAWN_nameDef] graduated from the Star Academy with honors and distinguished [PAWN_objective]self as an ace fighter pilot in three campaigns against more advanced aggressor cultures.\n\nHowever, after one vicious battle, [PAWN_pronoun] found [PAWN_objective]self stranded and [PAWN_possessive] carrier ship destroyed. With nowhere to go, [PAWN_pronoun] entered [PAWN_possessive] escape pod and prayed. -->
-  <AceFighterPilot54.description>[PAWN_nameDef] tốt nghiệp loại xuất sắc từ Học Viện Tinh Tú và khẳng định tên tuổi chính [PAWN_objective] như một phi công tiêm kích ách chủ bài qua ba chiến dịch chống lại các nền văn minh xâm lược tân tiến hơn.\n\nThế nhưng, sau một trận đánh ác liệt, [PAWN_pronoun] thấy chính [PAWN_objective] bị mắc kẹt còn tàu mẹ [PAWN_possessive] đã bị phá hủy. Chẳng còn chốn dung thân, [PAWN_pronoun] đành chui vào khoang thoát hiểm [PAWN_possessive] và cầu nguyện.</AceFighterPilot54.description>
+  <AceFighterPilot54.description>[PAWN_nameDef] tốt nghiệp loại xuất sắc từ Học Viện Tinh Tú, và những chiến công trong ba chiến dịch chống lại các nền văn minh xâm lược tân tiến hơn đã giúp [PAWN_objective] nổi danh là một phi công tiêm kích át chủ bài.\n\nThế nhưng, sau một trận đánh ác liệt, [PAWN_pronoun] bàng hoàng nhận ra tàu mẹ [PAWN_possessive] đã bị phá hủy, bỏ mặc [PAWN_objective] mắc kẹt đơn độc. Chẳng còn chốn dung thân, [PAWN_pronoun] đành chui vào khoang thoát hiểm [PAWN_possessive] và cầu nguyện.</AceFighterPilot54.description>
   <!-- EN: ace fighter pilot -->
-  <AceFighterPilot54.title>phi công tiêm kích ách chủ bài</AceFighterPilot54.title>
+  <AceFighterPilot54.title>phi công tiêm kích át chủ bài</AceFighterPilot54.title>
   <!-- EN: ace -->
-  <AceFighterPilot54.titleShort>ách chủ bài</AceFighterPilot54.titleShort>
+  <AceFighterPilot54.titleShort>át chủ bài</AceFighterPilot54.titleShort>
   
   <!-- EN: Ever the dreamer, [PAWN_nameDef] traveled across the universe to find the thing [PAWN_pronoun] felt was calling to him.\n\n[PAWN_pronoun] became poorer and poorer, but used every means possible to carry on. -->
   <AcolyteOfStars6.description>Vốn là kẻ mộng mơ, [PAWN_nameDef] đã chu du khắp vũ trụ để tìm kiếm thứ mà [PAWN_pronoun] cảm thấy đang vẫy gọi anh ta.\n\nCàng ngày [PAWN_pronoun] càng khánh kiệt, nhưng vẫn dùng mọi cách có thể để tiếp tục hành trình.</AcolyteOfStars6.description>
@@ -112,7 +112,7 @@
   <Aromatherapist80.titleShort>chuyên gia trị liệu</Aromatherapist80.titleShort>
   
   <!-- EN: [PAWN_nameDef] became depressed and lost interest in life. [PAWN_pronoun] traveled from planet to planet, searching for psychic artifacts amid mechanoid ruins in the hope that they would cure the pain in [PAWN_possessive] soul.\n\nA steady trigger finger and careful planning kept [PAWN_nameDef] alive. -->
-  <ArtifactHunter48.description>[PAWN_nameDef] rơi vào trầm uất và đánh mất hứng thú với cuộc sống. [PAWN_pronoun] đi hết hành tinh này đến hành tinh khác, lùng sục những cổ vật tâm linh giữa các tàn tích Cơ giới với hy vọng chúng sẽ chữa lành nỗi đau trong tâm hồn [PAWN_possessive].\n\nNgón tay đặt cò vững vàng và những tính toán cẩn trọng đã giúp [PAWN_nameDef] giữ được mạng sống.</ArtifactHunter48.description>
+  <ArtifactHunter48.description>[PAWN_nameDef] rơi vào trầm uất và đánh mất hứng thú với cuộc sống. [PAWN_pronoun] đi hết hành tinh này đến hành tinh khác, lùng sục những cổ vật tâm linh giữa các tàn tích cơ giới với hy vọng chúng sẽ chữa lành nỗi đau trong tâm hồn [PAWN_possessive].\n\nNgón tay đặt cò vững vàng và những tính toán cẩn trọng đã giúp [PAWN_nameDef] giữ được mạng sống.</ArtifactHunter48.description>
   <!-- EN: artifact hunter -->
   <ArtifactHunter48.title>thợ săn cổ vật</ArtifactHunter48.title>
   <!-- EN: artifacter -->
@@ -140,14 +140,14 @@
   <Assassin7.titleShort>sát thủ</Assassin7.titleShort>
   
   <!-- EN: [PAWN_nameDef] was an infantryman. When [PAWN_pronoun] was informed of [PAWN_possessive] assignment to the Xennoa-Zartza War, [PAWN_pronoun] decided [PAWN_pronoun] did not want to be a soldier. [PAWN_pronoun] was able to escape via military spacejet. -->
-  <AWOLSoldier49.description>[PAWN_nameDef] từng là lính bộ binh. Khi [PAWN_pronoun] hay tin về lệnh điều động tới cuộc Chiến tranh Xennoa-Zartza [PAWN_possessive], [PAWN_pronoun] quyết định rằng [PAWN_pronoun] không muốn làm lính nữa. Cuối cùng [PAWN_pronoun] đã trốn thoát được bằng chiến đấu cơ không gian quân sự.</AWOLSoldier49.description>
+  <AWOLSoldier49.description>[PAWN_nameDef] từng là lính bộ binh. Khi [PAWN_pronoun] hay tin về lệnh điều động [PAWN_possessive] tới cuộc Chiến tranh Xennoa-Zartza, [PAWN_pronoun] quyết định rằng [PAWN_pronoun] không muốn làm lính nữa. Cuối cùng [PAWN_pronoun] đã trốn thoát được bằng chiến đấu cơ không gian quân sự.</AWOLSoldier49.description>
   <!-- EN: AWOL soldier -->
   <AWOLSoldier49.title>binh sĩ đào ngũ</AWOLSoldier49.title>
   <!-- EN: soldier -->
   <AWOLSoldier49.titleShort>binh sĩ</AWOLSoldier49.titleShort>
   
   <!-- EN: [PAWN_nameDef] rose up the ranks of the crime organization, eventually becoming the leader of one of their most remote cells of bandits. [PAWN_possessive] dog Rest never left [PAWN_possessive] side. -->
-  <BanditLeader74.description>[PAWN_nameDef] thăng tiến dần trong hàng ngũ một tổ chức tội phạm, cuối cùng trở thành thủ lĩnh của một chi nhánh cướp bóc xa xôi nhất của chúng. Chú chó tên Rest [PAWN_possessive] chưa từng rời nửa bước khỏi bên [PAWN_possessive].</BanditLeader74.description>
+  <BanditLeader74.description>[PAWN_nameDef] thăng tiến dần trong hàng ngũ một tổ chức tội phạm, cuối cùng trở thành thủ lĩnh của một chi nhánh cướp bóc xa xôi nhất của chúng. Chú chó tên Rest [PAWN_possessive] chưa từng rời gót chân [PAWN_possessive] nửa bước.</BanditLeader74.description>
   <!-- EN: bandit leader -->
   <BanditLeader74.title>thủ lĩnh băng cướp</BanditLeader74.title>
   <!-- EN: bandit -->
@@ -161,7 +161,7 @@
   <BanishedSoldier85.titleShort>kẻ lưu vong</BanishedSoldier85.titleShort>
   
   <!-- EN: [PAWN_nameDef] had received firearms training, but [PAWN_possessive] work was focused on technical adaptation and manipulation of combat mechanoids on the battlefield.\n\n[PAWN_pronoun] developed PTSD after narrowly escaping a primitive firebomb attack in a wheat field. The army medically discharged [PAWN_objective] from service. -->
-  <BattlefieldTech52.description>[PAWN_nameDef] từng được huấn luyện sử dụng súng đạn, nhưng công việc chính [PAWN_possessive] tập trung vào việc điều chỉnh kỹ thuật và điều khiển các Cơ giới chiến đấu trên chiến trường.\n\n[PAWN_pronoun] mắc chứng rối loạn căng thẳng sau sang chấn sau lần thoát chết trong gang tấc khỏi một vụ tấn công bằng bom cháy thô sơ giữa cánh đồng lúa mì. Quân đội đã cho [PAWN_objective] giải ngũ vì lý do y tế.</BattlefieldTech52.description>
+  <BattlefieldTech52.description>[PAWN_nameDef] từng được huấn luyện sử dụng súng đạn, nhưng công việc chính [PAWN_possessive] tập trung vào việc điều chỉnh kỹ thuật và điều khiển các cơ giới chiến đấu trên chiến trường.\n\n[PAWN_pronoun] mắc chứng rối loạn căng thẳng sau sang chấn sau lần thoát chết trong gang tấc khỏi một vụ tấn công bằng bom cháy thô sơ giữa cánh đồng lúa mì. Quân đội đã cho [PAWN_objective] giải ngũ vì lý do y tế.</BattlefieldTech52.description>
   <!-- EN: battlefield tech -->
   <BattlefieldTech52.title>kỹ thuật viên chiến trường</BattlefieldTech52.title>
   <!-- EN: technician -->
@@ -306,7 +306,7 @@
   <Chemist78.titleShort>nhà hóa học</Chemist78.titleShort>
   
   <!-- EN: As chief engineer on board a large spaceship, [PAWN_nameDef] was an expert in all things fiddly and complex.\n\n[PAWN_pronoun] relied on other members of the crew for some of the basic necessities of life. [PAWN_pronoun] and [PAWN_possessive] ship eventually disappeared into a longsleep voyage of exploration. -->
-  <ChiefEngineer62.description>Với cương vị kỹ sư trưởng trên một phi thuyền cỡ lớn, [PAWN_nameDef] là chuyên gia về mọi thứ tinh vi và phức tạp.\n\n[PAWN_pronoun] phải trông cậy vào các thành viên khác trong thủy thủ đoàn cho một số nhu cầu sinh hoạt cơ bản. Cuối cùng [PAWN_pronoun] cùng con tàu [PAWN_possessive] đã biến mất trong một chuyến hải trình thám hiểm ngủ trường miên.</ChiefEngineer62.description>
+  <ChiefEngineer62.description>Với cương vị kỹ sư trưởng trên một phi thuyền cỡ lớn, [PAWN_nameDef] là chuyên gia về mọi thứ tinh vi và phức tạp.\n\n[PAWN_pronoun] phải trông cậy vào các thành viên khác trong thủy thủ đoàn cho một số nhu cầu sinh hoạt cơ bản. Cuối cùng, [PAWN_pronoun] và con tàu [PAWN_possessive] đã biến mất trong một hành trình thám hiểm ngủ đông dài hạn.</ChiefEngineer62.description>
   <!-- EN: chief engineer -->
   <ChiefEngineer62.title>kỹ sư trưởng</ChiefEngineer62.title>
   <!-- EN: engineer -->
@@ -382,7 +382,7 @@
   <CombatMedic82.titleShort>quân y</CombatMedic82.titleShort>
   
   <!-- EN: As a military medtech, [PAWN_nameDef]'s job was to fix and build anything [PAWN_pronoun] could get [PAWN_possessive] hands on, from living people to machines and mechs.\n\nSent into dangerous areas, [PAWN_pronoun] never had a problem saving soldiers' lives and building the technology and machines needed to win. -->
-  <CombatMedtech59.description>Là một kỹ thuật viên quân y, công việc của [PAWN_nameDef] là sửa chữa và lắp ráp bất kỳ thứ gì mà [PAWN_pronoun] chạm tới bằng đôi tay [PAWN_possessive], từ con người bằng xương bằng thịt cho đến máy móc và Cơ giới.\n\nĐược điều tới những vùng nguy hiểm, [PAWN_pronoun] chưa bao giờ gặp khó khăn trong việc cứu mạng binh lính cũng như chế tạo công nghệ và cỗ máy cần thiết cho chiến thắng.</CombatMedtech59.description>
+  <CombatMedtech59.description>Là một kỹ thuật viên quân y, công việc của [PAWN_nameDef] là sửa chữa và lắp ráp bất kỳ thứ gì mà [PAWN_pronoun] chạm tới bằng đôi tay [PAWN_possessive], từ con người bằng xương bằng thịt cho đến máy móc và cơ giới.\n\nĐược điều tới những vùng nguy hiểm, [PAWN_pronoun] chưa bao giờ gặp khó khăn trong việc cứu mạng binh lính cũng như chế tạo công nghệ và cỗ máy cần thiết cho chiến thắng.</CombatMedtech59.description>
   <!-- EN: combat medtech -->
   <CombatMedtech59.title>kỹ thuật viên quân y</CombatMedtech59.title>
   <!-- EN: medic -->
@@ -430,7 +430,7 @@
   <CorporateBuilder58.titleShort>thợ xây</CorporateBuilder58.titleShort>
   
   <!-- EN: [PAWN_nameDef] was sold to a corporation and put to work as a corporate slave doing scientific research.\n\nUnable to adapt to the social politics of [PAWN_possessive] workplace, [PAWN_pronoun] buried [PAWN_objective]self in [PAWN_possessive] work and failed to progress up the corporate ladder. Every day, [PAWN_pronoun] yearned to be left alone. -->
-  <CorpResearcher71.description>[PAWN_nameDef] bị bán cho một tập đoàn và bị ép làm nô lệ doanh nghiệp chuyên nghiên cứu khoa học.\n\nKhông thể thích nghi với những màn đấu đá phe phái nơi làm việc [PAWN_possessive], [PAWN_pronoun] vùi chính [PAWN_objective] vào công việc [PAWN_possessive] nên mãi chẳng thể leo lên nấc thang danh vọng. Ngày nào [PAWN_pronoun] cũng khao khát được ở một mình yên tĩnh.</CorpResearcher71.description>
+  <CorpResearcher71.description>[PAWN_nameDef] bị bán cho một tập đoàn và bị ép làm nô lệ doanh nghiệp chuyên nghiên cứu khoa học.\n\nKhông thể thích nghi với những màn đấu đá phe phái nơi làm việc [PAWN_possessive], [PAWN_pronoun] vùi đầu vào công việc [PAWN_possessive], khiến [PAWN_objective] mãi chẳng thể leo lên nấc thang danh vọng. Ngày nào [PAWN_pronoun] cũng khao khát được ở một mình yên tĩnh.</CorpResearcher71.description>
   <!-- EN: corp researcher -->
   <CorpResearcher71.title>nhà nghiên cứu tập đoàn</CorpResearcher71.title>
   <!-- EN: researcher -->
@@ -465,7 +465,7 @@
   <CostumeCrafter41.titleShort>thợ trang phục</CostumeCrafter41.titleShort>
   
   <!-- EN: [PAWN_nameDef] locked [PAWN_objective]self in [PAWN_possessive] studio for years, ordering delivery food to save time on cooking.\n\nEventually, [PAWN_possessive] creations brought [PAWN_objective] the highest honor on Semantic World: Permission to materialize any design in minutes using the most advanced technologies. -->
-  <CraftShaper37.description>[PAWN_nameDef] tự nhốt chính [PAWN_objective] trong xưởng vẽ [PAWN_possessive] suốt nhiều năm liền, toàn gọi đồ ăn giao tận nơi để tiết kiệm thời gian nấu nướng.\n\nCuối cùng, những tác phẩm sáng tạo [PAWN_possessive] đã mang về cho [PAWN_objective] vinh dự cao quý nhất trên hành tinh Semantic: đặc quyền hiện thực hóa bất kỳ bản thiết kế nào chỉ trong vài phút bằng những công nghệ tối tân nhất.</CraftShaper37.description>
+  <CraftShaper37.description>[PAWN_nameDef] giam mình trong xưởng chế tác [PAWN_possessive] suốt nhiều năm liền, toàn gọi đồ ăn giao tận nơi để giúp [PAWN_objective] tiết kiệm thời gian nấu nướng.\n\nCuối cùng, những tác phẩm sáng tạo [PAWN_possessive] đã mang về cho [PAWN_objective] vinh dự cao quý nhất trên hành tinh Semantic: đặc quyền hiện thực hóa bất kỳ bản thiết kế nào chỉ trong vài phút bằng những công nghệ tối tân nhất.</CraftShaper37.description>
   <!-- EN: craft shaper -->
   <CraftShaper37.title>nhà tạo tác thủ công</CraftShaper37.title>
   <!-- EN: shaper -->
@@ -481,12 +481,12 @@
   <!-- EN: [PAWN_nameDef] discovered [PAWN_possessive] gift - people did what [PAWN_pronoun] said, when [PAWN_pronoun] said it. Taking advantage of this, [PAWN_pronoun] set off for the rimworlds to make a name for [PAWN_objective]self in the criminal underworld.\n\nHaving people do things for [PAWN_objective] taught [PAWN_objective] to avoid manual labor at all costs. -->
   <CriminalKingpin36.description>[PAWN_nameDef] sớm phát hiện ra thiên phú [PAWN_possessive]: người ta làm đúng điều [PAWN_pronoun] bảo, ngay lúc [PAWN_pronoun] ra lệnh. Tận dụng điều này, [PAWN_pronoun] tiến ra các hành tinh vùng rìa để tạo dựng danh tiếng cho chính [PAWN_objective] trong thế giới ngầm tội phạm.\n\nThói quen sai bảo người khác làm việc thay cho [PAWN_objective] đã khiến [PAWN_objective] tránh xa lao động chân tay bằng mọi giá.</CriminalKingpin36.description>
   <!-- EN: criminal kingpin -->
-  <CriminalKingpin36.title>ông trùm thế giới ngầm</CriminalKingpin36.title>
+  <CriminalKingpin36.title>trùm thế giới ngầm</CriminalKingpin36.title>
   <!-- EN: kingpin -->
-  <CriminalKingpin36.titleShort>ông trùm</CriminalKingpin36.titleShort>
+  <CriminalKingpin36.titleShort>trùm ngầm</CriminalKingpin36.titleShort>
   
   <!-- EN: Being near many injured fellow criminals, [PAWN_nameDef] took it upon [PAWN_objective]self to work on them. Although many people died, [PAWN_pronoun] did get better at using knives. -->
-  <CriminalSurgeon99.description>Vì sống gần nhiều đồng bọn tội phạm bị thương, [PAWN_nameDef] tự nhận lấy phần việc mổ xẻ cho họ về phía chính [PAWN_objective]. Dù không ít người đã bỏ mạng, nhưng [PAWN_pronoun] ngày càng thành thạo hơn trong việc dùng dao.</CriminalSurgeon99.description>
+  <CriminalSurgeon99.description>Vì sống gần nhiều đồng bọn tội phạm bị thương, [PAWN_nameDef] tự giao cho [PAWN_objective] phần việc mổ xẻ cứu chữa họ. Dù không ít người đã bỏ mạng, nhưng [PAWN_pronoun] ngày càng thành thạo hơn trong việc dùng dao.</CriminalSurgeon99.description>
   <!-- EN: criminal surgeon -->
   <CriminalSurgeon99.title>bác sĩ phẫu thuật tội phạm</CriminalSurgeon99.title>
   <!-- EN: surgeon -->
@@ -520,7 +520,7 @@
   <DestroyerGeneral26.titleShort>tướng quân</DestroyerGeneral26.titleShort>
   
   <!-- EN: [PAWN_nameDef] prostituted [PAWN_objective]self to fund [PAWN_possessive] drug habits. As an escape, [PAWN_pronoun] joined the military and learned to fight.\n\nToo smart for the army, [PAWN_pronoun] questioned and often disagreed with [PAWN_possessive] superiors' decisions. This eventually led to [PAWN_possessive] dishonorable discharge and left [PAWN_objective] with a chip on [PAWN_possessive] shoulder. -->
-  <DischargedSoldier53.description>[PAWN_nameDef] phải bán rẻ chính [PAWN_objective] để nuôi cơn nghiện chất kích thích [PAWN_possessive]. Để thoát khỏi kiếp đó, [PAWN_pronoun] nhập ngũ và học cách chiến đấu.\n\nQuá thông minh so với môi trường quân đội, [PAWN_pronoun] hay chất vấn và thường xuyên bất đồng với quyết định của cấp trên [PAWN_possessive]. Điều này rốt cuộc dẫn đến việc giải ngũ ô nhục [PAWN_possessive], để lại cho [PAWN_objective] mối bất mãn trong lòng [PAWN_possessive].</DischargedSoldier53.description>
+  <DischargedSoldier53.description>[PAWN_nameDef] phải bán thân, đem chính [PAWN_objective] ra đổi lấy tiền nuôi cơn nghiện chất kích thích [PAWN_possessive]. Để thoát khỏi kiếp đó, [PAWN_pronoun] nhập ngũ và học cách chiến đấu.\n\nQuá thông minh so với môi trường quân đội, [PAWN_pronoun] hay chất vấn và thường xuyên bất đồng với quyết định từ cấp trên [PAWN_possessive]. Điều này rốt cuộc dẫn đến việc giải ngũ ô nhục [PAWN_possessive], để lại cho [PAWN_objective] nỗi hậm hực dai dẳng trong tâm khảm [PAWN_possessive].</DischargedSoldier53.description>
   <!-- EN: discharged soldier -->
   <DischargedSoldier53.title>binh sĩ bị giải ngũ</DischargedSoldier53.title>
   <!-- EN: soldier -->
@@ -538,17 +538,17 @@
   <!-- EN: dreaded dude -->
   <DreadedDude58.title>gã đáng gờm</DreadedDude58.title>
   <!-- EN: dude -->
-  <DreadedDude58.titleShort>gã</DreadedDude58.titleShort>
+  <DreadedDude58.titleShort>gã kỳ quặc</DreadedDude58.titleShort>
   
   <!-- EN: Having caught the eye of [PAWN_possessive] people's Sand King, [PAWN_nameDef] was trained in the Sandy Boomrat fighting technique.\n\nAlways with a camel to carry [PAWN_possessive] things, [PAWN_pronoun] served [PAWN_possessive] sand people faithfully. -->
-  <DromedaryKnight37.description>Lọt vào mắt xanh của Vua Cát dân tộc [PAWN_possessive], [PAWN_nameDef] được rèn luyện tuyệt kỹ chiến đấu Chuột Nổ Cát.\n\nLuôn có một con lạc đà thồ đồ đạc [PAWN_possessive], [PAWN_pronoun] tận tụy phục vụ những người dân sa mạc [PAWN_possessive].</DromedaryKnight37.description>
+  <DromedaryKnight37.description>Lọt vào mắt xanh của vị Vua Cát thuộc dân tộc [PAWN_possessive], [PAWN_nameDef] được rèn luyện tuyệt kỹ chiến đấu Chuột Nổ Cát.\n\nLuôn có một con lạc đà thồ đồ đạc [PAWN_possessive], [PAWN_pronoun] tận tụy phục vụ những người dân sa mạc [PAWN_possessive].</DromedaryKnight37.description>
   <!-- EN: dromedary knight -->
   <DromedaryKnight37.title>kỵ sĩ lạc đà</DromedaryKnight37.title>
   <!-- EN: knight -->
   <DromedaryKnight37.titleShort>kỵ sĩ</DromedaryKnight37.titleShort>
   
   <!-- EN: [PAWN_nameDef] worked the drug trade under kingpin Grady Loughman. [PAWN_pronoun] had [PAWN_possessive] men sell drugs when it was profitable, and fight the other cartels when the government came around.\n\n[PAWN_possessive] social skills kept [PAWN_objective] on top of the political game, and [PAWN_pronoun] always had servants to cook and clean. -->
-  <DrugLieutenant98.description>[PAWN_nameDef] hoạt động trong đường dây buôn bán chất kích thích dưới trướng ông trùm Grady (họ Loughman). [PAWN_pronoun] sai đàn em [PAWN_possessive] tuồn chất kích thích khi kiếm được lời, và đối đầu với các băng đảng khác mỗi lúc chính quyền siết chặt.\n\nKỹ năng giao tiếp [PAWN_possessive] giúp [PAWN_objective] luôn đứng ở thế thượng phong trên bàn cờ quyền lực, và [PAWN_pronoun] lúc nào cũng có người hầu lo việc nấu nướng lẫn dọn dẹp.</DrugLieutenant98.description>
+  <DrugLieutenant98.description>[PAWN_nameDef] hoạt động trong đường dây buôn bán chất kích thích dưới trướng ông trùm Grady Loughman. [PAWN_pronoun] sai đàn em [PAWN_possessive] tuồn chất kích thích khi kiếm được lời, và đối đầu với các băng đảng khác mỗi lúc chính quyền siết chặt.\n\nKỹ năng giao tiếp [PAWN_possessive] giúp [PAWN_objective] luôn đứng ở thế thượng phong trên bàn cờ quyền lực, và [PAWN_pronoun] lúc nào cũng có người hầu lo việc nấu nướng lẫn dọn dẹp.</DrugLieutenant98.description>
   <!-- EN: drug lieutenant -->
   <DrugLieutenant98.title>phó trùm chất kích thích</DrugLieutenant98.title>
   <!-- EN: drugman -->
@@ -582,11 +582,11 @@
   <!-- EN: envoy -->
   <EnvoyOfTheStars19.titleShort>sứ giả</EnvoyOfTheStars19.titleShort>
 <!-- EN: [PAWN_nameDef] was an executive officer for a large space trading corporation. After a failed attempt at manipulating [PAWN_possessive] way up the corporate ladder, [PAWN_pronoun] was framed for the rape and murder of another executive and [PAWN_possessive] family.\n\n[PAWN_pronoun] was found guilty. However, because of [PAWN_possessive] family's influence, [PAWN_pronoun] was exiled instead of put to death. -->
-  <ExecutiveOfficer5.description>[PAWN_nameDef] từng là sĩ quan điều hành của một tập đoàn thương mại vũ trụ lớn. Sau một lần toan tính luồn lách để leo lên nấc thang thăng tiến [PAWN_possessive] bất thành, [PAWN_pronoun] bị vu oan tội cưỡng bức và sát hại một vị điều hành khác cùng gia đình [PAWN_possessive].\n\n[PAWN_pronoun] bị tuyên có tội. Tuy nhiên, nhờ thế lực của gia tộc [PAWN_possessive], [PAWN_pronoun] chỉ bị lưu đày thay vì xử tử.</ExecutiveOfficer5.description>
+  <ExecutiveOfficer5.description>[PAWN_nameDef] từng là giám đốc điều hành của một tập đoàn thương mại vũ trụ lớn. Sau một lần toan tính luồn lách để leo lên nấc thang thăng tiến [PAWN_possessive] bất thành, [PAWN_pronoun] bị vu oan tội cưỡng bức và sát hại một nhà điều hành khác cùng gia đình [PAWN_possessive].\n\n[PAWN_pronoun] bị tuyên có tội. Tuy nhiên, nhờ thế lực gia tộc [PAWN_possessive], [PAWN_pronoun] chỉ bị lưu đày thay vì xử tử.</ExecutiveOfficer5.description>
   <!-- EN: executive officer -->
-  <ExecutiveOfficer5.title>sĩ quan điều hành</ExecutiveOfficer5.title>
+  <ExecutiveOfficer5.title>giám đốc điều hành</ExecutiveOfficer5.title>
   <!-- EN: executive -->
-  <ExecutiveOfficer5.titleShort>điều hành viên</ExecutiveOfficer5.titleShort>
+  <ExecutiveOfficer5.titleShort>nhà điều hành</ExecutiveOfficer5.titleShort>
   
   <!-- EN: [PAWN_nameDef]'s love of robotics was not appreciated in [PAWN_possessive] technophobic empire. The High Cardinal of the system excommunicated her, and [PAWN_pronoun] was never allowed to return. -->
   <ExiledResearcher44.description>Niềm đam mê ngành người máy của [PAWN_nameDef] chẳng hề được coi trọng trong đế chế bài trừ công nghệ [PAWN_possessive]. Đại Hồng Y của hệ sao đã trục xuất cô ấy, và [PAWN_pronoun] không bao giờ được phép quay trở lại.</ExiledResearcher44.description>
@@ -598,7 +598,7 @@
   <!-- EN: [PAWN_nameDef] has always gone overboard when it comes to food. [PAWN_pronoun] is always seeking new and exotic ingredients.\n\n[PAWN_possessive] quest for ingredients has brought [PAWN_objective] into some close calls with local flora and fauna. -->
   <ExoticChef96.description>[PAWN_nameDef] luôn tỏ ra quá khích mỗi khi nhắc tới chuyện ẩm thực. [PAWN_pronoun] không ngừng săn tìm những nguyên liệu mới mẻ và kỳ lạ.\n\nHành trình tìm kiếm nguyên liệu [PAWN_possessive] từng đẩy [PAWN_objective] vào không ít tình huống suýt chết trước hệ động thực vật bản địa.</ExoticChef96.description>
   <!-- EN: exotic chef -->
-  <ExoticChef96.title>đầu bếp kỳ thực</ExoticChef96.title>
+  <ExoticChef96.title>đầu bếp món lạ</ExoticChef96.title>
   <!-- EN: chef -->
   <ExoticChef96.titleShort>đầu bếp</ExoticChef96.titleShort>
   
@@ -631,7 +631,7 @@
   <FactionLeader74.titleShort>thủ lĩnh</FactionLeader74.titleShort>
   
   <!-- EN: [PAWN_nameDef] was an official for an autocratic government. When [PAWN_possessive] superiors demanded [PAWN_pronoun] participate in atrocities, [PAWN_nameDef] resigned and escaped from [PAWN_possessive] homeworld with nothing but the clothes on [PAWN_possessive] back. -->
-  <FallenOfficial12.description>[PAWN_nameDef] từng là một quan chức trong chính quyền chuyên chế. Khi cấp trên [PAWN_possessive] ép [PAWN_pronoun] tham gia vào những tội ác tàn bạo, [PAWN_nameDef] liền từ chức và trốn khỏi quê hương [PAWN_possessive] chỉ với bộ quần áo dính trên lưng [PAWN_possessive].</FallenOfficial12.description>
+  <FallenOfficial12.description>[PAWN_nameDef] từng là một quan chức trong chính quyền chuyên chế. Khi cấp trên [PAWN_possessive] ép [PAWN_pronoun] tham gia vào những tội ác tàn bạo, [PAWN_nameDef] liền từ chức và trốn khỏi quê hương [PAWN_possessive] không mang theo gì ngoài bộ quần áo [PAWN_possessive] trên người.</FallenOfficial12.description>
   <!-- EN: fallen official -->
   <FallenOfficial12.title>quan chức thất thế</FallenOfficial12.title>
   <!-- EN: official -->
@@ -711,7 +711,7 @@
   <!-- EN: gang boss -->
   <GangBoss49.title>trùm băng đảng</GangBoss49.title>
   <!-- EN: boss -->
-  <GangBoss49.titleShort>ông trùm</GangBoss49.titleShort>
+  <GangBoss49.titleShort>trùm băng</GangBoss49.titleShort>
   
   <!-- EN: Living for many years between three raider settlements, [PAWN_nameDef] persevered through many challenges: a spacecraft implosion, cryptostasis, crashlanding on a miserable dustball of a planet, and nursing an old man back to health, and many of battles.\n\n[PAWN_pronoun] eventually took control of a violent gang. -->
   <GangSoldier39.description>Sống suốt nhiều năm giữa ba khu định cư của quân cướp, [PAWN_nameDef] đã kiên cường vượt qua bao nhiêu thử thách: một vụ tàu vũ trụ nổ sập từ bên trong, trạng thái ngủ đông kéo dài, rơi tàu xuống một hành tinh bụi bặm khốn khổ, chăm sóc cho một ông lão hồi phục sức khỏe, cùng vô số trận chiến khốc liệt.\n\nCuối cùng, [PAWN_pronoun] nắm quyền kiểm soát một băng đảng bạo lực.</GangSoldier39.description>
@@ -735,7 +735,7 @@
   <GeneticScientist66.titleShort>nhà di truyền học</GeneticScientist66.titleShort>
   
   <!-- EN: [PAWN_nameDef] sold [PAWN_objective]self into slavery for money to purchase boomrat pizza. [PAWN_pronoun] was then traded to the Zeglar colonies, where [PAWN_pronoun] worked as a male prostitute.\n\nIn a fluke event, [PAWN_pronoun] managed to join other escaping slaves as they hijacked a ship. After fighting with the captain of the slave crew over the last piece of boomrat pizza, [PAWN_nameDef] was sent off the ship in an escape pod. -->
-  <Gigolo68.description>[PAWN_nameDef] tự bán chính [PAWN_objective] làm nô lệ để lấy tiền mua bánh pizza chuột nổ. Sau đó [PAWN_pronoun] bị bán tới các thuộc địa Zeglar, nơi [PAWN_pronoun] hành nghề trai bao.\n\nNhờ một dịp may hiếm có, [PAWN_pronoun] kịp nhập bọn cùng đám nô lệ khác đang cướp một con tàu bỏ trốn. Sau cuộc ẩu đả với thuyền trưởng đám nô lệ chỉ vì miếng bánh pizza chuột nổ cuối cùng, [PAWN_nameDef] bị tống thẳng vào khoang thoát hiểm phóng ra khỏi tàu.</Gigolo68.description>
+  <Gigolo68.description>[PAWN_nameDef] tự bán thân làm nô lệ, đánh đổi tự do của [PAWN_objective] để lấy tiền mua bánh pizza chuột nổ. Sau đó [PAWN_pronoun] bị bán tới các thuộc địa Zeglar, nơi [PAWN_pronoun] hành nghề trai bao.\n\nNhờ một dịp may hiếm có, [PAWN_pronoun] kịp nhập bọn cùng đám nô lệ khác đang cướp một con tàu bỏ trốn. Sau cuộc ẩu đả với thuyền trưởng đám nô lệ chỉ vì miếng bánh pizza chuột nổ cuối cùng, [PAWN_nameDef] bị tống thẳng vào khoang thoát hiểm phóng ra khỏi tàu.</Gigolo68.description>
   <!-- EN: gigolo -->
   <Gigolo68.title>trai bao</Gigolo68.title>
   <!-- EN: gigolo -->
@@ -914,7 +914,7 @@
   <!-- EN: traveler -->
   <LoneTraveler95.titleShort>lữ khách</LoneTraveler95.titleShort>
 <!-- EN: Shortly after being promoted to a respected position in [PAWN_possessive] planet's military, [PAWN_nameDef] disappeared without a trace.\n\nLater, [PAWN_pronoun] reappeared at the head of [PAWN_possessive] own military force. No one knows why [PAWN_pronoun] became who [PAWN_pronoun] was. -->
-  <LostMarine81.description>Ngay sau khi được thăng lên một vị trí đáng kính trong quân đội hành tinh [PAWN_possessive], [PAWN_nameDef] bỗng biến mất không dấu vết.\n\nVề sau, [PAWN_pronoun] tái xuất trên cương vị người đứng đầu lực lượng quân sự riêng [PAWN_possessive]. Chẳng ai biết vì sao [PAWN_pronoun] lại trở thành con người như vậy khi [PAWN_pronoun] tái xuất.</LostMarine81.description>
+  <LostMarine81.description>Ngay sau khi được thăng lên một vị trí đáng kính trong quân đội hành tinh [PAWN_possessive], [PAWN_nameDef] bỗng biến mất không dấu vết.\n\nVề sau, [PAWN_pronoun] tái xuất trên cương vị người đứng đầu lực lượng quân sự riêng [PAWN_possessive]. Chẳng ai biết vì sao [PAWN_pronoun] lại trở thành con người như vậy khi [PAWN_pronoun] trở lại.</LostMarine81.description>
   <!-- EN: lost marine -->
   <LostMarine81.title>lính thủy đánh bộ thất lạc</LostMarine81.title>
   <!-- EN: traitor -->
@@ -1025,7 +1025,7 @@
   <MentalPatient69.titleShort>người bệnh</MentalPatient69.titleShort>
   
   <!-- EN: After escaping [PAWN_possessive] home planet, [PAWN_nameDef] fell in with a band of mercenaries. [PAWN_pronoun] fought alongside [PAWN_possessive] brothers and sisters in arms for many years.\n\nOne day, they were caught in a fight they couldn't win. Refusing to retreat, [PAWN_nameDef] was shot down by [PAWN_possessive] enemies. [PAWN_pronoun] was alarmed to awake in a heap of corpses, mysteriously unharmed. -->
-  <Mercenary20.description>Sau khi trốn thoát khỏi quê hương hành tinh [PAWN_possessive], [PAWN_nameDef] gia nhập một toán lính đánh thuê. [PAWN_pronoun] đã chiến đấu sát cánh cùng các anh chị em chiến hữu [PAWN_possessive] suốt nhiều năm trời.\n\nMột ngày nọ, họ rơi vào một trận đánh không thể thắng. Kiên quyết không rút lui, [PAWN_nameDef] bị kẻ thù [PAWN_possessive] bắn gục. [PAWN_pronoun] bàng hoàng tỉnh dậy giữa đống xác chết mà kỳ lạ thay vẫn lành lặn không sứt mẻ gì.</Mercenary20.description>
+  <Mercenary20.description>Sau khi trốn thoát khỏi hành tinh quê hương [PAWN_possessive], [PAWN_nameDef] gia nhập một toán lính đánh thuê. [PAWN_pronoun] đã chiến đấu sát cánh cùng các anh chị em chiến hữu [PAWN_possessive] suốt nhiều năm trời.\n\nMột ngày nọ, họ rơi vào một trận đánh không thể thắng. Kiên quyết không rút lui, [PAWN_nameDef] bị kẻ thù [PAWN_possessive] bắn gục. [PAWN_pronoun] bàng hoàng tỉnh dậy giữa đống xác chết mà kỳ lạ thay vẫn lành lặn không sứt mẻ gì.</Mercenary20.description>
   <!-- EN: mercenary -->
   <Mercenary20.title>lính đánh thuê</Mercenary20.title>
   <!-- EN: mercenary -->
@@ -1053,7 +1053,7 @@
   <MercenaryCaptain98.titleShort>đội trưởng</MercenaryCaptain98.titleShort>
   
   <!-- EN: Following in [PAWN_possessive] family's footsteps, [PAWN_nameDef] was a soldier for hire.\n\n[PAWN_pronoun] was a naturally gifted sharpshooter. However, [PAWN_possessive] real passion is in perfecting a new recipe or dissecting a new gadget. -->
-  <MercenaryChef44.description>Nối bước truyền thống gia đình [PAWN_possessive], [PAWN_nameDef] trở thành một người lính đánh thuê.\n\n[PAWN_pronoun] là một xạ thủ thiện xạ bẩm sinh. Tuy vậy, đam mê thực sự [PAWN_possessive] lại nằm ở việc hoàn thiện một công thức nấu ăn mới hay tháo lắp mổ xẻ một món đồ công nghệ mới lạ.</MercenaryChef44.description>
+  <MercenaryChef44.description>Nối bước truyền thống gia đình [PAWN_possessive], [PAWN_nameDef] trở thành một người lính đánh thuê.\n\n[PAWN_pronoun] là một tay thiện xạ bẩm sinh. Tuy vậy, đam mê thực sự [PAWN_possessive] lại nằm ở việc hoàn thiện một công thức nấu ăn mới hay tháo lắp mổ xẻ một món đồ công nghệ mới lạ.</MercenaryChef44.description>
   <!-- EN: mercenary chef -->
   <MercenaryChef44.title>đầu bếp lính đánh thuê</MercenaryChef44.title>
   <!-- EN: mercenary -->
@@ -1094,7 +1094,7 @@
   <MidworldSailor91.titleShort>thủy thủ</MidworldSailor91.titleShort>
   
   <!-- EN: [PAWN_nameDef] worked as an engineer for a colonial military. [PAWN_pronoun] got to play with weapons, murder-drones, and other 'fun' stuff.\n\n[PAWN_pronoun] specialized in repairing and modifying mechanoids' tools. Sometimes [PAWN_pronoun] tested them [PAWN_objective]self. -->
-  <MilitaryEngineer45.description>[PAWN_nameDef] từng làm kỹ sư cho một lực lượng quân đội thuộc địa. [PAWN_pronoun] được tha hồ nghịch ngợm vũ khí, thiết bị bay sát nhân cùng đủ thứ đồ “thú vị” khác.\n\n[PAWN_pronoun] chuyên sửa chữa và cải tiến trang bị của cơ giới. Đôi khi [PAWN_pronoun] còn tự chính [PAWN_objective] đem chúng ra thử nghiệm.</MilitaryEngineer45.description>
+  <MilitaryEngineer45.description>[PAWN_nameDef] từng làm kỹ sư cho một lực lượng quân đội thuộc địa. [PAWN_pronoun] được tha hồ nghịch ngợm vũ khí, thiết bị bay sát nhân cùng đủ thứ đồ “thú vị” khác.\n\n[PAWN_pronoun] chuyên sửa chữa và cải tiến trang bị của cơ giới. Đôi khi ngay sau khi [PAWN_pronoun] sửa xong, chính [PAWN_objective] lại trực tiếp đem chúng ra thử nghiệm.</MilitaryEngineer45.description>
   <!-- EN: military engineer -->
   <MilitaryEngineer45.title>kỹ sư quân sự</MilitaryEngineer45.title>
   <!-- EN: engineer -->
@@ -1184,7 +1184,7 @@
   <NetworkEngineer34.titleShort>kỹ sư</NetworkEngineer34.titleShort>
   
   <!-- EN: [PAWN_nameDef] worked for a long time to improve mankind's understanding of the human brain.\n\nAfter succeeding in mapping the whole brain, [PAWN_nameDef] joined a team of scientists on a quest to map the brains of the most exotic altered humans. -->
-  <NeuroScientist19.description>[PAWN_nameDef] đã miệt mài nghiên cứu suốt thời gian dài nhằm nâng cao hiểu biết của nhân loại về bộ não con người.\n\nSau khi lập bản đồ thành công toàn bộ bộ não, [PAWN_nameDef] gia nhập một nhóm các nhà khoa học trong hành trình lập bản đồ não của những con người biến đổi kỳ dị bậc nhất.</NeuroScientist19.description>
+  <NeuroScientist19.description>[PAWN_nameDef] đã miệt mài nghiên cứu suốt thời gian dài nhằm nâng cao hiểu biết của nhân loại về bộ não con người.\n\nSau khi lập bản đồ thành công toàn thể bộ não, [PAWN_nameDef] gia nhập một nhóm các nhà khoa học trong hành trình lập bản đồ não của những con người biến đổi kỳ dị bậc nhất.</NeuroScientist19.description>
   <!-- EN: neuro scientist -->
   <NeuroScientist19.title>nhà khoa học thần kinh</NeuroScientist19.title>
   <!-- EN: scientist -->
@@ -1246,7 +1246,7 @@
   <!-- EN: pirate -->
   <Pirate56.titleShort>tên cướp</Pirate56.titleShort>
 <!-- EN: [PAWN_nameDef] worked [PAWN_possessive] way up through the ranks of a pirate ship, eventually becoming captain. [PAWN_pronoun] leads [PAWN_possessive] crew between worlds, making a name to remember. -->
-  <PirateCaptain69.description>[PAWN_nameDef] từng bước thăng tiến qua các cấp bậc trên một con tàu cướp vũ trụ, cuối cùng trở thành thuyền trưởng [PAWN_possessive]. [PAWN_pronoun] dẫn dắt thủy thủ đoàn [PAWN_possessive] rong ruổi giữa các hành tinh và tạo dựng tên tuổi lẫy lừng.</PirateCaptain69.description>
+  <PirateCaptain69.description>[PAWN_nameDef] nỗ lực vươn lên trên con đường thăng tiến [PAWN_possessive] qua các cấp bậc của một con tàu cướp vũ trụ, cuối cùng trở thành thuyền trưởng. [PAWN_pronoun] dẫn dắt thủy thủ đoàn [PAWN_possessive] rong ruổi giữa các hành tinh và tạo dựng tên tuổi lẫy lừng.</PirateCaptain69.description>
   <!-- EN: pirate captain -->
   <PirateCaptain69.title>thuyền trưởng tàu cướp</PirateCaptain69.title>
   <!-- EN: captain -->
@@ -1302,7 +1302,7 @@
   <PoisonGardener29.titleShort>nhà thực vật học</PoisonGardener29.titleShort>
   
   <!-- EN: [PAWN_nameDef] was involved with a radical political faction which worked against [PAWN_possessive] homeworld's government.\n\nThe guerilla tactics training that [PAWN_nameDef] received from [PAWN_possessive] associates gave [PAWN_objective] the skills to fight, but also drove [PAWN_objective] to compromise [PAWN_possessive] own beliefs. -->
-  <PoliticalActivist20.description>[PAWN_nameDef] từng tham gia một phe phái chính trị cấp tiến hoạt động chống lại chính quyền quê hương [PAWN_possessive].\n\nKhóa huấn luyện chiến thuật du kích mà [PAWN_nameDef] tiếp nhận từ các đồng chí [PAWN_possessive] đã trang bị cho [PAWN_objective] kỹ năng chiến đấu, nhưng cũng đẩy [PAWN_objective] đến chỗ phải thỏa hiệp cả niềm tin của riêng [PAWN_possessive].</PoliticalActivist20.description>
+  <PoliticalActivist20.description>[PAWN_nameDef] từng tham gia một phe phái chính trị cấp tiến hoạt động chống lại chính quyền quê hương [PAWN_possessive].\n\nKhóa huấn luyện chiến thuật du kích mà [PAWN_nameDef] tiếp nhận từ các đồng chí [PAWN_possessive] đã trang bị cho [PAWN_objective] kỹ năng chiến đấu, nhưng cũng đẩy [PAWN_objective] đến chỗ phải thỏa hiệp cả niềm tin riêng [PAWN_possessive].</PoliticalActivist20.description>
   <!-- EN: political activist -->
   <PoliticalActivist20.title>nhà hoạt động chính trị</PoliticalActivist20.title>
   <!-- EN: activist -->
@@ -1454,7 +1454,7 @@
   <RocketEngineer53.titleShort>kỹ sư</RocketEngineer53.titleShort>
   
   <!-- EN: As a self-taught engineer, [PAWN_nameDef] escaped [PAWN_possessive] dying homeworld on a rocket [PAWN_pronoun] built [PAWN_objective]self.\n\n[PAWN_pronoun] later spent years of [PAWN_possessive] life on several worlds, helping less-developed planets develop rocket technology. -->
-  <RocketPioneer19.description>Là một kỹ sư tự học thành tài, [PAWN_nameDef] đã trốn thoát khỏi quê hương đang hấp hối [PAWN_possessive] trên chiếc tên lửa do [PAWN_pronoun] tự thân chính [PAWN_objective] chế tạo.\n\nVề sau, [PAWN_pronoun] dành nhiều năm cuộc đời [PAWN_possessive] tại nhiều thế giới khác nhau để giúp các hành tinh kém phát triển xây dựng công nghệ tên lửa.</RocketPioneer19.description>
+  <RocketPioneer19.description>Là một kỹ sư tự học thành tài, [PAWN_nameDef] đã trốn thoát khỏi quê hương đang hấp hối [PAWN_possessive] trên chiếc tên lửa do chính [PAWN_objective] tự tay chế tạo.\n\nVề sau, [PAWN_pronoun] dành nhiều năm cuộc đời [PAWN_possessive] tại nhiều thế giới khác nhau, nơi [PAWN_pronoun] giúp các hành tinh kém phát triển xây dựng công nghệ tên lửa.</RocketPioneer19.description>
   <!-- EN: rocket pioneer -->
   <RocketPioneer19.title>người tiên phong tên lửa</RocketPioneer19.title>
   <!-- EN: rocketeer -->
@@ -1497,7 +1497,7 @@
 <!-- EN: After perfecting [PAWN_possessive] skills as a pathfinder, [PAWN_nameDef] left [PAWN_possessive] unit to put [PAWN_possessive] skills to use on the planets [PAWN_pronoun] helped chart.\n\nFamiliar with orbital trade routes, [PAWN_pronoun] was able to get onto and off any planet without being detected. -->
   <ShadowMarine63.description>Sau khi hoàn thiện kỹ năng trinh sát mở đường [PAWN_possessive], [PAWN_nameDef] rời khỏi đơn vị [PAWN_possessive] để đem tài năng [PAWN_possessive] áp dụng trên chính những hành tinh mà [PAWN_pronoun] từng góp công vẽ bản đồ.\n\nThông thạo các tuyến giao thương quỹ đạo, [PAWN_pronoun] có thể lén đặt chân lên rồi rút khỏi bất kỳ hành tinh nào mà không hề bị phát hiện.</ShadowMarine63.description>
   <!-- EN: shadow marine -->
-  <ShadowMarine63.title>lính thủy bóng đêm</ShadowMarine63.title>
+  <ShadowMarine63.title>lính thủy đánh bộ bóng đêm</ShadowMarine63.title>
   <!-- EN: marine -->
   <ShadowMarine63.titleShort>lính thủy đánh bộ</ShadowMarine63.titleShort>
   
@@ -1558,7 +1558,7 @@
   <SoleSurvivor85.titleShort>người sống sót</SoleSurvivor85.titleShort>
   
   <!-- EN: [PAWN_nameDef] became a bartender on a space station. [PAWN_pronoun] interacted with and befriended many strangers.\n\nAs time went on, [PAWN_nameDef] used [PAWN_possessive] knowledge of herbs to craft [PAWN_possessive] own strange concoctions for [PAWN_possessive] customers. -->
-  <SpaceBartender0.description>[PAWN_nameDef] trở thành nhân viên pha chế trên một trạm không gian. [PAWN_pronoun] tiếp xúc và kết bạn với biết bao người xa lạ.\n\nThời gian trôi qua, [PAWN_nameDef] vận dụng vốn hiểu biết về thảo mộc [PAWN_possessive] để tự pha chế những món đồ uống kỳ lạ của riêng [PAWN_possessive] phục vụ cho thực khách [PAWN_possessive].</SpaceBartender0.description>
+  <SpaceBartender0.description>[PAWN_nameDef] trở thành nhân viên pha chế trên một trạm không gian. [PAWN_pronoun] tiếp xúc và kết bạn với biết bao người xa lạ.\n\nThời gian trôi qua, [PAWN_nameDef] vận dụng vốn hiểu biết [PAWN_possessive] về thảo mộc để tự pha chế những món đồ uống kỳ lạ riêng [PAWN_possessive] phục vụ cho thực khách [PAWN_possessive].</SpaceBartender0.description>
   <!-- EN: space bartender -->
   <SpaceBartender0.title>nhân viên pha chế vũ trụ</SpaceBartender0.title>
   <!-- EN: bartender -->
@@ -1592,7 +1592,7 @@
   <SpaceMarine19.titleShort>lính thủy đánh bộ</SpaceMarine19.titleShort>
   
   <!-- EN: [PAWN_nameDef] joined Interplanetary Marines to travel the stars fight for [PAWN_possessive] planet. [PAWN_pronoun] distinguished [PAWN_objective]self in several battles.\n\n[PAWN_possessive] experiences desensitized [PAWN_objective] to people around [PAWN_objective], and [PAWN_possessive] social skills degraded. But, [PAWN_pronoun] did learn how to fight. -->
-  <SpaceMarine5.description>[PAWN_nameDef] gia nhập Thủy Quân Lục Chiến Liên Hành Tinh để chu du giữa muôn sao và chiến đấu bảo vệ hành tinh [PAWN_possessive]. [PAWN_pronoun] lập công hiển hách cho chính [PAWN_objective] qua nhiều trận đánh.\n\nNhững trải nghiệm [PAWN_possessive] khiến [PAWN_objective] trở nên chai sạn trước những người quanh [PAWN_objective], đồng thời kỹ năng giao tiếp [PAWN_possessive] cũng suy giảm. Thế nhưng, [PAWN_pronoun] thực sự đã học được cách chiến đấu.</SpaceMarine5.description>
+  <SpaceMarine5.description>[PAWN_nameDef] gia nhập Thủy Quân Lục Chiến Liên Hành Tinh để chu du giữa muôn sao và chiến đấu bảo vệ hành tinh [PAWN_possessive]. [PAWN_pronoun] lập nhiều chiến công hiển hách qua hàng loạt trận đánh, giúp [PAWN_objective] khẳng định tên tuổi.\n\nNhững trải nghiệm [PAWN_possessive] khiến [PAWN_objective] trở nên chai sạn trước những người quanh [PAWN_objective], đồng thời kỹ năng giao tiếp [PAWN_possessive] cũng suy giảm. Thế nhưng, [PAWN_pronoun] thực sự đã học được cách chiến đấu.</SpaceMarine5.description>
   <!-- EN: space marine -->
   <SpaceMarine5.title>thủy quân lục chiến không gian</SpaceMarine5.title>
   <!-- EN: marine -->
@@ -1862,7 +1862,7 @@
   <Tinkerer86.titleShort>thợ mày mò</Tinkerer86.titleShort>
   
   <!-- EN: Good with [PAWN_possessive] hands and passionate about technology, [PAWN_nameDef] aspired to invent gadgets and machines that would change [PAWN_possessive] home world forever.\n\nA few failed and occasionally disastrous creations later, [PAWN_pronoun] gave up on [PAWN_possessive] dream and took a job more befitting [PAWN_possessive] skill set. -->
-  <ToasterRepairman22.description>Sở hữu đôi tay khéo léo [PAWN_possessive] cùng niềm đam mê công nghệ, [PAWN_nameDef] từng ấp ủ hoài bão chế tạo những thiết bị và cỗ máy làm thay đổi mãi mãi hành tinh quê hương [PAWN_possessive].\n\nSau vài phát minh thất bại và đôi khi gây ra thảm họa, [PAWN_pronoun] từ bỏ ước mơ [PAWN_possessive] để nhận một công việc hợp với năng lực [PAWN_possessive] hơn.</ToasterRepairman22.description>
+  <ToasterRepairman22.description>Với đôi tay khéo léo [PAWN_possessive] cùng niềm đam mê công nghệ, [PAWN_nameDef] từng ấp ủ hoài bão chế tạo những thiết bị và cỗ máy làm thay đổi mãi mãi hành tinh quê hương [PAWN_possessive].\n\nSau vài phát minh thất bại và đôi khi gây ra thảm họa, [PAWN_pronoun] từ bỏ ước mơ [PAWN_possessive] để nhận một công việc hợp với năng lực [PAWN_possessive] hơn.</ToasterRepairman22.description>
   <!-- EN: toaster repairman -->
   <ToasterRepairman22.title>thợ sửa máy nướng bánh mì</ToasterRepairman22.title>
   <!-- EN: repairman -->
@@ -1883,7 +1883,7 @@
   <TournamentFighter28.titleShort>võ sĩ</TournamentFighter28.titleShort>
   
   <!-- EN: [PAWN_nameDef] joined the famous Star Pilots On Channel K (aka S.P.O.C.K) and toured the star system, but eventually the band split up and their fame faded away.\n\n[PAWN_pronoun] ended up as a travelling bard playing on [PAWN_possessive] portable synthesizer as [PAWN_pronoun] traveled from spaceport to spaceport. -->
-  <TravelingBard93.description>[PAWN_nameDef] gia nhập ban nhạc lừng danh Phi Công Ngôi Sao Kênh K (tên thường gọi là Spock) và đi lưu diễn khắp hệ sao, nhưng cuối cùng nhóm cũng tan rã và danh tiếng của họ dần phai nhạt.\n\n[PAWN_pronoun] trở thành nghệ sĩ du ca dạo chơi đàn tổng hợp cầm tay [PAWN_possessive] khi [PAWN_pronoun] chu du hết cảng vũ trụ này đến cảng vũ trụ khác.</TravelingBard93.description>
+  <TravelingBard93.description>[PAWN_nameDef] gia nhập ban nhạc lừng danh Phi Công Ngôi Sao Kênh K (tên thường gọi là Spock) và đi lưu diễn khắp hệ sao, nhưng cuối cùng nhóm cũng tan rã và danh tiếng của họ dần phai nhạt.\n\n[PAWN_pronoun] trở thành nghệ sĩ du ca chơi cây đàn tổng hợp cầm tay [PAWN_possessive] khi [PAWN_pronoun] chu du hết cảng vũ trụ này đến cảng vũ trụ khác.</TravelingBard93.description>
   <!-- EN: Traveling bard -->
   <TravelingBard93.title>Nhạc sĩ du ca</TravelingBard93.title>
   <!-- EN: Musician -->

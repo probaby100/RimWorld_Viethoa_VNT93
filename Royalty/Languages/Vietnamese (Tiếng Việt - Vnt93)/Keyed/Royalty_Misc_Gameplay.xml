@@ -150,7 +150,7 @@
   <!-- EN: Must be a colonist with the natural meditation focus type who is below maximum psylink level. -->
   <RitualTargetAnimaTreeMustBeCapableOfNature>Phải là một dân thuộc địa có loại tiêu điểm thiền Tự Nhiên và chưa đạt cấp liên kết tâm linh tối đa.</RitualTargetAnimaTreeMustBeCapableOfNature>
   <!-- EN: Must not be psychically deaf. -->
-  <RitualTargetAnimaTreeMustBePsychicallySensitive>Không được bị điếc tâm linh.</RitualTargetAnimaTreeMustBePsychicallySensitive>
+  <RitualTargetAnimaTreeMustBePsychicallySensitive>Không bị điếc tâm linh.</RitualTargetAnimaTreeMustBePsychicallySensitive>
 
   <!-- EN: The anima linking ceremony is more powerful with more participants. The more people participate, the less time the ceremony takes, and the more anima grass will grow.\n\nWith {0} additional participants, {1} anima grass will be restored at the end of the ceremony. -->
   <AnimaLinkingExplanationBase>Nghi lễ liên kết cây Anima sẽ càng hiệu quả khi có nhiều người tham gia. Càng đông người dự, nghi lễ càng nhanh hoàn tất và càng nhiều cỏ Anima mọc lại.\n\nVới {0} người tham gia thêm, {1} cỏ Anima sẽ được hồi phục khi kết thúc nghi lễ.</AnimaLinkingExplanationBase>

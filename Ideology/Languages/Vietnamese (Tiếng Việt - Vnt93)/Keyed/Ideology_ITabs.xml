@@ -22,7 +22,7 @@
 
   <!-- Slave tab -->
   <!-- EN: Suppression -->
-  <Suppression>Mức Đàn Áp</Suppression>
+  <Suppression>Mức đàn áp</Suppression>
   <!-- EN: Suppression is the psychological effect of fear and control on a slave. If suppression is low, slaves are more likely to rebel. -->
   <SuppressionDesc>Mức đàn áp là tác động tâm lý của nỗi sợ hãi và sự kiểm soát lên một nô lệ. Nếu mức đàn áp thấp, nô lệ sẽ dễ nổi dậy hơn.</SuppressionDesc>
   <!-- EN: Suppression fall rate -->
@@ -45,11 +45,11 @@
   <!-- EN: Base interval -->
   <SuppressionBaseInterval>Chu kỳ cơ bản</SuppressionBaseInterval>
   <!-- EN: Moving capacity -->
-  <SuppressionMovingCapacityFactor>Khả năng Di Chuyển</SuppressionMovingCapacityFactor>
+  <SuppressionMovingCapacityFactor>Khả năng di chuyển</SuppressionMovingCapacityFactor>
   <!-- EN: Suppression -->
-  <SuppressionFactor>Mức Đàn Áp</SuppressionFactor>
+  <SuppressionFactor>Mức đàn áp</SuppressionFactor>
   <!-- EN: Mood -->
-  <SuppressionMoodFactor>Tâm Trạng</SuppressionMoodFactor>
+  <SuppressionMoodFactor>Tâm trạng</SuppressionMoodFactor>
   <!-- EN: Slave count -->
   <SuppressionSlaveCountFactor>Số lượng nô lệ</SuppressionSlaveCountFactor>
   <!-- EN: Escape route -->

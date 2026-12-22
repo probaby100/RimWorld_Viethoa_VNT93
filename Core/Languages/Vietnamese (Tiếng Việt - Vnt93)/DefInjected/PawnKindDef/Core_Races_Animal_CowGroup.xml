@@ -11,89 +11,28 @@
   
   <!-- EN: boomalope -->
   <Boomalope.label>Boomalope</Boomalope.label>
-  <Boomalope.labelFemale>Boomalope cái</Boomalope.labelFemale>
-  <Boomalope.labelFemalePlural>Boomalope cái</Boomalope.labelFemalePlural>
-  <Boomalope.labelMale>Boomalope đực</Boomalope.labelMale>
-  <Boomalope.labelMalePlural>Boomalope đực</Boomalope.labelMalePlural>
-  <Boomalope.labelPlural>Boomalope</Boomalope.labelPlural>
   <!-- EN: boomalope calf -->
   <Boomalope.lifeStages.boomalope_calf.label>Boomalope non</Boomalope.lifeStages.boomalope_calf.label>
-  <Boomalope.lifeStages.boomalope_calf.labelFemale>Boomalope non</Boomalope.lifeStages.boomalope_calf.labelFemale>
-  <Boomalope.lifeStages.boomalope_calf.labelFemalePlural>Boomalope non</Boomalope.lifeStages.boomalope_calf.labelFemalePlural>
-  <Boomalope.lifeStages.boomalope_calf.labelMale>Boomalope non</Boomalope.lifeStages.boomalope_calf.labelMale>
-  <Boomalope.lifeStages.boomalope_calf.labelMalePlural>Boomalope non</Boomalope.lifeStages.boomalope_calf.labelMalePlural>
   <!-- EN: boomalope calves -->
   <Boomalope.lifeStages.boomalope_calf.labelPlural>Boomalope non</Boomalope.lifeStages.boomalope_calf.labelPlural>
-  <Boomalope.lifeStages.1.label>Boomalope tơ</Boomalope.lifeStages.1.label>
-  <Boomalope.lifeStages.1.labelFemale>Boomalope cái tơ</Boomalope.lifeStages.1.labelFemale>
-  <Boomalope.lifeStages.1.labelFemalePlural>Boomalope cái tơ</Boomalope.lifeStages.1.labelFemalePlural>
-  <Boomalope.lifeStages.1.labelMale>Boomalope đực tơ</Boomalope.lifeStages.1.labelMale>
-  <Boomalope.lifeStages.1.labelMalePlural>Boomalope đực tơ</Boomalope.lifeStages.1.labelMalePlural>
-  <Boomalope.lifeStages.1.labelPlural>Boomalope tơ</Boomalope.lifeStages.1.labelPlural>
-  <Boomalope.lifeStages.2.label>Boomalope</Boomalope.lifeStages.2.label>
-  <Boomalope.lifeStages.2.labelFemale>Boomalope cái</Boomalope.lifeStages.2.labelFemale>
-  <Boomalope.lifeStages.2.labelFemalePlural>Boomalope cái</Boomalope.lifeStages.2.labelFemalePlural>
-  <Boomalope.lifeStages.2.labelMale>Boomalope đực</Boomalope.lifeStages.2.labelMale>
-  <Boomalope.lifeStages.2.labelMalePlural>Boomalope đực</Boomalope.lifeStages.2.labelMalePlural>
-  <Boomalope.lifeStages.2.labelPlural>Boomalope</Boomalope.lifeStages.2.labelPlural>
   
   <!-- EN: caribou -->
   <Caribou.label>tuần lộc</Caribou.label>
-  <Caribou.labelFemale>tuần lộc cái</Caribou.labelFemale>
-  <Caribou.labelFemalePlural>tuần lộc cái</Caribou.labelFemalePlural>
-  <Caribou.labelMale>tuần lộc đực</Caribou.labelMale>
-  <Caribou.labelMalePlural>tuần lộc đực</Caribou.labelMalePlural>
   <!-- EN: caribou -->
   <Caribou.labelPlural>tuần lộc</Caribou.labelPlural>
   <!-- EN: caribou calf -->
   <Caribou.lifeStages.caribou_calf.label>tuần lộc non</Caribou.lifeStages.caribou_calf.label>
-  <Caribou.lifeStages.caribou_calf.labelFemale>tuần lộc non</Caribou.lifeStages.caribou_calf.labelFemale>
-  <Caribou.lifeStages.caribou_calf.labelFemalePlural>tuần lộc non</Caribou.lifeStages.caribou_calf.labelFemalePlural>
-  <Caribou.lifeStages.caribou_calf.labelMale>tuần lộc non</Caribou.lifeStages.caribou_calf.labelMale>
-  <Caribou.lifeStages.caribou_calf.labelMalePlural>tuần lộc non</Caribou.lifeStages.caribou_calf.labelMalePlural>
   <!-- EN: caribou calves -->
   <Caribou.lifeStages.caribou_calf.labelPlural>tuần lộc non</Caribou.lifeStages.caribou_calf.labelPlural>
-  <Caribou.lifeStages.1.label>tuần lộc tơ</Caribou.lifeStages.1.label>
-  <Caribou.lifeStages.1.labelFemale>tuần lộc cái tơ</Caribou.lifeStages.1.labelFemale>
-  <Caribou.lifeStages.1.labelFemalePlural>tuần lộc cái tơ</Caribou.lifeStages.1.labelFemalePlural>
-  <Caribou.lifeStages.1.labelMale>tuần lộc đực tơ</Caribou.lifeStages.1.labelMale>
-  <Caribou.lifeStages.1.labelMalePlural>tuần lộc đực tơ</Caribou.lifeStages.1.labelMalePlural>
-  <Caribou.lifeStages.1.labelPlural>tuần lộc tơ</Caribou.lifeStages.1.labelPlural>
-  <Caribou.lifeStages.2.label>tuần lộc</Caribou.lifeStages.2.label>
-  <Caribou.lifeStages.2.labelFemale>tuần lộc cái</Caribou.lifeStages.2.labelFemale>
-  <Caribou.lifeStages.2.labelFemalePlural>tuần lộc cái</Caribou.lifeStages.2.labelFemalePlural>
-  <Caribou.lifeStages.2.labelMale>tuần lộc đực</Caribou.lifeStages.2.labelMale>
-  <Caribou.lifeStages.2.labelMalePlural>tuần lộc đực</Caribou.lifeStages.2.labelMalePlural>
-  <Caribou.lifeStages.2.labelPlural>tuần lộc</Caribou.lifeStages.2.labelPlural>
   
   <!-- EN: cow -->
   <Cow.label>bò</Cow.label>
-  <Cow.labelFemale>bò cái</Cow.labelFemale>
-  <Cow.labelFemalePlural>bò cái</Cow.labelFemalePlural>
   <!-- EN: bull -->
   <Cow.labelMale>bò đực</Cow.labelMale>
-  <Cow.labelMalePlural>bò đực</Cow.labelMalePlural>
-  <Cow.labelPlural>bò</Cow.labelPlural>
   <!-- EN: calf -->
   <Cow.lifeStages.calf.label>bê non</Cow.lifeStages.calf.label>
-  <Cow.lifeStages.calf.labelFemale>bê non</Cow.lifeStages.calf.labelFemale>
-  <Cow.lifeStages.calf.labelFemalePlural>bê non</Cow.lifeStages.calf.labelFemalePlural>
-  <Cow.lifeStages.calf.labelMale>bê non</Cow.lifeStages.calf.labelMale>
-  <Cow.lifeStages.calf.labelMalePlural>bê non</Cow.lifeStages.calf.labelMalePlural>
   <!-- EN: calves -->
   <Cow.lifeStages.calf.labelPlural>bê non</Cow.lifeStages.calf.labelPlural>
-  <Cow.lifeStages.1.label>bò tơ</Cow.lifeStages.1.label>
-  <Cow.lifeStages.1.labelFemale>bò cái tơ</Cow.lifeStages.1.labelFemale>
-  <Cow.lifeStages.1.labelFemalePlural>bò cái tơ</Cow.lifeStages.1.labelFemalePlural>
-  <Cow.lifeStages.1.labelMale>bò đực tơ</Cow.lifeStages.1.labelMale>
-  <Cow.lifeStages.1.labelMalePlural>bò đực tơ</Cow.lifeStages.1.labelMalePlural>
-  <Cow.lifeStages.1.labelPlural>bò tơ</Cow.lifeStages.1.labelPlural>
-  <Cow.lifeStages.2.label>bò</Cow.lifeStages.2.label>
-  <Cow.lifeStages.2.labelFemale>bò cái</Cow.lifeStages.2.labelFemale>
-  <Cow.lifeStages.2.labelFemalePlural>bò cái</Cow.lifeStages.2.labelFemalePlural>
-  <Cow.lifeStages.2.labelMale>bò đực</Cow.lifeStages.2.labelMale>
-  <Cow.lifeStages.2.labelMalePlural>bò đực</Cow.lifeStages.2.labelMalePlural>
-  <Cow.lifeStages.2.labelPlural>bò</Cow.lifeStages.2.labelPlural>
   
   <!-- EN: donkey -->
   <Donkey.label>lừa</Donkey.label>
@@ -101,88 +40,26 @@
   <Donkey.lifeStages.donkey_foal.label>lừa non</Donkey.lifeStages.donkey_foal.label>
 <!-- EN: dromedary -->
   <Dromedary.label>lạc đà một bướu</Dromedary.label>
-  <Dromedary.labelFemale>lạc đà một bướu cái</Dromedary.labelFemale>
-  <Dromedary.labelFemalePlural>lạc đà một bướu cái</Dromedary.labelFemalePlural>
-  <Dromedary.labelMale>lạc đà một bướu đực</Dromedary.labelMale>
-  <Dromedary.labelMalePlural>lạc đà một bướu đực</Dromedary.labelMalePlural>
   <!-- EN: dromedaries -->
   <Dromedary.labelPlural>lạc đà một bướu</Dromedary.labelPlural>
   <!-- EN: dromedary calf -->
   <Dromedary.lifeStages.dromedary_calf.label>lạc đà một bướu non</Dromedary.lifeStages.dromedary_calf.label>
-  <Dromedary.lifeStages.dromedary_calf.labelFemale>lạc đà một bướu non</Dromedary.lifeStages.dromedary_calf.labelFemale>
-  <Dromedary.lifeStages.dromedary_calf.labelFemalePlural>lạc đà một bướu non</Dromedary.lifeStages.dromedary_calf.labelFemalePlural>
-  <Dromedary.lifeStages.dromedary_calf.labelMale>lạc đà một bướu non</Dromedary.lifeStages.dromedary_calf.labelMale>
-  <Dromedary.lifeStages.dromedary_calf.labelMalePlural>lạc đà một bướu non</Dromedary.lifeStages.dromedary_calf.labelMalePlural>
   <!-- EN: dromedary calves -->
   <Dromedary.lifeStages.dromedary_calf.labelPlural>lạc đà một bướu non</Dromedary.lifeStages.dromedary_calf.labelPlural>
-  <Dromedary.lifeStages.1.label>lạc đà một bướu tơ</Dromedary.lifeStages.1.label>
-  <Dromedary.lifeStages.1.labelFemale>lạc đà một bướu cái tơ</Dromedary.lifeStages.1.labelFemale>
-  <Dromedary.lifeStages.1.labelFemalePlural>lạc đà một bướu cái tơ</Dromedary.lifeStages.1.labelFemalePlural>
-  <Dromedary.lifeStages.1.labelMale>lạc đà một bướu đực tơ</Dromedary.lifeStages.1.labelMale>
-  <Dromedary.lifeStages.1.labelMalePlural>lạc đà một bướu đực tơ</Dromedary.lifeStages.1.labelMalePlural>
-  <Dromedary.lifeStages.1.labelPlural>lạc đà một bướu tơ</Dromedary.lifeStages.1.labelPlural>
-  <Dromedary.lifeStages.2.label>lạc đà một bướu</Dromedary.lifeStages.2.label>
-  <Dromedary.lifeStages.2.labelFemale>lạc đà một bướu cái</Dromedary.lifeStages.2.labelFemale>
-  <Dromedary.lifeStages.2.labelFemalePlural>lạc đà một bướu cái</Dromedary.lifeStages.2.labelFemalePlural>
-  <Dromedary.lifeStages.2.labelMale>lạc đà một bướu đực</Dromedary.lifeStages.2.labelMale>
-  <Dromedary.lifeStages.2.labelMalePlural>lạc đà một bướu đực</Dromedary.lifeStages.2.labelMalePlural>
-  <Dromedary.lifeStages.2.labelPlural>lạc đà một bướu</Dromedary.lifeStages.2.labelPlural>
   
   <!-- EN: elephant -->
   <Elephant.label>voi</Elephant.label>
-  <Elephant.labelFemale>voi cái</Elephant.labelFemale>
-  <Elephant.labelFemalePlural>voi cái</Elephant.labelFemalePlural>
-  <Elephant.labelMale>voi đực</Elephant.labelMale>
-  <Elephant.labelMalePlural>voi đực</Elephant.labelMalePlural>
-  <Elephant.labelPlural>voi</Elephant.labelPlural>
   <!-- EN: elephant calf -->
   <Elephant.lifeStages.elephant_calf.label>voi non</Elephant.lifeStages.elephant_calf.label>
-  <Elephant.lifeStages.elephant_calf.labelFemale>voi non</Elephant.lifeStages.elephant_calf.labelFemale>
-  <Elephant.lifeStages.elephant_calf.labelFemalePlural>voi non</Elephant.lifeStages.elephant_calf.labelFemalePlural>
-  <Elephant.lifeStages.elephant_calf.labelMale>voi non</Elephant.lifeStages.elephant_calf.labelMale>
-  <Elephant.lifeStages.elephant_calf.labelMalePlural>voi non</Elephant.lifeStages.elephant_calf.labelMalePlural>
-  <Elephant.lifeStages.elephant_calf.labelPlural>voi non</Elephant.lifeStages.elephant_calf.labelPlural>
-  <Elephant.lifeStages.1.label>voi tơ</Elephant.lifeStages.1.label>
-  <Elephant.lifeStages.1.labelFemale>voi cái tơ</Elephant.lifeStages.1.labelFemale>
-  <Elephant.lifeStages.1.labelFemalePlural>voi cái tơ</Elephant.lifeStages.1.labelFemalePlural>
-  <Elephant.lifeStages.1.labelMale>voi đực tơ</Elephant.lifeStages.1.labelMale>
-  <Elephant.lifeStages.1.labelMalePlural>voi đực tơ</Elephant.lifeStages.1.labelMalePlural>
-  <Elephant.lifeStages.1.labelPlural>voi tơ</Elephant.lifeStages.1.labelPlural>
-  <Elephant.lifeStages.2.label>voi</Elephant.lifeStages.2.label>
-  <Elephant.lifeStages.2.labelFemale>voi cái</Elephant.lifeStages.2.labelFemale>
-  <Elephant.lifeStages.2.labelFemalePlural>voi cái</Elephant.lifeStages.2.labelFemalePlural>
-  <Elephant.lifeStages.2.labelMale>voi đực</Elephant.lifeStages.2.labelMale>
-  <Elephant.lifeStages.2.labelMalePlural>voi đực</Elephant.lifeStages.2.labelMalePlural>
-  <Elephant.lifeStages.2.labelPlural>voi</Elephant.lifeStages.2.labelPlural>
   
   <!-- EN: elk -->
   <Elk.label>nai sừng xám</Elk.label>
-  <Elk.labelFemale>nai sừng xám cái</Elk.labelFemale>
-  <Elk.labelFemalePlural>nai sừng xám cái</Elk.labelFemalePlural>
-  <Elk.labelMale>nai sừng xám đực</Elk.labelMale>
-  <Elk.labelMalePlural>nai sừng xám đực</Elk.labelMalePlural>
   <!-- EN: elk -->
   <Elk.labelPlural>nai sừng xám</Elk.labelPlural>
   <!-- EN: elk calf -->
   <Elk.lifeStages.elk_calf.label>nai sừng xám non</Elk.lifeStages.elk_calf.label>
-  <Elk.lifeStages.elk_calf.labelFemale>nai sừng xám non</Elk.lifeStages.elk_calf.labelFemale>
-  <Elk.lifeStages.elk_calf.labelFemalePlural>nai sừng xám non</Elk.lifeStages.elk_calf.labelFemalePlural>
-  <Elk.lifeStages.elk_calf.labelMale>nai sừng xám non</Elk.lifeStages.elk_calf.labelMale>
-  <Elk.lifeStages.elk_calf.labelMalePlural>nai sừng xám non</Elk.lifeStages.elk_calf.labelMalePlural>
   <!-- EN: elk calves -->
   <Elk.lifeStages.elk_calf.labelPlural>nai sừng xám non</Elk.lifeStages.elk_calf.labelPlural>
-  <Elk.lifeStages.1.label>nai sừng xám tơ</Elk.lifeStages.1.label>
-  <Elk.lifeStages.1.labelFemale>nai sừng xám cái tơ</Elk.lifeStages.1.labelFemale>
-  <Elk.lifeStages.1.labelFemalePlural>nai sừng xám cái tơ</Elk.lifeStages.1.labelFemalePlural>
-  <Elk.lifeStages.1.labelMale>nai sừng xám đực tơ</Elk.lifeStages.1.labelMale>
-  <Elk.lifeStages.1.labelMalePlural>nai sừng xám đực tơ</Elk.lifeStages.1.labelMalePlural>
-  <Elk.lifeStages.1.labelPlural>nai sừng xám tơ</Elk.lifeStages.1.labelPlural>
-  <Elk.lifeStages.2.label>nai sừng xám</Elk.lifeStages.2.label>
-  <Elk.lifeStages.2.labelFemale>nai sừng xám cái</Elk.lifeStages.2.labelFemale>
-  <Elk.lifeStages.2.labelFemalePlural>nai sừng xám cái</Elk.lifeStages.2.labelFemalePlural>
-  <Elk.lifeStages.2.labelMale>nai sừng xám đực</Elk.lifeStages.2.labelMale>
-  <Elk.lifeStages.2.labelMalePlural>nai sừng xám đực</Elk.lifeStages.2.labelMalePlural>
-  <Elk.lifeStages.2.labelPlural>nai sừng xám</Elk.lifeStages.2.labelPlural>
   
   <!-- EN: goat -->
   <Goat.label>dê</Goat.label>
@@ -201,64 +78,22 @@
   
   <!-- EN: muffalo -->
   <Muffalo.label>bò Muffalo</Muffalo.label>
-  <Muffalo.labelFemale>bò Muffalo cái</Muffalo.labelFemale>
-  <Muffalo.labelFemalePlural>bò Muffalo cái</Muffalo.labelFemalePlural>
-  <Muffalo.labelMale>bò Muffalo đực</Muffalo.labelMale>
-  <Muffalo.labelMalePlural>bò Muffalo đực</Muffalo.labelMalePlural>
   <!-- EN: muffalo -->
   <Muffalo.labelPlural>bò Muffalo</Muffalo.labelPlural>
   <!-- EN: muffalo calf -->
   <Muffalo.lifeStages.muffalo_calf.label>bò Muffalo non</Muffalo.lifeStages.muffalo_calf.label>
-  <Muffalo.lifeStages.muffalo_calf.labelFemale>bò Muffalo non</Muffalo.lifeStages.muffalo_calf.labelFemale>
-  <Muffalo.lifeStages.muffalo_calf.labelFemalePlural>bò Muffalo non</Muffalo.lifeStages.muffalo_calf.labelFemalePlural>
-  <Muffalo.lifeStages.muffalo_calf.labelMale>bò Muffalo non</Muffalo.lifeStages.muffalo_calf.labelMale>
-  <Muffalo.lifeStages.muffalo_calf.labelMalePlural>bò Muffalo non</Muffalo.lifeStages.muffalo_calf.labelMalePlural>
   <!-- EN: muffalo calves -->
   <Muffalo.lifeStages.muffalo_calf.labelPlural>bò Muffalo non</Muffalo.lifeStages.muffalo_calf.labelPlural>
-  <Muffalo.lifeStages.1.label>bò Muffalo tơ</Muffalo.lifeStages.1.label>
-  <Muffalo.lifeStages.1.labelFemale>bò Muffalo cái tơ</Muffalo.lifeStages.1.labelFemale>
-  <Muffalo.lifeStages.1.labelFemalePlural>bò Muffalo cái tơ</Muffalo.lifeStages.1.labelFemalePlural>
-  <Muffalo.lifeStages.1.labelMale>bò Muffalo đực tơ</Muffalo.lifeStages.1.labelMale>
-  <Muffalo.lifeStages.1.labelMalePlural>bò Muffalo đực tơ</Muffalo.lifeStages.1.labelMalePlural>
-  <Muffalo.lifeStages.1.labelPlural>bò Muffalo tơ</Muffalo.lifeStages.1.labelPlural>
-  <Muffalo.lifeStages.2.label>bò Muffalo</Muffalo.lifeStages.2.label>
-  <Muffalo.lifeStages.2.labelFemale>bò Muffalo cái</Muffalo.lifeStages.2.labelFemale>
-  <Muffalo.lifeStages.2.labelFemalePlural>bò Muffalo cái</Muffalo.lifeStages.2.labelFemalePlural>
-  <Muffalo.lifeStages.2.labelMale>bò Muffalo đực</Muffalo.lifeStages.2.labelMale>
-  <Muffalo.lifeStages.2.labelMalePlural>bò Muffalo đực</Muffalo.lifeStages.2.labelMalePlural>
-  <Muffalo.lifeStages.2.labelPlural>bò Muffalo</Muffalo.lifeStages.2.labelPlural>
   
   <!-- EN: rhinoceros -->
   <Rhinoceros.label>tê giác</Rhinoceros.label>
-  <Rhinoceros.labelFemale>tê giác cái</Rhinoceros.labelFemale>
-  <Rhinoceros.labelFemalePlural>tê giác cái</Rhinoceros.labelFemalePlural>
-  <Rhinoceros.labelMale>tê giác đực</Rhinoceros.labelMale>
-  <Rhinoceros.labelMalePlural>tê giác đực</Rhinoceros.labelMalePlural>
   <!-- EN: rhinoceroses -->
   <Rhinoceros.labelPlural>tê giác</Rhinoceros.labelPlural>
-  <Rhinoceros.lifeStages.0.label>tê giác non</Rhinoceros.lifeStages.0.label>
-  <Rhinoceros.lifeStages.0.labelFemale>tê giác non</Rhinoceros.lifeStages.0.labelFemale>
-  <Rhinoceros.lifeStages.0.labelFemalePlural>tê giác non</Rhinoceros.lifeStages.0.labelFemalePlural>
-  <Rhinoceros.lifeStages.0.labelMale>tê giác non</Rhinoceros.lifeStages.0.labelMale>
-  <Rhinoceros.lifeStages.0.labelMalePlural>tê giác non</Rhinoceros.lifeStages.0.labelMalePlural>
-  <Rhinoceros.lifeStages.0.labelPlural>tê giác non</Rhinoceros.lifeStages.0.labelPlural>
-  <Rhinoceros.lifeStages.1.label>tê giác tơ</Rhinoceros.lifeStages.1.label>
-  <Rhinoceros.lifeStages.1.labelFemale>tê giác cái tơ</Rhinoceros.lifeStages.1.labelFemale>
-  <Rhinoceros.lifeStages.1.labelFemalePlural>tê giác cái tơ</Rhinoceros.lifeStages.1.labelFemalePlural>
-  <Rhinoceros.lifeStages.1.labelMale>tê giác đực tơ</Rhinoceros.lifeStages.1.labelMale>
-  <Rhinoceros.lifeStages.1.labelMalePlural>tê giác đực tơ</Rhinoceros.lifeStages.1.labelMalePlural>
-  <Rhinoceros.lifeStages.1.labelPlural>tê giác tơ</Rhinoceros.lifeStages.1.labelPlural>
-  <Rhinoceros.lifeStages.2.label>tê giác</Rhinoceros.lifeStages.2.label>
-  <Rhinoceros.lifeStages.2.labelFemale>tê giác cái</Rhinoceros.lifeStages.2.labelFemale>
-  <Rhinoceros.lifeStages.2.labelFemalePlural>tê giác cái</Rhinoceros.lifeStages.2.labelFemalePlural>
-  <Rhinoceros.lifeStages.2.labelMale>tê giác đực</Rhinoceros.lifeStages.2.labelMale>
-  <Rhinoceros.lifeStages.2.labelMalePlural>tê giác đực</Rhinoceros.lifeStages.2.labelMalePlural>
-  <Rhinoceros.lifeStages.2.labelPlural>tê giác</Rhinoceros.lifeStages.2.labelPlural>
   
   <!-- EN: yak -->
   <Yak.label>bò yak</Yak.label>
   <!-- EN: yak -->
-  <Yak.labelMale>bò yak đực</Yak.labelMale>
+  <Yak.labelMale>bò yak</Yak.labelMale>
   <!-- EN: yak calf -->
   <Yak.lifeStages.yak_calf.label>bò yak non</Yak.lifeStages.yak_calf.label>
   <!-- EN: yak calves -->

@@ -16,9 +16,9 @@
   <AnimalLife_Increased.description>Động vật ở đây phong phú hơn bình thường.</AnimalLife_Increased.description>
 
   <!-- EN: archean trees -->
-  <ArcheanTrees.label>cây archean</ArcheanTrees.label>
+  <ArcheanTrees.label>cây cổ sinh Archean</ArcheanTrees.label>
   <!-- EN: This area contains ancient archean trees. These trees host a special microbial community in their roots which converts nearby terrain into rich soil. Their delicate root system makes it impossible to replant them. -->
-  <ArcheanTrees.description>Khu vực này có những cây Archean cổ đại. Bộ rễ của chúng chứa một quần thể vi sinh vật đặc biệt có khả năng chuyển hóa địa hình xung quanh thành đất màu mỡ. Hệ rễ mỏng manh khiến việc đào bứng đem trồng lại chúng là bất khả thi.</ArcheanTrees.description>
+  <ArcheanTrees.description>Khu vực này có những cây cổ sinh Archean. Bộ rễ của chúng chứa một quần thể vi sinh vật đặc biệt có khả năng chuyển hóa địa hình xung quanh thành đất màu mỡ. Hệ rễ mỏng manh khiến việc đào bứng đem trồng lại chúng là bất khả thi.</ArcheanTrees.description>
 
   <!-- EN: dry ground -->
   <DryGround.label>nền đất khô ráo</DryGround.label>

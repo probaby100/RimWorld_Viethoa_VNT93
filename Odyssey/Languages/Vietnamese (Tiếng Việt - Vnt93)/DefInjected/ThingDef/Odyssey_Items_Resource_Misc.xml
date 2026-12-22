@@ -13,6 +13,6 @@
   <!-- EN: shuttle engine -->
   <ShuttleEngine.label>động cơ tàu con thoi</ShuttleEngine.label>
   <!-- EN: An engine capable of powering a small shuttle. Shuttle engines can only be manufactured in large specialized factories, making them rare on the rim. -->
-  <ShuttleEngine.description>Một động cơ có khả năng cung cấp lực đẩy cho một chiếc tàu con thoi cỡ nhỏ. Động cơ tàu con thoi chỉ có thể được sản xuất tại các nhà máy chuyên dụng quy mô lớn, khiến chúng trở nên hiếm có ở vùng biên giới.</ShuttleEngine.description>
+  <ShuttleEngine.description>Một động cơ có khả năng cung cấp lực đẩy cho một chiếc tàu con thoi cỡ nhỏ. Động cơ tàu con thoi chỉ có thể được sản xuất tại các nhà máy chuyên dụng quy mô lớn, khiến chúng trở nên hiếm có ở vùng rìa.</ShuttleEngine.description>
   
 </LanguageData>

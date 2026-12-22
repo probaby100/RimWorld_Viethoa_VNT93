@@ -3,12 +3,12 @@
 <!-- EN: Interact with anomalous entities. -->
   <DarkStudy.description>Tương tác với các thực thể dị thường.</DarkStudy.description>
   <!-- EN: studying -->
-  <DarkStudy.gerundLabel>nghiên cứu</DarkStudy.gerundLabel>
+  <DarkStudy.gerundLabel>nghiên cứu dị thường</DarkStudy.gerundLabel>
   <!-- EN: dark study -->
   <DarkStudy.labelShort>dị thường</DarkStudy.labelShort>
   <!-- EN: Studier -->
-  <DarkStudy.pawnLabel>Người nghiên cứu</DarkStudy.pawnLabel>
+  <DarkStudy.pawnLabel>Người nghiên cứu dị thường</DarkStudy.pawnLabel>
   <!-- EN: Study at -->
-  <DarkStudy.verb>Nghiên cứu tại</DarkStudy.verb>
+  <DarkStudy.verb>Nghiên cứu dị thường tại</DarkStudy.verb>
   
 </LanguageData>

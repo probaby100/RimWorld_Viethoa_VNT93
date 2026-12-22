@@ -11,7 +11,7 @@
   <!-- EN: acri -->
   <AcidSpray.symbolPack.prefixSymbols.2.symbol>hăng nồng</AcidSpray.symbolPack.prefixSymbols.2.symbol>
   <!-- EN: oxo -->
-  <AcidSpray.symbolPack.prefixSymbols.3.symbol>ô-xy</AcidSpray.symbolPack.prefixSymbols.3.symbol>
+  <AcidSpray.symbolPack.prefixSymbols.3.symbol>oxy</AcidSpray.symbolPack.prefixSymbols.3.symbol>
   <!-- EN: sprayer -->
   <AcidSpray.symbolPack.suffixSymbols.0.symbol>kẻ phun</AcidSpray.symbolPack.suffixSymbols.0.symbol>
   <!-- EN: spitter -->
@@ -170,8 +170,8 @@
   <!-- EN: gene implanter -->
   <XenogermReimplanter.label>cấy ghép gen</XenogermReimplanter.label>
   <!-- EN: Carriers of this gene can implant a copy of their xenogerm into another person through a somewhat gross-looking injector organ. Their own genetic material will then regrow very slowly. If they implant while their genes are regrowing, they will die. Germline genes will be unaffected. -->
-  <XenogermReimplanter.description>Người mang gen này có thể cấy ghép một bản sao phôi gen cấy ghép của mình vào cơ thể người khác thông qua một cơ quan tiêm trông khá ghê rợn. Vật chất di truyền của chính họ sau đó sẽ tái tạo lại rất chậm. Nếu họ tiến hành cấy ghép trong lúc gen vẫn đang tái tạo, họ sẽ chết. Các gen nội sinh dòng mầm sẽ không bị ảnh hưởng.</XenogermReimplanter.description>
+  <XenogermReimplanter.description>Người mang gen này có thể cấy ghép một bản sao phôi gen của mình vào cơ thể người khác thông qua một cơ quan tiêm trông khá ghê rợn. Vật chất di truyền của chính họ sau đó sẽ tái tạo lại rất chậm. Nếu họ tiến hành cấy ghép trong lúc gen vẫn đang tái tạo, họ sẽ chết. Các gen nội sinh dòng mầm sẽ không bị ảnh hưởng.</XenogermReimplanter.description>
   <!-- EN: reimplanter -->
-  <XenogermReimplanter.labelShortAdj>người tái cấy gen</XenogermReimplanter.labelShortAdj>
+  <XenogermReimplanter.labelShortAdj>tái cấy gen</XenogermReimplanter.labelShortAdj>
   
 </LanguageData>

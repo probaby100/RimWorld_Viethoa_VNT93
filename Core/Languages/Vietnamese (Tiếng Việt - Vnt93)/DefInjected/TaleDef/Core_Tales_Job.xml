@@ -60,7 +60,7 @@
     <li>tale_noun->cảnh [PAWN_nameDef] nô đùa trong tuyết</li>
     <li>image->[PAWN_nameFull] đang nặn một quả cầu tuyết, [circumstance_group]</li>
     <li>image->[PAWN_nameFull] đang lăn một quả cầu tuyết khổng lồ trên mặt đất, [circumstance_group]</li>
-    <li>image->[PAWN_nameFull] đang xếp những củ [Vegetable] thành khuôn mặt người thô sơ, [circumstance_group]</li>
+    <li>image->[PAWN_nameFull] đang xếp các loại rau củ như [Vegetable] thành khuôn mặt người thô sơ, [circumstance_group]</li>
     <li>image->[PAWN_nameFull] đang nằm dài trên nền tuyết, [circumstance_group]</li>
     <li>circumstance_phrase->trong lúc khoác lên mình [Quantity_adjphrase] lớp áo khoác chống rét</li>
     <li>circumstance_phrase->trong lúc bị che khuất giữa cơn bão tuyết nhẹ</li>

@@ -10,7 +10,7 @@
   <!-- EN: ancient reactor -->
   <AncientReactor.label>lò phản ứng cổ đại</AncientReactor.label>
   <!-- EN: An ancient reactor is hidden within nearby ruins. The reactor is cracked and leaking toxic fallout over the whole region. Locate and disable the reactor to obtain a gravcore and stop the fallout. -->
-  <AncientReactor.description>Một lò phản ứng cổ đại đang ẩn giấu trong tàn tích gần đây. Lò phản ứng này đã bị nứt và đang rò rỉ bụi phóng xạ độc phủ khắp cả khu vực. Hãy xác định vị trí và vô hiệu hóa lò phản ứng để thu được một lõi phản trọng lực và chấm dứt bụi phóng xạ.</AncientReactor.description>
+  <AncientReactor.description>Một lò phản ứng cổ đại đang ẩn giấu trong tàn tích gần đó. Lò phản ứng này đã bị nứt và đang rò rỉ bụi phóng xạ độc phủ khắp cả khu vực. Hãy xác định vị trí và vô hiệu hóa lò phản ứng để thu được một lõi phản trọng lực và chấm dứt bụi phóng xạ.</AncientReactor.description>
   <!-- EN: Contains: Gravcore -->
   <AncientReactor.mainPartAllThreatsLabel>Chứa: Lõi phản trọng lực</AncientReactor.mainPartAllThreatsLabel>
   
@@ -43,9 +43,9 @@
   <InsectLair.mainPartAllThreatsLabel>Chứa: Lõi phản trọng lực</InsectLair.mainPartAllThreatsLabel>
   
   <!-- EN: mechanoid relay -->
-  <MechanoidRelay.label>bộ tiếp sóng cơ giới</MechanoidRelay.label>
+  <MechanoidRelay.label>trạm tiếp sóng cơ giới</MechanoidRelay.label>
   <!-- EN: The gravcore energy signature is coming from a mechanoid communication relay here. Disassemble it to acquire the gravcore. -->
-  <MechanoidRelay.description>Tín hiệu năng lượng của lõi phản trọng lực đang phát ra từ một bộ tiếp sóng liên lạc cơ giới tại đây. Hãy tháo dỡ nó để thu được lõi phản trọng lực.</MechanoidRelay.description>
+  <MechanoidRelay.description>Tín hiệu năng lượng của lõi phản trọng lực đang phát ra từ một trạm tiếp sóng liên lạc cơ giới tại đây. Hãy tháo dỡ nó để thu được lõi phản trọng lực.</MechanoidRelay.description>
   <!-- EN: Contains: Gravcore -->
   <MechanoidRelay.mainPartAllThreatsLabel>Chứa: Lõi phản trọng lực</MechanoidRelay.mainPartAllThreatsLabel>
   

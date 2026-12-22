@@ -1,6 +1,5 @@
-// Kho từ: Danh từ đặc điểm địa hình
 đồng bằng
-vùng bình nguyên
+bình nguyên bao la
 đồng cỏ
 cao nguyên
 thảo nguyên

@@ -21,7 +21,7 @@
   <MeleeWeapon_CooldownMultiplier.description>Hệ số nhân lên độ trễ tấn công đối với vũ khí làm từ vật liệu này.</MeleeWeapon_CooldownMultiplier.description>
   
   <!-- EN: melee damage multiplier -->
-  <MeleeWeapon_DamageMultiplier.label>hệ số sát thương cận chiến</MeleeWeapon_DamageMultiplier.label>
+  <MeleeWeapon_DamageMultiplier.label>bội số sát thương cận chiến</MeleeWeapon_DamageMultiplier.label>
   <!-- EN: A damage multiplier applied to melee combat. -->
   <MeleeWeapon_DamageMultiplier.description>Hệ số nhân sát thương áp dụng cho cận chiến.</MeleeWeapon_DamageMultiplier.description>
   

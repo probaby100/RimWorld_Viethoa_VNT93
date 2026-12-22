@@ -514,7 +514,7 @@
   <!-- EN: Must be loaded first. -->
   <CommandLaunchGroupFailNotLoaded>Phải chất hàng lên trước.</CommandLaunchGroupFailNotLoaded>
   <!-- EN: Some transport pods in this loading group are not connected to a fueling port. -->
-  <CommandLaunchGroupFailNotConnectedToFuelingPort>Một số kén vận tải phóng đi trong nhóm chất hàng này chưa được kết nối tới cổng tiếp nhiên liệu.</CommandLaunchGroupFailNotConnectedToFuelingPort>
+  <CommandLaunchGroupFailNotConnectedToFuelingPort>Một số kén vận tải trong nhóm chất hàng này chưa được kết nối tới cổng tiếp nhiên liệu.</CommandLaunchGroupFailNotConnectedToFuelingPort>
   <!-- EN: Roof blocking launch. -->
   <CommandLaunchGroupFailUnderRoof>Mái che đang cản trở việc phóng.</CommandLaunchGroupFailUnderRoof>
   <!-- EN: Not enough fuel to launch. -->
@@ -532,7 +532,7 @@
   <!-- EN: Defines the selected transporter(s) as a launch group. Opens the loading dialog so you can decide who and what should be loaded inside. -->
   <CommandLoadTransporterDesc>Xác định các phương tiện vận tải được chọn thành một nhóm phóng. Mở hộp thoại chất hàng để bạn quyết định đưa ai và vật phẩm nào lên khoang.</CommandLoadTransporterDesc>
   <!-- EN: The transport pod is not connected to a fueling port. -->
-  <CommandLoadTransporterFailNotConnectedToFuelingPort>Kén vận tải phóng đi chưa được kết nối tới cổng tiếp nhiên liệu.</CommandLoadTransporterFailNotConnectedToFuelingPort>
+  <CommandLoadTransporterFailNotConnectedToFuelingPort>Kén vận tải chưa được kết nối tới cổng tiếp nhiên liệu.</CommandLoadTransporterFailNotConnectedToFuelingPort>
   <!-- EN: The pod launcher has no fuel. -->
   <CommandLoadTransporterFailNoFuel>Bệ phóng kén vận tải không có nhiên liệu.</CommandLoadTransporterFailNoFuel>
   
@@ -558,19 +558,19 @@
   <!-- EN: Select previous in launch group -->
   <CommandSelectPreviousTransporter>Chọn khoang trước trong nhóm phóng</CommandSelectPreviousTransporter>
   <!-- EN: Select previous transport pod in this launch group. -->
-  <CommandSelectPreviousTransporterDesc>Chọn kén vận tải phóng đi trước đó trong nhóm phóng này.</CommandSelectPreviousTransporterDesc>
+  <CommandSelectPreviousTransporterDesc>Chọn kén vận tải trước đó trong nhóm phóng này.</CommandSelectPreviousTransporterDesc>
   
   <!-- Select all transporters -->
   <!-- EN: Select launch group -->
   <CommandSelectAllTransporters>Chọn cả nhóm phóng</CommandSelectAllTransporters>
   <!-- EN: Select all transport pods in this launch group. -->
-  <CommandSelectAllTransportersDesc>Chọn toàn bộ kén vận tải phóng đi trong nhóm phóng này.</CommandSelectAllTransportersDesc>
+  <CommandSelectAllTransportersDesc>Chọn toàn bộ kén vận tải trong nhóm phóng này.</CommandSelectAllTransportersDesc>
   
   <!-- Select next transporter -->
   <!-- EN: Select next in launch group -->
   <CommandSelectNextTransporter>Chọn khoang tiếp theo trong nhóm phóng</CommandSelectNextTransporter>
   <!-- EN: Select next transport pod in this launch group. -->
-  <CommandSelectNextTransporterDesc>Chọn kén vận tải phóng đi tiếp theo trong nhóm phóng này.</CommandSelectNextTransporterDesc>
+  <CommandSelectNextTransporterDesc>Chọn kén vận tải tiếp theo trong nhóm phóng này.</CommandSelectNextTransporterDesc>
   
   <!-- Vent -->
   <!-- EN: Designate open/close -->
@@ -749,9 +749,9 @@
 
   <!-- Auto-build pod -->
   <!-- EN: Auto build transport pod -->
-  <AutoBuildTransportPod>Tự động xây kén vận tải phóng đi</AutoBuildTransportPod>
+  <AutoBuildTransportPod>Tự động xây kén vận tải</AutoBuildTransportPod>
   <!-- EN: If on, your colonists will automatically build a new transport pod when possible. -->
-  <AutoBuildTransportPodDesc>Nếu bật, dân thuộc địa của bạn sẽ tự động xây một kén vận tải phóng đi mới khi có thể.</AutoBuildTransportPodDesc>
+  <AutoBuildTransportPodDesc>Nếu bật, dân thuộc địa của bạn sẽ tự động xây một kén vận tải mới khi có thể.</AutoBuildTransportPodDesc>
   
   <!-- Hacking gizmo -->
   <!-- EN: Hack... -->

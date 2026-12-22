@@ -1,4 +1,3 @@
-// Kho từ: Danh từ vật thể tự nhiên
 // Chỉ dùng các vật thể tự nhiên cỡ nhỏ, không dùng địa hình lớn
 // Bao gồm động vật, thực vật và khoáng vật
 khối đá

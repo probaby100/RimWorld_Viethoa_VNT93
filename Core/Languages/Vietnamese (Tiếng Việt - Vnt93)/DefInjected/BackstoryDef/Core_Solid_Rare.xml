@@ -22,7 +22,7 @@
   <FeyCustomAdulthood.titleShort>quản trò</FeyCustomAdulthood.titleShort>
   
   <!-- EN: Growing up sheltered in an urbworld archology, [PAWN_nameDef] distracted [PAWN_objective]self by playing wargames and painting miniatures. While [PAWN_pronoun] was never very good at the game itself, it helped to connect [PAWN_objective] with others. -->
-  <FeyCustomChildhood.description>Lớn lên trong sự bao bọc ở một khu phức hợp sinh thái trên thế giới đô thị đặc, [PAWN_nameDef] tự khuây khỏa bản thân [PAWN_objective] bằng cách chơi trò mô phỏng chiến trận và sơn mô hình thu nhỏ. Dù [PAWN_pronoun] chưa bao giờ thực sự giỏi ở trò chơi đó, nhưng nó đã giúp kết nối [PAWN_objective] với mọi người.</FeyCustomChildhood.description>
+  <FeyCustomChildhood.description>Lớn lên trong sự bao bọc ở một khu phức hợp sinh thái trên thế giới đô thị đặc, [PAWN_nameDef] tìm đến những trò mô phỏng chiến trận và sơn mô hình thu nhỏ để giúp [PAWN_objective] khuây khỏa. Dù [PAWN_pronoun] chưa bao giờ thực sự giỏi ở trò chơi đó, nhưng nó đã giúp kết nối [PAWN_objective] với mọi người.</FeyCustomChildhood.description>
   <!-- EN: wargame fanatic -->
   <FeyCustomChildhood.title>người cuồng chiến trận mô hình</FeyCustomChildhood.title>
   <!-- EN: wargame fanatic -->
@@ -33,7 +33,7 @@
   <!-- EN: game developer -->
   <JoeCustomAdulthood.title>nhà phát triển trò chơi</JoeCustomAdulthood.title>
   <!-- EN: game dev -->
-  <JoeCustomAdulthood.titleShort>phát triển trò chơi</JoeCustomAdulthood.titleShort>
+  <JoeCustomAdulthood.titleShort>nhà làm trò chơi</JoeCustomAdulthood.titleShort>
   
   <!-- EN: [PAWN_nameDef] was born into a family of musicians. When hard times came, [PAWN_pronoun] was forced to play the drum in a traveling band. -->
   <JoeCustomChildhood.description>[PAWN_nameDef] sinh ra trong một gia đình nhạc sĩ. Khi thời buổi khó khăn ập đến, [PAWN_pronoun] bị buộc phải đánh trống trong một ban nhạc lưu diễn.</JoeCustomChildhood.description>
@@ -47,7 +47,7 @@
   <!-- EN: simulation developer -->
   <LiamCustomAdulthood.title>nhà phát triển mô phỏng</LiamCustomAdulthood.title>
   <!-- EN: sim dev -->
-  <LiamCustomAdulthood.titleShort>phát triển mô phỏng</LiamCustomAdulthood.titleShort>
+  <LiamCustomAdulthood.titleShort>nhà làm mô phỏng</LiamCustomAdulthood.titleShort>
   
   <!-- EN: Born and raised on a glitterworld, [PAWN_nameDef] was obsessed with simulation software. [PAWN_pronoun] spent far too much time plugged in. -->
   <LiamCustomChildhood.description>Sinh ra và lớn lên trên một thế giới hào nhoáng, [PAWN_nameDef] bị ám ảnh bởi phần mềm mô phỏng. [PAWN_pronoun] dành quá nhiều thời gian kết nối chìm đắm vào trong đó.</LiamCustomChildhood.description>
@@ -57,11 +57,11 @@
   <LiamCustomChildhood.titleShort>nghiện mô phỏng</LiamCustomChildhood.titleShort>
   
   <!-- EN: After being laid off by an interplanetary megacorp, [PAWN_nameDef] spent several years disillusioned and fighting alcohol addiction.\n\n[PAWN_pronoun] ended up busking aboard a space freighter, playing a beaten-up guitar and entertaining the crew with blues and folk songs from the distant past. -->
-  <MateCustomAdulthood.description>Sau khi bị một siêu tập đoàn liên hành tinh sa thải, [PAWN_nameDef] trải qua nhiều năm vỡ mộng và vật lộn với chứng nghiện rượu.\n\nCuối cùng, [PAWN_pronoun] đi hát rong trên một con tàu chở hàng vũ trụ, gảy cây đàn ghi-ta tả tơi để mua vui cho thủy thủ đoàn bằng những khúc nhạc blu và dân ca từ quá khứ xa xôi.</MateCustomAdulthood.description>
+  <MateCustomAdulthood.description>Sau khi bị một siêu tập đoàn liên hành tinh sa thải, [PAWN_nameDef] trải qua nhiều năm vỡ mộng và vật lộn với chứng nghiện rượu.\n\nCuối cùng, [PAWN_pronoun] đi hát rong trên một con tàu chở hàng vũ trụ, gảy cây đàn ghi-ta tả tơi để mua vui cho thủy thủ đoàn bằng những khúc nhạc blues và dân ca từ quá khứ xa xôi.</MateCustomAdulthood.description>
   <!-- EN: busker -->
   <MateCustomAdulthood.title>nghệ sĩ hát rong</MateCustomAdulthood.title>
   <!-- EN: busker -->
-  <MateCustomAdulthood.titleShort>hát rong</MateCustomAdulthood.titleShort>
+  <MateCustomAdulthood.titleShort>nghệ sĩ hát rong</MateCustomAdulthood.titleShort>
   
   <!-- EN: [PAWN_nameDef] spent most of [PAWN_possessive] childhood dreaming of becoming a famous artist who could impress people with [PAWN_possessive] creations. -->
   <MateCustomChildhood.description>[PAWN_nameDef] dành phần lớn tuổi thơ [PAWN_possessive] mơ ước trở thành một nghệ sĩ lừng danh có thể khiến mọi người thán phục trước những sáng tác [PAWN_possessive].</MateCustomChildhood.description>
@@ -103,7 +103,7 @@
   <!-- EN: game developer -->
   <TynanCustomAdulthood.title>nhà phát triển trò chơi</TynanCustomAdulthood.title>
   <!-- EN: game dev -->
-  <TynanCustomAdulthood.titleShort>phát triển trò chơi</TynanCustomAdulthood.titleShort>
+  <TynanCustomAdulthood.titleShort>nhà làm trò chơi</TynanCustomAdulthood.titleShort>
   
   <!-- EN: [PAWN_nameDef] spent his childhood selling knockoff cigarettes to 15-year-olds. The cigarettes were often full of grass clippings. -->
   <TynanCustomChildhood.description>[PAWN_nameDef] trải qua tuổi thơ của mình bằng nghề bán thuốc lá nhái cho đám thiếu niên 15 tuổi. Những điếu thuốc ấy thường nhồi đầy vụn cỏ cắt.</TynanCustomChildhood.description>

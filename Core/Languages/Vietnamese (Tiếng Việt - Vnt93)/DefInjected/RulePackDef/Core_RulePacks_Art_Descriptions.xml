@@ -230,7 +230,7 @@
     <li>artextra_clause->gương mặt [emotional_expression] của một [PersonJob] [pawn_adj] dõi theo tất cả</li>
     <li>artextra_clause->một [PersonJob] [pawn_adj] vừa [emotional_expression] vừa dõi theo tất cả</li>
     <li>artextra_clause->đầu của một [PersonJob] [pawn_adj] dõi theo tất cả</li>
-    <li>artextra_clause->toàn bộ bức hình hiện lên từ sự sắp đặt tỉ mỉ các [subimageplural]</li>
+    <li>artextra_clause->toàn bộ bức hình hiện lên từ sự sắp đặt tỉ mỉ của [subimageplural]</li>
     <li>subimageany->[subimagesingle]</li>
     <li>subimageany->[subimageplural]</li>
     <li>subimagesingle(p=4)->một [Character]</li>

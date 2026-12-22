@@ -81,19 +81,19 @@
   <!-- EN: How many times I have been medically operated on. -->
   <OperationsReceived.description>Số lần tôi đã trải qua phẫu thuật y tế.</OperationsReceived.description>
 <!-- EN: enemies downed -->
-  <PawnsDowned.label>kẻ địch đánh gục</PawnsDowned.label>
+  <PawnsDowned.label>kẻ địch đã đánh gục</PawnsDowned.label>
   <!-- EN: The number of creatures I have downed. -->
   <PawnsDowned.description>Số lượng sinh vật mà tôi đã đánh gục.</PawnsDowned.description>
   <!-- EN: enemies downed (animals) -->
-  <PawnsDownedAnimals.label>kẻ địch đánh gục (động vật)</PawnsDownedAnimals.label>
+  <PawnsDownedAnimals.label>kẻ địch đã đánh gục (động vật)</PawnsDownedAnimals.label>
   <!-- EN: The number of animals I have downed, whether hunting or in combat. -->
   <PawnsDownedAnimals.description>Số lượng động vật mà tôi đã đánh gục, dù là khi đi săn hay trong chiến đấu.</PawnsDownedAnimals.description>
   <!-- EN: enemies downed (humanlikes) -->
-  <PawnsDownedHumanlikes.label>kẻ địch đánh gục (chủng người)</PawnsDownedHumanlikes.label>
+  <PawnsDownedHumanlikes.label>kẻ địch đã đánh gục (chủng người)</PawnsDownedHumanlikes.label>
   <!-- EN: The number of humanlike creatures I have downed. -->
   <PawnsDownedHumanlikes.description>Số lượng sinh vật thuộc chủng người mà tôi đã đánh gục.</PawnsDownedHumanlikes.description>
   <!-- EN: enemies downed (mechanoids) -->
-  <PawnsDownedMechanoids.label>kẻ địch đánh gục (cơ giới)</PawnsDownedMechanoids.label>
+  <PawnsDownedMechanoids.label>kẻ địch đã đánh gục (cơ giới)</PawnsDownedMechanoids.label>
   <!-- EN: The number of mechanoids I have downed. -->
   <PawnsDownedMechanoids.description>Số lượng robot cơ giới mà tôi đã đánh gục.</PawnsDownedMechanoids.description>
   <!-- EN: people captured -->

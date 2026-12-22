@@ -76,9 +76,9 @@
     <li>flavortext_consequence(p=0.2)->throwing [RECIPIENT_objective] off balance</li>
   -->
   <Combat_MeleeDamageIncludes.rulePack.rulesStrings>
-    <li>result(p=1)->[damaged_present] vào [targetlist] [RECIPIENT_possessive]</li>
-    <li>result(p=0.2)->[damaged_present] vào [targetlist] [RECIPIENT_possessive] và [flavortext_consequence]</li>
-    <li>result(p=0.1)->[damaged_present] [strikeAdv] vào [targetlist] [RECIPIENT_possessive]</li>
+    <li>result(p=1)->[damaged_present] [targetlist] [RECIPIENT_possessive]</li>
+    <li>result(p=0.2)->[damaged_present] [targetlist] [RECIPIENT_possessive] và [flavortext_consequence]</li>
+    <li>result(p=0.1)->[damaged_present] [targetlist] [RECIPIENT_possessive], [strikeAdv]</li>
     <li>strikeAdv->đầy đau đớn</li>
     <li>strikeAdv->đầy kinh hoàng</li>
     <li>strikeAdv->đầy man rợ</li>
@@ -173,7 +173,7 @@
     <li>targetlist(recipient_part_count==3)->[recipient_part0_label], [recipient_part1_label] và [recipient_part2_label]</li>
     <li>targetlist->[recipient_part0_label], [recipient_part1_label], [recipient_part2_label] và [recipient_part3_label]</li>
     <li>damaged_present(deflected!=True)->đánh trọng thương</li>
-    <li>damaged_present(deflected!=True)->gây thương tích</li>
+    <li>damaged_present(deflected!=True)->làm bị thương</li>
     <li>destroyed(p=0.5)->đã hủy diệt</li>
     <li>destroyed(p=0.5)->đã nghiền nát</li>
     <li>destroyed(p=0.5)->đã phá tan tành</li>

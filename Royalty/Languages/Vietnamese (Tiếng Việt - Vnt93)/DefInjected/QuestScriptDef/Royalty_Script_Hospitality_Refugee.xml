@@ -84,7 +84,7 @@
     <li>lodgerDiedLeaveMapLetterLabel->[lodgersLabel] qua đời: Rời đi</li>
     <li>lodgerDiedLeaveMapLetterText->[letterIntroDeath]\n\n[decidedToLeave]</li>
     <li>lodgersAllDiedLetterLabel->Nhiệm vụ thất bại</li>
-    <li>lodgersAllDiedLetterText->{SUBJECT_definite}, người [faction_pawnSingular] tuyệt vọng[lastOrNot] [whoAskedToStay], đã qua đời.\n\n[questOver]</li>
+    <li>lodgersAllDiedLetterText->{SUBJECT_definite}, [faction_pawnSingular] tuyệt vọng[lastOrNot] [whoAskedToStay], đã qua đời.\n\n[questOver]</li>
     <li>letterIntroArrested->Bạn đã bắt giữ {SUBJECT_definite}, [oneOfThe].</li>
     <li>lodgerArrestedMemoryThoughtLetterLabel->[lodgersLabel] bị bắt giữ: Tức giận</li>
     <li>lodgerArrestedMemoryThoughtLetterText->[letterIntroArrested]\n\n[appalledButNoAction]</li>
@@ -93,7 +93,7 @@
     <li>lodgerArrestedLeaveMapLetterLabel->[lodgersLabel] bị bắt giữ: Rời đi</li>
     <li>lodgerArrestedLeaveMapLetterText->[letterIntroArrested]\n\n[decidedToLeave]</li>
     <li>lodgersAllArrestedLetterLabel->Nhiệm vụ thất bại</li>
-    <li>lodgersAllArrestedLetterText->Bạn đã bắt giữ {SUBJECT_definite}, người [faction_pawnSingular] tuyệt vọng[lastOrNot] [whoAskedToStay].\n\n[questOver]</li>
+    <li>lodgersAllArrestedLetterText->Bạn đã bắt giữ {SUBJECT_definite}, [faction_pawnSingular] tuyệt vọng[lastOrNot] [whoAskedToStay].\n\n[questOver]</li>
     <li>letterIntroLeftBehind->{SUBJECT_definite}, [oneOfThe], đã bị bỏ lại.</li>
     <li>lodgerLeftBehindMemoryThoughtLetterLabel->[lodgersLabel] bị bỏ lại: Tức giận</li>
     <li>lodgerLeftBehindMemoryThoughtLetterText->[letterIntroLeftBehind]\n\n[appalledButNoAction]</li>
@@ -126,7 +126,7 @@
   -->
   <Hospitality_Refugee.questDescriptionAndNameRules.rulesStrings>
     <li>lodgersLabel->người tị nạn</li>
-    <li>lodgersLabelPlural->những người tị nạn</li>
+    <li>lodgersLabelPlural->người tị nạn</li>
   </Hospitality_Refugee.questDescriptionAndNameRules.rulesStrings>
   <!-- EN:
     <li>offer(lodgerCount==1)->offers</li>
@@ -177,7 +177,7 @@
     <li>lodgersPossessive(lodgerCount==1)->[asker_possessive]</li>
     <li>lodgersPossessive(lodgerCount>=2)->của họ</li>
     <li>lodgersSingularOrPluralDef(lodgerCount==1)->[asker_nameDef]</li>
-    <li>lodgersSingularOrPluralDef(lodgerCount>=2)->[lodgersLabelPlural]</li>
+    <li>lodgersSingularOrPluralDef(lodgerCount>=2)->những [lodgersLabelPlural]</li>
     <li>questDescription->[approachInfo] [claimInfo] [asker_nameDef] khẩn cầu bạn cho phép lưu lại [map_definite] trong [questDurationTicks_duration] để [lodgersPronoun] có thể nghỉ ngơi và tập hợp lại.\n\nĐổi lại, [lodgersPronoun] [offer] sẽ làm việc và chiến đấu miễn phí trong suốt khoảng thời gian đó.\n\n[joinInfo] [lodgersPronoun] cũng có thể hậu tạ bạn sau này vì đã giúp đỡ [lodgersObjective] - nhưng không có cách nào biết được ý định thật sự [lodgersPossessive].\n\n[travelerInfo] không thuộc bất kỳ phe phái nào. Nếu muốn, bạn có thể chọn giết, bắt giữ, bán hoặc lấy nội tạng của [lodgersObjective] mà không phải chịu bất kỳ hậu quả ngoại giao nào.</li>
     <li>approachInfo(lodgerCount==1)->Một [faction_pawnSingular] tuyệt vọng tên [asker_nameDef] đang tiến tới.</li>
     <li>approachInfo(lodgerCount==2)->[asker_nameDef] và một [faction_pawnSingular] tuyệt vọng khác đang tiến tới.</li>
@@ -199,7 +199,7 @@
     <li>claimInfo(lodgerCount>=2)->Họ kể rằng mình bị trục xuất khỏi thị trấn do bất đồng về đạo đức.</li>
     <li>joinInfo(lodgerCount==1)->Nếu bạn làm [asker_objective] hài lòng, [asker_pronoun] có thể ngỏ lời gia nhập cùng bạn.</li>
     <li>joinInfo(lodgerCount>=2)->Nếu bạn làm họ hài lòng, một số người trong họ có thể ngỏ lời gia nhập cùng bạn.</li>
-    <li>travelerInfo(lodgerCount==1)->Người [faction_pawnSingular] này</li>
+    <li>travelerInfo(lodgerCount==1)->[faction_pawnSingular] này</li>
     <li>travelerInfo(lodgerCount>=2)->Những [faction_pawnsPlural] này</li>
   </Hospitality_Refugee.questDescriptionRules.rulesStrings>
 <!-- EN:
@@ -293,7 +293,7 @@
     <li>betrayalOfferFailedLetterText->[factionOpponent_nameDef] đã biết rằng một trong các thành viên của [faction_name] không còn ở [map_definite] nữa. [factionOpponent_nameDef] muốn tất cả thành viên của [faction_name] phải chết nên đã rút lại lời đề nghị [factionOpponent_possessive].</li>
     <li>otherLodgers(lodgerCount==1)-></li>
     <li>otherLodgers(lodgerCount==2)-> cùng một [lodgersLabel] khác</li>
-    <li>otherLodgers(lodgerCount>=3)-> cùng [lodgersLabelPlural]</li>
+    <li>otherLodgers(lodgerCount>=3)-> cùng vài [lodgersLabelPlural]</li>
     <li>otherMembers(lodgerCount==1)-></li>
     <li>otherMembers(lodgerCount>=2)-> cùng toàn bộ thành viên khác của [faction_name]</li>
     <li>questOver->Nhiệm vụ '[resolvedQuestName]' đã kết thúc.</li>
@@ -304,7 +304,7 @@
   -->
   <RefugeeBetrayal.questDescriptionAndNameRules.rulesStrings>
     <li>lodgersLabel->người tị nạn</li>
-    <li>lodgersLabelPlural->những người tị nạn</li>
+    <li>lodgersLabelPlural->người tị nạn</li>
   </RefugeeBetrayal.questDescriptionAndNameRules.rulesStrings>
   <!-- EN:
     <li>questDescription->[factionOpponent_nameDef], a [factionOpponent_faction_pawnSingular] of [factionOpponent_faction_name], has learned that [asker_nameDef] [otherLodgers] [areIs] being hosted at [map_definite]. [factionOpponent_pronoun] is enemies with [asker_nameDef] and wants to see [asker_objective] dead.\n\n[factionOpponent_pronoun] will send you the following reward if you kill all members of [faction_name] (total value [betrayalRewardMarketValue_money]):\n\n[betrayalRewards]</li>
@@ -324,7 +324,7 @@
     <li>lodgersLabelSingularOrPlural(lodgerCount>=2)->[lodgersLabelPlural]</li>
     <li>otherLodgers(lodgerCount==1)-></li>
     <li>otherLodgers(lodgerCount==2)-> cùng một [lodgersLabel] khác</li>
-    <li>otherLodgers(lodgerCount>=3)-> cùng [lodgersLabelPlural]</li>
+    <li>otherLodgers(lodgerCount>=3)-> cùng vài [lodgersLabelPlural]</li>
     <li>otherMembers(lodgerCount==1)-></li>
     <li>otherMembers(lodgerCount>=2)-> cùng toàn bộ thành viên khác của [faction_name]</li>
     <li>areIs(lodgerCount==1)->đang</li>

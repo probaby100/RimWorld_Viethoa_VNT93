@@ -46,7 +46,7 @@
   <!-- EN: Obelisk study complete -->
   <WarpedObelisk_Duplicator.comps.CompStudyUnlocks.studyNotes.2.label>Hoàn thành nghiên cứu trụ tâm linh</WarpedObelisk_Duplicator.comps.CompStudyUnlocks.studyNotes.2.label>
   <!-- EN: {PAWN_nameDef} has completed {PAWN_possessive} investigation of the corrupted obelisk. {PAWN_pronoun} has discovered a method for safely deactivating the obelisk using shards of archotechnology.\n\nYou can no longer study the obelisk after deactivating it. -->
-  <WarpedObelisk_Duplicator.comps.CompStudyUnlocks.studyNotes.2.text>{PAWN_nameDef} đã hoàn tất cuộc điều tra {PAWN_possessive} về trụ tâm linh tha hóa. {PAWN_pronoun} đã tìm ra phương pháp vô hiệu hóa an toàn khối trụ tâm linh bằng các mảnh vỡ công nghệ Archotech.\n\nBạn không thể tiếp tục nghiên cứu trụ tâm linh sau khi đã vô hiệu hóa nó.</WarpedObelisk_Duplicator.comps.CompStudyUnlocks.studyNotes.2.text>
+  <WarpedObelisk_Duplicator.comps.CompStudyUnlocks.studyNotes.2.text>{PAWN_nameDef} đã hoàn tất cuộc điều tra {PAWN_possessive} về trụ tâm linh tha hóa. {PAWN_pronoun} đã tìm ra phương pháp vô hiệu hóa an toàn khối trụ tâm linh bằng các mảnh vỡ hắc ám Archotech.\n\nBạn không thể tiếp tục nghiên cứu trụ tâm linh sau khi đã vô hiệu hóa nó.</WarpedObelisk_Duplicator.comps.CompStudyUnlocks.studyNotes.2.text>
   <!-- EN: Provoke the obelisk into duplicating a willing person. -->
   <WarpedObelisk_Duplicator.comps.CompObeliskTriggerInteractor.activateDescString>Kích thích trụ tâm linh nhân bản một người tự nguyện.</WarpedObelisk_Duplicator.comps.CompObeliskTriggerInteractor.activateDescString>
   <!-- EN: Duplicate... -->
@@ -64,7 +64,7 @@
   <!-- EN: Duplication cooldown -->
   <WarpedObelisk_Duplicator.comps.CompObeliskTriggerInteractor.onCooldownString>Hồi chiêu nhân bản</WarpedObelisk_Duplicator.comps.CompObeliskTriggerInteractor.onCooldownString>
   <!-- EN: Permanently and safely disable the corrupted obelisk. This will prevent it from activating, and from being studied further.\n\nRequires 2 shards. -->
-  <WarpedObelisk_Duplicator.comps.CompObeliskDeactivationInteractor.activateDescString>Vô hiệu hóa vĩnh viễn và an toàn trụ tâm linh tha hóa. Việc này sẽ ngăn nó tự kích hoạt và không thể nghiên cứu thêm được nữa.\n\nCần 2 mảnh vỡ.</WarpedObelisk_Duplicator.comps.CompObeliskDeactivationInteractor.activateDescString>
+  <WarpedObelisk_Duplicator.comps.CompObeliskDeactivationInteractor.activateDescString>Vô hiệu hóa vĩnh viễn và an toàn trụ tâm linh tha hóa. Việc này sẽ ngăn nó tự kích hoạt và không thể nghiên cứu thêm được nữa.\n\nCần 2 mảnh vỡ hắc ám.</WarpedObelisk_Duplicator.comps.CompObeliskDeactivationInteractor.activateDescString>
   <!-- EN: Deactivate... -->
   <WarpedObelisk_Duplicator.comps.CompObeliskDeactivationInteractor.activateLabelString>Vô hiệu hóa...</WarpedObelisk_Duplicator.comps.CompObeliskDeactivationInteractor.activateLabelString>
   <!-- EN: deactivating obelisk: {1}s -->
@@ -112,7 +112,7 @@
   <!-- EN: Obelisk study complete -->
   <WarpedObelisk_Mutator.comps.CompStudyUnlocks.studyNotes.2.label>Hoàn thành nghiên cứu trụ tâm linh</WarpedObelisk_Mutator.comps.CompStudyUnlocks.studyNotes.2.label>
   <!-- EN: {PAWN_nameDef} has completed {PAWN_possessive} investigation of the twisted obelisk. {PAWN_pronoun} has discovered a method for safely deactivating the obelisk using shards of archotechnology.\n\nYou can no longer study the obelisk after deactivating it. -->
-  <WarpedObelisk_Mutator.comps.CompStudyUnlocks.studyNotes.2.text>{PAWN_nameDef} đã hoàn tất cuộc điều tra {PAWN_possessive} về trụ tâm linh vặn xoắn. {PAWN_pronoun} đã tìm ra phương pháp vô hiệu hóa an toàn khối trụ tâm linh bằng các mảnh vỡ công nghệ Archotech.\n\nBạn không thể tiếp tục nghiên cứu trụ tâm linh sau khi đã vô hiệu hóa nó.</WarpedObelisk_Mutator.comps.CompStudyUnlocks.studyNotes.2.text>
+  <WarpedObelisk_Mutator.comps.CompStudyUnlocks.studyNotes.2.text>{PAWN_nameDef} đã hoàn tất cuộc điều tra {PAWN_possessive} về trụ tâm linh vặn xoắn. {PAWN_pronoun} đã tìm ra phương pháp vô hiệu hóa an toàn khối trụ tâm linh bằng các mảnh vỡ hắc ám Archotech.\n\nBạn không thể tiếp tục nghiên cứu trụ tâm linh sau khi đã vô hiệu hóa nó.</WarpedObelisk_Mutator.comps.CompStudyUnlocks.studyNotes.2.text>
   <!-- EN: Induce rapid cellular growth in a person causing them to grow a tentacle or fleshmass organ. -->
   <WarpedObelisk_Mutator.comps.CompObeliskTriggerInteractor.activateDescString>Kích thích sự phát triển tế bào nhanh chóng ở một người, khiến họ mọc ra xúc tu hoặc cơ quan khối thịt.</WarpedObelisk_Mutator.comps.CompObeliskTriggerInteractor.activateDescString>
   <!-- EN: Mutate... -->
@@ -132,7 +132,7 @@
   <!-- EN: Mutation cooldown -->
   <WarpedObelisk_Mutator.comps.CompObeliskTriggerInteractor.onCooldownString>Hồi chiêu biến dị</WarpedObelisk_Mutator.comps.CompObeliskTriggerInteractor.onCooldownString>
   <!-- EN: Permanently and safely disable the twisted obelisk. This will prevent it from activating and being studied further.\n\nRequires 2 shards. -->
-  <WarpedObelisk_Mutator.comps.CompObeliskDeactivationInteractor.activateDescString>Vô hiệu hóa vĩnh viễn và an toàn trụ tâm linh vặn xoắn. Việc này sẽ ngăn nó tự kích hoạt và không thể nghiên cứu thêm được nữa.\n\nCần 2 mảnh vỡ.</WarpedObelisk_Mutator.comps.CompObeliskDeactivationInteractor.activateDescString>
+  <WarpedObelisk_Mutator.comps.CompObeliskDeactivationInteractor.activateDescString>Vô hiệu hóa vĩnh viễn và an toàn trụ tâm linh vặn xoắn. Việc này sẽ ngăn nó tự kích hoạt và không thể nghiên cứu thêm được nữa.\n\nCần 2 mảnh vỡ hắc ám.</WarpedObelisk_Mutator.comps.CompObeliskDeactivationInteractor.activateDescString>
   <!-- EN: Deactivate... -->
   <WarpedObelisk_Mutator.comps.CompObeliskDeactivationInteractor.activateLabelString>Vô hiệu hóa...</WarpedObelisk_Mutator.comps.CompObeliskDeactivationInteractor.activateLabelString>
   <!-- EN: deactivating obelisk: {1}s -->

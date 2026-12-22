@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <LanguageData>
 <!-- EN: The recipe {0} requires a mechanitor to work on it. None of your colonists are mechanitors, so nobody will do this bill. -->
-  <RecipeRequiresMechanitor>Công thức {0} yêu cầu một người điều khiển robot cơ giới thực hiện. Không ai trong số các người định cư của bạn là người điều khiển robot cơ giới, vì vậy sẽ không có ai thực hiện lệnh sản xuất này.</RecipeRequiresMechanitor>
+  <RecipeRequiresMechanitor>Công thức {0} yêu cầu một người điều khiển robot cơ giới thực hiện. Không ai trong số các dân thuộc địa của bạn là người điều khiển robot cơ giới, vì vậy sẽ không có ai thực hiện lệnh sản xuất này.</RecipeRequiresMechanitor>
 
   <!-- EN: genepacks -->
   <GenepackPlural>gói gen</GenepackPlural>
@@ -113,7 +113,7 @@
   <!-- EN: Relative age -->
   <RomanceChanceAgeFactor>Tuổi tác tương đối</RomanceChanceAgeFactor>
   <!-- EN: Beauty -->
-  <RomanceChanceBeautyFactor>Độ Đẹp</RomanceChanceBeautyFactor>
+  <RomanceChanceBeautyFactor>Độ đẹp</RomanceChanceBeautyFactor>
   <!-- EN: Opinion -->
   <RomanceChanceOpinionFactor>Thiện cảm</RomanceChanceOpinionFactor>
   <!-- EN: Opinion of partner -->

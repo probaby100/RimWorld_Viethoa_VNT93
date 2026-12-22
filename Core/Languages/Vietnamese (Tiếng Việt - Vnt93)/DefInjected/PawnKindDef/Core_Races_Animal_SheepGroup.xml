@@ -2,81 +2,12 @@
 <LanguageData>
 <!-- EN: alpaca -->
   <Alpaca.label>lạc đà alpaca</Alpaca.label>
-  <Alpaca.labelFemale>lạc đà alpaca cái</Alpaca.labelFemale>
-  <Alpaca.labelFemalePlural>lạc đà alpaca cái</Alpaca.labelFemalePlural>
-  <Alpaca.labelMale>lạc đà alpaca đực</Alpaca.labelMale>
-  <Alpaca.labelMalePlural>lạc đà alpaca đực</Alpaca.labelMalePlural>
-  <Alpaca.labelPlural>lạc đà alpaca</Alpaca.labelPlural>
-  <Alpaca.lifeStages.0.label>lạc đà alpaca non</Alpaca.lifeStages.0.label>
-  <Alpaca.lifeStages.0.labelFemale>lạc đà alpaca non</Alpaca.lifeStages.0.labelFemale>
-  <Alpaca.lifeStages.0.labelFemalePlural>lạc đà alpaca non</Alpaca.lifeStages.0.labelFemalePlural>
-  <Alpaca.lifeStages.0.labelMale>lạc đà alpaca non</Alpaca.lifeStages.0.labelMale>
-  <Alpaca.lifeStages.0.labelMalePlural>lạc đà alpaca non</Alpaca.lifeStages.0.labelMalePlural>
-  <Alpaca.lifeStages.0.labelPlural>lạc đà alpaca non</Alpaca.lifeStages.0.labelPlural>
-  <Alpaca.lifeStages.1.label>lạc đà alpaca tơ</Alpaca.lifeStages.1.label>
-  <Alpaca.lifeStages.1.labelFemale>lạc đà alpaca cái tơ</Alpaca.lifeStages.1.labelFemale>
-  <Alpaca.lifeStages.1.labelFemalePlural>lạc đà alpaca cái tơ</Alpaca.lifeStages.1.labelFemalePlural>
-  <Alpaca.lifeStages.1.labelMale>lạc đà alpaca đực tơ</Alpaca.lifeStages.1.labelMale>
-  <Alpaca.lifeStages.1.labelMalePlural>lạc đà alpaca đực tơ</Alpaca.lifeStages.1.labelMalePlural>
-  <Alpaca.lifeStages.1.labelPlural>lạc đà alpaca tơ</Alpaca.lifeStages.1.labelPlural>
-  <Alpaca.lifeStages.2.label>lạc đà alpaca</Alpaca.lifeStages.2.label>
-  <Alpaca.lifeStages.2.labelFemale>lạc đà alpaca cái</Alpaca.lifeStages.2.labelFemale>
-  <Alpaca.lifeStages.2.labelFemalePlural>lạc đà alpaca cái</Alpaca.lifeStages.2.labelFemalePlural>
-  <Alpaca.lifeStages.2.labelMale>lạc đà alpaca đực</Alpaca.lifeStages.2.labelMale>
-  <Alpaca.lifeStages.2.labelMalePlural>lạc đà alpaca đực</Alpaca.lifeStages.2.labelMalePlural>
-  <Alpaca.lifeStages.2.labelPlural>lạc đà alpaca</Alpaca.lifeStages.2.labelPlural>
   
   <!-- EN: capybara -->
   <Capybara.label>chuột lang nước</Capybara.label>
-  <Capybara.labelFemale>chuột lang nước cái</Capybara.labelFemale>
-  <Capybara.labelFemalePlural>chuột lang nước cái</Capybara.labelFemalePlural>
-  <Capybara.labelMale>chuột lang nước đực</Capybara.labelMale>
-  <Capybara.labelMalePlural>chuột lang nước đực</Capybara.labelMalePlural>
-  <Capybara.labelPlural>chuột lang nước</Capybara.labelPlural>
-  <Capybara.lifeStages.0.label>chuột lang nước non</Capybara.lifeStages.0.label>
-  <Capybara.lifeStages.0.labelFemale>chuột lang nước non</Capybara.lifeStages.0.labelFemale>
-  <Capybara.lifeStages.0.labelFemalePlural>chuột lang nước non</Capybara.lifeStages.0.labelFemalePlural>
-  <Capybara.lifeStages.0.labelMale>chuột lang nước non</Capybara.lifeStages.0.labelMale>
-  <Capybara.lifeStages.0.labelMalePlural>chuột lang nước non</Capybara.lifeStages.0.labelMalePlural>
-  <Capybara.lifeStages.0.labelPlural>chuột lang nước non</Capybara.lifeStages.0.labelPlural>
-  <Capybara.lifeStages.1.label>chuột lang nước tơ</Capybara.lifeStages.1.label>
-  <Capybara.lifeStages.1.labelFemale>chuột lang nước cái tơ</Capybara.lifeStages.1.labelFemale>
-  <Capybara.lifeStages.1.labelFemalePlural>chuột lang nước cái tơ</Capybara.lifeStages.1.labelFemalePlural>
-  <Capybara.lifeStages.1.labelMale>chuột lang nước đực tơ</Capybara.lifeStages.1.labelMale>
-  <Capybara.lifeStages.1.labelMalePlural>chuột lang nước đực tơ</Capybara.lifeStages.1.labelMalePlural>
-  <Capybara.lifeStages.1.labelPlural>chuột lang nước tơ</Capybara.lifeStages.1.labelPlural>
-  <Capybara.lifeStages.2.label>chuột lang nước</Capybara.lifeStages.2.label>
-  <Capybara.lifeStages.2.labelFemale>chuột lang nước cái</Capybara.lifeStages.2.labelFemale>
-  <Capybara.lifeStages.2.labelFemalePlural>chuột lang nước cái</Capybara.lifeStages.2.labelFemalePlural>
-  <Capybara.lifeStages.2.labelMale>chuột lang nước đực</Capybara.lifeStages.2.labelMale>
-  <Capybara.lifeStages.2.labelMalePlural>chuột lang nước đực</Capybara.lifeStages.2.labelMalePlural>
-  <Capybara.lifeStages.2.labelPlural>chuột lang nước</Capybara.lifeStages.2.labelPlural>
   
   <!-- EN: megasloth -->
   <Megasloth.label>lười khổng lồ</Megasloth.label>
-  <Megasloth.labelFemale>lười khổng lồ cái</Megasloth.labelFemale>
-  <Megasloth.labelFemalePlural>lười khổng lồ cái</Megasloth.labelFemalePlural>
-  <Megasloth.labelMale>lười khổng lồ đực</Megasloth.labelMale>
-  <Megasloth.labelMalePlural>lười khổng lồ đực</Megasloth.labelMalePlural>
-  <Megasloth.labelPlural>lười khổng lồ</Megasloth.labelPlural>
-  <Megasloth.lifeStages.0.label>lười khổng lồ non</Megasloth.lifeStages.0.label>
-  <Megasloth.lifeStages.0.labelFemale>lười khổng lồ non</Megasloth.lifeStages.0.labelFemale>
-  <Megasloth.lifeStages.0.labelFemalePlural>lười khổng lồ non</Megasloth.lifeStages.0.labelFemalePlural>
-  <Megasloth.lifeStages.0.labelMale>lười khổng lồ non</Megasloth.lifeStages.0.labelMale>
-  <Megasloth.lifeStages.0.labelMalePlural>lười khổng lồ non</Megasloth.lifeStages.0.labelMalePlural>
-  <Megasloth.lifeStages.0.labelPlural>lười khổng lồ non</Megasloth.lifeStages.0.labelPlural>
-  <Megasloth.lifeStages.1.label>lười khổng lồ tơ</Megasloth.lifeStages.1.label>
-  <Megasloth.lifeStages.1.labelFemale>lười khổng lồ cái tơ</Megasloth.lifeStages.1.labelFemale>
-  <Megasloth.lifeStages.1.labelFemalePlural>lười khổng lồ cái tơ</Megasloth.lifeStages.1.labelFemalePlural>
-  <Megasloth.lifeStages.1.labelMale>lười khổng lồ đực tơ</Megasloth.lifeStages.1.labelMale>
-  <Megasloth.lifeStages.1.labelMalePlural>lười khổng lồ đực tơ</Megasloth.lifeStages.1.labelMalePlural>
-  <Megasloth.lifeStages.1.labelPlural>lười khổng lồ tơ</Megasloth.lifeStages.1.labelPlural>
-  <Megasloth.lifeStages.2.label>lười khổng lồ</Megasloth.lifeStages.2.label>
-  <Megasloth.lifeStages.2.labelFemale>lười khổng lồ cái</Megasloth.lifeStages.2.labelFemale>
-  <Megasloth.lifeStages.2.labelFemalePlural>lười khổng lồ cái</Megasloth.lifeStages.2.labelFemalePlural>
-  <Megasloth.lifeStages.2.labelMale>lười khổng lồ đực</Megasloth.lifeStages.2.labelMale>
-  <Megasloth.lifeStages.2.labelMalePlural>lười khổng lồ đực</Megasloth.lifeStages.2.labelMalePlural>
-  <Megasloth.lifeStages.2.labelPlural>lười khổng lồ</Megasloth.lifeStages.2.labelPlural>
   
   <!-- EN: sheep -->
   <Sheep.label>cừu</Sheep.label>

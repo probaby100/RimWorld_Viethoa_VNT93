@@ -23,7 +23,7 @@
   <!-- EN: Flick designations only designate -->
   <SwitchFlickingDesignation.label>Lệnh gạt công tắc chỉ là bước chỉ định</SwitchFlickingDesignation.label>
   <!-- EN: Note: This only designates that a colonist should flick the switch.\n\nNothing will actually happen until a colonist comes and flicks the switch by hand. -->
-  <SwitchFlickingDesignation.helpText>Lưu ý: Thao tác này chỉ chỉ định rằng một dân thuộc địa cần đến gạt công tắc.\n\nSẽ chưa có gì thực sự xảy ra cho đến khi có một dân thuộc địa trực tiếp tới gạt công tắc bằng tay.</SwitchFlickingDesignation.helpText>
+  <SwitchFlickingDesignation.helpText>Lưu ý: Thao tác này mới chỉ đánh dấu rằng một dân thuộc địa cần đến gạt công tắc.\n\nSẽ chưa có gì thực sự xảy ra cho đến khi có một dân thuộc địa trực tiếp tới gạt công tắc bằng tay.</SwitchFlickingDesignation.helpText>
 
   <!-- EN: Trade goods and trade beacons -->
   <TradeGoodsMustBeNearBeacon.label>Hàng hóa giao thương và cột tín hiệu</TradeGoodsMustBeNearBeacon.label>

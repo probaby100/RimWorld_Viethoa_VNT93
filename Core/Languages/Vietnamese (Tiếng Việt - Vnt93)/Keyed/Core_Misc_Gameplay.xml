@@ -127,7 +127,7 @@
   <!-- EN: Off -->
   <Off>Tắt</Off>
   <!-- EN: {0} {1} -->
-  <SourceToolLabel>{0} {1}</SourceToolLabel>
+  <SourceToolLabel>{0} - {1}</SourceToolLabel>
   <!-- EN: Power -->
   <PowerSwitch_Power>Nguồn điện</PowerSwitch_Power>
   <!-- EN: Recreation type tolerances -->
@@ -353,7 +353,7 @@
   <!-- EN: missing {0} -->
   <MissingPartWithLabel>thiếu {0}</MissingPartWithLabel>
   <!-- EN: {0}x any of -->
-  <NumAnyOf>{0}× bất kỳ trong:</NumAnyOf>
+  <NumAnyOf>{0}× bất kỳ trong</NumAnyOf>
   <!-- EN: {0} of {1} -->
   <Relationship>{0} của {1}</Relationship>
   <!-- EN: Prisoner -->
@@ -451,7 +451,7 @@
   <!-- EN: location -->
   <Location>vị trí</Location>
   <!-- EN: animals -->
-  <AnimalsLower>chăn nuôi</AnimalsLower>
+  <AnimalsLower>động vật</AnimalsLower>
   <!-- EN: items -->
   <ItemsLower>vật phẩm</ItemsLower>
   <!-- EN: {0} x{1} -->
@@ -461,7 +461,7 @@
   <!-- EN: Required -->
   <Required>Bắt buộc</Required>
   <!-- EN: Warning: You cannot complete trade requests by using transport pods.\nIf you send the goods, the settlement will accept them as gifts but they will not reward you.\n\nFor trading, approach the settlement with a caravan!\n\nAre you sure you want to gift the loaded goods to the faction? -->
-  <GiveGiftViaTransportPodsTradeRequestWarning>Cảnh báo: Bạn không thể hoàn thành yêu cầu giao thương bằng kén vận tải phóng đi.\nNếu bạn phóng số hàng này đi, khu định cư sẽ nhận chúng làm quà tặng chứ không trả công cho bạn.\n\nĐể giao thương, hãy đưa một đoàn lữ hành đến khu định cư đó!\n\nBạn có chắc chắn muốn tặng số hàng đã chất lên làm quà cho phe này không?</GiveGiftViaTransportPodsTradeRequestWarning>
+  <GiveGiftViaTransportPodsTradeRequestWarning>Cảnh báo: Bạn không thể hoàn thành yêu cầu giao thương bằng kén vận tải.\nNếu bạn phóng số hàng này đi, khu định cư sẽ nhận chúng làm quà tặng chứ không trả công cho bạn.\n\nĐể giao thương, hãy đưa một đoàn lữ hành đến khu định cư đó!\n\nBạn có chắc chắn muốn tặng số hàng đã chất lên làm quà cho phe này không?</GiveGiftViaTransportPodsTradeRequestWarning>
   <!-- EN: prisoner -->
   <PrisonerLower>tù nhân</PrisonerLower>
   <!-- EN: prisoners -->
@@ -1153,7 +1153,7 @@
 
   <!-- Plants -->
   <!-- EN: {0} grown -->
-  <PercentGrowth>Phát triển {0}</PercentGrowth>
+  <PercentGrowth>{0} trưởng thành</PercentGrowth>
   <!-- EN: Growth rate -->
   <GrowthRate>Tốc độ phát triển</GrowthRate>
   <!-- EN: Fully grown in {0} of growth. -->
@@ -1185,7 +1185,7 @@
   <!-- EN: Cannot grow (bad seasonal temperature). -->
   <CannotGrowBadSeasonTemperature>Không thể trồng trọt (nhiệt độ mùa không phù hợp).</CannotGrowBadSeasonTemperature>
   <!-- EN: Blighted -->
-  <Blighted>Bị sâu bệnh</Blighted>
+  <Blighted>Bị bệnh rụi</Blighted>
   <!-- EN: Dying because exposed to light -->
   <DyingBecauseExposedToLight>Đang héo chết vì tiếp xúc với ánh sáng</DyingBecauseExposedToLight>
   <!-- EN: Dying from non-ideal terrain -->
@@ -1197,9 +1197,9 @@
   <!-- EN: cutting -->
   <CutGerund>đang chặt bỏ</CutGerund>
   <!-- EN: Cut all blight -->
-  <CutAllBlight>Chặt bỏ toàn bộ cây bị sâu bệnh</CutAllBlight>
+  <CutAllBlight>Chặt bỏ toàn bộ cây bị bệnh rụi</CutAllBlight>
   <!-- EN: Mark all blighted plants to be destroyed. Blighted plants will not yield any food or resources and should be destroyed before the blight spreads. -->
-  <CutAllBlightDesc>Đánh dấu tiêu hủy tất cả cây trồng bị sâu bệnh. Cây bị sâu bệnh sẽ không cho ra lương thực hay tài nguyên nào và cần được tiêu hủy trước khi dịch bệnh lây lan.</CutAllBlightDesc>
+  <CutAllBlightDesc>Đánh dấu tiêu hủy tất cả cây trồng bị bệnh rụi. Cây bị bệnh rụi sẽ không cho ra lương thực hay tài nguyên nào và cần được tiêu hủy trước khi dịch bệnh lây lan.</CutAllBlightDesc>
 
   <!-- Zones -->
   <!-- EN: Zone -->
@@ -1287,9 +1287,9 @@
   <!-- EN: Toggle displaying expanding icons for important locations, such as your colony, quest locations, and active maps. -->
   <ShowImportantExpandingIconsToggleButton>Bật/tắt hiển thị biểu tượng mở rộng cho các địa điểm quan trọng như thuộc địa của bạn, địa điểm nhiệm vụ và các bản đồ đang hoạt động.</ShowImportantExpandingIconsToggleButton>
   <!-- EN: Toggle visibility of names of landforms. -->
-  <ShowWorldFeaturesToggleButton>Bật/tắt hiển thị tên các địa hình địa danh.</ShowWorldFeaturesToggleButton>
+  <ShowWorldFeaturesToggleButton>Bật/tắt hiển thị tên các địa danh địa lý.</ShowWorldFeaturesToggleButton>
   <!-- EN: Toggle heat overlay. This shows the air temperature in each room and outdoors.\n\nColonists will be unhappy if the temperature is too high or too low. Exposure to extreme temperatures can lead to hypothermia, frostbite, heatstroke, burns, and death. -->
-  <ShowTemperatureOverlayToggleButton>Bật/tắt lớp phủ nhiệt độ. Chế độ này hiển thị nhiệt độ không khí trong từng phòng và ngoài trời.\n\nCư dân sẽ khó chịu nếu nhiệt độ quá cao hoặc quá thấp. Tiếp xúc với nhiệt độ khắc nghiệt có thể dẫn đến hạ thân nhiệt, tê cóng, say nắng, bỏng và chết.</ShowTemperatureOverlayToggleButton>
+  <ShowTemperatureOverlayToggleButton>Bật/tắt lớp phủ nhiệt độ. Chế độ này hiển thị nhiệt độ không khí trong từng phòng và ngoài trời.\n\nCư dân sẽ khó chịu nếu nhiệt độ quá cao hoặc quá thấp. Tiếp xúc với nhiệt độ khắc nghiệt có thể dẫn đến hạ thân nhiệt, bỏng lạnh, sốc nhiệt, bỏng và chết.</ShowTemperatureOverlayToggleButton>
 <!-- Hotkeys -->
   <!-- EN: Hotkey -->
   <HotKeyTip>Phím tắt</HotKeyTip>
@@ -1338,7 +1338,7 @@
   <!-- EN: Must place with head attached to ship structural beam. -->
   <MustPlaceHeadOnShipBeam>Phải đặt sao cho phần đầu gắn vào dầm khung tàu vũ trụ.</MustPlaceHeadOnShipBeam>
   <!-- EN: Must be placed next to something that needs a hopper. -->
-  <MustPlaceNextToHopperAccepter>Phải đặt cạnh thiết bị có cần phễu nạp liệu.</MustPlaceNextToHopperAccepter>
+  <MustPlaceNextToHopperAccepter>Phải đặt cạnh thiết bị cần phễu nạp liệu.</MustPlaceNextToHopperAccepter>
   <!-- EN: Must be placed directly on a steam geyser. -->
   <MustPlaceOnSteamGeyser>Phải đặt trực tiếp lên mạch phun hơi nước.</MustPlaceOnSteamGeyser>
   <!-- EN: Both the hot and cold sides of the cooler must be exposed. -->
@@ -1569,7 +1569,7 @@
 
   <!-- reloading ammo -->
   <!-- EN: Remaining charges -->
-  <ChargesRemaining>Số lần nạp còn lại</ChargesRemaining>
+  <ChargesRemaining>Số lượt dùng còn lại</ChargesRemaining>
   
   <!-- Learning helper -->
   <!-- EN: Learning helper -->
@@ -1658,7 +1658,7 @@
   <!-- EN: Neural heat increases after using a psychic power. Surpassing the normal limit may cause a psychic breakdown lasting days.\n\nNeural heat dissipates naturally over time. This process can be accelerated by wearing eltex apparel or being in pain. -->
   <PawnTooltipPsychicEntropyDesc>Nhiệt thần kinh sẽ tăng lên sau khi sử dụng sức mạnh tâm linh. Vượt quá giới hạn thông thường có thể gây ra suy sụp tâm linh kéo dài nhiều ngày.\n\nNhiệt thần kinh tự tiêu tan theo thời gian. Quá trình này có thể được đẩy nhanh nhờ mặc trang phục eltex hoặc khi đang chịu đau đớn.</PawnTooltipPsychicEntropyDesc>
   <!-- EN: Pain boost\n\nPain focuses the mind and speeds up neural heat dissipation.\n\nPain level: {0}\nBonus to heat recovery: {1} -->
-  <PawnTooltipPsychicEntropyPainFocus>Tăng cường từ cơn đau\n\nĐau đớn giúp tâm trí tập trung và đẩy nhanh quá trình tản nhiệt thần kinh.\n\nMức độ đau: {0}\nTỉ lệ hồi nhiệt cộng thêm: {1}</PawnTooltipPsychicEntropyPainFocus>
+  <PawnTooltipPsychicEntropyPainFocus>Tăng cường từ cơn đau\n\nĐau đớn giúp tâm trí tập trung và đẩy nhanh quá trình tản nhiệt thần kinh.\n\nMức độ đau: {0}\nTốc độ tản nhiệt cộng thêm: {1}</PawnTooltipPsychicEntropyPainFocus>
   <!-- EN: Toggle neural heat limiter. Exceeding your heat limit may cause a psychic breakdown lasting days. It won't cause permanent damage. -->
   <PawnTooltipPsychicEntropyLimit>Bật/tắt bộ giới hạn nhiệt thần kinh. Vượt quá giới hạn nhiệt có thể gây suy sụp tâm linh kéo dài nhiều ngày, nhưng sẽ không gây tổn thương vĩnh viễn.</PawnTooltipPsychicEntropyLimit>
   <!-- EN: Psyfocus: {0} -->
@@ -1670,13 +1670,13 @@
 
   <!-- Rewards -->
   <!-- EN: a {0_age}-year-old {0_title} named {0_nameDef} will arrive in a transport pod {0_relationInfoInParentheses} -->
-  <Reward_Pawn_DropPod>một {0_title} {0_age} tuổi tên là {0_nameDef} sẽ đáp xuống bằng kén vận tải phóng đi {0_relationInfoInParentheses}</Reward_Pawn_DropPod>
+  <Reward_Pawn_DropPod>một {0_title} {0_age} tuổi tên là {0_nameDef} sẽ đáp xuống bằng kén vận tải {0_relationInfoInParentheses}</Reward_Pawn_DropPod>
   <!-- EN: a {0_age}-year-old {0_title} named {0_nameDef} will arrive and join you {0_relationInfoInParentheses} -->
   <Reward_Pawn_WalkIn>một {0_title} {0_age} tuổi tên là {0_nameDef} sẽ đến và gia nhập cùng bạn {0_relationInfoInParentheses}</Reward_Pawn_WalkIn>
   <!-- EN: a {0_age}-year-old {0_title} named {0_nameDef} will join you {0_relationInfoInParentheses} -->
   <Reward_Pawn_Caravan>một {0_title} {0_age} tuổi tên là {0_nameDef} sẽ gia nhập cùng bạn {0_relationInfoInParentheses}</Reward_Pawn_Caravan>
   <!-- EN: transport pods with the following resources will arrive (total value {1}):\n\n{0} -->
-  <Reward_Items>kén vận tải phóng đi chở các tài nguyên sau sẽ đáp xuống (tổng giá trị {1}):\n\n{0}</Reward_Items>
+  <Reward_Items>kén vận tải chở các tài nguyên sau sẽ đáp xuống (tổng giá trị {1}):\n\n{0}</Reward_Items>
   <!-- EN: you will receive (total value {1}):\n\n{0} -->
   <Reward_Items_Caravan>bạn sẽ nhận được (tổng giá trị {1}):\n\n{0}</Reward_Items_Caravan>
   <!-- EN: your faction relations with {0_name} will improve by {1} -->
@@ -1871,11 +1871,11 @@
   <!-- EN: Replace with -->
   <PreceptReplaceWith>Thay thế bằng</PreceptReplaceWith>
   <!-- EN: Ritual seat of {IDEOS} -->
-  <RitualSeatOf>Ghế nghi lễ của {IDEOS}</RitualSeatOf>
+  <RitualSeatOf>Chỗ ngồi hành lễ của {IDEOS}</RitualSeatOf>
   <!-- EN: Expected quality -->
   <ExpectedLordJobQuality>Chất lượng dự kiến</ExpectedLordJobQuality>
   <!-- EN: Starting quality -->
-  <StartingQuality>Chất lượng khởi điểm</StartingQuality>
+  <StartingQuality>Chất lượng khởi đầu</StartingQuality>
   <!-- EN: {PAWN_labelShort}'s {1} -->
   <RitualPredictedOutcomeDescPawnStat>{1} của {PAWN_labelShort}</RitualPredictedOutcomeDescPawnStat>
   <!-- EN: Room beauty -->
@@ -1888,7 +1888,7 @@
   <RitualOutcomeLovedOnePresentTip>Bất kỳ ai mà {PAWN_labelShort} coi là bạn bè trở lên.</RitualOutcomeLovedOnePresentTip>
 
   <!-- EN: Any of these -->
-  <RitualOutcomeLabelAnyOfThese>Bất kỳ điều nào sau đây</RitualOutcomeLabelAnyOfThese>
+  <RitualOutcomeLabelAnyOfThese>Bất kỳ mục nào sau đây</RitualOutcomeLabelAnyOfThese>
   <!-- EN: Replaces {PAWN_labelShort} -->
   <RitualRoleReplaces>Thay thế {PAWN_labelShort}</RitualRoleReplaces>
 
@@ -1923,7 +1923,7 @@
   <!-- EN: rot stink -->
   <RotStink>khí xác thối</RotStink>
   <!-- EN: deadlife dust -->
-  <DeadlifeDust>bụi tử linh</DeadlifeDust>
+  <DeadlifeDust>bụi gọi xác</DeadlifeDust>
 
   <!-- Abilities -->
   <!-- EN: must be drafted. -->
@@ -1931,7 +1931,7 @@
   <!-- EN: ability on cooldown. It will be available in {0}. -->
   <AbilityOnCooldown>kỹ năng đang hồi chiêu. Có thể dùng lại sau {0}.</AbilityOnCooldown>
   <!-- EN: ability out of charges. -->
-  <AbilityNoCharges>kỹ năng đã hết lần nạp.</AbilityNoCharges>
+  <AbilityNoCharges>kỹ năng đã hết lượt dùng.</AbilityNoCharges>
   <!-- EN: ability already queued. -->
   <AbilityAlreadyQueued>kỹ năng đã được xếp hàng chờ.</AbilityAlreadyQueued>
   <!-- EN: Ability ready for {PAWN_nameDef}: {0} -->
@@ -1943,7 +1943,7 @@
   <!-- EN: {0_labelShort} is participating in {1}. -->
   <AbilityDisabledInRitual>{0_labelShort} đang tham gia {1}.</AbilityDisabledInRitual>
   <!-- EN: Charges -->
-  <Charges>Số lần nạp</Charges>
+  <Charges>Số lượt dùng</Charges>
 
   <!-- EN: {0_nameDef} is in a mental state. -->
   <PawnIsInMentalState>{0_nameDef} đang trong trạng thái rối loạn tinh thần.</PawnIsInMentalState>
@@ -1968,7 +1968,7 @@
   <ShieldPersonalTip>Một tấm lá chắn năng lượng cá nhân giúp ngăn chặn đạn bắn hoặc mảnh văng lao tới. Thiết bị này khiến người đeo không thể bắn vũ khí tầm xa từ bên trong ra ngoài, và sẽ tắt ngay lập tức nếu trúng xung điện từ.</ShieldPersonalTip>
 
   <!-- EN: {PAWN_nameDef} is so loyal to {PAWN_possessive} home that {PAWN_pronoun} will refuse to be recruited if taken prisoner. -->
-  <UnrecruitableDesc>{PAWN_nameDef} quá trung thành với quê hương {PAWN_possessive} đến mức {PAWN_pronoun} sẽ từ chối chiêu mộ nếu bị bắt làm tù nhân.</UnrecruitableDesc>
+  <UnrecruitableDesc>{PAWN_nameDef} quá trung thành với quê hương {PAWN_possessive} đến mức {PAWN_pronoun} sẽ từ chối việc chiêu mộ nếu bị bắt làm tù nhân.</UnrecruitableDesc>
 
   <!-- EN: Random -->
   <Random>Ngẫu nhiên</Random>
@@ -2094,7 +2094,7 @@
   <!-- EN: hacking speed -->
   <HackingSpeed>tốc độ xâm nhập</HackingSpeed>
   <!-- EN: {0}'s -->
-  <HackingLastUser>của {0}</HackingLastUser>
+  <HackingLastUser>{0} -</HackingLastUser>
   <!-- EN: hacked -->
   <Hacked>đã xâm nhập</Hacked>
   <!-- EN: Terminals hacked -->

@@ -16,7 +16,7 @@
   <PawnGroundSpawner.label>mặt đất bị xáo trộn</PawnGroundSpawner.label>
   
   <!-- EN: proximity trigger -->
-  <RadialTrigger.label>bộ kích hoạt tiệm cận</RadialTrigger.label>
+  <RadialTrigger.label>vùng kích hoạt tiệm cận</RadialTrigger.label>
   
   <!-- EN: rect trigger -->
   <RectTrigger.label>bộ kích hoạt vùng chữ nhật</RectTrigger.label>

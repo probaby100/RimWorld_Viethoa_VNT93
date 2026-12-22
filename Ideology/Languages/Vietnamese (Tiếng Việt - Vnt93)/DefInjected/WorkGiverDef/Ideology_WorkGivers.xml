@@ -29,7 +29,7 @@
   <EnslavePrisoner.verb>bắt làm nô lệ</EnslavePrisoner.verb>
   
   <!-- EN: execute prisoners -->
-  <ExecuteSlave.label>hành quyết tù nhân</ExecuteSlave.label>
+  <ExecuteSlave.label>hành quyết nô lệ</ExecuteSlave.label>
   <!-- EN: executing -->
   <ExecuteSlave.gerund>hành quyết</ExecuteSlave.gerund>
   <!-- EN: execute -->

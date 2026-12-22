@@ -1,4 +1,3 @@
-// Kho từ: Danh từ vũ khí
 dao găm
 lưỡi đao
 dao tự chế
@@ -6,7 +5,7 @@ dao cạo
 lưỡi hái
 lưỡi liềm
 
-thanh kiếm
+trường kiếm
 kiếm kỵ binh
 kiếm liễu
 đại kiếm
@@ -15,11 +14,11 @@ loan đao
 giáo dài
 trường thương
 lao ngắn Ikwa
-ngọn thương
+thương kỵ binh
 lưỡi lê
-ngọn lao
+lao phóng
 
-chiếc rìu
+rìu chiến
 rìu ném
 rìu nhỏ
 
@@ -28,7 +27,7 @@ roi da dài
 lưỡi cưa
 
 chùy tay
-chiếc búa
+búa chiến
 búa tạ
 chùy gai
 
@@ -38,10 +37,10 @@ găng tay giáp sắt
 phi tiêu
 mũi tên
 
-cây nỏ
-cánh cung
+nỏ săn
+cung tên
 
-khẩu súng
+hỏa khí
 súng lục
 súng trường
 súng hoa cải
@@ -51,10 +50,11 @@ súng lục ổ quay
 súng cối
 lựu pháo
 
-quả bom
+bom nổ
 bom hạt nhân
-quả mìn
+mìn đất
 lựu đạn
 
 tên lửa
 hỏa tiễn
+

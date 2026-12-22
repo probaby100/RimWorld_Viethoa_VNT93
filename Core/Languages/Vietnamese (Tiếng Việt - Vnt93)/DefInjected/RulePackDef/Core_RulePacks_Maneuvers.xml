@@ -36,14 +36,14 @@
     <li>damaged_inf->cắn</li>
     <li>damaged_inf->ngoạm</li>
     <li>damaged_inf(p=0.5)->cấu cắn</li>
-    <li>damaged_past->đã cắn trúng</li>
-    <li>damaged_past->đã ngoạm trúng</li>
-    <li>damaged_past->đã táp vào</li>
-    <li>damaged_past->đã gặm nhấm vào</li>
+    <li>damaged_past->đã cắn</li>
+    <li>damaged_past->đã ngoạm</li>
+    <li>damaged_past->đã táp</li>
+    <li>damaged_past->đã gặm phập</li>
     <li>damaged_past(deflected!=True)->đã xé rách</li>
     <li>damaged_present->cắn mạnh</li>
     <li>damaged_present->ngoạm chặt</li>
-    <li>damaged_present->táp vào</li>
+    <li>damaged_present->táp mạnh</li>
     <li>damaged_present->gặm nát</li>
     <li>damaged_present(deflected!=True)->xé toạc</li>
     <li>flavortext_consequence(RECIPIENT_flesh!=Mechanoid)->làm lộ phần thịt bên dưới</li>
@@ -130,11 +130,11 @@
     <li>damaged_inf->chọc</li>
     <li>damaged_inf->húc đẩy</li>
     <li>damaged_inf->đâm</li>
-    <li>damaged_past(p=2)->đã thọc trúng</li>
-    <li>damaged_past(p=2)->đã thúc mạnh trúng</li>
-    <li>damaged_past->đã chọc trúng</li>
-    <li>damaged_past->đã húc đẩy trúng</li>
-    <li>damaged_past->đã đâm trúng</li>
+    <li>damaged_past(p=2)->đã thọc</li>
+    <li>damaged_past(p=2)->đã thúc mạnh</li>
+    <li>damaged_past->đã chọc</li>
+    <li>damaged_past->đã húc đẩy</li>
+    <li>damaged_past->đã đâm</li>
     <li>damaged_present(p=2)->thọc mạnh</li>
     <li>damaged_present(p=2)->thúc mạnh</li>
     <li>damaged_present->chọc thẳng</li>
@@ -176,9 +176,9 @@
   <Maneuver_Scratch.rulePack.rulesStrings>
     <li>woundname->vết thương</li>
     <li>woundname(p=0.3)->vết rách toác</li>
-    <li>flavortext_consequence(RECIPIENT_flesh!=Mechanoid)->và làm lộ phần thịt bên dưới</li>
-    <li>flavortext_consequence(RECIPIENT_flesh==Mechanoid)->và làm lộ bộ máy cơ khí bên dưới</li>
-    <li>flavortext_consequence(RECIPIENT_flesh!=Mechanoid)->và để lại một [woundname] đẫm máu</li>
+    <li>flavortext_consequence(RECIPIENT_flesh!=Mechanoid)->làm lộ phần thịt bên dưới</li>
+    <li>flavortext_consequence(RECIPIENT_flesh==Mechanoid)->làm lộ bộ máy cơ khí bên dưới</li>
+    <li>flavortext_consequence(RECIPIENT_flesh!=Mechanoid)->để lại một [woundname] đẫm máu</li>
     <li>destroyed_suffix(RECIPIENT_flesh!=Mechanoid)->[to] từng dải nhầy nhụa</li>
     <li>destroyed_suffix->[to] từng dải rách</li>
     <li>destroyed_suffix(RECIPIENT_flesh!=Mechanoid)->[to] từng mảnh bầy nhầy</li>
@@ -215,10 +215,10 @@
     <li>damaged_inf(deflected!=True)->rạch toạc</li>
     <li>damaged_inf(deflected!=True)->xé rách</li>
     <li>damaged_inf->cắt</li>
-    <li>damaged_past(p=4)->đã cào trúng</li>
+    <li>damaged_past(p=4)->đã cào</li>
     <li>damaged_past(deflected!=True)->đã rạch toạc</li>
     <li>damaged_past(deflected!=True)->đã xé rách</li>
-    <li>damaged_past->đã cắt trúng</li>
+    <li>damaged_past->đã cắt</li>
     <li>damaged_present->cào rách</li>
     <li>damaged_present(deflected!=True)->rạch toạc</li>
     <li>damaged_present(deflected!=True)->xé toạc</li>
@@ -280,12 +280,12 @@
     <li>damaged_inf->phạt mạnh</li>
     <li>damaged_inf->lạng</li>
     <li>damaged_inf(deflected!=True)->rạch sâu</li>
-    <li>damaged_past(p=4)->đã chém trúng</li>
-    <li>damaged_past->đã cắt trúng</li>
-    <li>damaged_past->đã bổ trúng</li>
-    <li>damaged_past->đã phạt trúng</li>
-    <li>damaged_past->đã lạng trúng</li>
-    <li>damaged_past(deflected!=True)->đã rạch sâu vào</li>
+    <li>damaged_past(p=4)->đã chém</li>
+    <li>damaged_past->đã cắt</li>
+    <li>damaged_past->đã bổ</li>
+    <li>damaged_past->đã phạt mạnh</li>
+    <li>damaged_past->đã lạng</li>
+    <li>damaged_past(deflected!=True)->đã rạch sâu</li>
     <li>damaged_present->chém mạnh</li>
     <li>damaged_present->cắt rách</li>
     <li>damaged_present->lạng phăng</li>
@@ -310,7 +310,7 @@
     <li>destroyed_suffix->thành từng mảnh gọn gàng</li>
     <li>destroyed_suffix->một cách gọn ghẽ</li>
     <li>destroyed_suffix(target_part_destroyed_count==1)->làm lộ rõ cấu trúc bên trong</li>
-    <li>destroyed_suffix(target_part_destroyed_count==1)->chém đứt làm đôi</li>
+    <li>destroyed_suffix(target_part_destroyed_count==1)->, tách hẳn thành hai nửa</li>
   </Maneuver_Slash.rulePack.rulesStrings>
   
   <!-- EN:
@@ -363,12 +363,12 @@
     <li>damaged_inf->giáng mạnh</li>
     <li>damaged_inf->tung đòn đánh</li>
     <li>damaged_inf->nện</li>
-    <li>damaged_past->đã đánh trúng</li>
-    <li>damaged_past->đã đập trúng</li>
-    <li>damaged_past->đã phang trúng</li>
-    <li>damaged_past->đã giáng trúng</li>
-    <li>damaged_past->đã tung đòn trúng</li>
-    <li>damaged_past->đã nện trúng</li>
+    <li>damaged_past->đã đánh</li>
+    <li>damaged_past->đã đập mạnh</li>
+    <li>damaged_past->đã phang mạnh</li>
+    <li>damaged_past->đã giáng mạnh</li>
+    <li>damaged_past->đã tung đòn</li>
+    <li>damaged_past->đã nện</li>
     <li>damaged_present->đập mạnh</li>
     <li>damaged_present->phang mạnh</li>
     <li>damaged_present(deflected!=True)->làm bầm giập</li>
@@ -418,8 +418,8 @@
     <li>damaged_inf(deflected!=True)->xuyên thủng</li>
     <li>damaged_inf(deflected!=True)->chọc thủng</li>
     <li>damaged_inf(deflected!=True)->xiên thấu</li>
-    <li>damaged_past(p=4)->đã đâm trúng</li>
-    <li>damaged_past->đã thọc mũi trúng</li>
+    <li>damaged_past(p=4)->đã đâm</li>
+    <li>damaged_past->đã thọc mũi</li>
     <li>damaged_past(deflected!=True)->đã xuyên thủng</li>
     <li>damaged_past(deflected!=True)->đã chọc thủng</li>
     <li>damaged_past(deflected!=True)->đã xiên thấu</li>

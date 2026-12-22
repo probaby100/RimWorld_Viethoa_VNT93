@@ -107,7 +107,7 @@
     <li>questDescription(asker_factionLeader==True,lodgersCount>=2,generateThreats==true,threatType==Raids,enemyFaction==Mechanoid,priority=1)->[asker_nameFull], [asker_faction_leaderTitle] của [asker_faction_name], gần đây đã giải cứu [lodgersCount] [asker_faction_pawnsPlural] khỏi một hầm kén ngủ đông. [asker_nameDef] muốn bạn bảo vệ họ tại [map_definite] trong [shuttleDelayTicks_duration] cho tới khi [asker_pronoun] có thể cử tàu con thoi tới đón họ. Bọn cơ giới sẽ săn đuổi những [asker_faction_pawnsPlural] này.\n\n[threatDescriptionParagraph][allLodgerInfo][goodwillForMood][commonDescEnding]\n\n[joinerEnding]</li>
     <li>questDescription(asker_factionLeader==True,lodgersCount>=2,generateThreats==true,threatType==MechClusters,priority=1)->[asker_nameFull], [asker_faction_leaderTitle] của [asker_faction_name], gần đây đã giải cứu [lodgersCount] [asker_faction_pawnsPlural] khỏi khu giam giữ của một Tổ Chúa Cơ Giới. [asker_nameDef] muốn bạn bảo vệ họ tại [map_definite] trong [shuttleDelayTicks_duration] cho tới khi [asker_pronoun] có thể cử tàu con thoi tới đón họ. Bọn cơ giới đang lần theo dấu vết các tù nhân cũ của chúng.\n\n[threatDescriptionParagraph][allLodgerInfo][goodwillForMood][commonDescEnding]\n\n[joinerEnding]</li>
     <li>secretInfo->năng lực quân sự</li>
-    <li>secretInfo->những hành vi vi phạm đạo đức</li>
+    <li>secretInfo->những việc làm vi phạm đạo đức</li>
     <li>secretInfo->nghiên cứu vũ khí</li>
     <li>secretInfo->các trại giam giữ</li>
     <li>secretInfo->[enemyFaction_leaderTitle]</li>

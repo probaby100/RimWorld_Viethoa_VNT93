@@ -3,7 +3,7 @@
 <!-- EN: bandwidth cost -->
   <BandwidthCost.label>băng thông cơ giới tiêu tốn</BandwidthCost.label>
   <!-- EN: How much bandwidth this mech consumes when under mechanitor control. -->
-  <BandwidthCost.description>Lượng băng thông cơ giới mà robot cơ giới này tiêu thụ khi nằm dưới sự điều khiển của người điều khiển robot cơ giới.</BandwidthCost.description>
+  <BandwidthCost.description>Lượng băng thông cơ giới mà cỗ máy này tiêu thụ khi nằm dưới quyền của người điều khiển robot cơ giới.</BandwidthCost.description>
   
   <!-- EN: cancer rate factor -->
   <CancerRate.label>hệ số tỷ lệ mắc ung thư</CancerRate.label>
@@ -13,7 +13,7 @@
   <!-- EN: control taking time -->
   <ControlTakingTime.label>thời gian tiếp quản quyền điều khiển</ControlTakingTime.label>
   <!-- EN: How many seconds it will take for a mechanitor to take control of this mech. -->
-  <ControlTakingTime.description>Số giây mà người điều khiển robot cơ giới cần để tiếp quản quyền điều khiển robot cơ giới này.</ControlTakingTime.description>
+  <ControlTakingTime.description>Số giây mà người điều khiển robot cơ giới cần để tiếp quản quyền điều khiển cỗ máy này.</ControlTakingTime.description>
   <!-- EN: {0}s -->
   <ControlTakingTime.formatString>{0} giây</ControlTakingTime.formatString>
   
@@ -40,7 +40,7 @@
   <!-- EN: mech bandwidth -->
   <MechBandwidth.label>băng thông cơ giới</MechBandwidth.label>
   <!-- EN: How much bandwidth a mechanitor has. More bandwidth allows a mechanitor to produce and control more mechs at the same time.\n\nLosing bandwidth means losing control of mechs, leaving them without an overseer. Such mechs can eventually become feral if not re-dominated. -->
-  <MechBandwidth.description>Lượng băng thông cơ giới mà người điều khiển robot cơ giới sở hữu. Nhiều băng thông hơn cho phép người điều khiển robot cơ giới sản xuất và điều khiển nhiều robot cơ giới hơn cùng một lúc.\n\nMất băng thông đồng nghĩa với việc mất quyền điều khiển robot cơ giới, khiến chúng không còn người giám sát. Những robot cơ giới như vậy cuối cùng có thể trở nên hoang dã nếu không được khuất phục lại.</MechBandwidth.description>
+  <MechBandwidth.description>Lượng băng thông cơ giới mà người điều khiển robot cơ giới sở hữu. Nhiều băng thông hơn cho phép người điều khiển robot cơ giới sản xuất và chỉ huy nhiều cỗ máy hơn cùng một lúc.\n\nMất băng thông đồng nghĩa với việc mất quyền điều khiển robot cơ giới, khiến chúng không còn người giám sát. Những robot cơ giới như vậy cuối cùng có thể trở nên hoang dã nếu không được khuất phục lại.</MechBandwidth.description>
   
   <!-- EN: mech control groups -->
   <MechControlGroups.label>nhóm điều khiển cơ giới</MechControlGroups.label>
@@ -60,7 +60,7 @@
   <!-- EN: mech gestation speed -->
   <MechFormingSpeed.label>tốc độ nuôi cấy cơ giới</MechFormingSpeed.label>
   <!-- EN: A multiplier on the speed at which this mechanitor can form new mechanoids at a gestator. -->
-  <MechFormingSpeed.description>Hệ số nhân đối với tốc độ mà người điều khiển robot cơ giới này có thể tạo ra các robot cơ giới mới tại bồn nuôi cấy cơ giới.</MechFormingSpeed.description>
+  <MechFormingSpeed.description>Hệ số nhân đối với tốc độ mà người điều khiển robot cơ giới này có thể tạo ra các cỗ máy mới tại bồn nuôi cấy cơ giới.</MechFormingSpeed.description>
   
   <!-- EN: mech remote repair distance -->
   <MechRemoteRepairDistance.label>khoảng cách sửa chữa cơ giới từ xa</MechRemoteRepairDistance.label>
@@ -70,7 +70,7 @@
   <!-- EN: mech remote shield distance -->
   <MechRemoteShieldDistance.label>khoảng cách tạo khiên cơ giới từ xa</MechRemoteShieldDistance.label>
   <!-- EN: The maximum range at which a mechanitor can place a shield on a mechanoid. -->
-  <MechRemoteShieldDistance.description>Tầm xa tối đa mà người điều khiển robot cơ giới có thể đặt một tấm khiên lên một robot cơ giới.</MechRemoteShieldDistance.description>
+  <MechRemoteShieldDistance.description>Tầm xa tối đa mà người điều khiển robot cơ giới có thể đặt một tấm khiên lên một cỗ máy.</MechRemoteShieldDistance.description>
   
   <!-- EN: mech remote shield energy -->
   <MechRemoteShieldEnergy.label>năng lượng khiên cơ giới từ xa</MechRemoteShieldEnergy.label>
@@ -80,7 +80,7 @@
   <!-- EN: mech repair speed -->
   <MechRepairSpeed.label>tốc độ sửa chữa cơ giới</MechRepairSpeed.label>
   <!-- EN: A multiplier on how fast a mechanitor can repair mechanoids. -->
-  <MechRepairSpeed.description>Hệ số nhân đối với tốc độ mà người điều khiển robot cơ giới có thể sửa chữa các robot cơ giới.</MechRepairSpeed.description>
+  <MechRepairSpeed.description>Hệ số nhân đối với tốc độ mà người điều khiển robot cơ giới có thể sửa chữa các cỗ máy dưới quyền.</MechRepairSpeed.description>
   
   <!-- EN: raw nutrition multiplier -->
   <RawNutritionFactor.label>hệ số dinh dưỡng đồ sống</RawNutritionFactor.label>
@@ -96,6 +96,5 @@
   <WastepacksPerRecharge.label>túi chất thải mỗi lần sạc</WastepacksPerRecharge.label>
   <!-- EN: How many toxic wastepacks this mechanoid will generate at a mech recharger when going from 0 to 100% energy. Larger mechanoids will generally create more toxic wastepacks. -->
   <WastepacksPerRecharge.description>Số túi chất thải độc mà đơn vị cơ giới này sẽ tạo ra tại trạm sạc cơ giới khi sạc từ 0 lên 100% năng lượng. Các đơn vị cơ giới lớn hơn thường sẽ tạo ra nhiều túi chất thải độc hơn.</WastepacksPerRecharge.description>
-  <WastepacksPerRecharge.statFactorsExplanationHeader>Các chỉ số liên quan</WastepacksPerRecharge.statFactorsExplanationHeader>
   
 </LanguageData>
