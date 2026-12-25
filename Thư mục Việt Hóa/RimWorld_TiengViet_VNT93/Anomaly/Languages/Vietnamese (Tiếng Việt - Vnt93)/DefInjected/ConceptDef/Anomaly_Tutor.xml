@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+<!-- EN: anomaly research -->
+  <AnomalyResearch.label>nghiên cứu dị thường</AnomalyResearch.label>
+  <!-- EN: You must advance Anomaly research by studying unnatural entities.\n\nThere are two types of Anomaly research: BASIC and ADVANCED. Basic research projects progress when you study any entity; advanced projects only progress when you study advanced entities.\n\nYou can have a basic and an advanced project active at the same time. If no advanced project is active, advanced research will contribute to a basic project instead. -->
+  <AnomalyResearch.helpText>Bạn phải thúc đẩy nghiên cứu dị thường bằng cách nghiên cứu các thực thể phi tự nhiên.\n\nCó hai loại nghiên cứu dị thường: CƠ BẢN và NÂNG CAO. Các dự án nghiên cứu cơ bản sẽ tiến triển khi bạn nghiên cứu bất kỳ thực thể nào; các dự án nâng cao chỉ tiến triển khi bạn nghiên cứu các thực thể nâng cao.\n\nBạn có thể kích hoạt đồng thời một dự án cơ bản và một dự án nâng cao. Nếu không có dự án nâng cao nào đang kích hoạt, tiến độ nghiên cứu nâng cao sẽ được cộng vào dự án cơ bản.</AnomalyResearch.helpText>
+
+  <!-- EN: capturing entities -->
+  <CapturingEntities.label>bắt giữ thực thể</CapturingEntities.label>
+  <!-- EN: When an entity is downed but alive, you can CAPTURE it. To capture, select a colonist, right-click on the entity, and select 'Capture'. You'll need an empty holding platform or spot.\n\nOnce the entity has been brought to the holding platform, you can study it to gain Anomaly research.\n\nTend an injured entity's wounds to make sure it survives. -->
+  <CapturingEntities.helpText>Khi một thực thể bị gục ngã nhưng vẫn còn sống, bạn có thể BẮT GIỮ nó. Để bắt giữ, hãy chọn một dân thuộc địa, nhấp chuột phải vào thực thể đó và chọn 'Bắt giữ'. Bạn sẽ cần có một bệ giam giữ thực thể hoặc điểm giam giữ tạm còn trống.\n\nSau khi thực thể đã được đưa lên bệ giam giữ thực thể, bạn có thể nghiên cứu nó để tích lũy tiến độ nghiên cứu dị thường.\n\nHãy băng bó vết thương cho thực thể bị thương để đảm bảo nó sống sót.</CapturingEntities.helpText>
+
+  <!-- EN: ghouls -->
+  <ColonyGhouls.label>quái nhân Ghoul</ColonyGhouls.label>
+  <!-- EN: Ghouls are humans twisted by bioferrite. They can quickly regenerate injuries, making them useful as melee fighters. However, they are incapable of work.\n\nGhouls only eat corpses and raw meat. If they go hungry, they can turn hostile. -->
+  <ColonyGhouls.helpText>Quái nhân Ghoul là những con người bị sắt sinh học làm biến dạng. Chúng có thể nhanh chóng tái tạo vết thương, nên rất hữu ích ở vai trò chiến binh cận chiến. Tuy nhiên, chúng hoàn toàn không thể làm việc.\n\nQuái nhân Ghoul chỉ ăn xác chết và thịt sống. Nếu bị bỏ đói, chúng có thể trở nên thù địch.</ColonyGhouls.helpText>
+
+  <!-- EN: containing entities -->
+  <ContainingEntities.label>giam giữ thực thể</ContainingEntities.label>
+  <!-- EN: It's best to hold entities in secure chambers with high CONTAINMENT STRENGTH or they'll soon escape. Containment strength is increased by:\n\n - Strong walls and doors\n - Good lighting\n - Electric inhibitors (needs research)\n - Bioferrite plate floors (needs research)\n\nOpen the entity's 'Entity' tab to configure how your colonists will interact with it. -->
+  <ContainingEntities.helpText>Tốt nhất hãy giam giữ các thực thể trong những căn phòng kiên cố có ĐỘ KIÊN CỐ GIAM GIỮ cao, nếu không chúng sẽ sớm trốn thoát. Độ kiên cố giam giữ được tăng lên nhờ:\n\n - Tường và cửa vững chắc\n - Ánh sáng đầy đủ\n - Bộ ức chế điện (cần nghiên cứu)\n - Sàn tấm lát sắt sinh học (cần nghiên cứu)\n\nHãy mở thẻ 'Thực thể' của thực thể đó để thiết lập cách dân thuộc địa của bạn tương tác với nó.</ContainingEntities.helpText>
+
+  <!-- EN: entity codex -->
+  <EntityCodex.label>Sổ Tay Thực Thể Dị Thường</EntityCodex.label>
+  <!-- EN: Use the entity codex to track which entities you've discovered.\n\nDiscovering new entities will reveal hidden Anomaly research projects. Once enough entities have been discovered, you can increase the void monolith's level.\n\nOpen the entity codex using the entity codex icon in the lower right of the screen. -->
+  <EntityCodex.helpText>Hãy dùng Sổ Tay Thực Thể Dị Thường để theo dõi những thực thể bạn đã phát hiện.\n\nViệc khám phá các thực thể mới sẽ hé lộ những dự án nghiên cứu dị thường bị ẩn giấu. Khi đã phát hiện đủ số lượng thực thể, bạn có thể nâng cấp cột đá Hư Không.\n\nMở Sổ Tay Thực Thể Dị Thường bằng biểu tượng sổ tay thực thể ở góc dưới bên phải màn hình.</EntityCodex.helpText>
+
+  <!-- EN: studying entities -->
+  <StudyingEntities.label>nghiên cứu thực thể</StudyingEntities.label>
+  <!-- EN: Colonists assigned to 'Dark study' work will STUDY diverse entities including creatures and structures.\n\nStudy structures like the void monolith by selecting it and toggling the 'Study' option. Some entities must be captured to a holding platform or spot before they can be studied.\n\nStudying advances Anomaly research projects. Open the 'Research' tab, then select the 'Anomaly' sub-tab to view Anomaly research projects. -->
+  <StudyingEntities.helpText>Dân thuộc địa được giao công việc 'Nghiên Cứu Dị Thường' sẽ NGHIÊN CỨU nhiều loại thực thể khác nhau bao gồm sinh vật lẫn công trình.\n\nHãy nghiên cứu các công trình như cột đá Hư Không bằng cách chọn vào nó và bật tùy chọn 'Nghiên cứu'. Một số thực thể phải được bắt giữ đưa vào bệ giam giữ thực thể hoặc điểm giam giữ tạm trước khi có thể nghiên cứu.\n\nViệc nghiên cứu giúp thúc đẩy các dự án nghiên cứu dị thường. Mở thẻ 'Nghiên Cứu', rồi chọn thẻ phụ 'Dị Thường' để xem các dự án nghiên cứu dị thường.</StudyingEntities.helpText>
+
+  <!-- EN: suppressing entities -->
+  <SuppressingEntities.label>chế ngự thực thể</SuppressingEntities.label>
+  <!-- EN: Some entities become more active over time, even in captivity. If an entity's activity bar fills completely, it will do something extremely dangerous.\n\nTo prevent full activation, you must periodically SUPPRESS it. Wardens will suppress entities. -->
+  <SuppressingEntities.helpText>Một số thực thể sẽ hoạt động mạnh hơn theo thời gian, ngay cả khi bị giam cầm. Nếu thanh mức độ hoạt động của một thực thể đầy hoàn toàn, nó sẽ gây ra chuyện cực kỳ nguy hiểm.\n\nĐể ngăn chặn kích hoạt toàn phần, bạn phải định kỳ CHẾ NGỰ nó. Các Cai Ngục sẽ đảm nhận việc chế ngự thực thể.</SuppressingEntities.helpText>
+
+  <!-- EN: void provocation -->
+  <VoidProvocation.label>khiêu khích hư không</VoidProvocation.label>
+  <!-- EN: Use the void provocation psychic ritual to discover and capture new entities.\n\nDiscovering entities will let you advance the void monolith to higher levels, and unlock new research projects. Capturing more entities will let you complete Anomaly research projects faster.\n\nPlace a psychic ritual spot in order to perform the void provocation ritual. -->
+  <VoidProvocation.helpText>Hãy sử dụng nghi lễ tâm linh hắc ám khiêu khích Hư Không để khám phá và bắt giữ những thực thể mới.\n\nViệc phát hiện thêm thực thể sẽ cho phép bạn nâng cột đá Hư Không lên các cấp độ cao hơn và mở khóa những dự án nghiên cứu mới. Bắt giữ càng nhiều thực thể sẽ giúp bạn hoàn thành các dự án nghiên cứu dị thường nhanh hơn.\n\nHãy đặt một điểm nghi lễ tâm linh hắc ám để tiến hành nghi lễ khiêu khích Hư Không.</VoidProvocation.helpText>
+  
+</LanguageData>

@@ -1,0 +1,100 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+<!-- EN: animal gather speed -->
+  <AnimalGatherSpeed.label>tốc độ thu hoạch từ động vật</AnimalGatherSpeed.label>
+  <!-- EN: The speed at which this person milks, shears, and otherwise gathers resources from animals. -->
+  <AnimalGatherSpeed.description>Tốc độ người này vắt sữa, cắt lông và thu gom các tài nguyên khác từ động vật.</AnimalGatherSpeed.description>
+  
+  <!-- EN: animal gather yield -->
+  <AnimalGatherYield.label>sản lượng thu hoạch từ động vật</AnimalGatherYield.label>
+  <!-- EN: The percentage yield someone receives when they shear, milk, or otherwise gather resources from a living animal.\n\nHigher percentages reduce the chance of wasting the product. -->
+  <AnimalGatherYield.description>Tỉ lệ phần trăm sản lượng một người nhận được khi cắt lông, vắt sữa hoặc thu gom tài nguyên khác từ một con vật đang sống.\n\nTỉ lệ phần trăm càng cao sẽ càng giảm nguy cơ làm lãng phí sản phẩm.</AnimalGatherYield.description>
+  
+  <!-- EN: cleaning speed multiplier -->
+  <CleaningSpeed.label>hệ số tốc độ dọn dẹp</CleaningSpeed.label>
+  <!-- EN: A multiplier on how fast this cleans up filth from the ground. -->
+  <CleaningSpeed.description>Hệ số nhân lên tốc độ dọn sạch chất bẩn trên mặt đất.</CleaningSpeed.description>
+  
+  <!-- EN: construction speed -->
+  <ConstructionSpeed.label>tốc độ xây dựng</ConstructionSpeed.label>
+  <!-- EN: The speed at which this person constructs and repairs buildings. -->
+  <ConstructionSpeed.description>Tốc độ người này xây dựng và sửa chữa công trình.</ConstructionSpeed.description>
+  
+  <!-- EN: construct success chance -->
+  <ConstructSuccessChance.label>tỉ lệ xây dựng thành công</ConstructSuccessChance.label>
+  <!-- EN: The chance that this person will succeed in constructing something.\nFailing means wasting time and resources. -->
+  <ConstructSuccessChance.description>Tỉ lệ người này xây dựng thành công một công trình.\nThất bại đồng nghĩa với việc lãng phí thời gian và tài nguyên.</ConstructSuccessChance.description>
+  
+  <!-- EN: deep drilling speed -->
+  <DeepDrillingSpeed.label>tốc độ khoan sâu</DeepDrillingSpeed.label>
+  <!-- EN: A speed at which this person uses a deep drill to extract underground resources. -->
+  <DeepDrillingSpeed.description>Tốc độ người này vận hành máy khoan sâu để khai thác tài nguyên dưới lòng đất.</DeepDrillingSpeed.description>
+  
+  <!-- EN: drug crop harvest yield -->
+  <DrugHarvestYield.label>sản lượng thu hoạch cây dược chất</DrugHarvestYield.label>
+  <!-- EN: The yield this person gets when harvesting drug crops.\n\nLow yields give a chance that this person will accidentally waste the harvest. High yields increase the yield from each plant. -->
+  <DrugHarvestYield.description>Sản lượng người này nhận được khi thu hoạch các loại cây dược chất.\n\nSản lượng thấp khiến người này có nguy cơ vô tình làm lãng phí vụ thu hoạch. Sản lượng cao sẽ làm tăng lượng thu được từ mỗi cây.</DrugHarvestYield.description>
+  
+  <!-- EN: repair success chance -->
+  <FixBrokenDownBuildingSuccessChance.label>tỉ lệ sửa chữa thành công</FixBrokenDownBuildingSuccessChance.label>
+  <!-- EN: The chance that this person will successfully repair a broken down building using a component.\n\nFailing means wasting time and resources.\nNote that this only applies to repairing breakdowns, which is different from repairing damage. -->
+  <FixBrokenDownBuildingSuccessChance.description>Tỉ lệ người này sửa chữa thành công một công trình bị hỏng hóc bằng linh kiện.\n\nThất bại đồng nghĩa với việc lãng phí thời gian và tài nguyên.\nLưu ý rằng chỉ số này chỉ áp dụng cho việc sửa chữa sự cố hỏng hóc, khác với việc sửa chữa hư hại thông thường.</FixBrokenDownBuildingSuccessChance.description>
+  
+  <!-- EN: hacking speed -->
+  <HackingSpeed.label>tốc độ xâm nhập</HackingSpeed.label>
+  <!-- EN: How fast this person can hack into computer terminals. -->
+  <HackingSpeed.description>Tốc độ người này có thể xâm nhập vào các thiết bị đầu cuối máy tính.</HackingSpeed.description>
+  
+  <!-- EN: hacking stealth -->
+  <HackingStealth.label>độ ẩn mình khi xâm nhập</HackingStealth.label>
+  <!-- EN: How much hacking progress can be made on average before this person is temporarily locked out of a computer system. Only certain systems are capable of detecting hacking. -->
+  <HackingStealth.description>Lượng tiến trình xâm nhập trung bình có thể thực hiện được trước khi người này bị hệ thống máy tính khóa quyền truy cập tạm thời. Chỉ một số hệ thống nhất định mới có khả năng phát hiện hành vi xâm nhập.</HackingStealth.description>
+  
+  <!-- EN: hunting stealth -->
+  <HuntingStealth.label>độ ẩn mình khi đi săn</HuntingStealth.label>
+  <!-- EN: This stat reduces the chance of hunted animals attacking the hunter.\n\nA 0% score means no reduction.\nA 100% score means animals never attack. -->
+  <HuntingStealth.description>Chỉ số này giúp giảm tỉ lệ động vật bị săn quay lại tấn công thợ săn.\n\nMức 0% nghĩa là không giảm chút nào.\nMức 100% nghĩa là động vật không bao giờ tấn công.</HuntingStealth.description>
+  
+  <!-- EN: mining speed -->
+  <MiningSpeed.label>tốc độ khai mỏ</MiningSpeed.label>
+  <!-- EN: A speed at which this person mines away walls. -->
+  <MiningSpeed.description>Tốc độ người này đào phá các vách đá.</MiningSpeed.description>
+  
+  <!-- EN: mining yield -->
+  <MiningYield.label>sản lượng khai mỏ</MiningYield.label>
+  <!-- EN: The percentage of mined resources a miner will produce.\n\nThis applies to both wall mining and deep drill mining.\nThis doesn't affect the production rate of rock chunks from deep drills. -->
+  <MiningYield.description>Tỉ lệ phần trăm tài nguyên khai thác được mà thợ mỏ sẽ thu về.\n\nChỉ số này áp dụng cho cả việc đào vách đá lẫn khai thác bằng máy khoan sâu.\nĐiều này không ảnh hưởng đến tỉ lệ tạo ra các tảng đá từ máy khoan sâu.</MiningYield.description>
+  
+  <!-- EN: plant harvest yield -->
+  <PlantHarvestYield.label>sản lượng thu hoạch cây trồng</PlantHarvestYield.label>
+  <!-- EN: The yield this person gets when harvesting plants.\n\nLow yields give a chance that this person will accidentally waste the harvest. -->
+  <PlantHarvestYield.description>Sản lượng người này nhận được khi thu hoạch cây trồng.\n\nSản lượng thấp khiến người này có nguy cơ vô tình làm lãng phí vụ thu hoạch.</PlantHarvestYield.description>
+  
+  <!-- EN: plant work speed -->
+  <PlantWorkSpeed.label>tốc độ trồng trọt</PlantWorkSpeed.label>
+  <!-- EN: The speed at which this person sows and harvests plants. -->
+  <PlantWorkSpeed.description>Tốc độ người này gieo hạt và thu hoạch cây trồng.</PlantWorkSpeed.description>
+  
+  <!-- EN: reading speed -->
+  <ReadingSpeed.label>tốc độ đọc</ReadingSpeed.label>
+  <!-- EN: A multiplier on how fast this person can read. -->
+  <ReadingSpeed.description>Hệ số nhân lên tốc độ đọc của người này.</ReadingSpeed.description>
+  
+  <!-- EN: research speed -->
+  <ResearchSpeed.label>tốc độ nghiên cứu</ResearchSpeed.label>
+  <!-- EN: How fast this person performs research and how quickly they can find things using scanning equipment. -->
+  <ResearchSpeed.description>Tốc độ người này thực hiện nghiên cứu và tốc độ tìm kiếm mục tiêu bằng thiết bị quét.</ResearchSpeed.description>
+  
+  <!-- EN: smoothing speed -->
+  <SmoothingSpeed.label>tốc độ làm nhẵn</SmoothingSpeed.label>
+  <!-- EN: A multiplier on the speed at which this person smooths rough stone floors and walls. -->
+  <SmoothingSpeed.description>Hệ số nhân lên tốc độ người này làm nhẵn nền đá và tường đá thô.</SmoothingSpeed.description>
+  
+  <!-- EN: global work speed -->
+  <WorkSpeedGlobal.label>tốc độ làm việc tổng</WorkSpeedGlobal.label>
+  <!-- EN: A multiplier on a character's speed at doing any kind of work. -->
+  <WorkSpeedGlobal.description>Hệ số nhân lên tốc độ làm bất kỳ loại công việc nào của nhân vật.</WorkSpeedGlobal.description>
+  <!-- EN: Offset from mechanitor -->
+  <WorkSpeedGlobal.parts.2.label>Bù trừ từ người điều khiển robot cơ giới</WorkSpeedGlobal.parts.2.label>
+  
+</LanguageData>

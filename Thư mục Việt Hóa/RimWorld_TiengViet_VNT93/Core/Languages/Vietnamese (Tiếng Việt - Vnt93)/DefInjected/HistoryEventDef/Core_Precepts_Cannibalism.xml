@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+<!-- EN: ate meal made from human meat -->
+  <AteHumanMeatAsIngredient.label>đã ăn món chế biến từ thịt người</AteHumanMeatAsIngredient.label>
+  
+  <!-- EN: ate human meat -->
+  <AteHumanMeatDirect.label>đã ăn thịt người</AteHumanMeatDirect.label>
+  
+  <!-- EN: butchered human -->
+  <ButcheredHuman.label>đã mổ thịt người</ButcheredHuman.label>
+  
+</LanguageData>

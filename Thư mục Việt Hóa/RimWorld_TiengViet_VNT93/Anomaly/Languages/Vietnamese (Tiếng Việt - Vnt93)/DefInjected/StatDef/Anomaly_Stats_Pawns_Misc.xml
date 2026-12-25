@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+<!-- EN: activity suppression speed -->
+  <ActivitySuppressionRate.label>tốc độ chế ngự hoạt động</ActivitySuppressionRate.label>
+  <!-- EN: The speed at which this person can suppress unnatural entities. A higher speed means they take less time to suppress each entity. -->
+  <ActivitySuppressionRate.description>Tốc độ người này có thể chế ngự các thực thể phi tự nhiên. Tốc độ cao hơn nghĩa là họ mất ít thời gian hơn để chế ngự mỗi thực thể.</ActivitySuppressionRate.description>
+  <!-- EN: {0} per hour -->
+  <ActivitySuppressionRate.formatString>{0} mỗi giờ</ActivitySuppressionRate.formatString>
+  
+  <!-- EN: entity study rate -->
+  <EntityStudyRate.label>tốc độ nghiên cứu thực thể</EntityStudyRate.label>
+  <!-- EN: The rate at which this person generates knowledge from studying unnatural entities. -->
+  <EntityStudyRate.description>Tốc độ người này tạo ra kiến thức từ việc nghiên cứu các thực thể phi tự nhiên.</EntityStudyRate.description>
+  
+  <!-- EN: study efficiency -->
+  <StudyEfficiency.label>hiệu quả nghiên cứu</StudyEfficiency.label>
+  <!-- EN: A multiplier on how much knowledge a person gets when studying unnatural entities. -->
+  <StudyEfficiency.description>Hệ số nhân đối với lượng kiến thức một người nhận được khi nghiên cứu các thực thể phi tự nhiên.</StudyEfficiency.description>
+  
+</LanguageData>

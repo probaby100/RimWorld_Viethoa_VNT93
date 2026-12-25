@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+<!-- EN: beret -->
+  <Apparel_Beret.label>mũ nồi</Apparel_Beret.label>
+  <!-- EN: A soft, round, flat-crowned hat. -->
+  <Apparel_Beret.description>Một chiếc mũ mềm, tròn và có chóp phẳng.</Apparel_Beret.description>
+  
+  <!-- EN: coronet -->
+  <Apparel_Coronet.label>tiểu vương miện</Apparel_Coronet.label>
+  <!-- EN: A small crown-like piece of headwear made of metal. -->
+  <Apparel_Coronet.description>Một món đội đầu nhỏ bằng kim loại có hình dáng tựa như vương miện.</Apparel_Coronet.description>
+  
+  <!-- EN: corset -->
+  <Apparel_Corset.label>áo nịt eo</Apparel_Corset.label>
+  <!-- EN: An embroidered corset with strong wire support to maintain a ladylike shape. -->
+  <Apparel_Corset.description>Một chiếc áo nịt eo thêu hoa văn có gọng dây nâng đỡ chắc chắn giúp giữ vóc dáng đài các.</Apparel_Corset.description>
+  
+  <!-- EN: crown -->
+  <Apparel_Crown.label>vương miện</Apparel_Crown.label>
+  <!-- EN: A crown of metal with an elaborate design. -->
+  <Apparel_Crown.description>Một chiếc vương miện bằng kim loại với thiết kế tinh xảo.</Apparel_Crown.description>
+  
+  <!-- EN: stellic crown -->
+  <Apparel_CrownStellic.label>vương miện thống lĩnh</Apparel_CrownStellic.label>
+  <!-- EN: A grand crown of metal with an elaborate, overbearing design. -->
+  <Apparel_CrownStellic.description>Một chiếc vương miện uy nghi bằng kim loại với thiết kế tinh xảo và đầy uy quyền.</Apparel_CrownStellic.description>
+  
+  <!-- EN: ladies hat -->
+  <Apparel_HatLadies.label>mũ quý cô</Apparel_HatLadies.label>
+  <!-- EN: A decorative traditional hat with complex embroidery. -->
+  <Apparel_HatLadies.description>Một chiếc mũ truyền thống mang tính trang trí với những đường thêu cầu kỳ.</Apparel_HatLadies.description>
+  
+  <!-- EN: top hat -->
+  <Apparel_HatTop.label>mũ chóp cao</Apparel_HatTop.label>
+  <!-- EN: A tall, stiff, shiny hat. -->
+  <Apparel_HatTop.description>Một chiếc mũ chóp cao, cứng cáp và bóng bẩy.</Apparel_HatTop.description>
+  
+  <!-- EN: prestige robe -->
+  <Apparel_RobeRoyal.label>áo choàng danh giá</Apparel_RobeRoyal.label>
+  <!-- EN: A long, flowing robe embroidered with complex decorative designs. -->
+  <Apparel_RobeRoyal.description>Một chiếc áo choàng dài thướt tha được thêu các họa tiết trang trí cầu kỳ.</Apparel_RobeRoyal.description>
+  
+  <!-- EN: formal shirt -->
+  <Apparel_ShirtRuffle.label>áo sơ mi lễ phục</Apparel_ShirtRuffle.label>
+  <!-- EN: A decorated formal shirt with buttons. -->
+  <Apparel_ShirtRuffle.description>Một chiếc áo sơ mi lễ phục có hàng cúc và họa tiết trang trí.</Apparel_ShirtRuffle.description>
+  
+  <!-- EN: formal vest -->
+  <Apparel_VestRoyal.label>áo gile lễ phục</Apparel_VestRoyal.label>
+  <!-- EN: A vest embroidered with complex decorative designs. -->
+  <Apparel_VestRoyal.description>Một chiếc áo gile được thêu các họa tiết trang trí cầu kỳ.</Apparel_VestRoyal.description>
+  
+</LanguageData>

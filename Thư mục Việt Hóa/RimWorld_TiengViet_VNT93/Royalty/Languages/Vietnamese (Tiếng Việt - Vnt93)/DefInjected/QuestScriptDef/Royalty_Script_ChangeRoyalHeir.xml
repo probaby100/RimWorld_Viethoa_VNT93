@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+<!-- EN:
+    <li>questDescription->\nIn order to consecrate making [titleHeir_nameFull] the heir of [titleHolder_nameFull]'s title, you must build a monument.\n\nThe monument will be [monumentSize] in size and will require these resources (total value [monumentRequiredResourcesMarketValue_money]):\n\n[monumentRequiredResources]\n\nFailing to finish the monument within 20 days is considered to profane the ritual. Your relations with [asker_factionName] will fall by 25, and the heir will not be changed.\n\nIf the monument is destroyed within [keepMonumentTicks_duration] days after completion, your relations with [asker_factionName] will fall by [goodwillChangeIfMonumentDestroyed].</li>
+  -->
+  <ChangeRoyalHeir.questDescriptionRules.rulesStrings>
+    <li>questDescription->\nĐể làm lễ phong nhận quyền thừa kế, đưa [titleHeir_nameFull] trở thành người kế vị tước vị của [titleHolder_nameFull], bạn phải xây dựng một đài tưởng niệm.\n\nĐài tưởng niệm sẽ có kích thước [monumentSize] và cần những tài nguyên sau (tổng giá trị [monumentRequiredResourcesMarketValue_money]):\n\n[monumentRequiredResources]\n\nKhông hoàn thành đài tưởng niệm trong vòng 20 ngày sẽ bị coi là làm ô uế nghi lễ. Quan hệ giữa bạn và [asker_factionName] sẽ giảm 25, và người thừa kế sẽ không được thay đổi.\n\nNếu đài tưởng niệm bị phá hủy trong vòng [keepMonumentTicks_duration] sau khi hoàn tất, quan hệ giữa bạn và [asker_factionName] sẽ giảm [goodwillChangeIfMonumentDestroyed].</li>
+  </ChangeRoyalHeir.questDescriptionRules.rulesStrings>
+  <!-- EN:
+    <li>questName->[titleHeir_nameDef]'s inheritance</li>
+  -->
+  <ChangeRoyalHeir.questNameRules.rulesStrings>
+    <li>questName->Quyền thừa kế của [titleHeir_nameDef]</li>
+  </ChangeRoyalHeir.questNameRules.rulesStrings>
+  <!-- EN: Time left: {0} -->
+  <ChangeRoyalHeir.InspectStringTimeLeft.slateRef>Thời gian còn lại: {0}</ChangeRoyalHeir.InspectStringTimeLeft.slateRef>
+  <!-- EN: [titleHolder_nameDef]'s heir change failed -->
+  <ChangeRoyalHeir.LetterTextAskerOffended.slateRef>Thay đổi người thừa kế của [titleHolder_nameDef] thất bại</ChangeRoyalHeir.LetterTextAskerOffended.slateRef>
+  <!-- EN: [asker_nameDef] is offended that you promised to consecrate the new inheritance, but did not build the monument within the prescribed time.\n\nYou lost 25 goodwill with [asker_faction_name]. -->
+  <ChangeRoyalHeir.LetterLabelAskerOffended.slateRef>[asker_nameDef] cảm thấy bị xúc phạm vì bạn đã hứa làm lễ phong nhận quyền thừa kế mới, nhưng lại không xây đài tưởng niệm đúng thời hạn quy định.\n\nBạn đã mất 25 điểm hảo cảm với [asker_faction_name].</ChangeRoyalHeir.LetterLabelAskerOffended.slateRef>
+  <!-- EN: Title holder died: {SUBJECT_definite} -->
+  <ChangeRoyalHeir.LetterLabelTitleHolderDied.slateRef>Người giữ tước vị qua đời: {SUBJECT_definite}</ChangeRoyalHeir.LetterLabelTitleHolderDied.slateRef>
+  <!-- EN: {SUBJECT_definite}, whose heir was in the process of being changed, has died. -->
+  <ChangeRoyalHeir.LetterTextTitleHolderDied.slateRef>{SUBJECT_definite}, người đang trong quá trình thay đổi người thừa kế, đã qua đời.</ChangeRoyalHeir.LetterTextTitleHolderDied.slateRef>
+  <!-- EN: Designated heir died: {SUBJECT_definite} -->
+  <ChangeRoyalHeir.LetterLabelDesignatedHeirDied.slateRef>Người thừa kế được chỉ định qua đời: {SUBJECT_definite}</ChangeRoyalHeir.LetterLabelDesignatedHeirDied.slateRef>
+  <!-- EN: {SUBJECT_definite}, who was supposed to become heir to a title, has died. -->
+  <ChangeRoyalHeir.LetterTextDesignatedHeirDied.slateRef>{SUBJECT_definite}, người vốn sẽ trở thành người kế vị một tước vị, đã qua đời.</ChangeRoyalHeir.LetterTextDesignatedHeirDied.slateRef>
+  <!-- EN: Monument destroyed -->
+  <ChangeRoyalHeir.LetterLabelMonumentDestroyed.slateRef>Đài tưởng niệm bị phá hủy</ChangeRoyalHeir.LetterLabelMonumentDestroyed.slateRef>
+  <!-- EN: [asker_nameDef] is offended that you promised to consecrate the new inheritance, but allowed the monument to be ruined soon after completion.\n\nYour relations with [asker_faction_name] have fallen by [goodwillChangeIfMonumentDestroyed]. -->
+  <ChangeRoyalHeir.LetterTextMonumentDestroyed.slateRef>[asker_nameDef] cảm thấy bị xúc phạm vì bạn đã hứa làm lễ phong nhận quyền thừa kế mới, nhưng lại để đài tưởng niệm bị phá hủy quá sớm sau khi hoàn tất.\n\nQuan hệ giữa bạn và [asker_faction_name] đã giảm [goodwillChangeIfMonumentDestroyed].</ChangeRoyalHeir.LetterTextMonumentDestroyed.slateRef>
+  <!-- EN: New heir: [titleHeir_nameDef] -->
+  <ChangeRoyalHeir.LetterLabelNewHeir.slateRef>Người thừa kế mới: [titleHeir_nameDef]</ChangeRoyalHeir.LetterLabelNewHeir.slateRef>
+  <!-- EN: [titleHeir_nameDef] is the new heir of [titleHolder_nameDef]. -->
+  <ChangeRoyalHeir.LetterTextNewHeir.slateRef>[titleHeir_nameDef] là người thừa kế mới của [titleHolder_nameDef].</ChangeRoyalHeir.LetterTextNewHeir.slateRef>
+  <!-- EN: Do not destroy the monument for {0} -->
+  <ChangeRoyalHeir.DontDestroyMonumentForDays.slateRef>Không phá hủy đài tưởng niệm trong {0}</ChangeRoyalHeir.DontDestroyMonumentForDays.slateRef>
+  <!-- EN: Do not destroy the monument for {0} -->
+  <ChangeRoyalHeir.DontDestroyMonumentForDaysTip.slateRef>Không phá hủy đài tưởng niệm trong {0}</ChangeRoyalHeir.DontDestroyMonumentForDaysTip.slateRef>
+  <!-- EN: Keep monument {0} -->
+  <ChangeRoyalHeir.KeepMonument.slateRef>Giữ nguyên đài tưởng niệm {0}</ChangeRoyalHeir.KeepMonument.slateRef>
+  
+</LanguageData>

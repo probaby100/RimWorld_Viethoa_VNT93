@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+<!-- Research -->
+  <!-- EN: Grav engine must be inspected -->
+  <MissingGravEngineInspection>Phải kiểm tra động cơ phản trọng lực</MissingGravEngineInspection>
+  <!-- EN: Requires inspection of -->
+  <RequiresInspectionof>Yêu cầu kiểm tra</RequiresInspectionof>
+  <!-- EN: Grav engine inspected -->
+  <RequireGravEngineInspected>Đã kiểm tra động cơ phản trọng lực</RequireGravEngineInspected>
+  
+  <!-- Ancient vents -->
+  <!-- EN: venting smoke. -->
+  <AncientSmokeVentActive>đang xả khói.</AncientSmokeVentActive>
+  <!-- EN: creating toxic fallout. -->
+  <AncientToxVentActive>đang tạo bụi phóng xạ độc.</AncientToxVentActive>
+  <!-- EN: venting heat. -->
+  <AncientHeatVentActive>đang xả nhiệt.</AncientHeatVentActive>
+  
+</LanguageData>

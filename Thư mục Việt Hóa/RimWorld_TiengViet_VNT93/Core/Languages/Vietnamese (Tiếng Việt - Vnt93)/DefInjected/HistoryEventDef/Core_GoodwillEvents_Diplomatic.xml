@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+<!-- EN: gave gift -->
+  <GaveGift.label>đã tặng quà</GaveGift.label>
+  
+  <!-- EN: peace talks backfired -->
+  <PeaceTalksBackfire.label>đàm phán hòa bình phản tác dụng</PeaceTalksBackfire.label>
+  
+  <!-- EN: peace talks disaster -->
+  <PeaceTalksDisaster.label>đàm phán hòa bình thảm họa</PeaceTalksDisaster.label>
+  
+  <!-- EN: peace talks success -->
+  <PeaceTalksSuccess.label>đàm phán hòa bình thành công</PeaceTalksSuccess.label>
+  
+  <!-- EN: peace talks triumph -->
+  <PeaceTalksTriumph.label>đàm phán hòa bình thắng lợi lớn</PeaceTalksTriumph.label>
+  
+  <!-- EN: requested military aid -->
+  <RequestedMilitaryAid.label>đã yêu cầu chi viện quân sự</RequestedMilitaryAid.label>
+  
+  <!-- EN: requested orbital trader -->
+  <RequestedOrbitalTrader.label>đã yêu cầu thương nhân quỹ đạo</RequestedOrbitalTrader.label>
+  
+  <!-- EN: requested trader -->
+  <RequestedTrader.label>đã yêu cầu thương nhân</RequestedTrader.label>
+  
+  <!-- EN: traded -->
+  <Traded.label>đã giao dịch</Traded.label>
+  
+</LanguageData>

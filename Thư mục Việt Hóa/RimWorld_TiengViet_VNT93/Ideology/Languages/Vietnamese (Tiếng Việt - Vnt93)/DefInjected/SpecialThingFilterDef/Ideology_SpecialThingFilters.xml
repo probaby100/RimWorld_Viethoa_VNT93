@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+<!-- EN: allow food with human meat -->
+  <AllowCannibal.label>cho phép thức ăn có thịt người</AllowCannibal.label>
+  <!-- EN: Allow food that is acceptable to cannibals (i.e. it contains human meat). This accounts for meals whose classification depends on their ingredients. -->
+  <AllowCannibal.description>Cho phép các món ăn phù hợp với người ăn thịt đồng loại (tức là có chứa thịt người). Bộ lọc này xét đến những bữa ăn mà cách phân loại phụ thuộc vào nguyên liệu chế biến.</AllowCannibal.description>
+  
+  <!-- EN: allow food with appetizing meat -->
+  <AllowCarnivore.label>cho phép thức ăn có thịt ngon miệng</AllowCarnivore.label>
+  <!-- EN: Allow food that is generally acceptable to meat eaters but unacceptable to vegetarians. This accounts for meals whose classification depends on their ingredients. This does not control human and insect meat. -->
+  <AllowCarnivore.description>Cho phép những món ăn nhìn chung phù hợp với người ăn thịt nhưng người ăn chay không thể chấp nhận. Bộ lọc này xét đến những bữa ăn mà cách phân loại phụ thuộc vào nguyên liệu chế biến. Tùy chọn này không kiểm soát thịt người và thịt côn trùng.</AllowCarnivore.description>
+  
+  <!-- EN: allow slave corpses -->
+  <AllowCorpsesSlave.label>cho phép xác nô lệ</AllowCorpsesSlave.label>
+  <!-- EN: Allow the dead bodies of slaves. -->
+  <AllowCorpsesSlave.description>Cho phép xác chết của nô lệ.</AllowCorpsesSlave.description>
+  
+  <!-- EN: allow food with insect meat -->
+  <AllowInsectMeat.label>cho phép thức ăn có thịt côn trùng</AllowInsectMeat.label>
+  <!-- EN: Allow food that contains insect meat. This accounts for meals whose classification depends on their ingredients. -->
+  <AllowInsectMeat.description>Cho phép các món ăn có chứa thịt côn trùng. Bộ lọc này xét đến những bữa ăn mà cách phân loại phụ thuộc vào nguyên liệu chế biến.</AllowInsectMeat.description>
+  
+  <!-- EN: allow vegetarian food -->
+  <AllowVegetarian.label>cho phép thức ăn chay</AllowVegetarian.label>
+  <!-- EN: Allow food that is acceptable to vegetarians but unacceptable to those that only eat meat. This accounts for meals whose classification depends on their ingredients. -->
+  <AllowVegetarian.description>Cho phép những món ăn phù hợp với người ăn chay nhưng những người chỉ ăn thịt không thể chấp nhận. Bộ lọc này xét đến những bữa ăn mà cách phân loại phụ thuộc vào nguyên liệu chế biến.</AllowVegetarian.description>
+  
+</LanguageData>

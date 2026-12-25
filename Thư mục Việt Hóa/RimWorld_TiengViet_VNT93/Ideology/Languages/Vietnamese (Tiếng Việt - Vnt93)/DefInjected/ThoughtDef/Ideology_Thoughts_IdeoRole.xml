@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+<!-- EN: Leader of different ideoligion -->
+  <IdeoLeaderResentmentAbhorrent.label>Thủ lĩnh khác hệ tư tưởng tín ngưỡng</IdeoLeaderResentmentAbhorrent.label>
+  <!-- EN: To accept direction from a {0} is utterly shameful and abhorrent. -->
+  <IdeoLeaderResentmentAbhorrent.stages.0.description>Việc phải nhận chỉ thị từ một {0} thật vô cùng nhục nhã và ghê tởm.</IdeoLeaderResentmentAbhorrent.stages.0.description>
+  
+  <!-- EN: Leader of different ideoligion -->
+  <IdeoLeaderResentmentDisapproved.label>Thủ lĩnh khác hệ tư tưởng tín ngưỡng</IdeoLeaderResentmentDisapproved.label>
+  <!-- EN: It's insulting to be ordered around by a {0}. -->
+  <IdeoLeaderResentmentDisapproved.stages.0.description>Thật là một sự sỉ nhục khi bị một {0} sai bảo.</IdeoLeaderResentmentDisapproved.stages.0.description>
+  
+  <!-- EN: Leader of different ideoligion -->
+  <IdeoLeaderResentmentHorrible.label>Thủ lĩnh khác hệ tư tưởng tín ngưỡng</IdeoLeaderResentmentHorrible.label>
+  <!-- EN: It's shameful to be ordered around by a {0}! -->
+  <IdeoLeaderResentmentHorrible.stages.0.description>Thật đáng xấu hổ khi bị một {0} sai bảo!</IdeoLeaderResentmentHorrible.stages.0.description>
+  
+  <!-- EN: Leader of different ideoligion -->
+  <IdeoLeaderResentmentStandard.label>Thủ lĩnh khác hệ tư tưởng tín ngưỡng</IdeoLeaderResentmentStandard.label>
+  <!-- EN: I don't like having a {0} as a leader. -->
+  <IdeoLeaderResentmentStandard.stages.0.description>Tôi không thích việc có một {0} làm thủ lĩnh.</IdeoLeaderResentmentStandard.stages.0.description>
+  
+  <!-- EN: Want {ROLE_label} apparel -->
+  <IdeoRoleApparelRequirementNotMet.stages.Want_apparel.label>Muốn trang phục {ROLE_label}</IdeoRoleApparelRequirementNotMet.stages.Want_apparel.label>
+  <!-- EN: I want to wear apparel appropriate for my role as {ROLE_labelDef} -->
+  <IdeoRoleApparelRequirementNotMet.stages.Want_apparel.description>Tôi muốn mặc trang phục phù hợp với vai trò {ROLE_labelDef} của mình</IdeoRoleApparelRequirementNotMet.stages.Want_apparel.description>
+  
+  <!-- EN: No {ROLE_label} -->
+  <IdeoRoleEmpty.stages.No.label>Không có {ROLE_label}</IdeoRoleEmpty.stages.No.label>
+  <!-- EN: {0}s must have {ROLE_labelIndef}! -->
+  <IdeoRoleEmpty.stages.No.description>Những {0} bắt buộc phải có {ROLE_labelIndef}!</IdeoRoleEmpty.stages.No.description>
+  
+  <!-- EN: Lost {ROLE_label} role -->
+  <IdeoRoleLost.stages.Lost_role.label>Mất vai trò {ROLE_label}</IdeoRoleLost.stages.Lost_role.label>
+  <!-- EN: I lost my role as {ROLE_labelDef}. -->
+  <IdeoRoleLost.stages.Lost_role.description>Tôi đã mất vai trò {ROLE_labelDef} của mình.</IdeoRoleLost.stages.Lost_role.description>
+  
+</LanguageData>

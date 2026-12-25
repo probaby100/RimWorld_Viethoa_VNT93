@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+<!-- EN: make baby food -->
+  <Make_BabyFood.label>làm thức ăn cho trẻ sơ sinh</Make_BabyFood.label>
+  <!-- EN: Make baby food, a nutritionally balanced vegetarian mash for babies. While easy to make in large quantities, only babies appreciate its bland taste and mushy texture. -->
+  <Make_BabyFood.description>Chế biến thức ăn cho trẻ sơ sinh, một món nghiền chay cân bằng dinh dưỡng dành riêng cho trẻ nhỏ. Dù dễ làm với số lượng lớn, chỉ có trẻ sơ sinh mới thích hương vị nhạt và kết cấu mềm nhuyễn của nó.</Make_BabyFood.description>
+  <!-- EN: vegetarian ingredients -->
+  <Make_BabyFood.ingredients.0.filter.customSummary>nguyên liệu chay</Make_BabyFood.ingredients.0.filter.customSummary>
+  <!-- EN: Making baby food. -->
+  <Make_BabyFood.jobString>Đang làm thức ăn cho trẻ sơ sinh.</Make_BabyFood.jobString>
+
+  <!-- EN: make baby food x4 -->
+  <Make_BabyFoodBulk.label>làm thức ăn cho trẻ sơ sinh x4</Make_BabyFoodBulk.label>
+  <!-- EN: Make bulk baby food, a nutritionally balanced vegetarian mash for babies. While easy to make in large quantities, only babies appreciate its bland taste and mushy texture. -->
+  <Make_BabyFoodBulk.description>Chế biến hàng loạt thức ăn cho trẻ sơ sinh, một món nghiền chay cân bằng dinh dưỡng dành riêng cho trẻ nhỏ. Dù dễ làm với số lượng lớn, chỉ có trẻ sơ sinh mới thích hương vị nhạt và kết cấu mềm nhuyễn của nó.</Make_BabyFoodBulk.description>
+  <!-- EN: vegetarian ingredients -->
+  <Make_BabyFoodBulk.ingredients.0.filter.customSummary>nguyên liệu chay</Make_BabyFoodBulk.ingredients.0.filter.customSummary>
+  <!-- EN: Making bulk baby food. -->
+  <Make_BabyFoodBulk.jobString>Đang làm hàng loạt thức ăn cho trẻ sơ sinh.</Make_BabyFoodBulk.jobString>
+  
+</LanguageData>

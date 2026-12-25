@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+<!-- EN: Surgery failed on {PATIENT_labelShort} -->
+  <SurgeryOutcomeBase.outcomes.1.letterLabel>Phẫu thuật thất bại trên {PATIENT_labelShort}</SurgeryOutcomeBase.outcomes.1.letterLabel>
+  <!-- EN: {SURGEON_labelShort} has committed a fatal error while operating on {PATIENT_labelShort} because of the special challenges of: {RECIPE_label}. -->
+  <SurgeryOutcomeBase.outcomes.1.letterText>{SURGEON_labelShort} đã mắc một sai sót chết người khi phẫu thuật cho {PATIENT_labelShort} do những thách thức đặc biệt của: {RECIPE_label}.</SurgeryOutcomeBase.outcomes.1.letterText>
+  <!-- EN: Surgery failed on {PATIENT_labelShort} -->
+  <SurgeryOutcomeBase.outcomes.2.letterLabel>Phẫu thuật thất bại trên {PATIENT_labelShort}</SurgeryOutcomeBase.outcomes.2.letterLabel>
+  <!-- EN: {SURGEON_labelShort} has failed catastrophically while operating on {PATIENT_labelShort} ({RECIPE_label}). -->
+  <SurgeryOutcomeBase.outcomes.2.letterText>{SURGEON_labelShort} đã thất bại thảm hại khi phẫu thuật cho {PATIENT_labelShort} ({RECIPE_label}).</SurgeryOutcomeBase.outcomes.2.letterText>
+  <!-- EN: Surgery failed on {PATIENT_labelShort} -->
+  <SurgeryOutcomeBase.outcomes.3.letterLabel>Phẫu thuật thất bại trên {PATIENT_labelShort}</SurgeryOutcomeBase.outcomes.3.letterLabel>
+  <!-- EN: {SURGEON_labelShort} has failed in a ridiculous way while operating on {PATIENT_labelShort} ({RECIPE_label}). -->
+  <SurgeryOutcomeBase.outcomes.3.letterText>{SURGEON_labelShort} đã thất bại một cách lố bịch khi phẫu thuật cho {PATIENT_labelShort} ({RECIPE_label}).</SurgeryOutcomeBase.outcomes.3.letterText>
+  <!-- EN: Surgery failed on {PATIENT_labelShort}: Sterilized -->
+  <SurgeryOutcomeBase.outcomes.4.letterLabel>Phẫu thuật thất bại trên {PATIENT_labelShort}: Bị vô sinh</SurgeryOutcomeBase.outcomes.4.letterLabel>
+  <!-- EN: {SURGEON_labelShort} has failed while operating on {PATIENT_labelShort} ({RECIPE_label}), leaving {PATIENT_objective} sterile. -->
+  <SurgeryOutcomeBase.outcomes.4.letterText>{SURGEON_labelShort} đã thất bại khi phẫu thuật cho {PATIENT_labelShort} ({RECIPE_label}), khiến {PATIENT_objective} bị vô sinh.</SurgeryOutcomeBase.outcomes.4.letterText>
+  <!-- EN: Surgery failed on {PATIENT_labelShort}: Sterilized -->
+  <SurgeryOutcomeBase.outcomes.5.letterLabel>Phẫu thuật thất bại trên {PATIENT_labelShort}: Bị vô sinh</SurgeryOutcomeBase.outcomes.5.letterLabel>
+  <!-- EN: {SURGEON_labelShort} has failed while operating on {PATIENT_labelShort} ({RECIPE_label}), leaving {PATIENT_objective} sterile. -->
+  <SurgeryOutcomeBase.outcomes.5.letterText>{SURGEON_labelShort} đã thất bại khi phẫu thuật cho {PATIENT_labelShort} ({RECIPE_label}), khiến {PATIENT_objective} bị vô sinh.</SurgeryOutcomeBase.outcomes.5.letterText>
+  <!-- EN: Surgery failed on {PATIENT_labelShort} -->
+  <SurgeryOutcomeBase.outcomes.6.letterLabel>Phẫu thuật thất bại trên {PATIENT_labelShort}</SurgeryOutcomeBase.outcomes.6.letterLabel>
+  <!-- EN: {SURGEON_labelShort} has failed in a minor way while operating on {PATIENT_labelShort} ({RECIPE_label}). -->
+  <SurgeryOutcomeBase.outcomes.6.letterText>{SURGEON_labelShort} đã mắc một sai sót nhỏ khi phẫu thuật cho {PATIENT_labelShort} ({RECIPE_label}).</SurgeryOutcomeBase.outcomes.6.letterText>
+
+  <!-- EN: Surgery failed on {PATIENT_labelShort} -->
+  <SurgeryOutcomeMinorFailure.outcomes.1.letterLabel>Phẫu thuật thất bại trên {PATIENT_labelShort}</SurgeryOutcomeMinorFailure.outcomes.1.letterLabel>
+  <!-- EN: {SURGEON_labelShort} has failed in a minor way while operating on {PATIENT_labelShort} ({RECIPE_label}). -->
+  <SurgeryOutcomeMinorFailure.outcomes.1.letterText>{SURGEON_labelShort} đã mắc một sai sót nhỏ khi phẫu thuật cho {PATIENT_labelShort} ({RECIPE_label}).</SurgeryOutcomeMinorFailure.outcomes.1.letterText>
+  
+</LanguageData>

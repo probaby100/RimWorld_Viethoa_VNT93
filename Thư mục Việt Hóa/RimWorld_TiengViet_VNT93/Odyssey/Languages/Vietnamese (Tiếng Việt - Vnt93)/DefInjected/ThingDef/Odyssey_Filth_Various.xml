@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+<!-- EN: chemfuel stain -->
+  <Filth_ChemfuelStain.label>vết nhiên liệu hóa học</Filth_ChemfuelStain.label>
+
+  <!-- EN: chipped ice -->
+  <Filth_ChippedIce.label>vụn băng</Filth_ChippedIce.label>
+
+  <!-- EN: volcanic ash -->
+  <Filth_VolcanicAsh.label>tro bụi núi lửa</Filth_VolcanicAsh.label>
+  
+</LanguageData>

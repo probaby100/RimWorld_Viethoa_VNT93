@@ -1,0 +1,380 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+<!-- EN:
+    <li>title->[maybeThe] [bookEvil] of [nounEvilUncountable]</li>
+    <li>title->[maybeThe] [bookEvil] of [nounEvilCountable]s</li>
+    <li>title->[maybeThe] [bookEvil] of the [nounEvilCountable]</li>
+    <li>title->[maybeThe] [nounEvilCountable]s [inThe] [placeEvil]</li>
+    <li>title->[maybeThe] [bookEvil] of [ANYPAWN_nameIndef]</li>
+    <li>title->[maybeThe] [nounEvilAny] [inThe] [placeEvil]</li>
+    <li>title->[maybeThe] [nounEvilAny] of [ANYPAWN_nameIndef]</li>
+    <li>title->[maybeThe] [adjectiveEvil] [nounEvilAny]</li>
+    <li>title->[ANYPAWN_nameIndef]'s [bookEvil]</li>
+    <li>title->[maybeThe] [bookCompound]</li>
+    <li>title->[ANYPAWN_nameIndef]'s [bookCompound]</li>
+    <li>title(p=0.5)->[firstHalfEvil][connector][nounEvilCountable]</li>
+    <li>title(p=0.5)->[firstHalfEvil][connector][nounEvilUncountable]</li>
+    <li>title(p=0.5)->[nounEvilCountable] [suffixEvil]</li>
+    <li>title(p=0.5)->[nounEvilUncountable] [suffixEvil]</li>
+    <li>bookCompound(p=2)->[firstHalfEvil][suffixEvil]</li>
+    <li>bookCompound->[firstHalfEvil][connector][suffixEvil]</li>
+    <li>connector->'</li>
+    <li>connector->-</li>
+    <li>maybeThe-></li>
+    <li>maybeThe->The</li>
+    <li>bookEvil(p=2)->Book</li>
+    <li>bookEvil(p=2)->[firstHalfEvil][suffixEvil]</li>
+    <li>bookEvil->Tome</li>
+    <li>bookEvil->Codex</li>
+    <li>bookEvil->Writings</li>
+    <li>bookEvil->Record</li>
+    <li>bookEvil->Secrets</li>
+    <li>bookEvil->Chronicles</li>
+    <li>bookEvil->Cipher</li>
+    <li>bookEvil->Whispers</li>
+    <li>bookEvil->Testimony</li>
+    <li>bookEvil->Lamentations</li>
+    <li>bookEvil->Grimoire</li>
+    <li>bookEvil->Almanac</li>
+    <li>bookEvil->Manuscript</li>
+    <li>bookEvil->Annals</li>
+    <li>bookEvil->Incantations</li>
+    <li>bookEvil->Revelations</li>
+    <li>bookEvil->Manifesto</li>
+    <li>bookEvil->Testament</li>
+    <li>bookEvil->Fragments</li>
+    <li>bookEvil->Shards</li>
+    <li>inThe->in the</li>
+    <li>inThe->within the</li>
+    <li>inThe->beneath the</li>
+    <li>inThe->under the</li>
+    <li>inThe->by the</li>
+    <li>inThe->on the</li>
+    <li>inThe->across the</li>
+    <li>adjectiveEvil(p=3)->Void</li>
+    <li>adjectiveEvil->Golden</li>
+    <li>adjectiveEvil->Unnatural</li>
+    <li>adjectiveEvil->Dark</li>
+    <li>adjectiveEvil->Black</li>
+    <li>adjectiveEvil->Deep</li>
+    <li>adjectiveEvil->Ancient</li>
+    <li>adjectiveEvil->Corrupt</li>
+    <li>adjectiveEvil->Blood</li>
+    <li>adjectiveEvil->Chaos</li>
+    <li>adjectiveEvil->Abyssal</li>
+    <li>adjectiveEvil->Uncanny</li>
+    <li>adjectiveEvil->Phantom</li>
+    <li>adjectiveEvil->Cryptic</li>
+    <li>adjectiveEvil->Whispering</li>
+    <li>adjectiveEvil->Forgotten</li>
+    <li>adjectiveEvil->Veiled</li>
+    <li>adjectiveEvil->Forbidden</li>
+    <li>adjectiveEvil->Subsurface</li>
+    <li>adjectiveEvil->Snake</li>
+    <li>nounEvilAny->[nounEvilCountable]</li>
+    <li>nounEvilAny->[nounEvilUncountable]</li>
+    <li>nounEvilUncountable->Fleshmass</li>
+    <li>nounEvilUncountable->Bioferrite</li>
+    <li>nounEvilUncountable->Deadlife</li>
+    <li>nounEvilUncountable->Archotech</li>
+    <li>nounEvilUncountable->Necrotech</li>
+    <li>nounEvilUncountable->Horax</li>
+    <li>nounEvilUncountable->Blood</li>
+    <li>nounEvilUncountable->Undeath</li>
+    <li>nounEvilUncountable->Power</li>
+    <li>nounEvilUncountable->Whispers</li>
+    <li>nounEvilUncountable->Knowledge</li>
+    <li>nounEvilUncountable->Horror</li>
+    <li>nounEvilUncountable->Fungi</li>
+    <li>nounEvilUncountable->Putrescence</li>
+    <li>nounEvilUncountable->Rituals</li>
+    <li>nounEvilUncountable->Murder</li>
+    <li>nounEvilUncountable->Darkness</li>
+    <li>nounEvilUncountable->Madness</li>
+    <li>nounEvilUncountable->Chaos</li>
+    <li>nounEvilUncountable->Despair</li>
+    <li>nounEvilUncountable->Suffering</li>
+    <li>nounEvilUncountable->Nightmares</li>
+    <li>nounEvilUncountable->Corruption</li>
+    <li>nounEvilUncountable->Doom</li>
+    <li>nounEvilUncountable->Terror</li>
+    <li>nounEvilUncountable->Malevolence</li>
+    <li>nounEvilUncountable->Shadows</li>
+    <li>nounEvilUncountable->Void</li>
+    <li>nounEvilUncountable->Gold</li>
+    <li>nounEvilCountable->Ghoul</li>
+    <li>nounEvilCountable->Gorehulk</li>
+    <li>nounEvilCountable->Noctol</li>
+    <li>nounEvilCountable->Shambler</li>
+    <li>nounEvilCountable->Fleshbeast</li>
+    <li>nounEvilCountable->Nociosphere</li>
+    <li>nounEvilCountable->Corpse</li>
+    <li>nounEvilCountable->Cube</li>
+    <li>nounEvilCountable->Revenant</li>
+    <li>nounEvilCountable->Metalhorror</li>
+    <li>nounEvilCountable->Abductor</li>
+    <li>nounEvilCountable->Duplicator</li>
+    <li>nounEvilCountable->Mutator</li>
+    <li>nounEvilCountable->Harbinger</li>
+    <li>nounEvilCountable->Sightstealer</li>
+    <li>nounEvilCountable->Chimera</li>
+    <li>nounEvilCountable->Devourer</li>
+    <li>nounEvilCountable->Shard</li>
+    <li>nounEvilCountable->Sculpture</li>
+    <li>nounEvilCountable->Serum</li>
+    <li>nounEvilCountable->Cult</li>
+    <li>nounEvilCountable->Cultist</li>
+    <li>nounEvilCountable->Goat</li>
+    <li>nounEvilCountable->Shadow</li>
+    <li>nounEvilCountable->Lurker</li>
+    <li>nounEvilCountable->Rites</li>
+    <li>nounEvilCountable->Hex</li>
+    <li>nounEvilCountable->Snake</li>
+    <li>nounEvilCountable->Feaster</li>
+    <li>placeEvil->Ocean</li>
+    <li>placeEvil->Void</li>
+    <li>placeEvil->Abyss</li>
+    <li>placeEvil->Deep</li>
+    <li>placeEvil->Shadows</li>
+    <li>placeEvil->Tombs</li>
+    <li>placeEvil->Darkness</li>
+    <li>placeEvil->Mountain</li>
+    <li>placeEvil->Chamber</li>
+    <li>placeEvil->Catacombs</li>
+    <li>placeEvil->Sanctum</li>
+    <li>placeEvil->Grove</li>
+    <li>placeEvil->Earth</li>
+    <li>placeEvil->Stars</li>
+    <li>placeEvil->Ocean</li>
+    <li>placeEvil->Depths</li>
+    <li>placeEvil->Underverse</li>
+    <li>placeEvil->Caverns</li>
+    <li>firstHalfEvil->vibro</li>
+    <li>firstHalfEvil->kelno</li>
+    <li>firstHalfEvil->nekro</li>
+    <li>firstHalfEvil->chrono</li>
+    <li>firstHalfEvil->drago</li>
+    <li>firstHalfEvil->krimi</li>
+    <li>firstHalfEvil->vadi</li>
+    <li>firstHalfEvil->horror</li>
+    <li>firstHalfEvil->nocio</li>
+    <li>firstHalfEvil->xeno</li>
+    <li>firstHalfEvil->psycho</li>
+    <li>firstHalfEvil->voro</li>
+    <li>firstHalfEvil->tyrano</li>
+    <li>firstHalfEvil->inverno</li>
+    <li>firstHalfEvil->phobo</li>
+    <li>firstHalfEvil->leva</li>
+    <li>suffixEvil->nomicon</li>
+    <li>suffixEvil->doron</li>
+    <li>suffixEvil->nax</li>
+    <li>suffixEvil->novicon</li>
+    <li>suffixEvil->vokon</li>
+    <li>suffixEvil->mancy</li>
+    <li>suffixEvil->gorgon</li>
+    <li>suffixEvil->morth</li>
+    <li>suffixEvil->cypher</li>
+    <li>suffixEvil->vex</li>
+    <li>suffixEvil->vortex</li>
+    <li>suffixEvil->nox</li>
+    <li>suffixEvil->cybex</li>
+    <li>suffixEvil->voron</li>
+    <li>suffixEvil->karnix</li>
+    <li>suffixEvil->nemex</li>
+    <li>suffixEvil->vexor</li>
+    <li>suffixEvil->tronix</li>
+    <li>suffixEvil->cryptex</li>
+    <li>suffixEvil->chaonix</li>
+    <li>suffixEvil->nix</li>
+    <li>suffixEvil->vix</li>
+  -->
+  <Namer_Tome.rulePack.rulesStrings>
+    <li>title->[maybeThe] [bookEvil] về [nounEvilUncountable]</li>
+    <li>title->[maybeThe] [bookEvil] về những [nounEvilCountable]</li>
+    <li>title->[maybeThe] [bookEvil] của [nounEvilCountable]</li>
+    <li>title->[maybeThe] Những [nounEvilCountable] [inThe] [placeEvil]</li>
+    <li>title->[maybeThe] [bookEvil] về [ANYPAWN_nameIndef]</li>
+    <li>title->[maybeThe] [nounEvilAny] [inThe] [placeEvil]</li>
+    <li>title->[maybeThe] [nounEvilAny] của [ANYPAWN_nameIndef]</li>
+    <li>title->[maybeThe] [nounEvilAny] [adjectiveEvil]</li>
+    <li>title->[bookEvil] của [ANYPAWN_nameIndef]</li>
+    <li>title->[maybeThe] [bookCompound]</li>
+    <li>title->[bookCompound] của [ANYPAWN_nameIndef]</li>
+    <li>title(p=0.5)->[firstHalfEvil][connector][nounEvilCountable]</li>
+    <li>title(p=0.5)->[firstHalfEvil][connector][nounEvilUncountable]</li>
+    <li>title(p=0.5)->[suffixEvil] [nounEvilCountable]</li>
+    <li>title(p=0.5)->[suffixEvil] [nounEvilUncountable]</li>
+    <li>bookCompound(p=2)->[suffixEvil] [firstHalfEvil]</li>
+    <li>bookCompound->[suffixEvil][connector][firstHalfEvil]</li>
+    <li>connector->'</li>
+    <li>connector->-</li>
+    <li>maybeThe-></li>
+    <li>maybeThe->Cấm thư:</li>
+    <li>bookEvil(p=2)->Sách</li>
+    <li>bookEvil(p=2)->[suffixEvil] [firstHalfEvil]</li>
+    <li>bookEvil->Thư Tịch</li>
+    <li>bookEvil->Mật Điển</li>
+    <li>bookEvil->Bút Tích</li>
+    <li>bookEvil->Hồ Sơ</li>
+    <li>bookEvil->Bí Mật</li>
+    <li>bookEvil->Biên Niên Sử</li>
+    <li>bookEvil->Mật Mã</li>
+    <li>bookEvil->Lời Thì Thầm</li>
+    <li>bookEvil->Chứng Thư</li>
+    <li>bookEvil->Khúc Ai Ca</li>
+    <li>bookEvil->Ma Thư</li>
+    <li>bookEvil->Niên Giám</li>
+    <li>bookEvil->Thủ Bản</li>
+    <li>bookEvil->Sử Ký</li>
+    <li>bookEvil->Thần Chú</li>
+    <li>bookEvil->Khải Huyền</li>
+    <li>bookEvil->Tuyên Ngôn</li>
+    <li>bookEvil->Di Thư</li>
+    <li>bookEvil->Mảnh Chép</li>
+    <li>bookEvil->Tàn Tích</li>
+    <li>inThe->trong</li>
+    <li>inThe->bên trong</li>
+    <li>inThe->bên dưới</li>
+    <li>inThe->dưới đáy</li>
+    <li>inThe->bên rìa</li>
+    <li>inThe->trên</li>
+    <li>inThe->xuyên qua</li>
+    <li>adjectiveEvil(p=3)->Hư Không</li>
+    <li>adjectiveEvil->Vàng</li>
+    <li>adjectiveEvil->Dị Thường</li>
+    <li>adjectiveEvil->U Tối</li>
+    <li>adjectiveEvil->Đen Kịt</li>
+    <li>adjectiveEvil->Thâm Sâu</li>
+    <li>adjectiveEvil->Cổ Xưa</li>
+    <li>adjectiveEvil->Tha Hóa</li>
+    <li>adjectiveEvil->Đẫm Máu</li>
+    <li>adjectiveEvil->Hỗn Loạn</li>
+    <li>adjectiveEvil->Vực Thẳm</li>
+    <li>adjectiveEvil->Rợn Người</li>
+    <li>adjectiveEvil->Bóng Ma</li>
+    <li>adjectiveEvil->Kỳ Bí</li>
+    <li>adjectiveEvil->Thì Thầm</li>
+    <li>adjectiveEvil->Bị Lãng Quên</li>
+    <li>adjectiveEvil->Che Phủ</li>
+    <li>adjectiveEvil->Cấm Kỵ</li>
+    <li>adjectiveEvil->Dưới Lòng Đất</li>
+    <li>adjectiveEvil->Mãng Xà</li>
+    <li>nounEvilAny->[nounEvilCountable]</li>
+    <li>nounEvilAny->[nounEvilUncountable]</li>
+    <li>nounEvilUncountable->Khối Thịt Quái Dị</li>
+    <li>nounEvilUncountable->Sắt Sinh Học</li>
+    <li>nounEvilUncountable->Khí Gọi Xác</li>
+    <li>nounEvilUncountable->Siêu Trí Tuệ Archotech</li>
+    <li>nounEvilUncountable->Công Nghệ Tử Thi</li>
+    <li>nounEvilUncountable->Thần Máy Horax</li>
+    <li>nounEvilUncountable->Máu Tươi</li>
+    <li>nounEvilUncountable->Sự Bất Tử Đọa Đày</li>
+    <li>nounEvilUncountable->Quyền Năng</li>
+    <li>nounEvilUncountable->Những Lời Thì Thầm</li>
+    <li>nounEvilUncountable->Tri Thức</li>
+    <li>nounEvilUncountable->Nỗi Kinh Hoàng</li>
+    <li>nounEvilUncountable->Nấm Mốc Hắc Ám</li>
+    <li>nounEvilUncountable->Sự Mục Rữa</li>
+    <li>nounEvilUncountable->Nghi Lễ Tà Ác</li>
+    <li>nounEvilUncountable->Tội Ác Sát Nhân</li>
+    <li>nounEvilUncountable->Bóng Đêm</li>
+    <li>nounEvilUncountable->Cơn Điên Loạn</li>
+    <li>nounEvilUncountable->Hỗn Mang</li>
+    <li>nounEvilUncountable->Tuyệt Vọng</li>
+    <li>nounEvilUncountable->Nỗi Thống Khổ</li>
+    <li>nounEvilUncountable->Cơn Ác Mộng</li>
+    <li>nounEvilUncountable->Sự Tha Hóa</li>
+    <li>nounEvilUncountable->Ngày Tận Thế</li>
+    <li>nounEvilUncountable->Nỗi Khiếp Sợ</li>
+    <li>nounEvilUncountable->Ác Ý Thâm Độc</li>
+    <li>nounEvilUncountable->Những Cái Bóng</li>
+    <li>nounEvilUncountable->Hư Không</li>
+    <li>nounEvilUncountable->Vàng Ròng</li>
+    <li>nounEvilCountable->Quái Nhân Ghoul</li>
+    <li>nounEvilCountable->Quái Khổng Lồ Gai Máu</li>
+    <li>nounEvilCountable->Quái Bóng Đêm</li>
+    <li>nounEvilCountable->Thây Ma Vật Vờ</li>
+    <li>nounEvilCountable->Quái Thú Thịt</li>
+    <li>nounEvilCountable->Khối Cầu Đau Đớn</li>
+    <li>nounEvilCountable->Xác Chết Dị Thường</li>
+    <li>nounEvilCountable->Khối Lập Phương</li>
+    <li>nounEvilCountable->Bóng Ma Thôi Miên</li>
+    <li>nounEvilCountable->Quái Vật Kim Loại Ký Sinh</li>
+    <li>nounEvilCountable->Kẻ Bắt Cóc</li>
+    <li>nounEvilCountable->Bản Thể Nhân Bản</li>
+    <li>nounEvilCountable->Kẻ Biến Dị</li>
+    <li>nounEvilCountable->Sứ Giả Điềm Gở</li>
+    <li>nounEvilCountable->Quái Tàng Hình Sightstealer</li>
+    <li>nounEvilCountable->Quái Thú Chắp Vá</li>
+    <li>nounEvilCountable->Quái Thú Nuốt Chửng</li>
+    <li>nounEvilCountable->Mảnh Vỡ Siêu Trí Tuệ</li>
+    <li>nounEvilCountable->Tượng Điêu Khắc Hư Không</li>
+    <li>nounEvilCountable->Huyết Thanh Dị Thường</li>
+    <li>nounEvilCountable->Giáo Phái Tà Đạo</li>
+    <li>nounEvilCountable->Tín Đồ Tà Giáo</li>
+    <li>nounEvilCountable->Dê Tế Thần</li>
+    <li>nounEvilCountable->Bóng Đen</li>
+    <li>nounEvilCountable->Kẻ Rình Rập</li>
+    <li>nounEvilCountable->Nghi Thức Hắc Ám</li>
+    <li>nounEvilCountable->Lời Nguyền Hắc Ám</li>
+    <li>nounEvilCountable->Rắn Độc</li>
+    <li>nounEvilCountable->Kẻ Ăn Thịt Người</li>
+    <li>placeEvil->Đại Dương Đen</li>
+    <li>placeEvil->Hư Không</li>
+    <li>placeEvil->Vực Thẳm</li>
+    <li>placeEvil->Lòng Sâu</li>
+    <li>placeEvil->Vùng Bóng Tối</li>
+    <li>placeEvil->Những Ngôi Mộ Cổ</li>
+    <li>placeEvil->Màn Đêm Tăm Tối</li>
+    <li>placeEvil->Ngọn Núi</li>
+    <li>placeEvil->Mật Thất</li>
+    <li>placeEvil->Hầm Mộ</li>
+    <li>placeEvil->Thánh Điện</li>
+    <li>placeEvil->Khu Rừng Thiêng</li>
+    <li>placeEvil->Lòng Đất</li>
+    <li>placeEvil->Những Vì Sao</li>
+    <li>placeEvil->Biển Cả Sâu Thẳm</li>
+    <li>placeEvil->Chốn Sâu Thẳm</li>
+    <li>placeEvil->Âm Giới</li>
+    <li>placeEvil->Hang Động Ngầm</li>
+    <li>firstHalfEvil->Chấn Động</li>
+    <li>firstHalfEvil->Hắc Ám</li>
+    <li>firstHalfEvil->Tử Linh</li>
+    <li>firstHalfEvil->Thời Không</li>
+    <li>firstHalfEvil->Hắc Long</li>
+    <li>firstHalfEvil->Tội Lỗi</li>
+    <li>firstHalfEvil->Cuồng Loạn</li>
+    <li>firstHalfEvil->Kinh Hoàng</li>
+    <li>firstHalfEvil->Thống Khổ</li>
+    <li>firstHalfEvil->Dị Giới</li>
+    <li>firstHalfEvil->Tâm Linh</li>
+    <li>firstHalfEvil->Nuốt Chửng</li>
+    <li>firstHalfEvil->Bạo Chúa</li>
+    <li>firstHalfEvil->Địa Ngục</li>
+    <li>firstHalfEvil->Ám Ảnh</li>
+    <li>firstHalfEvil->Huyết Lệ</li>
+    <li>suffixEvil->Kinh Thư</li>
+    <li>suffixEvil->Bảo Điển</li>
+    <li>suffixEvil->Biên Niên Thư</li>
+    <li>suffixEvil->Tân Thư</li>
+    <li>suffixEvil->Mật Ngữ</li>
+    <li>suffixEvil->Cấm Thuật</li>
+    <li>suffixEvil->Ác Thần Thư</li>
+    <li>suffixEvil->Tử Điển</li>
+    <li>suffixEvil->Mật Mã</li>
+    <li>suffixEvil->Lời Nguyền</li>
+    <li>suffixEvil->Vòng Xoáy</li>
+    <li>suffixEvil->Bóng Đêm</li>
+    <li>suffixEvil->Cơ Mật Thư</li>
+    <li>suffixEvil->Thực Thư</li>
+    <li>suffixEvil->Huyết Thư</li>
+    <li>suffixEvil->Oán Thư</li>
+    <li>suffixEvil->Ám Thư</li>
+    <li>suffixEvil->Cơ Khí Điển</li>
+    <li>suffixEvil->Mộ Điển</li>
+    <li>suffixEvil->Hỗn Mang Thư</li>
+    <li>suffixEvil->Hư Vô Thư</li>
+    <li>suffixEvil->Độc Thư</li>
+  </Namer_Tome.rulePack.rulesStrings>
+  
+</LanguageData>

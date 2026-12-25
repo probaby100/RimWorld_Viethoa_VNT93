@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+<!-- EN: barn -->
+  <Barn.label>chuồng trại</Barn.label>
+
+  <!-- EN: barracks -->
+  <Barracks.label>phòng ngủ tập thể</Barracks.label>
+
+  <!-- EN: bedroom -->
+  <Bedroom.label>phòng ngủ</Bedroom.label>
+
+  <!-- EN: dining room -->
+  <DiningRoom.label>phòng ăn</DiningRoom.label>
+
+  <!-- EN: hospital -->
+  <Hospital.label>phòng y tế</Hospital.label>
+
+  <!-- EN: kitchen -->
+  <Kitchen.label>nhà bếp</Kitchen.label>
+
+  <!-- EN: laboratory -->
+  <Laboratory.label>phòng thí nghiệm</Laboratory.label>
+
+  <!-- EN: none -->
+  <None.label>không phân loại</None.label>
+
+  <!-- EN: prison barracks -->
+  <PrisonBarracks.label>phòng giam tập thể</PrisonBarracks.label>
+
+  <!-- EN: prison cell -->
+  <PrisonCell.label>phòng giam</PrisonCell.label>
+
+  <!-- EN: rec room -->
+  <RecRoom.label>phòng giải trí</RecRoom.label>
+
+  <!-- EN: room -->
+  <Room.label>phòng</Room.label>
+
+  <!-- EN: storeroom -->
+  <Storeroom.label>nhà kho</Storeroom.label>
+
+  <!-- EN: tomb -->
+  <Tomb.label>lăng mộ</Tomb.label>
+
+  <!-- EN: workshop -->
+  <Workshop.label>xưởng chế tác</Workshop.label>
+  
+</LanguageData>

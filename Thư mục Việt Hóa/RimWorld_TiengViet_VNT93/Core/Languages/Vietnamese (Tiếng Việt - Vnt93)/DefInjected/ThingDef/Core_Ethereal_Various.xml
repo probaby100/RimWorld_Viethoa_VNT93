@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+<!-- EN: blight -->
+  <Blight.label>bệnh rụi cây</Blight.label>
+  
+  <!-- EN: explosion -->
+  <Explosion.label>vụ nổ</Explosion.label>
+  
+  <!-- EN: flying -->
+  <PawnFlyer.label>đang bay</PawnFlyer.label>
+  
+  <!-- EN: flying -->
+  <PawnFlyer_Stun.label>đang bay</PawnFlyer_Stun.label>
+  
+  <!-- EN: disrupted soil -->
+  <PawnGroundSpawner.label>mặt đất bị xáo trộn</PawnGroundSpawner.label>
+  
+  <!-- EN: proximity trigger -->
+  <RadialTrigger.label>vùng kích hoạt tiệm cận</RadialTrigger.label>
+  
+  <!-- EN: rect trigger -->
+  <RectTrigger.label>bộ kích hoạt vùng chữ nhật</RectTrigger.label>
+  
+  <!-- EN: tornado -->
+  <Tornado.label>lốc xoáy</Tornado.label>
+  
+  <!-- EN: trigger container emptied -->
+  <TriggerContainerEmptied.label>bộ kích hoạt khi vật chứa trống</TriggerContainerEmptied.label>
+  
+  <!-- EN: trigger unfogged -->
+  <TriggerUnfogged.label>bộ kích hoạt khi tan sương mù</TriggerUnfogged.label>
+  
+  <!-- EN: tunnel -->
+  <TunnelHiveSpawner.label>đường hầm</TunnelHiveSpawner.label>
+  
+</LanguageData>

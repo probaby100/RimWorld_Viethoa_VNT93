@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+<!-- EN: ancient drop pod (incoming) -->
+  <DropPodIncomingAncient.label>khoang đổ bộ cổ đại (đang rơi)</DropPodIncomingAncient.label>
+
+  <!-- EN: mechanoid drop pod (incoming) -->
+  <DropPodIncomingMechanoidSoft.label>khoang đổ bộ cơ giới (đang rơi)</DropPodIncomingMechanoidSoft.label>
+
+  <!-- EN: ancient drop pod (leaving) -->
+  <DropPodLeavingAncient.label>khoang đổ bộ cổ đại (đang rời đi)</DropPodLeavingAncient.label>
+
+  <!-- EN: mechanoid drop pod (leaving) -->
+  <DropPodLeavingMechanoid.label>khoang đổ bộ cơ giới (đang rời đi)</DropPodLeavingMechanoid.label>
+
+  <!-- EN: lava rock (incoming) -->
+  <LavaRockIncoming.label>đá dung nham (đang rơi)</LavaRockIncoming.label>
+
+  <!-- EN: passenger shuttle (incoming) -->
+  <PassengerShuttleIncoming.label>tàu con thoi chở khách (đang đáp xuống)</PassengerShuttleIncoming.label>
+
+  <!-- EN: passenger shuttle (leaving) -->
+  <PassengerShuttleLeaving.label>tàu con thoi chở khách (đang rời đi)</PassengerShuttleLeaving.label>
+  
+</LanguageData>

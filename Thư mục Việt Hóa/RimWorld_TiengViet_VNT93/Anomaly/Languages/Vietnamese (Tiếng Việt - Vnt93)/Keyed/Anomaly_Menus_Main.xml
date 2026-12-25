@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+<!-- EN: Anomaly -->
+  <DifficultyAnomalySection>Dị thường</DifficultyAnomalySection>
+  <!-- EN: Anomaly threats -->
+  <Difficulty_AnomalyThreats_Label>Mối đe dọa Anomaly</Difficulty_AnomalyThreats_Label>
+  <!-- EN: Adjust the percentage of major threats that will be Anomaly-related. -->
+  <Difficulty_AnomalyThreats_Info>Điều chỉnh tỷ lệ phần trăm các mối đe dọa lớn sẽ liên quan đến Anomaly.</Difficulty_AnomalyThreats_Info>
+  <!-- EN: Anomaly threats (inactive) -->
+  <Difficulty_AnomalyThreatsInactive_Label>Mối đe dọa Anomaly (chưa kích hoạt)</Difficulty_AnomalyThreatsInactive_Label>
+  <!-- EN: Adjust the percentage of major threats that will be Anomaly-related when the monolith is not active. Only certain minor Anomaly incidents can occur when the monolith is inactive. -->
+  <Difficulty_AnomalyThreatsInactive_Info>Điều chỉnh tỷ lệ phần trăm các mối đe dọa lớn sẽ liên quan đến Anomaly khi cột đá chưa hoạt động. Chỉ một số sự cố Anomaly nhỏ mới có thể xảy ra khi cột đá chưa hoạt động.</Difficulty_AnomalyThreatsInactive_Info>
+  <!-- EN: Anomaly threats (active) -->
+  <Difficulty_AnomalyThreatsActive_Label>Mối đe dọa Anomaly (đã kích hoạt)</Difficulty_AnomalyThreatsActive_Label>
+  <!-- EN: Adjust the percentage of major threats that will be Anomaly-related when the monolith is active. With the current settings:\n  - {0} of major threats will be Anomaly-related at monolith level 1 and 5\n  - {1} of major threats will be Anomaly-related at monolith levels 2-4 -->
+  <Difficulty_AnomalyThreatsActive_Info>Điều chỉnh tỷ lệ phần trăm các mối đe dọa lớn sẽ liên quan đến Anomaly khi cột đá đang hoạt động. Với thiết lập hiện tại:\n  - {0} các mối đe dọa lớn sẽ liên quan đến Anomaly ở cột đá cấp 1 và 5\n  - {1} các mối đe dọa lớn sẽ liên quan đến Anomaly ở cột đá cấp 2-4</Difficulty_AnomalyThreatsActive_Info>
+  <!-- EN: Study efficiency -->
+  <Difficulty_StudyEfficiency_Label>Hiệu suất nghiên cứu</Difficulty_StudyEfficiency_Label>
+  <!-- EN: Add a multiplier to how much research is gained when studying unnatural entities. -->
+  <Difficulty_StudyEfficiency_Info>Thêm hệ số nhân cho lượng tiến độ nghiên cứu thu được khi nghiên cứu các thực thể dị thường.</Difficulty_StudyEfficiency_Info>
+
+  <!-- EN: Child shamblers -->
+  <Difficulty_ChildShamblersAllowed_Label>Thây ma vật vờ trẻ em</Difficulty_ChildShamblersAllowed_Label>
+  <!-- EN: Reanimated child shamblers will sometimes appear. -->
+  <Difficulty_ChildShamblersAllowed_Info>Thây ma vật vờ trẻ em được hồi sinh đôi khi sẽ xuất hiện.</Difficulty_ChildShamblersAllowed_Info>
+
+  <!-- EN: Anomaly settings -->
+  <AnomalySettings>Cài đặt Anomaly</AnomalySettings>
+  <!-- EN: Choose how you'd like to integrate Anomaly horror into your game: -->
+  <ChooseAnomalyPlaystyle>Chọn cách bạn muốn tích hợp yếu tố kinh dị của Anomaly vào trò chơi:</ChooseAnomalyPlaystyle>
+  <!-- EN: Update Anomaly storyteller settings. These can be modified during the game -->
+  <CanBeEditedInStorytellerSettings>Cập nhật cài đặt Anomaly của người kể chuyện. Các tùy chọn này có thể thay đổi trong lúc chơi</CanBeEditedInStorytellerSettings>
+  <!-- EN: Set to standard playstyle -->
+  <SetToStandardPlaystyle>Đặt về lối chơi tiêu chuẩn</SetToStandardPlaystyle>
+
+</LanguageData>

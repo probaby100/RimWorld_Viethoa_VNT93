@@ -1,0 +1,498 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+<!-- EN: role acceptance speech -->
+  <Speech_AcceptRole.label>bài phát biểu nhận vai trò</Speech_AcceptRole.label>
+  <!-- EN:
+    <li>r_logentry->[INITIATOR_nameDef] [spokeof] [speechtopic].</li>
+    <li>speechtopic->[INITIATOR_possessive] new role in the community</li>
+    <li>speechtopic->the responsibility of [INITIATOR_possessive] new role</li>
+    <li>speechtopic->the importance of [INITIATOR_possessive] new role</li>
+    <li>speechtopic->[INITIATOR_possessive] good qualities</li>
+    <li>speechtopic->[INITIATOR_possessive] strengths and how to leverage them</li>
+    <li>speechtopic->[INITIATOR_possessive] shortcomings</li>
+    <li>speechtopic->[INITIATOR_possessive] weaknesses and how to overcome them</li>
+    <li>speechtopic->[INITIATOR_possessive] desire to serve the community</li>
+    <li>speechtopic->[INITIATOR_possessive] dedication to [INITIATOR_possessive] beliefs</li>
+    <li>speechtopic->[INITIATOR_possessive] beliefs about the future</li>
+    <li>speechtopic->[INITIATOR_possessive] wish to serve a greater purpose</li>
+    <li>speechtopic->[INITIATOR_possessive] [PersonalCharacteristic] and how it relates to the role</li>
+    <li>speechtopic->how [INITIATOR_possessive] [PersonalCharacteristic] makes [INITIATOR_objective] suited for the role</li>
+    <li>speechtopic->how [INITIATOR_pronoun] will use [INITIATOR_possessive] [PersonalCharacteristic] to overcome obstacles</li>
+    <li>speechtopic->thankfulness</li>
+    <li>speechtopic->showing gratitude</li>
+    <li>speechtopic->life's purpose</li>
+    <li>speechtopic->the future of the colony</li>
+    <li>speechtopic->improving the colony</li>
+    <li>speechtopic->decision-making under stress</li>
+    <li>speechtopic->the social structure of the community</li>
+    <li>speechtopic->taking responsibility</li>
+    <li>speechtopic->putting a role above [INITIATOR_possessive] personal desires</li>
+  -->
+  <Speech_AcceptRole.logRulesInitiator.rulesStrings>
+    <li>r_logentry->[INITIATOR_nameDef] [spokeof] [speechtopic].</li>
+    <li>speechtopic->vai trò mới [INITIATOR_possessive] trong cộng đồng</li>
+    <li>speechtopic->trọng trách từ vai trò mới [INITIATOR_possessive]</li>
+    <li>speechtopic->tầm quan trọng của vai trò mới [INITIATOR_possessive]</li>
+    <li>speechtopic->những phẩm chất tốt đẹp [INITIATOR_possessive]</li>
+    <li>speechtopic->những điểm mạnh [INITIATOR_possessive] cùng cách phát huy chúng</li>
+    <li>speechtopic->những thiếu sót [INITIATOR_possessive]</li>
+    <li>speechtopic->những điểm yếu [INITIATOR_possessive] cùng cách khắc phục chúng</li>
+    <li>speechtopic->khao khát được phụng sự cộng đồng [INITIATOR_possessive]</li>
+    <li>speechtopic->sự tận hiến [INITIATOR_possessive] dành cho đức tin riêng [INITIATOR_possessive]</li>
+    <li>speechtopic->niềm tin [INITIATOR_possessive] vào tương lai</li>
+    <li>speechtopic->nguyện vọng [INITIATOR_possessive] được phụng sự một lý tưởng lớn lao hơn</li>
+    <li>speechtopic->[PersonalCharacteristic] riêng [INITIATOR_possessive] và mối liên hệ với vai trò này</li>
+    <li>speechtopic->cách mà [PersonalCharacteristic] riêng [INITIATOR_possessive] giúp [INITIATOR_objective] phù hợp với vai trò này</li>
+    <li>speechtopic->cách [INITIATOR_pronoun] sẽ vận dụng [PersonalCharacteristic] riêng [INITIATOR_possessive] để vượt qua trở ngại</li>
+    <li>speechtopic->lòng biết ơn</li>
+    <li>speechtopic->việc bày tỏ lòng tri ân</li>
+    <li>speechtopic->ý nghĩa của cuộc đời</li>
+    <li>speechtopic->tương lai của khu định cư</li>
+    <li>speechtopic->việc phát triển khu định cư</li>
+    <li>speechtopic->việc ra quyết định giữa lúc áp lực</li>
+    <li>speechtopic->cơ cấu xã hội của cộng đồng</li>
+    <li>speechtopic->tinh thần dám chịu trách nhiệm</li>
+    <li>speechtopic->việc đặt trách nhiệm vai trò lên trên ham muốn cá nhân [INITIATOR_possessive]</li>
+  </Speech_AcceptRole.logRulesInitiator.rulesStrings>
+  
+  <!-- EN: blinding speech -->
+  <Speech_Blinding.label>bài phát biểu nghi lễ làm mù</Speech_Blinding.label>
+  <!-- EN:
+    <li>r_logentry->[INITIATOR_nameDef] [spokeof] [speechtopic].</li>
+    <li>speechtopic->blindness</li>
+    <li>speechtopic->the purity of blindness</li>
+    <li>speechtopic->the spiritual meaning of the sightless</li>
+    <li>speechtopic->hidden worlds beyond sight</li>
+    <li>speechtopic->the falseness of our visual reality</li>
+    <li>speechtopic->the technique of blinding</li>
+    <li>speechtopic->the curse of sight</li>
+    <li>speechtopic->the jelly inside the eyeball</li>
+    <li>speechtopic->growing up sighted</li>
+    <li>speechtopic->growing up blind</li>
+    <li>speechtopic->exploring without seeing or moving</li>
+    <li>speechtopic->the true layers of reality under the visual</li>
+    <li>speechtopic->psychic connections</li>
+  -->
+  <Speech_Blinding.logRulesInitiator.rulesStrings>
+    <li>r_logentry->[INITIATOR_nameDef] [spokeof] [speechtopic].</li>
+    <li>speechtopic->sự mù lòa</li>
+    <li>speechtopic->vẻ thuần khiết của cảnh giới mù lòa</li>
+    <li>speechtopic->ý nghĩa tâm linh của những người không còn thị lực</li>
+    <li>speechtopic->những thế giới ẩn giấu vượt ngoài tầm mắt</li>
+    <li>speechtopic->tính giả tạo của thực tại mà mắt thường nhìn thấy</li>
+    <li>speechtopic->kỹ thuật thực hiện nghi lễ làm mù</li>
+    <li>speechtopic->lời nguyền của thị giác</li>
+    <li>speechtopic->lớp dịch nhầy bên trong nhãn cầu</li>
+    <li>speechtopic->thời thơ ấu còn nhìn thấy ánh sáng</li>
+    <li>speechtopic->quá trình trưởng thành trong cảnh mù lòa</li>
+    <li>speechtopic->cuộc du hành khám phá mà không cần nhìn hay cử động</li>
+    <li>speechtopic->những tầng thực tại chân thật bên dưới lớp vỏ thị giác</li>
+    <li>speechtopic->những kết nối tâm linh</li>
+  </Speech_Blinding.logRulesInitiator.rulesStrings>
+<!-- EN: conversion speech -->
+  <Speech_Conversion.label>bài phát biểu cải đạo</Speech_Conversion.label>
+  <!-- EN:
+    <li>r_logentry->[INITIATOR_nameDef] [spokeof] [speechtopic].</li>
+    <li>speechtopic->uniting for the greater good</li>
+    <li>speechtopic->the wrongness of apostasy</li>
+    <li>speechtopic->choosing right beliefs</li>
+    <li>speechtopic->the moral structure of the universe</li>
+    <li>speechtopic->right and wrong</li>
+    <li>speechtopic->the purpose of life</li>
+    <li>speechtopic->the meaning of life</li>
+    <li>speechtopic->mankind's history</li>
+    <li>speechtopic->the future of mankind</li>
+    <li>speechtopic->love and hate</li>
+    <li>speechtopic->fear and safety</li>
+    <li>speechtopic->the rightness of belonging</li>
+    <li>speechtopic->joining and belonging</li>
+    <li>speechtopic->false other beliefs</li>
+    <li>speechtopic->progress towards the future</li>
+  -->
+  <Speech_Conversion.logRulesInitiator.rulesStrings>
+    <li>r_logentry->[INITIATOR_nameDef] [spokeof] [speechtopic].</li>
+    <li>speechtopic->sự đoàn kết vì đại nghĩa chung</li>
+    <li>speechtopic->sự sai trái của việc bội giáo</li>
+    <li>speechtopic->việc lựa chọn đức tin đúng đắn</li>
+    <li>speechtopic->trật tự đạo đức của vũ trụ</li>
+    <li>speechtopic->lẽ đúng và điều sai</li>
+    <li>speechtopic->mục đích của cuộc sống</li>
+    <li>speechtopic->ý nghĩa của sự sống</li>
+    <li>speechtopic->lịch sử của nhân loại</li>
+    <li>speechtopic->tương lai của nhân loại</li>
+    <li>speechtopic->tình yêu thương và lòng thù hận</li>
+    <li>speechtopic->nỗi sợ hãi và sự bình an</li>
+    <li>speechtopic->chân lý của sự gắn bó cộng đồng</li>
+    <li>speechtopic->sự gia nhập và cảm giác thuộc về nhau</li>
+    <li>speechtopic->sự sai lầm của những đức tin khác</li>
+    <li>speechtopic->bước tiến hướng tới tương lai</li>
+  </Speech_Conversion.logRulesInitiator.rulesStrings>
+  
+  <!-- EN: celebration speech -->
+  <Speech_DateRitual.label>bài phát biểu lễ hội</Speech_DateRitual.label>
+  <!-- EN:
+    <li>r_logentry->[INITIATOR_nameDef] [praised] [praisetopic].</li>
+    <li>praisetopic->the joy of ideological celebrations</li>
+    <li>praisetopic->correct thinking</li>
+    <li>praisetopic->the moral structure of the universe</li>
+    <li>praisetopic->[INITIATOR_possessive] beliefs</li>
+    <li>praisetopic->togetherness</li>
+    <li>praisetopic->being together</li>
+    <li>praisetopic->sharing ideas</li>
+    <li>praisetopic->[INITIATOR_possessive] own group</li>
+  -->
+  <Speech_DateRitual.logRulesInitiator.rulesStrings>
+    <li>r_logentry->[INITIATOR_nameDef] [praised] [praisetopic].</li>
+    <li>praisetopic->niềm vui của những dịp lễ hội tín ngưỡng</li>
+    <li>praisetopic->lối tư duy đúng đắn</li>
+    <li>praisetopic->trật tự đạo đức của vũ trụ</li>
+    <li>praisetopic->những niềm tin [INITIATOR_possessive]</li>
+    <li>praisetopic->tình đoàn kết gắn bó</li>
+    <li>praisetopic->khoảnh khắc quây quần bên nhau</li>
+    <li>praisetopic->việc cùng nhau sẻ chia tư tưởng</li>
+    <li>praisetopic->cộng đồng riêng [INITIATOR_possessive]</li>
+  </Speech_DateRitual.logRulesInitiator.rulesStrings>
+  
+  <!-- EN: duel speech -->
+  <Speech_Duel.label>bài phát biểu quyết đấu</Speech_Duel.label>
+  <!-- EN:
+    <li>r_logentry->[INITIATOR_nameDef] [praised] [praisetopic].</li>
+    <li>praisetopic->death by blade</li>
+    <li>praisetopic->painful death</li>
+    <li>praisetopic->honorable death</li>
+    <li>praisetopic->honorable combat</li>
+    <li>praisetopic->grit and struggle</li>
+    <li>praisetopic->[AdjectiveBadass] weapons and fighters</li>
+    <li>praisetopic->the purity of physical conflict</li>
+    <li>praisetopic->love through death</li>
+    <li>praisetopic->expelling hate for health</li>
+    <li>praisetopic->strength over others</li>
+    <li>praisetopic->the conflict inherent in the universe</li>
+    <li>praisetopic->blood and dust</li>
+    <li>praisetopic->life and drama</li>
+    <li>praisetopic->anger and hope</li>
+    <li>praisetopic->rage and strength</li>
+  -->
+  <Speech_Duel.logRulesInitiator.rulesStrings>
+    <li>r_logentry->[INITIATOR_nameDef] [praised] [praisetopic].</li>
+    <li>praisetopic->cái chết dưới lưỡi gươm</li>
+    <li>praisetopic->cái chết đầy đớn đau</li>
+    <li>praisetopic->cái chết vinh quang</li>
+    <li>praisetopic->trận chiến danh dự</li>
+    <li>praisetopic->bản lĩnh kiên cường và cuộc đấu tranh sinh tồn</li>
+    <li>praisetopic->những vũ khí và chiến binh [AdjectiveBadass]</li>
+    <li>praisetopic->sự thuần khiết của giao đấu thể xác</li>
+    <li>praisetopic->tình yêu nảy nở qua cái chết</li>
+    <li>praisetopic->việc trút bỏ hận thù để thân tâm khỏe mạnh</li>
+    <li>praisetopic->sức mạnh chế ngự kẻ khác</li>
+    <li>praisetopic->bản chất xung đột vốn có trong vũ trụ</li>
+    <li>praisetopic->máu và bụi trần</li>
+    <li>praisetopic->cuộc đời và những kịch tính</li>
+    <li>praisetopic->cơn thịnh nộ và niềm hy vọng</li>
+    <li>praisetopic->cơn cuồng nộ và sức mạnh</li>
+  </Speech_Duel.logRulesInitiator.rulesStrings>
+<!-- EN: execution speech -->
+  <Speech_Execution.label>bài phát biểu hành quyết</Speech_Execution.label>
+  <!-- EN:
+    <li>r_logentry->[INITIATOR_nameDef] [spokeof] [speechtopic].</li>
+    <li>speechtopic->life and death</li>
+    <li>speechtopic->the necessity of justice</li>
+    <li>speechtopic->the methods of execution</li>
+    <li>speechtopic->death and cruelty</li>
+    <li>speechtopic->merciful killing</li>
+    <li>speechtopic->the mercy of a correct killing</li>
+    <li>speechtopic->the symbolism of death</li>
+    <li>speechtopic->capital punishment and its history</li>
+    <li>speechtopic->the reasons for the execution</li>
+  -->
+  <Speech_Execution.logRulesInitiator.rulesStrings>
+    <li>r_logentry->[INITIATOR_nameDef] [spokeof] [speechtopic].</li>
+    <li>speechtopic->sự sống và cái chết</li>
+    <li>speechtopic->tính tất yếu của công lý</li>
+    <li>speechtopic->các phương thức hành quyết</li>
+    <li>speechtopic->cái chết và sự tàn khốc</li>
+    <li>speechtopic->hành động kết liễu nhân đạo</li>
+    <li>speechtopic->lòng nhân từ ẩn sau một cuộc hành quyết đúng đắn</li>
+    <li>speechtopic->ý nghĩa biểu tượng của cái chết</li>
+    <li>speechtopic->án tử hình và lịch sử của nó</li>
+    <li>speechtopic->những lý do dẫn tới cuộc hành quyết</li>
+  </Speech_Execution.logRulesInitiator.rulesStrings>
+  
+  <!-- EN: funeral speech -->
+  <Speech_Funeral.label>bài phát biểu tang lễ</Speech_Funeral.label>
+  <!-- EN:
+    <li>r_logentry->[INITIATOR_nameDef] [spokeof] [speechtopic].</li>
+    <li>speechtopic->the nobility of sacrifice</li>
+    <li>speechtopic->death</li>
+    <li>speechtopic->life after death</li>
+    <li>speechtopic->death and family</li>
+    <li>speechtopic->the concept of a good life</li>
+    <li>speechtopic->death as a path to dignity</li>
+    <li>speechtopic->beginnings and endings</li>
+    <li>speechtopic->what happens after death</li>
+    <li>speechtopic->celebrating the next step</li>
+    <li>speechtopic->absent friends</li>
+    <li>speechtopic->life and joy</li>
+    <li>speechtopic->carrying forward unfinished work</li>
+  -->
+  <Speech_Funeral.logRulesInitiator.rulesStrings>
+    <li>r_logentry->[INITIATOR_nameDef] [spokeof] [speechtopic].</li>
+    <li>speechtopic->vẻ cao quý của sự hy sinh</li>
+    <li>speechtopic->cái chết</li>
+    <li>speechtopic->cuộc sống bên kia thế giới</li>
+    <li>speechtopic->cái chết và gia đình</li>
+    <li>speechtopic->quan niệm về một cuộc đời trọn vẹn</li>
+    <li>speechtopic->cái chết như một con đường giữ trọn phẩm giá</li>
+    <li>speechtopic->sự khởi đầu và điểm kết thúc</li>
+    <li>speechtopic->những gì xảy ra sau khi lìa đời</li>
+    <li>speechtopic->việc tôn vinh chặng đường kế tiếp</li>
+    <li>speechtopic->những người bạn đã đi xa</li>
+    <li>speechtopic->cuộc sống và niềm vui</li>
+    <li>speechtopic->việc tiếp nối những công việc còn dang dở</li>
+  </Speech_Funeral.logRulesInitiator.rulesStrings>
+<!-- EN: leader speech -->
+  <Speech_Leader.label>bài phát biểu lãnh đạo</Speech_Leader.label>
+  <!-- EN:
+    <li>r_logentry->[INITIATOR_nameDef] [spokeof] [speechtopic].</li>
+    <li>speechtopic->searching for [Vegetable]s</li>
+    <li>speechtopic->how to be [AdjectiveFriendly]</li>
+    <li>speechtopic->avoiding [AnimalBadass]s</li>
+    <li>speechtopic->how life is like [Game]</li>
+    <li>speechtopic->the mind as a [Weapon]</li>
+    <li>speechtopic->exploring through [TerrainFeature]s and [TerrainFeature]s</li>
+    <li>speechtopic->promises to the [Direction]</li>
+    <li>speechtopic->how to be more like [Animal]s</li>
+    <li>speechtopic->the symbolism of the [NaturalObject] and the [NaturalObject]</li>
+    <li>speechtopic->how all are [PersonFamily]s and [PersonFamily]s</li>
+    <li>speechtopic->how to be a good [PersonAlly]</li>
+    <li>speechtopic->the need for [PersonJob]s</li>
+    <li>speechtopic->avoiding [PersonBadass]s</li>
+    <li>speechtopic->defeating [Enemy]s through [ConceptPositive]</li>
+    <li>speechtopic->seeing [Gore] during combat</li>
+    <li>speechtopic->the history of the [Mechanoid]s</li>
+    <li>speechtopic->the meaning of [ConceptPositive]</li>
+    <li>speechtopic->the [ConceptPositive] of the colony</li>
+    <li>speechtopic->how to be [AdjectiveBadass] without being [AdjectiveBadass]</li>
+    <li>speechtopic->how [AdjectiveBadass] the colony is</li>
+    <li>speechtopic->[AdjectiveNatural] [TerrainFeature]s</li>
+    <li>speechtopic->the colony's [AdjectiveLarge] potential</li>
+    <li>speechtopic->the [PersonalCharacteristic] of every colonist</li>
+    <li>speechtopic->the terrible [PersonalCharacteristic] of the colony's enemies</li>
+    <li>speechtopic(p=0.25)->sticking together as group</li>
+    <li>speechtopic(p=0.25)->the path forward through tragedy</li>
+    <li>speechtopic(p=0.25)->the community and its importance</li>
+    <li>speechtopic(p=0.25)->survival versus luxury</li>
+    <li>speechtopic(p=0.25)->happiness through hardship</li>
+    <li>speechtopic(p=0.25)->satisfaction through suffering</li>
+    <li>speechtopic(p=0.25)->death as a motivator</li>
+    <li>speechtopic(p=0.25)->strong hands and hearts</li>
+    <li>speechtopic(p=0.25)->the right to survive</li>
+  -->
+  <Speech_Leader.logRulesInitiator.rulesStrings>
+    <li>r_logentry->[INITIATOR_nameDef] [spokeof] [speechtopic].</li>
+    <li>speechtopic->việc tìm kiếm [Vegetable]</li>
+    <li>speechtopic->cách để trở nên [AdjectiveFriendly]</li>
+    <li>speechtopic->cách né tránh lũ [AnimalBadass]</li>
+    <li>speechtopic->cuộc đời giống như trò [Game] ra sao</li>
+    <li>speechtopic->tâm trí tựa như [Weapon]</li>
+    <li>speechtopic->cuộc thám hiểm qua bao [TerrainFeature] cùng [TerrainFeature]</li>
+    <li>speechtopic->những lời hứa hướng về [Direction]</li>
+    <li>speechtopic->cách sống giống loài [Animal] hơn</li>
+    <li>speechtopic->ý nghĩa biểu tượng của [NaturalObject] và [NaturalObject]</li>
+    <li>speechtopic->chuyện tất cả mọi người đều là [PersonFamily] và [PersonFamily] của nhau</li>
+    <li>speechtopic->cách trở thành một [PersonAlly] tốt</li>
+    <li>speechtopic->sự cần thiết của những [PersonJob]</li>
+    <li>speechtopic->cách tránh né đám [PersonBadass]</li>
+    <li>speechtopic->việc đánh bại lũ [Enemy] nhờ [ConceptPositive]</li>
+    <li>speechtopic->cảnh tượng [Gore] giữa chiến trận</li>
+    <li>speechtopic->lịch sử của loài [Mechanoid]</li>
+    <li>speechtopic->ý nghĩa của [ConceptPositive]</li>
+    <li>speechtopic->giá trị [ConceptPositive] của khu định cư</li>
+    <li>speechtopic->cách để vừa [AdjectiveBadass] mà không trở nên [AdjectiveBadass]</li>
+    <li>speechtopic->việc khu định cư [AdjectiveBadass] đến nhường nào</li>
+    <li>speechtopic->những [TerrainFeature] [AdjectiveNatural]</li>
+    <li>speechtopic->tiềm năng [AdjectiveLarge] của khu định cư</li>
+    <li>speechtopic->[PersonalCharacteristic] của từng dân thuộc địa</li>
+    <li>speechtopic->[PersonalCharacteristic] đáng sợ của kẻ thù khu định cư</li>
+    <li>speechtopic(p=0.25)->việc gắn kết cùng nhau như một tập thể</li>
+    <li>speechtopic(p=0.25)->con đường tiến về phía trước xuyên qua bi kịch</li>
+    <li>speechtopic(p=0.25)->cộng đồng và tầm quan trọng của nó</li>
+    <li>speechtopic(p=0.25)->sinh tồn đối đầu với xa hoa</li>
+    <li>speechtopic(p=0.25)->niềm hạnh phúc nảy mầm từ gian khổ</li>
+    <li>speechtopic(p=0.25)->sự mãn nguyện đạt được qua khổ đau</li>
+    <li>speechtopic(p=0.25)->cái chết như một nguồn động lực</li>
+    <li>speechtopic(p=0.25)->đôi bàn tay rắn rỏi và trái tim kiên cường</li>
+    <li>speechtopic(p=0.25)->quyền được sinh tồn</li>
+  </Speech_Leader.logRulesInitiator.rulesStrings>
+<!-- EN: role removal speech -->
+  <Speech_RemoveRole.label>bài phát biểu thôi giữ vai trò</Speech_RemoveRole.label>
+  <!-- EN:
+    <li>r_logentry->[INITIATOR_nameDef] [spokeof] [speechtopic].</li>
+    <li>speechtopic->[INITIATOR_possessive] past role in the community</li>
+    <li>speechtopic->the responsibility of [INITIATOR_possessive] old role</li>
+    <li>speechtopic->the difficulty of [INITIATOR_possessive] old role</li>
+    <li>speechtopic->[INITIATOR_possessive] shortcomings</li>
+    <li>speechtopic->[INITIATOR_possessive] weaknesses and how to overcome them</li>
+    <li>speechtopic->[INITIATOR_possessive] frustration with the community</li>
+    <li>speechtopic->[INITIATOR_possessive] dedication to [INITIATOR_possessive] beliefs</li>
+    <li>speechtopic->[INITIATOR_possessive] beliefs about the future</li>
+    <li>speechtopic->[INITIATOR_possessive] wish to pursue [INITIATOR_possessive] own goals</li>
+    <li>speechtopic->[INITIATOR_possessive] lack of [PersonalCharacteristic]</li>
+    <li>speechtopic->[INITIATOR_possessive] past</li>
+    <li>speechtopic->showing humbleness</li>
+    <li>speechtopic->life's purpose</li>
+    <li>speechtopic->the future of the colony</li>
+    <li>speechtopic->improving the colony</li>
+    <li>speechtopic->the social structure of the community</li>
+    <li>speechtopic->better candidates</li>
+    <li>speechtopic->putting community goals above [INITIATOR_possessive] personal ambitions</li>
+  -->
+  <Speech_RemoveRole.logRulesInitiator.rulesStrings>
+    <li>r_logentry->[INITIATOR_nameDef] [spokeof] [speechtopic].</li>
+    <li>speechtopic->vai trò trước đây [INITIATOR_possessive] trong cộng đồng</li>
+    <li>speechtopic->trọng trách từ vai trò cũ [INITIATOR_possessive]</li>
+    <li>speechtopic->những khó khăn của vai trò cũ [INITIATOR_possessive]</li>
+    <li>speechtopic->những thiếu sót [INITIATOR_possessive]</li>
+    <li>speechtopic->những điểm yếu [INITIATOR_possessive] cùng cách khắc phục chúng</li>
+    <li>speechtopic->nỗi thất vọng [INITIATOR_possessive] đối với cộng đồng</li>
+    <li>speechtopic->sự tận hiến [INITIATOR_possessive] dành cho đức tin riêng [INITIATOR_possessive]</li>
+    <li>speechtopic->niềm tin [INITIATOR_possessive] vào tương lai</li>
+    <li>speechtopic->nguyện vọng [INITIATOR_possessive] được theo đuổi mục tiêu riêng [INITIATOR_possessive]</li>
+    <li>speechtopic->sự thiếu hụt [PersonalCharacteristic] riêng [INITIATOR_possessive]</li>
+    <li>speechtopic->quá khứ [INITIATOR_possessive]</li>
+    <li>speechtopic->việc tỏ thái độ khiêm nhường</li>
+    <li>speechtopic->ý nghĩa của cuộc đời</li>
+    <li>speechtopic->tương lai của khu định cư</li>
+    <li>speechtopic->việc phát triển khu định cư</li>
+    <li>speechtopic->cơ cấu xã hội của cộng đồng</li>
+    <li>speechtopic->những ứng cử viên xứng đáng hơn</li>
+    <li>speechtopic->việc đặt mục tiêu chung của cộng đồng lên trên tham vọng cá nhân [INITIATOR_possessive]</li>
+  </Speech_RemoveRole.logRulesInitiator.rulesStrings>
+  
+  <!-- EN: sacrifice speech -->
+  <Speech_Sacrifice.label>bài phát biểu hiến tế</Speech_Sacrifice.label>
+  <!-- EN:
+    <li>r_logentry->[INITIATOR_nameDef] [spokeof] [speechtopic].</li>
+    <li>r_logentry(p=0.2)->[INITIATOR_nameDef] [crazy].</li>
+    <li>speechtopic->the meaning and true value of death</li>
+    <li>speechtopic->expressions of pain</li>
+    <li>speechtopic->controlled cruelty</li>
+    <li>speechtopic->the warmth of blood</li>
+    <li>speechtopic->the meaning of death</li>
+    <li>speechtopic->love and death</li>
+    <li>speechtopic->symbolizing pain</li>
+    <li>speechtopic->blades and flesh</li>
+    <li>speechtopic->the art of cutting</li>
+    <li>speechtopic->the seduction of blood</li>
+    <li>speechtopic->the music of screams</li>
+    <li>speechtopic->guts on the floor</li>
+    <li>crazy->screamed maniacally</li>
+    <li>crazy->broke into a chant</li>
+    <li>crazy->chanted towards the heavens</li>
+    <li>crazy->spat in the sacrifice's eye</li>
+    <li>crazy->cackled</li>
+    <li>crazy->brandished a blade</li>
+    <li>crazy->muttered repetitively</li>
+  -->
+  <Speech_Sacrifice.logRulesInitiator.rulesStrings>
+    <li>r_logentry->[INITIATOR_nameDef] [spokeof] [speechtopic].</li>
+    <li>r_logentry(p=0.2)->[INITIATOR_nameDef] [crazy].</li>
+    <li>speechtopic->ý nghĩa và giá trị đích thực của cái chết</li>
+    <li>speechtopic->những biểu hiện của nỗi đớn đau</li>
+    <li>speechtopic->sự tàn nhẫn có kiểm soát</li>
+    <li>speechtopic->hơi ấm của dòng máu</li>
+    <li>speechtopic->ý nghĩa của cái chết</li>
+    <li>speechtopic->tình yêu và cái chết</li>
+    <li>speechtopic->ý nghĩa biểu tượng của nỗi đau</li>
+    <li>speechtopic->lưỡi dao và da thịt</li>
+    <li>speechtopic->nghệ thuật rạch xẻ</li>
+    <li>speechtopic->sức mê hoặc của máu tươi</li>
+    <li>speechtopic->bản nhạc từ những tiếng gào thét</li>
+    <li>speechtopic->những khúc ruột vương vãi trên sàn</li>
+    <li>crazy->gào thét điên loạn</li>
+    <li>crazy->bỗng cất tiếng tụng niệm</li>
+    <li>crazy->hướng lên bầu trời mà ngâm xướng</li>
+    <li>crazy->nhổ nước bọt thẳng vào mắt vật hiến tế</li>
+    <li>crazy->cười khanh khách đầy man dại</li>
+    <li>crazy->vung vẩy một lưỡi dao</li>
+    <li>crazy->lẩm bẩm lặp đi lặp lại</li>
+  </Speech_Sacrifice.logRulesInitiator.rulesStrings>
+<!-- EN: scarification speech -->
+  <Speech_Scarification.label>bài phát biểu khắc sẹo</Speech_Scarification.label>
+  <!-- EN:
+    <li>r_logentry->[INITIATOR_nameDef] [spokeof] [speechtopic].</li>
+    <li>r_logentry(p=0.2)->[INITIATOR_nameDef] [crazy].</li>
+    <li>speechtopic->recording pain on the body</li>
+    <li>speechtopic->expressions of pain</li>
+    <li>speechtopic->controlled cruelty</li>
+    <li>speechtopic->the warmth of blood</li>
+    <li>speechtopic->the meaning of the scar</li>
+    <li>speechtopic->love and pain</li>
+    <li>speechtopic->symbolizing pain</li>
+    <li>speechtopic->blades and flesh</li>
+    <li>speechtopic->the art of cutting</li>
+    <li>speechtopic->the seduction of blood</li>
+    <li>speechtopic->the music of screams</li>
+    <li>crazy->screamed maniacally</li>
+    <li>crazy->broke into a chant</li>
+    <li>crazy->chanted towards the heavens</li>
+    <li>crazy->cackled</li>
+    <li>crazy->brandished a blade</li>
+    <li>crazy->muttered repetitively</li>
+  -->
+  <Speech_Scarification.logRulesInitiator.rulesStrings>
+    <li>r_logentry->[INITIATOR_nameDef] [spokeof] [speechtopic].</li>
+    <li>r_logentry(p=0.2)->[INITIATOR_nameDef] [crazy].</li>
+    <li>speechtopic->việc khắc ghi nỗi đau lên thân thể</li>
+    <li>speechtopic->những biểu hiện của nỗi đớn đau</li>
+    <li>speechtopic->sự tàn nhẫn có kiểm soát</li>
+    <li>speechtopic->hơi ấm của dòng máu</li>
+    <li>speechtopic->ý nghĩa của vết sẹo</li>
+    <li>speechtopic->tình yêu và nỗi đau</li>
+    <li>speechtopic->ý nghĩa biểu tượng của nỗi đau</li>
+    <li>speechtopic->lưỡi dao và da thịt</li>
+    <li>speechtopic->nghệ thuật rạch xẻ</li>
+    <li>speechtopic->sức mê hoặc của máu tươi</li>
+    <li>speechtopic->bản nhạc từ những tiếng gào thét</li>
+    <li>crazy->gào thét điên loạn</li>
+    <li>crazy->bỗng cất tiếng tụng niệm</li>
+    <li>crazy->hướng lên bầu trời mà ngâm xướng</li>
+    <li>crazy->cười khanh khách đầy man dại</li>
+    <li>crazy->vung vẩy một lưỡi dao</li>
+    <li>crazy->lẩm bẩm lặp đi lặp lại</li>
+  </Speech_Scarification.logRulesInitiator.rulesStrings>
+  
+  <!-- EN: tree connection speech -->
+  <Speech_TreeConnection.label>bài phát biểu gắn kết cây</Speech_TreeConnection.label>
+  <!-- EN:
+    <li>r_logentry->[INITIATOR_nameDef] [spokeof] [speechtopic].</li>
+    <li>speechtopic->the trees and the people</li>
+    <li>speechtopic->the trees and psychic powers</li>
+    <li>speechtopic->dryads</li>
+    <li>speechtopic->the Gauranlen life cycle</li>
+    <li>speechtopic->the spiritual presence of Gauranlen trees</li>
+    <li>speechtopic->psychic dendro-pathy</li>
+    <li>speechtopic->how cute dryads are</li>
+    <li>speechtopic->the nobility of the dryads</li>
+    <li>speechtopic->the age of the trees</li>
+    <li>speechtopic->humanity's role below the trees</li>
+    <li>speechtopic->plant life and eternity</li>
+    <li>speechtopic->connecting with nature</li>
+  -->
+  <Speech_TreeConnection.logRulesInitiator.rulesStrings>
+    <li>r_logentry->[INITIATOR_nameDef] [spokeof] [speechtopic].</li>
+    <li>speechtopic->mối giao hòa giữa cây cối và con người</li>
+    <li>speechtopic->cây cối và sức mạnh tâm linh</li>
+    <li>speechtopic->những tinh linh cây Dryad</li>
+    <li>speechtopic->vòng đời của cây cộng sinh Gauranlen</li>
+    <li>speechtopic->sự hiện diện tâm linh của những cây cộng sinh Gauranlen</li>
+    <li>speechtopic->thần giao cách cảm tâm linh với cây cối</li>
+    <li>speechtopic->vẻ đáng yêu của loài Dryad</li>
+    <li>speechtopic->nét cao quý của loài Dryad</li>
+    <li>speechtopic->tuổi đời cổ thụ của những tán cây</li>
+    <li>speechtopic->vai trò của nhân loại dưới tán cây linh thiêng</li>
+    <li>speechtopic->sự sống thảo mộc và cõi vĩnh hằng</li>
+    <li>speechtopic->sự gắn kết với thiên nhiên</li>
+  </Speech_TreeConnection.logRulesInitiator.rulesStrings>
+  
+</LanguageData>

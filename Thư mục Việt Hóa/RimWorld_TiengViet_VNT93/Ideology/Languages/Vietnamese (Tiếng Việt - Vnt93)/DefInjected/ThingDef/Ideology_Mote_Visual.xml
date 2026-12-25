@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+<!-- EN: Mote -->
+  <Mote_DuelCircle.label>Hạt hiệu ứng</Mote_DuelCircle.label>
+  
+  <!-- EN: Mote -->
+  <Mote_GauranlenCasteChanged.label>Hạt hiệu ứng</Mote_GauranlenCasteChanged.label>
+  
+  <!-- EN: Mote -->
+  <Mote_LightBall.label>Hạt hiệu ứng</Mote_LightBall.label>
+  
+  <!-- EN: Mote -->
+  <Mote_LightBallLights.label>Hạt hiệu ứng</Mote_LightBallLights.label>
+  
+  <!-- EN: Mote -->
+  <Mote_LoudspeakerLights.label>Hạt hiệu ứng</Mote_LoudspeakerLights.label>
+  
+  <!-- EN: Mote -->
+  <Mote_SkyLanternGlow.label>Hạt hiệu ứng</Mote_SkyLanternGlow.label>
+  
+  <!-- EN: Mote -->
+  <Mote_SkyLanternOuterGlow.label>Hạt hiệu ứng</Mote_SkyLanternOuterGlow.label>
+  
+  <!-- EN: Mote -->
+  <Mote_SkyLanternSmoke.label>Hạt hiệu ứng</Mote_SkyLanternSmoke.label>
+  
+</LanguageData>

@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+<!-- EN: megascarab -->
+  <Megascarab.label>bọ hung lớn</Megascarab.label>
+  <!-- EN: A genetically-engineered war insect that resembles a massive beetle. Once the worker caste of an artificial ecosystem of insects designed to fight mechanoid invasions, it is less deadly than its larger cousins. Still, its size and hard shell make it dangerous when it attacks. A eusocial creature, it cannot reproduce individually.\n\nEngineered to thrive in mechanoid-ravaged environments, war insects like this move faster after being exposed to polluted terrain. -->
+  <Megascarab.description>Một loài côn trùng chiến đấu được biến đổi gen trông giống một con bọ cánh cứng khổng lồ. Từng là tầng lớp thợ trong một hệ sinh thái côn trùng nhân tạo được thiết kế để chống lại các cuộc xâm lăng của phe cơ giới, nó kém chết chóc hơn những người họ hàng to lớn hơn. Dù vậy, kích thước lớn và lớp vỏ cứng khiến nó rất nguy hiểm khi tấn công. Là sinh vật có tính xã hội thật sự, nó không thể tự sinh sản đơn lẻ.\n\nĐược chế tạo để phát triển mạnh trong những môi trường bị phe cơ giới tàn phá, những loài côn trùng chiến đấu như thế này sẽ di chuyển nhanh hơn sau khi tiếp xúc với địa hình ô nhiễm.</Megascarab.description>
+  <!-- EN: mandibles -->
+  <Megascarab.tools.mandibles.label>hàm kìm</Megascarab.tools.mandibles.label>
+  <!-- EN: head -->
+  <Megascarab.tools.head.label>đầu</Megascarab.tools.head.label>
+  
+  <!-- EN: megaspider -->
+  <Megaspider.label>nhện khổng lồ</Megaspider.label>
+  <!-- EN: Not actually a spider, the megaspider is a genetically-engineered giant insect the size of a bear. Its thick chitinous armor makes it hard to kill, while its long ripper-blades make it deadly at close quarters. It is, however, quite slow in open terrain.\n\nEngineered to fight mechanoids in toxic environments, war insects like this move faster after being exposed to polluted terrain. -->
+  <Megaspider.description>Thực chất không phải là nhện, nhện khổng lồ là một loài côn trùng khổng lồ được biến đổi gen to ngang một con gấu. Lớp giáp kitin dày khiến nó rất khó bị hạ gục, trong khi đôi lưỡi xé dài khiến nó cực kỳ chết chóc ở cự ly gần. Tuy nhiên, nó di chuyển khá chậm trên địa hình trống trải.\n\nĐược tạo ra để chiến đấu với các đơn vị cơ giới trong môi trường độc hại, những loài côn trùng chiến đấu như thế này sẽ di chuyển nhanh hơn sau khi tiếp xúc với địa hình ô nhiễm.</Megaspider.description>
+  <!-- EN: insect meat -->
+  <Megaspider.race.meatLabel>thịt côn trùng</Megaspider.race.meatLabel>
+  <!-- EN: head claw -->
+  <Megaspider.tools.head_claw.label>càng đầu</Megaspider.tools.head_claw.label>
+  <!-- EN: head -->
+  <Megaspider.tools.head.label>đầu</Megaspider.tools.head.label>
+  
+  <!-- EN: spelopede -->
+  <Spelopede.label>bọ càng hang</Spelopede.label>
+  <!-- EN: A medium-sized bioengineered insectoid the size of a sheep. The spelopede is the middle caste of a hive, taking care of most work tasks as well as fighting with its digging claws. It's dangerous in combat, but slow on open ground.\n\nEngineered to thrive in mechanoid-ravaged environments, war insects like this move faster after being exposed to polluted terrain. -->
+  <Spelopede.description>Một loài côn trùng sinh học nhân tạo cỡ trung to ngang một con cừu. Bọ càng hang là tầng lớp trung gian của tổ, đảm nhiệm hầu hết các công việc lao động cũng như chiến đấu bằng đôi càng đào bới của mình. Nó rất nguy hiểm trong giao chiến, nhưng chậm chạp trên mặt đất trống trải.\n\nĐược chế tạo để phát triển mạnh trong những môi trường bị phe cơ giới tàn phá, những loài côn trùng chiến đấu như thế này sẽ di chuyển nhanh hơn sau khi tiếp xúc với địa hình ô nhiễm.</Spelopede.description>
+  <!-- EN: head claw -->
+  <Spelopede.tools.head_claw.label>càng đầu</Spelopede.tools.head_claw.label>
+  <!-- EN: head -->
+  <Spelopede.tools.head.label>đầu</Spelopede.tools.head.label>
+  
+</LanguageData>

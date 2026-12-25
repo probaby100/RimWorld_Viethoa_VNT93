@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+<!-- EN: administered drug -->
+  <AdministeredDrug.label>cho sử dụng chất kích thích</AdministeredDrug.label>
+  
+  <!-- EN: administered hard drug -->
+  <AdministeredHardDrug.label>cho sử dụng chất kích thích nặng</AdministeredHardDrug.label>
+  
+  <!-- EN: administered recreational drug -->
+  <AdministeredRecreationalDrug.label>cho sử dụng chất kích thích giải trí</AdministeredRecreationalDrug.label>
+  
+  <!-- EN: ate human meat -->
+  <AteHumanMeat.label>đã ăn thịt người</AteHumanMeat.label>
+  
+  <!-- EN: build building -->
+  <BuildSpecificDef.label>xây dựng công trình</BuildSpecificDef.label>
+  
+  <!-- EN: joiner refused -->
+  <CharityRefused_ThreatReward_Joiner.label>đã từ chối người xin gia nhập</CharityRefused_ThreatReward_Joiner.label>
+  
+  <!-- EN: cut tree -->
+  <CutTree.label>đã đốn cây</CutTree.label>
+  
+  <!-- EN: destroyed natural wall -->
+  <DestroyedMineable.label>phá hủy vách đá tự nhiên</DestroyedMineable.label>
+  
+  <!-- EN: used drug -->
+  <IngestedDrug.label>sử dụng chất kích thích</IngestedDrug.label>
+  
+  <!-- EN: used hard drug -->
+  <IngestedHardDrug.label>sử dụng chất kích thích nặng</IngestedHardDrug.label>
+  
+  <!-- EN: used recreational drug -->
+  <IngestedRecreationalDrug.label>sử dụng chất kích thích giải trí</IngestedRecreationalDrug.label>
+  
+  <!-- EN: installed prosthetic -->
+  <InstalledProsthetic.label>lắp đặt bộ phận giả</InstalledProsthetic.label>
+  
+  <!-- EN: mined -->
+  <Mined.label>đã khai mỏ</Mined.label>
+  
+  <!-- EN: tree died -->
+  <MinifiedTreeDied.label>cây đã chết</MinifiedTreeDied.label>
+  
+  <!-- EN: researching -->
+  <Researching.label>đang nghiên cứu</Researching.label>
+  
+  <!-- EN: sowed food plant -->
+  <SowedHumanFoodPlant.label>gieo trồng cây lương thực</SowedHumanFoodPlant.label>
+  
+  <!-- EN: sowed plant -->
+  <SowedPlant.label>gieo trồng cây</SowedPlant.label>
+  
+</LanguageData>

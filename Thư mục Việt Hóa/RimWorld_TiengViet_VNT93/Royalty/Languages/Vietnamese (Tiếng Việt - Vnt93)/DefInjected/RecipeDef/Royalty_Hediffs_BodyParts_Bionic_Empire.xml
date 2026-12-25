@@ -1,0 +1,219 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+<!-- EN: install aesthetic nose -->
+  <InstallAestheticNose.label>cấy ghép mũi thẩm mỹ</InstallAestheticNose.label>
+  <!-- EN: Install an aesthetic nose. -->
+  <InstallAestheticNose.description>Cấy ghép một chiếc mũi thẩm mỹ.</InstallAestheticNose.description>
+  <!-- EN: Installing aesthetic nose. -->
+  <InstallAestheticNose.jobString>Đang cấy ghép mũi thẩm mỹ.</InstallAestheticNose.jobString>
+
+  <!-- EN: install aesthetic shaper -->
+  <InstallAestheticShaper.label>cấy ghép bộ định hình thẩm mỹ</InstallAestheticShaper.label>
+  <!-- EN: Install an aesthetic shaper. -->
+  <InstallAestheticShaper.description>Cấy ghép một bộ định hình thẩm mỹ.</InstallAestheticShaper.description>
+  <!-- EN: Installing aesthetic shaper. -->
+  <InstallAestheticShaper.jobString>Đang cấy ghép bộ định hình thẩm mỹ.</InstallAestheticShaper.jobString>
+
+  <!-- EN: install armorskin gland -->
+  <InstallArmorskinGland.label>cấy ghép tuyến da bọc giáp</InstallArmorskinGland.label>
+  <!-- EN: Install an armorskin gland. -->
+  <InstallArmorskinGland.description>Cấy ghép một tuyến da bọc giáp.</InstallArmorskinGland.description>
+  <!-- EN: Installing armorskin gland. -->
+  <InstallArmorskinGland.jobString>Đang cấy ghép tuyến da bọc giáp.</InstallArmorskinGland.jobString>
+
+  <!-- EN: install circadian assistant -->
+  <InstallCircadianAssistant.label>cấy ghép bộ hỗ trợ nhịp sinh học</InstallCircadianAssistant.label>
+  <!-- EN: Install a circadian assistant. -->
+  <InstallCircadianAssistant.description>Cấy ghép một bộ hỗ trợ nhịp sinh học.</InstallCircadianAssistant.description>
+  <!-- EN: Installing circadian assistant. -->
+  <InstallCircadianAssistant.jobString>Đang cấy ghép bộ hỗ trợ nhịp sinh học.</InstallCircadianAssistant.jobString>
+
+  <!-- EN: install circadian half-cycler -->
+  <InstallCircadianHalfCycler.label>cấy ghép bộ luân phiên nhịp sinh học</InstallCircadianHalfCycler.label>
+  <!-- EN: Install a circadian half-cycler. -->
+  <InstallCircadianHalfCycler.description>Cấy ghép một bộ luân phiên nhịp sinh học.</InstallCircadianHalfCycler.description>
+  <!-- EN: Installing circadian half-cycler. -->
+  <InstallCircadianHalfCycler.jobString>Đang cấy ghép bộ luân phiên nhịp sinh học.</InstallCircadianHalfCycler.jobString>
+
+  <!-- EN: install coagulator -->
+  <InstallCoagulator.label>cấy ghép bộ đông máu</InstallCoagulator.label>
+  <!-- EN: Install a coagulator. -->
+  <InstallCoagulator.description>Cấy ghép một bộ đông máu.</InstallCoagulator.description>
+  <!-- EN: Installing coagulator. -->
+  <InstallCoagulator.jobString>Đang cấy ghép bộ đông máu.</InstallCoagulator.jobString>
+
+  <!-- EN: install sterilizing stomach -->
+  <InstallDetoxifierStomach.label>cấy ghép dạ dày khử trùng</InstallDetoxifierStomach.label>
+  <!-- EN: Install a sterilizing stomach. -->
+  <InstallDetoxifierStomach.description>Cấy ghép một dạ dày khử trùng.</InstallDetoxifierStomach.description>
+  <!-- EN: Installing sterilizing stomach. -->
+  <InstallDetoxifierStomach.jobString>Đang cấy ghép dạ dày khử trùng.</InstallDetoxifierStomach.jobString>
+
+  <!-- EN: install gastro-analyzer -->
+  <InstallGastroAnalyzer.label>cấy ghép máy phân tích hương vị</InstallGastroAnalyzer.label>
+  <!-- EN: Install a gastro-analyzer. -->
+  <InstallGastroAnalyzer.description>Cấy ghép một máy phân tích hương vị.</InstallGastroAnalyzer.description>
+  <!-- EN: Installing gastro-analyzer. -->
+  <InstallGastroAnalyzer.jobString>Đang cấy ghép máy phân tích hương vị.</InstallGastroAnalyzer.jobString>
+
+  <!-- EN: install healing enhancer -->
+  <InstallHealingEnhancer.label>cấy ghép bộ tăng cường hồi phục</InstallHealingEnhancer.label>
+  <!-- EN: Install a healing enhancer. -->
+  <InstallHealingEnhancer.description>Cấy ghép một bộ tăng cường hồi phục.</InstallHealingEnhancer.description>
+  <!-- EN: Installing healing enhancer. -->
+  <InstallHealingEnhancer.jobString>Đang cấy ghép bộ tăng cường hồi phục.</InstallHealingEnhancer.jobString>
+
+  <!-- EN: install immunoenhancer -->
+  <InstallImmunoenhancer.label>cấy ghép bộ tăng cường miễn dịch</InstallImmunoenhancer.label>
+  <!-- EN: Install an immunoenhancer. -->
+  <InstallImmunoenhancer.description>Cấy ghép một bộ tăng cường miễn dịch.</InstallImmunoenhancer.description>
+  <!-- EN: Installing immunoenhancer. -->
+  <InstallImmunoenhancer.jobString>Đang cấy ghép bộ tăng cường miễn dịch.</InstallImmunoenhancer.jobString>
+
+  <!-- EN: install learning assistant -->
+  <InstallLearningAssistant.label>cấy ghép bộ hỗ trợ học tập</InstallLearningAssistant.label>
+  <!-- EN: Install a learning assistant. -->
+  <InstallLearningAssistant.description>Cấy ghép một bộ hỗ trợ học tập.</InstallLearningAssistant.description>
+  <!-- EN: Installing learning assistant. -->
+  <InstallLearningAssistant.jobString>Đang cấy ghép bộ hỗ trợ học tập.</InstallLearningAssistant.jobString>
+
+  <!-- EN: install love enhancer -->
+  <InstallLoveEnhancer.label>cấy ghép bộ tăng cường ân ái</InstallLoveEnhancer.label>
+  <!-- EN: Install a love enhancer. -->
+  <InstallLoveEnhancer.description>Cấy ghép một bộ tăng cường ân ái.</InstallLoveEnhancer.description>
+  <!-- EN: Installing love enhancer. -->
+  <InstallLoveEnhancer.jobString>Đang cấy ghép bộ tăng cường ân ái.</InstallLoveEnhancer.jobString>
+
+  <!-- EN: install neurocalculator -->
+  <InstallNeurocalculator.label>cấy ghép máy tính thần kinh</InstallNeurocalculator.label>
+  <!-- EN: Install a neurocalculator. -->
+  <InstallNeurocalculator.description>Cấy ghép một máy tính thần kinh.</InstallNeurocalculator.description>
+  <!-- EN: Installing neurocalculator. -->
+  <InstallNeurocalculator.jobString>Đang cấy ghép máy tính thần kinh.</InstallNeurocalculator.jobString>
+
+  <!-- EN: install nuclear stomach -->
+  <InstallNuclearStomach.label>cấy ghép dạ dày hạt nhân</InstallNuclearStomach.label>
+  <!-- EN: Install a nuclear stomach. -->
+  <InstallNuclearStomach.description>Cấy ghép một dạ dày hạt nhân.</InstallNuclearStomach.description>
+  <!-- EN: Installing nuclear stomach. -->
+  <InstallNuclearStomach.jobString>Đang cấy ghép dạ dày hạt nhân.</InstallNuclearStomach.jobString>
+<!-- EN: install reprocessor stomach -->
+  <InstallReprocessorStomach.label>cấy ghép dạ dày tái xử lý</InstallReprocessorStomach.label>
+  <!-- EN: Install a reprocessor stomach. -->
+  <InstallReprocessorStomach.description>Cấy ghép một dạ dày tái xử lý.</InstallReprocessorStomach.description>
+  <!-- EN: Installing reprocessor stomach. -->
+  <InstallReprocessorStomach.jobString>Đang cấy ghép dạ dày tái xử lý.</InstallReprocessorStomach.jobString>
+
+  <!-- EN: install stoneskin gland -->
+  <InstallStoneskinGland.label>cấy ghép tuyến da hóa đá</InstallStoneskinGland.label>
+  <!-- EN: Install a stoneskin gland. -->
+  <InstallStoneskinGland.description>Cấy ghép một tuyến da hóa đá.</InstallStoneskinGland.description>
+  <!-- EN: Installing stoneskin gland. -->
+  <InstallStoneskinGland.jobString>Đang cấy ghép tuyến da hóa đá.</InstallStoneskinGland.jobString>
+
+  <!-- EN: install toughskin gland -->
+  <InstallToughskinGland.label>cấy ghép tuyến da cường hóa</InstallToughskinGland.label>
+  <!-- EN: Install a toughskin gland. -->
+  <InstallToughskinGland.description>Cấy ghép một tuyến da cường hóa.</InstallToughskinGland.description>
+  <!-- EN: Installing toughskin gland. -->
+  <InstallToughskinGland.jobString>Đang cấy ghép tuyến da cường hóa.</InstallToughskinGland.jobString>
+
+  <!-- EN: remove aesthetic nose -->
+  <RemoveAestheticNose.label>tháo bỏ mũi thẩm mỹ</RemoveAestheticNose.label>
+  <!-- EN: Remove aesthetic nose. -->
+  <RemoveAestheticNose.description>Tháo bỏ mũi thẩm mỹ.</RemoveAestheticNose.description>
+  <!-- EN: Removing aesthetic nose. -->
+  <RemoveAestheticNose.jobString>Đang tháo bỏ mũi thẩm mỹ.</RemoveAestheticNose.jobString>
+
+  <!-- EN: remove aesthetic shaper -->
+  <RemoveAestheticShaper.label>tháo bỏ bộ định hình thẩm mỹ</RemoveAestheticShaper.label>
+  <!-- EN: Remove aesthetic shaper. -->
+  <RemoveAestheticShaper.description>Tháo bỏ bộ định hình thẩm mỹ.</RemoveAestheticShaper.description>
+  <!-- EN: Removing aesthetic shaper. -->
+  <RemoveAestheticShaper.jobString>Đang tháo bỏ bộ định hình thẩm mỹ.</RemoveAestheticShaper.jobString>
+
+  <!-- EN: remove armorskin gland -->
+  <RemoveArmorskinGland.label>tháo bỏ tuyến da bọc giáp</RemoveArmorskinGland.label>
+  <!-- EN: Remove armorskin gland. -->
+  <RemoveArmorskinGland.description>Tháo bỏ tuyến da bọc giáp.</RemoveArmorskinGland.description>
+  <!-- EN: Removing armorskin gland. -->
+  <RemoveArmorskinGland.jobString>Đang tháo bỏ tuyến da bọc giáp.</RemoveArmorskinGland.jobString>
+
+  <!-- EN: remove circadian assistant -->
+  <RemoveCircadianAssistant.label>tháo bỏ bộ hỗ trợ nhịp sinh học</RemoveCircadianAssistant.label>
+  <!-- EN: Remove circadian assistant. -->
+  <RemoveCircadianAssistant.description>Tháo bỏ bộ hỗ trợ nhịp sinh học.</RemoveCircadianAssistant.description>
+  <!-- EN: Removing circadian assistant. -->
+  <RemoveCircadianAssistant.jobString>Đang tháo bỏ bộ hỗ trợ nhịp sinh học.</RemoveCircadianAssistant.jobString>
+
+  <!-- EN: remove circadian half-cycler -->
+  <RemoveCircadianHalfCycler.label>tháo bỏ bộ luân phiên nhịp sinh học</RemoveCircadianHalfCycler.label>
+  <!-- EN: Remove circadian half-cycler. -->
+  <RemoveCircadianHalfCycler.description>Tháo bỏ bộ luân phiên nhịp sinh học.</RemoveCircadianHalfCycler.description>
+  <!-- EN: Removing circadian half-cycler. -->
+  <RemoveCircadianHalfCycler.jobString>Đang tháo bỏ bộ luân phiên nhịp sinh học.</RemoveCircadianHalfCycler.jobString>
+
+  <!-- EN: remove coagulator -->
+  <RemoveCoagulator.label>tháo bỏ bộ đông máu</RemoveCoagulator.label>
+  <!-- EN: Remove coagulator. -->
+  <RemoveCoagulator.description>Tháo bỏ bộ đông máu.</RemoveCoagulator.description>
+  <!-- EN: Removing coagulator. -->
+  <RemoveCoagulator.jobString>Đang tháo bỏ bộ đông máu.</RemoveCoagulator.jobString>
+
+  <!-- EN: remove gastro-analyzer -->
+  <RemoveGastroAnalyzer.label>tháo bỏ máy phân tích hương vị</RemoveGastroAnalyzer.label>
+  <!-- EN: Remove gastro-analyzer. -->
+  <RemoveGastroAnalyzer.description>Tháo bỏ máy phân tích hương vị.</RemoveGastroAnalyzer.description>
+  <!-- EN: Removing gastro-analyzer. -->
+  <RemoveGastroAnalyzer.jobString>Đang tháo bỏ máy phân tích hương vị.</RemoveGastroAnalyzer.jobString>
+
+  <!-- EN: remove healing enhancer -->
+  <RemoveHealingEnhancer.label>tháo bỏ bộ tăng cường hồi phục</RemoveHealingEnhancer.label>
+  <!-- EN: Remove healing enhancer. -->
+  <RemoveHealingEnhancer.description>Tháo bỏ bộ tăng cường hồi phục.</RemoveHealingEnhancer.description>
+  <!-- EN: Removing healing enhancer. -->
+  <RemoveHealingEnhancer.jobString>Đang tháo bỏ bộ tăng cường hồi phục.</RemoveHealingEnhancer.jobString>
+
+  <!-- EN: remove immunoenhancer -->
+  <RemoveImmunoenhancer.label>tháo bỏ bộ tăng cường miễn dịch</RemoveImmunoenhancer.label>
+  <!-- EN: Remove immunoenhancer. -->
+  <RemoveImmunoenhancer.description>Tháo bỏ bộ tăng cường miễn dịch.</RemoveImmunoenhancer.description>
+  <!-- EN: Removing immunoenhancer. -->
+  <RemoveImmunoenhancer.jobString>Đang tháo bỏ bộ tăng cường miễn dịch.</RemoveImmunoenhancer.jobString>
+
+  <!-- EN: remove learning assistant -->
+  <RemoveLearningAssistant.label>tháo bỏ bộ hỗ trợ học tập</RemoveLearningAssistant.label>
+  <!-- EN: Remove learning assistant. -->
+  <RemoveLearningAssistant.description>Tháo bỏ bộ hỗ trợ học tập.</RemoveLearningAssistant.description>
+  <!-- EN: Removing learning assistant. -->
+  <RemoveLearningAssistant.jobString>Đang tháo bỏ bộ hỗ trợ học tập.</RemoveLearningAssistant.jobString>
+
+  <!-- EN: remove love enhancer -->
+  <RemoveLoveEnhancer.label>tháo bỏ bộ tăng cường ân ái</RemoveLoveEnhancer.label>
+  <!-- EN: Remove love enhancer. -->
+  <RemoveLoveEnhancer.description>Tháo bỏ bộ tăng cường ân ái.</RemoveLoveEnhancer.description>
+  <!-- EN: Removing love enhancer. -->
+  <RemoveLoveEnhancer.jobString>Đang tháo bỏ bộ tăng cường ân ái.</RemoveLoveEnhancer.jobString>
+
+  <!-- EN: remove neurocalculator -->
+  <RemoveNeurocalculator.label>tháo bỏ máy tính thần kinh</RemoveNeurocalculator.label>
+  <!-- EN: Remove neurocalculator. -->
+  <RemoveNeurocalculator.description>Tháo bỏ máy tính thần kinh.</RemoveNeurocalculator.description>
+  <!-- EN: Removing neurocalculator. -->
+  <RemoveNeurocalculator.jobString>Đang tháo bỏ máy tính thần kinh.</RemoveNeurocalculator.jobString>
+
+  <!-- EN: remove stoneskin gland -->
+  <RemoveStoneskinGland.label>tháo bỏ tuyến da hóa đá</RemoveStoneskinGland.label>
+  <!-- EN: Remove stoneskin gland. -->
+  <RemoveStoneskinGland.description>Tháo bỏ tuyến da hóa đá.</RemoveStoneskinGland.description>
+  <!-- EN: Removing stoneskin gland. -->
+  <RemoveStoneskinGland.jobString>Đang tháo bỏ tuyến da hóa đá.</RemoveStoneskinGland.jobString>
+
+  <!-- EN: remove toughskin gland -->
+  <RemoveToughskinGland.label>tháo bỏ tuyến da cường hóa</RemoveToughskinGland.label>
+  <!-- EN: Remove toughskin gland. -->
+  <RemoveToughskinGland.description>Tháo bỏ tuyến da cường hóa.</RemoveToughskinGland.description>
+  <!-- EN: Removing toughskin gland. -->
+  <RemoveToughskinGland.jobString>Đang tháo bỏ tuyến da cường hóa.</RemoveToughskinGland.jobString>
+  
+</LanguageData>

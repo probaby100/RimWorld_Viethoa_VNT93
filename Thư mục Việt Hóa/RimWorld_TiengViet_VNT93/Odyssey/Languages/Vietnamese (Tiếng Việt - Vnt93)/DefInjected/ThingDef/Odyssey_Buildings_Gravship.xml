@@ -1,0 +1,93 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+<!-- EN: small chemfuel tank -->
+  <ChemfuelTank.label>bình nhiên liệu hóa học nhỏ</ChemfuelTank.label>
+  <!-- EN: A chemfuel storage tank that supplies fuel for thrusters on a gravship. -->
+  <ChemfuelTank.description>Một bình chứa nhiên liệu hóa học dùng để cấp nhiên liệu cho các động cơ đẩy trên tàu phản trọng lực.</ChemfuelTank.description>
+  <!-- EN: Chemfuel -->
+  <ChemfuelTank.comps.CompRefuelable.fuelGizmoLabel>Nhiên liệu hóa học</ChemfuelTank.comps.CompRefuelable.fuelGizmoLabel>
+  <!-- EN: Chemfuel -->
+  <ChemfuelTank.comps.CompRefuelable.fuelLabel>Nhiên liệu hóa học</ChemfuelTank.comps.CompRefuelable.fuelLabel>
+
+  <!-- EN: fuel optimizer -->
+  <FuelOptimizer.label>bộ tối ưu hóa nhiên liệu</FuelOptimizer.label>
+  <!-- EN: A gravtech unit that allows grav engine lift to coordinate more efficiently with traditional thrusters. It reduces the fuel needed for gravship flight.\n\nA gravship can support two fuel optimizers. -->
+  <FuelOptimizer.description>Một thiết bị công nghệ phản trọng lực giúp lực nâng của động cơ phản trọng lực phối hợp hiệu quả hơn với các động cơ đẩy truyền thống. Nó làm giảm lượng nhiên liệu cần thiết cho chuyến bay của tàu phản trọng lực.\n\nMột tàu phản trọng lực có thể trang bị tối đa hai bộ tối ưu hóa nhiên liệu.</FuelOptimizer.description>
+
+  <!-- EN: grav anchor -->
+  <GravAnchor.label>mỏ neo phản trọng lực</GravAnchor.label>
+  <!-- EN: Prevents the local map from being destroyed during a gravship launch.\n\nGrav anchors passively reduce unstable gravitation shear in a large area, which prevents the damaging effects of a gravship launch. It can't be constructed on the gravship itself because it would prevent flight entirely. -->
+  <GravAnchor.description>Ngăn không cho bản đồ khu vực bị hủy hoại trong quá trình phóng tàu phản trọng lực.\n\nMỏ neo phản trọng lực làm giảm thụ động lực cắt hấp dẫn bất ổn trên một vùng rộng lớn, nhờ đó ngăn chặn các tác động phá hủy khi phóng tàu phản trọng lực. Không thể xây dựng thiết bị này ngay trên tàu phản trọng lực vì nó sẽ cản trở hoàn toàn việc cất cánh.</GravAnchor.description>
+
+  <!-- EN: gravcore power cell -->
+  <GravcorePowerCell.label>pin năng lượng lõi phản trọng lực</GravcorePowerCell.label>
+  <!-- EN: A power generator that passively draws a small amount of energy from gravitational waves passing through the gravship. -->
+  <GravcorePowerCell.description>Một máy phát điện có khả năng trích xuất thụ động một lượng nhỏ năng lượng từ sóng hấp dẫn đi xuyên qua tàu phản trọng lực.</GravcorePowerCell.description>
+
+  <!-- EN: grav engine -->
+  <GravEngine.label>động cơ phản trọng lực</GravEngine.label>
+  <!-- EN: The ultratech heart of a gravship. The grav engine generates lift by inverting and intensifying the effect of gravity in a field around itself. This engine can lift upwards, but does not produce forward thrust. It can't function far from a large gravity well like a planet, so it is useless for interplanetary travel.\n\nWhen launched, anything on substructure that's connected to the grav engine will be transported to a new map. Without a grav anchor, launching a gravship will abandon your current map.\n\nGlitterworld engineers use gravships to launch orbital platforms and build skyrippers. They require massive and hyper-specialized facilities to produce, making them a rare sight outside of glitterworlds. -->
+  <GravEngine.description>Trái tim công nghệ siêu tối tân của một tàu phản trọng lực. Động cơ phản trọng lực tạo ra lực nâng bằng cách đảo ngược và khuếch đại tác dụng của trọng lực trong một trường lực bao quanh nó. Động cơ này có thể nâng thẳng lên trên, nhưng không tạo ra lực đẩy tiến về phía trước. Nó không thể hoạt động khi cách quá xa một giếng trọng lực lớn như hành tinh, do đó vô dụng cho việc du hành liên hành tinh.\n\nKhi cất cánh, mọi thứ nằm trên cấu trúc nền được kết nối với động cơ phản trọng lực sẽ được dịch chuyển sang bản đồ mới. Nếu không có mỏ neo phản trọng lực, việc phóng tàu phản trọng lực sẽ bỏ lại bản đồ hiện tại của bạn.\n\nCác kỹ sư ở thế giới hào nhoáng sử dụng tàu phản trọng lực để phóng các trạm quỹ đạo và xây dựng những siêu tháp vươn trời. Chúng đòi hỏi những cơ sở sản xuất khổng lồ và cực kỳ chuyên biệt, khiến chúng trở nên hiếm thấy bên ngoài các thế giới hào nhoáng.</GravEngine.description>
+
+  <!-- EN: grav field extender -->
+  <GravFieldExtender.label>bộ mở rộng trường phản trọng lực</GravFieldExtender.label>
+  <!-- EN: An ultratech device used to increase the size of a gravship. It extends the area in which substructure can be built, and increases the amount of substructure that a gravship can support. Must be built near a grav engine.\n\nA gravship can support up to six grav field extenders. -->
+  <GravFieldExtender.description>Một thiết bị công nghệ siêu tối tân dùng để tăng kích thước của tàu phản trọng lực. Nó mở rộng khu vực có thể xây dựng cấu trúc nền và tăng số lượng cấu trúc nền mà một tàu phản trọng lực có thể nâng đỡ. Phải được xây dựng gần một động cơ phản trọng lực.\n\nMột tàu phản trọng lực có thể trang bị tối đa sáu bộ mở rộng trường phản trọng lực.</GravFieldExtender.description>
+
+  <!-- EN: gravship hull -->
+  <GravshipHull.label>thân vỏ tàu phản trọng lực</GravshipHull.label>
+  <!-- EN: A strong airtight wall that prevents oxygen leaks in the vacuum of space. The wall connects directly into the underlying substructure, meaning it can only be built on a gravship. -->
+  <GravshipHull.description>Một bức tường kín khí vững chắc giúp ngăn rò rỉ oxy trong môi trường chân không ngoài vũ trụ. Bức tường này liên kết trực tiếp với cấu trúc nền bên dưới, nghĩa là chỉ có thể xây dựng trên tàu phản trọng lực.</GravshipHull.description>
+
+  <!-- EN: gravship shield generator -->
+  <GravshipShieldGenerator.label>máy tạo lá chắn tàu phản trọng lực</GravshipShieldGenerator.label>
+  <!-- EN: A shielding device that can protect a gravship. It modulates the grav field to create a short-lived momentum repulsor surface that blocks projectiles. It works against normal shots and mortars. Those inside can still shoot out.\n\nIt must be charged before use. One gravship can support two gravship shield generators. -->
+  <GravshipShieldGenerator.description>Một thiết bị tạo lá chắn có thể bảo vệ tàu phản trọng lực. Nó điều biến trường phản trọng lực để tạo ra một bề mặt đẩy lùi động lượng tồn tại ngắn giúp chặn đứng các luồng đạn bắn tới. Nó có tác dụng với cả phát bắn thông thường lẫn đạn cối. Người ở bên trong vẫn có thể bắn ra ngoài.\n\nPhải nạp năng lượng trước khi sử dụng. Một tàu phản trọng lực có thể trang bị tối đa hai máy tạo lá chắn tàu phản trọng lực.</GravshipShieldGenerator.description>
+  <!-- EN: activate -->
+  <GravshipShieldGenerator.comps.CompInteractable_GravshipShieldGenerator.jobString>kích hoạt</GravshipShieldGenerator.comps.CompInteractable_GravshipShieldGenerator.jobString>
+
+  <!-- EN: large chemfuel tank -->
+  <LargeChemfuelTank.label>bình nhiên liệu hóa học lớn</LargeChemfuelTank.label>
+  <!-- EN: A massive chemfuel storage tank that supplies fuel for thrusters on a gravship. -->
+  <LargeChemfuelTank.description>Một bình chứa nhiên liệu hóa học cỡ lớn dùng để cấp nhiên liệu cho các động cơ đẩy trên tàu phản trọng lực.</LargeChemfuelTank.description>
+  <!-- EN: Chemfuel -->
+  <LargeChemfuelTank.comps.CompRefuelable.fuelGizmoLabel>Nhiên liệu hóa học</LargeChemfuelTank.comps.CompRefuelable.fuelGizmoLabel>
+  <!-- EN: Chemfuel -->
+  <LargeChemfuelTank.comps.CompRefuelable.fuelLabel>Nhiên liệu hóa học</LargeChemfuelTank.comps.CompRefuelable.fuelLabel>
+
+  <!-- EN: large thruster -->
+  <LargeThruster.label>động cơ đẩy cỡ lớn</LargeThruster.label>
+  <!-- EN: An advanced chemfuel thruster with a heat-resistant vacstone liner. It greatly increases the range of a gravship. Thrusters require an unobstructed area free of large buildings and gravship substructure.\n\nRequires vacstone blocks, which can be obtained from orbital asteroids.\n\nA gravship can support up to six large thrusters. -->
+  <LargeThruster.description>Một động cơ đẩy nhiên liệu hóa học tiên tiến có lớp lót đá chân không chịu nhiệt. Nó giúp tăng đáng kể tầm bay của tàu phản trọng lực. Động cơ đẩy yêu cầu một khoảng không thông thoáng, không bị cản trở bởi các công trình lớn và cấu trúc nền tàu phản trọng lực.\n\nCần gạch đá chân không, loại vật liệu có thể khai thác từ các tiểu hành tinh trên quỹ đạo.\n\nMột tàu phản trọng lực có thể lắp tối đa sáu động cơ đẩy cỡ lớn.</LargeThruster.description>
+
+  <!-- EN: minified thing -->
+  <MinifiedGravEngine.label>đồ vật đã gỡ bỏ</MinifiedGravEngine.label>
+
+  <!-- EN: pilot console -->
+  <PilotConsole.label>bàn điều khiển bay</PilotConsole.label>
+  <!-- EN: An interface that allows launching and piloting a gravship. It draws power directly from the grav engine. -->
+  <PilotConsole.description>Một bảng điều khiển giao diện cho phép phóng và lái tàu phản trọng lực. Nó lấy điện trực tiếp từ động cơ phản trọng lực.</PilotConsole.description>
+
+  <!-- EN: pilot subpersona core -->
+  <PilotSubpersonaCore.label>lõi phụ nhân cách lái tàu</PilotSubpersonaCore.label>
+  <!-- EN: A low-grade subpersona specialized in gravship flight. It reduces the chance of an accident when flying a gravship, though it can't fully account for human error.\n\nA gravship can support up to two pilot subpersona cores. -->
+  <PilotSubpersonaCore.description>Một phụ nhân cách cấp thấp được chuyên biệt hóa cho việc vận hành chuyến bay của tàu phản trọng lực. Nó giúp giảm nguy cơ xảy ra tai nạn khi lái tàu phản trọng lực, dù không thể loại bỏ hoàn toàn sai sót của con người.\n\nMột tàu phản trọng lực có thể trang bị tối đa hai lõi phụ nhân cách lái tàu.</PilotSubpersonaCore.description>
+
+  <!-- EN: mechanoid ship chunk -->
+  <ShipChunk_Mech.label>mảnh xác tàu cơ giới</ShipChunk_Mech.label>
+  <!-- EN: A chunk of mechanoid spacecraft made of steel and gravlite panels. It seems to have been torn off either by uncontrolled re-entry forces or some kind of weapon.\n\nDeconstruct it to obtain valuable resources. -->
+  <ShipChunk_Mech.description>Một mảnh vỡ từ phi thuyền cơ giới được chế tạo bằng thép và các tấm hợp kim phản trọng lực. Nó có vẻ đã bị xé toạc do lực xâm nhập khí quyển mất kiểm soát hoặc bởi một loại vũ khí nào đó.\n\nTháo dỡ nó để thu lấy tài nguyên quý giá.</ShipChunk_Mech.description>
+  <!-- EN: Deconstruct for valuable resources. -->
+  <ShipChunk_Mech.comps.CompInspectString.inspectString>Tháo dỡ để thu lấy tài nguyên quý giá.</ShipChunk_Mech.comps.CompInspectString.inspectString>
+
+  <!-- EN: signal jammer -->
+  <SignalJammer.label>thiết bị gây nhiễu tín hiệu</SignalJammer.label>
+  <!-- EN: A signal emitter that disguises the electromagnetic signature of your gravship, allowing it to approach heavily-defended landing sites. -->
+  <SignalJammer.description>Một thiết bị phát tín hiệu giúp ngụy trang dấu vết điện từ của tàu phản trọng lực, cho phép tàu tiếp cận các bãi đáp được phòng thủ nghiêm ngặt.</SignalJammer.description>
+
+  <!-- EN: small thruster -->
+  <SmallThruster.label>động cơ đẩy cỡ nhỏ</SmallThruster.label>
+  <!-- EN: A chemfuel thruster that increases the range of a gravship. Thrusters require an unobstructed area free of large buildings and gravship substructure.\n\nA gravship can support up to four small thrusters. -->
+  <SmallThruster.description>Một động cơ đẩy nhiên liệu hóa học giúp tăng tầm bay của tàu phản trọng lực. Động cơ đẩy yêu cầu một khoảng không thông thoáng, không bị cản trở bởi các công trình lớn và cấu trúc nền tàu phản trọng lực.\n\nMột tàu phản trọng lực có thể lắp tối đa bốn động cơ đẩy cỡ nhỏ.</SmallThruster.description>
+  
+</LanguageData>

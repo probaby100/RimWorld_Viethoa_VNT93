@@ -1,0 +1,126 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+<!-- ======================== Non-grouped ========================-->
+
+  <!-- EN: Title -->
+  <ScenarioTitle>Tiêu đề</ScenarioTitle>
+  <!-- EN: Your faction will be a {0}. -->
+  <ScenPart_PlayerFaction>Phe của bạn sẽ là {0}.</ScenPart_PlayerFaction>
+
+  <!-- EN: Start with 1 person. -->
+  <ScenPart_StartWithPawn>Khởi đầu với 1 người.</ScenPart_StartWithPawn>
+  <!-- EN: Start with {0} people. -->
+  <ScenPart_StartWithPawns>Khởi đầu với {0} người.</ScenPart_StartWithPawns>
+  <!-- EN: chosen from -->
+  <ScenPart_StartWithPawns_OutOf>được chọn từ</ScenPart_StartWithPawns_OutOf>
+  <!-- EN: random pet -->
+  <RandomPet>thú cưng ngẫu nhiên</RandomPet>
+
+  <!-- EN: Start with research: {0} -->
+  <ScenPart_StartingResearchFinished>Nghiên cứu sẵn khi khởi đầu: {0}</ScenPart_StartingResearchFinished>
+  
+  <!-- EN: Arrive in drop pods. -->
+  <ScenPart_ArriveInDropPods>Đáp xuống bằng khoang đổ bộ.</ScenPart_ArriveInDropPods>
+
+  <!-- EN: The stat "{0}" will be universally multiplied by {1}. -->
+  <ScenPart_StatFactor>Chỉ số "{0}" sẽ được nhân toàn cục với {1}.</ScenPart_StatFactor>
+  
+  <!-- EN: Select -->
+  <ScenPart_SelectQuestDef>Chọn</ScenPart_SelectQuestDef>
+
+  <!-- Pawn modifiers -->
+  <!-- EN: {0} have a {1} chance to start with {2}. -->
+  <ScenPart_PawnsHaveHediff>{0} có tỷ lệ {1} bắt đầu với tình trạng {2}.</ScenPart_PawnsHaveHediff>
+  <!-- EN: severity: {0} -->
+  <ConfigurableSeverity>mức độ: {0}</ConfigurableSeverity>
+
+  <!-- EN: {0} have a {1} chance to have their {2} set between {3} and {4}. -->
+  <ScenPart_SetNeed>{0} có tỷ lệ {1} khởi đầu với chỉ số {2} nằm trong khoảng {3} đến {4}.</ScenPart_SetNeed>
+  <!-- EN: level: {0} -->
+  <ConfigurableLevel>mức: {0}</ConfigurableLevel>
+
+  <!-- EN: {0} have a {1} chance to start with trait: {2} -->
+  <ScenPart_PawnsHaveTrait>{0} có tỷ lệ {1} khởi đầu với tính cách: {2}</ScenPart_PawnsHaveTrait>
+  <!-- EN: Characters and creatures explode on death ({0}, radius {1}). -->
+  <ScenPart_OnPawnDeathExplode>Nhân vật và sinh vật phát nổ khi chết ({0}, bán kính {1}).</ScenPart_OnPawnDeathExplode>
+  <!-- EN: {0} have a {1} chance to start naked. -->
+  <ScenPart_PawnsAreNaked>{0} có tỷ lệ {1} khởi đầu không mặc quần áo.</ScenPart_PawnsAreNaked>
+  
+  <!-- Pawn filters -->
+  <!-- EN: Your people will be at least {0} years old. -->
+  <ScenPart_StartingPawnAgeMin>Người của bạn sẽ ít nhất {0} tuổi.</ScenPart_StartingPawnAgeMin>
+  <!-- EN: Your people will be at most {0} years old. -->
+  <ScenPart_StartingPawnAgeMax>Người của bạn sẽ nhiều nhất {0} tuổi.</ScenPart_StartingPawnAgeMax>
+  <!-- EN: Your people will be between {0} and {1} years old. -->
+  <ScenPart_StartingPawnAgeRange>Người của bạn sẽ từ {0} đến {1} tuổi.</ScenPart_StartingPawnAgeRange>
+
+  <!-- EN: Start with {0}. -->
+  <ScenPart_StartWithSpecificColonists>Khởi đầu với {0}.</ScenPart_StartWithSpecificColonists>
+  <!-- EN: {COUNT} {KINDLABEL} -->
+  <PawnCount>{COUNT} {KINDLABEL}</PawnCount>
+  
+  <!-- EN: One or more parts in this scenario could not be loaded due to missing modded content.\n\nYou can load the scenario with all its required mods, or load it anyway without the missing scenario parts. -->
+  <ScenPart_Error>Không thể tải một hoặc nhiều thành phần trong kịch bản này do thiếu nội dung từ mod.\n\nBạn có thể tải kịch bản kèm toàn bộ mod yêu cầu, hoặc vẫn tải mà bỏ qua các phần bị thiếu.</ScenPart_Error>
+
+  <!-- ======================== Grouped ========================-->
+
+  <!-- EN: Start with -->
+  <ScenPart_StartWith>Khởi đầu với</ScenPart_StartWith>
+  <!-- EN: Map is scattered with -->
+  <ScenPart_MapScatteredWith>Bản đồ rải rác với</ScenPart_MapScatteredWith>
+  <!-- EN: Permanent game condition(s) -->
+  <ScenPart_PermaGameCondition>Trạng thái môi trường vĩnh viễn</ScenPart_PermaGameCondition>
+  <!-- EN: Incident(s) disabled -->
+  <ScenPart_DisableIncident>Sự kiện bị vô hiệu hóa</ScenPart_DisableIncident>
+  <!-- EN: Incident created -->
+  <ScenPart_CreateIncident>Sự kiện được tạo sẵn</ScenPart_CreateIncident>
+  <!-- EN: Can never build -->
+  <ScenPart_DisallowBuilding>Không bao giờ được phép xây</ScenPart_DisallowBuilding>
+
+  <!-- ======================== Layers ========================-->
+  
+  <!-- EN: Tag -->
+  <ScenPart_PlanetLayerTag>Thẻ định danh</ScenPart_PlanetLayerTag>
+  <!-- EN: Must have a unique tag -->
+  <ScenPart_PlanetLayerTag_Error>Phải có thẻ định danh duy nhất</ScenPart_PlanetLayerTag_Error>
+  
+  <!-- EN: Settings -->
+  <ScenPart_PlanetLayerSettings>Thiết lập</ScenPart_PlanetLayerSettings>
+  <!-- EN: Use settings def -->
+  <ScenPart_PlanetLayerSettings_UseDef>Dùng mẫu thiết lập định sẵn</ScenPart_PlanetLayerSettings_UseDef>
+  <!-- EN: Select -->
+  <ScenPart_PlanetLayerSettings_SelectDef>Chọn</ScenPart_PlanetLayerSettings_SelectDef>
+  <!-- EN: Position -->
+  <ScenPart_PlanetLayerSettings_Position>Vị trí</ScenPart_PlanetLayerSettings_Position>
+  <!-- EN: Radius -->
+  <ScenPart_PlanetLayerSettings_Radius>Bán kính</ScenPart_PlanetLayerSettings_Radius>
+  <!-- EN: Use surface view angle -->
+  <ScenPart_PlanetLayerSettings_UseSurfaceViewAngle>Dùng góc nhìn tầng bề mặt</ScenPart_PlanetLayerSettings_UseSurfaceViewAngle>
+  <!-- EN: View angle -->
+  <ScenPart_PlanetLayerSettings_ViewAngle>Góc nhìn</ScenPart_PlanetLayerSettings_ViewAngle>
+  <!-- EN: Extra camera height -->
+  <ScenPart_PlanetLayerSettings_ExtraCameraAltitude>Độ cao góc nhìn bổ sung</ScenPart_PlanetLayerSettings_ExtraCameraAltitude>
+  <!-- EN: Subdivisions -->
+  <ScenPart_PlanetLayerSettings_Subdivisions>Độ chia lưới</ScenPart_PlanetLayerSettings_Subdivisions>
+  <!-- EN: Background camera offset -->
+  <ScenPart_PlanetLayerSettings_BackgroundOffset>Độ lệch nền góc nhìn</ScenPart_PlanetLayerSettings_BackgroundOffset>
+  <!-- EN: Background parallax per 100 cells -->
+  <ScenPart_PlanetLayerSettings_BackgroundParallaxPerHundred>Thị sai nền mỗi 100 ô</ScenPart_PlanetLayerSettings_BackgroundParallaxPerHundred>
+  
+  <!-- EN: Connections -->
+  <ScenPart_PlanetLayerConnections>Kết nối</ScenPart_PlanetLayerConnections>
+  <!-- EN: Add connection -->
+  <ScenPart_PlanetLayerConnections_Add>Thêm kết nối</ScenPart_PlanetLayerConnections_Add>
+  <!-- EN: No zoom -->
+  <ScenPart_PlanetLayerConnections_Zoom>Không thu phóng</ScenPart_PlanetLayerConnections_Zoom>
+  <!-- EN: Zoom in -->
+  <ScenPart_PlanetLayerConnections_ZoomIn>Phóng to</ScenPart_PlanetLayerConnections_ZoomIn>
+  <!-- EN: Zoom out -->
+  <ScenPart_PlanetLayerConnections_ZoomOut>Thu nhỏ</ScenPart_PlanetLayerConnections_ZoomOut>
+  <!-- EN: Fuel cost -->
+  <ScenPart_PlanetLayerConnections_Fuel>Tiêu hao nhiên liệu</ScenPart_PlanetLayerConnections_Fuel>
+  
+  <!-- EN: Planet layer -->
+  <ScenPart_ForcedMapPlanetLayer>Tầng hành tinh</ScenPart_ForcedMapPlanetLayer>
+
+</LanguageData>

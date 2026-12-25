@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+<!-- EN: psychite -->
+  <Chemical_Psychite.label>chất Psychite</Chemical_Psychite.label>
+  <!-- EN: Because of a psychite addiction, this person needs to regularly consume the drug to avoid withdrawal symptoms. -->
+  <Chemical_Psychite.description>Do chứng nghiện chất Psychite, người này cần thường xuyên sử dụng loại chất kích thích này để tránh các triệu chứng cai.</Chemical_Psychite.description>
+  
+</LanguageData>

@@ -1,8 +1,0 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<LanguageData>
-<!-- EN: The orbital wreck contains a number of scavengers. Be prepared for their assault! -->
-  <Opportunity_OrbitalWreck_Salvagers.genStep.letterDesc>Bên trong xác tàu quỹ đạo có một nhóm kẻ nhặt phế liệu. Hãy chuẩn bị đối phó với cuộc tấn công của chúng!</Opportunity_OrbitalWreck_Salvagers.genStep.letterDesc>
-  <!-- EN: Hostile salvagers -->
-  <Opportunity_OrbitalWreck_Salvagers.genStep.letterLabel>Nhóm trục vớt thù địch</Opportunity_OrbitalWreck_Salvagers.genStep.letterLabel>
-  
-</LanguageData>

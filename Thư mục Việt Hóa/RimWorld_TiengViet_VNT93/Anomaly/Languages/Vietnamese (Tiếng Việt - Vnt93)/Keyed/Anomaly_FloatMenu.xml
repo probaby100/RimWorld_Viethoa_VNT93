@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+<!-- EN: No empty containment destination -->
+  <NoEmptyEntityHolders>Không có điểm giam giữ trống</NoEmptyEntityHolders>
+  <!-- EN: choose containment destination -->
+  <ChooseEntityHolder>chọn điểm giam giữ</ChooseEntityHolder>
+  <!-- EN: Containment strength -->
+  <FloatMenuContainmentStrength>Độ kiên cố giam giữ</FloatMenuContainmentStrength>
+  <!-- EN: {0_label} requires -->
+  <FloatMenuContainmentRequires>{0_label} yêu cầu</FloatMenuContainmentRequires>
+  <!-- EN: Reserved by -->
+  <EntityHolderReservedBy>Đã được đặt trước cho</EntityHolderReservedBy>
+
+  <!-- EN: Talk to {0_nameDef} -->
+  <TalkTo>Nói chuyện với {0_nameDef}</TalkTo>
+  <!-- EN: Cannot talk to {0_nameDef} -->
+  <CannotTalkTo>Không thể nói chuyện với {0_nameDef}</CannotTalkTo>
+  <!-- EN: incapable of suppression -->
+  <ZeroSuppressionRate>không có khả năng chế ngự</ZeroSuppressionRate>
+  <!-- EN: cannot stand next to -->
+  <CannotStandNear>không thể đứng cạnh</CannotStandNear>
+
+  <!-- EN: extract from {0} -->
+  <ExtractBioferrite>trích xuất từ {0}</ExtractBioferrite>
+  <!-- EN: bioferrite regenerating -->
+  <BioferriteAlreadyExtracted>sắt sinh học đang tái tạo</BioferriteAlreadyExtracted>
+
+</LanguageData>

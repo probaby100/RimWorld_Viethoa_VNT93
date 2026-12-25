@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+<!-- EN: changing dryad caste of TargetA. -->
+  <ChangeTreeMode.reportString>đang đổi giống Dryad cho TargetA.</ChangeTreeMode.reportString>
+  <!-- EN: creating cocoon. -->
+  <CreateAndEnterCocoon.reportString>đang tạo kén.</CreateAndEnterCocoon.reportString>
+  <!-- EN: creating healing pod. -->
+  <CreateAndEnterHealingPod.reportString>đang tạo kén hồi phục.</CreateAndEnterHealingPod.reportString>
+  <!-- EN: merging into TargetB. -->
+  <MergeIntoGaumakerPod.reportString>đang hợp nhất vào TargetB.</MergeIntoGaumakerPod.reportString>
+  <!-- EN: converting TargetA. -->
+  <PrisonerConvert.reportString>đang cải đạo TargetA.</PrisonerConvert.reportString>
+  <!-- EN: enslaving TargetA. -->
+  <PrisonerEnslave.reportString>đang bắt TargetA làm nô lệ.</PrisonerEnslave.reportString>
+  <!-- EN: reducing will of TargetA. -->
+  <PrisonerReduceWill.reportString>đang làm suy giảm ý chí của TargetA.</PrisonerReduceWill.reportString>
+  <!-- EN: pruning TargetA. -->
+  <PruneGauranlenTree.reportString>đang cắt tỉa TargetA.</PruneGauranlenTree.reportString>
+  <!-- EN: returning to TargetA. -->
+  <ReturnToGauranlenTree.reportString>đang quay về TargetA.</ReturnToGauranlenTree.reportString>
+  <!-- EN: emancipating TargetA. -->
+  <SlaveEmancipation.reportString>đang giải phóng TargetA.</SlaveEmancipation.reportString>
+  <!-- EN: executing TargetA. -->
+  <SlaveExecution.reportString>đang hành quyết TargetA.</SlaveExecution.reportString>
+  <!-- EN: suppressing TargetA. -->
+  <SlaveSuppress.reportString>đang đàn áp TargetA.</SlaveSuppress.reportString>
+  
+</LanguageData>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+<!-- EN: observed corpse -->
+  <ObservedLayingCorpse.label>đã nhìn thấy xác chết</ObservedLayingCorpse.label>
+  
+  <!-- EN: observed rotten corpse -->
+  <ObservedLayingRottingCorpse.label>đã nhìn thấy xác chết thối rữa</ObservedLayingRottingCorpse.label>
+  
+</LanguageData>

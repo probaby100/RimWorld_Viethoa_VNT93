@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+<!-- EN: burnout low-shield -->
+  <BroadshieldProjector.label>lá chắn tầm thấp cháy cạn</BroadshieldProjector.label>
+  <!-- EN: A man-portable low-angle shield projector. Bullets can go out, but not in. Its compact power source burns out after a few seconds of use. -->
+  <BroadshieldProjector.description>Một máy phát lá chắn góc thấp di động cho cá nhân. Đạn có thể bắn từ trong ra ngoài nhưng không thể xuyên từ ngoài vào trong. Nguồn năng lượng nhỏ gọn của nó sẽ cháy cạn sau vài giây sử dụng.</BroadshieldProjector.description>
+  <!-- EN: Burnout in -->
+  <BroadshieldProjector.comps.CompDestroyAfterDelay.countdownLabel>Cháy cạn sau</BroadshieldProjector.comps.CompDestroyAfterDelay.countdownLabel>
+  
+</LanguageData>

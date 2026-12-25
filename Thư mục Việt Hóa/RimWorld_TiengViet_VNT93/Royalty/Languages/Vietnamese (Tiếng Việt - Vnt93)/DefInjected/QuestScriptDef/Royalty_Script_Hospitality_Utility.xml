@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+<!-- EN: Guest unhappy: {SUBJECT_definite} -->
+  <Util_ApplyMoodThreshold.LetterLabelGuestUnhappy.slateRef>Khách bất mãn: {SUBJECT_definite}</Util_ApplyMoodThreshold.LetterLabelGuestUnhappy.slateRef>
+  <!-- EN: {SUBJECT_definite}, who you were charged to protect and keep happy, has been below the minimum mood of [moodThreshold] too long.\n\n[remainingWillNowLeave] -->
+  <Util_ApplyMoodThreshold.LetterTextGuestUnhappy.slateRef>{SUBJECT_definite}, người mà bạn được giao nhiệm vụ bảo vệ và giữ tâm trạng vui vẻ, đã có tâm trạng dưới mức tối thiểu [moodThreshold] quá lâu.\n\n[remainingWillNowLeave]</Util_ApplyMoodThreshold.LetterTextGuestUnhappy.slateRef>
+  
+</LanguageData>

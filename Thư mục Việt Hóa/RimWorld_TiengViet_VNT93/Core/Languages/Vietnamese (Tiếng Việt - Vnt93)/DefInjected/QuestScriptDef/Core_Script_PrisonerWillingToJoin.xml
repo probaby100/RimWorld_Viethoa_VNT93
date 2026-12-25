@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+<!-- EN:
+    <li>questDescription->A prisoner being held by [siteFaction_name] has managed to steal a radio and call you!\n\n[prisoner_nameDef] is being held at a camp near [map_definite][underArmedGuard]. Rescue [prisoner_objective], and [prisoner_pronoun] will join your colony. [prisoner_pronoun] is a [prisoner_age]-year-old [prisoner_title]. [prisoner_pronoun] says that [allSitePartsDescriptionsExceptFirst][formerColonistInfo][prisonerFullRelationInfo]\n\nIf you miss this opportunity, you may never hear from [prisoner_nameDef] again.</li>
+    <li>formerColonistInfo(priority=1)->\n\n[prisoner_formerlyColonistInfo]</li>
+    <li>formerColonistInfo-></li>
+    <li>underArmedGuard(allowViolentQuests==true,priority=1)-> under armed guard</li>
+    <li>underArmedGuard-></li>
+  -->
+  <OpportunitySite_PrisonerWillingToJoin.questDescriptionRules.rulesStrings>
+    <li>questDescription->Một tù nhân bị [siteFaction_name] giam giữ vừa xoay xở trộm được bộ đàm và liên lạc với bạn!\n\n[prisoner_nameDef] đang bị giam giữ tại một trại giam gần [map_definite][underArmedGuard]. Hãy giải cứu [prisoner_objective], và [prisoner_pronoun] sẽ gia nhập khu định cư của bạn. [prisoner_pronoun] là một [prisoner_title] [prisoner_age] tuổi. [prisoner_pronoun] cho biết rằng [allSitePartsDescriptionsExceptFirst][formerColonistInfo][prisonerFullRelationInfo]\n\nNếu bỏ lỡ cơ hội này, bạn có thể sẽ không bao giờ còn nghe được tin tức gì từ [prisoner_nameDef] nữa.</li>
+    <li>formerColonistInfo(priority=1)->\n\n[prisoner_formerlyColonistInfo]</li>
+    <li>formerColonistInfo-></li>
+    <li>underArmedGuard(allowViolentQuests==true,priority=1)-> dưới sự canh gác có vũ trang</li>
+    <li>underArmedGuard-></li>
+  </OpportunitySite_PrisonerWillingToJoin.questDescriptionRules.rulesStrings>
+  <!-- EN:
+    <li>questName->[prisoner_nameDef]'s Salvation</li>
+    <li>questName->[prisoner_nameDef]'s Rescue</li>
+    <li>questName->[prisoner_nameDef]'s Breakout</li>
+    <li>questName->Rescuing [prisoner_nameDef]</li>
+    <li>questName->Saving [prisoner_nameDef]</li>
+    <li>questName->Breaking [prisoner_nameDef] Out</li>
+  -->
+  <OpportunitySite_PrisonerWillingToJoin.questNameRules.rulesStrings>
+    <li>questName->Sự cứu rỗi của [prisoner_nameDef]</li>
+    <li>questName->Cuộc giải cứu [prisoner_nameDef]</li>
+    <li>questName->Vụ vượt ngục của [prisoner_nameDef]</li>
+    <li>questName->Giải cứu [prisoner_nameDef]</li>
+    <li>questName->Cứu vớt [prisoner_nameDef]</li>
+    <li>questName->Phá ngục cứu [prisoner_nameDef]</li>
+  </OpportunitySite_PrisonerWillingToJoin.questNameRules.rulesStrings>
+  
+</LanguageData>

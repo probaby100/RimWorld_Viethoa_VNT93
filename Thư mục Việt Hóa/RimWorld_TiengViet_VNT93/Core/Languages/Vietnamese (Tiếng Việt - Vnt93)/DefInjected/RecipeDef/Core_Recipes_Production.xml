@@ -1,0 +1,89 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+<!-- EN: destroy apparel -->
+  <DestroyApparel.label>tiêu hủy trang phục</DestroyApparel.label>
+  <!-- EN: Use heat to destroy unwanted apparel. This process is faster than smelting, and works on non-smeltable items, but yields no resources. -->
+  <DestroyApparel.description>Dùng nhiệt để tiêu hủy trang phục không mong muốn. Quá trình này nhanh hơn nấu chảy và áp dụng được cho những món không thể nấu chảy, nhưng không thu được tài nguyên nào.</DestroyApparel.description>
+  <!-- EN: Destroying apparel. -->
+  <DestroyApparel.jobString>Đang tiêu hủy trang phục.</DestroyApparel.jobString>
+
+  <!-- EN: destroy weapon -->
+  <DestroyWeapon.label>tiêu hủy vũ khí</DestroyWeapon.label>
+  <!-- EN: Use heat to destroy unwanted weapons. This process is faster than smelting, and works on non-smeltable items, but yields no resources. -->
+  <DestroyWeapon.description>Dùng nhiệt để tiêu hủy vũ khí không mong muốn. Quá trình này nhanh hơn nấu chảy và áp dụng được cho những món không thể nấu chảy, nhưng không thu được tài nguyên nào.</DestroyWeapon.description>
+  <!-- EN: Destroying weapon. -->
+  <DestroyWeapon.jobString>Đang tiêu hủy vũ khí.</DestroyWeapon.jobString>
+
+  <!-- EN: smelt metal from slag -->
+  <ExtractMetalFromSlag.label>nấu chảy kim loại từ xỉ</ExtractMetalFromSlag.label>
+  <!-- EN: Use heat and strong electromagnets to extract useful metal from slag chunks. -->
+  <ExtractMetalFromSlag.description>Dùng nhiệt và nam châm điện mạnh để tách lấy kim loại hữu ích từ các khối xỉ.</ExtractMetalFromSlag.description>
+  <!-- EN: Smelting metal from slag. -->
+  <ExtractMetalFromSlag.jobString>Đang nấu chảy kim loại từ xỉ.</ExtractMetalFromSlag.jobString>
+
+  <!-- EN: make chemfuel from organics -->
+  <Make_ChemfuelFromOrganics.label>chế biến nhiên liệu hóa học từ chất hữu cơ</Make_ChemfuelFromOrganics.label>
+  <!-- EN: Make a batch of chemfuel by extracting biofuel from organic feedstocks. -->
+  <Make_ChemfuelFromOrganics.description>Sản xuất một mẻ nhiên liệu hóa học bằng cách chiết xuất nhiên liệu sinh học từ nguyên liệu hữu cơ.</Make_ChemfuelFromOrganics.description>
+  <!-- EN: feedstock -->
+  <Make_ChemfuelFromOrganics.ingredients.0.filter.customSummary>nguyên liệu đầu vào</Make_ChemfuelFromOrganics.ingredients.0.filter.customSummary>
+  <!-- EN: Refining chemfuel from organics. -->
+  <Make_ChemfuelFromOrganics.jobString>Đang tinh chế nhiên liệu hóa học từ chất hữu cơ.</Make_ChemfuelFromOrganics.jobString>
+
+  <!-- EN: make chemfuel from wood -->
+  <Make_ChemfuelFromWood.label>chế biến nhiên liệu hóa học từ gỗ</Make_ChemfuelFromWood.label>
+  <!-- EN: Make a batch of chemfuel by extracting and condensing wood gas from logs. -->
+  <Make_ChemfuelFromWood.description>Sản xuất một mẻ nhiên liệu hóa học bằng cách tách và ngưng tụ khí gỗ từ các khúc gỗ.</Make_ChemfuelFromWood.description>
+  <!-- EN: Refining chemfuel from wood. -->
+  <Make_ChemfuelFromWood.jobString>Đang tinh chế nhiên liệu hóa học từ gỗ.</Make_ChemfuelFromWood.jobString>
+
+  <!-- EN: make component -->
+  <Make_ComponentIndustrial.label>chế tạo linh kiện</Make_ComponentIndustrial.label>
+  <!-- EN: Make a component. -->
+  <Make_ComponentIndustrial.description>Chế tạo một linh kiện.</Make_ComponentIndustrial.description>
+  <!-- EN: Making component. -->
+  <Make_ComponentIndustrial.jobString>Đang chế tạo linh kiện.</Make_ComponentIndustrial.jobString>
+
+  <!-- EN: make advanced component -->
+  <Make_ComponentSpacer.label>chế tạo linh kiện cao cấp</Make_ComponentSpacer.label>
+  <!-- EN: Make an advanced component. -->
+  <Make_ComponentSpacer.description>Chế tạo một linh kiện cao cấp.</Make_ComponentSpacer.description>
+  <!-- EN: Making advanced component. -->
+  <Make_ComponentSpacer.jobString>Đang chế tạo linh kiện cao cấp.</Make_ComponentSpacer.jobString>
+
+  <!-- EN: make patchleather -->
+  <Make_Patchleather.label>may da chắp vá</Make_Patchleather.label>
+  <!-- EN: Combine various types of leather to create weak patchleather. -->
+  <Make_Patchleather.description>Kết hợp nhiều loại da thuộc khác nhau để tạo ra da chắp vá kém bền.</Make_Patchleather.description>
+  <!-- EN: Making patchleather. -->
+  <Make_Patchleather.jobString>Đang may da chắp vá.</Make_Patchleather.jobString>
+
+  <!-- EN: make any stone blocks -->
+  <Make_StoneBlocksAny.label>cắt gạch đá bất kỳ</Make_StoneBlocksAny.label>
+  <!-- EN: Cut rock chunks into usable stone blocks. -->
+  <Make_StoneBlocksAny.description>Cắt các tảng đá thành gạch đá có thể sử dụng được.</Make_StoneBlocksAny.description>
+  <!-- EN: Cutting stone blocks from chunk. -->
+  <Make_StoneBlocksAny.jobString>Đang cắt gạch đá từ tảng đá.</Make_StoneBlocksAny.jobString>
+
+  <!-- EN: smelt apparel -->
+  <SmeltApparel.label>nấu chảy trang phục</SmeltApparel.label>
+  <!-- EN: Use heat and strong electromagnets to break down metallic apparel like armor into useful resources. -->
+  <SmeltApparel.description>Dùng nhiệt và nam châm điện mạnh để phân giải các trang phục kim loại như áo giáp thành tài nguyên hữu ích.</SmeltApparel.description>
+  <!-- EN: Smelting apparel. -->
+  <SmeltApparel.jobString>Đang nấu chảy trang phục.</SmeltApparel.jobString>
+
+  <!-- EN: smelt or destroy thing -->
+  <SmeltOrDestroyThing.label>nấu chảy hoặc tiêu hủy vật phẩm</SmeltOrDestroyThing.label>
+  <!-- EN: Use heat and strong electromagnets to break down metallic things like weapons and armor into useful resources, or destroy them if they are not smeltable. -->
+  <SmeltOrDestroyThing.description>Dùng nhiệt và nam châm điện mạnh để phân giải các vật phẩm kim loại như vũ khí và áo giáp thành tài nguyên hữu ích, hoặc tiêu hủy chúng nếu không thể nấu chảy.</SmeltOrDestroyThing.description>
+  <!-- EN: Smelting/destroying things. -->
+  <SmeltOrDestroyThing.jobString>Đang nấu chảy/tiêu hủy vật phẩm.</SmeltOrDestroyThing.jobString>
+
+  <!-- EN: smelt weapon -->
+  <SmeltWeapon.label>nấu chảy vũ khí</SmeltWeapon.label>
+  <!-- EN: Use heat and strong electromagnets to break down weapons into useful resources. -->
+  <SmeltWeapon.description>Dùng nhiệt và nam châm điện mạnh để phân giải vũ khí thành tài nguyên hữu ích.</SmeltWeapon.description>
+  <!-- EN: Smelting weapon. -->
+  <SmeltWeapon.jobString>Đang nấu chảy vũ khí.</SmeltWeapon.jobString>
+  
+</LanguageData>

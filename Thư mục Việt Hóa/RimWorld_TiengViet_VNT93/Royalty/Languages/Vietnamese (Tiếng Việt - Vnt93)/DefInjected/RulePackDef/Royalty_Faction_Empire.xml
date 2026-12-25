@@ -1,0 +1,125 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+<!-- EN:
+    <li>r_name(p=2)->[empire] of [ofThing]</li>
+    <li>r_name(p=2)->The [empire] of [ofThing]</li>
+    <li>r_name->The Exodus [empire]</li>
+    <li>r_name->The Refugee [empire]</li>
+    <li>r_name->The Broken [empire]</li>
+    <li>r_name->The Shattered [empire]</li>
+    <li>r_name->The Fallen [empire]</li>
+    <li>r_name->The [Color] [empire]</li>
+    <li>empire(p=4)->Empire</li>
+    <li>empire->Commonwealth</li>
+    <li>empire->Imperium</li>
+    <li>empire->Dominion</li>
+    <li>empire->Sovereignty</li>
+    <li>ofThing(p=4)->[WordImperial]</li>
+    <li>ofThing->the Sun</li>
+    <li>ofThing->the Moon</li>
+    <li>ofThing->the Universe</li>
+    <li>ofThing->God</li>
+    <li>ofThing->Perfection</li>
+    <li>ofThing->Eternity</li>
+    <li>ofThing->the Spirit</li>
+  -->
+  <NamerFactionEmpire.rulePack.rulesStrings>
+    <li>r_name(p=2)->[empire] của [ofThing]</li>
+    <li>r_name(p=2)->[empire] [ofThing]</li>
+    <li>r_name->[empire] Di Tản</li>
+    <li>r_name->[empire] Tị Nạn</li>
+    <li>r_name->[empire] Gãy Đổ</li>
+    <li>r_name->[empire] Tan Vỡ</li>
+    <li>r_name->[empire] Sa Ngã</li>
+    <li>r_name->[empire] [Color]</li>
+    <li>empire(p=4)->Đế Chế</li>
+    <li>empire->Thịnh Vượng Chung</li>
+    <li>empire->Đại Đế Chế</li>
+    <li>empire->Đế Quốc</li>
+    <li>empire->Chủ Quyền Đế Quốc</li>
+    <li>ofThing(p=4)->[WordImperial]</li>
+    <li>ofThing->Mặt Trời</li>
+    <li>ofThing->Mặt Trăng</li>
+    <li>ofThing->Vũ Trụ</li>
+    <li>ofThing->Thượng Đế</li>
+    <li>ofThing->Sự Hoàn Mỹ</li>
+    <li>ofThing->Sự Vĩnh Hằng</li>
+    <li>ofThing->Thánh Linh</li>
+  </NamerFactionEmpire.rulePack.rulesStrings>
+  
+  <!-- EN:
+    <li>r_name(p=3)->[ImperialNameFirstMale] [ImperialNameLast]</li>
+    <li>r_name(p=2)->[ImperialNameFirstMale] [WordImperial]</li>
+    <li>r_name(p=2)->[WordImperial] [WordImperial]</li>
+  -->
+  <NamerPersonSophian.rulePack.rulesStrings>
+    <li>r_name(p=3)->[ImperialNameFirstMale] [ImperialNameLast]</li>
+    <li>r_name(p=2)->[ImperialNameFirstMale] [WordImperial]</li>
+    <li>r_name(p=2)->[WordImperial] [WordImperial]</li>
+  </NamerPersonSophian.rulePack.rulesStrings>
+  
+  <!-- EN:
+    <li>r_name(p=3)->[ImperialNameFirstFemale] [ImperialNameLast]</li>
+    <li>r_name(p=2)->[ImperialNameFirstFemale] [WordImperial]</li>
+    <li>r_name(p=2)->[WordImperial] [WordImperial]</li>
+  -->
+  <NamerPersonSophianFemale.rulePack.rulesStrings>
+    <li>r_name(p=3)->[ImperialNameFirstFemale] [ImperialNameLast]</li>
+    <li>r_name(p=2)->[ImperialNameFirstFemale] [WordImperial]</li>
+    <li>r_name(p=2)->[WordImperial] [WordImperial]</li>
+  </NamerPersonSophianFemale.rulePack.rulesStrings>
+  
+  <!-- EN:
+    <li>r_name->[townname_wordgen]</li>
+    <li>r_name->[townname_fixed]</li>
+    <li>townname_wordgen->[WordImperial]</li>
+    <li>townname_wordgen->[WordImperial][townend]</li>
+    <li>townend(p=3)->ium</li>
+    <li>townend(p=3)->ior</li>
+    <li>townend(p=3)->polis</li>
+    <li>townend->nor</li>
+    <li>townend->lan</li>
+    <li>townend->lax</li>
+    <li>townend->lix</li>
+    <li>townend->lin</li>
+    <li>townend->lian</li>
+    <li>townend->phrum</li>
+    <li>townend->phor</li>
+    <li>townend->teor</li>
+    <li>townend->ople</li>
+    <li>townend->opium</li>
+    <li>townend->or</li>
+    <li>townend->aetor</li>
+    <li>townend->aeum</li>
+    <li>townend->aetium</li>
+    <li>townend->am</li>
+    <li>townend->aeum</li>
+  -->
+  <NamerSettlementEmpire.rulePack.rulesStrings>
+    <li>r_name->[townname_wordgen]</li>
+    <li>r_name->[townname_fixed]</li>
+    <li>townname_wordgen->[WordImperial]</li>
+    <li>townname_wordgen->[townend] [WordImperial]</li>
+    <li>townend(p=3)->Thành</li>
+    <li>townend(p=3)->Đô thành</li>
+    <li>townend(p=3)->Thành phố</li>
+    <li>townend->Thị trấn</li>
+    <li>townend->Lãnh địa</li>
+    <li>townend->Cố đô</li>
+    <li>townend->Pháo đài</li>
+    <li>townend->Thành lũy</li>
+    <li>townend->Thủ phủ</li>
+    <li>townend->Hoàng thành</li>
+    <li>townend->Vọng thành</li>
+    <li>townend->Tân thành</li>
+    <li>townend->Đại thành</li>
+    <li>townend->Kinh thành</li>
+    <li>townend->Thành cổ</li>
+    <li>townend->Vệ thành</li>
+    <li>townend->Cung thành</li>
+    <li>townend->Quận thành</li>
+    <li>townend->Phủ</li>
+    <li>townend->Cổ trấn</li>
+  </NamerSettlementEmpire.rulePack.rulesStrings>
+  
+</LanguageData>

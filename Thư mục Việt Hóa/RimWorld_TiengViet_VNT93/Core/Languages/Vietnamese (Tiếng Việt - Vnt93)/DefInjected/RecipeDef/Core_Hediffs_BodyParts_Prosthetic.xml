@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+<!-- EN: install cochlear implant -->
+  <InstallCochlearImplant.label>cấy ghép ốc tai điện tử</InstallCochlearImplant.label>
+  <!-- EN: Install a cochlear implant. -->
+  <InstallCochlearImplant.description>Cấy ghép một thiết bị ốc tai điện tử.</InstallCochlearImplant.description>
+  <!-- EN: Installing cochlear implant. -->
+  <InstallCochlearImplant.jobString>Đang cấy ghép ốc tai điện tử.</InstallCochlearImplant.jobString>
+
+  <!-- EN: install joywire -->
+  <InstallJoywire.label>cấy ghép chip khoái cảm</InstallJoywire.label>
+  <!-- EN: Install a joywire. -->
+  <InstallJoywire.description>Cấy ghép một chip khoái cảm.</InstallJoywire.description>
+  <!-- EN: Installing joywire. -->
+  <InstallJoywire.jobString>Đang cấy ghép chip khoái cảm.</InstallJoywire.jobString>
+
+  <!-- EN: install painstopper -->
+  <InstallPainstopper.label>cấy ghép chip triệt tiêu đau đớn</InstallPainstopper.label>
+  <!-- EN: Install a painstopper. -->
+  <InstallPainstopper.description>Cấy ghép một chip triệt tiêu đau đớn.</InstallPainstopper.description>
+  <!-- EN: Installing painstopper. -->
+  <InstallPainstopper.jobString>Đang cấy ghép chip triệt tiêu đau đớn.</InstallPainstopper.jobString>
+
+  <!-- EN: install power claw -->
+  <InstallPowerClaw.label>lắp móng vuốt trợ lực</InstallPowerClaw.label>
+  <!-- EN: Install a power claw. -->
+  <InstallPowerClaw.description>Lắp một bộ móng vuốt trợ lực.</InstallPowerClaw.description>
+  <!-- EN: Installing power claw. -->
+  <InstallPowerClaw.jobString>Đang lắp móng vuốt trợ lực.</InstallPowerClaw.jobString>
+
+  <!-- EN: install prosthetic arm -->
+  <InstallSimpleProstheticArm.label>lắp cánh tay giả</InstallSimpleProstheticArm.label>
+  <!-- EN: Install a prosthetic arm. -->
+  <InstallSimpleProstheticArm.description>Lắp một cánh tay giả.</InstallSimpleProstheticArm.description>
+  <!-- EN: Installing prosthetic arm. -->
+  <InstallSimpleProstheticArm.jobString>Đang lắp cánh tay giả.</InstallSimpleProstheticArm.jobString>
+
+  <!-- EN: install prosthetic heart -->
+  <InstallSimpleProstheticHeart.label>cấy ghép tim nhân tạo</InstallSimpleProstheticHeart.label>
+  <!-- EN: Install a prosthetic heart. -->
+  <InstallSimpleProstheticHeart.description>Cấy ghép một quả tim nhân tạo.</InstallSimpleProstheticHeart.description>
+  <!-- EN: Installing prosthetic heart. -->
+  <InstallSimpleProstheticHeart.jobString>Đang cấy ghép tim nhân tạo.</InstallSimpleProstheticHeart.jobString>
+
+  <!-- EN: install prosthetic leg -->
+  <InstallSimpleProstheticLeg.label>lắp chân giả</InstallSimpleProstheticLeg.label>
+  <!-- EN: Install a prosthetic leg. -->
+  <InstallSimpleProstheticLeg.description>Lắp một chiếc chân giả.</InstallSimpleProstheticLeg.description>
+  <!-- EN: Installing prosthetic leg. -->
+  <InstallSimpleProstheticLeg.jobString>Đang lắp chân giả.</InstallSimpleProstheticLeg.jobString>
+
+  <!-- EN: remove painstopper -->
+  <RemovePainstopper.label>tháo bỏ chip triệt tiêu đau đớn</RemovePainstopper.label>
+  <!-- EN: Remove the painstopper. -->
+  <RemovePainstopper.description>Tháo bỏ chip triệt tiêu đau đớn.</RemovePainstopper.description>
+  <!-- EN: Removing painstopper. -->
+  <RemovePainstopper.jobString>Đang tháo bỏ chip triệt tiêu đau đớn.</RemovePainstopper.jobString>
+  
+</LanguageData>

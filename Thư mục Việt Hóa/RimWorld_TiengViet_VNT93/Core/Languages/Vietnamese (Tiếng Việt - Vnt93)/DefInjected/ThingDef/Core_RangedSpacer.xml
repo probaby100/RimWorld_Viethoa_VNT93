@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+<!-- EN: charge lance shot -->
+  <Bullet_ChargeLance.label>đạn thương xung năng</Bullet_ChargeLance.label>
+  
+  <!-- EN: charge shot -->
+  <Bullet_ChargeRifle.label>đạn xung năng</Bullet_ChargeRifle.label>
+  
+  <!-- EN: charge lance -->
+  <Gun_ChargeLance.label>thương xung năng</Gun_ChargeLance.label>
+  <!-- EN: A pulse-charged rail-assisted lance weapon. It fires a single shot at high velocity, charging it with unstable energy as it leaves the acceleration rail. -->
+  <Gun_ChargeLance.description>Một vũ khí dạng thương nạp xung điện có ray dẫn gia tốc. Nó bắn ra một phát đơn ở vận tốc cao, tích thêm năng lượng bất ổn vào viên đạn ngay khi rời khỏi thanh ray gia tốc.</Gun_ChargeLance.description>
+  <!-- EN: barrel -->
+  <Gun_ChargeLance.tools.barrel.label>nòng súng</Gun_ChargeLance.tools.barrel.label>
+  <!-- EN: charge lance -->
+  <Gun_ChargeLance.verbs.Verb_Shoot.label>thương xung năng</Gun_ChargeLance.verbs.Verb_Shoot.label>
+  
+  <!-- EN: charge rifle -->
+  <Gun_ChargeRifle.label>súng trường xung năng</Gun_ChargeRifle.label>
+  <!-- EN: A charged-shot assault rifle. Pulse-charge technology charges each shot with unstable energy as it leaves the barrel. Released on impact, the charged energy greatly increases the damage done. -->
+  <Gun_ChargeRifle.description>Một khẩu súng trường tấn công bắn đạn tích năng. Công nghệ nạp xung tích vào mỗi phát đạn một nguồn năng lượng bất ổn khi nó rời nòng súng. Nguồn năng lượng tích trữ này được giải phóng khi va chạm, làm tăng đáng kể lượng sát thương gây ra.</Gun_ChargeRifle.description>
+  <!-- EN: stock -->
+  <Gun_ChargeRifle.tools.stock.label>báng súng</Gun_ChargeRifle.tools.stock.label>
+  <!-- EN: barrel -->
+  <Gun_ChargeRifle.tools.barrel.label>nòng súng</Gun_ChargeRifle.tools.barrel.label>
+  <!-- EN: charge rifle -->
+  <Gun_ChargeRifle.verbs.Verb_Shoot.label>súng trường xung năng</Gun_ChargeRifle.verbs.Verb_Shoot.label>
+  
+</LanguageData>

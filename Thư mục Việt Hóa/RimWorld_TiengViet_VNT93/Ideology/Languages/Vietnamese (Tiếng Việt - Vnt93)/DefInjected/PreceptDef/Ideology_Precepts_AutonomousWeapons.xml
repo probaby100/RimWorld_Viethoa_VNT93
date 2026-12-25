@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+<!-- EN: disapproved -->
+  <AutonomousWeapons_Disapproved.label>không tán thành</AutonomousWeapons_Disapproved.label>
+  <!-- EN: Allowing a machine to decide to kill is an ugly thing. -->
+  <AutonomousWeapons_Disapproved.description>Để cho một cỗ máy tự quyết định giết chóc là một việc xấu xa.</AutonomousWeapons_Disapproved.description>
+  <!-- EN: Automated weapon in colony -->
+  <AutonomousWeapons_Disapproved.comps.0.description>Có vũ khí tự động trong khu thuộc địa</AutonomousWeapons_Disapproved.comps.0.description>
+
+  <!-- EN: horrible -->
+  <AutonomousWeapons_Horrible.label>kinh khủng</AutonomousWeapons_Horrible.label>
+  <!-- EN: Allowing a machine to decide to kill is a terrible thing. -->
+  <AutonomousWeapons_Horrible.description>Để cho một cỗ máy tự quyết định giết chóc là một việc tồi tệ.</AutonomousWeapons_Horrible.description>
+  <!-- EN: Automated weapon in colony -->
+  <AutonomousWeapons_Horrible.comps.0.description>Có vũ khí tự động trong khu thuộc địa</AutonomousWeapons_Horrible.comps.0.description>
+
+  <!-- EN: prohibited -->
+  <AutonomousWeapons_Prohibited.label>cấm đoán</AutonomousWeapons_Prohibited.label>
+  <!-- EN: Allowing a machine to decide to kill is an absolutely inhuman thing to do. -->
+  <AutonomousWeapons_Prohibited.description>Để cho một cỗ máy tự quyết định giết chóc là một hành động hoàn toàn vô nhân đạo.</AutonomousWeapons_Prohibited.description>
+  <!-- EN: Automated weapon in colony -->
+  <AutonomousWeapons_Prohibited.comps.0.description>Có vũ khí tự động trong khu thuộc địa</AutonomousWeapons_Prohibited.comps.0.description>
+  <!-- EN: Build automated turret -->
+  <AutonomousWeapons_Prohibited.comps.1.description>Xây tháp pháo tự động</AutonomousWeapons_Prohibited.comps.1.description>
+  
+</LanguageData>

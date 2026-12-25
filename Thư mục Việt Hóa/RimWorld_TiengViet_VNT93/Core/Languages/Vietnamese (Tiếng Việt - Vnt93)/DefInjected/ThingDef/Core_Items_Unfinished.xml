@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+<!-- EN: minified thing -->
+  <MinifiedThing.label>đồ vật đã gỡ bỏ</MinifiedThing.label>
+
+  <!-- EN: minified thing -->
+  <MinifiedThingRealtimeDraw.label>đồ vật đã gỡ bỏ</MinifiedThingRealtimeDraw.label>
+
+  <!-- EN: minified tree -->
+  <MinifiedTree.label>cây đã bứng</MinifiedTree.label>
+
+  <!-- EN: unfinished apparel -->
+  <UnfinishedApparel.label>trang phục chưa hoàn thiện</UnfinishedApparel.label>
+  <!-- EN: An unfinished piece of an apparel. -->
+  <UnfinishedApparel.description>Một món trang phục chưa hoàn thiện.</UnfinishedApparel.description>
+
+  <!-- EN: unfinished simple armor -->
+  <UnfinishedArmor.label>áo giáp đơn giản chưa hoàn thiện</UnfinishedArmor.label>
+  <!-- EN: An unfinished piece of simple armor. -->
+  <UnfinishedArmor.description>Một bộ áo giáp đơn giản chưa hoàn thiện.</UnfinishedArmor.description>
+
+  <!-- EN: unfinished belt -->
+  <UnfinishedBelt.label>đai lưng chưa hoàn thiện</UnfinishedBelt.label>
+  <!-- EN: An unfinished piece of a belt. -->
+  <UnfinishedBelt.description>Một chiếc đai lưng chưa hoàn thiện.</UnfinishedBelt.description>
+
+  <!-- EN: unfinished component -->
+  <UnfinishedComponent.label>linh kiện chưa hoàn thiện</UnfinishedComponent.label>
+  <!-- EN: An unfinished component. -->
+  <UnfinishedComponent.description>Một linh kiện chưa hoàn thiện.</UnfinishedComponent.description>
+
+  <!-- EN: unfinished gun -->
+  <UnfinishedGun.label>khẩu súng chưa hoàn thiện</UnfinishedGun.label>
+  <!-- EN: An unfinished gun of some kind. -->
+  <UnfinishedGun.description>Một khẩu súng nào đó chưa hoàn thiện.</UnfinishedGun.description>
+
+  <!-- EN: unfinished bionic -->
+  <UnfinishedHealthItemBionic.label>bộ phận cơ sinh học chưa hoàn thiện</UnfinishedHealthItemBionic.label>
+  <!-- EN: An unfinished bionic. -->
+  <UnfinishedHealthItemBionic.description>Một bộ phận cơ sinh học chưa hoàn thiện.</UnfinishedHealthItemBionic.description>
+
+  <!-- EN: unfinished prosthetic -->
+  <UnfinishedHealthItemProsthetic.label>bộ phận giả chưa hoàn thiện</UnfinishedHealthItemProsthetic.label>
+  <!-- EN: An unfinished prosthetic. -->
+  <UnfinishedHealthItemProsthetic.description>Một bộ phận giả chưa hoàn thiện.</UnfinishedHealthItemProsthetic.description>
+
+  <!-- EN: unfinished mask -->
+  <UnfinishedMask.label>mặt nạ chưa hoàn thiện</UnfinishedMask.label>
+  <!-- EN: An unfinished mask. -->
+  <UnfinishedMask.description>Một chiếc mặt nạ chưa hoàn thiện.</UnfinishedMask.description>
+
+  <!-- EN: unfinished metal armor -->
+  <UnfinishedMetallicTechArmor.label>áo giáp kim loại chưa hoàn thiện</UnfinishedMetallicTechArmor.label>
+  <!-- EN: An unfinished piece of metal armor. -->
+  <UnfinishedMetallicTechArmor.description>Một bộ áo giáp kim loại chưa hoàn thiện.</UnfinishedMetallicTechArmor.description>
+
+  <!-- EN: unfinished pack -->
+  <UnfinishedPack.label>ba lô chưa hoàn thiện</UnfinishedPack.label>
+  <!-- EN: An unfinished piece of a pack. -->
+  <UnfinishedPack.description>Một chiếc ba lô chưa hoàn thiện.</UnfinishedPack.description>
+
+  <!-- EN: unfinished sculpture -->
+  <UnfinishedSculpture.label>tượng điêu khắc chưa hoàn thiện</UnfinishedSculpture.label>
+  <!-- EN: An unfinished sculpture. -->
+  <UnfinishedSculpture.description>Một tác phẩm điêu khắc chưa hoàn thiện.</UnfinishedSculpture.description>
+
+  <!-- EN: unfinished advanced armor -->
+  <UnfinishedTechArmor.label>áo giáp cao cấp chưa hoàn thiện</UnfinishedTechArmor.label>
+  <!-- EN: An unfinished piece of high-tech armor. -->
+  <UnfinishedTechArmor.description>Một bộ áo giáp công nghệ cao chưa hoàn thiện.</UnfinishedTechArmor.description>
+
+  <!-- EN: unfinished weapon -->
+  <UnfinishedWeapon.label>vũ khí chưa hoàn thiện</UnfinishedWeapon.label>
+  <!-- EN: An unfinished weapon. -->
+  <UnfinishedWeapon.description>Một món vũ khí chưa hoàn thiện.</UnfinishedWeapon.description>
+  
+</LanguageData>

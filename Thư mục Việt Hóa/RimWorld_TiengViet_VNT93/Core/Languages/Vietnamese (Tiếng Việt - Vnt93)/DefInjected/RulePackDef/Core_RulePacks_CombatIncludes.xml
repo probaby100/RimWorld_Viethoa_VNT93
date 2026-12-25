@@ -1,0 +1,322 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+<!-- EN:
+    <li>scraped_present->glancing</li>
+    <li>scraped_present->bouncing</li>
+    <li>scraped_present->grazing</li>
+    <li>scraped_present->caroming</li>
+    <li>scraped_present->skipping</li>
+    <li>scraped_present->skating</li>
+    <li>scraped_past->glanced</li>
+    <li>scraped_past->bounced</li>
+    <li>scraped_past->grazed</li>
+    <li>scraped_past->caromed</li>
+    <li>scraped_past->skipped</li>
+    <li>scraped_past->skated</li>
+  -->
+  <Combat_DeflectIncludes.rulePack.rulesStrings>
+    <li>scraped_present->sượt nhẹ</li>
+    <li>scraped_present->nảy sượt</li>
+    <li>scraped_present->lướt sượt</li>
+    <li>scraped_present->dội lệch</li>
+    <li>scraped_present->xẹt ngang</li>
+    <li>scraped_present->trượt qua</li>
+    <li>scraped_past->đã sượt nhẹ</li>
+    <li>scraped_past->đã nảy sượt</li>
+    <li>scraped_past->đã lướt sượt</li>
+    <li>scraped_past->đã dội lệch</li>
+    <li>scraped_past->đã xẹt ngang</li>
+    <li>scraped_past->đã trượt qua</li>
+  </Combat_DeflectIncludes.rulePack.rulesStrings>
+  
+  <!-- EN:
+    <li>action->[INITIATOR_definite] [tried] to [damaged_inf] [RECIPIENT_definite]</li>
+    <li>action->[INITIATOR_definite] [tried] to [damaged_inf] [RECIPIENT_definite] with [implement]</li>
+    <li>action->[INITIATOR_definite] [tried] to use [implement] to [damaged_inf] [RECIPIENT_definite]</li>
+    <li>action->[INITIATOR_definite] swung [INITIATOR_possessive] [WEAPON_label] at [RECIPIENT_definite]</li>
+    <li>action(p=0.3)->[INITIATOR_definite] [verb_genericattack] [towardsat] [RECIPIENT_definite] with [implement]</li>
+    <li>action(p=0.3)->[INITIATOR_definite] [verb_genericattack] [towardsat] [RECIPIENT_definite]</li>
+    <li>action(p=0.3)->[INITIATOR_definite] [verb_genericattack] with [implement]</li>
+    <li>towardsat->towards</li>
+    <li>towardsat->at</li>
+    <li>verb_genericattack->swung</li>
+    <li>verb_genericattack->flailed</li>
+    <li>verb_genericattack->thrashed</li>
+    <li>tried->tried</li>
+    <li>tried->attempted</li>
+  -->
+  <Combat_FailIncludes.rulePack.rulesStrings>
+    <li>action->[INITIATOR_definite] [tried] [damaged_inf] [RECIPIENT_definite]</li>
+    <li>action->[INITIATOR_definite] [tried] [damaged_inf] [RECIPIENT_definite] bằng [implement]</li>
+    <li>action->[INITIATOR_definite] [tried] dùng [implement] để [damaged_inf] [RECIPIENT_definite]</li>
+    <li>action->[INITIATOR_definite] vung [WEAPON_label] [INITIATOR_possessive] nhắm vào [RECIPIENT_definite]</li>
+    <li>action(p=0.3)->[INITIATOR_definite] [verb_genericattack] [towardsat] [RECIPIENT_definite] bằng [implement]</li>
+    <li>action(p=0.3)->[INITIATOR_definite] [verb_genericattack] [towardsat] [RECIPIENT_definite]</li>
+    <li>action(p=0.3)->[INITIATOR_definite] [verb_genericattack] bằng [implement]</li>
+    <li>towardsat->về phía</li>
+    <li>towardsat->nhắm vào</li>
+    <li>verb_genericattack->tung đòn quét</li>
+    <li>verb_genericattack->vung vẩy loạn xạ</li>
+    <li>verb_genericattack->đánh quất túi bụi</li>
+    <li>tried->đã thử</li>
+    <li>tried->đã cố</li>
+  </Combat_FailIncludes.rulePack.rulesStrings>
+  
+  <!-- EN:
+    <li>result(p=1)->[damaged_present] [RECIPIENT_possessive] [targetlist]</li>
+    <li>result(p=0.2)->[damaged_present] [RECIPIENT_possessive] [targetlist] and [flavortext_consequence]</li>
+    <li>result(p=0.1)->[damaged_present] [RECIPIENT_possessive] [targetlist] [strikeAdv]</li>
+    <li>strikeAdv->painfully</li>
+    <li>strikeAdv->horribly</li>
+    <li>strikeAdv->savagely</li>
+    <li>strikeAdv->viciously</li>
+    <li>flavortext_consequence(RECIPIENT_flesh!=Mechanoid)->leaving a disgusting wound</li>
+    <li>flavortext_consequence->leaving a horrific wound</li>
+    <li>flavortext_consequence(RECIPIENT_flesh!=Mechanoid)->making [RECIPIENT_objective] [wince] [painevent]</li>
+    <li>flavortext_consequence(p=0.2)->throwing [RECIPIENT_objective] off balance</li>
+  -->
+  <Combat_MeleeDamageIncludes.rulePack.rulesStrings>
+    <li>result(p=1)->[damaged_present] [targetlist] [RECIPIENT_possessive]</li>
+    <li>result(p=0.2)->[damaged_present] [targetlist] [RECIPIENT_possessive] và [flavortext_consequence]</li>
+    <li>result(p=0.1)->[damaged_present] [targetlist] [RECIPIENT_possessive], [strikeAdv]</li>
+    <li>strikeAdv->đầy đau đớn</li>
+    <li>strikeAdv->đầy kinh hoàng</li>
+    <li>strikeAdv->đầy man rợ</li>
+    <li>strikeAdv->đầy tàn độc</li>
+    <li>flavortext_consequence(RECIPIENT_flesh!=Mechanoid)->để lại một vết thương kinh tởm</li>
+    <li>flavortext_consequence->để lại một vết thương khủng khiếp</li>
+    <li>flavortext_consequence(RECIPIENT_flesh!=Mechanoid)->khiến [RECIPIENT_objective] [wince] [painevent]</li>
+    <li>flavortext_consequence(p=0.2)->khiến [RECIPIENT_objective] mất thăng bằng</li>
+    <!--
+    <li>adverb_flavortext->điên cuồng</li>
+    <li>adverb_flavortext->tàn nhẫn</li>
+    <li>adverb_flavortext->hung hãn</li>
+    <li>adverb_flavortext->đáng kinh tởm</li>
+    <li>adverb_flavortext->liều mạng</li>
+    <li>adverb_flavortext->lạnh lùng</li>
+    <li>adverb_flavortext->tàn bạo</li>
+    <li>adverb_flavortext->độc ác</li>
+    <li>adverb_flavortext->vô tình</li>
+    <li>adverb_flavortext->tàn nhẫn</li>-->
+  </Combat_MeleeDamageIncludes.rulePack.rulesStrings>
+<!-- EN:
+    <li>r_logentry->[action], [result].</li>
+    <li>r_logentry(priority=-10)->[action].</li>
+    <li>implement(IMPLEMENTOWNER_type==weapon,p=2)->[INITIATOR_possessive] [WEAPON_label]'s [TOOL_label]</li>
+    <li>implement(IMPLEMENTOWNER_type==weapon,p=1)->[INITIATOR_possessive] [WEAPON_label]</li>
+    <li>implement(IMPLEMENTOWNER_type==weapon,p=1)->a [WEAPON_label]'s [TOOL_label]</li>
+    <li>implement(IMPLEMENTOWNER_type==weapon,p=0.5)->a [WEAPON_label]</li>
+    <li>implement(IMPLEMENTOWNER_type==bodypart,p=2)->[INITIATOR_possessive] [TOOL_label]</li>
+    <li>implement(IMPLEMENTOWNER_type==hediff,p=2)->[INITIATOR_possessive] [WEAPON_label]'s [TOOL_label]</li>
+    <li>implement(IMPLEMENTOWNER_type==hediff,p=1)->[INITIATOR_possessive] [WEAPON_label]</li>
+    <li>implement(IMPLEMENTOWNER_type==hediff,p=1)->[INITIATOR_possessive] [TOOL_label]</li>
+    <li>targetlist(recipient_part_count==1)->[recipient_part0_label]</li>
+    <li>targetlist(recipient_part_count==2)->[recipient_part0_label] and [recipient_part1_label]</li>
+    <li>targetlist(recipient_part_count==3)->[recipient_part0_label], [recipient_part1_label], and [recipient_part2_label]</li>
+    <li>targetlist->[recipient_part0_label], [recipient_part1_label], [recipient_part2_label], and [recipient_part3_label]</li>
+    <li>damaged_present(deflected!=True)->wounding</li>
+    <li>damaged_present(deflected!=True)->injuring</li>
+    <li>destroyed(p=0.5)->destroyed</li>
+    <li>destroyed(p=0.5)->demolished</li>
+    <li>destroyed(p=0.5)->ruined</li>
+    <li>destroyed(p=0.5)->wrecked</li>
+    <li>wince(RECIPIENT_flesh==Normal)->wince</li>
+    <li>wince(RECIPIENT_flesh==Normal)->grimace</li>
+    <li>wince(RECIPIENT_flesh==Normal)->cringe</li>
+    <li>wince(RECIPIENT_flesh==Normal)->groan</li>
+    <li>wince(RECIPIENT_flesh!=Mechanoid)->scream</li>
+    <li>wince(RECIPIENT_flesh!=Mechanoid)->shout</li>
+    <li>wince->recoil</li>
+    <li>wince->stumble</li>
+    <li>painstate->in</li>
+    <li>painstate->with</li>
+    <li>painstate->from the</li>
+    <li>painevent(RECIPIENT_flesh!=Mechanoid)->[painstate] pain</li>
+    <li>painevent(RECIPIENT_flesh!=Mechanoid)->[painstate] agony</li>
+    <li>painevent(RECIPIENT_flesh==Normal)->with misery</li>
+    <li>painevent->from the injury</li>
+    <li>painevent->from the wound</li>
+    <li>to->to</li>
+    <li>to->into</li>
+  -->
+  <Combat_MeleeIncludes.rulePack.rulesStrings>
+    <!--
+    <li>r_logentry(p=0.2)->[action].</li>
+    <li>implement(IMPLEMENTOWNER_type==bodypart,p=1)->[adjective_bodypart] [TOOL_label] [INITIATOR_possessive]</li>
+    <li>adjective_bodypart->cứng rắn</li>
+    <li>adjective_bodypart->mạnh mẽ</li>
+    <li>adjective_bodypart->đầy uy lực</li>
+    <li>adjective_bodypart->rắn chắc</li>
+    <li>adjective_bodypart->thô ráp</li>
+    <li>adjective_bodypart->cơ bắp cuồn cuộn</li>
+    <li>adjective_bodypart->chai sạn</li>
+    <li>adjective_bodypart->vững chãi</li>
+    <li>adjective_bodypart->rắn như đá</li>
+    <li>adjective_bodypart->dẻo dai</li>
+    <li>adjective_bodypart(initiator_flesh==True)->chai sần sùi</li>
+    <li>adjective_bodypart->kiên cố</li>
+    <li>to->biến thành</li>
+    <li>to->hóa thành</li>
+    -->
+    <li>r_logentry->[action], [result].</li>
+    <li>r_logentry(priority=-10)->[action].</li>
+    <li>implement(IMPLEMENTOWNER_type==weapon,p=2)->[TOOL_label] của [WEAPON_label] [INITIATOR_possessive]</li>
+    <li>implement(IMPLEMENTOWNER_type==weapon,p=1)->[WEAPON_label] [INITIATOR_possessive]</li>
+    <li>implement(IMPLEMENTOWNER_type==weapon,p=1)->[TOOL_label] của một [WEAPON_label]</li>
+    <li>implement(IMPLEMENTOWNER_type==weapon,p=0.5)->một [WEAPON_label]</li>
+    <li>implement(IMPLEMENTOWNER_type==bodypart,p=2)->[TOOL_label] [INITIATOR_possessive]</li>
+    <li>implement(IMPLEMENTOWNER_type==hediff,p=2)->[TOOL_label] của [WEAPON_label] [INITIATOR_possessive]</li>
+    <li>implement(IMPLEMENTOWNER_type==hediff,p=1)->[WEAPON_label] [INITIATOR_possessive]</li>
+    <li>implement(IMPLEMENTOWNER_type==hediff,p=1)->[TOOL_label] [INITIATOR_possessive]</li>
+    <li>targetlist(recipient_part_count==1)->[recipient_part0_label]</li>
+    <li>targetlist(recipient_part_count==2)->[recipient_part0_label] và [recipient_part1_label]</li>
+    <li>targetlist(recipient_part_count==3)->[recipient_part0_label], [recipient_part1_label] và [recipient_part2_label]</li>
+    <li>targetlist->[recipient_part0_label], [recipient_part1_label], [recipient_part2_label] và [recipient_part3_label]</li>
+    <li>damaged_present(deflected!=True)->đánh trọng thương</li>
+    <li>damaged_present(deflected!=True)->làm bị thương</li>
+    <li>destroyed(p=0.5)->đã hủy diệt</li>
+    <li>destroyed(p=0.5)->đã nghiền nát</li>
+    <li>destroyed(p=0.5)->đã phá tan tành</li>
+    <li>destroyed(p=0.5)->đã đánh nát bét</li>
+    <li>wince(RECIPIENT_flesh==Normal)->nhăn mặt</li>
+    <li>wince(RECIPIENT_flesh==Normal)->méo mặt</li>
+    <li>wince(RECIPIENT_flesh==Normal)->rúm ró</li>
+    <li>wince(RECIPIENT_flesh==Normal)->rên rỉ</li>
+    <li>wince(RECIPIENT_flesh!=Mechanoid)->gào thét</li>
+    <li>wince(RECIPIENT_flesh!=Mechanoid)->la hét</li>
+    <li>wince->giật lùi</li>
+    <li>wince->loạng choạng</li>
+    <li>painstate->trong cơn</li>
+    <li>painstate->vì</li>
+    <li>painstate->do cơn</li>
+    <li>painevent(RECIPIENT_flesh!=Mechanoid)->[painstate] đau đớn</li>
+    <li>painevent(RECIPIENT_flesh!=Mechanoid)->[painstate] thống khổ tột cùng</li>
+    <li>painevent(RECIPIENT_flesh==Normal)->trong nỗi thống khổ</li>
+    <li>painevent->vì chấn thương</li>
+    <li>painevent->vì vết thương</li>
+    <li>to->thành</li>
+    <li>to->ra thành</li>
+  </Combat_MeleeIncludes.rulePack.rulesStrings>
+<!-- EN:
+    <li>skillDescMelee->[wielding] [INITIATOR_possessive] [WEAPON_label] [skillAdv]</li>
+    <li>skillDescMelee->[using] [implement] [skillAdv]</li>
+    <li>wielding(p=4)->wielding</li>
+    <li>wielding(p=3)->using</li>
+    <li>wielding(p=2)->handling</li>
+    <li>wielding->brandishing</li>
+    <li>wielding->manipulating</li>
+    <li>using(p=4)->using</li>
+    <li>using->driving</li>
+    <li>using->thrusting</li>
+    <li>using->utilizing</li>
+    <li>using->moving</li>
+    <li>skillAdv(INITIATOR_skill<=3)->incompetently</li>
+    <li>skillAdv(INITIATOR_skill<=3)->ineptly</li>
+    <li>skillAdv(INITIATOR_skill<=3)->wildly</li>
+    <li>skillAdv(INITIATOR_skill<=3)->randomly</li>
+    <li>skillAdv(INITIATOR_skill<=3)->flailingly</li>
+    <li>skillAdv(INITIATOR_skill<=4)->awkwardly</li>
+    <li>skillAdv(INITIATOR_skill<=4)->clumsily</li>
+    <li>skillAdv(INITIATOR_skill<=5)->fearfully</li>
+    <li>skillAdv(INITIATOR_skill<=5)->falteringly</li>
+    <li>skillAdv(INITIATOR_skill<=5)->foolishly</li>
+    <li>skillAdv(INITIATOR_skill<=6)->hesitantly</li>
+    <li>skillAdv(INITIATOR_skill<=6)->reluctantly</li>
+    <li>skillAdv(INITIATOR_skill<=6)->slowly</li>
+    <li>skillAdv(INITIATOR_skill<=6)->tentatively</li>
+    <li>skillAdv(INITIATOR_skill<=6)->inexpertly</li>
+    <li>skillAdv(INITIATOR_skill<=6)->amateurishly</li>
+    <li>skillAdv(INITIATOR_skill<=6)->timidly</li>
+    <li>skillAdv(INITIATOR_skill<=8)->enthusiastically</li>
+    <li>skillAdv(INITIATOR_skill>=6,INITIATOR_skill<=10)->proficiently</li>
+    <li>skillAdv(INITIATOR_skill>=6,INITIATOR_skill<=10)->competently</li>
+    <li>skillAdv(INITIATOR_skill>=8)->professionally</li>
+    <li>skillAdv(INITIATOR_skill>=8)->deftly</li>
+    <li>skillAdv(INITIATOR_skill>=8)->aptly</li>
+    <li>skillAdv(INITIATOR_skill>=8)->cleverly</li>
+    <li>skillAdv(INITIATOR_skill>=8)->dexterously</li>
+    <li>skillAdv(INITIATOR_skill>=8)->skillfully</li>
+    <li>skillAdv(INITIATOR_skill>=10)->adeptly</li>
+    <li>skillAdv(INITIATOR_skill>=10)->slickly</li>
+    <li>skillAdv(INITIATOR_skill>=12)->expertly</li>
+    <li>skillAdv(INITIATOR_skill>=12)->precisely</li>
+    <li>skillAdv(INITIATOR_skill>=14)->masterfully</li>
+    <li>skillAdv(INITIATOR_skill>=16)->artistically</li>
+    <li>skillAdv(INITIATOR_skill>=16)->gracefully</li>
+    <li>skillAdv(INITIATOR_flesh==Mechanoid)->mechanically</li>
+    <li>skillAdv(INITIATOR_flesh==Mechanoid)->robotically</li>
+    <li>skillAdv(INITIATOR_flesh==Mechanoid)->directly</li>
+  -->
+  <Combat_SkillIncludes.rulePack.rulesStrings>
+    <li>skillDescMelee->[wielding] [WEAPON_label] [INITIATOR_possessive] rồi ra đòn [skillAdv]</li>
+    <li>skillDescMelee->[using] [implement] [skillAdv]</li>
+    <li>wielding(p=4)->sử dụng</li>
+    <li>wielding(p=3)->cầm</li>
+    <li>wielding(p=2)->điều khiển</li>
+    <li>wielding->vung</li>
+    <li>wielding->xoay chuyển</li>
+    <li>using(p=4)->dùng</li>
+    <li>using->thúc mạnh</li>
+    <li>using->đâm tới bằng</li>
+    <li>using->vận dụng</li>
+    <li>using->đưa</li>
+    <li>skillAdv(INITIATOR_skill&lt;=3)->một cách kém cỏi</li>
+    <li>skillAdv(INITIATOR_skill&lt;=3)->đầy lóng ngóng</li>
+    <li>skillAdv(INITIATOR_skill&lt;=3)->một cách loạn xạ</li>
+    <li>skillAdv(INITIATOR_skill&lt;=3)->một cách bừa bãi</li>
+    <li>skillAdv(INITIATOR_skill&lt;=3)->vung vẩy mất kiểm soát</li>
+    <li>skillAdv(INITIATOR_skill&lt;=4)->đầy ngượng nghịu</li>
+    <li>skillAdv(INITIATOR_skill&lt;=4)->một cách vụng về</li>
+    <li>skillAdv(INITIATOR_skill&lt;=5)->trong nỗi sợ hãi</li>
+    <li>skillAdv(INITIATOR_skill&lt;=5)->một cách lập cập</li>
+    <li>skillAdv(INITIATOR_skill&lt;=5)->một cách khờ khạo</li>
+    <li>skillAdv(INITIATOR_skill&lt;=6)->đầy chần chừ</li>
+    <li>skillAdv(INITIATOR_skill&lt;=6)->một cách miễn cưỡng</li>
+    <li>skillAdv(INITIATOR_skill&lt;=6)->chậm chạp</li>
+    <li>skillAdv(INITIATOR_skill&lt;=6)->đầy dè dặt</li>
+    <li>skillAdv(INITIATOR_skill&lt;=6)->thiếu kinh nghiệm</li>
+    <li>skillAdv(INITIATOR_skill&lt;=6)->theo kiểu nghiệp dư</li>
+    <li>skillAdv(INITIATOR_skill&lt;=6)->một cách rụt rè</li>
+    <li>skillAdv(INITIATOR_skill&lt;=8)->đầy hăng hái</li>
+    <li>skillAdv(INITIATOR_skill>=6,INITIATOR_skill&lt;=10)->một cách thuần thục</li>
+    <li>skillAdv(INITIATOR_skill>=6,INITIATOR_skill&lt;=10)->khá bài bản</li>
+    <li>skillAdv(INITIATOR_skill>=8)->đầy chuyên nghiệp</li>
+    <li>skillAdv(INITIATOR_skill>=8)->một cách khéo léo</li>
+    <li>skillAdv(INITIATOR_skill>=8)->rất chuẩn mực</li>
+    <li>skillAdv(INITIATOR_skill>=8)->đầy tinh ranh</li>
+    <li>skillAdv(INITIATOR_skill>=8)->vô cùng lanh lẹ</li>
+    <li>skillAdv(INITIATOR_skill>=8)->đầy điêu luyện</li>
+    <li>skillAdv(INITIATOR_skill>=10)->rất thành thạo</li>
+    <li>skillAdv(INITIATOR_skill>=10)->mượt mà gọn ghẽ</li>
+    <li>skillAdv(INITIATOR_skill>=12)->như một bậc thầy</li>
+    <li>skillAdv(INITIATOR_skill>=12)->chính xác tuyệt đối</li>
+    <li>skillAdv(INITIATOR_skill>=14)->đạt đến trình độ thượng thừa</li>
+    <li>skillAdv(INITIATOR_skill>=16)->đẹp tựa một tác phẩm nghệ thuật</li>
+    <li>skillAdv(INITIATOR_skill>=16)->đầy uyển chuyển</li>
+    <li>skillAdv(INITIATOR_flesh==Mechanoid)->một cách máy móc</li>
+    <li>skillAdv(INITIATOR_flesh==Mechanoid)->như cỗ máy vô hồn</li>
+    <li>skillAdv(INITIATOR_flesh==Mechanoid)->thẳng thừng dứt khoát</li>
+  </Combat_SkillIncludes.rulePack.rulesStrings>
+  
+  <!-- EN:
+    <li>destroyed_targets(recipient_part_destroyed_count==1)->[recipient_part_destroyed0_label]</li>
+    <li>destroyed_targets(recipient_part_destroyed_count==2)->[recipient_part_destroyed0_label] and [recipient_part_destroyed1_label]</li>
+    <li>destroyed_targets(recipient_part_destroyed_count==3)->[recipient_part_destroyed0_label], [recipient_part_destroyed1_label], and [recipient_part_destroyed2_label]</li>
+    <li>destroyed_targets->[recipient_part_destroyed0_label], [recipient_part_destroyed1_label], [recipient_part_destroyed2_label], and [recipient_part_destroyed3_label]</li>
+    <li>damaged_targets(recipient_part_damaged_count==1)->[recipient_part_damaged0_label]</li>
+    <li>damaged_targets(recipient_part_damaged_count==2)->[recipient_part_damaged0_label] and [recipient_part_damaged1_label]</li>
+    <li>damaged_targets(recipient_part_damaged_count==3)->[recipient_part_damaged0_label], [recipient_part_damaged1_label], and [recipient_part_damaged2_label]</li>
+    <li>damaged_targets->[recipient_part_damaged0_label], [recipient_part_damaged1_label], [recipient_part_damaged2_label], and [recipient_part_damaged3_label]</li>
+  -->
+  <Combat_WoundIncludes.rulePack.rulesStrings>
+    <li>destroyed_targets(recipient_part_destroyed_count==1)->[recipient_part_destroyed0_label]</li>
+    <li>destroyed_targets(recipient_part_destroyed_count==2)->[recipient_part_destroyed0_label] và [recipient_part_destroyed1_label]</li>
+    <li>destroyed_targets(recipient_part_destroyed_count==3)->[recipient_part_destroyed0_label], [recipient_part_destroyed1_label] và [recipient_part_destroyed2_label]</li>
+    <li>destroyed_targets->[recipient_part_destroyed0_label], [recipient_part_destroyed1_label], [recipient_part_destroyed2_label] và [recipient_part_destroyed3_label]</li>
+    <li>damaged_targets(recipient_part_damaged_count==1)->[recipient_part_damaged0_label]</li>
+    <li>damaged_targets(recipient_part_damaged_count==2)->[recipient_part_damaged0_label] và [recipient_part_damaged1_label]</li>
+    <li>damaged_targets(recipient_part_damaged_count==3)->[recipient_part_damaged0_label], [recipient_part_damaged1_label] và [recipient_part_damaged2_label]</li>
+    <li>damaged_targets->[recipient_part_damaged0_label], [recipient_part_damaged1_label], [recipient_part_damaged2_label] và [recipient_part_damaged3_label]</li>
+  </Combat_WoundIncludes.rulePack.rulesStrings>
+  
+</LanguageData>

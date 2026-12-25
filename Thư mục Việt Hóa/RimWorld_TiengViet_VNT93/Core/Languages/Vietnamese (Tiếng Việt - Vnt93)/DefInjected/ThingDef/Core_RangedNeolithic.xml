@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+<!-- EN: greatbow arrow -->
+  <Arrow_Great.label>mũi tên cung lớn</Arrow_Great.label>
+  
+  <!-- EN: recurve bow arrow -->
+  <Arrow_Recurve.label>mũi tên cung cong</Arrow_Recurve.label>
+  
+  <!-- EN: shortbow arrow -->
+  <Arrow_Short.label>mũi tên cung ngắn</Arrow_Short.label>
+  
+  <!-- EN: greatbow -->
+  <Bow_Great.label>cung lớn</Bow_Great.label>
+  <!-- EN: A powerful greatbow. Fires a heavy arrow long distances. -->
+  <Bow_Great.description>Một cây cung lớn đầy uy lực. Bắn những mũi tên nặng đi khoảng cách rất xa.</Bow_Great.description>
+  <!-- EN: limb -->
+  <Bow_Great.tools.limb.label>cánh cung</Bow_Great.tools.limb.label>
+  <!-- EN: greatbow -->
+  <Bow_Great.verbs.Verb_Shoot.label>cung lớn</Bow_Great.verbs.Verb_Shoot.label>
+  
+  <!-- EN: recurve bow -->
+  <Bow_Recurve.label>cung cong</Bow_Recurve.label>
+  <!-- EN: A recurve bow. Its construction behaves like a tuned spring, storing energy more efficiently and delivering a faster shot. -->
+  <Bow_Recurve.description>Một cây cung cong. Cấu trúc của nó hoạt động như một chiếc lò xo được tinh chỉnh, tích trữ năng lượng hiệu quả hơn và cho phát bắn nhanh hơn.</Bow_Recurve.description>
+  <!-- EN: limb -->
+  <Bow_Recurve.tools.limb.label>cánh cung</Bow_Recurve.tools.limb.label>
+  <!-- EN: recurve bow -->
+  <Bow_Recurve.verbs.Verb_Shoot.label>cung cong</Bow_Recurve.verbs.Verb_Shoot.label>
+  
+  <!-- EN: short bow -->
+  <Bow_Short.label>cung ngắn</Bow_Short.label>
+  <!-- EN: A simple short selfbow made from a single piece of wood. -->
+  <Bow_Short.description>Một cây cung ngắn đơn giản được làm từ một mảnh gỗ duy nhất.</Bow_Short.description>
+  <!-- EN: limb -->
+  <Bow_Short.tools.limb.label>cánh cung</Bow_Short.tools.limb.label>
+  <!-- EN: short bow -->
+  <Bow_Short.verbs.Verb_Shoot.label>cung ngắn</Bow_Short.verbs.Verb_Shoot.label>
+  
+  <!-- EN: pila -->
+  <Pila.label>lao phóng</Pila.label>
+  <!-- EN: Pila are spears for throwing. They take a long time to throw, but one hit can do heavy damage. This weapon represents a bundle of pila and can be thrown over and over. The singular of pila is pilum. -->
+  <Pila.description>Lao phóng (pila) là loại giáo dùng để ném. Chúng mất nhiều thời gian để ném, nhưng một cú trúng đích có thể gây sát thương rất nặng. Món vũ khí này tượng trưng cho một bó lao và có thể ném lặp đi lặp lại. Số ít của pila là pilum.</Pila.description>
+  <!-- EN: shaft -->
+  <Pila.tools.shaft.label>cán lao</Pila.tools.shaft.label>
+  <!-- EN: point -->
+  <Pila.tools.point.label>mũi lao</Pila.tools.point.label>
+  <!-- EN: pila -->
+  <Pila.verbs.Verb_Shoot.label>lao phóng</Pila.verbs.Verb_Shoot.label>
+  
+  <!-- EN: pilum -->
+  <Pilum_Thrown.label>mũi lao phóng</Pilum_Thrown.label>
+  
+</LanguageData>

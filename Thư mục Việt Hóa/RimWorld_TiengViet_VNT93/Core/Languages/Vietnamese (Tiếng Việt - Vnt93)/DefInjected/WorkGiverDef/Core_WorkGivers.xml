@@ -1,0 +1,731 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+<!-- EN: release prisoners -->
+  <BasicReleasePrisoner.label>thả tù nhân</BasicReleasePrisoner.label>
+  <!-- EN: releasing -->
+  <BasicReleasePrisoner.gerund>thả</BasicReleasePrisoner.gerund>
+  <!-- EN: release -->
+  <BasicReleasePrisoner.verb>thả</BasicReleasePrisoner.verb>
+  
+  <!-- EN: build roofs -->
+  <BuildRoofs.label>lợp mái</BuildRoofs.label>
+  <!-- EN: building roof -->
+  <BuildRoofs.gerund>lợp mái</BuildRoofs.gerund>
+  <!-- EN: build roof -->
+  <BuildRoofs.verb>lợp mái</BuildRoofs.verb>
+  
+  <!-- EN: chat with prisoners -->
+  <ChatWithPrisoner.label>trò chuyện với tù nhân</ChatWithPrisoner.label>
+  <!-- EN: chatting with -->
+  <ChatWithPrisoner.gerund>trò chuyện với</ChatWithPrisoner.gerund>
+  <!-- EN: chat with -->
+  <ChatWithPrisoner.verb>trò chuyện với</ChatWithPrisoner.verb>
+  
+  <!-- EN: clear snow -->
+  <CleanClearSnow.label>dọn tuyết</CleanClearSnow.label>
+  <!-- EN: clearing snow -->
+  <CleanClearSnow.gerund>dọn tuyết</CleanClearSnow.gerund>
+  <!-- EN: clear snow -->
+  <CleanClearSnow.verb>dọn tuyết</CleanClearSnow.verb>
+  
+  <!-- EN: clean filth -->
+  <CleanFilth.label>dọn vết bẩn</CleanFilth.label>
+  <!-- EN: cleaning -->
+  <CleanFilth.gerund>dọn dẹp</CleanFilth.gerund>
+  <!-- EN: clean -->
+  <CleanFilth.verb>dọn dẹp</CleanFilth.verb>
+  
+  <!-- EN: deliver resources to blueprints -->
+  <ConstructDeliverResourcesToBlueprints.label>mang tài nguyên đến bản thiết kế</ConstructDeliverResourcesToBlueprints.label>
+  <!-- EN: working on -->
+  <ConstructDeliverResourcesToBlueprints.gerund>thi công</ConstructDeliverResourcesToBlueprints.gerund>
+  <!-- EN: work on -->
+  <ConstructDeliverResourcesToBlueprints.verb>thi công</ConstructDeliverResourcesToBlueprints.verb>
+  
+  <!-- EN: deliver resources to frames -->
+  <ConstructDeliverResourcesToFrames.label>mang tài nguyên đến khung công trình</ConstructDeliverResourcesToFrames.label>
+  <!-- EN: working on -->
+  <ConstructDeliverResourcesToFrames.gerund>thi công</ConstructDeliverResourcesToFrames.gerund>
+  <!-- EN: work on -->
+  <ConstructDeliverResourcesToFrames.verb>thi công</ConstructDeliverResourcesToFrames.verb>
+  
+  <!-- EN: construct placed frames -->
+  <ConstructFinishFrames.label>xây dựng các khung công trình đã đặt</ConstructFinishFrames.label>
+  <!-- EN: constructing -->
+  <ConstructFinishFrames.gerund>xây dựng</ConstructFinishFrames.gerund>
+  <!-- EN: construct -->
+  <ConstructFinishFrames.verb>xây dựng</ConstructFinishFrames.verb>
+  
+  <!-- EN: remove floors -->
+  <ConstructRemoveFloors.label>gỡ bỏ sàn</ConstructRemoveFloors.label>
+  <!-- EN: removing floor -->
+  <ConstructRemoveFloors.gerund>gỡ bỏ sàn</ConstructRemoveFloors.gerund>
+  <!-- EN: remove floor -->
+  <ConstructRemoveFloors.verb>gỡ bỏ sàn</ConstructRemoveFloors.verb>
+  
+  <!-- EN: remove foundation -->
+  <ConstructRemoveFoundations.label>gỡ bỏ nền móng</ConstructRemoveFoundations.label>
+  <!-- EN: removing foundation -->
+  <ConstructRemoveFoundations.gerund>gỡ bỏ nền móng</ConstructRemoveFoundations.gerund>
+  <!-- EN: remove foundation -->
+  <ConstructRemoveFoundations.verb>gỡ bỏ nền móng</ConstructRemoveFoundations.verb>
+  
+  <!-- EN: smooth floors -->
+  <ConstructSmoothFloors.label>làm nhẵn nền</ConstructSmoothFloors.label>
+  <!-- EN: smoothing -->
+  <ConstructSmoothFloors.gerund>làm nhẵn</ConstructSmoothFloors.gerund>
+  <!-- EN: smooth -->
+  <ConstructSmoothFloors.verb>làm nhẵn</ConstructSmoothFloors.verb>
+  
+  <!-- EN: smooth walls -->
+  <ConstructSmoothWalls.label>làm nhẵn tường</ConstructSmoothWalls.label>
+  <!-- EN: smoothing -->
+  <ConstructSmoothWalls.gerund>làm nhẵn</ConstructSmoothWalls.gerund>
+  <!-- EN: smooth -->
+  <ConstructSmoothWalls.verb>làm nhẵn</ConstructSmoothWalls.verb>
+  
+  <!-- EN: fill food hoppers -->
+  <CookFillHopper.label>nạp liệu vào phễu</CookFillHopper.label>
+  <!-- EN: filling -->
+  <CookFillHopper.gerund>nạp liệu</CookFillHopper.gerund>
+  <!-- EN: fill -->
+  <CookFillHopper.verb>nạp liệu</CookFillHopper.verb>
+  
+  <!-- EN: deconstruct structures -->
+  <Deconstruct.label>tháo dỡ công trình</Deconstruct.label>
+  <!-- EN: deconstructing -->
+  <Deconstruct.gerund>tháo dỡ</Deconstruct.gerund>
+  <!-- EN: deconstruct -->
+  <Deconstruct.verb>tháo dỡ</Deconstruct.verb>
+<!-- EN: deconstruct structures for blueprints -->
+  <DeconstructForBlueprint.label>tháo dỡ công trình cho bản thiết kế</DeconstructForBlueprint.label>
+  <!-- EN: deconstructing -->
+  <DeconstructForBlueprint.gerund>tháo dỡ</DeconstructForBlueprint.gerund>
+  <!-- EN: deconstruct -->
+  <DeconstructForBlueprint.verb>tháo dỡ</DeconstructForBlueprint.verb>
+  
+  <!-- EN: deliver food to prisoners -->
+  <DeliverFoodToPrisoner.label>mang thức ăn cho tù nhân</DeliverFoodToPrisoner.label>
+  <!-- EN: delivering food for -->
+  <DeliverFoodToPrisoner.gerund>mang thức ăn cho</DeliverFoodToPrisoner.gerund>
+  <!-- EN: deliver food for -->
+  <DeliverFoodToPrisoner.verb>mang thức ăn cho</DeliverFoodToPrisoner.verb>
+  
+  <!-- EN: deliver resources to blueprints -->
+  <DeliverResourcesToBlueprints.label>mang tài nguyên đến bản thiết kế</DeliverResourcesToBlueprints.label>
+  <!-- EN: delivering to -->
+  <DeliverResourcesToBlueprints.gerund>mang đến</DeliverResourcesToBlueprints.gerund>
+  <!-- EN: deliver to -->
+  <DeliverResourcesToBlueprints.verb>mang đến</DeliverResourcesToBlueprints.verb>
+  
+  <!-- EN: deliver resources to frames -->
+  <DeliverResourcesToFrames.label>mang tài nguyên đến khung công trình</DeliverResourcesToFrames.label>
+  <!-- EN: delivering to -->
+  <DeliverResourcesToFrames.gerund>mang đến</DeliverResourcesToFrames.gerund>
+  <!-- EN: deliver to -->
+  <DeliverResourcesToFrames.verb>mang đến</DeliverResourcesToFrames.verb>
+  
+  <!-- EN: brew liquors -->
+  <DoBillsBrew.label>ủ rượu</DoBillsBrew.label>
+  <!-- EN: brewing at -->
+  <DoBillsBrew.gerund>ủ rượu tại</DoBillsBrew.gerund>
+  <!-- EN: brew at -->
+  <DoBillsBrew.verb>ủ rượu tại</DoBillsBrew.verb>
+  
+  <!-- EN: butcher creatures -->
+  <DoBillsButcherFlesh.label>xẻ thịt sinh vật</DoBillsButcherFlesh.label>
+  <!-- EN: butchering at -->
+  <DoBillsButcherFlesh.gerund>xẻ thịt tại</DoBillsButcherFlesh.gerund>
+  <!-- EN: butcher at -->
+  <DoBillsButcherFlesh.verb>xẻ thịt tại</DoBillsButcherFlesh.verb>
+  
+  <!-- EN: cook meals at stove -->
+  <DoBillsCook.label>nấu bữa ăn tại bếp</DoBillsCook.label>
+  <!-- EN: cooking at -->
+  <DoBillsCook.gerund>nấu ăn tại</DoBillsCook.gerund>
+  <!-- EN: cook at -->
+  <DoBillsCook.verb>nấu ăn tại</DoBillsCook.verb>
+  
+  <!-- EN: cook meals at campfire -->
+  <DoBillsCookCampfire.label>nấu bữa ăn tại đống lửa trại</DoBillsCookCampfire.label>
+  <!-- EN: cooking at -->
+  <DoBillsCookCampfire.gerund>nấu ăn tại</DoBillsCookCampfire.gerund>
+  <!-- EN: cook at -->
+  <DoBillsCookCampfire.verb>nấu ăn tại</DoBillsCookCampfire.verb>
+  
+  <!-- EN: do cremation bills -->
+  <DoBillsCremate.label>thực hiện lệnh hỏa táng</DoBillsCremate.label>
+  <!-- EN: cremating at -->
+  <DoBillsCremate.gerund>hỏa táng tại</DoBillsCremate.gerund>
+  <!-- EN: cremate at -->
+  <DoBillsCremate.verb>hỏa táng tại</DoBillsCremate.verb>
+  
+  <!-- EN: fabricate things -->
+  <DoBillsFabricationBench.label>chế tác vật phẩm</DoBillsFabricationBench.label>
+  <!-- EN: fabricating things at -->
+  <DoBillsFabricationBench.gerund>chế tác vật phẩm tại</DoBillsFabricationBench.gerund>
+  <!-- EN: fabricate things at -->
+  <DoBillsFabricationBench.verb>chế tác vật phẩm tại</DoBillsFabricationBench.verb>
+  
+  <!-- EN: do bills at campfire -->
+  <DoBillsHaulCampfire.label>thực hiện lệnh chế tạo tại đống lửa trại</DoBillsHaulCampfire.label>
+  <!-- EN: working at -->
+  <DoBillsHaulCampfire.gerund>làm việc tại</DoBillsHaulCampfire.gerund>
+  <!-- EN: work at -->
+  <DoBillsHaulCampfire.verb>làm việc tại</DoBillsHaulCampfire.verb>
+  
+  <!-- EN: make things at machining table -->
+  <DoBillsMachiningTable.label>chế tạo tại bàn gia công cơ khí</DoBillsMachiningTable.label>
+  <!-- EN: working at -->
+  <DoBillsMachiningTable.gerund>làm việc tại</DoBillsMachiningTable.gerund>
+  <!-- EN: work at -->
+  <DoBillsMachiningTable.verb>làm việc tại</DoBillsMachiningTable.verb>
+  
+  <!-- EN: make apparel -->
+  <DoBillsMakeApparel.label>chế tạo trang phục</DoBillsMakeApparel.label>
+  <!-- EN: tailoring at -->
+  <DoBillsMakeApparel.gerund>may mặc tại</DoBillsMakeApparel.gerund>
+  <!-- EN: tailor at -->
+  <DoBillsMakeApparel.verb>may mặc tại</DoBillsMakeApparel.verb>
+  
+  <!-- EN: make weapons -->
+  <DoBillsMakeWeapons.label>chế tạo vũ khí</DoBillsMakeWeapons.label>
+  <!-- EN: smithing at -->
+  <DoBillsMakeWeapons.gerund>rèn đúc tại</DoBillsMakeWeapons.gerund>
+  <!-- EN: smith at -->
+  <DoBillsMakeWeapons.verb>rèn đúc tại</DoBillsMakeWeapons.verb>
+<!-- EN: operate on animals -->
+  <DoBillsMedicalAnimalOperation.label>phẫu thuật động vật</DoBillsMedicalAnimalOperation.label>
+  <!-- EN: operating on -->
+  <DoBillsMedicalAnimalOperation.gerund>phẫu thuật</DoBillsMedicalAnimalOperation.gerund>
+  <!-- EN: operate on -->
+  <DoBillsMedicalAnimalOperation.verb>phẫu thuật</DoBillsMedicalAnimalOperation.verb>
+  
+  <!-- EN: operate on humanlikes -->
+  <DoBillsMedicalHumanOperation.label>phẫu thuật chủng người</DoBillsMedicalHumanOperation.label>
+  <!-- EN: operating on -->
+  <DoBillsMedicalHumanOperation.gerund>phẫu thuật</DoBillsMedicalHumanOperation.gerund>
+  <!-- EN: operate on -->
+  <DoBillsMedicalHumanOperation.verb>phẫu thuật</DoBillsMedicalHumanOperation.verb>
+  
+  <!-- EN: synthesize drugs -->
+  <DoBillsProduceDrugs.label>tổng hợp dược phẩm</DoBillsProduceDrugs.label>
+  <!-- EN: producing drugs at -->
+  <DoBillsProduceDrugs.gerund>điều chế dược phẩm tại</DoBillsProduceDrugs.gerund>
+  <!-- EN: produce drugs at -->
+  <DoBillsProduceDrugs.verb>điều chế dược phẩm tại</DoBillsProduceDrugs.verb>
+  
+  <!-- EN: work at refinery -->
+  <DoBillsRefinery.label>làm việc tại lò tinh chế</DoBillsRefinery.label>
+  <!-- EN: refining chemicals at -->
+  <DoBillsRefinery.gerund>tinh chế hóa chất tại</DoBillsRefinery.gerund>
+  <!-- EN: refine chemicals at -->
+  <DoBillsRefinery.verb>tinh chế hóa chất tại</DoBillsRefinery.verb>
+  
+  <!-- EN: make things at art bench -->
+  <DoBillsSculpt.label>chế tác tại bàn điêu khắc</DoBillsSculpt.label>
+  <!-- EN: sculpting at -->
+  <DoBillsSculpt.gerund>điêu khắc tại</DoBillsSculpt.gerund>
+  <!-- EN: sculpt at -->
+  <DoBillsSculpt.verb>điêu khắc tại</DoBillsSculpt.verb>
+  
+  <!-- EN: smelt items -->
+  <DoBillsSmelter.label>nung chảy vật phẩm</DoBillsSmelter.label>
+  <!-- EN: refining at -->
+  <DoBillsSmelter.gerund>tinh luyện tại</DoBillsSmelter.gerund>
+  <!-- EN: refine at -->
+  <DoBillsSmelter.verb>tinh luyện tại</DoBillsSmelter.verb>
+  
+  <!-- EN: make stone blocks -->
+  <DoBillsStonecut.label>chế tạo khối đá</DoBillsStonecut.label>
+  <!-- EN: cutting stone blocks at -->
+  <DoBillsStonecut.gerund>cắt khối đá tại</DoBillsStonecut.gerund>
+  <!-- EN: cut stone blocks at -->
+  <DoBillsStonecut.verb>cắt khối đá tại</DoBillsStonecut.verb>
+  
+  <!-- EN: make things at crafting spot -->
+  <DoBillsUseCraftingSpot.label>chế tạo tại điểm gia công</DoBillsUseCraftingSpot.label>
+  <!-- EN: crafting at -->
+  <DoBillsUseCraftingSpot.gerund>gia công tại</DoBillsUseCraftingSpot.gerund>
+  <!-- EN: craft at -->
+  <DoBillsUseCraftingSpot.verb>gia công tại</DoBillsUseCraftingSpot.verb>
+  
+  <!-- EN: feed animals -->
+  <DoctorFeedAnimals.label>cho động vật ăn</DoctorFeedAnimals.label>
+  <!-- EN: feeding -->
+  <DoctorFeedAnimals.gerund>cho ăn</DoctorFeedAnimals.gerund>
+  <!-- EN: feed -->
+  <DoctorFeedAnimals.verb>cho ăn</DoctorFeedAnimals.verb>
+  
+  <!-- EN: feed patients -->
+  <DoctorFeedHumanlikes.label>cho bệnh nhân ăn</DoctorFeedHumanlikes.label>
+  <!-- EN: feeding -->
+  <DoctorFeedHumanlikes.gerund>cho ăn</DoctorFeedHumanlikes.gerund>
+  <!-- EN: feed -->
+  <DoctorFeedHumanlikes.verb>cho ăn</DoctorFeedHumanlikes.verb>
+  
+  <!-- EN: rescue downed allies to bed -->
+  <DoctorRescue.label>cứu đồng minh gục ngã về giường</DoctorRescue.label>
+  <!-- EN: rescuing -->
+  <DoctorRescue.gerund>giải cứu</DoctorRescue.gerund>
+  <!-- EN: rescue -->
+  <DoctorRescue.verb>giải cứu</DoctorRescue.verb>
+  
+  <!-- EN: tend to patients with urgent needs -->
+  <DoctorTendEmergency.label>băng bó cho bệnh nhân khẩn cấp</DoctorTendEmergency.label>
+  <!-- EN: tending to -->
+  <DoctorTendEmergency.gerund>băng bó cho</DoctorTendEmergency.gerund>
+  <!-- EN: tend to -->
+  <DoctorTendEmergency.verb>băng bó cho</DoctorTendEmergency.verb>
+  
+  <!-- EN: tend to animals -->
+  <DoctorTendToAnimals.label>băng bó cho động vật</DoctorTendToAnimals.label>
+  <!-- EN: tending to -->
+  <DoctorTendToAnimals.gerund>băng bó cho</DoctorTendToAnimals.gerund>
+  <!-- EN: tend to -->
+  <DoctorTendToAnimals.verb>băng bó cho</DoctorTendToAnimals.verb>
+  
+  <!-- EN: tend to patients -->
+  <DoctorTendToHumanlikes.label>băng bó cho bệnh nhân</DoctorTendToHumanlikes.label>
+  <!-- EN: tending to -->
+  <DoctorTendToHumanlikes.gerund>băng bó cho</DoctorTendToHumanlikes.gerund>
+  <!-- EN: tend to -->
+  <DoctorTendToHumanlikes.verb>băng bó cho</DoctorTendToHumanlikes.verb>
+<!-- EN: tend to self -->
+  <DoctorTendToSelf.label>tự băng bó</DoctorTendToSelf.label>
+  <!-- EN: tending to -->
+  <DoctorTendToSelf.gerund>băng bó cho</DoctorTendToSelf.gerund>
+  <!-- EN: tend to -->
+  <DoctorTendToSelf.verb>băng bó cho</DoctorTendToSelf.verb>
+  
+  <!-- EN: tend to self -->
+  <DoctorTendToSelfEmergency.label>tự băng bó</DoctorTendToSelfEmergency.label>
+  <!-- EN: tending to -->
+  <DoctorTendToSelfEmergency.gerund>băng bó cho</DoctorTendToSelfEmergency.gerund>
+  <!-- EN: tend to -->
+  <DoctorTendToSelfEmergency.verb>băng bó cho</DoctorTendToSelfEmergency.verb>
+  
+  <!-- EN: execute prisoners -->
+  <DoExecution.label>hành quyết tù nhân</DoExecution.label>
+  <!-- EN: executing -->
+  <DoExecution.gerund>hành quyết</DoExecution.gerund>
+  <!-- EN: execute -->
+  <DoExecution.verb>hành quyết</DoExecution.verb>
+  
+  <!-- EN: drill at deep drill -->
+  <Drill.label>khoan tại máy khoan sâu</Drill.label>
+  <!-- EN: drilling -->
+  <Drill.gerund>khoan</Drill.gerund>
+  <!-- EN: drill -->
+  <Drill.verb>khoan</Drill.verb>
+  
+  <!-- EN: eject fuel -->
+  <EjectFuel.label>xả nhiên liệu</EjectFuel.label>
+  <!-- EN: ejecting fuel from -->
+  <EjectFuel.gerund>xả nhiên liệu khỏi</EjectFuel.gerund>
+  <!-- EN: eject fuel -->
+  <EjectFuel.verb>xả nhiên liệu</EjectFuel.verb>
+  
+  <!-- EN: empty egg box -->
+  <EmptyEggBox.label>lấy hết trứng khỏi hộp</EmptyEggBox.label>
+  <!-- EN: emptying -->
+  <EmptyEggBox.gerund>lấy sạch khỏi</EmptyEggBox.gerund>
+  <!-- EN: empty -->
+  <EmptyEggBox.verb>lấy sạch khỏi</EmptyEggBox.verb>
+  
+  <!-- EN: execute guilty colonists -->
+  <ExecuteGuiltyColonist.label>hành quyết dân thuộc địa có tội</ExecuteGuiltyColonist.label>
+  <!-- EN: executing -->
+  <ExecuteGuiltyColonist.gerund>hành quyết</ExecuteGuiltyColonist.gerund>
+  <!-- EN: execute -->
+  <ExecuteGuiltyColonist.verb>hành quyết</ExecuteGuiltyColonist.verb>
+  
+  <!-- EN: extract skull -->
+  <ExtractSkull.label>lấy hộp sọ</ExtractSkull.label>
+  <!-- EN: extracting skull of -->
+  <ExtractSkull.gerund>lấy hộp sọ của</ExtractSkull.gerund>
+  <!-- EN: extract -->
+  <ExtractSkull.verb>lấy</ExtractSkull.verb>
+  
+  <!-- EN: extract trees -->
+  <ExtractTree.label>bứng cây</ExtractTree.label>
+  <!-- EN: extracting -->
+  <ExtractTree.gerund>bứng</ExtractTree.gerund>
+  <!-- EN: extract -->
+  <ExtractTree.verb>bứng</ExtractTree.verb>
+  
+  <!-- EN: feed prisoners -->
+  <FeedPrisoner.label>cho tù nhân ăn</FeedPrisoner.label>
+  <!-- EN: feeding -->
+  <FeedPrisoner.gerund>cho ăn</FeedPrisoner.gerund>
+  <!-- EN: feed -->
+  <FeedPrisoner.verb>cho ăn</FeedPrisoner.verb>
+  
+  <!-- EN: fight fires -->
+  <FightFires.label>dập lửa</FightFires.label>
+  <!-- EN: extinguishing -->
+  <FightFires.gerund>dập tắt</FightFires.gerund>
+  <!-- EN: extinguish -->
+  <FightFires.verb>dập tắt</FightFires.verb>
+  
+  <!-- EN: fill fermenting barrels -->
+  <FillFermentingBarrel.label>nạp nguyên liệu vào thùng lên men</FillFermentingBarrel.label>
+  <!-- EN: filling -->
+  <FillFermentingBarrel.gerund>nạp đầy</FillFermentingBarrel.gerund>
+  <!-- EN: fill -->
+  <FillFermentingBarrel.verb>nạp đầy</FillFermentingBarrel.verb>
+  
+  <!-- EN: fill in -->
+  <FillIn.label>lấp lại</FillIn.label>
+  <!-- EN: filling in -->
+  <FillIn.gerund>lấp lại</FillIn.gerund>
+  <!-- EN: fill -->
+  <FillIn.verb>lấp</FillIn.verb>
+  
+  <!-- EN: fix broken-down buildings -->
+  <FixBrokenDownBuilding.label>sửa chữa công trình hỏng hóc</FixBrokenDownBuilding.label>
+  <!-- EN: replacing broken components in -->
+  <FixBrokenDownBuilding.gerund>thay linh kiện hỏng trong</FixBrokenDownBuilding.gerund>
+  <!-- EN: replace broken components in -->
+  <FixBrokenDownBuilding.verb>thay linh kiện hỏng trong</FixBrokenDownBuilding.verb>
+<!-- EN: flick switches -->
+  <Flick.label>bật tắt công tắc</Flick.label>
+  <!-- EN: flicking switch on -->
+  <Flick.gerund>bật tắt công tắc trên</Flick.gerund>
+  <!-- EN: flick switch on -->
+  <Flick.verb>bật tắt công tắc trên</Flick.verb>
+  
+  <!-- EN: operate ground penetrating scanner -->
+  <GroundPenetratingScan.label>vận hành máy quét xuyên đất</GroundPenetratingScan.label>
+  <!-- EN: scanning at -->
+  <GroundPenetratingScan.gerund>quét tại</GroundPenetratingScan.gerund>
+  <!-- EN: scan at -->
+  <GroundPenetratingScan.verb>quét tại</GroundPenetratingScan.verb>
+  
+  <!-- EN: harvest crops -->
+  <GrowerHarvest.label>thu hoạch cây trồng</GrowerHarvest.label>
+  <!-- EN: harvesting -->
+  <GrowerHarvest.gerund>thu hoạch</GrowerHarvest.gerund>
+  <!-- EN: harvest -->
+  <GrowerHarvest.verb>thu hoạch</GrowerHarvest.verb>
+  
+  <!-- EN: sow crops -->
+  <GrowerSow.label>gieo hạt cây trồng</GrowerSow.label>
+  <!-- EN: sowing -->
+  <GrowerSow.gerund>gieo hạt</GrowerSow.gerund>
+  <!-- EN: sow -->
+  <GrowerSow.verb>gieo hạt</GrowerSow.verb>
+  
+  <!-- EN: hack buildings -->
+  <Hack.label>xâm nhập công trình</Hack.label>
+  <!-- EN: hacking -->
+  <Hack.gerund>xâm nhập</Hack.gerund>
+  <!-- EN: hack -->
+  <Hack.verb>xâm nhập</Hack.verb>
+  
+  <!-- EN: feed animals -->
+  <HandlingFeedPatientAnimals.label>cho động vật ăn</HandlingFeedPatientAnimals.label>
+  <!-- EN: feeding -->
+  <HandlingFeedPatientAnimals.gerund>cho ăn</HandlingFeedPatientAnimals.gerund>
+  <!-- EN: feed -->
+  <HandlingFeedPatientAnimals.verb>cho ăn</HandlingFeedPatientAnimals.verb>
+  
+  <!-- EN: haul corpses -->
+  <HaulCorpses.label>khuân vác xác</HaulCorpses.label>
+  <!-- EN: hauling -->
+  <HaulCorpses.gerund>khuân vác</HaulCorpses.gerund>
+  <!-- EN: haul -->
+  <HaulCorpses.verb>khuân</HaulCorpses.verb>
+  
+  <!-- EN: haul general things -->
+  <HaulGeneral.label>khuân vác đồ đạc chung</HaulGeneral.label>
+  <!-- EN: hauling -->
+  <HaulGeneral.gerund>khuân vác</HaulGeneral.gerund>
+  <!-- EN: haul -->
+  <HaulGeneral.verb>khuân</HaulGeneral.verb>
+  
+  <!-- EN: merge things -->
+  <HaulMerge.label>gộp đồ vật</HaulMerge.label>
+  <!-- EN: merging -->
+  <HaulMerge.gerund>gộp</HaulMerge.gerund>
+  <!-- EN: merge -->
+  <HaulMerge.verb>gộp</HaulMerge.verb>
+  
+  <!-- EN: haul to map -->
+  <HaulToPortal.label>khuân sang bản đồ</HaulToPortal.label>
+  <!-- EN: loading -->
+  <HaulToPortal.gerund>chất hàng</HaulToPortal.gerund>
+  <!-- EN: load -->
+  <HaulToPortal.verb>chất hàng</HaulToPortal.verb>
+  
+  <!-- EN: load caravan -->
+  <HelpGatheringItemsForCaravan.label>chất hàng cho đoàn lữ hành</HelpGatheringItemsForCaravan.label>
+  <!-- EN: loading -->
+  <HelpGatheringItemsForCaravan.gerund>chất hàng</HelpGatheringItemsForCaravan.gerund>
+  <!-- EN: load -->
+  <HelpGatheringItemsForCaravan.verb>chất hàng</HelpGatheringItemsForCaravan.verb>
+  
+  <!-- EN: hunt -->
+  <HunterHunt.label>săn bắn</HunterHunt.label>
+  <!-- EN: hunting -->
+  <HunterHunt.gerund>săn bắn</HunterHunt.gerund>
+  <!-- EN: hunt -->
+  <HunterHunt.verb>săn</HunterHunt.verb>
+  
+  <!-- EN: load transporters -->
+  <LoadTransporters.label>chất hàng lên khoang vận chuyển</LoadTransporters.label>
+  <!-- EN: loading -->
+  <LoadTransporters.gerund>chất hàng</LoadTransporters.gerund>
+  <!-- EN: load -->
+  <LoadTransporters.verb>chất hàng</LoadTransporters.verb>
+  
+  <!-- EN: operate long range scanner -->
+  <LongRangeScan.label>vận hành máy quét tầm xa</LongRangeScan.label>
+  <!-- EN: scanning at -->
+  <LongRangeScan.gerund>quét tại</LongRangeScan.gerund>
+  <!-- EN: scan at -->
+  <LongRangeScan.verb>quét tại</LongRangeScan.verb>
+<!-- EN: milk animals -->
+  <Milk.label>vắt sữa động vật</Milk.label>
+  <!-- EN: milking -->
+  <Milk.gerund>vắt sữa</Milk.gerund>
+  <!-- EN: milk -->
+  <Milk.verb>vắt sữa</Milk.verb>
+  
+  <!-- EN: mine -->
+  <Mine.label>đào mỏ</Mine.label>
+  <!-- EN: mining -->
+  <Mine.gerund>đào mỏ</Mine.gerund>
+  <!-- EN: mine -->
+  <Mine.verb>đào</Mine.verb>
+  
+  <!-- EN: open containers -->
+  <Open.label>mở đồ chứa</Open.label>
+  <!-- EN: opening -->
+  <Open.gerund>mở</Open.gerund>
+  <!-- EN: open -->
+  <Open.verb>mở</Open.verb>
+  
+  <!-- EN: paint buildings -->
+  <PaintBuilding.label>sơn công trình</PaintBuilding.label>
+  <!-- EN: painting -->
+  <PaintBuilding.gerund>sơn</PaintBuilding.gerund>
+  <!-- EN: paint -->
+  <PaintBuilding.verb>sơn</PaintBuilding.verb>
+  
+  <!-- EN: paint floor -->
+  <PaintFloor.label>sơn sàn</PaintFloor.label>
+  <!-- EN: painting -->
+  <PaintFloor.gerund>sơn</PaintFloor.gerund>
+  <!-- EN: paint -->
+  <PaintFloor.verb>sơn</PaintFloor.verb>
+  
+  <!-- EN: go to bed for emergency treatment -->
+  <PatientGoToBedEmergencyTreatment.label>vào giường để điều trị khẩn cấp</PatientGoToBedEmergencyTreatment.label>
+  <!-- EN: receiving treatment in -->
+  <PatientGoToBedEmergencyTreatment.gerund>được điều trị tại</PatientGoToBedEmergencyTreatment.gerund>
+  <!-- EN: receive treatment in -->
+  <PatientGoToBedEmergencyTreatment.verb>được điều trị tại</PatientGoToBedEmergencyTreatment.verb>
+  
+  <!-- EN: recuperate in bed -->
+  <PatientGoToBedRecuperate.label>nghỉ dưỡng trên giường</PatientGoToBedRecuperate.label>
+  <!-- EN: getting bed rest in -->
+  <PatientGoToBedRecuperate.gerund>nằm nghỉ dưỡng trên</PatientGoToBedRecuperate.gerund>
+  <!-- EN: get bed rest in -->
+  <PatientGoToBedRecuperate.verb>nằm nghỉ dưỡng trên</PatientGoToBedRecuperate.verb>
+  
+  <!-- EN: go to bed for treatment -->
+  <PatientGoToBedTreatment.label>vào giường để điều trị</PatientGoToBedTreatment.label>
+  <!-- EN: receiving treatment in -->
+  <PatientGoToBedTreatment.gerund>được điều trị tại</PatientGoToBedTreatment.gerund>
+  <!-- EN: receive treatment in -->
+  <PatientGoToBedTreatment.verb>được điều trị tại</PatientGoToBedTreatment.verb>
+  
+  <!-- EN: cut plants -->
+  <PlantsCut.label>chặt bỏ thực vật</PlantsCut.label>
+  <!-- EN: cutting -->
+  <PlantsCut.gerund>chặt bỏ</PlantsCut.gerund>
+  <!-- EN: cut -->
+  <PlantsCut.verb>chặt bỏ</PlantsCut.verb>
+  
+  <!-- EN: plant seeds -->
+  <PlantSeed.label>gieo hạt giống</PlantSeed.label>
+  <!-- EN: planting -->
+  <PlantSeed.gerund>trồng</PlantSeed.gerund>
+  <!-- EN: plant -->
+  <PlantSeed.verb>trồng</PlantSeed.verb>
+  
+  <!-- EN: rearm turrets -->
+  <RearmTurrets.label>nạp đạn lại cho tháp pháo</RearmTurrets.label>
+  <!-- EN: rearming -->
+  <RearmTurrets.gerund>nạp đạn lại</RearmTurrets.gerund>
+  <!-- EN: rearm -->
+  <RearmTurrets.verb>nạp đạn lại</RearmTurrets.verb>
+  
+  <!-- EN: rebalance penned animals -->
+  <RebalanceAnimalsInPens.label>phân bổ lại vật nuôi trong chuồng thú</RebalanceAnimalsInPens.label>
+  <!-- EN: roping -->
+  <RebalanceAnimalsInPens.gerund>dắt dây</RebalanceAnimalsInPens.gerund>
+  <!-- EN: rope -->
+  <RebalanceAnimalsInPens.verb>dắt dây</RebalanceAnimalsInPens.verb>
+  
+  <!-- EN: refuel buildings -->
+  <Refuel.label>tiếp nhiên liệu cho công trình</Refuel.label>
+  <!-- EN: refueling -->
+  <Refuel.gerund>tiếp nhiên liệu</Refuel.gerund>
+  <!-- EN: refuel -->
+  <Refuel.verb>tiếp nhiên liệu</Refuel.verb>
+  
+  <!-- EN: release prisoners -->
+  <ReleasePrisoner.label>thả tù nhân</ReleasePrisoner.label>
+  <!-- EN: releasing -->
+  <ReleasePrisoner.gerund>thả</ReleasePrisoner.gerund>
+  <!-- EN: release -->
+  <ReleasePrisoner.verb>thả</ReleasePrisoner.verb>
+<!-- EN: release to wild -->
+  <ReleaseToWild.label>thả về tự nhiên</ReleaseToWild.label>
+  <!-- EN: releasing -->
+  <ReleaseToWild.gerund>thả về tự nhiên</ReleaseToWild.gerund>
+  <!-- EN: release -->
+  <ReleaseToWild.verb>thả về tự nhiên</ReleaseToWild.verb>
+  
+  <!-- EN: remove paint -->
+  <RemovePaintBuilding.label>tẩy sơn</RemovePaintBuilding.label>
+  <!-- EN: removing paint from -->
+  <RemovePaintBuilding.gerund>tẩy sơn khỏi</RemovePaintBuilding.gerund>
+  <!-- EN: remove paint -->
+  <RemovePaintBuilding.verb>tẩy sơn</RemovePaintBuilding.verb>
+  
+  <!-- EN: remove floor paint -->
+  <RemovePaintFloor.label>tẩy sơn sàn</RemovePaintFloor.label>
+  <!-- EN: removing paint from -->
+  <RemovePaintFloor.gerund>tẩy sơn khỏi</RemovePaintFloor.gerund>
+  <!-- EN: remove paint -->
+  <RemovePaintFloor.verb>tẩy sơn</RemovePaintFloor.verb>
+  
+  <!-- EN: remove roofs -->
+  <RemoveRoofs.label>dỡ mái</RemoveRoofs.label>
+  <!-- EN: removing roof -->
+  <RemoveRoofs.gerund>dỡ mái</RemoveRoofs.gerund>
+  <!-- EN: remove roof -->
+  <RemoveRoofs.verb>dỡ mái</RemoveRoofs.verb>
+  
+  <!-- EN: repair damaged things -->
+  <Repair.label>sửa chữa đồ vật hư hại</Repair.label>
+  <!-- EN: repairing -->
+  <Repair.gerund>sửa chữa</Repair.gerund>
+  <!-- EN: repair -->
+  <Repair.verb>sửa chữa</Repair.verb>
+  
+  <!-- EN: replant tree -->
+  <Replant.label>trồng lại cây</Replant.label>
+  <!-- EN: replanting -->
+  <Replant.gerund>trồng lại</Replant.gerund>
+  <!-- EN: replant -->
+  <Replant.verb>trồng lại</Replant.verb>
+  
+  <!-- EN: do research -->
+  <Research.label>nghiên cứu</Research.label>
+  <!-- EN: researching at -->
+  <Research.gerund>nghiên cứu tại</Research.gerund>
+  <!-- EN: research at -->
+  <Research.verb>nghiên cứu tại</Research.verb>
+  
+  <!-- EN: shear animals -->
+  <Shear.label>xén lông động vật</Shear.label>
+  <!-- EN: shearing -->
+  <Shear.gerund>xén lông</Shear.gerund>
+  <!-- EN: shear -->
+  <Shear.verb>xén lông</Shear.verb>
+  
+  <!-- EN: slaughter animals -->
+  <Slaughter.label>giết mổ động vật</Slaughter.label>
+  <!-- EN: slaughtering -->
+  <Slaughter.gerund>giết mổ</Slaughter.gerund>
+  <!-- EN: slaughter -->
+  <Slaughter.verb>giết mổ</Slaughter.verb>
+  
+  <!-- EN: strip corpses -->
+  <Strip.label>lột đồ khỏi xác</Strip.label>
+  <!-- EN: stripping -->
+  <Strip.gerund>lột đồ</Strip.gerund>
+  <!-- EN: strip -->
+  <Strip.verb>lột đồ</Strip.verb>
+  
+  <!-- EN: study archotech structures -->
+  <StudyArchotechStructures.label>nghiên cứu cấu trúc Archotech</StudyArchotechStructures.label>
+  <!-- EN: studying -->
+  <StudyArchotechStructures.gerund>nghiên cứu</StudyArchotechStructures.gerund>
+  <!-- EN: study -->
+  <StudyArchotechStructures.verb>nghiên cứu</StudyArchotechStructures.verb>
+  
+  <!-- EN: take beer out of fermenting barrels -->
+  <TakeBeerOutOfFermentingBarrel.label>lấy bia ra khỏi thùng lên men</TakeBeerOutOfFermentingBarrel.label>
+  <!-- EN: taking beer from -->
+  <TakeBeerOutOfFermentingBarrel.gerund>lấy bia từ</TakeBeerOutOfFermentingBarrel.gerund>
+  <!-- EN: take beer -->
+  <TakeBeerOutOfFermentingBarrel.verb>lấy bia</TakeBeerOutOfFermentingBarrel.verb>
+  
+  <!-- EN: take prisoners to bed -->
+  <TakePrisonerToBed.label>đưa tù nhân về giường</TakePrisonerToBed.label>
+  <!-- EN: taking to bed -->
+  <TakePrisonerToBed.gerund>đưa về giường</TakePrisonerToBed.gerund>
+  <!-- EN: take to bed -->
+  <TakePrisonerToBed.verb>đưa về giường</TakePrisonerToBed.verb>
+  
+  <!-- EN: rope roaming animals -->
+  <TakeRoamingAnimalsToPen.label>dắt dây động vật đi lang thang</TakeRoamingAnimalsToPen.label>
+  <!-- EN: roping -->
+  <TakeRoamingAnimalsToPen.gerund>dắt dây</TakeRoamingAnimalsToPen.gerund>
+  <!-- EN: rope -->
+  <TakeRoamingAnimalsToPen.verb>dắt dây</TakeRoamingAnimalsToPen.verb>
+<!-- EN: take patients to bed for operations -->
+  <TakeToBedToOperate.label>đưa bệnh nhân về giường để phẫu thuật</TakeToBedToOperate.label>
+  <!-- EN: taking to operate -->
+  <TakeToBedToOperate.gerund>đưa đi phẫu thuật</TakeToBedToOperate.gerund>
+  <!-- EN: take to operate -->
+  <TakeToBedToOperate.verb>đưa đi phẫu thuật</TakeToBedToOperate.verb>
+  
+  <!-- EN: rope animals -->
+  <TakeToPen.label>dắt dây động vật</TakeToPen.label>
+  <!-- EN: roping -->
+  <TakeToPen.gerund>dắt dây</TakeToPen.gerund>
+  <!-- EN: rope -->
+  <TakeToPen.verb>dắt dây</TakeToPen.verb>
+  
+  <!-- EN: tame animals -->
+  <Tame.label>thuần hóa động vật</Tame.label>
+  <!-- EN: taming -->
+  <Tame.gerund>thuần hóa</Tame.gerund>
+  <!-- EN: tame -->
+  <Tame.verb>thuần hóa</Tame.verb>
+  
+  <!-- EN: train animals -->
+  <Train.label>huấn luyện động vật</Train.label>
+  <!-- EN: training -->
+  <Train.gerund>huấn luyện</Train.gerund>
+  <!-- EN: train -->
+  <Train.verb>huấn luyện</Train.verb>
+  
+  <!-- EN: uninstall structures -->
+  <Uninstall.label>gỡ bỏ công trình</Uninstall.label>
+  <!-- EN: uninstalling -->
+  <Uninstall.gerund>gỡ bỏ</Uninstall.gerund>
+  <!-- EN: uninstall -->
+  <Uninstall.verb>gỡ bỏ</Uninstall.verb>
+  
+  <!-- EN: unload carriers -->
+  <UnloadCarriers.label>dỡ hàng khỏi vật mang</UnloadCarriers.label>
+  <!-- EN: unloading -->
+  <UnloadCarriers.gerund>dỡ hàng</UnloadCarriers.gerund>
+  <!-- EN: unload -->
+  <UnloadCarriers.verb>dỡ hàng</UnloadCarriers.verb>
+  
+  <!-- EN: visit sick people -->
+  <VisitSickPawn.label>thăm người bệnh</VisitSickPawn.label>
+  <!-- EN: visiting -->
+  <VisitSickPawn.gerund>thăm nom</VisitSickPawn.gerund>
+  <!-- EN: visit -->
+  <VisitSickPawn.verb>thăm</VisitSickPawn.verb>
+  
+</LanguageData>

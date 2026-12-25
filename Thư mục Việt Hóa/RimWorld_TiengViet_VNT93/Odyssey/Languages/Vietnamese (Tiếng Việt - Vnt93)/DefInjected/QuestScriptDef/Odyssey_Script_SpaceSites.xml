@@ -1,0 +1,426 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+<!-- EN:
+    <li>questDescription->[discoveryMethod] the location of an abandoned orbital platform. You don't detect any signs of life.\n\nYou can break in to obtain the loot inside, but the platform probably has defense systems.\n\nYou can travel to orbital locations using gravships, shuttles, or transport pods.</li>
+  -->
+  <OpportunitySite_AbandonedPlatform.questDescriptionRules.rulesStrings>
+    <li>questDescription->[discoveryMethod] vị trí của một trạm quỹ đạo bỏ hoang. Bạn không phát hiện thấy dấu hiệu sự sống nào.\n\nBạn có thể đột nhập vào bên trong để lấy chiến lợi phẩm, nhưng trạm này nhiều khả năng có các hệ thống phòng thủ.\n\nBạn có thể di chuyển tới các địa điểm trên quỹ đạo bằng tàu phản trọng lực, tàu con thoi hoặc kén vận tải.</li>
+  </OpportunitySite_AbandonedPlatform.questDescriptionRules.rulesStrings>
+  <!-- EN:
+    <li>questName(p=3)->[ancientPlatAdj] [platform]</li>
+    <li>questName->[PlaceOutlander] [platform]</li>
+    <li>questName->[platform] [greekLetter]</li>
+    <li>questName->[platAdj] [platform] [RomanNumeral]</li>
+    <li>ancientPlatAdj->abandoned</li>
+    <li>ancientPlatAdj->ancient</li>
+    <li>ancientPlatAdj->[platAdj]</li>
+    <li>platAdj->starlight</li>
+    <li>platAdj->nebula</li>
+    <li>platAdj->horizon</li>
+    <li>platAdj->eclipse</li>
+    <li>platAdj->zenith</li>
+    <li>platAdj->aurora</li>
+    <li>platAdj->corona</li>
+    <li>platAdj->nova</li>
+    <li>platAdj->eon</li>
+    <li>platAdj->solace</li>
+    <li>platAdj->lumina</li>
+    <li>platAdj->ion</li>
+    <li>platAdj->astralis</li>
+    <li>platAdj->apollo</li>
+    <li>platAdj->ares</li>
+    <li>platAdj->hades</li>
+    <li>platAdj->ajax</li>
+    <li>platAdj->eos</li>
+    <li>platAdj->eros</li>
+    <li>platAdj->chronos</li>
+    <li>platAdj->zephyrus</li>
+    <li>platAdj->argos</li>
+    <li>platAdj->orion</li>
+    <li>platAdj->hermes</li>
+    <li>platAdj->atlas</li>
+    <li>platAdj->helios</li>
+    <li>platAdj->hephaestus</li>
+    <li>platAdj->talos</li>
+    <li>platAdj->vanguard</li>
+    <li>platAdj->aegis</li>
+    <li>platAdj->halcyon</li>
+    <li>platAdj->skyforge</li>
+    <li>platAdj->titan</li>
+    <li>platform(p=2)->station</li>
+    <li>platform->platform</li>
+    <li>platform->orbital platform</li>
+    <li>platform->orbital hub</li>
+    <li>platform(p=0.5)->skygate</li>
+    <li>platform(p=0.5)->spacedock</li>
+    <li>platform(p=0.5)->gateway</li>
+    <li>greekLetter->alpha</li>
+    <li>greekLetter->beta</li>
+    <li>greekLetter->theta</li>
+    <li>greekLetter->delta</li>
+    <li>greekLetter->zeta</li>
+    <li>greekLetter->sigma</li>
+    <li>greekLetter->omega</li>
+    <li>PlaceOutlander(p=3)->[SylE][place_end]</li>
+    <li>PlaceOutlander->[SylE][SylE][place_end]</li>
+  -->
+  <OpportunitySite_AbandonedPlatform.questNameRules.rulesStrings>
+    <li>questName(p=3)->[platform] [ancientPlatAdj]</li>
+    <li>questName->[platform] [PlaceOutlander]</li>
+    <li>questName->[platform] [greekLetter]</li>
+    <li>questName->[platform] [platAdj] [RomanNumeral]</li>
+    <li>ancientPlatAdj->bỏ hoang</li>
+    <li>ancientPlatAdj->cổ đại</li>
+    <li>ancientPlatAdj->[platAdj]</li>
+    <li>platAdj->Ánh Sao</li>
+    <li>platAdj->Tinh Vân</li>
+    <li>platAdj->Chân Trời</li>
+    <li>platAdj->Nhật Thực</li>
+    <li>platAdj->Thiên Đỉnh</li>
+    <li>platAdj->Cực Quang</li>
+    <li>platAdj->Nhật Hoa</li>
+    <li>platAdj->Tân Tinh</li>
+    <li>platAdj->Vĩnh Hằng</li>
+    <li>platAdj->An Yên</li>
+    <li>platAdj->Hào Quang</li>
+    <li>platAdj->Tia Ion</li>
+    <li>platAdj->Tinh Tú</li>
+    <li>platAdj->Thần Apollo</li>
+    <li>platAdj->Chiến Thần Ares</li>
+    <li>platAdj->Minh Vương Hades</li>
+    <li>platAdj->Dũng Sĩ Ajax</li>
+    <li>platAdj->Nữ Thần Eos</li>
+    <li>platAdj->Thần Eros</li>
+    <li>platAdj->Thần Chronos</li>
+    <li>platAdj->Tây Phong Zephyrus</li>
+    <li>platAdj->Chiến Hạm Argos</li>
+    <li>platAdj->Chòm Sao Orion</li>
+    <li>platAdj->Sứ Thần Hermes</li>
+    <li>platAdj->Thần Atlas</li>
+    <li>platAdj->Thái Dương Thần Helios</li>
+    <li>platAdj->Hỏa Thần Hephaestus</li>
+    <li>platAdj->Người Đồng Talos</li>
+    <li>platAdj->Tiên Phong</li>
+    <li>platAdj->Thần Thuẫn Aegis</li>
+    <li>platAdj->Thanh Bình</li>
+    <li>platAdj->Thiên Lò</li>
+    <li>platAdj->Cự Thần Titan</li>
+    <li>platform(p=2)->Trạm không gian</li>
+    <li>platform->Trạm</li>
+    <li>platform->Trạm quỹ đạo</li>
+    <li>platform->Trung tâm quỹ đạo</li>
+    <li>platform(p=0.5)->Cổng trời</li>
+    <li>platform(p=0.5)->Bến tàu vũ trụ</li>
+    <li>platform(p=0.5)->Cổng không gian</li>
+    <li>greekLetter->α</li>
+    <li>greekLetter->β</li>
+    <li>greekLetter->θ</li>
+    <li>greekLetter->δ</li>
+    <li>greekLetter->ζ</li>
+    <li>greekLetter->σ</li>
+    <li>greekLetter->Ω</li>
+    <li>PlaceOutlander(p=3)->[SylE][place_end]</li>
+    <li>PlaceOutlander->[SylE][SylE][place_end]</li>
+  </OpportunitySite_AbandonedPlatform.questNameRules.rulesStrings>
+<!-- EN: You have discovered -->
+  <OpportunitySite_AbandonedPlatform.root.nodes.IsSet.elseNode.nodes.Set.value.slateRef>Bạn đã phát hiện ra</OpportunitySite_AbandonedPlatform.root.nodes.IsSet.elseNode.nodes.Set.value.slateRef>
+  <!-- EN: Quest expired: [resolvedQuestName] -->
+  <OpportunitySite_AbandonedPlatform.LetterLabelQuestExpired.slateRef>Nhiệm vụ đã hết hạn: [resolvedQuestName]</OpportunitySite_AbandonedPlatform.LetterLabelQuestExpired.slateRef>
+  <!-- EN: Intercepted communications indicate the platform has been claimed by others. The quest [resolvedQuestName] has expired. -->
+  <OpportunitySite_AbandonedPlatform.LetterTextQuestExpired.slateRef>Thông tin liên lạc chặn bắt được cho thấy người khác đã nhanh tay chiếm mất trạm quỹ đạo này. Nhiệm vụ [resolvedQuestName] đã hết hạn.</OpportunitySite_AbandonedPlatform.LetterTextQuestExpired.slateRef>
+  
+  <!-- EN:
+    <li>questDescription->[discoveryMethod] the location of an asteroid orbiting the planet. It contains significant amounts of [resource], and potentially other resources as well.\n\nOrbital miners steer asteroids into orbit so that they can be mined and the ore sold to orbital traders. You do not detect any signs of life from this asteroid.\n\nYou can reach the asteroid with transport pods, shuttles, or a gravship. Equip your colonists with sufficient orbital apparel before departing.</li>
+  -->
+  <OpportunitySite_Asteroid.questDescriptionRules.rulesStrings>
+    <li>questDescription->[discoveryMethod] vị trí của một tiểu hành tinh đang bay trên quỹ đạo quanh hành tinh. Nó chứa một lượng lớn [resource], và có thể còn có thêm nhiều tài nguyên khác nữa.\n\nCác thợ mỏ quỹ đạo thường điều hướng tiểu hành tinh vào quỹ đạo để khai thác rồi bán quặng cho các thương nhân quỹ đạo. Bạn không phát hiện thấy dấu hiệu sự sống nào trên tiểu hành tinh này.\n\nBạn có thể tiếp cận tiểu hành tinh bằng kén vận tải, tàu con thoi hoặc tàu phản trọng lực. Hãy trang bị đầy đủ đồ bảo hộ quỹ đạo cho dân thuộc địa trước khi khởi hành.</li>
+  </OpportunitySite_Asteroid.questDescriptionRules.rulesStrings>
+  <!-- EN:
+    <li>questName->[resource] Asteroid</li>
+  -->
+  <OpportunitySite_Asteroid.questNameRules.rulesStrings>
+    <li>questName->Tiểu hành tinh [resource]</li>
+  </OpportunitySite_Asteroid.questNameRules.rulesStrings>
+  <!-- EN: You have discovered -->
+  <OpportunitySite_Asteroid.root.nodes.IsSet.elseNode.nodes.Set.value.slateRef>Bạn đã phát hiện ra</OpportunitySite_Asteroid.root.nodes.IsSet.elseNode.nodes.Set.value.slateRef>
+  
+  <!-- EN:
+    <li>questDescription->[discoveryMethod] the location of an orbital platform. You detect high levels of mechanoid activity.\n\nYou can scavenge valuables from the platform.\n\nYou can travel to orbital locations using gravships, shuttles, or transport pods.</li>
+  -->
+  <OpportunitySite_MechanoidPlatform.questDescriptionRules.rulesStrings>
+    <li>questDescription->[discoveryMethod] vị trí của một trạm quỹ đạo. Bạn phát hiện mức độ hoạt động rất cao của cơ giới.\n\nBạn có thể thu lượm các vật phẩm giá trị từ trạm này.\n\nBạn có thể di chuyển tới các địa điểm trên quỹ đạo bằng tàu phản trọng lực, tàu con thoi hoặc kén vận tải.</li>
+  </OpportunitySite_MechanoidPlatform.questDescriptionRules.rulesStrings>
+  <!-- EN:
+    <li>questName->[platAdj] [platform] [designation]</li>
+    <li>questName->[platAdj] [platform]</li>
+    <li>platAdj(p=3)->mechanoid</li>
+    <li>platAdj(p=3)->[mechanoid]</li>
+    <li>platAdj->genesis</li>
+    <li>platAdj->synthesis</li>
+    <li>platAdj->assembly</li>
+    <li>platAdj->formation</li>
+    <li>platform->platform</li>
+    <li>platform->station</li>
+    <li>platform->hub</li>
+    <li>designation->[RomanNumeral]</li>
+    <li>designation->[Letter]-[RomanNumeral]</li>
+    <li>mechanoid->scyther</li>
+    <li>mechanoid->lancer</li>
+    <li>mechanoid->centipede</li>
+    <li>mechanoid->cyclops</li>
+  -->
+  <OpportunitySite_MechanoidPlatform.questNameRules.rulesStrings>
+    <li>questName->[platform] [platAdj] [designation]</li>
+    <li>questName->[platform] [platAdj]</li>
+    <li>platAdj(p=3)->cơ giới</li>
+    <li>platAdj(p=3)->[mechanoid]</li>
+    <li>platAdj->Khởi Nguyên</li>
+    <li>platAdj->Tổng Hợp</li>
+    <li>platAdj->Tập Kết</li>
+    <li>platAdj->Tác Chiến</li>
+    <li>platform->Trạm quỹ đạo</li>
+    <li>platform->Trạm không gian</li>
+    <li>platform->Trung tâm</li>
+    <li>designation->[RomanNumeral]</li>
+    <li>designation->[Letter]-[RomanNumeral]</li>
+    <li>mechanoid->Lưỡi Hái</li>
+    <li>mechanoid->Xung Kích</li>
+    <li>mechanoid->Rết Thép</li>
+    <li>mechanoid->Một Mắt Cyclops</li>
+  </OpportunitySite_MechanoidPlatform.questNameRules.rulesStrings>
+  <!-- EN: You have discovered -->
+  <OpportunitySite_MechanoidPlatform.root.nodes.IsSet.elseNode.nodes.Set.value.slateRef>Bạn đã phát hiện ra</OpportunitySite_MechanoidPlatform.root.nodes.IsSet.elseNode.nodes.Set.value.slateRef>
+  <!-- EN: Quest expired: [resolvedQuestName] -->
+  <OpportunitySite_MechanoidPlatform.LetterLabelQuestExpired.slateRef>Nhiệm vụ đã hết hạn: [resolvedQuestName]</OpportunitySite_MechanoidPlatform.LetterLabelQuestExpired.slateRef>
+  <!-- EN: Intercepted communications indicate the platform has been claimed by others. The quest [resolvedQuestName] has expired. -->
+  <OpportunitySite_MechanoidPlatform.LetterTextQuestExpired.slateRef>Thông tin liên lạc chặn bắt được cho thấy người khác đã nhanh tay chiếm mất trạm quỹ đạo này. Nhiệm vụ [resolvedQuestName] đã hết hạn.</OpportunitySite_MechanoidPlatform.LetterTextQuestExpired.slateRef>
+<!-- EN:
+    <li>questDescription->[discoveryMethod] an unusual asteroid orbiting the planet. The asteroid has a hollow core which contains several structures.\n\nYou can break in to obtain the loot inside.\n\nBe warned - the buildings may contain defense systems.</li>
+  -->
+  <OpportunitySite_OrbitalItemStash.questDescriptionRules.rulesStrings>
+    <li>questDescription->[discoveryMethod] một tiểu hành tinh bất thường đang bay trên quỹ đạo quanh hành tinh. Tiểu hành tinh này có phần lõi rỗng chứa một vài công trình bên trong.\n\nBạn có thể đột nhập vào trong để lấy chiến lợi phẩm.\n\nHãy cảnh giác - các công trình này có thể có sẵn hệ thống phòng thủ.</li>
+  </OpportunitySite_OrbitalItemStash.questDescriptionRules.rulesStrings>
+  <!-- EN:
+    <li>questName->[adjective] [orbital] [stash_noun]</li>
+    <li>questName->[orbital] [stash_noun]</li>
+    <li>adjective->Hidden</li>
+    <li>adjective->Secret</li>
+    <li>orbital->Orbital</li>
+    <li>orbital->Asteroid</li>
+    <li>stash_noun->Stash</li>
+    <li>stash_noun->Cache</li>
+  -->
+  <OpportunitySite_OrbitalItemStash.questNameRules.rulesStrings>
+    <li>questName->[stash_noun] [orbital] [adjective]</li>
+    <li>questName->[stash_noun] [orbital]</li>
+    <li>adjective->ẩn khuất</li>
+    <li>adjective->bí mật</li>
+    <li>orbital->quỹ đạo</li>
+    <li>orbital->tiểu hành tinh</li>
+    <li>stash_noun->Kho đồ</li>
+    <li>stash_noun->Kho cất giấu</li>
+  </OpportunitySite_OrbitalItemStash.questNameRules.rulesStrings>
+  <!-- EN: You have discovered -->
+  <OpportunitySite_OrbitalItemStash.root.nodes.IsSet.elseNode.nodes.Set.value.slateRef>Bạn đã phát hiện ra</OpportunitySite_OrbitalItemStash.root.nodes.IsSet.elseNode.nodes.Set.value.slateRef>
+<!-- EN:
+    <li>questDescription->[discoveryMethod] the coordinates of a massive piece of wreckage in orbit. It could contain valuable resources. Orbital debris fields are often occupied by hostile scavengers.\n\nYou can travel to orbital locations using gravships, shuttles, or transport pods.</li>
+  -->
+  <OpportunitySite_OrbitalWreck.questDescriptionRules.rulesStrings>
+    <li>questDescription->[discoveryMethod] tọa độ của một mảnh xác tàu khổng lồ trên quỹ đạo. Nó có thể chứa những tài nguyên quý giá. Các bãi mảnh vỡ trên quỹ đạo thường có những kẻ thu nhặt phế liệu thù địch chiếm đóng.\n\nBạn có thể di chuyển tới các địa điểm trên quỹ đạo bằng tàu phản trọng lực, tàu con thoi hoặc kén vận tải.</li>
+  </OpportunitySite_OrbitalWreck.questDescriptionRules.rulesStrings>
+  <!-- EN:
+    <li>questName(p=2)->the ruins of [platAdj] [platform]</li>
+    <li>questName->[platAdj] [wreckage]</li>
+    <li>questName->[PlaceOutlander] [wreckage]</li>
+    <li>questName->[ruined] [platAdj] [platform]</li>
+    <li>platAdj->starlight</li>
+    <li>platAdj->nebula</li>
+    <li>platAdj->horizon</li>
+    <li>platAdj->eclipse</li>
+    <li>platAdj->zenith</li>
+    <li>platAdj->aurora</li>
+    <li>platAdj->corona</li>
+    <li>platAdj->nova</li>
+    <li>platAdj->eon</li>
+    <li>platAdj->solace</li>
+    <li>platAdj->lumina</li>
+    <li>platAdj->ion</li>
+    <li>platAdj->astralis</li>
+    <li>platAdj->apollo</li>
+    <li>platAdj->ares</li>
+    <li>platAdj->hades</li>
+    <li>platAdj->ajax</li>
+    <li>platAdj->eos</li>
+    <li>platAdj->eros</li>
+    <li>platAdj->chronos</li>
+    <li>platAdj->zephyrus</li>
+    <li>platAdj->argos</li>
+    <li>platAdj->orion</li>
+    <li>platAdj->hermes</li>
+    <li>platAdj->atlas</li>
+    <li>platAdj->helios</li>
+    <li>platAdj->hephaestus</li>
+    <li>platAdj->talos</li>
+    <li>platAdj->vanguard</li>
+    <li>platAdj->aegis</li>
+    <li>platAdj->halcyon</li>
+    <li>platAdj->skyforge</li>
+    <li>platAdj->titan</li>
+    <li>wreckage(p=2)->wreckage</li>
+    <li>wreckage(p=2)->wreck</li>
+    <li>wreckage->orbital ruins</li>
+    <li>wreckage->debris field</li>
+    <li>platform(p=2)->station</li>
+    <li>platform->platform</li>
+    <li>platform(p=0.5)->skygate</li>
+    <li>platform(p=0.5)->spacedock</li>
+    <li>platform(p=0.5)->gateway</li>
+    <li>ruined->ruined</li>
+    <li>ruined->destroyed</li>
+    <li>ruined->scuttled</li>
+    <li>ruined->lost</li>
+    <li>ruined->ravaged</li>
+    <li>PlaceOutlander(p=3)->[SylE][place_end]</li>
+    <li>PlaceOutlander->[SylE][SylE][place_end]</li>
+  -->
+  <OpportunitySite_OrbitalWreck.questNameRules.rulesStrings>
+    <li>questName(p=2)->Tàn tích [platform] [platAdj]</li>
+    <li>questName->[wreckage] [platAdj]</li>
+    <li>questName->[wreckage] [PlaceOutlander]</li>
+    <li>questName->[platform] [platAdj] [ruined]</li>
+    <li>platAdj->Ánh Sao</li>
+    <li>platAdj->Tinh Vân</li>
+    <li>platAdj->Chân Trời</li>
+    <li>platAdj->Nhật Thực</li>
+    <li>platAdj->Thiên Đỉnh</li>
+    <li>platAdj->Cực Quang</li>
+    <li>platAdj->Nhật Hoa</li>
+    <li>platAdj->Tân Tinh</li>
+    <li>platAdj->Vĩnh Hằng</li>
+    <li>platAdj->An Yên</li>
+    <li>platAdj->Hào Quang</li>
+    <li>platAdj->Tia Ion</li>
+    <li>platAdj->Tinh Tú</li>
+    <li>platAdj->Thần Apollo</li>
+    <li>platAdj->Chiến Thần Ares</li>
+    <li>platAdj->Minh Vương Hades</li>
+    <li>platAdj->Dũng Sĩ Ajax</li>
+    <li>platAdj->Nữ Thần Eos</li>
+    <li>platAdj->Thần Eros</li>
+    <li>platAdj->Thần Chronos</li>
+    <li>platAdj->Tây Phong Zephyrus</li>
+    <li>platAdj->Chiến Hạm Argos</li>
+    <li>platAdj->Chòm Sao Orion</li>
+    <li>platAdj->Sứ Thần Hermes</li>
+    <li>platAdj->Thần Atlas</li>
+    <li>platAdj->Thái Dương Thần Helios</li>
+    <li>platAdj->Hỏa Thần Hephaestus</li>
+    <li>platAdj->Người Đồng Talos</li>
+    <li>platAdj->Tiên Phong</li>
+    <li>platAdj->Thần Thuẫn Aegis</li>
+    <li>platAdj->Thanh Bình</li>
+    <li>platAdj->Thiên Lò</li>
+    <li>platAdj->Cự Thần Titan</li>
+    <li>wreckage(p=2)->đống xác tàu</li>
+    <li>wreckage(p=2)->xác tàu</li>
+    <li>wreckage->tàn tích quỹ đạo</li>
+    <li>wreckage->bãi mảnh vỡ</li>
+    <li>platform(p=2)->trạm không gian</li>
+    <li>platform->trạm quỹ đạo</li>
+    <li>platform(p=0.5)->cổng trời</li>
+    <li>platform(p=0.5)->bến tàu vũ trụ</li>
+    <li>platform(p=0.5)->cổng không gian</li>
+    <li>ruined->đổ nát</li>
+    <li>ruined->bị phá hủy</li>
+    <li>ruined->bị đánh đắm</li>
+    <li>ruined->thất lạc</li>
+    <li>ruined->bị tàn phá</li>
+    <li>PlaceOutlander(p=3)->[SylE][place_end]</li>
+    <li>PlaceOutlander->[SylE][SylE][place_end]</li>
+  </OpportunitySite_OrbitalWreck.questNameRules.rulesStrings>
+  <!-- EN: You have discovered -->
+  <OpportunitySite_OrbitalWreck.root.nodes.IsSet.elseNode.nodes.Set.value.slateRef>Bạn đã phát hiện ra</OpportunitySite_OrbitalWreck.root.nodes.IsSet.elseNode.nodes.Set.value.slateRef>
+  <!-- EN: Quest expired: [resolvedQuestName] -->
+  <OpportunitySite_OrbitalWreck.LetterLabelQuestExpired.slateRef>Nhiệm vụ đã hết hạn: [resolvedQuestName]</OpportunitySite_OrbitalWreck.LetterLabelQuestExpired.slateRef>
+  <!-- EN: Intercepted communications indicate the orbital wreck has been claimed by others. The quest [resolvedQuestName] has expired. -->
+  <OpportunitySite_OrbitalWreck.LetterTextQuestExpired.slateRef>Thông tin liên lạc chặn bắt được cho thấy người khác đã nhanh tay chiếm mất xác tàu quỹ đạo này. Nhiệm vụ [resolvedQuestName] đã hết hạn.</OpportunitySite_OrbitalWreck.LetterTextQuestExpired.slateRef>
+<!-- EN:
+    <li>questDescription->[discoveryMethod] the location of an orbital satellite. These satellites are unmanned and often incapable of supporting life. Satellites serve a wide variety of purposes, from power collection to weapons platforms.\n\nYou can scavenge valuable technology from the satellites but be warned, satellites are heavily guarded by ancient security systems.\n\nYou can travel to orbital locations using gravships, shuttles, or transport pods.</li>
+  -->
+  <OpportunitySite_Satellite.questDescriptionRules.rulesStrings>
+    <li>questDescription->[discoveryMethod] vị trí của một vệ tinh quỹ đạo. Những vệ tinh này không có người điều khiển và thường không có khả năng duy trì sự sống. Vệ tinh phục vụ rất nhiều mục đích khác nhau, từ thu thập năng lượng cho tới làm bệ vũ khí.\n\nBạn có thể thu lượm công nghệ quý giá từ các vệ tinh này nhưng hãy cảnh giác, các vệ tinh đều có những hệ thống an ninh cổ đại canh phòng nghiêm ngặt.\n\nBạn có thể di chuyển tới các địa điểm trên quỹ đạo bằng tàu phản trọng lực, tàu con thoi hoặc kén vận tải.</li>
+  </OpportunitySite_Satellite.questDescriptionRules.rulesStrings>
+  <!-- EN:
+    <li>questName->[PlaceOutlander] [platform]</li>
+    <li>questName->[platAdj] [platform]</li>
+    <li>platAdj(p=4)->orbital</li>
+    <li>platAdj->observation</li>
+    <li>platAdj->network</li>
+    <li>platAdj->imperial</li>
+    <li>platAdj->solar</li>
+    <li>platAdj->starlight</li>
+    <li>platAdj->nebula</li>
+    <li>platAdj->horizon</li>
+    <li>platAdj->eclipse</li>
+    <li>platAdj->zenith</li>
+    <li>platAdj->aurora</li>
+    <li>platAdj->corona</li>
+    <li>platAdj->nova</li>
+    <li>platAdj->eon</li>
+    <li>platAdj->solace</li>
+    <li>platAdj->lumina</li>
+    <li>platAdj->ion</li>
+    <li>platAdj->astralis</li>
+    <li>platAdj->echo</li>
+    <li>platform(p=4)->satellite</li>
+    <li>platform->relay</li>
+    <li>platform->ring</li>
+    <li>platform->satlink</li>
+    <li>platform->sentinel</li>
+    <li>platform->prime</li>
+    <li>platform->beacon</li>
+    <li>platform->bombarder</li>
+    <li>PlaceOutlander(p=3)->[SylE][place_end]</li>
+    <li>PlaceOutlander->[SylE][SylE][place_end]</li>
+  -->
+  <OpportunitySite_Satellite.questNameRules.rulesStrings>
+    <li>questName->[platform] [PlaceOutlander]</li>
+    <li>questName->[platform] [platAdj]</li>
+    <li>platAdj(p=4)->quỹ đạo</li>
+    <li>platAdj->quan sát</li>
+    <li>platAdj->mạng lưới</li>
+    <li>platAdj->đế chế</li>
+    <li>platAdj->năng lượng mặt trời</li>
+    <li>platAdj->Ánh Sao</li>
+    <li>platAdj->Tinh Vân</li>
+    <li>platAdj->Chân Trời</li>
+    <li>platAdj->Nhật Thực</li>
+    <li>platAdj->Thiên Đỉnh</li>
+    <li>platAdj->Cực Quang</li>
+    <li>platAdj->Nhật Hoa</li>
+    <li>platAdj->Tân Tinh</li>
+    <li>platAdj->Vĩnh Hằng</li>
+    <li>platAdj->An Yên</li>
+    <li>platAdj->Hào Quang</li>
+    <li>platAdj->Tia Ion</li>
+    <li>platAdj->Tinh Tú</li>
+    <li>platAdj->Tiếng Vọng</li>
+    <li>platform(p=4)->Vệ tinh</li>
+    <li>platform->Trạm tiếp sóng</li>
+    <li>platform->Vòng quỹ đạo</li>
+    <li>platform->Trạm liên kết vệ tinh</li>
+    <li>platform->Vệ tinh cảnh giới</li>
+    <li>platform->Vệ tinh chủ chốt</li>
+    <li>platform->Đèn hiệu</li>
+    <li>platform->Vệ tinh oanh tạc</li>
+    <li>PlaceOutlander(p=3)->[SylE][place_end]</li>
+    <li>PlaceOutlander->[SylE][SylE][place_end]</li>
+  </OpportunitySite_Satellite.questNameRules.rulesStrings>
+  <!-- EN: You have discovered -->
+  <OpportunitySite_Satellite.root.nodes.IsSet.elseNode.nodes.Set.value.slateRef>Bạn đã phát hiện ra</OpportunitySite_Satellite.root.nodes.IsSet.elseNode.nodes.Set.value.slateRef>
+  <!-- EN: Quest expired: [resolvedQuestName] -->
+  <OpportunitySite_Satellite.LetterLabelQuestExpired.slateRef>Nhiệm vụ đã hết hạn: [resolvedQuestName]</OpportunitySite_Satellite.LetterLabelQuestExpired.slateRef>
+  <!-- EN: Scanner readings indicate the satellite has boosted itself into a higher, unreachable orbit. The quest [resolvedQuestName] has expired. -->
+  <OpportunitySite_Satellite.LetterTextQuestExpired.slateRef>Thông số từ máy quét cho thấy vệ tinh đã tự đẩy mình lên một quỹ đạo cao hơn ngoài tầm tiếp cận. Nhiệm vụ [resolvedQuestName] đã hết hạn.</OpportunitySite_Satellite.LetterTextQuestExpired.slateRef>
+  
+</LanguageData>

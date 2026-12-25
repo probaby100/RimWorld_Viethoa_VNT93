@@ -1,0 +1,89 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+<!-- EN: create incident -->
+  <CreateIncident.label>tạo sự kiện</CreateIncident.label>
+  
+  <!-- EN: create quest -->
+  <CreateQuest.label>tạo nhiệm vụ</CreateQuest.label>
+  
+  <!-- EN: disable incident -->
+  <DisableIncident.label>tắt sự kiện</DisableIncident.label>
+  
+  <!-- EN: disable quest -->
+  <DisableQuest.label>tắt nhiệm vụ</DisableQuest.label>
+  
+  <!-- EN: forced health condition -->
+  <ForcedHediff.label>tình trạng sức khỏe bắt buộc</ForcedHediff.label>
+  
+  <!-- EN: forced trait -->
+  <ForcedTrait.label>nét tính cách bắt buộc</ForcedTrait.label>
+  
+  <!-- EN: planetkiller weapon incoming -->
+  <GameCondition_Planetkiller.label>vũ khí hủy diệt hành tinh đang tới</GameCondition_Planetkiller.label>
+  
+  <!-- EN: game start dialog -->
+  <GameStartDialog.label>hộp thoại mở đầu</GameStartDialog.label>
+  
+  <!-- EN: naked -->
+  <Naked.label>trần truồng</Naked.label>
+  
+  <!-- EN: no possessions -->
+  <NoPossessions.label>không có tài sản</NoPossessions.label>
+  
+  <!-- EN: characters explode on death -->
+  <OnPawnDeathExplode.label>nhân vật phát nổ khi chết</OnPawnDeathExplode.label>
+  
+  <!-- EN: allowed age range -->
+  <PawnFilter_Age.label>giới hạn độ tuổi cho phép</PawnFilter_Age.label>
+  
+  <!-- EN: permanent game condition -->
+  <PermanentGameCondition.label>điều kiện trò chơi vĩnh viễn</PermanentGameCondition.label>
+  
+  <!-- EN: planet layer type -->
+  <PlanetLayer.label>loại tầng hành tinh</PlanetLayer.label>
+  
+  <!-- EN: disallow building -->
+  <Rule_DisallowBuilding.label>cấm xây dựng</Rule_DisallowBuilding.label>
+  
+  <!-- EN: cannot hunt -->
+  <Rule_DisallowDesignator_Hunt.label>không thể săn bắn</Rule_DisallowDesignator_Hunt.label>
+  <!-- EN: Cannot hunt. -->
+  <Rule_DisallowDesignator_Hunt.description>Không thể săn bắn.</Rule_DisallowDesignator_Hunt.description>
+  
+  <!-- EN: cannot mine -->
+  <Rule_DisallowDesignator_Mine.label>không thể khai khoáng</Rule_DisallowDesignator_Mine.label>
+  <!-- EN: Cannot mine. -->
+  <Rule_DisallowDesignator_Mine.description>Không thể khai khoáng.</Rule_DisallowDesignator_Mine.description>
+  
+  <!-- EN: cannot tame -->
+  <Rule_DisallowDesignator_Tame.label>không thể thuần hóa</Rule_DisallowDesignator_Tame.label>
+  <!-- EN: Cannot tame animals. -->
+  <Rule_DisallowDesignator_Tame.description>Không thể thuần hóa động vật.</Rule_DisallowDesignator_Tame.description>
+  
+  <!-- EN: cannot sow -->
+  <Rule_DisallowDesignator_ZoneAdd_Growing.label>không thể gieo trồng</Rule_DisallowDesignator_ZoneAdd_Growing.label>
+  <!-- EN: Cannot sow plants on the ground. -->
+  <Rule_DisallowDesignator_ZoneAdd_Growing.description>Không thể gieo trồng cây trên mặt đất.</Rule_DisallowDesignator_ZoneAdd_Growing.description>
+  
+  <!-- EN: scattered randomly -->
+  <ScatterThingsAnywhere.label>rải rác ngẫu nhiên</ScatterThingsAnywhere.label>
+  
+  <!-- EN: start near -->
+  <ScatterThingsNearPlayerStart.label>gần điểm khởi đầu</ScatterThingsNearPlayerStart.label>
+  
+  <!-- EN: set need level -->
+  <SetNeedLevel.label>đặt mức nhu cầu</SetNeedLevel.label>
+  
+  <!-- EN: start with animal(s) -->
+  <StartingAnimal.label>khởi đầu với động vật</StartingAnimal.label>
+  
+  <!-- EN: start with research -->
+  <StartingResearch.label>khởi đầu với nghiên cứu</StartingResearch.label>
+  
+  <!-- EN: start with -->
+  <StartingThing_Defined.label>khởi đầu với</StartingThing_Defined.label>
+  
+  <!-- EN: stat multiplier -->
+  <StatFactor.label>hệ số nhân chỉ số</StatFactor.label>
+  
+</LanguageData>

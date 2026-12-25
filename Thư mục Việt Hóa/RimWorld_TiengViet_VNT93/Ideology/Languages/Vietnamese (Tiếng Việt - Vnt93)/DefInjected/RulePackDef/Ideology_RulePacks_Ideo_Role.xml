@@ -1,0 +1,299 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+<!-- EN:
+    <li>r_roleName->creaturizer</li>
+    <li>r_roleName->animalor</li>
+    <li>firstPart->fur</li>
+    <li>firstPart->paw</li>
+    <li>firstPart->hoof</li>
+    <li>firstPart->tail</li>
+    <li>firstPart->whisker</li>
+    <li>firstPart->fang</li>
+    <li>firstPart->feral</li>
+    <li>firstPart->snout</li>
+    <li>secondPart(p=4)->kin</li>
+    <li>secondPart(p=4)->touch</li>
+  -->
+  <NamerRoleAnimalsSpecialist.rulePack.rulesStrings>
+    <li>r_roleName->nhà thuần thú</li>
+    <li>r_roleName->huấn thú sư</li>
+    <li>firstPart->lông thú</li>
+    <li>firstPart->móng vuốt</li>
+    <li>firstPart->móng guốc</li>
+    <li>firstPart->động vật</li>
+    <li>firstPart->thú râu</li>
+    <li>firstPart->răng nanh</li>
+    <li>firstPart->hoang dã</li>
+    <li>firstPart->dã thú</li>
+    <li>secondPart(p=4)->huyết mạch</li>
+    <li>secondPart(p=4)->bàn tay</li>
+  </NamerRoleAnimalsSpecialist.rulePack.rulesStrings>
+  
+  <!-- EN:
+    <li>r_roleName->berserker</li>
+    <li>firstPart->slash</li>
+    <li>firstPart->fist</li>
+    <li>firstPart->bruise</li>
+    <li>firstPart->blade</li>
+    <li>firstPart->brawl</li>
+    <li>firstPart->knuckle</li>
+    <li>firstPart->spear</li>
+    <li>firstPart->sword</li>
+    <li>firstPart->club</li>
+    <li>firstPart->edge</li>
+    <li>firstPart->cut</li>
+    <li>firstPart->smash</li>
+    <li>firstPart->crush</li>
+  -->
+  <NamerRoleBrawler.rulePack.rulesStrings>
+    <li>r_roleName->cuồng chiến sĩ</li>
+    <li>firstPart->đao trảm</li>
+    <li>firstPart->nắm đấm</li>
+    <li>firstPart->bạo lực</li>
+    <li>firstPart->lưỡi đao</li>
+    <li>firstPart->cận chiến</li>
+    <li>firstPart->quyền cước</li>
+    <li>firstPart->ngọn giáo</li>
+    <li>firstPart->thanh kiếm</li>
+    <li>firstPart->chùy chiến</li>
+    <li>firstPart->lưỡi bén</li>
+    <li>firstPart->nhát chém</li>
+    <li>firstPart->cú giáng</li>
+    <li>firstPart->đòn phá</li>
+  </NamerRoleBrawler.rulePack.rulesStrings>
+  
+  <!-- EN:
+    <li>firstPart->health</li>
+    <li>firstPart->heal</li>
+    <li>firstPart->heart</li>
+    <li>firstPart->medi</li>
+    <li>firstPart->scalpel</li>
+    <li>firstPart->sanito</li>
+    <li>firstPart->surgo</li>
+    <li>firstPart->clinic</li>
+  -->
+  <NamerRoleMedicalSpecialist.rulePack.rulesStrings>
+    <li>firstPart->y tế</li>
+    <li>firstPart->chữa lành</li>
+    <li>firstPart->nhịp tim</li>
+    <li>firstPart->y học</li>
+    <li>firstPart->dao mổ</li>
+    <li>firstPart->cứu chữa</li>
+    <li>firstPart->phẫu thuật</li>
+    <li>firstPart->bệnh xá</li>
+  </NamerRoleMedicalSpecialist.rulePack.rulesStrings>
+<!-- EN:
+    <li>r_roleName->spelunker</li>
+    <li>firstPart->mine</li>
+    <li>firstPart->deep</li>
+    <li>firstPart->depth</li>
+    <li>firstPart->rock</li>
+    <li>firstPart->cave</li>
+    <li>firstPart->pick</li>
+    <li>firstPart->drill</li>
+    <li>firstPart->under</li>
+    <li>firstPart->stone</li>
+    <li>firstPart->hill</li>
+    <li>firstPart->hole</li>
+    <li>firstPart->tunnel</li>
+    <li>firstPart->crack</li>
+  -->
+  <NamerRoleMiner.rulePack.rulesStrings>
+    <li>r_roleName->chuyên gia hang động</li>
+    <li>firstPart->hầm mỏ</li>
+    <li>firstPart->thâm sâu</li>
+    <li>firstPart->lòng đất</li>
+    <li>firstPart->đá tảng</li>
+    <li>firstPart->hang động</li>
+    <li>firstPart->cuốc chim</li>
+    <li>firstPart->mũi khoan</li>
+    <li>firstPart->dưới đất</li>
+    <li>firstPart->đá núi</li>
+    <li>firstPart->đồi núi</li>
+    <li>firstPart->hố sâu</li>
+    <li>firstPart->địa đạo</li>
+    <li>firstPart->khe nứt</li>
+  </NamerRoleMiner.rulePack.rulesStrings>
+  
+  <!-- EN:
+    <li>r_roleName(p=4)->[memeMoralist]</li>
+    <li>r_roleName(p=2)->[memeAdjective] [memeMoralist]</li>
+    <li>r_roleName->[memeMoralist] of [chosenTheme]</li>
+    <li>r_roleName->[memeMoralist] of [keyDeity]</li>
+    <li>r_roleName->[memeMoralist] of [memeConcept]</li>
+    <li>r_roleName->[memeMoralist] of [chosenIdeoName]</li>
+    <li>r_roleName->[chosenAdjective] [memeMoralist]</li>
+    <li>r_roleName->[keyDeity]'s [memeMoralist]</li>
+  -->
+  <NamerRoleMoralist.rulePack.rulesStrings>
+    <li>r_roleName(p=4)->[memeMoralist]</li>
+    <li>r_roleName(p=2)->[memeMoralist] [memeAdjective]</li>
+    <li>r_roleName->[memeMoralist] của [chosenTheme]</li>
+    <li>r_roleName->[memeMoralist] thờ [keyDeity]</li>
+    <li>r_roleName->[memeMoralist] của [memeConcept]</li>
+    <li>r_roleName->[memeMoralist] của [chosenIdeoName]</li>
+    <li>r_roleName->[memeMoralist] [chosenAdjective]</li>
+    <li>r_roleName->[memeMoralist] của [keyDeity]</li>
+  </NamerRoleMoralist.rulePack.rulesStrings>
+  
+  <!-- EN:
+    <li>r_roleName->manufactor</li>
+    <li>r_roleName->handyman</li>
+    <li>r_roleName->maker</li>
+    <li>firstPart->make</li>
+    <li>firstPart->craft</li>
+    <li>firstPart->build</li>
+    <li>firstPart->manu</li>
+    <li>firstPart->make</li>
+  -->
+  <NamerRoleProductionSpecialist.rulePack.rulesStrings>
+    <li>r_roleName->nhà chế tạo</li>
+    <li>r_roleName->thợ khéo tay</li>
+    <li>r_roleName->thợ thủ công</li>
+    <li>firstPart->chế tác</li>
+    <li>firstPart->thủ công</li>
+    <li>firstPart->xây dựng</li>
+    <li>firstPart->sản xuất</li>
+    <li>firstPart->tạo tác</li>
+  </NamerRoleProductionSpecialist.rulePack.rulesStrings>
+  
+  <!-- EN:
+    <li>r_roleName->highmind</li>
+    <li>r_roleName->cogitor</li>
+    <li>r_roleName->thinker</li>
+    <li>r_roleName->learner</li>
+    <li>firstPart->mind</li>
+    <li>firstPart->thought</li>
+    <li>firstPart->focus</li>
+    <li>firstPart->neuro</li>
+    <li>firstPart->cogito</li>
+    <li>firstPart->idea</li>
+  -->
+  <NamerRoleResearcher.rulePack.rulesStrings>
+    <li>r_roleName->bậc trí giả</li>
+    <li>r_roleName->nhà tư tưởng</li>
+    <li>r_roleName->người suy tưởng</li>
+    <li>r_roleName->học giả</li>
+    <li>firstPart->trí tuệ</li>
+    <li>firstPart->tư duy</li>
+    <li>firstPart->tập trung</li>
+    <li>firstPart->thần kinh</li>
+    <li>firstPart->triết học</li>
+    <li>firstPart->sáng kiến</li>
+  </NamerRoleResearcher.rulePack.rulesStrings>
+<!-- EN:
+    <li>firstPart->gun</li>
+    <li>firstPart->shot</li>
+    <li>firstPart->trigger</li>
+    <li>firstPart->bullet</li>
+    <li>firstPart->shell</li>
+    <li>firstPart->aim</li>
+    <li>firstPart->snipe</li>
+    <li>firstPart->point</li>
+    <li>firstPart->shoot</li>
+    <li>secondPart(p=4)->slinger</li>
+  -->
+  <NamerRoleShooter.rulePack.rulesStrings>
+    <li>firstPart->súng đạn</li>
+    <li>firstPart->phát bắn</li>
+    <li>firstPart->cò súng</li>
+    <li>firstPart->viên đạn</li>
+    <li>firstPart->đầu đạn</li>
+    <li>firstPart->đường ngắm</li>
+    <li>firstPart->bắn tỉa</li>
+    <li>firstPart->mục tiêu</li>
+    <li>firstPart->xạ kích</li>
+    <li>secondPart(p=4)->xạ thủ</li>
+  </NamerRoleShooter.rulePack.rulesStrings>
+  
+  <!-- EN:
+    <li>r_roleName->fertilizer</li>
+    <li>firstPart->leaf</li>
+    <li>firstPart->plant</li>
+    <li>firstPart->green</li>
+    <li>firstPart->sprout</li>
+    <li>firstPart->garden</li>
+    <li>firstPart->flora</li>
+    <li>firstPart->herb</li>
+    <li>firstPart->crop</li>
+    <li>firstPart->farm</li>
+    <li>firstPart->land</li>
+    <li>firstPart->dirt</li>
+    <li>firstPart->seed</li>
+    <li>firstPart->soil</li>
+    <li>firstPart->root</li>
+  -->
+  <NamerRoleSower.rulePack.rulesStrings>
+    <li>r_roleName->người ươm mầm</li>
+    <li>firstPart->lá xanh</li>
+    <li>firstPart->cây trồng</li>
+    <li>firstPart->màu xanh</li>
+    <li>firstPart->mầm non</li>
+    <li>firstPart->vườn tược</li>
+    <li>firstPart->thảo mộc</li>
+    <li>firstPart->dược thảo</li>
+    <li>firstPart->mùa màng</li>
+    <li>firstPart->nông trại</li>
+    <li>firstPart->đồng ruộng</li>
+    <li>firstPart->đất đai</li>
+    <li>firstPart->hạt giống</li>
+    <li>firstPart->đất trồng</li>
+    <li>firstPart->gốc rễ</li>
+  </NamerRoleSower.rulePack.rulesStrings>
+  
+  <!-- EN:
+    <li>r_roleName(p=7)->[firstPart][secondPart]</li>
+    <li>secondPart->master</li>
+    <li>secondPart->crat</li>
+    <li>secondPart->flame</li>
+    <li>secondPart->mind</li>
+    <li>secondPart->head</li>
+    <li>secondPart->eye</li>
+    <li>secondPart->hand</li>
+    <li>secondPart->func</li>
+    <li>secondPart->brain</li>
+    <li>secondPart->holder</li>
+    <li>secondPart->bringer</li>
+    <li>secondPart->talker</li>
+    <li>secondPart->speaker</li>
+    <li>secondPart->knower</li>
+    <li>secondPart->lover</li>
+    <li>secondPart->user</li>
+    <li>secondPart->one</li>
+    <li>secondPart->pert</li>
+    <li>secondPart->itor</li>
+    <li>secondPart->inor</li>
+    <li>secondPart->alor</li>
+    <li>secondPart->or</li>
+    <li>secondPart->izer</li>
+    <li>secondPart->iner</li>
+  -->
+  <NamerRoleSpecialistUtility.rulePack.rulesStrings>
+    <li>r_roleName(p=7)->[secondPart] [firstPart]</li>
+    <li>secondPart->bậc thầy</li>
+    <li>secondPart->chủ sự</li>
+    <li>secondPart->ngọn lửa</li>
+    <li>secondPart->tâm trí</li>
+    <li>secondPart->người dẫn đầu</li>
+    <li>secondPart->con mắt</li>
+    <li>secondPart->bàn tay</li>
+    <li>secondPart->chuyên viên</li>
+    <li>secondPart->bộ óc</li>
+    <li>secondPart->người giữ</li>
+    <li>secondPart->sứ giả</li>
+    <li>secondPart->diễn giả</li>
+    <li>secondPart->người phát ngôn</li>
+    <li>secondPart->người am hiểu</li>
+    <li>secondPart->người say mê</li>
+    <li>secondPart->người vận dụng</li>
+    <li>secondPart->bậc kỳ tài</li>
+    <li>secondPart->chuyên gia</li>
+    <li>secondPart->nhà thông thái</li>
+    <li>secondPart->người bảo hộ</li>
+    <li>secondPart->bậc hiền giả</li>
+    <li>secondPart->nghệ nhân</li>
+    <li>secondPart->bậc tinh thông</li>
+    <li>secondPart->cao thủ</li>
+  </NamerRoleSpecialistUtility.rulePack.rulesStrings>
+  
+</LanguageData>

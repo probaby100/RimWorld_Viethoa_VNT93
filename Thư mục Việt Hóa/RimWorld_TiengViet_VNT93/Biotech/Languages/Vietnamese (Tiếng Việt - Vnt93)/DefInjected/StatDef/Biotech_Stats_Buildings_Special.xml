@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+<!-- EN: work speed factor -->
+  <AssemblySpeedFactor.label>hệ số tốc độ làm việc</AssemblySpeedFactor.label>
+  <!-- EN: The speed at which people assemble genes here is multiplied by this value. -->
+  <AssemblySpeedFactor.description>Tốc độ lắp ghép gen tại đây của mọi người sẽ được nhân với giá trị này.</AssemblySpeedFactor.description>
+  <!-- EN: Room cleanliness -->
+  <AssemblySpeedFactor.parts.Room_cleanliness.customLabel>Độ sạch sẽ phòng</AssemblySpeedFactor.parts.Room_cleanliness.customLabel>
+  
+  <!-- EN: baby play power -->
+  <BabyPlayGainFactor.label>hiệu quả vui chơi cho trẻ sơ sinh</BabyPlayGainFactor.label>
+  <!-- EN: How effectively this object can be used to fulfill a baby's need for play. -->
+  <BabyPlayGainFactor.description>Mức độ hiệu quả khi dùng vật phẩm này để đáp ứng nhu cầu vui chơi của trẻ sơ sinh.</BabyPlayGainFactor.description>
+  
+  <!-- EN: birth quality offset -->
+  <BirthRitualQualityOffset.label>chỉ số cộng thêm chất lượng ca sinh</BirthRitualQualityOffset.label>
+  <!-- EN: This alters the quality of a birth when this is used as a birth place. Birth quality affects the chance of the baby being born healthy. -->
+  <BirthRitualQualityOffset.description>Chỉ số này làm thay đổi chất lượng ca sinh khi được dùng làm nơi sinh nở. Chất lượng ca sinh ảnh hưởng đến khả năng em bé chào đời khỏe mạnh.</BirthRitualQualityOffset.description>
+  
+  <!-- EN: genetic complexity increase -->
+  <GeneticComplexityIncrease.label>mức tăng độ phức tạp di truyền</GeneticComplexityIncrease.label>
+  <!-- EN: When placed near a gene assembler, this building increases the maximum genetic complexity that can be assembled at once. -->
+  <GeneticComplexityIncrease.description>Khi đặt gần máy lắp ghép gen, công trình này làm tăng độ phức tạp di truyền tối đa có thể lắp ghép cùng lúc.</GeneticComplexityIncrease.description>
+  
+</LanguageData>

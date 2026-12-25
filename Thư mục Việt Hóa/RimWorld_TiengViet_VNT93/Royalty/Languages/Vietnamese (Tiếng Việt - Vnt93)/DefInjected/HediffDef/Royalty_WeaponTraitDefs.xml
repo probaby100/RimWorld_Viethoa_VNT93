@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+<!-- EN: psychic hunger -->
+  <HungerMaker.label>cơn đói tâm linh</HungerMaker.label>
+  <!-- EN: Hunger is increased by the psychic influence of a bonded weapon. -->
+  <HungerMaker.description>Cơn đói tăng lên do ảnh hưởng tâm linh từ một vũ khí đã kết nối.</HungerMaker.description>
+  
+  <!-- EN: assisted neural cooling -->
+  <NeuralHeatRecoveryGain.label>hỗ trợ tản nhiệt thần kinh</NeuralHeatRecoveryGain.label>
+  <!-- EN: Neural heat dissipation is improved by the psychic influence of a bonded weapon. -->
+  <NeuralHeatRecoveryGain.description>Tốc độ tiêu tán nhiệt thần kinh được cải thiện nhờ ảnh hưởng tâm linh từ một vũ khí đã kết nối.</NeuralHeatRecoveryGain.description>
+  
+  <!-- EN: psychic painlessness -->
+  <NoPain.label>triệt tiêu đau tâm linh</NoPain.label>
+  <!-- EN: Pain is disabled by the psychic influence of a wielded weapon. -->
+  <NoPain.description>Cảm giác đau bị vô hiệu hóa do ảnh hưởng tâm linh từ một vũ khí đang cầm.</NoPain.description>
+  
+  <!-- EN: psychic speed -->
+  <SpeedBoost.label>tăng tốc tâm linh</SpeedBoost.label>
+  <!-- EN: Movement is sped up by the psychic influence of a wielded weapon. -->
+  <SpeedBoost.description>Tốc độ di chuyển được đẩy nhanh nhờ ảnh hưởng tâm linh từ một vũ khí đang cầm.</SpeedBoost.description>
+  
+</LanguageData>

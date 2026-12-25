@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+<!-- EN: ancient light -->
+  <AncientEmergencyLight_Blue.label>đèn cổ đại ánh xanh</AncientEmergencyLight_Blue.label>
+  <!-- EN: An ancient light containing a long-lasting battery. -->
+  <AncientEmergencyLight_Blue.description>Một chiếc đèn cổ đại có chứa pin dùng lâu dài.</AncientEmergencyLight_Blue.description>
+
+  <!-- EN: mechanoid light -->
+  <AncientEmergencyLight_Green.label>đèn cơ giới</AncientEmergencyLight_Green.label>
+  <!-- EN: A light used in mechanoid facilities. The green hue is optimal for mechanoid optical arrays. -->
+  <AncientEmergencyLight_Green.description>Một chiếc đèn được sử dụng trong các cơ sở của cơ giới. Sắc xanh lục là tối ưu nhất cho hệ thống quang học của cơ giới.</AncientEmergencyLight_Green.description>
+
+  <!-- EN: ancient emergency light -->
+  <AncientEmergencyLight_Red.label>đèn khẩn cấp cổ đại</AncientEmergencyLight_Red.label>
+  <!-- EN: An ancient light containing a long-lasting battery. -->
+  <AncientEmergencyLight_Red.description>Một chiếc đèn cổ đại có chứa pin dùng lâu dài.</AncientEmergencyLight_Red.description>
+
+  <!-- EN: ancient heat vent -->
+  <AncientHeatVent.label>lỗ thông nhiệt cổ đại</AncientHeatVent.label>
+  <!-- EN: A massive duct that drops endlessly into the ground. It will regularly vent heat from an underground megastructure, dramatically raising the temperature of the surrounding area. -->
+  <AncientHeatVent.description>Một đường ống khổng lồ đâm sâu vô tận xuống lòng đất. Nó sẽ định kỳ xả nhiệt từ một siêu công trình ngầm, làm tăng mạnh nhiệt độ của khu vực xung quanh.</AncientHeatVent.description>
+
+  <!-- EN: ancient smoke vent -->
+  <AncientSmokeVent.label>lỗ thông khói cổ đại</AncientSmokeVent.label>
+  <!-- EN: The exhaust vent of some long forgotten underground megastructure. It periodically vents a large amount of smoke, blocking the sun for days at a time. -->
+  <AncientSmokeVent.description>Lỗ thoát khí của một siêu công trình ngầm nào đó đã bị lãng quên từ lâu. Nó định kỳ phun ra một lượng khói lớn, che khuất mặt trời suốt nhiều ngày liền.</AncientSmokeVent.description>
+
+  <!-- EN: ancient toxic vent -->
+  <AncientToxVent.label>lỗ thông khí độc cổ đại</AncientToxVent.label>
+  <!-- EN: A massive duct that vents toxic fumes from an underground megastructure. It will regularly cause toxic fallout in the area. -->
+  <AncientToxVent.description>Một đường ống khổng lồ xả khí độc từ một siêu công trình ngầm. Nó sẽ định kỳ gây ra bụi phóng xạ độc trong khu vực.</AncientToxVent.description>
+
+  <!-- EN: burrow wall -->
+  <BurrowWall.label>vách hang</BurrowWall.label>
+  <!-- EN: A compact mix of dirt, rock, and insect secretion. -->
+  <BurrowWall.description>Một hỗn hợp nén chặt từ đất, đá và chất tiết của côn trùng.</BurrowWall.description>
+
+  <!-- EN: sulfur spout -->
+  <GeothermalVent.label>cột phun lưu huỳnh</GeothermalVent.label>
+  <!-- EN: A naturally-occurring break in the ground from which volcanic gases escape. These vents bring nutrients to the surface from deep underground. Collectively, the fumes they spew are enough to block out the sun. -->
+  <GeothermalVent.description>Một vết nứt tự nhiên trên mặt đất nơi các loại khí núi lửa thoát ra. Những miệng phun này mang dưỡng chất từ sâu dưới lòng đất lên bề mặt. Tính tổng thể, lượng khói khí mà chúng phun ra đủ để che khuất ánh mặt trời.</GeothermalVent.description>
+
+  <!-- EN: cave entrance -->
+  <InsectLairEntrance.label>cửa hang</InsectLairEntrance.label>
+  <!-- EN: The entrance to a cave network. It is possible to climb down into the caves below. -->
+  <InsectLairEntrance.description>Lối vào của một mạng lưới hang động. Có thể trèo xuống các hang động bên dưới.</InsectLairEntrance.description>
+  <!-- EN: Cannot collapse -->
+  <InsectLairEntrance.comps.CompSealable.cannotSealLabel>Không thể đánh sập</InsectLairEntrance.comps.CompSealable.cannotSealLabel>
+  <!-- EN: Collapsing the cave entrance is permanent. Anything or anyone left below will be lost forever.{0}\n\nAre you sure you want to continue? -->
+  <InsectLairEntrance.comps.CompSealable.confirmSealText>Việc đánh sập cửa hang là vĩnh viễn. Bất kỳ vật gì hoặc ai bị bỏ lại bên dưới sẽ mất tích mãi mãi.{0}\n\nBạn có chắc chắn muốn tiếp tục không?</InsectLairEntrance.comps.CompSealable.confirmSealText>
+  <!-- EN: Choose a colonist to permanently collapse the entrance. Anything or anyone left below will be lost forever. -->
+  <InsectLairEntrance.comps.CompSealable.sealCommandDesc>Chọn một dân thuộc địa để đánh sập cửa hang vĩnh viễn. Bất kỳ vật gì hoặc ai bị bỏ lại bên dưới sẽ mất tích mãi mãi.</InsectLairEntrance.comps.CompSealable.sealCommandDesc>
+  <!-- EN: Collapse cave entrance -->
+  <InsectLairEntrance.comps.CompSealable.sealCommandLabel>Đánh sập cửa hang</InsectLairEntrance.comps.CompSealable.sealCommandLabel>
+
+  <!-- EN: life support unit -->
+  <LifeSupportUnit.label>thiết bị duy trì sự sống</LifeSupportUnit.label>
+  <!-- EN: A unit connected to the orbital platform's larger life support network. It keeps rooms heated and pressurized. -->
+  <LifeSupportUnit.description>Một thiết bị kết nối với mạng lưới duy trì sự sống quy mô lớn hơn của trạm quỹ đạo. Nó giữ cho các phòng luôn được sưởi ấm và duy trì áp suất.</LifeSupportUnit.description>
+
+  <!-- EN: obsidian -->
+  <MineableObsidian.label>hắc diện thạch</MineableObsidian.label>
+  <!-- EN: Volcanic rock formed by rapidly cooling lava. It can be mined for obsidian glass. -->
+  <MineableObsidian.description>Đá núi lửa được hình thành do dung nham nguội đi nhanh chóng. Có thể khai thác nó để thu thủy tinh hắc diện thạch.</MineableObsidian.description>
+  
+</LanguageData>

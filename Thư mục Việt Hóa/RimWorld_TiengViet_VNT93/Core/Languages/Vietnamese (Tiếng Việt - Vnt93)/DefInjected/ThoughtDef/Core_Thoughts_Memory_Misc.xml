@@ -1,0 +1,235 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+<!-- EN: ate without table -->
+  <AteWithoutTable.stages.ate_without_table.label>ăn uống không có bàn</AteWithoutTable.stages.ate_without_table.label>
+  <!-- EN: I had to eat a meal off the ground. Can't we get a table around here? -->
+  <AteWithoutTable.stages.ate_without_table.description>Tôi đành phải ngồi ăn bữa cơm ngay dưới đất. Quanh đây chúng ta không kiếm nổi một cái bàn sao?</AteWithoutTable.stages.ate_without_table.description>
+  
+  <!-- EN: bonded animal {0} banished -->
+  <BondedAnimalBanished.stages.bonded_animal_banished.label>vật nuôi gắn bó {0} bị lưu đày</BondedAnimalBanished.stages.bonded_animal_banished.label>
+  <!-- EN: My bonded animal was banished! -->
+  <BondedAnimalBanished.stages.bonded_animal_banished.description>Vật nuôi gắn bó của tôi đã bị đuổi đi rồi!</BondedAnimalBanished.stages.bonded_animal_banished.description>
+  
+  <!-- EN: I butchered humanlike -->
+  <ButcheredHumanlikeCorpse.stages.I_butchered_humanlike.label>tôi đã xẻ thịt giống người</ButcheredHumanlikeCorpse.stages.I_butchered_humanlike.label>
+  <!-- EN: I butchered someone up like an animal. -->
+  <ButcheredHumanlikeCorpse.stages.I_butchered_humanlike.description>Tôi đã mổ xẻ một con người chẳng khác nào loài thú vật.</ButcheredHumanlikeCorpse.stages.I_butchered_humanlike.description>
+  
+  <!-- EN: butchered humanlike corpse -->
+  <ButcheredHumanlikeCorpseOpinion.stages.butchered_humanlike_corpse.label>đã xẻ thịt xác giống người</ButcheredHumanlikeCorpseOpinion.stages.butchered_humanlike_corpse.label>
+  
+  <!-- EN: catharsis -->
+  <Catharsis.stages.catharsis.label>giải tỏa tâm lý</Catharsis.stages.catharsis.label>
+  <!-- EN: It felt good to finally unbottle my feelings. -->
+  <Catharsis.stages.catharsis.description>Cuối cùng cũng trút bỏ được những cảm xúc dồn nén thật dễ chịu.</Catharsis.stages.catharsis.description>
+  
+  <!-- EN: colonist banished -->
+  <ColonistBanished.stages.colonist_banished.label>dân thuộc địa bị lưu đày</ColonistBanished.stages.colonist_banished.label>
+  <!-- EN: We just banished someone. I hope they make it, but I'm worried. -->
+  <ColonistBanished.stages.colonist_banished.description>Chúng ta vừa đuổi một người đi. Tôi hy vọng họ vẫn xoay xở được, nhưng tôi thấy thật lo lắng.</ColonistBanished.stages.colonist_banished.description>
+  
+  <!-- EN: colonist banished to death -->
+  <ColonistBanishedToDie.stages.colonist_banished_to_death.label>dân thuộc địa bị lưu đày vào chỗ chết</ColonistBanishedToDie.stages.colonist_banished_to_death.label>
+  <!-- EN: We banished someone in such a way that there's almost no way they'll survive. -->
+  <ColonistBanishedToDie.stages.colonist_banished_to_death.description>Chúng ta đã đuổi một người đi theo cách mà họ gần như chẳng có cơ hội sống sót nào.</ColonistBanishedToDie.stages.colonist_banished_to_death.description>
+  
+  <!-- EN: Colonist prisoner escaped -->
+  <ColonyPrisonerEscaped.stages.Colonist_prisoner_escaped.label>Tù nhân là dân thuộc địa bỏ trốn</ColonyPrisonerEscaped.stages.Colonist_prisoner_escaped.label>
+  <!-- EN: Can't we keep control of our own people? I feel like anything could happen to me here. -->
+  <ColonyPrisonerEscaped.stages.Colonist_prisoner_escaped.description>Chẳng lẽ chúng ta không thể kiểm soát nổi người của chính mình sao? Tôi cảm thấy ở đây chuyện gì cũng có thể xảy ra với mình.</ColonyPrisonerEscaped.stages.Colonist_prisoner_escaped.description>
+  
+  <!-- EN: defeated hostile leader {0} -->
+  <DefeatedHostileFactionLeader.stages.defeated_hostile_leader.label>đã đánh bại thủ lĩnh thù địch {0}</DefeatedHostileFactionLeader.stages.defeated_hostile_leader.label>
+  <!-- EN: They were leading efforts to destroy us, and I took them down! -->
+  <DefeatedHostileFactionLeader.stages.defeated_hostile_leader.description>Kẻ đó đã dẫn dắt nỗ lực tiêu diệt chúng ta, và chính tôi đã hạ gục hắn!</DefeatedHostileFactionLeader.stages.defeated_hostile_leader.description>
+  
+  <!-- EN: defeated hostile leader -->
+  <DefeatedHostileFactionLeaderOpinion.stages.defeated_hostile_leader.label>đã đánh bại thủ lĩnh thù địch</DefeatedHostileFactionLeaderOpinion.stages.defeated_hostile_leader.label>
+  
+  <!-- EN: defeated insect hive -->
+  <DefeatedInsectHive.stages.defeated_insect_hive.label>đã tiêu diệt tổ côn trùng</DefeatedInsectHive.stages.defeated_insect_hive.label>
+  <!-- EN: The only good bug is a dead bug! -->
+  <DefeatedInsectHive.stages.defeated_insect_hive.description>Con bọ ngoan duy nhất là con bọ đã nằm xuống!</DefeatedInsectHive.stages.defeated_insect_hive.description>
+  
+  <!-- EN: defeated mech cluster -->
+  <DefeatedMechCluster.stages.defeated_mech_cluster.label>đã tiêu diệt cụm cơ giới</DefeatedMechCluster.stages.defeated_mech_cluster.label>
+  <!-- EN: Blood beats metal, you damn machines! -->
+  <DefeatedMechCluster.stages.defeated_mech_cluster.description>Máu thịt thắng kim loại, lũ máy móc khốn kiếp!</DefeatedMechCluster.stages.defeated_mech_cluster.description>
+  
+  <!-- EN: denied joining -->
+  <DeniedJoining.stages.denied_joining.label>từ chối cho gia nhập</DeniedJoining.stages.denied_joining.label>
+  <!-- EN: We just denied someone's request to join us. I hope they make it. -->
+  <DeniedJoining.stages.denied_joining.description>Chúng ta vừa từ chối lời đề nghị gia nhập của ai đó. Tôi hy vọng họ vẫn vượt qua được.</DeniedJoining.stages.denied_joining.description>
+  
+  <!-- EN: failed to rescue {0} -->
+  <FailedToRescueRelative.stages.failed_to_rescue.label>không thể giải cứu {0}</FailedToRescueRelative.stages.failed_to_rescue.label>
+  <!-- EN: We had a chance to rescue my relative, and failed. I could have helped! -->
+  <FailedToRescueRelative.stages.failed_to_rescue.description>Chúng ta đã có cơ hội giải cứu người thân của tôi, nhưng lại thất bại. Lẽ ra tôi đã có thể giúp sức!</FailedToRescueRelative.stages.failed_to_rescue.description>
+  
+  <!-- EN: freed from slavery -->
+  <FreedFromSlavery.stages.freed_from_slavery.label>được giải phóng khỏi kiếp nô lệ</FreedFromSlavery.stages.freed_from_slavery.label>
+  <!-- EN: I have been freed from slavery. I'm so thankful! -->
+  <FreedFromSlavery.stages.freed_from_slavery.description>Tôi đã được trả tự do khỏi kiếp nô lệ. Tôi vô cùng biết ơn!</FreedFromSlavery.stages.freed_from_slavery.description>
+  
+  <!-- EN: bloodlust organ harvested -->
+  <HarvestedOrgan_Bloodlust.stages.bloodlust_organ_harvested.label>thu hoạch nội tạng đầy phấn khích</HarvestedOrgan_Bloodlust.stages.bloodlust_organ_harvested.label>
+  <!-- EN: Extracting the flesh from their bodies is so bloody and satisfying. -->
+  <HarvestedOrgan_Bloodlust.stages.bloodlust_organ_harvested.description>Việc mổ lấy da thịt khỏi cơ thể bọn chúng thật đẫm máu và đầy thỏa mãn.</HarvestedOrgan_Bloodlust.stages.bloodlust_organ_harvested.description>
+  
+  <!-- EN: killed someone -->
+  <KilledHumanlikeBloodlust.stages.killed_someone.label>đã giết người</KilledHumanlikeBloodlust.stages.killed_someone.label>
+  <!-- EN: I killed someone! What a rush! -->
+  <KilledHumanlikeBloodlust.stages.killed_someone.description>Tôi đã giết một người! Cảm giác thật phấn khích!</KilledHumanlikeBloodlust.stages.killed_someone.description>
+  
+  <!-- EN: buried in sarcophagus -->
+  <KnowBuriedInSarcophagus.stages.buried_in_sarcophagus.label>được an táng trong quan tài chạm khắc</KnowBuriedInSarcophagus.stages.buried_in_sarcophagus.label>
+  <!-- EN: This colony buried someone in an ornamented sarcophagus. May their soul rest in peace. -->
+  <KnowBuriedInSarcophagus.stages.buried_in_sarcophagus.description>Khu thuộc địa này đã an táng một người trong chiếc quan tài chạm khắc trang trọng. Cầu mong linh hồn họ được yên nghỉ.</KnowBuriedInSarcophagus.stages.buried_in_sarcophagus.description>
+  
+  <!-- EN: we butchered humanlike -->
+  <KnowButcheredHumanlikeCorpse.stages.we_butchered_humanlike.label>chúng ta đã xẻ thịt giống người</KnowButcheredHumanlikeCorpse.stages.we_butchered_humanlike.label>
+  <!-- EN: We butchered someone up like an animal. -->
+  <KnowButcheredHumanlikeCorpse.stages.we_butchered_humanlike.description>Chúng ta đã mổ xẻ một con người chẳng khác nào loài thú vật.</KnowButcheredHumanlikeCorpse.stages.we_butchered_humanlike.description>
+  
+  <!-- EN: colonist's organ harvested -->
+  <KnowColonistOrganHarvested.stages.colonists_organ_harvested.label>dân thuộc địa bị lấy nội tạng</KnowColonistOrganHarvested.stages.colonists_organ_harvested.label>
+  <!-- EN: Someone took body parts from a colonist. It's horrible, breaking someone down for parts when they have no choice. -->
+  <KnowColonistOrganHarvested.stages.colonists_organ_harvested.description>Có người đã lấy đi các bộ phận cơ thể của một dân thuộc địa. Thật kinh khủng khi mổ xẻ một con người để lấy bộ phận trong lúc họ không hề có quyền lựa chọn.</KnowColonistOrganHarvested.stages.colonists_organ_harvested.description>
+<!-- EN: someone's organ harvested -->
+  <KnowGuestOrganHarvested.stages.someones_organ_harvested.label>ai đó bị lấy nội tạng</KnowGuestOrganHarvested.stages.someones_organ_harvested.label>
+  <!-- EN: The colony took body parts from a guest or prisoner. It's horrible, breaking someone down for parts when they have no choice. -->
+  <KnowGuestOrganHarvested.stages.someones_organ_harvested.description>Khu thuộc địa đã lấy đi các bộ phận cơ thể của một vị khách hoặc tù nhân. Thật kinh khủng khi mổ xẻ một con người để lấy bộ phận trong lúc họ không hề có quyền lựa chọn.</KnowGuestOrganHarvested.stages.someones_organ_harvested.description>
+  
+  <!-- EN: prisoner sold -->
+  <KnowPrisonerSold.stages.prisoner_sold.label>tù nhân bị đem bán</KnowPrisonerSold.stages.prisoner_sold.label>
+  <!-- EN: This colony sold a prisoner into slavery. That's a worrying thought. -->
+  <KnowPrisonerSold.stages.prisoner_sold.description>Khu thuộc địa này đã bán một tù nhân làm nô lệ. Đó quả là một suy nghĩ đáng lo ngại.</KnowPrisonerSold.stages.prisoner_sold.description>
+  
+  <!-- EN: my organ harvested -->
+  <MyOrganHarvested.stages.my_organ_harvested.label>nội tạng của tôi bị lấy đi</MyOrganHarvested.stages.my_organ_harvested.label>
+  <!-- EN: The colony harvested body parts from me! They're breaking me down like an old engine! -->
+  <MyOrganHarvested.stages.my_organ_harvested.description>Khu thuộc địa đã lấy đi các bộ phận cơ thể của tôi! Bọn họ đang tháo rời tôi ra như một cỗ máy cũ vậy!</MyOrganHarvested.stages.my_organ_harvested.description>
+  
+  <!-- EN: initial hope -->
+  <NewColonyHope.stages.initial_hope.label>hy vọng ban đầu</NewColonyHope.stages.initial_hope.label>
+  <!-- EN: I'm getting used to this, but it's still an exciting new situation. I hope this works out... -->
+  <NewColonyHope.stages.initial_hope.description>Tôi đang dần quen với nơi này, nhưng đây vẫn là một hoàn cảnh mới mẻ đầy hào hứng. Tôi hy vọng mọi chuyện sẽ suôn sẻ...</NewColonyHope.stages.initial_hope.description>
+  
+  <!-- EN: initial optimism -->
+  <NewColonyOptimism.stages.initial_optimism.label>lạc quan ban đầu</NewColonyOptimism.stages.initial_optimism.label>
+  <!-- EN: It's a tough situation, but I'm excited to be founding a new settlement. -->
+  <NewColonyOptimism.stages.initial_optimism.description>Hoàn cảnh hiện tại tuy gian nan, nhưng tôi rất hào hứng khi được gây dựng một khu định cư mới.</NewColonyOptimism.stages.initial_optimism.description>
+  
+  <!-- EN: nuzzled -->
+  <Nuzzled.stages.nuzzled-0.label>được dụi nựng</Nuzzled.stages.nuzzled-0.label>
+  <!-- EN: A cute animal nuzzled me. -->
+  <Nuzzled.stages.nuzzled-0.description>Một con vật đáng yêu đã đến dụi vào người tôi.</Nuzzled.stages.nuzzled-0.description>
+  <!-- EN: nuzzled -->
+  <Nuzzled.stages.nuzzled-1.label>được dụi nựng</Nuzzled.stages.nuzzled-1.label>
+  <!-- EN: It is so cute, and supportive, and loving... I feel fulfilled and refreshed. -->
+  <Nuzzled.stages.nuzzled-1.description>Nó thật đáng yêu, biết sẻ chia và đầy tình cảm... Tôi thấy lòng mãn nguyện và sảng khoái hẳn lên.</Nuzzled.stages.nuzzled-1.description>
+  
+  <!-- EN: observed corpse -->
+  <ObservedLayingCorpse.stages.observed_corpse.label>trông thấy xác chết</ObservedLayingCorpse.stages.observed_corpse.label>
+  <!-- EN: I saw a dead body laying on the ground. It was disturbing. -->
+  <ObservedLayingCorpse.stages.observed_corpse.description>Tôi trông thấy một xác chết nằm trên mặt đất. Cảm giác thật bất an.</ObservedLayingCorpse.stages.observed_corpse.description>
+  
+  <!-- EN: observed rotting corpse -->
+  <ObservedLayingRottingCorpse.stages.observed_rotting_corpse.label>trông thấy xác chết thối rữa</ObservedLayingRottingCorpse.stages.observed_rotting_corpse.label>
+  <!-- EN: I saw a rotting corpse laying on the ground. It was disgusting. -->
+  <ObservedLayingRottingCorpse.stages.observed_rotting_corpse.description>Tôi trông thấy một xác chết đang phân hủy nằm trên mặt đất. Thật ghê tởm.</ObservedLayingRottingCorpse.stages.observed_rotting_corpse.description>
+  
+  <!-- EN: on duty -->
+  <OnDuty.stages.on_duty.label>đang làm nhiệm vụ</OnDuty.stages.on_duty.label>
+  <!-- EN: I have a job to do. -->
+  <OnDuty.stages.on_duty.description>Tôi có công việc cần phải hoàn thành.</OnDuty.stages.on_duty.description>
+  
+  <!-- EN: prisoner banished to death -->
+  <PrisonerBanishedToDie.stages.prisoner_banished_to_death.label>tù nhân bị lưu đày vào chỗ chết</PrisonerBanishedToDie.stages.prisoner_banished_to_death.label>
+  <!-- EN: We banished a prisoner in such a way that there's almost no way they'll survive. -->
+  <PrisonerBanishedToDie.stages.prisoner_banished_to_death.description>Chúng ta đã đuổi một tù nhân đi theo cách mà họ gần như chẳng có cơ hội sống sót nào.</PrisonerBanishedToDie.stages.prisoner_banished_to_death.description>
+  
+  <!-- EN: used flame weapon -->
+  <PyroUsed.stages.used_flame_weapon.label>đã dùng vũ khí lửa</PyroUsed.stages.used_flame_weapon.label>
+  <!-- EN: The searing heat will make my foes beautiful! -->
+  <PyroUsed.stages.used_flame_weapon.description>Sức nóng thiêu đốt sẽ khiến kẻ thù của ta trở nên thật rực rỡ!</PyroUsed.stages.used_flame_weapon.description>
+  
+  <!-- EN: prisoner released -->
+  <ReleasedHealthyPrisoner.stages.prisoner_released.label>tù nhân được phóng thích</ReleasedHealthyPrisoner.stages.prisoner_released.label>
+  <!-- EN: We released a healthy prisoner. It feels good to know we even treat prisoners well. -->
+  <ReleasedHealthyPrisoner.stages.prisoner_released.description>Chúng ta đã trả tự do cho một tù nhân khỏe mạnh. Thật dễ chịu khi biết rằng chúng ta đối xử tử tế ngay cả với tù nhân.</ReleasedHealthyPrisoner.stages.prisoner_released.description>
+  
+  <!-- EN: rescued -->
+  <Rescued.stages.rescued.label>được giải cứu</Rescued.stages.rescued.label>
+  <!-- EN: I was rescued! I almost thought I was done for back there. I'm so thankful. -->
+  <Rescued.stages.rescued.description>Tôi đã được giải cứu! Đã có lúc tôi tưởng mình coi như bỏ mạng rồi chứ. Tôi vô cùng biết ơn.</Rescued.stages.rescued.description>
+  
+  <!-- EN: rescued {0} -->
+  <RescuedRelative.stages.rescued.label>đã giải cứu {0}</RescuedRelative.stages.rescued.label>
+  <!-- EN: We rescued one of my relatives. Finally, I can breathe a sigh of relief. -->
+  <RescuedRelative.stages.rescued.description>Chúng ta đã giải cứu được một người thân của tôi. Cuối cùng tôi cũng có thể thở phào nhẹ nhõm.</RescuedRelative.stages.rescued.description>
+  
+  <!-- EN: disturbed sleep -->
+  <SleepDisturbed.stages.disturbed_sleep.label>giấc ngủ bị quấy rầy</SleepDisturbed.stages.disturbed_sleep.label>
+  <!-- EN: I was disturbed during sleep by people moving around nearby. A private room would solve this. -->
+  <SleepDisturbed.stages.disturbed_sleep.description>Tôi bị làm phiền trong lúc ngủ vì có người đi lại xung quanh. Có một căn phòng riêng sẽ giải quyết được chuyện này.</SleepDisturbed.stages.disturbed_sleep.description>
+  
+  <!-- EN: slept in the cold -->
+  <SleptInCold.stages.slept_in_the_cold.label>ngủ trong giá lạnh</SleptInCold.stages.slept_in_the_cold.label>
+  <!-- EN: I had to sleep in the cold. We really need some heaters. -->
+  <SleptInCold.stages.slept_in_the_cold.description>Tôi đã phải ngủ trong cái rét buốt. Chúng ta thực sự cần thêm vài chiếc máy sưởi.</SleptInCold.stages.slept_in_the_cold.description>
+  
+  <!-- EN: slept in the heat -->
+  <SleptInHeat.stages.slept_in_the_heat.label>ngủ trong nóng bức</SleptInHeat.stages.slept_in_the_heat.label>
+  <!-- EN: I had to sleep in unbearable heat. Can't we have air conditioning? -->
+  <SleptInHeat.stages.slept_in_the_heat.description>Tôi đã phải ngủ trong cái nóng không thể chịu nổi. Chẳng lẽ chúng ta không có nổi máy điều hòa sao?</SleptInHeat.stages.slept_in_the_heat.description>
+  
+  <!-- EN: slept on ground -->
+  <SleptOnGround.stages.slept_on_ground.label>ngủ dưới mặt đất</SleptOnGround.stages.slept_on_ground.label>
+  <!-- EN: I had to sleep on the ground like an animal. -->
+  <SleptOnGround.stages.slept_on_ground.description>Tôi phải nằm ngủ ngay trên mặt đất chẳng khác nào thú vật.</SleptOnGround.stages.slept_on_ground.description>
+  
+  <!-- EN: slept outside -->
+  <SleptOutside.stages.slept_outside.label>ngủ ngoài trời</SleptOutside.stages.slept_outside.label>
+  <!-- EN: I had to sleep outdoors without any protection from the elements. -->
+  <SleptOutside.stages.slept_outside.description>Tôi đã phải ngủ ở ngoài trời mà chẳng có gì che chắn trước thời tiết khắc nghiệt.</SleptOutside.stages.slept_outside.description>
+<!-- EN: soaking wet -->
+  <SoakingWet.stages.soaking_wet.label>ướt sũng</SoakingWet.stages.soaking_wet.label>
+  <!-- EN: I'm soaking wet. -->
+  <SoakingWet.stages.soaking_wet.description>Tôi ướt sũng hết cả người rồi.</SoakingWet.stages.soaking_wet.description>
+  
+  <!-- EN: eager to travel -->
+  <TravelAnticipation.stages.eager_to_travel.label>mong chờ lên đường</TravelAnticipation.stages.eager_to_travel.label>
+  <!-- EN: I've been preparing this caravan for a while. I'm looking forward to the upcoming journey. -->
+  <TravelAnticipation.stages.eager_to_travel.description>Tôi đã chuẩn bị cho đoàn lữ hành này một thời gian rồi. Tôi rất mong chờ chuyến hành trình sắp tới.</TravelAnticipation.stages.eager_to_travel.description>
+  <!-- EN: excited to travel -->
+  <TravelAnticipation.stages.excited_to_travel.label>háo hức lên đường</TravelAnticipation.stages.excited_to_travel.label>
+  <!-- EN: So much thought and preparation have gone into this adventure. I can't wait to set off! -->
+  <TravelAnticipation.stages.excited_to_travel.description>Đã có biết bao suy tính và chuẩn bị cho chuyến phiêu lưu này. Tôi nóng lòng muốn khởi hành ngay rồi!</TravelAnticipation.stages.excited_to_travel.description>
+  
+  <!-- EN: was imprisoned -->
+  <WasImprisoned.stages.was_imprisoned.label>từng bị giam cầm</WasImprisoned.stages.was_imprisoned.label>
+  <!-- EN: The colony had me in jail for a while, like a caged animal. -->
+  <WasImprisoned.stages.was_imprisoned.description>Khu thuộc địa từng giam giữ tôi trong ngục một thời gian, chẳng khác gì con thú nhốt trong lồng.</WasImprisoned.stages.was_imprisoned.description>
+  
+  <!-- EN: witnessed ally's death -->
+  <WitnessedDeathAlly.stages.witnessed_allys_death.label>chứng kiến đồng đội qua đời</WitnessedDeathAlly.stages.witnessed_allys_death.label>
+  <!-- EN: I saw one of my people die. They were alive one moment, and dead the next. -->
+  <WitnessedDeathAlly.stages.witnessed_allys_death.description>Tôi đã tận mắt thấy một người cùng phe mình qua đời. Khoảnh khắc trước họ vẫn còn sống sờ sờ, ngay giây sau đã tắt thở.</WitnessedDeathAlly.stages.witnessed_allys_death.description>
+  
+  <!-- EN: witnessed death with bloodlust -->
+  <WitnessedDeathBloodlust.stages.witnessed_death_with_bloodlust.label>chứng kiến cái chết đầy kích thích</WitnessedDeathBloodlust.stages.witnessed_death_with_bloodlust.label>
+  <!-- EN: I saw someone die! That was intense! -->
+  <WitnessedDeathBloodlust.stages.witnessed_death_with_bloodlust.description>Tôi vừa thấy một người bỏ mạng! Cảnh tượng thật kịch tính!</WitnessedDeathBloodlust.stages.witnessed_death_with_bloodlust.description>
+  
+  <!-- EN: witnessed family member's death -->
+  <WitnessedDeathFamily.stages.witnessed_family_members_death.label>chứng kiến người thân qua đời</WitnessedDeathFamily.stages.witnessed_family_members_death.label>
+  <!-- EN: I saw a member of my family die. My own flesh and blood... -->
+  <WitnessedDeathFamily.stages.witnessed_family_members_death.description>Tôi đã tận mắt thấy một người thân trong gia đình mình qua đời. Máu mủ ruột thịt của tôi...</WitnessedDeathFamily.stages.witnessed_family_members_death.description>
+  
+  <!-- EN: witnessed outsider's death -->
+  <WitnessedDeathNonAlly.stages.witnessed_outsiders_death.label>chứng kiến người ngoài qua đời</WitnessedDeathNonAlly.stages.witnessed_outsiders_death.label>
+  <!-- EN: I saw someone die. They were alive one moment, and dead the next. -->
+  <WitnessedDeathNonAlly.stages.witnessed_outsiders_death.description>Tôi đã tận mắt thấy có người qua đời. Khoảnh khắc trước họ vẫn còn sống sờ sờ, ngay giây sau đã tắt thở.</WitnessedDeathNonAlly.stages.witnessed_outsiders_death.description>
+  
+</LanguageData>

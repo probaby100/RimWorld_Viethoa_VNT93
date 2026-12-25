@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+<!-- EN: dormant self-charging -->
+  <SelfShutdown.label>ngủ đông tự sạc</SelfShutdown.label>
+  <!-- EN: This mech doesn't have enough energy to remain active. It has gone dormant to recharge itself. Self-recharging is much slower than recharging at a charging station. -->
+  <SelfShutdown.description>Robot cơ giới này không đủ năng lượng để tiếp tục hoạt động. Nó đã chuyển sang trạng thái ngủ đông để tự sạc. Tốc độ tự sạc chậm hơn rất nhiều so với việc sạc tại trạm sạc.</SelfShutdown.description>
+  
+</LanguageData>

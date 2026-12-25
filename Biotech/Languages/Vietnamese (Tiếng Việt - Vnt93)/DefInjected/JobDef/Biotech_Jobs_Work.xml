@@ -1,8 +1,0 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<LanguageData>
-<!-- EN: extracting TargetB from TargetA. -->
-  <EmptyWasteContainer.reportString>đang lấy TargetB ra khỏi TargetA.</EmptyWasteContainer.reportString>
-  <!-- EN: hauling TargetA. -->
-  <HaulToAtomizer.reportString>đang vận chuyển TargetA.</HaulToAtomizer.reportString>
-  
-</LanguageData>

@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+<!-- EN: mech recharger -->
+  <BasicRecharger.label>trạm sạc cơ giới</BasicRecharger.label>
+  <!-- EN: Lightweight mechanoids can recharge here. During recharge, this recharger produces toxic wastepacks and stores them internally. Haulers must remove the wastepacks from time to time. -->
+  <BasicRecharger.description>Các thực thể cơ giới hạng nhẹ có thể sạc lại năng lượng tại đây. Trong lúc sạc, trạm sạc này tạo ra các túi chất thải độc và tích trữ bên trong. Người khuân vác phải thỉnh thoảng dọn dẹp các túi chất thải độc đi nơi khác.</BasicRecharger.description>
+  
+  <!-- EN: large mech recharger -->
+  <StandardRecharger.label>trạm sạc cơ giới lớn</StandardRecharger.label>
+  <!-- EN: Medium, heavy, and ultraheavy mechanoids can recharge here. During recharge, this recharger produces toxic wastepacks and stores them internally. Haulers must remove the wastepacks from time to time. -->
+  <StandardRecharger.description>Các thực thể cơ giới hạng trung, hạng nặng và siêu nặng có thể sạc lại năng lượng tại đây. Trong lúc sạc, trạm sạc này tạo ra các túi chất thải độc và tích trữ bên trong. Người khuân vác phải thỉnh thoảng dọn dẹp các túi chất thải độc đi nơi khác.</StandardRecharger.description>
+  
+</LanguageData>

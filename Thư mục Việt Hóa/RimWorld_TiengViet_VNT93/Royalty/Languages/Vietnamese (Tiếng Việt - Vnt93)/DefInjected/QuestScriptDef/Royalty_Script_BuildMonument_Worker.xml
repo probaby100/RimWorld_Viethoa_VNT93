@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+<!-- EN: Monument completed -->
+  <BuildMonumentWorker.LetterLabelMonumentConstructed.slateRef>Đài tưởng niệm đã hoàn thành</BuildMonumentWorker.LetterLabelMonumentConstructed.slateRef>
+  <!-- EN: You completed construction of the monument.\n\nYou must not destroy it for at least [keepMonumentTicks_duration], otherwise you will anger [asker_factionName] ([goodwillChangeIfMonumentDestroyed] goodwill). -->
+  <BuildMonumentWorker.LetterTextMonumentConstructed.slateRef>Bạn đã hoàn thành việc xây dựng đài tưởng niệm.\n\nBạn không được phá hủy nó trong ít nhất [keepMonumentTicks_duration], nếu không bạn sẽ chọc giận [asker_factionName] ([goodwillChangeIfMonumentDestroyed] điểm hảo cảm).</BuildMonumentWorker.LetterTextMonumentConstructed.slateRef>
+  <!-- EN: Monument destroyed -->
+  <BuildMonumentWorker.LetterLabelMonumentRuined.slateRef>Đài tưởng niệm bị phá hủy</BuildMonumentWorker.LetterLabelMonumentRuined.slateRef>
+  <!-- EN: [asker_nameDef] is offended that you allowed the monument to be ruined so soon after completion.\n\nYour relations with [asker_faction_name] have fallen by [goodwillChangeIfMonumentDestroyed]. -->
+  <BuildMonumentWorker.LetterTextMonumentRuined.slateRef>[asker_nameDef] cảm thấy bị xúc phạm khi bạn để đài tưởng niệm bị phá hủy quá sớm sau khi hoàn tất.\n\nQuan hệ giữa bạn và [asker_faction_name] đã giảm [goodwillChangeIfMonumentDestroyed].</BuildMonumentWorker.LetterTextMonumentRuined.slateRef>
+  <!-- EN: Do not destroy the monument for {0} -->
+  <BuildMonumentWorker.DontDestroyMonumentForDays.slateRef>Không phá hủy đài tưởng niệm trong {0}</BuildMonumentWorker.DontDestroyMonumentForDays.slateRef>
+  <!-- EN: Do not destroy the monument for {0} -->
+  <BuildMonumentWorker.DontDestroyMonumentForDaysTip.slateRef>Không phá hủy đài tưởng niệm trong {0}</BuildMonumentWorker.DontDestroyMonumentForDaysTip.slateRef>
+  <!-- EN: Keep monument {0} -->
+  <BuildMonumentWorker.KeepMonument.slateRef>Giữ nguyên đài tưởng niệm {0}</BuildMonumentWorker.KeepMonument.slateRef>
+  <!-- EN: The monument for the quest '[resolvedQuestName]' has been violated. Consequences will follow. -->
+  <BuildMonumentWorker.MessageMonumentViolated.slateRef>Đài tưởng niệm thuộc nhiệm vụ '[resolvedQuestName]' đã bị xâm phạm. Hậu quả sẽ sớm ập tới.</BuildMonumentWorker.MessageMonumentViolated.slateRef>
+  <!-- EN: Protect the monument for {0} -->
+  <BuildMonumentWorker.ProtectMonumentForDays.slateRef>Bảo vệ đài tưởng niệm trong {0}</BuildMonumentWorker.ProtectMonumentForDays.slateRef>
+  <!-- EN: Protect the monument until {0} -->
+  <BuildMonumentWorker.ProtectMonumentForDaysTip.slateRef>Bảo vệ đài tưởng niệm đến hết {0}</BuildMonumentWorker.ProtectMonumentForDaysTip.slateRef>
+  <!-- EN: Protect for {0} -->
+  <BuildMonumentWorker.ProtectMonument.slateRef>Bảo vệ trong {0}</BuildMonumentWorker.ProtectMonument.slateRef>
+  <!-- EN: New monument marker arrived -->
+  <BuildMonumentWorker.LetterLabelMonumentMarkerArrived.slateRef>Mốc đánh dấu đài tưởng niệm mới đã tới</BuildMonumentWorker.LetterLabelMonumentMarkerArrived.slateRef>
+  <!-- EN: Since the monument marker has been destroyed, a new one has been sent. -->
+  <BuildMonumentWorker.LetterTextMonumentMarkerArrived.slateRef>Vì mốc đánh dấu đài tưởng niệm đã bị phá hủy, một mốc mới đã được gửi tới.</BuildMonumentWorker.LetterTextMonumentMarkerArrived.slateRef>
+  <!-- EN: Monument time expired -->
+  <BuildMonumentWorker.LetterLabelTimeExpired.slateRef>Hết hạn xây đài tưởng niệm</BuildMonumentWorker.LetterLabelTimeExpired.slateRef>
+  <!-- EN: Your time limit to construct the monument has expired. [failLetterEndingCommon] -->
+  <BuildMonumentWorker.LetterTextTimeExpired.slateRef>Thời hạn xây dựng đài tưởng niệm của bạn đã hết. [failLetterEndingCommon]</BuildMonumentWorker.LetterTextTimeExpired.slateRef>
+  
+</LanguageData>

@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+<!-- EN: lake -->
+  <Lake.label>hồ nước</Lake.label>
+  <!-- EN: A large lake. Beautiful to live next to. Not so beautiful to live in. -->
+  <Lake.description>Một hồ nước lớn. Thật đẹp khi sống bên cạnh, nhưng chẳng hề tuyệt chút nào nếu sống bên trong.</Lake.description>
+
+  <!-- EN: ocean -->
+  <Ocean.label>đại dương</Ocean.label>
+  <!-- EN: Open ocean. Great for fish. Not so great for you. -->
+  <Ocean.description>Đại dương bao la. Rất tuyệt cho lũ cá, nhưng chẳng mấy lý tưởng dành cho bạn.</Ocean.description>
+  
+</LanguageData>

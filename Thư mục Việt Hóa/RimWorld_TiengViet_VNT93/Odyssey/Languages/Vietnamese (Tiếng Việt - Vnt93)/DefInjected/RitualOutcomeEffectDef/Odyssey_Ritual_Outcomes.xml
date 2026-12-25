@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+<!-- EN: Quality factors determine the engine's cooldown duration and the chance for a mishap when landing. -->
+  <GravshipLaunch.description>Các yếu tố chất lượng sẽ quyết định thời gian hồi của động cơ và nguy cơ xảy ra sự cố khi hạ cánh.</GravshipLaunch.description>
+  <!-- EN: {PAWN_labelShort}'s piloting ability -->
+  <GravshipLaunch.comps.0.label>khả năng lái tàu của {PAWN_labelShort}</GravshipLaunch.comps.0.label>
+  <!-- EN: pilot's piloting ability -->
+  <GravshipLaunch.comps.0.labelAbstract>khả năng lái tàu của phi công chính</GravshipLaunch.comps.0.labelAbstract>
+  <!-- EN: {PAWN_labelShort}'s piloting ability -->
+  <GravshipLaunch.comps.1.label>khả năng lái tàu của {PAWN_labelShort}</GravshipLaunch.comps.1.label>
+  <!-- EN: copilot's piloting ability -->
+  <GravshipLaunch.comps.1.labelAbstract>khả năng lái tàu của phi công phụ</GravshipLaunch.comps.1.labelAbstract>
+  <!-- EN: crew count -->
+  <GravshipLaunch.comps.2.label>số lượng phi hành đoàn</GravshipLaunch.comps.2.label>
+  <!-- EN: small thrusters -->
+  <GravshipLaunch.comps.3.label>động cơ đẩy cỡ nhỏ</GravshipLaunch.comps.3.label>
+  <!-- EN: large thrusters -->
+  <GravshipLaunch.comps.4.label>động cơ đẩy cỡ lớn</GravshipLaunch.comps.4.label>
+  <!-- EN: pilot subpersona core -->
+  <GravshipLaunch.comps.5.label>lõi phụ nhân cách lái tàu</GravshipLaunch.comps.5.label>
+  <!-- EN: At the current quality, the gravship won't be able to launch again for {0_time} after landing. -->
+  <GravshipLaunch.extraOutcomeDescriptions.0.description>Ở chất lượng hiện tại, tàu phản trọng lực sẽ không thể phóng lại trong {0_time} sau khi hạ cánh.</GravshipLaunch.extraOutcomeDescriptions.0.description>
+  <!-- EN: Additionally, there's a {0_percentage} chance of having a minor incident when landing the gravship. -->
+  <GravshipLaunch.extraOutcomeDescriptions.1.description>Ngoài ra, có {0_percentage} nguy cơ xảy ra một sự cố nhỏ khi hạ cánh tàu phản trọng lực.</GravshipLaunch.extraOutcomeDescriptions.1.description>
+  
+</LanguageData>

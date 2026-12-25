@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+<!-- EN: psilocap hallucinations -->
+  <PsilocapHigh.label>ảo giác nấm Psilocap</PsilocapHigh.label>
+  <!-- EN: Chemicals from psilocap spores, possibly inhaled from the air, are causing this person to experience subtle hallucinations that distort their perception of reality. -->
+  <PsilocapHigh.description>Các hoạt chất từ bào tử nấm Psilocap, có thể do hít phải từ không khí, đang khiến người này trải qua những ảo giác tinh vi làm biến dạng nhận thức của họ về thực tại.</PsilocapHigh.description>
+  <!-- EN: minor -->
+  <PsilocapHigh.stages.minor.label>nhẹ</PsilocapHigh.stages.minor.label>
+  <!-- EN: moderate -->
+  <PsilocapHigh.stages.moderate.label>vừa</PsilocapHigh.stages.moderate.label>
+  <!-- EN: extreme -->
+  <PsilocapHigh.stages.extreme.label>cực độ</PsilocapHigh.stages.extreme.label>
+  
+  <!-- EN: psilocap tolerance -->
+  <PsilocapTolerance.label>dung nạp nấm Psilocap</PsilocapTolerance.label>
+  <!-- EN: An acquired tolerance to psilocap. The more severe this tolerance is, the more psilocap it takes to get the same effect. -->
+  <PsilocapTolerance.description>Khả năng dung nạp nấm Psilocap được tích tụ theo thời gian. Mức dung nạp này càng cao thì càng cần nhiều nấm Psilocap hơn để đạt được cùng một hiệu quả.</PsilocapTolerance.description>
+  <!-- EN: small -->
+  <PsilocapTolerance.stages.small.label>ít</PsilocapTolerance.stages.small.label>
+  <!-- EN: large -->
+  <PsilocapTolerance.stages.large.label>nhiều</PsilocapTolerance.stages.large.label>
+  <!-- EN: massive -->
+  <PsilocapTolerance.stages.massive.label>cực lớn</PsilocapTolerance.stages.massive.label>
+  
+</LanguageData>

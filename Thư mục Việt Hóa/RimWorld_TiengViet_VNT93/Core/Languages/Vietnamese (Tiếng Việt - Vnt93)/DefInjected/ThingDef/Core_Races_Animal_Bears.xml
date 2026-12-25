@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+<!-- EN: grizzly bear -->
+  <Bear_Grizzly.label>gấu xám</Bear_Grizzly.label>
+  <!-- EN: A huge omnivorous mammal adapted for cold climates. Bears' thick blubber and fur keeps them warm in winter.\n\nWhile their usual diet consists of fish, berries, honey, and scavenged meat, the grizzly is capable of using its massive strength and deadly claws to kill live prey. They are startlingly quick for such lumbering creatures. -->
+  <Bear_Grizzly.description>Một loài thú có vú ăn tạp khổng lồ thích nghi với khí hậu lạnh giá. Lớp mỡ và bộ lông dày của loài gấu giúp chúng giữ ấm vào mùa đông.\n\nDù khẩu phần ăn thường ngày gồm cá, quả mọng, mật ong và xác thối, gấu xám hoàn toàn có khả năng dùng sức mạnh to lớn cùng bộ móng vuốt chết người để giết chết con mồi sống. Chúng nhanh nhẹn đến đáng kinh ngạc so với một sinh vật dáng vẻ nặng nề như vậy.</Bear_Grizzly.description>
+  <!-- EN: bear meat -->
+  <Bear_Grizzly.race.meatLabel>thịt gấu</Bear_Grizzly.race.meatLabel>
+  <!-- EN: left claw -->
+  <Bear_Grizzly.tools.left_claw.label>vuốt trái</Bear_Grizzly.tools.left_claw.label>
+  <!-- EN: claw -->
+  <Bear_Grizzly.tools.left_claw.labelNoLocation>vuốt</Bear_Grizzly.tools.left_claw.labelNoLocation>
+  <!-- EN: right claw -->
+  <Bear_Grizzly.tools.right_claw.label>vuốt phải</Bear_Grizzly.tools.right_claw.label>
+  <!-- EN: claw -->
+  <Bear_Grizzly.tools.right_claw.labelNoLocation>vuốt</Bear_Grizzly.tools.right_claw.labelNoLocation>
+  <!-- EN: head -->
+  <Bear_Grizzly.tools.head.label>đầu</Bear_Grizzly.tools.head.label>
+  
+  <!-- EN: polar bear -->
+  <Bear_Polar.label>gấu bắc cực</Bear_Polar.label>
+  <!-- EN: A great white bear adapted for frozen climates. Their thick blubber and fur keep them warm in winter.\n\nWhile their usual diet consists of fish and scavenged meat, the polar bear can also use its massive strength and deadly claws to kill live prey. They are startlingly quick for such lumbering creatures. -->
+  <Bear_Polar.description>Một loài gấu trắng lớn thích nghi với khí hậu đóng băng. Lớp mỡ và bộ lông dày giúp chúng giữ ấm vào mùa đông.\n\nDù khẩu phần ăn thường ngày gồm cá và xác thối, gấu bắc cực cũng có thể dùng sức mạnh to lớn cùng bộ móng vuốt chết người để giết chết con mồi sống. Chúng nhanh nhẹn đến đáng kinh ngạc so với một sinh vật dáng vẻ nặng nề như vậy.</Bear_Polar.description>
+  <!-- EN: left claw -->
+  <Bear_Polar.tools.left_claw.label>vuốt trái</Bear_Polar.tools.left_claw.label>
+  <!-- EN: claw -->
+  <Bear_Polar.tools.left_claw.labelNoLocation>vuốt</Bear_Polar.tools.left_claw.labelNoLocation>
+  <!-- EN: right claw -->
+  <Bear_Polar.tools.right_claw.label>vuốt phải</Bear_Polar.tools.right_claw.label>
+  <!-- EN: claw -->
+  <Bear_Polar.tools.right_claw.labelNoLocation>vuốt</Bear_Polar.tools.right_claw.labelNoLocation>
+  <!-- EN: head -->
+  <Bear_Polar.tools.head.label>đầu</Bear_Polar.tools.head.label>
+  
+</LanguageData>

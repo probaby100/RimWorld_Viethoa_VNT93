@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+<!-- EN: ship part (defoliator) -->
+  <DefoliatorShipPart.label>bộ phận tàu (máy diệt thực vật)</DefoliatorShipPart.label>
+  <!-- EN: An ancient ship part, torn off of a craft of unknown origin. It might be thousands of years old.\n\nThis one contains a device which annihilates plant life near itself without directly affecting flesh creatures. These kinds of weapons are sometimes scattered across farmlands or forests to remove the enemy's food supply and hiding places without permanently ruining the territory. They're usually associated with orbital-drop mechanoid armies. -->
+  <DefoliatorShipPart.description>Một bộ phận tàu cổ đại, bị xé rời khỏi một con tàu không rõ nguồn gốc. Nó có thể đã hàng nghìn năm tuổi.\n\nBộ phận này chứa một thiết bị hủy diệt toàn bộ thực vật xung quanh nó mà không tác động trực tiếp lên các sinh vật bằng xương bằng thịt. Những loại vũ khí này đôi khi được rải xuống các vùng đất nông nghiệp hoặc rừng rậm nhằm triệt hạ nguồn lương thực và nơi ẩn náu của kẻ địch mà không hủy hoại vĩnh viễn vùng đất đó. Chúng thường đi kèm với các đạo quân cơ giới đổ bộ từ quỹ đạo.</DefoliatorShipPart.description>
+  
+  <!-- EN: ship part (psychic droner) -->
+  <PsychicDronerShipPart.label>bộ phận tàu (máy phát nhiễu tâm linh)</PsychicDronerShipPart.label>
+  <!-- EN: An ancient ship part, torn off of a craft of unknown origin. It might be thousands of years old.\n\nThis one contains a psychic disturbance device. Using incomprehensible archotechnologies, it generates a psychic signal that drives people and animals mad within a wide radius around itself. -->
+  <PsychicDronerShipPart.description>Một bộ phận tàu cổ đại, bị xé rời khỏi một con tàu không rõ nguồn gốc. Nó có thể đã hàng nghìn năm tuổi.\n\nBộ phận này chứa một thiết bị gây nhiễu loạn tâm linh. Bằng cách sử dụng những siêu công nghệ Archotech vượt ngoài tầm hiểu biết, nó phát ra một tín hiệu tâm linh khiến con người và động vật phát điên trong một bán kính rộng xung quanh.</PsychicDronerShipPart.description>
+  
+  <!-- EN: ship chunk -->
+  <ShipChunk.label>mảnh tàu vũ trụ</ShipChunk.label>
+  <!-- EN: A chunk of a spacecraft. It seems to have been torn off either by uncontrolled re-entry forces or some kind of weapon.\n\nHaving landed not long ago, it still contains useful resources which you can acquire by deconstructing it. -->
+  <ShipChunk.description>Một mảnh vỡ của tàu vũ trụ. Có vẻ nó đã bị xé rời bởi lực tái nhập khí quyển mất kiểm soát hoặc bởi một loại vũ khí nào đó.\n\nVì mới rơi xuống cách đây không lâu, nó vẫn còn chứa các tài nguyên hữu ích mà bạn có thể thu được bằng cách tháo dỡ nó.</ShipChunk.description>
+  <!-- EN: Deconstruct for valuable resources. -->
+  <ShipChunk.comps.CompInspectString.inspectString>Tháo dỡ để thu về các tài nguyên giá trị.</ShipChunk.comps.CompInspectString.inspectString>
+  
+  <!-- EN: imperial shuttle -->
+  <Shuttle.label>tàu con thoi đế chế</Shuttle.label>
+  <!-- EN: A spacer-tech uranium-powered shuttle designed for transit between surface and orbit, or between moons of a planetary system. To prevent unsanctioned use, the shuttle is locked to the pilot's bio-signature. Destroying the shuttle will yield a shuttle engine and other valuable resources. -->
+  <Shuttle.description>Một chiếc tàu con thoi chạy bằng urani thuộc công nghệ Du Hành Vũ Trụ, được thiết kế để di chuyển giữa bề mặt và quỹ đạo, hoặc giữa các mặt trăng của một hệ hành tinh. Để ngăn chặn việc sử dụng trái phép, chiếc tàu con thoi này được khóa theo dấu sinh học của phi công. Phá hủy chiếc tàu con thoi sẽ thu được một động cơ tàu con thoi cùng các tài nguyên giá trị khác.</Shuttle.description>
+  
+  <!-- EN: crashed shuttle -->
+  <ShuttleCrashed.label>tàu con thoi gặp nạn</ShuttleCrashed.label>
+  <!-- EN: A spacer-tech uranium-powered shuttle designed for transit between surface and orbit, or between moons of a planetary system. To prevent unsanctioned use, the shuttle is locked to the pilot's bio-signature. Destroying the shuttle will yield a shuttle engine and other valuable resources. -->
+  <ShuttleCrashed.description>Một chiếc tàu con thoi chạy bằng urani thuộc công nghệ Du Hành Vũ Trụ, được thiết kế để di chuyển giữa bề mặt và quỹ đạo, hoặc giữa các mặt trăng của một hệ hành tinh. Để ngăn chặn việc sử dụng trái phép, chiếc tàu con thoi này được khóa theo dấu sinh học của phi công. Phá hủy chiếc tàu con thoi sẽ thu được một động cơ tàu con thoi cùng các tài nguyên giá trị khác.</ShuttleCrashed.description>
+  
+</LanguageData>

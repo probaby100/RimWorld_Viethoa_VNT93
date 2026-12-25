@@ -1,0 +1,113 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+<!-- EN: aurora -->
+  <Aurora.label>cực quang</Aurora.label>
+  <!-- EN: An aurora is lighting up the sky. The breathtaking display will boost the mood of anyone outside to see it. -->
+  <Aurora.description>Một dải cực quang đang thắp sáng bầu trời. Màn trình diễn ngoạn mục này sẽ giúp cải thiện tâm trạng của bất kỳ ai ở ngoài trời ngắm nhìn nó.</Aurora.description>
+  <!-- EN: The aurora is ending. -->
+  <Aurora.endMessage>Cực quang đang dần kết thúc.</Aurora.endMessage>
+  <!-- EN: A beautiful aurora is lighting up the sky.\n\nThe undulating colors will boost the mood of anyone outside to see them, and make the night brighter. -->
+  <Aurora.letterText>Một dải cực quang tuyệt đẹp đang thắp sáng bầu trời.\n\nNhững dải màu uốn lượn sẽ nâng cao tâm trạng của bất kỳ ai ở ngoài trời chiêm ngưỡng chúng, đồng thời khiến màn đêm trở nên sáng hơn.</Aurora.letterText>
+
+  <!-- EN: climate cycle -->
+  <ClimateCycle.label>chu kỳ khí hậu</ClimateCycle.label>
+  <!-- EN: A multi-year climate cycle due to an elliptical orbit. -->
+  <ClimateCycle.description>Một chu kỳ khí hậu kéo dài nhiều năm do quỹ đạo hình elip gây ra.</ClimateCycle.description>
+
+  <!-- EN: cold snap -->
+  <ColdSnap.label>đợt giá rét</ColdSnap.label>
+  <!-- EN: An unusual cold snap is freezing the region. -->
+  <ColdSnap.description>Một đợt giá rét bất thường đang đóng băng toàn khu vực.</ColdSnap.description>
+  <!-- EN: a front of cold air will cool the area around [map_definite] for [gameConditionDuration_duration], harming crops and any person or animal without adequate protection -->
+  <ColdSnap.descriptionFuture>một đợt không khí lạnh sẽ làm hạ nhiệt khu vực xung quanh [map_definite] trong [gameConditionDuration_duration], gây hại cho cây trồng và bất kỳ người hay động vật nào không được bảo vệ đầy đủ</ColdSnap.descriptionFuture>
+  <!-- EN: The cold snap is over. -->
+  <ColdSnap.endMessage>Đợt giá rét đã kết thúc.</ColdSnap.endMessage>
+  <!-- EN: An unusual cold snap has set in.\n\nCold snaps can quickly kill by hypothermia. Be sure to build a heated space to survive, wear appropriate apparel, and try to harvest crops before they freeze and die. -->
+  <ColdSnap.letterText>Một đợt giá rét bất thường đã ập tới.\n\nĐợt giá rét có thể nhanh chóng gây chết người do hạ thân nhiệt. Hãy nhớ xây dựng không gian có sưởi ấm để sinh tồn, mặc trang phục phù hợp và cố gắng thu hoạch cây trồng trước khi chúng bị đóng băng rồi chết.</ColdSnap.letterText>
+
+  <!-- EN: eclipse -->
+  <Eclipse.label>nhật thực</Eclipse.label>
+  <!-- EN: An eclipse is shadowing the surface. It will be dark, even during the daytime. -->
+  <Eclipse.description>Một hiện tượng nhật thực đang che bóng xuống bề mặt. Trời sẽ tối sầm, ngay cả vào ban ngày.</Eclipse.description>
+  <!-- EN: The eclipse is ending. -->
+  <Eclipse.endMessage>Nhật thực đang dần kết thúc.</Eclipse.endMessage>
+  <!-- EN: One of the moons of this planet has orbited in front of the sun. An eclipse has begun. -->
+  <Eclipse.letterText>Một trong các mặt trăng của hành tinh này đã quay vào vị trí chắn trước mặt trời. Nhật thực đã bắt đầu.</Eclipse.letterText>
+
+  <!-- EN: flashstorm -->
+  <Flashstorm.label>bão sét</Flashstorm.label>
+  <!-- EN: A freak localized storm is blasting a small area with repeated lightning strikes. -->
+  <Flashstorm.description>Một cơn bão cục bộ kỳ quái đang dội những tia sét liên hồi xuống một khu vực nhỏ.</Flashstorm.description>
+  <!-- EN: The flashstorm is over. -->
+  <Flashstorm.endMessage>Cơn bão sét đã kết thúc.</Flashstorm.endMessage>
+  <!-- EN: A freak localized flashstorm is striking a small area with lightning. This can cause massive fires. -->
+  <Flashstorm.letterText>Một cơn bão sét cục bộ kỳ quái đang giáng sét liên tiếp xuống một khu vực nhỏ. Điều này có thể gây ra những đám cháy lớn.</Flashstorm.letterText>
+
+  <!-- EN: heat wave -->
+  <HeatWave.label>đợt nắng nóng</HeatWave.label>
+  <!-- EN: An extreme wave of heat is baking the area. -->
+  <HeatWave.description>Một đợt nắng nóng cực độ đang thiêu đốt khu vực.</HeatWave.description>
+  <!-- EN: a heat wave will bake the area around [map_definite] for [gameConditionDuration_duration], harming crops and possibly killing people or animals in uncooled areas -->
+  <HeatWave.descriptionFuture>một đợt nắng nóng sẽ thiêu đốt khu vực xung quanh [map_definite] trong [gameConditionDuration_duration], gây hại cho cây trồng và có thể giết chết người hoặc động vật ở những nơi không được làm mát</HeatWave.descriptionFuture>
+  <!-- EN: The heat wave is over. -->
+  <HeatWave.endMessage>Đợt nắng nóng đã kết thúc.</HeatWave.endMessage>
+  <!-- EN: An unusual heat wave has begun.\n\nHeat waves can induce deadly heatstroke. Stay cool by building either a passive or electric cooler, or by getting deep underground where the rocks are naturally cool. -->
+  <HeatWave.letterText>Một đợt nắng nóng bất thường đã bắt đầu.\n\nĐợt nắng nóng có thể gây ra sốc nhiệt chết người. Hãy giữ mát bằng cách lắp đặt bình làm mát bay hơi hoặc máy làm mát chạy điện, hoặc di chuyển xuống sâu dưới lòng đất nơi đất đá mát mẻ tự nhiên.</HeatWave.letterText>
+
+  <!-- EN: planetkiller -->
+  <Planetkiller.label>vũ khí hủy diệt hành tinh</Planetkiller.label>
+  <!-- EN: An interstellar planetkiller weapon is approaching this planet. It will smash the planet apart like a rifle bullet hitting an egg, annihilating all life. -->
+  <Planetkiller.description>Một vũ khí hủy diệt hành tinh liên sao đang lao tới hành tinh này. Nó sẽ đập tan hành tinh như viên đạn súng trường bắn trúng quả trứng, hủy diệt mọi sự sống.</Planetkiller.description>
+
+  <!-- EN: psychic drone -->
+  <PsychicDrone.label>nhiễu sóng tâm linh</PsychicDrone.label>
+  <!-- EN: A distant archotech is emitting psychic signals through an orbital amplifier, driving people towards insanity. -->
+  <PsychicDrone.description>Một thực thể Archotech ở xa đang phát ra các tín hiệu tâm linh thông qua một bộ khuếch đại quỹ đạo, đẩy con người tới bờ vực điên loạn.</PsychicDrone.description>
+  <!-- EN: a [psychicDroneLevel] psychic drone will buzz the area around [map_definite] for [gameConditionDuration_duration], pushing all people of the [psychicDroneGender] gender towards insanity -->
+  <PsychicDrone.descriptionFuture>một luồng nhiễu sóng tâm linh ở mức [psychicDroneLevel] sẽ vang dội khắp khu vực xung quanh [map_definite] trong [gameConditionDuration_duration], đẩy tất cả những người mang giới tính [psychicDroneGender] tới bờ vực điên loạn</PsychicDrone.descriptionFuture>
+  <!-- EN: The psychic drone is ending. -->
+  <PsychicDrone.endMessage>Nhiễu sóng tâm linh đang dần kết thúc.</PsychicDrone.endMessage>
+  <!-- EN: Every {0} colonist feels a wave of anxiety and anger!\n\nSome distant engine of hatred is stirring. It is projecting a psychic drone onto this site through an orbital amplifier, tuned to only affect {0}s. For a few days, some people's mood will be quite a bit worse.\n\nThe drone level is {1}. -->
+  <PsychicDrone.letterText>Mọi dân thuộc địa mang giới tính {0} đều cảm thấy một làn sóng bất an và phẫn nộ!\n\nMột cỗ máy căm hận nào đó từ nơi xa xôi đang khuấy động. Nó đang phóng một luồng nhiễu sóng tâm linh xuống địa điểm này thông qua một bộ khuếch đại quỹ đạo, được điều chỉnh để chỉ tác động đến giới {0}. Trong vài ngày tới, tâm trạng của một số người sẽ trở nên tệ hơn khá nhiều.\n\nMức nhiễu sóng là {1}.</PsychicDrone.letterText>
+
+  <!-- EN: psychic soothe -->
+  <PsychicSoothe.label>sóng xoa dịu tâm linh</PsychicSoothe.label>
+  <!-- EN: A distant archotech is emitting psychic signals through an orbital amplifier, calming people and stabilizing their minds. -->
+  <PsychicSoothe.description>Một thực thể Archotech ở xa đang phát ra các tín hiệu tâm linh thông qua một bộ khuếch đại quỹ đạo, giúp mọi người bình tĩnh và ổn định tâm trí.</PsychicSoothe.description>
+  <!-- EN: The psychic soothe is ending. -->
+  <PsychicSoothe.endMessage>Sóng xoa dịu tâm linh đang dần kết thúc.</PsychicSoothe.endMessage>
+  <!-- EN: Every {0} colonist smiles with contentment!\n\nSome distant engine of happiness is stirring. It is projecting a psychic drone onto this site through an orbital amplifier, tuned to only affect {0}s. For a few days, some people's mood will be quite a bit better. -->
+  <PsychicSoothe.letterText>Mọi dân thuộc địa mang giới tính {0} đều mỉm cười mãn nguyện!\n\nMột cỗ máy hạnh phúc nào đó từ nơi xa xôi đang khuấy động. Nó đang phóng một luồng sóng tâm linh xuống địa điểm này thông qua một bộ khuếch đại quỹ đạo, được điều chỉnh để chỉ tác động đến giới {0}. Trong vài ngày tới, tâm trạng của một số người sẽ trở nên tốt hơn khá nhiều.</PsychicSoothe.letterText>
+
+  <!-- EN: solar flare -->
+  <SolarFlare.label>bão từ mặt trời</SolarFlare.label>
+  <!-- EN: A solar flare is blasting the planet. The electromagnetic interference will prevent most electrical devices from working. -->
+  <SolarFlare.description>Một cơn bão từ mặt trời đang quét qua hành tinh. Nhiễu loạn điện từ sẽ khiến hầu hết các thiết bị điện ngừng hoạt động.</SolarFlare.description>
+  <!-- EN: The solar flare is ending. -->
+  <SolarFlare.endMessage>Bão từ mặt trời đang dần kết thúc.</SolarFlare.endMessage>
+  <!-- EN: A solar flare has begun.\n\nThe intense radiation will shut down all electrical devices.\n\nIt should pass in about a day. -->
+  <SolarFlare.letterText>Một cơn bão từ mặt trời đã bắt đầu.\n\nBức xạ cường độ cao sẽ làm sập toàn bộ các thiết bị điện.\n\nHiện tượng này sẽ qua đi sau khoảng một ngày.</SolarFlare.letterText>
+
+  <!-- EN: toxic fallout -->
+  <ToxicFallout.label>bụi phóng xạ độc</ToxicFallout.label>
+  <!-- EN: A plume of toxic dust is slowly settling over this entire region. Any living thing not under a roof will be slowly poisoned, and items left outside will corrode. -->
+  <ToxicFallout.description>Một đám mây bụi độc đang từ từ lắng xuống toàn bộ khu vực này. Bất kỳ sinh vật sống nào không ở dưới mái che sẽ bị nhiễm độc dần dần, còn vật phẩm để ngoài trời sẽ bị ăn mòn.</ToxicFallout.description>
+  <!-- EN: a cloud of toxic fallout will blanket the area around [map_definite] for [gameConditionDuration_duration], killing outdoor plant and animal life -->
+  <ToxicFallout.descriptionFuture>một đám mây bụi phóng xạ độc sẽ bao trùm khu vực xung quanh [map_definite] trong [gameConditionDuration_duration], giết chết thực vật và động vật ở ngoài trời</ToxicFallout.descriptionFuture>
+  <!-- EN: The worst of the toxic fallout has settled. -->
+  <ToxicFallout.endMessage>Đợt bụi phóng xạ độc tồi tệ nhất đã lắng xuống.</ToxicFallout.endMessage>
+  <!-- EN: A distant chemical fire has released a plume of poison over this entire region.\n\nAny person or creature not under a roof will be slowly sickened by the toxic dust settling out of the atmosphere.\n\nIt will last for anywhere between a few days to nearly a quadrum. -->
+  <ToxicFallout.letterText>Một vụ cháy hóa chất ở xa đã giải phóng một đám mây khí độc bao trùm toàn bộ khu vực này.\n\nBất kỳ người hay sinh vật nào không ở dưới mái che sẽ bị nhiễm bệnh dần dần do lớp bụi độc từ khí quyển lắng xuống.\n\nTình trạng này sẽ kéo dài từ vài ngày cho tới gần một quý.</ToxicFallout.letterText>
+
+  <!-- EN: volcanic winter -->
+  <VolcanicWinter.label>mùa đông núi lửa</VolcanicWinter.label>
+  <!-- EN: Some distant volcano or fire is choking the atmosphere with ash, significantly reducing the amount of light which reaches the surface. Temperatures will be colder and plants will grow slower. -->
+  <VolcanicWinter.description>Một ngọn núi lửa hoặc đám cháy nào đó ở xa đang làm bầu khí quyển đặc quánh tro bụi, làm giảm đáng kể lượng ánh sáng chiếu tới bề mặt. Nhiệt độ sẽ lạnh hơn và cây cối sẽ phát triển chậm hơn.</VolcanicWinter.description>
+  <!-- EN: a layer of ash will be deposited in the upper atmosphere, reducing sunlight around [map_definite] for [gameConditionDuration_duration], seriously harming the local ecosystem -->
+  <VolcanicWinter.descriptionFuture>một lớp tro bụi sẽ lắng đọng ở tầng khí quyển trên cao, làm giảm ánh sáng mặt trời quanh [map_definite] trong [gameConditionDuration_duration], gây tổn hại nghiêm trọng cho hệ sinh thái địa phương</VolcanicWinter.descriptionFuture>
+  <!-- EN: Most of the ash has settled. -->
+  <VolcanicWinter.endMessage>Phần lớn tro bụi đã lắng xuống.</VolcanicWinter.endMessage>
+  <!-- EN: Some distant volcano or fire has begun spewing massive quantities of ash into the atmosphere.\n\nAsh in the atmosphere will obscure the sun. Temperatures will drop and plants will suffer for lack of sunlight. It could pass in a few weeks, or it might last many quadrums. -->
+  <VolcanicWinter.letterText>Một ngọn núi lửa hoặc đám cháy nào đó ở xa đã bắt đầu phun một lượng tro bụi khổng lồ vào bầu khí quyển.\n\nTro bụi trong khí quyển sẽ che khuất ánh mặt trời. Nhiệt độ sẽ giảm xuống và cây cối sẽ còi cọc do thiếu ánh sáng mặt trời. Hiện tượng này có thể qua đi sau vài tuần, hoặc có thể kéo dài nhiều quý.</VolcanicWinter.letterText>
+  
+</LanguageData>

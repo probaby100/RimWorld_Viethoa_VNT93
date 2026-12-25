@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+<!-- EN: gestate agrihand -->
+  <Agrihand.label>nuôi cấy robot nông nghiệp</Agrihand.label>
+  <!-- EN: Gestate an agrihand mechanoid. -->
+  <Agrihand.description>Nuôi cấy một robot nông nghiệp cơ giới.</Agrihand.description>
+  <!-- EN: Gestating mech. -->
+  <Agrihand.jobString>Đang nuôi cấy cơ giới.</Agrihand.jobString>
+
+  <!-- EN: gestate cleansweeper -->
+  <Cleansweeper.label>nuôi cấy robot quét dọn</Cleansweeper.label>
+  <!-- EN: Gestate a cleansweeper mechanoid. -->
+  <Cleansweeper.description>Nuôi cấy một robot quét dọn cơ giới.</Cleansweeper.description>
+  <!-- EN: Gestating mech. -->
+  <Cleansweeper.jobString>Đang nuôi cấy cơ giới.</Cleansweeper.jobString>
+
+  <!-- EN: gestate constructoid -->
+  <Constructoid.label>nuôi cấy robot xây dựng</Constructoid.label>
+  <!-- EN: Gestate a constructoid mechanoid. -->
+  <Constructoid.description>Nuôi cấy một robot xây dựng cơ giới.</Constructoid.description>
+  <!-- EN: Gestating mech. -->
+  <Constructoid.jobString>Đang nuôi cấy cơ giới.</Constructoid.jobString>
+
+  <!-- EN: gestate fabricor -->
+  <Fabricor.label>nuôi cấy robot chế tác</Fabricor.label>
+  <!-- EN: Gestate a fabricor mechanoid. -->
+  <Fabricor.description>Nuôi cấy một robot chế tác cơ giới.</Fabricor.description>
+  <!-- EN: Gestating mech. -->
+  <Fabricor.jobString>Đang nuôi cấy cơ giới.</Fabricor.jobString>
+
+  <!-- EN: gestate lifter -->
+  <Lifter.label>nuôi cấy robot khuân vác</Lifter.label>
+  <!-- EN: Gestate a lifter mechanoid. -->
+  <Lifter.description>Nuôi cấy một robot khuân vác cơ giới.</Lifter.description>
+  <!-- EN: Gestating mech. -->
+  <Lifter.jobString>Đang nuôi cấy cơ giới.</Lifter.jobString>
+
+  <!-- EN: gestate militor -->
+  <Militor.label>nuôi cấy cơ giới binh nhì</Militor.label>
+  <!-- EN: Gestate a militor mechanoid. -->
+  <Militor.description>Nuôi cấy một đơn vị cơ giới binh nhì.</Militor.description>
+  <!-- EN: Gestating mech. -->
+  <Militor.jobString>Đang nuôi cấy cơ giới.</Militor.jobString>
+
+  <!-- EN: gestate paramedic -->
+  <Paramedic.label>nuôi cấy robot cứu thương</Paramedic.label>
+  <!-- EN: Gestate a paramedic mechanoid. -->
+  <Paramedic.description>Nuôi cấy một robot cứu thương cơ giới.</Paramedic.description>
+  <!-- EN: Gestating mech. -->
+  <Paramedic.jobString>Đang nuôi cấy cơ giới.</Paramedic.jobString>
+  
+</LanguageData>

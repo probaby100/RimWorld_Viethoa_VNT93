@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+<!-- EN: participant count -->
+  <AnimaTreeLinking.comps.0.label>số lượng người tham dự</AnimaTreeLinking.comps.0.label>
+
+  <!-- EN: Depending on ritual quality, the bestowee gets up to 3 bonus honor. Other participants get up to +6 mood boost for 6 days. -->
+  <BestowingCeremony.description>Tùy thuộc vào chất lượng nghi lễ, người được phong tước sẽ nhận thêm tối đa 3 điểm Danh Dự Hoàng Gia. Những người tham dự khác nhận được tối đa +6 điểm tâm trạng trong 6 ngày.</BestowingCeremony.description>
+  <!-- EN: participant count -->
+  <BestowingCeremony.comps.0.label>số lượng người tham dự</BestowingCeremony.comps.0.label>
+  <!-- EN: room impressiveness -->
+  <BestowingCeremony.comps.1.label>độ ấn tượng của phòng</BestowingCeremony.comps.1.label>
+  <!-- EN: Terrible -->
+  <BestowingCeremony.outcomeChances.0.label>Tệ hại</BestowingCeremony.outcomeChances.0.label>
+  <!-- EN: Unimpressive -->
+  <BestowingCeremony.outcomeChances.1.label>Tầm thường</BestowingCeremony.outcomeChances.1.label>
+  <!-- EN: Honorable -->
+  <BestowingCeremony.outcomeChances.2.label>Vinh dự</BestowingCeremony.outcomeChances.2.label>
+  <!-- EN: Grandiose -->
+  <BestowingCeremony.outcomeChances.3.label>Trang trọng uy nghi</BestowingCeremony.outcomeChances.3.label>
+  
+</LanguageData>

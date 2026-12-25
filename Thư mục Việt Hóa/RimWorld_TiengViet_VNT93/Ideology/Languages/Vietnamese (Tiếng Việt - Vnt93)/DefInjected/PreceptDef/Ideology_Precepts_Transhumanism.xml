@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+<!-- EN: Demanded -->
+  <AgeReversal_Demanded.label>Yêu cầu</AgeReversal_Demanded.label>
+  <!-- EN: Why get old? If over age 25, one must have a once-yearly age reversal treatment in the biosculpter pod. -->
+  <AgeReversal_Demanded.description>Sao phải già đi chứ? Nếu trên 25 tuổi, mỗi năm một lần bắt buộc phải thực hiện liệu trình đảo ngược tuổi già trong buồng tái tạo sinh học.</AgeReversal_Demanded.description>
+
+  <!-- EN: despised -->
+  <BioSculpter_Despised.label>khinh ghét</BioSculpter_Despised.label>
+  <!-- EN: Biosculpter pods violate the purity human flesh and should never be used. -->
+  <BioSculpter_Despised.description>Buồng tái tạo sinh học xâm phạm sự thuần khiết của xác thịt con người và không bao giờ nên được sử dụng.</BioSculpter_Despised.description>
+
+  <!-- EN: Accelerated -->
+  <Biosculpting_Accelerated.label>Tăng tốc</Biosculpting_Accelerated.label>
+  <!-- EN: All biosculpting cycles take half the usual time. -->
+  <Biosculpting_Accelerated.description>Mọi chu kỳ tái tạo sinh học chỉ mất một nửa thời gian thông thường.</Biosculpting_Accelerated.description>
+
+  <!-- EN: preferred -->
+  <NeuralSupercharge_Preferred.label>ưa chuộng</NeuralSupercharge_Preferred.label>
+  <!-- EN: Having a neural supercharge is the new standard. Without it, you're obsolete. -->
+  <NeuralSupercharge_Preferred.description>Được siêu nạp thần kinh là tiêu chuẩn mới. Không có nó, bạn đã lỗi thời rồi.</NeuralSupercharge_Preferred.description>
+
+  <!-- EN: preferred -->
+  <SleepAccelerator_Preferred.label>ưa chuộng</SleepAccelerator_Preferred.label>
+  <!-- EN: One should always use a sleep accelerator. Slow-sleeping is just foolishly wasting your potential. -->
+  <SleepAccelerator_Preferred.description>Người ta luôn nên sử dụng máy tăng tốc giấc ngủ. Ngủ chậm chạp chỉ là đang phung phí tiềm năng của mình một cách ngu ngốc.</SleepAccelerator_Preferred.description>
+  
+</LanguageData>

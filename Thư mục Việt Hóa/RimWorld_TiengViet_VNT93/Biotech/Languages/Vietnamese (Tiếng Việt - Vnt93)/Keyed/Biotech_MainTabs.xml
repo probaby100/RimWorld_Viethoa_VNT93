@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+<!-- Misc -->
+  <!-- EN: Need mechanitor colonist -->
+  <MissingRequiredMechanitor>Cần có người điều khiển robot cơ giới</MissingRequiredMechanitor>
+  <!-- EN: {0} not studied -->
+  <NotStudied>{0} chưa được nghiên cứu</NotStudied>
+  <!-- EN: Requires study of -->
+  <StudyRequirements>Yêu cầu nghiên cứu</StudyRequirements>
+  <!-- EN: Preferred xenotypes -->
+  <PreferredXenotypes>Chủng gen ưa chuộng</PreferredXenotypes>
+
+  <!-- Work tab -->
+  <!-- EN: {0_nameDef} is only {1} years old. {2} work can only be done from age {3} -->
+  <WorkDisabledAge>{0_nameDef} mới chỉ {1} tuổi. Công việc {2} chỉ có thể thực hiện từ năm {3} tuổi</WorkDisabledAge>
+  <!-- EN: Click to change work mode. -->
+  <ClickToChangeWorkMode>Nhấp để đổi chế độ làm việc.</ClickToChangeWorkMode>
+
+
+</LanguageData>

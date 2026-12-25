@@ -1,0 +1,628 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+<!-- EN: attended party -->
+  <AttendedParty.label>dự tiệc</AttendedParty.label>
+  <!-- EN:
+    <li>tale_noun->[ATTENDER_nameDef] attending [ORGANIZER_nameDef]'s party</li>
+    <li>tale_noun->[ATTENDER_nameDef] relaxing with [ORGANIZER_nameDef] at a party</li>
+    <li>image->[ATTENDER_nameFull] having a conversation with [ORGANIZER_nameFull] [circumstance_group]</li>
+    <li>image->[ATTENDER_nameFull] getting a drink from [ORGANIZER_nameFull] [circumstance_group]</li>
+    <li>image->[ATTENDER_nameFull] chatting with [ORGANIZER_nameFull] [circumstance_group]</li>
+    <li>image->[ORGANIZER_nameFull] welcoming [ATTENDER_nameFull] [circumstance_group]</li>
+    <li>image->[ORGANIZER_nameFull] introducing [ATTENDER_nameFull] to a friend [circumstance_group]</li>
+    <li>circumstance_phrase->with a broad grin</li>
+    <li>circumstance_phrase->with a laugh</li>
+    <li>circumstance_phrase->with a [AdjectiveFriendly] smile</li>
+    <li>circumstance_phrase->while laughing uproariously</li>
+    <li>circumstance_phrase->while [AdjectiveFriendly]</li>
+    <li>desc_sentence->[Quantity_adjphrase] [PersonJob]s are involved in the conversation.</li>
+    <li>desc_sentence->The area is decorated with [Color] and [Color].</li>
+    <li>desc_sentence->[Quantity_adjphrase] [Animal]s play nearby.</li>
+  -->
+  <AttendedParty.rulePack.rulesStrings>
+    <li>tale_noun->cảnh [ATTENDER_nameDef] tham dự bữa tiệc của [ORGANIZER_nameDef]</li>
+    <li>tale_noun->cảnh [ATTENDER_nameDef] thư giãn cùng [ORGANIZER_nameDef] tại một bữa tiệc</li>
+    <li>image->[ATTENDER_nameFull] đang trò chuyện cùng [ORGANIZER_nameFull], [circumstance_group]</li>
+    <li>image->[ATTENDER_nameFull] đang nhận một ly đồ uống từ [ORGANIZER_nameFull], [circumstance_group]</li>
+    <li>image->[ATTENDER_nameFull] đang tán gẫu cùng [ORGANIZER_nameFull], [circumstance_group]</li>
+    <li>image->[ORGANIZER_nameFull] đang chào đón [ATTENDER_nameFull], [circumstance_group]</li>
+    <li>image->[ORGANIZER_nameFull] đang giới thiệu [ATTENDER_nameFull] với một người bạn, [circumstance_group]</li>
+    <li>circumstance_phrase->với nụ cười tươi rói</li>
+    <li>circumstance_phrase->cùng tiếng cười giòn tan</li>
+    <li>circumstance_phrase->với một nụ cười [AdjectiveFriendly]</li>
+    <li>circumstance_phrase->trong lúc cười vang sảng khoái</li>
+    <li>circumstance_phrase->với thái độ vô cùng [AdjectiveFriendly]</li>
+    <li>desc_sentence->[Quantity_adjphrase] [PersonJob] đang tham gia vào cuộc trò chuyện.</li>
+    <li>desc_sentence->Khu vực này được trang hoàng bằng sắc [Color] và [Color].</li>
+    <li>desc_sentence->[Quantity_adjphrase] [Animal] đang nô đùa gần đó.</li>
+  </AttendedParty.rulePack.rulesStrings>
+  
+  <!-- EN: built snowman -->
+  <BuiltSnowman.label>đắp người tuyết</BuiltSnowman.label>
+  <!-- EN:
+    <li>tale_noun->[PAWN_nameDef] building a snowman</li>
+    <li>tale_noun->[PAWN_nameDef] playing in the snow</li>
+    <li>image->[PAWN_nameFull] forming a snowball [circumstance_group]</li>
+    <li>image->[PAWN_nameFull] rolling a giant ball of snow on the ground [circumstance_group]</li>
+    <li>image->[PAWN_nameFull] arranging [Vegetable]s into a rough human face [circumstance_group]</li>
+    <li>image->[PAWN_nameFull] lying down in the snow [circumstance_group]</li>
+    <li>circumstance_phrase->while enveloped in [Quantity_adjphrase] parkas</li>
+    <li>circumstance_phrase->while obscured in a light snowstorm</li>
+    <li>circumstance_phrase->while [PAWN_possessive] friends build a fort</li>
+    <li>circumstance_phrase->while [PAWN_possessive] friends build a snowman family</li>
+    <li>desc_sentence->A [Color] aurora shines in the background.</li>
+    <li>desc_sentence->In the distance, a [Community] is covered with snow.</li>
+    <li>desc_sentence->A field of [Vegetable]s is barely visible through the snow.</li>
+    <li>desc_sentence->A snow-covered [TerrainFeature] can be seen far away.</li>
+  -->
+  <BuiltSnowman.rulePack.rulesStrings>
+    <li>tale_noun->cảnh [PAWN_nameDef] đắp người tuyết</li>
+    <li>tale_noun->cảnh [PAWN_nameDef] nô đùa trong tuyết</li>
+    <li>image->[PAWN_nameFull] đang nặn một quả cầu tuyết, [circumstance_group]</li>
+    <li>image->[PAWN_nameFull] đang lăn một quả cầu tuyết khổng lồ trên mặt đất, [circumstance_group]</li>
+    <li>image->[PAWN_nameFull] đang xếp các loại rau củ như [Vegetable] thành khuôn mặt người thô sơ, [circumstance_group]</li>
+    <li>image->[PAWN_nameFull] đang nằm dài trên nền tuyết, [circumstance_group]</li>
+    <li>circumstance_phrase->trong lúc khoác lên mình [Quantity_adjphrase] lớp áo khoác chống rét</li>
+    <li>circumstance_phrase->trong lúc bị che khuất giữa cơn bão tuyết nhẹ</li>
+    <li>circumstance_phrase->trong khi những người bạn [PAWN_possessive] dựng một pháo đài tuyết</li>
+    <li>circumstance_phrase->trong khi những người bạn [PAWN_possessive] nặn cả một gia đình người tuyết</li>
+    <li>desc_sentence->Một dải cực quang màu [Color] tỏa sáng rực rỡ nơi hậu cảnh.</li>
+    <li>desc_sentence->Ở đằng xa, một [Community] bị tuyết phủ trắng xóa.</li>
+    <li>desc_sentence->Một cánh đồng trồng [Vegetable] ẩn hiện mờ nhạt dưới lớp tuyết dày.</li>
+    <li>desc_sentence->Có thể thấy thấp thoáng từ xa một [TerrainFeature] phủ đầy tuyết trắng.</li>
+  </BuiltSnowman.rulePack.rulesStrings>
+<!-- EN: buried corpse -->
+  <BuriedCorpse.label>chôn cất thi thể</BuriedCorpse.label>
+  <!-- EN:
+    <li>tale_noun->[DIGGER_nameDef] burying [CORPSE_nameDef]</li>
+    <li>tale_noun->[DIGGER_nameDef] laying [CORPSE_nameDef] to rest</li>
+    <li>image->[DIGGER_nameFull] standing next to [CORPSE_nameFull]'s grave [circumstance_group]</li>
+    <li>image->[DIGGER_nameFull] sitting next to [CORPSE_nameFull]'s grave [circumstance_group]</li>
+    <li>image->[DIGGER_nameFull] leaning against [CORPSE_nameFull]'s grave [circumstance_group]</li>
+    <li>image->[DIGGER_nameFull] scribing text on [CORPSE_nameFull]'s grave [circumstance_group]</li>
+    <li>image->[DIGGER_nameFull] drawing art on [CORPSE_nameFull]'s grave [circumstance_group]</li>
+    <li>image->[DIGGER_nameFull] placing [CORPSE_nameFull]'s body within a grave [circumstance_group]</li>
+    <li>circumstance_phrase->with a [AdjectiveAngsty] expression</li>
+    <li>circumstance_phrase->and consumed in thought</li>
+    <li>circumstance_phrase->while gazing at a faraway [TerrainFeature]</li>
+    <li>circumstance_phrase->and talking quietly to the memorial</li>
+    <li>desc_sentence->A [Color] aurora shines in the background.</li>
+    <li>desc_sentence->In the distance, a [Community] is covered with snow.</li>
+    <li>desc_sentence->A spectral image of [CORPSE_nameDef] looks over the scene with a [AdjectiveFriendly] expression.</li>
+    <li>desc_sentence->A spectral image of [CORPSE_nameDef] stands next to [DIGGER_nameDef], wearing a [AdjectiveFriendly] expression.</li>
+    <li>desc_sentence->A spectral image of [CORPSE_nameDef] looks over the scene with a [AdjectiveAngsty] expression.</li>
+    <li>desc_sentence->A spectral image of [CORPSE_nameDef] stands next to [DIGGER_nameDef], wearing a [AdjectiveAngsty] expression.</li>
+    <li>desc_sentence->[Quantity_adjphrase] [Animal]s rest near the scene.</li>
+  -->
+  <BuriedCorpse.rulePack.rulesStrings>
+    <li>tale_noun->việc [DIGGER_nameDef] chôn cất [CORPSE_nameDef]</li>
+    <li>tale_noun->việc [DIGGER_nameDef] đưa [CORPSE_nameDef] về nơi an nghỉ cuối cùng</li>
+    <li>image->[DIGGER_nameFull] đang đứng bên ngôi mộ của [CORPSE_nameFull], [circumstance_group]</li>
+    <li>image->[DIGGER_nameFull] đang ngồi cạnh ngôi mộ của [CORPSE_nameFull], [circumstance_group]</li>
+    <li>image->[DIGGER_nameFull] đang tựa mình vào bia mộ của [CORPSE_nameFull], [circumstance_group]</li>
+    <li>image->[DIGGER_nameFull] đang khắc chữ lên bia mộ của [CORPSE_nameFull], [circumstance_group]</li>
+    <li>image->[DIGGER_nameFull] đang vẽ hoa văn lên bia mộ của [CORPSE_nameFull], [circumstance_group]</li>
+    <li>image->[DIGGER_nameFull] đang đặt thi thể của [CORPSE_nameFull] xuống huyệt mộ, [circumstance_group]</li>
+    <li>circumstance_phrase->với vẻ mặt [AdjectiveAngsty]</li>
+    <li>circumstance_phrase->và chìm đắm trong suy tư</li>
+    <li>circumstance_phrase->trong lúc hướng ánh nhìn về một [TerrainFeature] nơi xa thẳm</li>
+    <li>circumstance_phrase->và khẽ khàng trò chuyện trước bia tưởng niệm</li>
+    <li>desc_sentence->Một dải cực quang màu [Color] tỏa sáng rực rỡ nơi hậu cảnh.</li>
+    <li>desc_sentence->Ở đằng xa, một [Community] bị tuyết phủ trắng xóa.</li>
+    <li>desc_sentence->Bóng ma của [CORPSE_nameDef] đang dõi theo cảnh tượng với vẻ mặt [AdjectiveFriendly].</li>
+    <li>desc_sentence->Bóng ma của [CORPSE_nameDef] đứng ngay cạnh [DIGGER_nameDef], mang vẻ mặt [AdjectiveFriendly].</li>
+    <li>desc_sentence->Bóng ma của [CORPSE_nameDef] đang dõi theo cảnh tượng với vẻ mặt [AdjectiveAngsty].</li>
+    <li>desc_sentence->Bóng ma của [CORPSE_nameDef] đứng ngay cạnh [DIGGER_nameDef], mang vẻ mặt [AdjectiveAngsty].</li>
+    <li>desc_sentence->[Quantity_adjphrase] [Animal] đang nghỉ ngơi gần khu vực này.</li>
+  </BuriedCorpse.rulePack.rulesStrings>
+  
+  <!-- EN: completed long construction project -->
+  <CompletedLongConstructionProject.label>hoàn thành công trình xây dựng lớn</CompletedLongConstructionProject.label>
+  <!-- EN:
+    <li>tale_noun->[PAWN_nameDef] finishing construction on a [OBJECT_label]</li>
+    <li>image->[PAWN_nameFull] building a [OBJECT_label] [circumstance_group]</li>
+    <li>image->[PAWN_nameFull] putting together a [OBJECT_label] [circumstance_group]</li>
+    <li>image->[PAWN_nameFull] polishing the surface of a [OBJECT_label] [circumstance_group]</li>
+    <li>image->[PAWN_nameFull] inscribing [PAWN_possessive] name on a [OBJECT_label] [circumstance_group]</li>
+    <li>circumstance_phrase->with a gleam in [PAWN_possessive] eye</li>
+    <li>circumstance_phrase->while wiping the sweat from [PAWN_possessive] forehead</li>
+    <li>circumstance_phrase->while covered in grime</li>
+    <li>circumstance_phrase->while smiling proudly</li>
+    <li>circumstance_phrase->with a satisfied expression on [PAWN_possessive] face</li>
+    <li>desc_sentence->The [OBJECT_label] appears to tower above [PAWN_nameDef].</li>
+    <li>desc_sentence->The [OBJECT_label] glows a soft [Color].</li>
+    <li>desc_sentence->The [OBJECT_label] is intricately detailed.</li>
+    <li>desc_sentence->[Quantity_adjphrase] [PersonJob]s marvel at the [OBJECT_label].</li>
+    <li>desc_sentence->[Quantity_adjphrase] [PersonJob]s gaze in awe.</li>
+  -->
+  <CompletedLongConstructionProject.rulePack.rulesStrings>
+    <li>tale_noun->việc [PAWN_nameDef] hoàn thành xây dựng một [OBJECT_label]</li>
+    <li>image->[PAWN_nameFull] đang xây dựng một [OBJECT_label], [circumstance_group]</li>
+    <li>image->[PAWN_nameFull] đang lắp ghép các phần của một [OBJECT_label], [circumstance_group]</li>
+    <li>image->[PAWN_nameFull] đang đánh bóng bề mặt của một [OBJECT_label], [circumstance_group]</li>
+    <li>image->[PAWN_nameFull] đang khắc tên tuổi [PAWN_possessive] lên một [OBJECT_label], [circumstance_group]</li>
+    <li>circumstance_phrase->với ánh mắt [PAWN_possessive] lóe lên tia rạng rỡ</li>
+    <li>circumstance_phrase->trong lúc lau mồ hôi trên vầng trán [PAWN_possessive]</li>
+    <li>circumstance_phrase->trong tình trạng người lấm lem bụi bẩn</li>
+    <li>circumstance_phrase->với nụ cười đầy tự hào</li>
+    <li>circumstance_phrase->với vẻ mặt mãn nguyện hiện rõ trên gương mặt [PAWN_possessive]</li>
+    <li>desc_sentence->[OBJECT_label] trông sừng sững vượt hẳn lên trên [PAWN_nameDef].</li>
+    <li>desc_sentence->[OBJECT_label] tỏa ra ánh sáng màu [Color] dịu nhẹ.</li>
+    <li>desc_sentence->[OBJECT_label] được chế tác với vô số chi tiết tinh xảo.</li>
+    <li>desc_sentence->[Quantity_adjphrase] [PersonJob] đang trầm trồ thán phục trước [OBJECT_label].</li>
+    <li>desc_sentence->[Quantity_adjphrase] [PersonJob] đang ngước nhìn đầy kinh ngạc.</li>
+  </CompletedLongConstructionProject.rulePack.rulesStrings>
+<!-- EN: completed long crafting project -->
+  <CompletedLongCraftingProject.label>hoàn thành dự án chế tạo lớn</CompletedLongCraftingProject.label>
+  <!-- EN:
+    <li>tale_noun->[PAWN_nameDef] completing work on a [OBJECT_label]</li>
+    <li>image->[PAWN_nameFull] working on a [OBJECT_label] [circumstance_group]</li>
+    <li>image->[PAWN_nameFull] polishing the surface of a [OBJECT_label] [circumstance_group]</li>
+    <li>image->[PAWN_nameFull] adding surface detail to a [OBJECT_label] [circumstance_group]</li>
+    <li>image->[PAWN_nameFull] inscribing [PAWN_possessive] name on a [OBJECT_label] [circumstance_group]</li>
+    <li>circumstance_phrase->with a gleam in [PAWN_possessive] eye</li>
+    <li>circumstance_phrase->while wiping the sweat from [PAWN_possessive] forehead</li>
+    <li>circumstance_phrase->while covered in grime</li>
+    <li>circumstance_phrase->while smiling proudly</li>
+    <li>circumstance_phrase->with a satisfied expression on [PAWN_possessive] face</li>
+    <li>desc_sentence->The [OBJECT_label] glows a soft [Color].</li>
+    <li>desc_sentence->The [OBJECT_label] is intricately detailed.</li>
+    <li>desc_sentence->[PAWN_nameDef] lifts the [OBJECT_label] seemingly without effort.</li>
+    <li>desc_sentence->[Quantity_adjphrase] [PersonJob]s marvel at the device.</li>
+    <li>desc_sentence->[Quantity_adjphrase] [PersonJob]s gaze in awe.</li>
+  -->
+  <CompletedLongCraftingProject.rulePack.rulesStrings>
+    <li>tale_noun->việc [PAWN_nameDef] hoàn thành chế tạo một [OBJECT_label]</li>
+    <li>image->[PAWN_nameFull] đang chế tác một [OBJECT_label], [circumstance_group]</li>
+    <li>image->[PAWN_nameFull] đang đánh bóng bề mặt của một [OBJECT_label], [circumstance_group]</li>
+    <li>image->[PAWN_nameFull] đang chạm trổ thêm chi tiết bề mặt cho một [OBJECT_label], [circumstance_group]</li>
+    <li>image->[PAWN_nameFull] đang khắc tên tuổi [PAWN_possessive] lên một [OBJECT_label], [circumstance_group]</li>
+    <li>circumstance_phrase->với ánh mắt [PAWN_possessive] lóe lên tia rạng rỡ</li>
+    <li>circumstance_phrase->trong lúc lau mồ hôi trên vầng trán [PAWN_possessive]</li>
+    <li>circumstance_phrase->trong tình trạng người lấm lem bụi bẩn</li>
+    <li>circumstance_phrase->với nụ cười đầy tự hào</li>
+    <li>circumstance_phrase->với vẻ mặt mãn nguyện hiện rõ trên gương mặt [PAWN_possessive]</li>
+    <li>desc_sentence->[OBJECT_label] tỏa ra ánh sáng màu [Color] dịu nhẹ.</li>
+    <li>desc_sentence->[OBJECT_label] được chế tác với vô số chi tiết tinh xảo.</li>
+    <li>desc_sentence->[PAWN_nameDef] nhấc bổng [OBJECT_label] lên một cách nhẹ nhàng như không.</li>
+    <li>desc_sentence->[Quantity_adjphrase] [PersonJob] đang trầm trồ thán phục trước món đồ.</li>
+    <li>desc_sentence->[Quantity_adjphrase] [PersonJob] đang ngước nhìn đầy kinh ngạc.</li>
+  </CompletedLongCraftingProject.rulePack.rulesStrings>
+  
+  <!-- EN: entered cryptosleep -->
+  <EnteredCryptosleep.label>bước vào ngủ đông</EnteredCryptosleep.label>
+  <!-- EN:
+    <li>tale_noun->[PAWN_nameDef] entering cryptosleep</li>
+    <li>image->[PAWN_nameFull] lying down inside a cryptosleep casket [circumstance_group]</li>
+    <li>image->[PAWN_nameFull] opening an empty cryptosleep casket [circumstance_group]</li>
+    <li>image->[PAWN_nameFull] sealing themselves inside a cryptosleep casket [circumstance_group]</li>
+    <li>image->[PAWN_nameFull] looking through the wall of a cryptosleep casket at a world they're about to leave [circumstance_group]</li>
+    <li>circumstance_phrase->with a [AdjectiveAngsty] expression</li>
+    <li>circumstance_phrase->while consumed in thought</li>
+    <li>circumstance_phrase->while gazing at a faraway [TerrainFeature]</li>
+    <li>circumstance_phrase->and talking quietly to themselves</li>
+    <li>desc_sentence->[Quantity_adjphrase] [Animal]s rest near the scene.</li>
+    <li>desc_sentence->[Quantity_adjphrase] [Enemy]s approach the area.</li>
+    <li>desc_sentence->[PAWN_nameDef] radiates determination.</li>
+    <li>desc_sentence->[PAWN_nameDef] is visibly wounded.</li>
+    <li>desc_sentence->A [Color] aurora shines in the background.</li>
+    <li>desc_sentence->[Quantity_adjphrase] filled cryptosleep caskets surround the scene.</li>
+  -->
+  <EnteredCryptosleep.rulePack.rulesStrings>
+    <li>tale_noun->việc [PAWN_nameDef] bước vào trạng thái ngủ đông</li>
+    <li>image->[PAWN_nameFull] đang nằm xuống bên trong một chiếc kén ngủ đông, [circumstance_group]</li>
+    <li>image->[PAWN_nameFull] đang mở nắp một chiếc kén ngủ đông trống không, [circumstance_group]</li>
+    <li>image->[PAWN_nameFull] đang tự đóng kín mình bên trong một chiếc kén ngủ đông, [circumstance_group]</li>
+    <li>image->[PAWN_nameFull] đang nhìn xuyên qua lớp vỏ kén ngủ đông về thế giới mà bản thân sắp sửa rời xa, [circumstance_group]</li>
+    <li>circumstance_phrase->với vẻ mặt [AdjectiveAngsty]</li>
+    <li>circumstance_phrase->trong lúc chìm đắm trong suy tư</li>
+    <li>circumstance_phrase->trong lúc hướng ánh nhìn về một [TerrainFeature] nơi xa thẳm</li>
+    <li>circumstance_phrase->và khẽ khàng tự nhủ một mình</li>
+    <li>desc_sentence->[Quantity_adjphrase] [Animal] đang nghỉ ngơi gần khu vực này.</li>
+    <li>desc_sentence->[Quantity_adjphrase] [Enemy] đang tiến lại gần khu vực này.</li>
+    <li>desc_sentence->[PAWN_nameDef] toát lên vẻ quyết tâm sắt đá.</li>
+    <li>desc_sentence->[PAWN_nameDef] mang thương tích thấy rõ.</li>
+    <li>desc_sentence->Một dải cực quang màu [Color] tỏa sáng rực rỡ nơi hậu cảnh.</li>
+    <li>desc_sentence->[Quantity_adjphrase] chiếc kén ngủ đông đã có người nằm bên trong bao quanh lấy khung cảnh.</li>
+  </EnteredCryptosleep.rulePack.rulesStrings>
+<!-- EN: gained master skill -->
+  <GainedMasterSkillWithoutPassion.label>đạt trình độ bậc thầy kỹ năng</GainedMasterSkillWithoutPassion.label>
+  <!-- EN:
+    <li>tale_noun->[PAWN_nameDef] becoming a master at [SKILL_label] tasks</li>
+    <li>image->[PAWN_nameFull] practicing [SKILL_label] skills [circumstance_group]</li>
+    <li>image->[PAWN_nameFull] reading a tome on [SKILL_label] methods [circumstance_group]</li>
+    <li>image->[PAWN_nameFull] receiving training in [SKILL_label] skills [circumstance_group]</li>
+    <li>image->[PAWN_nameFull] working feverishly [circumstance_group]</li>
+    <li>image->[PAWN_nameFull] finishing a project [circumstance_group]</li>
+    <li>circumstance_phrase->while covered in sweat</li>
+    <li>circumstance_phrase->with visible exhaustion</li>
+    <li>circumstance_phrase->with a [AdjectiveAngsty] expression</li>
+    <li>circumstance_phrase->with a bored expression</li>
+    <li>desc_sentence->The scene is surrounded by [Quantity_adjphrase] failed experiments.</li>
+    <li>desc_sentence->The scene is surrounded by [Quantity_adjphrase] books.</li>
+    <li>desc_sentence->[PAWN_possessive] skill is visible in the work.</li>
+    <li>desc_sentence->[Quantity_adjphrase] [PersonJob]s watch with amazement.</li>
+    <li>desc_sentence->[Quantity_adjphrase] [Animal]s watch with amazement.</li>
+    <li>desc_sentence->[Quantity_adjphrase] ethereal spirits of ancient masters watch from above.</li>
+  -->
+  <GainedMasterSkillWithoutPassion.rulePack.rulesStrings>
+    <li>tale_noun->việc [PAWN_nameDef] trở thành bậc thầy trong các công việc [SKILL_label]</li>
+    <li>image->[PAWN_nameFull] đang rèn luyện kỹ năng [SKILL_label], [circumstance_group]</li>
+    <li>image->[PAWN_nameFull] đang nghiền ngẫm một cuốn sách dày về phương pháp [SKILL_label], [circumstance_group]</li>
+    <li>image->[PAWN_nameFull] đang được huấn luyện về kỹ năng [SKILL_label], [circumstance_group]</li>
+    <li>image->[PAWN_nameFull] đang làm việc điên cuồng không ngơi nghỉ, [circumstance_group]</li>
+    <li>image->[PAWN_nameFull] đang hoàn tất một công việc đầy tâm huyết, [circumstance_group]</li>
+    <li>circumstance_phrase->trong tình trạng người ướt đẫm mồ hôi</li>
+    <li>circumstance_phrase->với vẻ mệt mỏi kiệt sức lộ rõ</li>
+    <li>circumstance_phrase->với vẻ mặt [AdjectiveAngsty]</li>
+    <li>circumstance_phrase->với vẻ mặt chán chường</li>
+    <li>desc_sentence->Xung quanh cảnh tượng ngổn ngang [Quantity_adjphrase] thử nghiệm thất bại.</li>
+    <li>desc_sentence->Xung quanh cảnh tượng chất đầy [Quantity_adjphrase] cuốn sách.</li>
+    <li>desc_sentence->Trình độ tay nghề [PAWN_possessive] thể hiện rõ rệt qua tác phẩm.</li>
+    <li>desc_sentence->[Quantity_adjphrase] [PersonJob] đang đứng nhìn đầy kinh ngạc.</li>
+    <li>desc_sentence->[Quantity_adjphrase] [Animal] đang đứng nhìn đầy kinh ngạc.</li>
+    <li>desc_sentence->[Quantity_adjphrase] linh hồn hư ảo của các bậc thầy cổ đại đang dõi theo từ trên cao.</li>
+  </GainedMasterSkillWithoutPassion.rulePack.rulesStrings>
+  
+  <!-- EN: gained master skill with passion -->
+  <GainedMasterSkillWithPassion.label>đạt trình độ bậc thầy kỹ năng đầy đam mê</GainedMasterSkillWithPassion.label>
+  <!-- EN:
+    <li>tale_noun->[PAWN_nameDef] becoming a master at [SKILL_label] tasks</li>
+    <li>image->[PAWN_nameFull] practicing [SKILL_label] skills [circumstance_group]</li>
+    <li>image->[PAWN_nameFull] reading a tome on [SKILL_label] methods [circumstance_group]</li>
+    <li>image->[PAWN_nameFull] receiving training for [SKILL_label] skills [circumstance_group]</li>
+    <li>image->[PAWN_nameFull] working feverishly [circumstance_group]</li>
+    <li>image->[PAWN_nameFull] finishing a project [circumstance_group]</li>
+    <li>circumstance_phrase->with a [AdjectiveFriendly] expression</li>
+    <li>circumstance_phrase->with a joyous expression</li>
+    <li>circumstance_phrase->while [VerbFriendly]</li>
+    <li>circumstance_phrase->with an exuberant shout</li>
+    <li>circumstance_phrase->while covered in sweat</li>
+    <li>circumstance_phrase->with visible exhaustion</li>
+    <li>desc_sentence->The subject is surrounded by the results of [Quantity_adjphrase] failed experiments.</li>
+    <li>desc_sentence->The subject is surrounded by [Quantity_adjphrase] books.</li>
+    <li>desc_sentence->[PAWN_possessive] skill is visible in the work.</li>
+    <li>desc_sentence->[Quantity_adjphrase] [PersonJob]s watch with amazement.</li>
+    <li>desc_sentence->[Quantity_adjphrase] [Animal]s watch with amazement.</li>
+    <li>desc_sentence->[Quantity_adjphrase] ethereal spirits of ancient masters watch from above.</li>
+  -->
+  <GainedMasterSkillWithPassion.rulePack.rulesStrings>
+    <li>tale_noun->việc [PAWN_nameDef] trở thành bậc thầy trong các công việc [SKILL_label]</li>
+    <li>image->[PAWN_nameFull] đang rèn luyện kỹ năng [SKILL_label], [circumstance_group]</li>
+    <li>image->[PAWN_nameFull] đang nghiền ngẫm một cuốn sách dày về phương pháp [SKILL_label], [circumstance_group]</li>
+    <li>image->[PAWN_nameFull] đang được đào tạo về kỹ năng [SKILL_label], [circumstance_group]</li>
+    <li>image->[PAWN_nameFull] đang làm việc say mê cuồng nhiệt, [circumstance_group]</li>
+    <li>image->[PAWN_nameFull] đang hoàn tất một công trình tâm đắc, [circumstance_group]</li>
+    <li>circumstance_phrase->với vẻ mặt [AdjectiveFriendly]</li>
+    <li>circumstance_phrase->với vẻ mặt hân hoan rạng rỡ</li>
+    <li>circumstance_phrase->trong khi [VerbFriendly]</li>
+    <li>circumstance_phrase->cùng tiếng reo hò phấn khích</li>
+    <li>circumstance_phrase->trong tình trạng người ướt đẫm mồ hôi</li>
+    <li>circumstance_phrase->với vẻ mệt mỏi kiệt sức lộ rõ</li>
+    <li>desc_sentence->Xung quanh nhân vật chính chất đầy tàn tích của [Quantity_adjphrase] thử nghiệm thất bại.</li>
+    <li>desc_sentence->Xung quanh nhân vật chính chất đầy [Quantity_adjphrase] cuốn sách.</li>
+    <li>desc_sentence->Trình độ tay nghề [PAWN_possessive] thể hiện rõ rệt qua tác phẩm.</li>
+    <li>desc_sentence->[Quantity_adjphrase] [PersonJob] đang đứng nhìn đầy kinh ngạc.</li>
+    <li>desc_sentence->[Quantity_adjphrase] [Animal] đang đứng nhìn đầy kinh ngạc.</li>
+    <li>desc_sentence->[Quantity_adjphrase] linh hồn hư ảo của các bậc thầy cổ đại đang dõi theo từ trên cao.</li>
+  </GainedMasterSkillWithPassion.rulePack.rulesStrings>
+<!-- EN: increased menagerie -->
+  <IncreasedMenagerie.label>mở rộng bầy thú nuôi</IncreasedMenagerie.label>
+  <!-- EN:
+    <li>tale_noun(p=3)->[HUMAN_nameDef] recruiting yet another animal to [HUMAN_possessive] growing [AnimalGroup]</li>
+    <li>tale_noun->[HUMAN_nameDef] being followed around by a [AnimalGroup]</li>
+    <li>tale_noun->[HUMAN_nameDef]'s taming of [ANIMAL_nameDef]</li>
+    <li>image->[HUMAN_nameFull] taming [ANIMAL_nameFull] [circumstance_group]</li>
+    <li>image->[HUMAN_nameFull] offering a morsel of food to [ANIMAL_nameFull] [circumstance_group]</li>
+    <li>image->[HUMAN_nameFull] whispering to a skittish [ANIMAL_label] [circumstance_group]</li>
+    <li>image->[HUMAN_nameFull] calming a wild [ANIMAL_label] [circumstance_group]</li>
+    <li>circumstance_phrase->with great care and caution</li>
+    <li>circumstance_phrase->with a smile</li>
+    <li>circumstance_phrase->while exhausted but happy</li>
+    <li>circumstance_phrase->with a [AnimalGroup] in the background</li>
+    <li>desc_sentence->[HUMAN_nameDef] is surrounded by uncountable [Animal]s.</li>
+    <li>desc_sentence->[ANIMAL_nameDef] is moving to join a [AnimalGroup] of its kin.</li>
+    <li>desc_sentence->The scene is packed with [Animal]s and [Animal]s.</li>
+    <li>desc_sentence->A line of uncountable [Animal]s waits to be tamed by [HUMAN_nameDef].</li>
+  -->
+  <IncreasedMenagerie.rulePack.rulesStrings>
+    <li>tale_noun(p=3)->việc [HUMAN_nameDef] thu nạp thêm một con vật nữa vào [AnimalGroup] thú ngày càng lớn mạnh [HUMAN_possessive]</li>
+    <li>tale_noun->việc [HUMAN_nameDef] có cả một [AnimalGroup] thú đi theo khắp nơi</li>
+    <li>tale_noun->việc [HUMAN_nameDef] thuần hóa [ANIMAL_nameDef]</li>
+    <li>image->[HUMAN_nameFull] đang thuần hóa [ANIMAL_nameFull], [circumstance_group]</li>
+    <li>image->[HUMAN_nameFull] đang đưa một mẩu thức ăn cho [ANIMAL_nameFull], [circumstance_group]</li>
+    <li>image->[HUMAN_nameFull] đang thì thầm với một con [ANIMAL_label] nhút nhát, [circumstance_group]</li>
+    <li>image->[HUMAN_nameFull] đang vỗ về một con [ANIMAL_label] hoang dã, [circumstance_group]</li>
+    <li>circumstance_phrase->với sự cẩn trọng và tỉ mỉ hết mực</li>
+    <li>circumstance_phrase->với nụ cười trên môi</li>
+    <li>circumstance_phrase->dù kiệt sức nhưng vẫn rạng rỡ niềm vui</li>
+    <li>circumstance_phrase->với một [AnimalGroup] thú thấp thoáng nơi hậu cảnh</li>
+    <li>desc_sentence->Vô số [Animal] đang vây kín xung quanh [HUMAN_nameDef].</li>
+    <li>desc_sentence->[ANIMAL_nameDef] đang tiến bước đến gia nhập một [AnimalGroup] đồng loại của nó.</li>
+    <li>desc_sentence->Khung cảnh chật kín [Animal] và [Animal].</li>
+    <li>desc_sentence->Cả một hàng dài vô số [Animal] đang xếp hàng chờ được [HUMAN_nameDef] thuần hóa.</li>
+  </IncreasedMenagerie.rulePack.rulesStrings>
+  
+  <!-- EN: meditated -->
+  <Meditated.label>thiền định</Meditated.label>
+  <!-- EN:
+    <li>tale_noun->[PAWN_nameDef] meditating</li>
+    <li>image->[PAWN_nameFull] sitting under a [TreeType] tree, [circumstance_group]</li>
+    <li>image->[PAWN_nameFull] sitting quietly, [circumstance_group]</li>
+    <li>image->[PAWN_nameFull] gazing into the distance and [circumstance_group]</li>
+    <li>image->[PAWN_nameFull] closing [PAWN_possessive] eyes and [circumstance_group]</li>
+    <li>circumstance_phrase->radiating serenity</li>
+    <li>circumstance_phrase->with a tranquil smile</li>
+    <li>circumstance_phrase->with a [VerbFriendly] smile</li>
+    <li>circumstance_phrase->glowing softly</li>
+    <li>circumstance_phrase->surrounded by a [Color] aura</li>
+    <li>desc_sentence->[Quantity_adjphrase] [PersonJob]s gaze upon [PAWN_objective].</li>
+    <li>desc_sentence->[PAWN_pronoun] is surrounded by [Quantity_adjphrase] [Animal]s.</li>
+    <li>desc_sentence->[Quantity_adjphrase] [Animal]s rest peacefully.</li>
+    <li>desc_sentence->[Quantity_adjphrase] [Enemy]s are awestruck by the scene.</li>
+  -->
+  <Meditated.rulePack.rulesStrings>
+    <li>tale_noun->cảnh [PAWN_nameDef] ngồi thiền định</li>
+    <li>image->[PAWN_nameFull] đang ngồi dưới tán cây [TreeType], [circumstance_group]</li>
+    <li>image->[PAWN_nameFull] đang ngồi tĩnh lặng, [circumstance_group]</li>
+    <li>image->[PAWN_nameFull] đang phóng tầm mắt về nơi xa xăm và [circumstance_group]</li>
+    <li>image->[PAWN_nameFull] đang nhắm nghiền đôi mắt [PAWN_possessive] và [circumstance_group]</li>
+    <li>circumstance_phrase->tỏa ra vẻ thanh thản an nhiên</li>
+    <li>circumstance_phrase->nở nụ cười hiền hòa tĩnh tại</li>
+    <li>circumstance_phrase->mang dáng vẻ [VerbFriendly]</li>
+    <li>circumstance_phrase->tỏa ánh sáng dịu nhẹ</li>
+    <li>circumstance_phrase->chìm trong vầng hào quang màu [Color]</li>
+    <li>desc_sentence->[Quantity_adjphrase] [PersonJob] đang chiêm ngưỡng [PAWN_objective].</li>
+    <li>desc_sentence->[Quantity_adjphrase] [Animal] đang quây quần xung quanh [PAWN_pronoun].</li>
+    <li>desc_sentence->[Quantity_adjphrase] [Animal] đang nằm nghỉ ngơi thanh bình.</li>
+    <li>desc_sentence->[Quantity_adjphrase] [Enemy] sững sờ kính nể trước cảnh tượng ấy.</li>
+  </Meditated.rulePack.rulesStrings>
+<!-- EN: mined valuable -->
+  <MinedValuable.label>khai thác mạch khoáng quý</MinedValuable.label>
+  <!-- EN:
+    <li>tale_noun->[PAWN_nameDef] mining a rich vein of [MATERIAL_label]</li>
+    <li>image->[PAWN_nameFull] working a [MATERIAL_label] wall with mining tools, [circumstance_group]</li>
+    <li>image->[PAWN_nameFull] holding up a chunk of [MATERIAL_label], [circumstance_group]</li>
+    <li>image->[PAWN_nameFull] resting against a wall of [MATERIAL_label], [circumstance_group]</li>
+    <li>image->[PAWN_nameFull] coordinating an excavation team against a rich vein of [MATERIAL_label], [circumstance_group]</li>
+    <li>image->[PAWN_nameFull] carefully inspecting a rich vein of [MATERIAL_label], [circumstance_group]</li>
+    <li>circumstance_phrase->sweating heavily</li>
+    <li>circumstance_phrase->wearing a [AdjectiveFriendly] expression</li>
+    <li>circumstance_phrase->wearing a [AdjectiveFriendly] expression</li>
+    <li>circumstance_phrase->smiling proudly</li>
+    <li>circumstance_phrase->a satisfied expression on [PAWN_possessive] face</li>
+    <li>desc_sentence->[Quantity_adjphrase] [ally]s assist.</li>
+    <li>desc_sentence->[Quantity_adjphrase] [Animal]s wander the area.</li>
+    <li>desc_sentence->There is a [Community] in the background.</li>
+    <li>desc_sentence->[Quantity_adjphrase] further veins are visible in the distance.</li>
+    <li>desc_sentence->A [TerrainFeature] is visible in the distance.</li>
+    <li>desc_sentence->[PAWN_nameDef] is sweaty and dirty from work.</li>
+  -->
+  <MinedValuable.rulePack.rulesStrings>
+    <li>tale_noun->việc [PAWN_nameDef] khai thác một mạch [MATERIAL_label] giàu trữ lượng</li>
+    <li>image->[PAWN_nameFull] đang dùng dụng cụ khai mỏ đục khoét vách đá chứa [MATERIAL_label], [circumstance_group]</li>
+    <li>image->[PAWN_nameFull] đang giơ cao một khối [MATERIAL_label], [circumstance_group]</li>
+    <li>image->[PAWN_nameFull] đang tựa lưng nghỉ bên vách quặng [MATERIAL_label], [circumstance_group]</li>
+    <li>image->[PAWN_nameFull] đang điều phối một đội khai quật tiến đánh vào mạch [MATERIAL_label] giàu trữ lượng, [circumstance_group]</li>
+    <li>image->[PAWN_nameFull] đang cẩn thận kiểm tra một mạch [MATERIAL_label] giàu trữ lượng, [circumstance_group]</li>
+    <li>circumstance_phrase->mồ hôi tuôn ra như tắm</li>
+    <li>circumstance_phrase->mang vẻ mặt [AdjectiveFriendly]</li>
+    <li>circumstance_phrase->mang vẻ mặt [AdjectiveFriendly]</li>
+    <li>circumstance_phrase->nở nụ cười đầy tự hào</li>
+    <li>circumstance_phrase->với vẻ mãn nguyện hiện rõ trên khuôn mặt [PAWN_possessive]</li>
+    <li>desc_sentence->[Quantity_adjphrase] [ally] đang hỗ trợ bên cạnh.</li>
+    <li>desc_sentence->[Quantity_adjphrase] [Animal] đang lang thang quanh khu vực này.</li>
+    <li>desc_sentence->Nơi hậu cảnh hiện lên một [Community].</li>
+    <li>desc_sentence->Có thể trông thấy [Quantity_adjphrase] mạch quặng khác ở đằng xa.</li>
+    <li>desc_sentence->Có thể trông thấy một [TerrainFeature] ở đằng xa.</li>
+    <li>desc_sentence->[PAWN_nameDef] nhễ nhại mồ hôi và lấm lem bùn đất sau lúc lao động.</li>
+  </MinedValuable.rulePack.rulesStrings>
+  
+  <!-- EN: played game -->
+  <PlayedGame.label>chơi trò chơi</PlayedGame.label>
+  <!-- EN:
+    <li>tale_noun->[PAWN_nameDef] relaxing at a [OBJECT_label]</li>
+    <li>tale_noun->[PAWN_nameDef] playing games at a [OBJECT_label]</li>
+    <li>tale_noun->[PAWN_nameDef] enjoying [PAWN_objective]self at a [OBJECT_label]</li>
+    <li>image->[PAWN_nameFull] waiting in a chair, [circumstance_group]</li>
+    <li>image->[PAWN_nameFull] poised over the [OBJECT_label], [circumstance_group]</li>
+    <li>image->[PAWN_nameFull] sitting next to the [OBJECT_label], [circumstance_group]</li>
+    <li>image->[PAWN_nameFull] winning at a [OBJECT_label], [circumstance_group]</li>
+    <li>image->[PAWN_nameFull] losing at a [OBJECT_label], [circumstance_group]</li>
+    <li>circumstance_phrase->tense with energy</li>
+    <li>circumstance_phrase->[PAWN_possessive] body loose and relaxed</li>
+    <li>circumstance_phrase->planning [PAWN_possessive] next action</li>
+    <li>circumstance_phrase->gently massaging [PAWN_possessive] wrists</li>
+    <li>circumstance_phrase->[angstyverb] with a [AdjectiveAngsty] expression</li>
+    <li>circumstance_phrase->wearing a [AdjectiveAngsty] look</li>
+    <li>circumstance_phrase->[angstyverb]</li>
+    <li>desc_sentence->A [Color] aurora shines in the background.</li>
+    <li>desc_sentence->In the distance, a [Community] is visible.</li>
+    <li>desc_sentence->In the distance, a [TerrainFeature] is visible.</li>
+    <li>desc_sentence->[Quantity_adjphrase] [PersonJob]s are playing as well.</li>
+    <li>desc_sentence->[Quantity_adjphrase] [Animal]s play nearby.</li>
+    <li>desc_sentence->[PAWN_nameDef] is glowing with a [Color] aura.</li>
+    <li>desc_sentence->[PAWN_nameDef]'s features are exaggerated.</li>
+    <li>desc_sentence->[PAWN_nameDef] towers above the scene.</li>
+    <li>desc_sentence->[Quantity_adjphrase] [PersonJob]s are slumped in defeat.</li>
+  -->
+  <PlayedGame.rulePack.rulesStrings>
+    <li>tale_noun->cảnh [PAWN_nameDef] thư giãn bên [OBJECT_label]</li>
+    <li>tale_noun->cảnh [PAWN_nameDef] chơi trò giải trí bên [OBJECT_label]</li>
+    <li>tale_noun->cảnh [PAWN_nameDef] tự mua vui cho bản thân [PAWN_objective] bên [OBJECT_label]</li>
+    <li>image->[PAWN_nameFull] đang ngồi chờ trên ghế, [circumstance_group]</li>
+    <li>image->[PAWN_nameFull] đang chăm chú cúi người bên [OBJECT_label], [circumstance_group]</li>
+    <li>image->[PAWN_nameFull] đang ngồi ngay cạnh [OBJECT_label], [circumstance_group]</li>
+    <li>image->[PAWN_nameFull] đang giành chiến thắng tại [OBJECT_label], [circumstance_group]</li>
+    <li>image->[PAWN_nameFull] đang thua cuộc tại [OBJECT_label], [circumstance_group]</li>
+    <li>circumstance_phrase->căng tràn sức sống đầy hồi hộp</li>
+    <li>circumstance_phrase->với cơ thể [PAWN_possessive] thả lỏng đầy thư thái</li>
+    <li>circumstance_phrase->trong lúc tính toán nước đi tiếp theo [PAWN_possessive]</li>
+    <li>circumstance_phrase->vừa nhẹ nhàng xoa bóp cổ tay [PAWN_possessive]</li>
+    <li>circumstance_phrase->đang [angstyverb] với vẻ mặt [AdjectiveAngsty]</li>
+    <li>circumstance_phrase->mang vẻ mặt [AdjectiveAngsty]</li>
+    <li>circumstance_phrase->đang [angstyverb]</li>
+    <li>desc_sentence->Một dải cực quang màu [Color] tỏa sáng rực rỡ nơi hậu cảnh.</li>
+    <li>desc_sentence->Ở đằng xa thấp thoáng bóng dáng một [Community].</li>
+    <li>desc_sentence->Ở đằng xa có thể trông thấy một [TerrainFeature].</li>
+    <li>desc_sentence->[Quantity_adjphrase] [PersonJob] cũng đang cùng chơi.</li>
+    <li>desc_sentence->[Quantity_adjphrase] [Animal] đang nô đùa gần đó.</li>
+    <li>desc_sentence->[PAWN_nameDef] tỏa ra vầng hào quang màu [Color].</li>
+    <li>desc_sentence->Các đường nét của [PAWN_nameDef] được khắc họa đầy cường điệu.</li>
+    <li>desc_sentence->[PAWN_nameDef] sừng sững vượt trội hơn hẳn toàn bộ khung cảnh.</li>
+    <li>desc_sentence->[Quantity_adjphrase] [PersonJob] gục xuống rũ rượi vì thua cuộc.</li>
+  </PlayedGame.rulePack.rulesStrings>
+<!-- EN: prayed -->
+  <Prayed.label>cầu nguyện</Prayed.label>
+  <!-- EN:
+    <li>tale_noun->[PAWN_nameDef] praying</li>
+    <li>tale_noun->[PAWN_nameDef] praying to a higher power</li>
+    <li>image->[PAWN_nameFull] gazing into the distance and [circumstance_group]</li>
+    <li>image->[PAWN_nameFull] closing [PAWN_possessive] eyes and [circumstance_group]</li>
+    <li>image->[PAWN_nameFull] clasping [PAWN_possessive] hands and [circumstance_group]</li>
+    <li>image->[PAWN_nameFull] looking into the sky and [circumstance_group]</li>
+    <li>circumstance_phrase->radiating serenity</li>
+    <li>circumstance_phrase->whispering softly</li>
+    <li>circumstance_phrase->wearing a hopeful expression</li>
+    <li>circumstance_phrase->glowing softly</li>
+    <li>circumstance_phrase->surrounded by a [Color] aura</li>
+    <li>desc_sentence->[Quantity_adjphrase] [PersonJob]s gaze upon [PAWN_objective].</li>
+    <li>desc_sentence->[PAWN_pronoun] is surrounded by [Quantity_adjphrase] [Animal]s.</li>
+    <li>desc_sentence->[Quantity_adjphrase] [Animal]s rest peacefully.</li>
+    <li>desc_sentence->[Quantity_adjphrase] [Enemy]s are awestruck by the scene.</li>
+  -->
+  <Prayed.rulePack.rulesStrings>
+    <li>tale_noun->cảnh [PAWN_nameDef] cầu nguyện</li>
+    <li>tale_noun->cảnh [PAWN_nameDef] cầu nguyện trước một đấng tối cao</li>
+    <li>image->[PAWN_nameFull] đang phóng tầm mắt về nơi xa xăm và [circumstance_group]</li>
+    <li>image->[PAWN_nameFull] đang nhắm nghiền đôi mắt [PAWN_possessive] và [circumstance_group]</li>
+    <li>image->[PAWN_nameFull] đang chắp chặt đôi bàn tay [PAWN_possessive] và [circumstance_group]</li>
+    <li>image->[PAWN_nameFull] đang ngước nhìn lên bầu trời và [circumstance_group]</li>
+    <li>circumstance_phrase->tỏa ra vẻ thanh thản an nhiên</li>
+    <li>circumstance_phrase->khẽ khàng thì thầm cầu khẩn</li>
+    <li>circumstance_phrase->mang vẻ mặt tràn đầy hy vọng</li>
+    <li>circumstance_phrase->tỏa ánh sáng dịu nhẹ</li>
+    <li>circumstance_phrase->chìm trong vầng hào quang màu [Color]</li>
+    <li>desc_sentence->[Quantity_adjphrase] [PersonJob] đang hướng ánh nhìn về phía [PAWN_objective].</li>
+    <li>desc_sentence->[Quantity_adjphrase] [Animal] đang quây quần xung quanh [PAWN_pronoun].</li>
+    <li>desc_sentence->[Quantity_adjphrase] [Animal] đang nằm nghỉ ngơi thanh bình.</li>
+    <li>desc_sentence->[Quantity_adjphrase] [Enemy] sững sờ kính nể trước cảnh tượng ấy.</li>
+  </Prayed.rulePack.rulesStrings>
+  
+  <!-- EN: put into cryptosleep -->
+  <PutIntoCryptosleep.label>đưa vào kén ngủ đông</PutIntoCryptosleep.label>
+  <!-- EN:
+    <li>tale_noun->[CARRIER_nameDef] putting [SLEEPER_nameDef] into cryptosleep</li>
+    <li>image->[CARRIER_nameFull] placing [SLEEPER_nameDef] inside a cryptosleep casket [circumstance_group]</li>
+    <li>image->[CARRIER_nameFull] opening an empty cryptosleep casket while supporting [SLEEPER_nameDef] [circumstance_group]</li>
+    <li>image->[CARRIER_nameFull] sealing [SLEEPER_nameDef] inside a cryptosleep casket [circumstance_group]</li>
+    <li>image->[CARRIER_nameFull] walking away as [SLEEPER_nameDef] looks through the wall of a cryptosleep casket [circumstance_group]</li>
+    <li>circumstance_phrase(p=3)->with a [AdjectiveAny] expression</li>
+    <li>circumstance_phrase->while consumed in thought</li>
+    <li>circumstance_phrase->while gazing at a faraway [TerrainFeature]</li>
+    <li>circumstance_phrase->with visible tension between the two</li>
+    <li>desc_sentence->[Quantity_adjphrase] [Animal]s rest near the scene.</li>
+    <li>desc_sentence->[Quantity_adjphrase] [Enemy]s approach the area.</li>
+    <li>desc_sentence->[CARRIER_nameDef] radiates determination.</li>
+    <li>desc_sentence->[SLEEPER_nameDef] is visibly wounded.</li>
+    <li>desc_sentence->[SLEEPER_nameDef] looks exhausted.</li>
+    <li>desc_sentence->[Quantity_adjphrase] filled cryptosleep caskets surround the scene.</li>
+  -->
+  <PutIntoCryptosleep.rulePack.rulesStrings>
+    <li>tale_noun->việc [CARRIER_nameDef] đưa [SLEEPER_nameDef] vào trạng thái ngủ đông</li>
+    <li>image->[CARRIER_nameFull] đang đặt [SLEEPER_nameDef] vào bên trong một chiếc kén ngủ đông, [circumstance_group]</li>
+    <li>image->[CARRIER_nameFull] đang đỡ [SLEEPER_nameDef] trong khi mở một chiếc kén ngủ đông trống không, [circumstance_group]</li>
+    <li>image->[CARRIER_nameFull] đang niêm phong [SLEEPER_nameDef] bên trong một chiếc kén ngủ đông, [circumstance_group]</li>
+    <li>image->[CARRIER_nameFull] đang bước đi trong lúc [SLEEPER_nameDef] nhìn xuyên qua lớp vỏ kén ngủ đông, [circumstance_group]</li>
+    <li>circumstance_phrase(p=3)->với vẻ mặt [AdjectiveAny]</li>
+    <li>circumstance_phrase->trong lúc chìm đắm trong suy tư</li>
+    <li>circumstance_phrase->trong lúc hướng ánh nhìn về một [TerrainFeature] nơi xa thẳm</li>
+    <li>circumstance_phrase->cùng bầu không khí căng thẳng lộ rõ giữa hai người</li>
+    <li>desc_sentence->[Quantity_adjphrase] [Animal] đang nghỉ ngơi gần khu vực này.</li>
+    <li>desc_sentence->[Quantity_adjphrase] [Enemy] đang tiến lại gần khu vực này.</li>
+    <li>desc_sentence->[CARRIER_nameDef] toát lên vẻ quyết tâm sắt đá.</li>
+    <li>desc_sentence->[SLEEPER_nameDef] mang thương tích thấy rõ.</li>
+    <li>desc_sentence->[SLEEPER_nameDef] trông kiệt sức rã rời.</li>
+    <li>desc_sentence->[Quantity_adjphrase] chiếc kén ngủ đông đã có người nằm bên trong bao quanh lấy khung cảnh.</li>
+  </PutIntoCryptosleep.rulePack.rulesStrings>
+<!-- EN: stripped -->
+  <Stripped.label>bị lột đồ</Stripped.label>
+  <!-- EN:
+    <li>tale_noun->[TAKER_nameDef] stripping [STRIPPED_nameDef]</li>
+    <li>image->[TAKER_nameFull] disrobing [STRIPPED_nameFull] in public [circumstance_group]</li>
+    <li>image->[TAKER_nameFull] removing the clothes of [STRIPPED_nameFull] [circumstance_group]</li>
+    <li>image->[TAKER_nameFull] holding an armful of [Apparel]s while standing next to [STRIPPED_nameFull], who is completely naked [circumstance_group]</li>
+    <li>image->[TAKER_nameFull] waiting patiently as [STRIPPED_nameFull] removes [STRIPPED_possessive] clothes [circumstance_group]</li>
+    <li>circumstance_phrase->with a sense of purpose</li>
+    <li>circumstance_phrase->with no hint of shame</li>
+    <li>circumstance_phrase->while others look on</li>
+    <li>circumstance_phrase->for no apparent reason</li>
+    <li>circumstance_phrase->while confused animals look on</li>
+    <li>desc_sentence->[STRIPPED_nameDef] is visibly aroused.</li>
+    <li>desc_sentence->[STRIPPED_nameDef] is covered in unexplained moisture.</li>
+    <li>desc_sentence->[STRIPPED_nameDef] is breathing heavily for no obvious reason.</li>
+    <li>desc_sentence->[STRIPPED_nameDef] is fondling a shrub.</li>
+    <li>desc_sentence->[STRIPPED_nameDef] wears only a [AdjectiveAngsty] expression.</li>
+  -->
+  <Stripped.rulePack.rulesStrings>
+    <li>tale_noun->cảnh [TAKER_nameDef] lột sạch quần áo của [STRIPPED_nameDef]</li>
+    <li>image->[TAKER_nameFull] đang lột quần áo của [STRIPPED_nameFull] ngay giữa chốn đông người, [circumstance_group]</li>
+    <li>image->[TAKER_nameFull] đang cởi bỏ quần áo của [STRIPPED_nameFull], [circumstance_group]</li>
+    <li>image->[TAKER_nameFull] đang ôm cả đống [Apparel] trong khi đứng cạnh [STRIPPED_nameFull] trần truồng hoàn toàn, [circumstance_group]</li>
+    <li>image->[TAKER_nameFull] đang kiên nhẫn chờ đợi khi [STRIPPED_nameFull] tự cởi bỏ bộ quần áo [STRIPPED_possessive], [circumstance_group]</li>
+    <li>circumstance_phrase->với vẻ đầy chủ đích</li>
+    <li>circumstance_phrase->chẳng hề có chút hổ thẹn nào</li>
+    <li>circumstance_phrase->trong khi những người khác đứng nhìn</li>
+    <li>circumstance_phrase->chẳng vì lý do rõ ràng nào</li>
+    <li>circumstance_phrase->trong khi bầy thú ngơ ngác đứng nhìn</li>
+    <li>desc_sentence->[STRIPPED_nameDef] lộ rõ vẻ hưng phấn.</li>
+    <li>desc_sentence->[STRIPPED_nameDef] ướt đẫm thứ hơi ẩm không rõ nguồn gốc.</li>
+    <li>desc_sentence->[STRIPPED_nameDef] đang thở hổn hển chẳng vì lý do gì rõ ràng.</li>
+    <li>desc_sentence->[STRIPPED_nameDef] đang mơn trớn một bụi cây.</li>
+    <li>desc_sentence->[STRIPPED_nameDef] trên người chỉ mang độc một vẻ mặt [AdjectiveAngsty].</li>
+  </Stripped.rulePack.rulesStrings>
+  
+  <!-- EN: visited grave -->
+  <VisitedGrave.label>viếng mộ</VisitedGrave.label>
+  <!-- EN:
+    <li>tale_noun->[VISITOR_nameDef] visiting the grave of [CORPSE_nameDef]</li>
+    <li>tale_noun->[VISITOR_nameDef] visiting [CORPSE_nameDef]'s grave</li>
+    <li>image->[VISITOR_nameFull] standing next to [CORPSE_nameFull]'s grave [circumstance_group]</li>
+    <li>image->[VISITOR_nameFull] sitting next to [CORPSE_nameFull]'s grave [circumstance_group]</li>
+    <li>image->[VISITOR_nameFull] leaning against [CORPSE_nameFull]'s grave [circumstance_group]</li>
+    <li>image->[VISITOR_nameFull] reading the text on [CORPSE_nameFull]'s grave [circumstance_group]</li>
+    <li>image->[VISITOR_nameFull] looking at the art on [CORPSE_nameFull]'s grave [circumstance_group]</li>
+    <li>circumstance_phrase->with a [AdjectiveAngsty] expression</li>
+    <li>circumstance_phrase->and consumed in thought</li>
+    <li>circumstance_phrase->while gazing at a faraway [TerrainFeature]</li>
+    <li>circumstance_phrase->and talking quietly to the memorial</li>
+    <li>desc_sentence->A [Color] aurora shines in the background.</li>
+    <li>desc_sentence->In the distance, a [Community] is covered with snow.</li>
+    <li>desc_sentence->A spectral image of [CORPSE_nameDef] looks over the scene with a [AdjectiveFriendly] expression.</li>
+    <li>desc_sentence->A spectral image of [CORPSE_nameDef] stands next to [VISITOR_nameDef], wearing a [AdjectiveFriendly] expression.</li>
+    <li>desc_sentence->A spectral image of [CORPSE_nameDef] looks over the scene with a [AdjectiveAngsty] expression.</li>
+    <li>desc_sentence->A spectral image of [CORPSE_nameDef] stands next to [VISITOR_nameDef], wearing a [AdjectiveAngsty] expression.</li>
+    <li>desc_sentence->[Quantity_adjphrase] [Animal]s rest near the scene.</li>
+  -->
+  <VisitedGrave.rulePack.rulesStrings>
+    <li>tale_noun->cảnh [VISITOR_nameDef] đến viếng mộ của [CORPSE_nameDef]</li>
+    <li>tale_noun->chuyến viếng mộ [CORPSE_nameDef] của [VISITOR_nameDef]</li>
+    <li>image->[VISITOR_nameFull] đang đứng bên ngôi mộ của [CORPSE_nameFull], [circumstance_group]</li>
+    <li>image->[VISITOR_nameFull] đang ngồi cạnh ngôi mộ của [CORPSE_nameFull], [circumstance_group]</li>
+    <li>image->[VISITOR_nameFull] đang tựa mình vào bia mộ của [CORPSE_nameFull], [circumstance_group]</li>
+    <li>image->[VISITOR_nameFull] đang đọc dòng chữ khắc trên bia mộ của [CORPSE_nameFull], [circumstance_group]</li>
+    <li>image->[VISITOR_nameFull] đang ngắm nhìn hoa văn trên bia mộ của [CORPSE_nameFull], [circumstance_group]</li>
+    <li>circumstance_phrase->với vẻ mặt [AdjectiveAngsty]</li>
+    <li>circumstance_phrase->và chìm đắm trong suy tư</li>
+    <li>circumstance_phrase->trong lúc hướng ánh nhìn về một [TerrainFeature] nơi xa thẳm</li>
+    <li>circumstance_phrase->và khẽ khàng trò chuyện trước bia tưởng niệm</li>
+    <li>desc_sentence->Một dải cực quang màu [Color] tỏa sáng rực rỡ nơi hậu cảnh.</li>
+    <li>desc_sentence->Ở đằng xa, một [Community] bị tuyết phủ trắng xóa.</li>
+    <li>desc_sentence->Bóng ma của [CORPSE_nameDef] đang dõi theo cảnh tượng với vẻ mặt [AdjectiveFriendly].</li>
+    <li>desc_sentence->Bóng ma của [CORPSE_nameDef] đứng ngay cạnh [VISITOR_nameDef], mang vẻ mặt [AdjectiveFriendly].</li>
+    <li>desc_sentence->Bóng ma của [CORPSE_nameDef] đang dõi theo cảnh tượng với vẻ mặt [AdjectiveAngsty].</li>
+    <li>desc_sentence->Bóng ma của [CORPSE_nameDef] đứng ngay cạnh [VISITOR_nameDef], mang vẻ mặt [AdjectiveAngsty].</li>
+    <li>desc_sentence->[Quantity_adjphrase] [Animal] đang nghỉ ngơi gần khu vực này.</li>
+  </VisitedGrave.rulePack.rulesStrings>
+  
+</LanguageData>

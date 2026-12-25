@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+<!-- EN: detoxifier kidney -->
+  <DetoxifierKidney.label>thận lọc độc nhân tạo</DetoxifierKidney.label>
+  <!-- EN: An installed detoxifier kidney. Using a series of nanofilters, it can rapidly remove a vast range of toxins from the blood, making it effective against environmental toxins, venoms, and injected poisons. -->
+  <DetoxifierKidney.description>Một quả thận lọc độc nhân tạo đã được cấy ghép. Sử dụng một chuỗi các màng lọc nano, nó có thể nhanh chóng loại bỏ hàng loạt độc tố khỏi máu, mang lại hiệu quả cao trước độc tố môi trường, nọc độc và chất độc tiêm nhiễm.</DetoxifierKidney.description>
+  <!-- EN: a detoxifier kidney -->
+  <DetoxifierKidney.labelNoun>một quả thận lọc độc nhân tạo</DetoxifierKidney.labelNoun>
+  
+  <!-- EN: detoxifier lung -->
+  <DetoxifierLung.label>phổi lọc độc nhân tạo</DetoxifierLung.label>
+  <!-- EN: An installed detoxifier lung. Prevents lung rot in this lung and negates the irritation of acidic smog.\n\nNote that the detoxifier lung does not prevent the irritating effect of tox gas. -->
+  <DetoxifierLung.description>Một lá phổi lọc độc nhân tạo đã được cấy ghép. Ngăn ngừa bệnh thối phổi ở lá phổi này và triệt tiêu sự kích ứng từ sương mù axit.\n\nLưu ý rằng phổi lọc độc nhân tạo không ngăn được tác động gây kích ứng của khí độc.</DetoxifierLung.description>
+  <!-- EN: a detoxifier lung -->
+  <DetoxifierLung.labelNoun>một lá phổi lọc độc nhân tạo</DetoxifierLung.labelNoun>
+  
+</LanguageData>

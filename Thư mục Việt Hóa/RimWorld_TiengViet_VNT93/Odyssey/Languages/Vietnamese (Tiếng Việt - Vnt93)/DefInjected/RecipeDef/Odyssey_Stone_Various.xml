@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+<!-- EN: make vacstone blocks -->
+  <Make_StoneBlocksVacstone.label>cắt gạch đá chân không</Make_StoneBlocksVacstone.label>
+  <!-- EN: Cuts vacstone chunks into usable blocks. -->
+  <Make_StoneBlocksVacstone.description>Cắt các tảng đá chân không thành gạch có thể sử dụng được.</Make_StoneBlocksVacstone.description>
+  <!-- EN: Cutting stone blocks from chunk. -->
+  <Make_StoneBlocksVacstone.jobString>Đang cắt gạch đá từ tảng đá.</Make_StoneBlocksVacstone.jobString>
+  
+</LanguageData>

@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+<!-- EN:
+    <li>place_name->Sophiamunda</li>
+    <li>place_adjective->Sophian</li>
+    <li>place_summary->techno-feudal world</li>
+    <li>place_community->castle</li>
+    <li>place_community->palace</li>
+    <li>place_job->knight</li>
+    <li>place_job->squire</li>
+    <li>place_job->duke</li>
+    <li>place_job->maid</li>
+    <li>place_job->swordsmith</li>
+    <li>place_personalWeapon->persona plasmasword</li>
+    <li>place_personalWeapon->warhammer</li>
+    <li>place_massWeapon->an orbital mech cluster targeter</li>
+    <li>place_massWeapon->a bio-engineered plague</li>
+    <li>place_massWeapon->an army of fallen knights</li>
+    <li>place_foeLeader->revolutionist</li>
+    <li>place_foeSoldiers->rebels</li>
+  -->
+  <Sophiamunda.placeRules.rulesStrings>
+    <li>place_name->Tinh cầu Sophiamunda</li>
+    <li>place_adjective->Sophia</li>
+    <li>place_summary->thế giới phong kiến công nghệ</li>
+    <li>place_community->lâu đài</li>
+    <li>place_community->cung điện</li>
+    <li>place_job->hiệp sĩ</li>
+    <li>place_job->hầu cận hiệp sĩ</li>
+    <li>place_job->công tước</li>
+    <li>place_job->hầu gái</li>
+    <li>place_job->thợ rèn kiếm</li>
+    <li>place_personalWeapon->kiếm plasma có ý thức</li>
+    <li>place_personalWeapon->búa chiến</li>
+    <li>place_massWeapon->một máy chỉ thị cụm robot cơ giới quỹ đạo</li>
+    <li>place_massWeapon->một loại dịch bệnh biến đổi sinh học</li>
+    <li>place_massWeapon->một đội quân hiệp sĩ sa ngã</li>
+    <li>place_foeLeader->nhà cách mạng</li>
+    <li>place_foeSoldiers->quân nổi dậy</li>
+  </Sophiamunda.placeRules.rulesStrings>
+  
+</LanguageData>

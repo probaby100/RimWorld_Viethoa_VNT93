@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+<!-- EN: preferred -->
+  <SpaceHabitat_Preferred.label>ưa chuộng</SpaceHabitat_Preferred.label>
+  <!-- EN: Planetary living is for lower animals. We should live in orbit or among the stars. -->
+  <SpaceHabitat_Preferred.description>Cuộc sống trên hành tinh chỉ dành cho loài vật hạ đẳng. Chúng ta nên sống trên quỹ đạo hoặc giữa muôn vàn vì sao.</SpaceHabitat_Preferred.description>
+  <!-- EN: Planetside habitat -->
+  <SpaceHabitat_Preferred.comps.0.thoughtStageDescriptions.0>Môi trường sống trên mặt hành tinh</SpaceHabitat_Preferred.comps.0.thoughtStageDescriptions.0>
+  <!-- EN: Space habitat -->
+  <SpaceHabitat_Preferred.comps.0.thoughtStageDescriptions.1>Môi trường sống ngoài vũ trụ</SpaceHabitat_Preferred.comps.0.thoughtStageDescriptions.1>
+  
+</LanguageData>

@@ -1,8 +1,0 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<LanguageData>
-<!-- EN: tough -->
-  <Temperature_Tough.label>chịu đựng tốt</Temperature_Tough.label>
-  <!-- EN: Extreme temperatures don't bother us as much. -->
-  <Temperature_Tough.description>Nhiệt độ khắc nghiệt không làm chúng ta bận tâm nhiều lắm.</Temperature_Tough.description>
-  
-</LanguageData>

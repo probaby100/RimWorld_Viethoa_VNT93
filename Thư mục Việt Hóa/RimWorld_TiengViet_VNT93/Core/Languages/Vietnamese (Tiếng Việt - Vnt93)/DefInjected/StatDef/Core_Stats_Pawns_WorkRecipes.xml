@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+<!-- EN: butchery efficiency -->
+  <ButcheryFleshEfficiency.label>hiệu suất mổ thịt</ButcheryFleshEfficiency.label>
+  <!-- EN: The amount of meat produced when butchering flesh creatures.\n\nThe actual amount is also related to the creature's size. -->
+  <ButcheryFleshEfficiency.description>Lượng thịt tạo ra khi mổ xẻ các sinh vật bằng thịt.\n\nLượng thu được thực tế còn liên quan đến kích thước của sinh vật.</ButcheryFleshEfficiency.description>
+  
+  <!-- EN: butchery speed -->
+  <ButcheryFleshSpeed.label>tốc độ mổ thịt</ButcheryFleshSpeed.label>
+  <!-- EN: The speed at which this person butchers flesh creatures. -->
+  <ButcheryFleshSpeed.description>Tốc độ người này mổ xẻ các sinh vật bằng thịt.</ButcheryFleshSpeed.description>
+  
+  <!-- EN: mechanoid shredding efficiency -->
+  <ButcheryMechanoidEfficiency.label>hiệu suất tháo dỡ cơ giới</ButcheryMechanoidEfficiency.label>
+  <!-- EN: The amount of materials yielded when this person shreds a dead mechanoid for resources.\n\nThe actual amount is also related to the mechanoid's size. -->
+  <ButcheryMechanoidEfficiency.description>Lượng vật liệu thu hồi được khi người này tháo dỡ xác một đơn vị cơ giới để lấy tài nguyên.\n\nLượng thu được thực tế còn liên quan đến kích thước của đơn vị cơ giới.</ButcheryMechanoidEfficiency.description>
+  
+  <!-- EN: mechanoid shredding speed -->
+  <ButcheryMechanoidSpeed.label>tốc độ tháo dỡ cơ giới</ButcheryMechanoidSpeed.label>
+  <!-- EN: The speed at which this person can shred a mechanoid for resources. -->
+  <ButcheryMechanoidSpeed.description>Tốc độ người này tháo dỡ một đơn vị cơ giới để lấy tài nguyên.</ButcheryMechanoidSpeed.description>
+  
+  <!-- EN: cooking speed -->
+  <CookSpeed.label>tốc độ nấu ăn</CookSpeed.label>
+  <!-- EN: The speed at which this person cooks meals. -->
+  <CookSpeed.description>Tốc độ người này nấu các bữa ăn.</CookSpeed.description>
+  
+  <!-- EN: drug cooking speed -->
+  <DrugCookingSpeed.label>tốc độ pha chế dược chất</DrugCookingSpeed.label>
+  <!-- EN: The speed at which this person brews beer and tea, or makes simple drug products like smokeleaf joints. -->
+  <DrugCookingSpeed.description>Tốc độ người này ủ bia và pha trà, hoặc chế tạo các sản phẩm dược chất đơn giản như điếu lá khói.</DrugCookingSpeed.description>
+  
+  <!-- EN: drug synthesis speed -->
+  <DrugSynthesisSpeed.label>tốc độ tổng hợp dược chất</DrugSynthesisSpeed.label>
+  <!-- EN: How fast this character synthesizes complex chemical drugs. -->
+  <DrugSynthesisSpeed.description>Tốc độ nhân vật này tổng hợp các loại dược chất hóa học phức tạp.</DrugSynthesisSpeed.description>
+  
+  <!-- EN: food poison chance -->
+  <FoodPoisonChance.label>tỉ lệ gây ngộ độc thức ăn</FoodPoisonChance.label>
+  <!-- EN: The probability that this character will inadvertently poison a meal they cook.\n\nAnyone who eats a food-poisoned meal will be temporarily debilitated with pain, weakness, and vomiting. -->
+  <FoodPoisonChance.description>Xác suất nhân vật này vô tình làm nhiễm độc một bữa ăn do họ nấu.\n\nBất kỳ ai ăn phải bữa ăn bị nhiễm độc sẽ tạm thời suy nhược kèm theo đau đớn, yếu ớt và nôn mửa.</FoodPoisonChance.description>
+  <!-- EN: food poison chance (chance to poison a meal) -->
+  <FoodPoisonChance.labelForFullStatList>tỉ lệ gây ngộ độc thức ăn (nguy cơ làm hỏng bữa ăn)</FoodPoisonChance.labelForFullStatList>
+  
+  <!-- EN: general labor speed -->
+  <GeneralLaborSpeed.label>tốc độ lao động phổ thông</GeneralLaborSpeed.label>
+  <!-- EN: The speed at which this person carries out general labor like making stone blocks, making chemfuel at a refinery, burning items, tailoring clothes, creating art, smithing armor and weapons or smelting slag. This stat applies both to activities that involve no skill, as well as those where the skill affects the quality of the product instead of the speed of production. -->
+  <GeneralLaborSpeed.description>Tốc độ người này thực hiện các công việc lao động phổ thông như cắt gạch đá, tinh chế nhiên liệu hóa học tại lò lọc, thiêu hủy vật phẩm, may trang phục, sáng tác nghệ thuật, rèn giáp và vũ khí hoặc nung chảy xỉ kim loại. Chỉ số này áp dụng cho cả những hoạt động không cần kỹ năng lẫn những hoạt động mà kỹ năng chỉ ảnh hưởng đến chất lượng sản phẩm chứ không ảnh hưởng đến tốc độ sản xuất.</GeneralLaborSpeed.description>
+  
+  <!-- EN: smelting speed -->
+  <SmeltingSpeed.label>tốc độ nung chảy</SmeltingSpeed.label>
+  <!-- EN: The speed at which this person smelts things.\n\nSince smelting is dumb labor, smelting speed is not affected by any skill. -->
+  <SmeltingSpeed.description>Tốc độ người này nung chảy đồ vật.\n\nVì nung chảy là công việc lao động chân tay nên tốc độ nung chảy không chịu ảnh hưởng của bất kỳ kỹ năng nào.</SmeltingSpeed.description>
+  
+</LanguageData>

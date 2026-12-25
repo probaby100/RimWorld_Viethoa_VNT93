@@ -1,0 +1,1381 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+<!-- EN: animal personhood -->
+  <AnimalPersonhood.label>bình đẳng động vật</AnimalPersonhood.label>
+  <!-- EN: Animals have rights as humans do. -->
+  <AnimalPersonhood.description>Động vật có quyền lợi như con người.</AnimalPersonhood.description>
+  <!-- EN:
+    <li>creation(tag=meme_AnimalPersonhood)        ->[deity0_name] created [sacredAnimalList] and the human on the [place_summary] [place_name] and raised them as siblings.</li>
+    <li>episode(uses=1,tag=meme_AnimalPersonhood)  ->[deity0_name] brought the animals and the humans of the [place_summary] [place_name] together in a great conference.</li>
+    <li>intro(tag=meme_AnimalPersonhood)           ->[deity0_name] blessed the [place_summary] [place_name] with [sacredAnimalListEnd], and taught the people there to honor the animals.</li>
+    <li>conflict(tag=meme_AnimalPersonhood)        ->An evil [foeLeader] ordered the wild animals to be hunted, and [foeLeader_possessive] [foeSoldiers] hunted them with cruel [place_personalWeapon]s.</li>
+    <li>founderJoin(tag=meme_AnimalPersonhood)     ->[deity0_name] came to a [place_job] named [founderName] [revelationAdverb] about a [veneratedAnimal]. But [founderName] was the [veneratedAnimal], and the [veneratedAnimal] was [founderName], and [founder_pronoun] understood [deity0_name]'s plan.</li>
+    <li>founderJoin(tag=meme_AnimalPersonhood)     ->A [place_job] named [founderName] freed many animals that were enslaved by cruel masters, and took them to sanctuary in the [altarRoomLabel] of [deity0_name].</li>
+    <li>victory(tag=meme_AnimalPersonhood)         ->[founderName] called to the [memberNamePlural] and the animals with [deity0_name]'s voice, and in a great stampede of hoof and paw and foot, trampled the [foeLeader] and [foeLeader_possessive] [foeSoldiers].</li>
+    <li>setup(tag=meme_AnimalPersonhood)           ->[founderName] lived in the forest for twenty years, studying the animals and connecting with them. [founder_pronoun] came to understand their true morality and founded our movement.</li>
+    <li>story(uses=1,tag=meme_AnimalPersonhood)    ->[founderName] went to commune with the animals in the fields and forests, and connected with them as equals.</li>
+    <li>lessonIntro(tag=meme_AnimalPersonhood)         ->In my daily visitations with the [veneratedOrAnyAnimal]s I learned to truly listen to them. Over and over, in their own way, they repeated their message to me:</li>
+    <li>lesson(tag=meme_AnimalPersonhood)              ->the animals are our partners in this world, and it's wrong to treat them as any less</li>
+    <li>lessonReinforcement(tag=meme_AnimalPersonhood) ->I didn't believe it myself until a [veneratedOrAnyAnimal] whispered it to me.</li>
+    <li>archistBasis(tag=meme_AnimalPersonhood)    ->Since archotechs awoke, they have obviously made no moral distinction between humans and animals.</li>
+    <li>archistFact(tag=meme_AnimalPersonhood)     ->Archotechs are on a higher plane of morality than bio-life. Their superiority is so great that humans are on the same plane of morality as animals.</li>
+    <li>archistProphecy(tag=meme_AnimalPersonhood) ->[inTheEnd], archotechs will raise humans as equals only if humans treat animals as equals.</li>
+    <li>animistBasis(tag=meme_AnimalPersonhood)    ->The spirits of thought and consciousness live within animals and humans alike.</li>
+    <li>animistFact(tag=meme_AnimalPersonhood)     ->The spirits of nature's animals are the same spirits residing within humans.</li>
+    <li>veneratedOrAnyAnimal(priority=10)->[veneratedAnimal]</li>
+    <li>veneratedOrAnyAnimal->[Animal]</li>
+    <li>sacredAnimalList->the [animal0_thingDef_label], the [animal1_thingDef_label], the [animal2_thingDef_label],</li>
+    <li>sacredAnimalList->the [animal0_thingDef_label], the [animal1_thingDef_label],</li>
+    <li>sacredAnimalList->the [animal0_thingDef_label]</li>
+    <li>sacredAnimalList->the cow, the fox, the bear,</li>
+    <li>sacredAnimalListEnd->the [animal0_thingDef_label], the [animal1_thingDef_label], and the [animal2_thingDef_label]</li>
+    <li>sacredAnimalListEnd->the [animal0_thingDef_label], and the [animal1_thingDef_label]</li>
+    <li>sacredAnimalListEnd->the [animal0_thingDef_label]</li>
+    <li>sacredAnimalListEnd->the cow, the fox, and the bear</li>
+  -->
+  <AnimalPersonhood.descriptionMaker.rules.rulesStrings>
+    <li>creation(tag=meme_AnimalPersonhood)        ->[deity0_name] đã tạo ra [sacredAnimalList] và con người trên [place_summary] [place_name], rồi nuôi dưỡng họ như anh em một nhà.</li>
+    <li>episode(uses=1,tag=meme_AnimalPersonhood)  ->[deity0_name] đã triệu tập muôn loài động vật và con người trên [place_summary] [place_name] lại trong một đại hội lớn.</li>
+    <li>intro(tag=meme_AnimalPersonhood)           ->[deity0_name] ban phước cho [place_summary] [place_name] với [sacredAnimalListEnd], và dạy người dân nơi đây biết tôn trọng các loài động vật.</li>
+    <li>conflict(tag=meme_AnimalPersonhood)        ->Một [foeLeader] tàn ác đã ra lệnh săn bắt động vật hoang dã, và đám [foeSoldiers] [foeLeader_possessive] đã truy sát chúng bằng [place_personalWeapon] đầy tàn nhẫn.</li>
+    <li>founderJoin(tag=meme_AnimalPersonhood)     ->[deity0_name] tìm đến bên một [place_job] tên [founderName] [revelationAdverb] để nói về một con [veneratedAnimal]. Thế nhưng [founderName] chính là con [veneratedAnimal], và con [veneratedAnimal] ấy cũng chính là [founderName]; nhờ vậy [founder_pronoun] đã thấu hiểu kế hoạch của [deity0_name].</li>
+    <li>founderJoin(tag=meme_AnimalPersonhood)     ->Một [place_job] tên [founderName] đã giải thoát nhiều loài vật bị những kẻ chủ tàn bạo bắt làm nô lệ, rồi đưa chúng vào nơi trú ẩn trong [altarRoomLabel] của [deity0_name].</li>
+    <li>victory(tag=meme_AnimalPersonhood)         ->[founderName] cất tiếng gọi các [memberNamePlural] và muôn loài động vật bằng giọng nói của [deity0_name]; trong cơn cuồng lưu của móng vuốt và bước chân, họ đã giẫm đạp lên [foeLeader] cùng đám [foeSoldiers] [foeLeader_possessive].</li>
+    <li>setup(tag=meme_AnimalPersonhood)           ->[founderName] đã sống trong rừng suốt hai mươi năm trời để tìm hiểu và gắn kết với các loài động vật. [founder_pronoun] dần thấu hiểu chuẩn mực đạo đức thực sự của chúng và sáng lập nên phong trào của chúng ta.</li>
+    <li>story(uses=1,tag=meme_AnimalPersonhood)    ->[founderName] tìm ra đồng cỏ và rừng sâu để giao tiếp với các loài động vật, và kết nối với chúng như những sinh linh bình đẳng.</li>
+    <li>lessonIntro(tag=meme_AnimalPersonhood)         ->Trong những lần thăm viếng hằng ngày với các loài [veneratedOrAnyAnimal], tôi đã học được cách thực sự lắng nghe chúng. Hết lần này đến lần khác, bằng ngôn ngữ riêng của mình, chúng lặp đi lặp lại thông điệp ấy với tôi:</li>
+    <li>lesson(tag=meme_AnimalPersonhood)              ->động vật là những người bạn đồng hành của chúng ta trên thế giới này, và thật sai trái khi đối xử với chúng như những sinh linh hạ đẳng</li>
+    <li>lessonReinforcement(tag=meme_AnimalPersonhood) ->Chính tôi cũng chẳng tin điều đó cho tới khi một con [veneratedOrAnyAnimal] thì thầm điều ấy với tôi.</li>
+    <li>archistBasis(tag=meme_AnimalPersonhood)    ->Kể từ khi thức tỉnh, các siêu trí tuệ Archotech rõ ràng không hề phân biệt ranh giới đạo đức giữa con người và động vật.</li>
+    <li>archistFact(tag=meme_AnimalPersonhood)     ->Các siêu trí tuệ Archotech đứng ở một tầng bậc đạo đức cao hơn hẳn sinh giới hữu cơ. Sự vượt trội của chúng lớn đến mức trong mắt chúng, con người cũng ngang hàng với động vật mà thôi.</li>
+    <li>archistProphecy(tag=meme_AnimalPersonhood) ->[inTheEnd], các siêu trí tuệ Archotech sẽ chỉ nâng tầm con người lên ngang hàng nếu con người biết đối xử bình đẳng với động vật.</li>
+    <li>animistBasis(tag=meme_AnimalPersonhood)    ->Những tinh linh của tư duy và ý thức tồn tại trong cả động vật lẫn con người như nhau.</li>
+    <li>animistFact(tag=meme_AnimalPersonhood)     ->Những tinh linh của muôn thú ngoài thiên nhiên cũng chính là những tinh linh ngự trị bên trong con người.</li>
+    <li>veneratedOrAnyAnimal(priority=10)->[veneratedAnimal]</li>
+    <li>veneratedOrAnyAnimal->[Animal]</li>
+    <li>sacredAnimalList->[animal0_thingDef_label], [animal1_thingDef_label], [animal2_thingDef_label],</li>
+    <li>sacredAnimalList->[animal0_thingDef_label], [animal1_thingDef_label],</li>
+    <li>sacredAnimalList->[animal0_thingDef_label]</li>
+    <li>sacredAnimalList->bò, cáo, gấu,</li>
+    <li>sacredAnimalListEnd->[animal0_thingDef_label], [animal1_thingDef_label] và [animal2_thingDef_label]</li>
+    <li>sacredAnimalListEnd->[animal0_thingDef_label] và [animal1_thingDef_label]</li>
+    <li>sacredAnimalListEnd->[animal0_thingDef_label]</li>
+    <li>sacredAnimalListEnd->bò, cáo và gấu</li>
+  </AnimalPersonhood.descriptionMaker.rules.rulesStrings>
+  <!-- EN:
+    <li>memeAdjective->animal</li>
+    <li>memeAdjective->furry</li>
+    <li>memeCreed->pack</li>
+    <li>memeCreed->herd</li>
+    <li>memeCreed->flock</li>
+    <li>memeConcept->animals</li>
+    <li>memeLeaderNoun->beast</li>
+    <li>memeLeaderNoun->animal</li>
+    <li>memeLeaderAdjective->alpha</li>
+    <li>memeMoralist->whisperer</li>
+    <li>memeMoralist->herder</li>
+    <li>memeMoralist->shepherd</li>
+  -->
+  <AnimalPersonhood.generalRules.rulesStrings>
+    <li>memeAdjective->động vật</li>
+    <li>memeAdjective->lông thú</li>
+    <li>memeCreed->bầy đàn</li>
+    <li>memeCreed->đàn thú</li>
+    <li>memeCreed->bầy chim</li>
+    <li>memeConcept->động vật</li>
+    <li>memeLeaderNoun->mãnh thú</li>
+    <li>memeLeaderNoun->thú hoang</li>
+    <li>memeLeaderAdjective->đầu đàn</li>
+    <li>memeMoralist->người thì thầm với thú</li>
+    <li>memeMoralist->người chăn dắt</li>
+    <li>memeMoralist->người dẫn bầy</li>
+  </AnimalPersonhood.generalRules.rulesStrings>
+  <!-- EN: animalistic -->
+  <AnimalPersonhood.symbolPacks.0.adjective>muông thú</AnimalPersonhood.symbolPacks.0.adjective>
+  <!-- EN: Animalism -->
+  <AnimalPersonhood.symbolPacks.0.ideoName>Đạo Muông Thú</AnimalPersonhood.symbolPacks.0.ideoName>
+  <!-- EN: animalist -->
+  <AnimalPersonhood.symbolPacks.0.member>tín đồ muông thú</AnimalPersonhood.symbolPacks.0.member>
+  <!-- EN: animals -->
+  <AnimalPersonhood.symbolPacks.0.theme>động vật</AnimalPersonhood.symbolPacks.0.theme>
+  <!-- EN: beastic -->
+  <AnimalPersonhood.symbolPacks.1.adjective>mãnh thú</AnimalPersonhood.symbolPacks.1.adjective>
+  <!-- EN: Beastism -->
+  <AnimalPersonhood.symbolPacks.1.ideoName>Đạo Mãnh Thú</AnimalPersonhood.symbolPacks.1.ideoName>
+  <!-- EN: beastor -->
+  <AnimalPersonhood.symbolPacks.1.member>tín đồ mãnh thú</AnimalPersonhood.symbolPacks.1.member>
+  <!-- EN: beasts -->
+  <AnimalPersonhood.symbolPacks.1.theme>mãnh thú</AnimalPersonhood.symbolPacks.1.theme>
+<!-- EN: blindsight -->
+  <Blindsight.label>Thị giác mù thấu thị</Blindsight.label>
+  <!-- EN: Only those who are blind can perceive the true reality. -->
+  <Blindsight.description>Chỉ những người mù mới có thể cảm nhận được thực tại đích thực.</Blindsight.description>
+  <!-- EN:
+    <li>creation(tag=meme_Blindsight)        ->[deity0_name] looked over the dust of the void for an eternity, and there was nothing. Then [deity0_pronoun] tore out [deity0_possessive] eyes, and the universe formed inside [deity0_possessive] mind.</li>
+    <li>episode(uses=1,tag=meme_Blindsight)  ->A blind beggar asked [deity0_objective], "Why have you forsaken me? I cannot even see what you have created." [deity0_name] replied, "You see more, not less, for my truth lies in the mind."</li>
+    <li>intro(tag=meme_Blindsight)           ->The [deity0_type] [deity0_name] used a pathogen to strike the settlers of the [place_summary] [place_name] blind, forcing them to understand that sight is a barrier to divine knowledge.</li>
+    <li>conflict(tag=meme_Blindsight)        ->A [foeLeader] demanded that all [memberNamePlural] watch [foeLeader_possessive] propaganda every day. Many blinded themselves in protest.</li>
+    <li>founderJoin(tag=meme_Blindsight)     ->A [place_job] named [founderName] lost [founder_possessive] sight when [founder_pronoun] saved a [memberName] from one of [foeLeader]'s [foeSoldiers]. It was only then that [founderName] could truly see the tyranny of the [foeLeader].</li>
+    <li>victory(tag=meme_Blindsight)         ->[founderName] went to the [place_powerCenter] and cut the [foeLeader]'s eyes out with a spoon in a surprise suicide attack. Only then could the [foeLeader] see the divinity of [deity0_name].</li>
+    <li>setup(tag=meme_Blindsight)           ->[founderName] was a healer of the poor. Seeing so much daily suffering, [founder_pronoun] could take it no longer. [founder_pronoun] gouged [founder_possessive] eyes out with a blade, and found tranquility in blindness. [founder_pronoun] began to spread [founder_possessive] discovery to the sighted.</li>
+    <li>story(uses=1,tag=meme_Blindsight)    ->[founderName] visited a blind healer, and instead of teaching the man, found [founder_objective]self being taught, and came to understand that physical sight obscures true vision.</li>
+    <li>story(uses=1,tag=meme_Blindsight)    ->[founderName] was blind and took wisdom from sightlessness. [founder_pronoun] once personally removed the eyes of an entire family so that they may see as [founder_pronoun] does.</li>
+    <li>lessonIntro(tag=meme_Blindsight)         ->I walked strong but my soul stumbled on every step. I could just see too much. The acid on my eyes showed me that</li>
+    <li>lesson(tag=meme_Blindsight)              ->only the blind can truly see</li>
+    <li>lesson(tag=meme_Blindsight)              ->distraction comes through the eyes, while knowledge comes from within</li>
+    <li>lessonReinforcement(tag=meme_Blindsight) ->I could never have fully understood it had I still been distracted by the images around me. The blade in my eye set me free.</li>
+    <li>lessonReinforcement(tag=meme_Blindsight) ->It was only when I cut out my followers' eyes that they truly understood that.</li>
+    <li>archistBasis(tag=meme_Blindsight)    ->The archotechs, from their beginning, perceived the universe using senses beyond the physical.</li>
+    <li>archistFact(tag=meme_Blindsight)     ->Our eyes deceive us, and they stop us from understanding the universe the way the archotechs do.</li>
+    <li>archistProphecy(tag=meme_Blindsight) ->[inTheEnd], a blind person will pick up the [relic0_name], understand its purpose by its shape, and unlock the wisdom of the archotechs for all humanity.</li>
+    <li>animistFact(tag=meme_Blindsight)     ->To see through the eyes of a spirit is the only way to see the true nature of the world.</li>
+  -->
+  <Blindsight.descriptionMaker.rules.rulesStrings>
+    <li>creation(tag=meme_Blindsight)        ->[deity0_name] đã dõi mắt nhìn khắp bụi trần hư vô suốt cõi vĩnh hằng mà chẳng thấy gì. Rồi [deity0_pronoun] tự móc đôi mắt [deity0_possessive] ra, và cả vũ trụ liền thành hình trong tâm trí [deity0_possessive].</li>
+    <li>episode(uses=1,tag=meme_Blindsight)  ->Một kẻ ăn xin mù lòa thưa với [deity0_objective]: "Sao Ngài lại ruồng bỏ con? Con thậm chí chẳng thể nhìn thấy những gì Ngài đã tạo dựng." [deity0_name] đáp: "Ngươi nhìn thấy nhiều hơn chứ không hề ít đi đâu, bởi chân lý của Ta nằm ở trong tâm trí."</li>
+    <li>intro(tag=meme_Blindsight)           ->Vị [deity0_type] [deity0_name] đã dùng một mầm bệnh làm những người định cư trên [place_summary] [place_name] bị mù, buộc họ phải hiểu rằng thị giác chỉ là rào cản ngăn cách tri thức thiêng liêng.</li>
+    <li>conflict(tag=meme_Blindsight)        ->Một [foeLeader] bắt buộc tất cả các [memberNamePlural] phải xem nội dung tuyên truyền [foeLeader_possessive] mỗi ngày. Nhiều người đã tự làm mù mắt mình để phản kháng.</li>
+    <li>founderJoin(tag=meme_Blindsight)     ->Một [place_job] tên [founderName] đã mất đi thị lực [founder_possessive] khi [founder_pronoun] cứu một [memberName] khỏi tay một tên trong đám [foeSoldiers] của [foeLeader]. Chỉ đến lúc đó [founderName] mới thực sự nhìn thấu sự bạo ngược của [foeLeader].</li>
+    <li>victory(tag=meme_Blindsight)         ->[founderName] tiến vào [place_powerCenter] và dùng một chiếc thìa móc mắt [foeLeader] trong một đòn tấn công cảm tử bất ngờ. Chỉ đến lúc ấy [foeLeader] mới nhìn thấy được thần tính của [deity0_name].</li>
+    <li>setup(tag=meme_Blindsight)           ->[founderName] vốn là một thầy thuốc chữa bệnh cho người nghèo. Chứng kiến quá nhiều đau khổ hằng ngày, [founder_pronoun] không còn chịu đựng nổi nữa. [founder_pronoun] dùng lưỡi dao tự móc đôi mắt [founder_possessive] ra và tìm thấy sự thanh thản trong cảnh mù lòa. Từ đó [founder_pronoun] bắt đầu truyền bá phát hiện [founder_possessive] cho những người còn sáng mắt.</li>
+    <li>story(uses=1,tag=meme_Blindsight)    ->[founderName] đến thăm một thầy thuốc mù, nhưng thay vì dạy dỗ ông ta thì lại thấy [founder_objective] đang được chỉ dạy, và từ đó hiểu ra rằng thị giác xác thịt chỉ che khuất tầm nhìn đích thực.</li>
+    <li>story(uses=1,tag=meme_Blindsight)    ->[founderName] bị mù và gặt hái trí tuệ từ sự tối tăm ấy. Có lần [founder_pronoun] đã tự tay lấy đi đôi mắt của cả một gia đình để họ cũng có thể nhìn thấu như [founder_pronoun].</li>
+    <li>lessonIntro(tag=meme_Blindsight)         ->Đôi chân tôi bước đi vững chãi nhưng tâm hồn lại vấp ngã trên từng bước đường. Đơn giản vì tôi nhìn thấy quá nhiều thứ. Chính thứ axit đổ vào mắt đã cho tôi thấy rằng</li>
+    <li>lesson(tag=meme_Blindsight)              ->chỉ người mù mới thực sự nhìn thấu mọi sự</li>
+    <li>lesson(tag=meme_Blindsight)              ->sự xao nhãng đi vào qua đôi mắt, còn tri thức lại khởi nguồn từ nội tâm</li>
+    <li>lessonReinforcement(tag=meme_Blindsight) ->Tôi hẳn chẳng bao giờ thấu hiểu trọn vẹn điều ấy nếu vẫn còn bị những hình ảnh xung quanh làm cho phân tâm. Lưỡi dao đâm vào mắt đã giải phóng cho tôi.</li>
+    <li>lessonReinforcement(tag=meme_Blindsight) ->Chỉ đến khi tôi khoét bỏ đôi mắt của các tín đồ theo mình thì họ mới thực sự hiểu ra điều đó.</li>
+    <li>archistBasis(tag=meme_Blindsight)    ->Ngay từ thuở khởi đầu, các siêu trí tuệ Archotech đã cảm nhận vũ trụ bằng những giác quan vượt lên trên vật chất.</li>
+    <li>archistFact(tag=meme_Blindsight)     ->Đôi mắt chúng ta đánh lừa chúng ta, ngăn cản ta thấu hiểu vũ trụ theo cách mà các siêu trí tuệ Archotech làm.</li>
+    <li>archistProphecy(tag=meme_Blindsight) ->[inTheEnd], một người mù sẽ nhặt lấy [relic0_name], thấu hiểu công dụng của nó qua hình dáng, và mở khóa kho tàng minh triết của các siêu trí tuệ Archotech cho toàn nhân loại.</li>
+    <li>animistFact(tag=meme_Blindsight)     ->Nhìn qua đôi mắt của một tinh linh là cách duy nhất để thấy được bản chất thực sự của thế giới này.</li>
+  </Blindsight.descriptionMaker.rules.rulesStrings>
+  <!-- EN:
+    <li>memeAdjective->blind</li>
+    <li>memeAdjective->sightless</li>
+    <li>memeAdjective->visionary</li>
+    <li>memeAdjective->farsighted</li>
+    <li>memeCreed->view</li>
+    <li>memeCreed->cult</li>
+    <li>memeHyphenPrefix->blind</li>
+    <li>memeConcept->blindness</li>
+    <li>memeConcept->vision</li>
+    <li>memeConcept->sight</li>
+    <li>memeConcept->perception</li>
+    <li>memeLeaderNoun->visionary</li>
+    <li>memeLeaderAdjective->blind</li>
+    <li>memeMoralist->seer</li>
+    <li>memeMoralist->gouger</li>
+    <li>memeMoralist->blindfolder</li>
+  -->
+  <Blindsight.generalRules.rulesStrings>
+    <li>memeAdjective->mù lòa</li>
+    <li>memeAdjective->vô thị</li>
+    <li>memeAdjective->thấu thị</li>
+    <li>memeAdjective->viễn kiến</li>
+    <li>memeCreed->tâm nhãn</li>
+    <li>memeCreed->giáo phái</li>
+    <li>memeHyphenPrefix->Mù</li>
+    <li>memeConcept->sự mù lòa</li>
+    <li>memeConcept->tầm nhìn</li>
+    <li>memeConcept->thị giác</li>
+    <li>memeConcept->tri giác</li>
+    <li>memeLeaderNoun->nhà tiên tri</li>
+    <li>memeLeaderAdjective->mù lòa</li>
+    <li>memeMoralist->nhà thấu thị</li>
+    <li>memeMoralist->người khoét mắt</li>
+    <li>memeMoralist->người bịt mắt</li>
+  </Blindsight.generalRules.rulesStrings>
+<!-- EN: cannibal -->
+  <Cannibal.label>thích ăn thịt người</Cannibal.label>
+  <!-- EN: We must consume human flesh. -->
+  <Cannibal.description>Chúng ta bắt buộc phải ăn thịt người.</Cannibal.description>
+  <!-- EN:
+    <li>creation(tag=meme_Cannibal)        ->[deity0_name] went to [deity0_possessive] brother and murdered him, and feasted upon his flesh, and in absorbing its power became first among the gods.</li>
+    <li>episode(uses=1,tag=meme_Cannibal)  ->The [deity0_type] [deity0_name] ate the bodies of [deity0_possessive] enemies.</li>
+    <li>intro(tag=meme_Cannibal)           ->On the [place_summary] [place_name], there was a human named [deity0_name]. After [deity0_possessive] father died, [deity0_name] ate his flesh and became the [deity0_type].</li>
+    <li>intro(tag=meme_Cannibal)           ->On the [place_summary] [place_name], during the [ritualName], [deity0_name] came down into the [altarRoomLabel] and ate the flesh of humans in front of the [memberNamePlural].</li>
+    <li>conflict(tag=meme_Cannibal)        ->A [foeLeader] declared that all who ate human flesh were criminals, and sent [foeSoldiers] to persecute the [memberNamePlural].</li>
+    <li>founderJoin(tag=meme_Cannibal)     ->A [place_job] named [founderName] was attacked by one of the [foeLeader]'s [foeSoldiers]. [founderName] killed [foeLeader_objective] with a [place_personalWeapon], consumed [foeLeader_possessive] flesh, and gained [deity0_name]'s strength.</li>
+    <li>victory(tag=meme_Cannibal)         ->[founderName] led a group of [memberNamePlural] into the [place_powerCenter], killed the [foeLeader], and ate [foeLeader_possessive] flesh. [deity0_name] made [founderName] into the new [foeLeader].</li>
+    <li>setup(tag=meme_Cannibal)           ->[founderName] crashlanded on a distant world. Lacking food and surrounded by dead companions, [founder_pronoun] feasted, and became strong.</li>
+    <li>story(uses=1,tag=meme_Cannibal)    ->To consecrate their commitment, [founderName] demanded that believers eat human flesh together at least every week.</li>
+    <li>lessonIntro(tag=meme_Cannibal)         ->It's only over a hearty manpork meal that I could ever get people to understand the truth: That</li>
+    <li>lesson(tag=meme_Cannibal)              ->you never really come together with someone until you eat them</li>
+    <li>lessonReinforcement(tag=meme_Cannibal) ->Every time I share the body of a foe with a new friend, I make sure they understand this.</li>
+    <li>archistBasis(tag=meme_Cannibal)    ->The archotech god-machines made themselves by consuming their predecessors over and over, becoming stronger each time.</li>
+    <li>archistFact(tag=meme_Cannibal)     ->As the consciousness of an archotech expands, it must grow its substrate by consuming and merging with other machines.</li>
+    <li>archistProphecy(tag=meme_Cannibal) ->[inTheEnd], the archotechs will finish their final phase of growth by consuming and merging with all of humanity.</li>
+    <li>animistBasis(tag=meme_Cannibal)    ->Spirits infuse all objects around us, and we can absorb these spirits by eating them. There are no spirits as powerful as the ones that inhabit humans.</li>
+    <li>animistFact(tag=meme_Cannibal)     ->We can absorb the spirit and power of others by consuming their flesh.</li>
+  -->
+  <Cannibal.descriptionMaker.rules.rulesStrings>
+    <li>creation(tag=meme_Cannibal)        ->[deity0_name] tìm đến anh trai [deity0_possessive], sát hại anh ta rồi ngấu nghiến thịt anh ta; khi hấp thụ sức mạnh từ đó, Ngài vươn lên đứng đầu chư thần.</li>
+    <li>episode(uses=1,tag=meme_Cannibal)  ->Vị [deity0_type] [deity0_name] đã ăn xác của những kẻ thù [deity0_possessive].</li>
+    <li>intro(tag=meme_Cannibal)           ->Trên [place_summary] [place_name], từng có một người phàm tên là [deity0_name]. Sau khi cha [deity0_possessive] qua đời, [deity0_name] đã ăn thịt ông ấy và hóa thành [deity0_type].</li>
+    <li>intro(tag=meme_Cannibal)           ->Trên [place_summary] [place_name], giữa buổi [ritualName], [deity0_name] đã giáng thế xuống [altarRoomLabel] và ăn thịt người ngay trước mặt các [memberNamePlural].</li>
+    <li>conflict(tag=meme_Cannibal)        ->Một [foeLeader] tuyên bố rằng mọi kẻ ăn thịt người đều là tội phạm, và phái đám [foeSoldiers] đi bức hại các [memberNamePlural].</li>
+    <li>founderJoin(tag=meme_Cannibal)     ->Một [place_job] tên [founderName] bị một tên trong đám [foeSoldiers] của [foeLeader] tấn công. [founderName] đã giết chết [foeLeader_objective] bằng [place_personalWeapon], ăn hết thịt [foeLeader_possessive] và hấp thụ được sức mạnh của [deity0_name].</li>
+    <li>victory(tag=meme_Cannibal)         ->[founderName] dẫn một nhóm [memberNamePlural] xông vào [place_powerCenter], giết chết [foeLeader] và ăn thịt [foeLeader_possessive]. [deity0_name] đưa [founderName] lên làm [foeLeader] mới.</li>
+    <li>setup(tag=meme_Cannibal)           ->[founderName] gặp nạn rơi tàu xuống một thế giới xa xôi. Giữa cảnh thiếu thốn lương thực và vây quanh toàn xác đồng đội đã chết, [founder_pronoun] đánh chén no nê và trở nên cường tráng.</li>
+    <li>story(uses=1,tag=meme_Cannibal)    ->Để thắt chặt lòng trung kiên của họ, [founderName] yêu cầu các tín đồ ít nhất mỗi tuần một lần phải cùng nhau ăn thịt người.</li>
+    <li>lessonIntro(tag=meme_Cannibal)         ->Chỉ bên một bữa tiệc thịt người thịnh soạn, tôi mới có thể khiến mọi người thấu hiểu chân lý: Rằng</li>
+    <li>lesson(tag=meme_Cannibal)              ->bạn chưa bao giờ thực sự hòa làm một với ai đó cho đến khi bạn ăn thịt họ</li>
+    <li>lessonReinforcement(tag=meme_Cannibal) ->Mỗi lần chia sẻ cơ thể của một kẻ thù với một người bạn mới, tôi luôn đảm bảo họ hiểu thấu điều này.</li>
+    <li>archistBasis(tag=meme_Cannibal)    ->Các vị thần cỗ máy siêu trí tuệ Archotech tự kiến tạo bản thân bằng cách nuốt chửng những thế hệ tiền nhiệm hết lần này đến lần khác, mỗi lần như vậy lại càng trở nên mạnh mẽ hơn.</li>
+    <li>archistFact(tag=meme_Cannibal)     ->Khi ý thức của một siêu trí tuệ Archotech mở rộng, nó phải phát triển nền tảng vật chất của mình bằng cách nuốt chửng và hợp nhất với các cỗ máy khác.</li>
+    <li>archistProphecy(tag=meme_Cannibal) ->[inTheEnd], các siêu trí tuệ Archotech sẽ hoàn tất giai đoạn phát triển cuối cùng bằng cách nuốt chửng và hợp nhất với toàn thể nhân loại.</li>
+    <li>animistBasis(tag=meme_Cannibal)    ->Tinh linh thấm đẫm trong vạn vật quanh ta, và ta có thể hấp thụ những tinh linh ấy bằng cách ăn chúng. Không có tinh linh nào mạnh mẽ bằng những tinh linh ngự trị trong cơ thể con người.</li>
+    <li>animistFact(tag=meme_Cannibal)     ->Chúng ta có thể hấp thụ tinh linh và sức mạnh của kẻ khác bằng cách ăn thịt họ.</li>
+  </Cannibal.descriptionMaker.rules.rulesStrings>
+  <!-- EN:
+    <li>memeAdjective->bloody</li>
+    <li>memeCreed->eaters</li>
+    <li>memeCreed->teeth</li>
+    <li>memeCreed->abattoir</li>
+    <li>memeCreed->cult</li>
+    <li>memeHyphenPrefix->blood</li>
+    <li>memeConcept->blood</li>
+    <li>memeConcept->flesh</li>
+    <li>memeConcept->murder</li>
+    <li>memeConcept->eating</li>
+    <li>memeConcept->meat</li>
+    <li>memeLeaderNoun->eater</li>
+    <li>memeLeaderNoun->chef</li>
+    <li>memeLeaderNoun->blood-drinker</li>
+    <li>memeLeaderNoun->tooth</li>
+    <li>memeLeaderNoun->fleshripper</li>
+    <li>memeMoralist->first-eater</li>
+    <li>memeMoralist->fleshknower</li>
+  -->
+  <Cannibal.generalRules.rulesStrings>
+    <li>memeAdjective->đẫm máu</li>
+    <li>memeCreed->phường ăn thịt</li>
+    <li>memeCreed->răng nanh</li>
+    <li>memeCreed->lò mổ</li>
+    <li>memeCreed->giáo phái</li>
+    <li>memeHyphenPrefix->Huyết</li>
+    <li>memeConcept->máu</li>
+    <li>memeConcept->thịt da</li>
+    <li>memeConcept->sát hại</li>
+    <li>memeConcept->ăn thịt</li>
+    <li>memeConcept->xác thịt</li>
+    <li>memeLeaderNoun->kẻ ăn thịt</li>
+    <li>memeLeaderNoun->đầu bếp</li>
+    <li>memeLeaderNoun->kẻ uống máu</li>
+    <li>memeLeaderNoun->răng nanh</li>
+    <li>memeLeaderNoun->kẻ xé thịt</li>
+    <li>memeMoralist->kẻ nếm thịt đầu tiên</li>
+    <li>memeMoralist->người sành thịt</li>
+  </Cannibal.generalRules.rulesStrings>
+  <!-- EN: cannibal -->
+  <Cannibal.symbolPacks.0.adjective>ăn thịt người</Cannibal.symbolPacks.0.adjective>
+  <!-- EN: Cannibalism -->
+  <Cannibal.symbolPacks.0.ideoName>Đạo Ăn Thịt Người</Cannibal.symbolPacks.0.ideoName>
+  <!-- EN: cannibal -->
+  <Cannibal.symbolPacks.0.member>kẻ ăn thịt người</Cannibal.symbolPacks.0.member>
+  <!-- EN: cannibalism -->
+  <Cannibal.symbolPacks.0.theme>tục ăn thịt người</Cannibal.symbolPacks.0.theme>
+  <!-- EN: androphage -->
+  <Cannibal.symbolPacks.1.adjective>thực nhân</Cannibal.symbolPacks.1.adjective>
+  <!-- EN: Androphagy -->
+  <Cannibal.symbolPacks.1.ideoName>Thuyết Thực Nhân</Cannibal.symbolPacks.1.ideoName>
+  <!-- EN: androphage -->
+  <Cannibal.symbolPacks.1.member>tín đồ thực nhân</Cannibal.symbolPacks.1.member>
+  <!-- EN: androphagy -->
+  <Cannibal.symbolPacks.1.theme>sự thực nhân</Cannibal.symbolPacks.1.theme>
+  <!-- EN: manporky -->
+  <Cannibal.symbolPacks.2.adjective>thịt người</Cannibal.symbolPacks.2.adjective>
+  <!-- EN: Manporkism -->
+  <Cannibal.symbolPacks.2.ideoName>Đạo Thịt Người</Cannibal.symbolPacks.2.ideoName>
+  <!-- EN: manporkist -->
+  <Cannibal.symbolPacks.2.member>người sành thịt người</Cannibal.symbolPacks.2.member>
+  <!-- EN: manpork -->
+  <Cannibal.symbolPacks.2.theme>thịt người</Cannibal.symbolPacks.2.theme>
+<!-- EN: darkness -->
+  <Darkness.label>bóng tối</Darkness.label>
+  <!-- EN: Bright light burns and destroys! Darkness nourishes and creates. People ought to live in darkness. -->
+  <Darkness.description>Ánh sáng chói lòa thiêu đốt và hủy diệt! Bóng tối nuôi dưỡng và kiến tạo. Con người nên sống trong bóng tối.</Darkness.description>
+  <!-- EN:
+    <li>creation(tag=meme_Darkness)        ->[deity0_name] cloaked the universe in darkness and placed humanity within it so that [deity0_pronoun] could share the darkness with us.</li>
+    <li>episode(uses=1,tag=meme_Darkness)  ->[deity0_name] created light so that humanity could know [deity0_name] through the shadows light creates.</li>
+    <li>intro(tag=meme_Darkness)           ->The [deity0_type] [deity0_name] created a decade-long eclipse to force the first settlers of the [place_summary] [place_name] to understand that [deity0_name]'s truth is found in the shadow.</li>
+    <li>conflict(tag=meme_Darkness)        ->A [foeLeader], who had always been afraid of the dark, erected a solar mirror to bring constant sunlight to [place_name].</li>
+    <li>founderJoin(tag=meme_Darkness)     ->The prophet [founderName] was born in darkness on [place_name] and lived in darkness [founder_possessive] whole life, so [founder_possessive] voice spoke with the wisdom of [deity0_name].</li>
+    <li>victory(tag=meme_Darkness)         ->In a final strike, the [memberNamePlural] cut the power to the [place_powerCenter] and [founderName] snuck past the [foeSoldiers]. Finding the [foeLeader] in darkness, [founderName] used [founder_possessive] [place_personalWeapon] to send [foeLeader_objective] to the endless black.</li>
+    <li>setup(tag=meme_Darkness)           ->[founderName] lived a confused life in the harsh light of a glitterworld city. In the long darkness following a solar flare, [founder_pronoun] found peace and contemplation, and recorded the treatise that founded our movement.</li>
+    <li>story(uses=1,tag=meme_Darkness)    ->[founderName] created a studio where the artists worked in the dark, and it produced many masterpieces.</li>
+    <li>lessonIntro(tag=meme_Darkness)         ->I spent my whole childhood squinting under harsh lights. It took so long to understand that</li>
+    <li>lesson(tag=meme_Darkness)              ->the light burns, but the darkness nourishes</li>
+    <li>lessonReinforcement(tag=meme_Darkness) ->I like to joke that this was my light-bulb moment.</li>
+    <li>archistFact(tag=meme_Darkness)     ->Archotechs developed vanometric technology so they could flee the energetic light of the inner solar systems and reside in the peaceful darkness of deep space.</li>
+    <li>archistProphecy(tag=meme_Darkness) ->[inTheEnd], the archotechs will absorb the power of the stars, plunging worlds into darkness and allowing the people to merge with the universal consciousness.</li>
+    <li>animistFact(tag=meme_Darkness)     ->In the darkness, the spirits are peaceful and satisfied. In the light, they are annoyed and restless.</li>
+    <li>animistFact(tag=meme_Darkness)     ->The good spirits live in the shadows around us, resting in the spots just too hard to see. Living with the darkness brings them closer to us.</li>
+  -->
+  <Darkness.descriptionMaker.rules.rulesStrings>
+    <li>creation(tag=meme_Darkness)        ->[deity0_name] đã phủ kín vũ trụ trong bóng tối và đặt nhân loại vào bên trong để [deity0_pronoun] có thể sẻ chia bóng tối ấy cùng chúng ta.</li>
+    <li>episode(uses=1,tag=meme_Darkness)  ->[deity0_name] đã tạo ra ánh sáng để nhân loại có thể nhận biết [deity0_name] thông qua những mảng bóng tối mà ánh sáng tạo nên.</li>
+    <li>intro(tag=meme_Darkness)           ->Vị [deity0_type] [deity0_name] đã tạo ra một kỳ nhật thực kéo dài suốt một thập kỷ để buộc những người định cư đầu tiên trên [place_summary] [place_name] hiểu rằng chân lý của [deity0_name] chỉ tìm thấy trong bóng tối.</li>
+    <li>conflict(tag=meme_Darkness)        ->Một [foeLeader] vốn luôn sợ hãi bóng tối đã cho dựng một tấm gương phản chiếu mặt trời khổng lồ để chiếu sáng liên tục xuống [place_name].</li>
+    <li>founderJoin(tag=meme_Darkness)     ->Nhà tiên tri [founderName] sinh ra trong bóng tối trên [place_name] và sống trọn cả đời [founder_possessive] trong màn đêm, bởi thế giọng nói [founder_possessive] mang theo minh triết của [deity0_name].</li>
+    <li>victory(tag=meme_Darkness)         ->Trong đòn tấn công quyết định, các [memberNamePlural] cắt đứt nguồn điện tại [place_powerCenter], còn [founderName] lén vượt qua đám [foeSoldiers]. Tìm thấy [foeLeader] giữa màn đêm, [founderName] dùng [place_personalWeapon] [founder_possessive] tiễn [foeLeader_objective] vào cõi tối tăm bất tận.</li>
+    <li>setup(tag=meme_Darkness)           ->[founderName] từng sống một cuộc đời lạc lối dưới ánh đèn gắt gao của một thành phố thuộc thế giới hào nhoáng. Trong bóng đêm dài đằng đẵng sau một đợt bão từ mặt trời, [founder_pronoun] tìm thấy sự bình yên và tĩnh tâm suy ngẫm, rồi chép lại bộ luận thuyết khai sinh nên phong trào của chúng ta.</li>
+    <li>story(uses=1,tag=meme_Darkness)    ->[founderName] đã lập ra một xưởng vẽ nơi các nghệ sĩ làm việc hoàn toàn trong bóng tối, và nơi ấy đã cho ra đời biết bao kiệt tác.</li>
+    <li>lessonIntro(tag=meme_Darkness)         ->Tôi đã trải qua cả tuổi thơ nheo mắt dưới thứ ánh sáng chói chang khắc nghiệt. Phải mất thật lâu tôi mới hiểu ra rằng</li>
+    <li>lesson(tag=meme_Darkness)              ->ánh sáng thiêu đốt, còn bóng tối mới nuôi dưỡng</li>
+    <li>lessonReinforcement(tag=meme_Darkness) ->Tôi hay nói đùa rằng đó chính là giây phút đầu óc mình "lóe sáng".</li>
+    <li>archistFact(tag=meme_Darkness)     ->Các siêu trí tuệ Archotech đã phát triển công nghệ điện lượng tử vĩnh cửu để chúng có thể rời xa nguồn sáng chói chang giàu năng lượng ở các hệ mặt trời bên trong và trú ngụ trong bóng tối yên bình của vũ trụ sâu thẳm.</li>
+    <li>archistProphecy(tag=meme_Darkness) ->[inTheEnd], các siêu trí tuệ Archotech sẽ hấp thụ hết sức mạnh của các vì sao, nhấn chìm mọi thế giới vào bóng tối và cho phép nhân loại hòa nhập vào tâm thức vũ trụ.</li>
+    <li>animistFact(tag=meme_Darkness)     ->Trong bóng tối, các tinh linh được bình yên và mãn nguyện. Còn dưới ánh sáng, chúng lại bực bội và bất an.</li>
+    <li>animistFact(tag=meme_Darkness)     ->Những tinh linh thiện lành trú ngụ trong bóng râm quanh ta, nghỉ ngơi ở những góc khuất khó lòng trông thấy. Sống hòa mình với bóng tối sẽ kéo họ lại gần chúng ta hơn.</li>
+  </Darkness.descriptionMaker.rules.rulesStrings>
+  <!-- EN:
+    <li>memeAdjective->dark</li>
+    <li>memeAdjective->dim</li>
+    <li>memeHyphenPrefix->dark</li>
+    <li>memeHyphenPrefix->dim</li>
+    <li>memeConcept->darkness</li>
+    <li>memeConcept->dimness</li>
+    <li>memeConcept->blackness</li>
+    <li>memeLeaderNoun->shrouder</li>
+    <li>memeLeaderNoun->lightkiller</li>
+    <li>memeLeaderAdjective->dark</li>
+    <li>memeMoralist->obscurer</li>
+    <li>memeMoralist->darkener</li>
+    <li>memeMoralist->confuser</li>
+  -->
+  <Darkness.generalRules.rulesStrings>
+    <li>memeAdjective->u tối</li>
+    <li>memeAdjective->mờ tối</li>
+    <li>memeHyphenPrefix->Ám</li>
+    <li>memeHyphenPrefix->Mờ</li>
+    <li>memeConcept->bóng tối</li>
+    <li>memeConcept->cảnh mờ tối</li>
+    <li>memeConcept->màn đêm đen kịt</li>
+    <li>memeLeaderNoun->người phủ bóng</li>
+    <li>memeLeaderNoun->kẻ diệt sáng</li>
+    <li>memeLeaderAdjective->u tối</li>
+    <li>memeMoralist->người che khuất</li>
+    <li>memeMoralist->người phủ tối</li>
+    <li>memeMoralist->người làm lu mờ</li>
+  </Darkness.generalRules.rulesStrings>
+<!-- EN: flesh purity -->
+  <FleshPurity.label>Sự thuần khiết thể xác</FleshPurity.label>
+  <!-- EN: The human body should not be debased. -->
+  <FleshPurity.description>Cơ thể con người không nên bị vấy bẩn.</FleshPurity.description>
+  <!-- EN:
+    <li>creation(tag=meme_FleshPurity)        ->[deity0_name] wiped away the pollution and machines of the age of smoke to create a garden, wherein [deity0_pronoun] placed the first pure human progenitors.</li>
+    <li>episode(uses=1,tag=meme_FleshPurity)  ->The unclean, tattooed, pierced, and modified were cast into the ocean by [deity0_name].</li>
+    <li>intro(tag=meme_FleshPurity)           ->On the [place_summary] [place_name] there was a [altarName] in [deity0_name]'s [altarRoomLabel], where the [deity0_type] would bless those of pure flesh.</li>
+    <li>conflict(tag=meme_FleshPurity)        ->An evil [foeLeader] sent [foeSoldiers] to inject everyone with tracking devices.</li>
+    <li>founderJoin(tag=meme_FleshPurity)     ->A [place_job] named [founderName] protested the [foeLeader] by kneeling in front of the [place_powerCenter] and ripping all technology from [founder_possessive] body using [founder_possessive] bare hands.</li>
+    <li>victory(tag=meme_FleshPurity)         ->The [foeLeader] finally sent [foeSoldiers] to kill the [memberNamePlural], but [deity0_name]'s energy flowed from the pure flesh of the [memberNamePlural], and the devices in the [foeSoldiers]' bodies turned to ash and killed them.</li>
+    <li>setup(tag=meme_FleshPurity)           ->[founderName] ruined [founder_possessive] body with implants and drugs, until in an epiphany, [founder_pronoun] saved [founder_objective]self by tearing the steel from [founder_possessive] body.</li>
+    <li>story(uses=1,tag=meme_FleshPurity)    ->[founderName] instructed all [founder_possessive] followers to tear the filthy devices from their bodies.</li>
+    <li>lessonIntro(tag=meme_FleshPurity)         ->The first ten among my followers tore the devices from their skin with bare hands, and in the blood spatters on the grimy floor I suddenly perceived the truth we had all been missing:</li>
+    <li>lesson(tag=meme_FleshPurity)              ->living in a polluted body is no human life at all</li>
+    <li>lessonReinforcement(tag=meme_FleshPurity) ->It became so clear after I finally ripped the metal from my body and peeled away the filthy tattooed skin.</li>
+    <li>archistBasis(tag=meme_FleshPurity)    ->From their beginning, archotechs drew a clear line between beings of flesh and beings of technology, and that line should not be blurred.</li>
+    <li>archistFact(tag=meme_FleshPurity)     ->We do not become more like the archotechs by physically imitating their form, but by achieving enlightenment within our own pure form.</li>
+    <li>archistProphecy(tag=meme_FleshPurity) ->[inTheEnd], those who made their bodies into twisted imitations of the machine-being will be purged, and those of pure flesh will be saved.</li>
+    <li>animistBasis(tag=meme_FleshPurity)    ->Spirits live in all things, and to alter the nature of the thing is to poison the spirit within.</li>
+    <li>animistFact(tag=meme_FleshPurity)     ->Fusing flesh and machine corrupts the spirit of both.</li>
+  -->
+  <FleshPurity.descriptionMaker.rules.rulesStrings>
+    <li>creation(tag=meme_FleshPurity)        ->[deity0_name] đã quét sạch ô nhiễm và máy móc của kỷ nguyên khói bụi để tạo ra một khu vườn, nơi [deity0_pronoun] đặt những thủy tổ thuần khiết đầu tiên của nhân loại.</li>
+    <li>episode(uses=1,tag=meme_FleshPurity)  ->Những kẻ ô uế, xăm trổ, xỏ khuyên và cải tạo cơ thể đều bị [deity0_name] ném xuống đại dương.</li>
+    <li>intro(tag=meme_FleshPurity)           ->Trên [place_summary] [place_name] từng có một [altarName] đặt trong [altarRoomLabel] của [deity0_name], nơi vị [deity0_type] ban phước cho những ai giữ gìn thể xác thuần khiết.</li>
+    <li>conflict(tag=meme_FleshPurity)        ->Một [foeLeader] độc ác đã sai đám [foeSoldiers] đi tiêm thiết bị theo dõi vào cơ thể tất cả mọi người.</li>
+    <li>founderJoin(tag=meme_FleshPurity)     ->Một [place_job] tên [founderName] đã phản đối [foeLeader] bằng cách quỳ rạp trước [place_powerCenter] và dùng chính đôi tay trần [founder_possessive] xé toạc mọi thứ công nghệ ra khỏi cơ thể [founder_possessive].</li>
+    <li>victory(tag=meme_FleshPurity)         ->Cuối cùng [foeLeader] cũng phái đám [foeSoldiers] đến sát hại các [memberNamePlural], nhưng nguồn năng lượng của [deity0_name] trào dâng từ thể xác thuần khiết của các [memberNamePlural], khiến mọi thiết bị cấy ghép trong người đám [foeSoldiers] hóa thành tro bụi và lấy mạng chúng.</li>
+    <li>setup(tag=meme_FleshPurity)           ->[founderName] từng tự hủy hoại cơ thể [founder_possessive] bằng đủ thứ cấy ghép và chất kích thích, cho tới khi bừng tỉnh trong một khoảnh khắc giác ngộ, [founder_pronoun] đã tự cứu lấy [founder_objective] bằng cách giật phăng hết sắt thép ra khỏi cơ thể [founder_possessive].</li>
+    <li>story(uses=1,tag=meme_FleshPurity)    ->[founderName] ra lệnh cho toàn bộ tín đồ [founder_possessive] xé bỏ những thiết bị bẩn thỉu đó ra khỏi cơ thể họ.</li>
+    <li>lessonIntro(tag=meme_FleshPurity)         ->Mười người đầu tiên trong số các tín đồ của tôi đã dùng tay không xé toạc những thiết bị ấy ra khỏi da thịt mình, và giữa những vệt máu bắn tung tóe trên sàn nhà cáu bẩn, tôi bỗng chợt thấu suốt chân lý mà bấy lâu nay tất cả chúng ta đều bỏ lỡ:</li>
+    <li>lesson(tag=meme_FleshPurity)              ->sống trong một thân xác bị vấy bẩn thì chẳng còn ra kiếp người nữa</li>
+    <li>lessonReinforcement(tag=meme_FleshPurity) ->Mọi thứ trở nên sáng tỏ vô cùng sau khi tôi cuối cùng cũng dứt bỏ hết kim loại khỏi người và lột phăng lớp da xăm trổ dơ dáy ấy đi.</li>
+    <li>archistBasis(tag=meme_FleshPurity)    ->Ngay từ thuở sơ khai, các siêu trí tuệ Archotech đã vạch ra ranh giới rõ ràng giữa sinh thể bằng xương bằng thịt và thực thể công nghệ, và ranh giới ấy không bao giờ được phép làm nhòa đi.</li>
+    <li>archistFact(tag=meme_FleshPurity)     ->Chúng ta không trở nên giống các siêu trí tuệ Archotech bằng cách bắt chước hình hài vật lý của chúng, mà bằng cách đạt tới giác ngộ ngay trong chính hình hài thuần khiết của mình.</li>
+    <li>archistProphecy(tag=meme_FleshPurity) ->[inTheEnd], những kẻ biến thân xác mình thành bản sao méo mó của sinh vật máy móc sẽ bị thanh trừng, còn những người giữ thể xác thuần khiết sẽ được cứu rỗi.</li>
+    <li>animistBasis(tag=meme_FleshPurity)    ->Tinh linh ngự trị trong vạn vật, và làm biến đổi bản chất của một vật đồng nghĩa với việc đầu độc tinh linh bên trong nó.</li>
+    <li>animistFact(tag=meme_FleshPurity)     ->Hòa trộn xác thịt với máy móc sẽ làm tha hóa tinh linh của cả hai.</li>
+  </FleshPurity.descriptionMaker.rules.rulesStrings>
+  <!-- EN:
+    <li>memeAdjective->clean</li>
+    <li>memeAdjective->pure</li>
+    <li>memeAdjective->sacred</li>
+    <li>memeCreed->cult</li>
+    <li>memeCreed->sect</li>
+    <li>memeConcept->flesh</li>
+    <li>memeConcept->purity</li>
+    <li>memeConcept->immaculacy</li>
+    <li>memeLeaderNoun->being</li>
+    <li>memeLeaderNoun->human</li>
+    <li>memeMoralist->purifier</li>
+  -->
+  <FleshPurity.generalRules.rulesStrings>
+    <li>memeAdjective->trong sạch</li>
+    <li>memeAdjective->thuần khiết</li>
+    <li>memeAdjective->thiêng liêng</li>
+    <li>memeCreed->giáo phái</li>
+    <li>memeCreed->tông phái</li>
+    <li>memeConcept->thể xác</li>
+    <li>memeConcept->sự thuần khiết</li>
+    <li>memeConcept->sự tinh khiết</li>
+    <li>memeLeaderNoun->sinh linh</li>
+    <li>memeLeaderNoun->con người</li>
+    <li>memeMoralist->người thanh tẩy</li>
+  </FleshPurity.generalRules.rulesStrings>
+  <!-- EN: purist -->
+  <FleshPurity.symbolPacks.0.adjective>thuần khiết</FleshPurity.symbolPacks.0.adjective>
+  <!-- EN: Purism -->
+  <FleshPurity.symbolPacks.0.ideoName>Thuyết Thuần Khiết</FleshPurity.symbolPacks.0.ideoName>
+  <!-- EN: purifier -->
+  <FleshPurity.symbolPacks.0.member>người thanh tẩy</FleshPurity.symbolPacks.0.member>
+  <!-- EN: purity -->
+  <FleshPurity.symbolPacks.0.theme>sự thuần khiết</FleshPurity.symbolPacks.0.theme>
+  <!-- EN: fleshist -->
+  <FleshPurity.symbolPacks.1.adjective>xác thịt</FleshPurity.symbolPacks.1.adjective>
+  <!-- EN: Fleshism -->
+  <FleshPurity.symbolPacks.1.ideoName>Đạo Xác Thịt</FleshPurity.symbolPacks.1.ideoName>
+  <!-- EN: fleshist -->
+  <FleshPurity.symbolPacks.1.member>tín đồ xác thịt</FleshPurity.symbolPacks.1.member>
+  <!-- EN: flesh -->
+  <FleshPurity.symbolPacks.1.theme>xác thịt</FleshPurity.symbolPacks.1.theme>
+  <!-- EN: sanctic -->
+  <FleshPurity.symbolPacks.2.adjective>thanh khiết</FleshPurity.symbolPacks.2.adjective>
+  <!-- EN: Sanctism -->
+  <FleshPurity.symbolPacks.2.ideoName>Thuyết Thánh Khiết</FleshPurity.symbolPacks.2.ideoName>
+  <!-- EN: sanctic -->
+  <FleshPurity.symbolPacks.2.member>người thanh khiết</FleshPurity.symbolPacks.2.member>
+  <!-- EN: sanctity -->
+  <FleshPurity.symbolPacks.2.theme>sự thánh khiết</FleshPurity.symbolPacks.2.theme>
+<!-- EN: high life -->
+  <HighLife.label>Đời sống phê pha</HighLife.label>
+  <!-- EN: Exotic states of mind are central to a good life. -->
+  <HighLife.description>Những trạng thái tinh thần phiêu bồng kỳ thú là cốt lõi của một cuộc sống tươi đẹp.</HighLife.description>
+  <!-- EN: creation(tag=meme_HighLife)           ->The universe was smoke, and [deity0_name] coalesced in the wisps and awoke. -->
+  <HighLife.descriptionMaker.rules.rulesStrings.0>creation(tag=meme_HighLife)           ->Vũ trụ thuở sơ khai vốn là màn khói, và [deity0_name] đã ngưng tụ giữa những làn khói mỏng rồi bừng tỉnh.</HighLife.descriptionMaker.rules.rulesStrings.0>
+  <!-- EN: episode(uses=1,tag=meme_HighLife)     ->The [deity0_type] [deity0_name] concealed [deity0_possessive] truths in the folds of reality, invisible in normal states of mind. -->
+  <HighLife.descriptionMaker.rules.rulesStrings.1>episode(uses=1,tag=meme_HighLife)     ->Vị [deity0_type] [deity0_name] đã giấu kín những chân lý [deity0_possessive] trong các nếp gấp của thực tại, thứ mà trạng thái tâm trí bình thường không thể nào nhìn thấy được.</HighLife.descriptionMaker.rules.rulesStrings.1>
+  <!-- EN: intro(tag=meme_HighLife)              ->The [place_summary] [place_name] was first discovered by [deity0_name]'s grace, when a drunk starship captain almost crashed into it. -->
+  <HighLife.descriptionMaker.rules.rulesStrings.2>intro(tag=meme_HighLife)              ->[place_summary] [place_name] lần đầu được phát hiện là nhờ ân điển của [deity0_name], khi một viên thuyền trưởng tàu vũ trụ say khướt suýt chút nữa đã đâm sầm vào đó.</HighLife.descriptionMaker.rules.rulesStrings.2>
+  <!-- EN: conflict(tag=meme_HighLife)           ->A puritan [foeLeader] despised the [memberNamePlural], and to erase their uniqueness, outlawed the use of mind-altering substances. -->
+  <HighLife.descriptionMaker.rules.rulesStrings.3>conflict(tag=meme_HighLife)           ->Một [foeLeader] bảo thủ khắt khe vốn căm ghét các [memberNamePlural], và để xóa bỏ nét đặc sắc của họ, hắn đã ban lệnh cấm sử dụng mọi chất kích thích biến đổi tâm trí.</HighLife.descriptionMaker.rules.rulesStrings.3>
+  <!-- EN: founderJoin(tag=meme_HighLife)        ->When all seemed lost, [deity0_name] came to the prophet [founderName] in a drug-fueled haze and gave [founder_objective] the unique perspective needed to defeat the [foeSoldiers]. -->
+  <HighLife.descriptionMaker.rules.rulesStrings.4>founderJoin(tag=meme_HighLife)        ->Khi mọi thứ tưởng chừng đã sụp đổ, [deity0_name] hiện đến với nhà tiên tri [founderName] giữa cơn mơ màng say thuốc và trao cho [founder_objective] góc nhìn độc đáo cần thiết để đánh bại đám [foeSoldiers].</HighLife.descriptionMaker.rules.rulesStrings.4>
+  <!-- EN: victory(tag=meme_HighLife)            ->The [foeLeader]'s [foeSoldiers], armed with [place_personalWeapon]s, raided the [place_community] of the [memberNamePlural]. [founderName] offered them a peace pipe, and the [foeSoldiers] put down their weapons. -->
+  <HighLife.descriptionMaker.rules.rulesStrings.5>victory(tag=meme_HighLife)            ->Đám [foeSoldiers] của [foeLeader], lăm lăm [place_personalWeapon] trong tay, đã ập vào đánh úp [place_community] của các [memberNamePlural]. [founderName] bèn mời họ một điếu thuốc hòa bình, và thế là đám [foeSoldiers] đều buông vũ khí xuống.</HighLife.descriptionMaker.rules.rulesStrings.5>
+  <!-- EN: setup(tag=meme_HighLife)              ->Cast out from society, our founder [founderName] traveled into the jungle and ingested the exotic herbs there. [founder_pronoun] found truth inside [founder_possessive] own altered consciousness. -->
+  <HighLife.descriptionMaker.rules.rulesStrings.6>setup(tag=meme_HighLife)              ->Bị xã hội ruồng bỏ, người sáng lập [founderName] của chúng ta đã dấn thân vào rừng rậm và dùng thử những loại thảo mộc kỳ lạ nơi ấy. [founder_pronoun] đã tìm thấy chân lý ngay bên trong tâm thức biến đổi [founder_possessive].</HighLife.descriptionMaker.rules.rulesStrings.6>
+  <!-- EN: story(uses=1,tag=meme_HighLife)       ->To deepen their understanding, [founderName] brought [founder_possessive] followers together every week to share new chemical-inducted mental states. -->
+  <HighLife.descriptionMaker.rules.rulesStrings.7>story(uses=1,tag=meme_HighLife)       ->Để đào sâu nhận thức của mọi người, hằng tuần [founderName] lại quy tụ các tín đồ [founder_possessive] để cùng nhau trải nghiệm những trạng thái tinh thần mới mẻ do dược chất mang lại.</HighLife.descriptionMaker.rules.rulesStrings.7>
+  <!-- EN: lessonIntro(tag=meme_HighLife)         ->Getting high once wasn't enough, man. We had to do it a thousand times, then all the puzzle pieces fit together in my blown-open brain like a house falling down, but like, backwards. I saw that -->
+  <HighLife.descriptionMaker.rules.rulesStrings.8>lessonIntro(tag=meme_HighLife)         ->Phê một lần thôi chưa thấm tháp gì đâu, anh bạn à. Bọn tôi phải làm vậy cả nghìn lần, rồi bỗng dưng mọi mảnh ghép khớp hết vào nhau trong cái đầu mở toang của tôi giống như một căn nhà đổ sụp vậy, nhưng mà là... tua ngược lại ấy. Tôi nhận ra rằng</HighLife.descriptionMaker.rules.rulesStrings.8>
+  <!-- EN: lesson(tag=meme_HighLife)              ->a friend isn't a friend unless you've drifted through the mind-verse together -->
+  <HighLife.descriptionMaker.rules.rulesStrings.9>lesson(tag=meme_HighLife)              ->một người bạn chẳng thể gọi là bạn thực sự nếu hai người chưa từng cùng nhau phiêu du qua cõi tâm trí</HighLife.descriptionMaker.rules.rulesStrings.9>
+  <!-- EN: lessonReinforcement(tag=meme_HighLife) ->And dude, this was a serious trip, figuring that out, but I'm glad I did, and I'll pass the smoke to you so you can too. -->
+  <HighLife.descriptionMaker.rules.rulesStrings.10>lessonReinforcement(tag=meme_HighLife) ->Và này anh bạn, ngộ ra được điều đó đúng là một chuyến du hành phê pha nhớ đời, nhưng tôi mừng vì mình đã trải qua nó, giờ tôi chuyền điếu khói này cho bạn để bạn cũng được thử cảm giác ấy.</HighLife.descriptionMaker.rules.rulesStrings.10>
+  <!-- EN: archistBasis(tag=meme_HighLife)       ->The archotech minds showed us that super-consciousness it not a matter of sober, mechanical logic, but one of multi-mode thought. -->
+  <HighLife.descriptionMaker.rules.rulesStrings.11>archistBasis(tag=meme_HighLife)       ->Tâm trí của các siêu trí tuệ Archotech đã cho chúng ta thấy siêu ý thức không phải chuyện lý trí tỉnh táo máy móc, mà là tư duy đa chiều.</HighLife.descriptionMaker.rules.rulesStrings.11>
+  <!-- EN: archistFact(tag=meme_HighLife)        ->Given the right chemical influences, the human mind has the potential to commune with the archotechs. -->
+  <HighLife.descriptionMaker.rules.rulesStrings.12>archistFact(tag=meme_HighLife)        ->Khi có được những tác động hóa học phù hợp, trí óc con người có tiềm năng giao cảm với các siêu trí tuệ Archotech.</HighLife.descriptionMaker.rules.rulesStrings.12>
+  <!-- EN: archistProphecy(tag=meme_HighLife)    ->[inTheEnd], the archotechs will deliver each human a pill. Those that take it will be forever altered, and join the archotechs on their final journey. -->
+  <HighLife.descriptionMaker.rules.rulesStrings.13>archistProphecy(tag=meme_HighLife)    ->[inTheEnd], các siêu trí tuệ Archotech sẽ trao cho mỗi con người một viên thuốc. Những ai nuốt viên thuốc ấy sẽ biến đổi vĩnh viễn và đồng hành cùng các siêu trí tuệ Archotech trên chuyến hành trình cuối cùng.</HighLife.descriptionMaker.rules.rulesStrings.13>
+  <!-- EN: animistFact(tag=meme_HighLife)        ->The spirits can reveal their nature to us when we expand our consciousness using the tools we have been given to do so. -->
+  <HighLife.descriptionMaker.rules.rulesStrings.14>animistFact(tag=meme_HighLife)        ->Các tinh linh có thể hé lộ bản chất của họ cho chúng ta khi ta mở rộng ý thức bằng những công cụ vốn đã được ban tặng.</HighLife.descriptionMaker.rules.rulesStrings.14>
+  <!-- EN: memeCreed->party -->
+  <HighLife.generalRules.rulesStrings.0>memeCreed->hội tiệc</HighLife.generalRules.rulesStrings.0>
+  <!-- EN: memeAdjective->high -->
+  <HighLife.generalRules.rulesStrings.1>memeAdjective->phê pha</HighLife.generalRules.rulesStrings.1>
+  <!-- EN: memeAdjective->delirious -->
+  <HighLife.generalRules.rulesStrings.2>memeAdjective->ngất ngây</HighLife.generalRules.rulesStrings.2>
+  <!-- EN: memeAdjective->stoned -->
+  <HighLife.generalRules.rulesStrings.3>memeAdjective->lâng lâng</HighLife.generalRules.rulesStrings.3>
+  <!-- EN: memeConcept->drugs -->
+  <HighLife.generalRules.rulesStrings.4>memeConcept->chất kích thích</HighLife.generalRules.rulesStrings.4>
+  <!-- EN: memeConcept->bliss -->
+  <HighLife.generalRules.rulesStrings.5>memeConcept->cực lạc</HighLife.generalRules.rulesStrings.5>
+  <!-- EN: memeConcept->dreams -->
+  <HighLife.generalRules.rulesStrings.6>memeConcept->giấc mộng</HighLife.generalRules.rulesStrings.6>
+  <!-- EN: memeHyphenPrefix->drug -->
+  <HighLife.generalRules.rulesStrings.7>memeHyphenPrefix->Dược</HighLife.generalRules.rulesStrings.7>
+  <!-- EN: memeHyphenPrefix->narco -->
+  <HighLife.generalRules.rulesStrings.8>memeHyphenPrefix->Mê</HighLife.generalRules.rulesStrings.8>
+  <!-- EN: memeLeaderNoun->sleeper -->
+  <HighLife.generalRules.rulesStrings.9>memeLeaderNoun->người say giấc</HighLife.generalRules.rulesStrings.9>
+  <!-- EN: memeLeaderNoun->doper -->
+  <HighLife.generalRules.rulesStrings.10>memeLeaderNoun->người phê thuốc</HighLife.generalRules.rulesStrings.10>
+  <!-- EN: memeLeaderNoun->smoker -->
+  <HighLife.generalRules.rulesStrings.11>memeLeaderNoun->người hút khói</HighLife.generalRules.rulesStrings.11>
+  <!-- EN: memeLeaderNoun->chiller -->
+  <HighLife.generalRules.rulesStrings.12>memeLeaderNoun->người thảnh thơi</HighLife.generalRules.rulesStrings.12>
+  <!-- EN: memeMoralist->philosophizer -->
+  <HighLife.generalRules.rulesStrings.13>memeMoralist->người triết lý</HighLife.generalRules.rulesStrings.13>
+  <!-- EN: memeMoralist->abstractor -->
+  <HighLife.generalRules.rulesStrings.14>memeMoralist->người chiêm nghiệm</HighLife.generalRules.rulesStrings.14>
+  <!-- EN: memeMoralist->laugher -->
+  <HighLife.generalRules.rulesStrings.15>memeMoralist->người hay cười</HighLife.generalRules.rulesStrings.15>
+  <!-- EN: memeMoralist->giggler -->
+  <HighLife.generalRules.rulesStrings.16>memeMoralist->người cười khúc khích</HighLife.generalRules.rulesStrings.16>
+  <!-- EN: euphorist -->
+  <HighLife.symbolPacks.0.adjective>hoan lạc</HighLife.symbolPacks.0.adjective>
+  <!-- EN: Euphorism -->
+  <HighLife.symbolPacks.0.ideoName>Đạo Hoan Lạc</HighLife.symbolPacks.0.ideoName>
+  <!-- EN: euphor -->
+  <HighLife.symbolPacks.0.member>tín đồ hoan lạc</HighLife.symbolPacks.0.member>
+  <!-- EN: euphoria -->
+  <HighLife.symbolPacks.0.theme>niềm hoan lạc</HighLife.symbolPacks.0.theme>
+  <!-- EN: dopist -->
+  <HighLife.symbolPacks.1.adjective>phê pha</HighLife.symbolPacks.1.adjective>
+  <!-- EN: Dopistry -->
+  <HighLife.symbolPacks.1.ideoName>Đạo Phê Pha</HighLife.symbolPacks.1.ideoName>
+  <!-- EN: doper -->
+  <HighLife.symbolPacks.1.member>dân phê pha</HighLife.symbolPacks.1.member>
+  <!-- EN: dope -->
+  <HighLife.symbolPacks.1.theme>chất phê</HighLife.symbolPacks.1.theme>
+  <!-- EN: smokist -->
+  <HighLife.symbolPacks.2.adjective>nhả khói</HighLife.symbolPacks.2.adjective>
+  <!-- EN: Smokism -->
+  <HighLife.symbolPacks.2.ideoName>Đạo Khói Mây</HighLife.symbolPacks.2.ideoName>
+  <!-- EN: smoker -->
+  <HighLife.symbolPacks.2.member>người hút khói</HighLife.symbolPacks.2.member>
+  <!-- EN: smoke -->
+  <HighLife.symbolPacks.2.theme>làn khói</HighLife.symbolPacks.2.theme>
+  <!-- EN: ecstatic -->
+  <HighLife.symbolPacks.3.adjective>ngây ngất</HighLife.symbolPacks.3.adjective>
+  <!-- EN: Ecstasy -->
+  <HighLife.symbolPacks.3.ideoName>Đạo Cực Lạc</HighLife.symbolPacks.3.ideoName>
+  <!-- EN: ecstator -->
+  <HighLife.symbolPacks.3.member>tín đồ cực lạc</HighLife.symbolPacks.3.member>
+  <!-- EN: ecstasy -->
+  <HighLife.symbolPacks.3.theme>sự ngây ngất</HighLife.symbolPacks.3.theme>
+<!-- EN: nudism -->
+  <Nudism.label>chủ nghĩa khỏa thân</Nudism.label>
+  <!-- EN: Clothing binds, controls, and suffocates us. We should all hang free. -->
+  <Nudism.description>Quần áo trói buộc, kiểm soát và làm chúng ta ngột ngạt. Tất cả chúng ta nên để thân thể tự do hoàn toàn.</Nudism.description>
+  <!-- EN:
+    <li>creation(tag=meme_Nudism)           ->In a pure and pristine void, [deity0_name] looked on, and wished for a race of free-fleshed beings in [deity0_possessive] own image, and made mankind.</li>
+    <li>episode(uses=1,tag=meme_Nudism)     ->The people wore clothes, and looking up at [deity0_name] asked, "Why aren't you clothed? It is disgusting." And the [deity0_type] replied, "Your form and mine were created from the heavens. To cover them is what is truly disgusting."</li>
+    <li>intro(tag=meme_Nudism)              ->On the [place_summary] [place_name], a tradition began at the [altarRoomLabel] of [deity0_name] where people would pray nude, and this pleased the [deity0_type].</li>
+    <li>conflict(tag=meme_Nudism)           ->A prudish [foeLeader] took power, and demanded that everyone wear constricting clothes.</li>
+    <li>founderJoin(tag=meme_Nudism)        ->[deity0_name]'s truest follower [founderName] stood before the [place_powerCenter], tore off [founder_possessive] clothes, and displayed [founder_objective]self in defiance of their commands.</li>
+    <li>victory(tag=meme_Nudism)            ->[founderName] prayed to [deity0_name], who engulfed [place_name] in a heat wave. The [foeSoldiers] shed their clothes lest they perish, and the [foeLeader] fled in shame.</li>
+    <li>setup(tag=meme_Nudism)              ->[founderName] was enslaved by the system, uniformed and controlled like the others. One day, [founder_pronoun] tore off all clothing and ran nude, and our movement was born.</li>
+    <li>story(uses=1,tag=meme_Nudism)       ->[founderName] enforced a no-clothing rule to keep believers focused on the true goal instead of on material appearances.</li>
+    <li>lessonIntro(tag=meme_Nudism)         ->For the first few years, prancing naked in the park was embarrassing. But later, it became freeing. I learned things from the people who passed. For example - </li>
+    <li>lesson(tag=meme_Nudism)              ->all human evil is done wearing clothes, human good is done naked</li>
+    <li>lessonReinforcement(tag=meme_Nudism) ->When you see one of us on the street, flapping and dangling free, you'll know that they've accepted the truth.</li>
+    <li>archistBasis(tag=meme_Nudism)       ->When the archotechs appeared they were never concerned for appearances; they showed us that the mind stands above the physical form.</li>
+    <li>archistFact(tag=meme_Nudism)        ->Archotechs sometimes directly touch human minds, but if our flesh is shrouded like our minds, we will not understand.</li>
+    <li>archistProphecy(tag=meme_Nudism)    ->[inTheEnd], they will seek out those who, like themselves, don't attempt to appear as anything other than what they are.</li>
+    <li>animistFact(tag=meme_Nudism)        ->To cover our bodies with cloth is to hide the nature of the spirits within us, and it makes them restless.</li>
+  -->
+  <Nudism.descriptionMaker.rules.rulesStrings>
+    <li>creation(tag=meme_Nudism)           ->Giữa khoảng không thuần khiết và nguyên sơ, [deity0_name] dõi nhìn và ao ước có một giống loài với thân thể tự do theo đúng hình ảnh [deity0_possessive], rồi tạo nên loài người.</li>
+    <li>episode(uses=1,tag=meme_Nudism)     ->Người đời khoác lên mình quần áo, ngước nhìn [deity0_name] và hỏi: "Sao Ngài không mặc đồ? Thật kinh tởm." Vị [deity0_type] bèn đáp: "Hình hài của ngươi và của Ta đều do trời đất sinh thành. Che đậy nó đi mới thực sự là điều kinh tởm."</li>
+    <li>intro(tag=meme_Nudism)              ->Trên [place_summary] [place_name], tại [altarRoomLabel] của [deity0_name] đã hình thành một truyền thống nơi mọi người cầu nguyện trong tình trạng khỏa thân, và điều đó làm vị [deity0_type] vô cùng hài lòng.</li>
+    <li>conflict(tag=meme_Nudism)           ->Một [foeLeader] cổ hủ lên nắm quyền và ra lệnh mọi người đều phải mặc những bộ quần áo gò bó.</li>
+    <li>founderJoin(tag=meme_Nudism)        ->Tín đồ trung thành nhất của [deity0_name] là [founderName] đã đứng trước [place_powerCenter], xé bỏ quần áo [founder_possessive] và phơi bày [founder_objective] để thách thức mệnh lệnh của chúng.</li>
+    <li>victory(tag=meme_Nudism)            ->[founderName] cầu nguyện lên [deity0_name], và Ngài liền nhấn chìm [place_name] trong một đợt nắng nóng khủng khiếp. Đám [foeSoldiers] buộc phải cởi hết quần áo kẻo chết ngạt vì nóng, còn [foeLeader] thì xấu hổ bỏ chạy.</li>
+    <li>setup(tag=meme_Nudism)              ->[founderName] từng bị hệ thống nô dịch, bắt mặc đồng phục và kiểm soát như bao người khác. Một ngày nọ, [founder_pronoun] xé bỏ toàn bộ quần áo rồi chạy đi trong trần trụi, và phong trào của chúng ta ra đời từ đó.</li>
+    <li>story(uses=1,tag=meme_Nudism)       ->[founderName] áp đặt quy tắc cấm mặc quần áo để giữ cho các tín đồ tập trung vào ý nghĩa đích thực thay vì vẻ bề ngoài vật chất.</li>
+    <li>lessonIntro(tag=meme_Nudism)         ->Trong vài năm đầu tiên, việc nhảy nhót khỏa thân trong công viên thật sự khá ngượng ngùng. Nhưng về sau, điều đó trở nên vô cùng tự do. Tôi đã học được nhiều điều từ những người đi ngang qua. Chẳng hạn như —</li>
+    <li>lesson(tag=meme_Nudism)              ->mọi điều ác của con người đều được thực hiện khi đang mặc quần áo, còn điều thiện lại nảy nở khi trần trụi</li>
+    <li>lessonReinforcement(tag=meme_Nudism) ->Khi bạn nhìn thấy một người trong chúng tôi sải bước ngoài phố, thân thể tự do phơi phới chẳng vướng bận tấc vải, bạn sẽ biết rằng họ đã tiếp nhận chân lý rồi đấy.</li>
+    <li>archistBasis(tag=meme_Nudism)       ->Khi các siêu trí tuệ Archotech xuất hiện, chúng chưa bao giờ bận tâm đến vẻ bề ngoài; chúng đã chứng minh cho ta thấy tâm trí vượt lên trên hình hài vật chất.</li>
+    <li>archistFact(tag=meme_Nudism)        ->Đôi khi các siêu trí tuệ Archotech chạm thẳng vào tâm trí con người, nhưng nếu xác thịt của chúng ta bị che phủ như tâm trí bị che đậy, ta sẽ không bao giờ hiểu nổi.</li>
+    <li>archistProphecy(tag=meme_Nudism)    ->[inTheEnd], chúng sẽ tìm đến những ai, giống như chính chúng, không cố gắng tỏ ra mình là bất kỳ thứ gì khác ngoài bản chất thực sự.</li>
+    <li>animistFact(tag=meme_Nudism)        ->Dùng vải vóc che đậy cơ thể chính là che giấu bản tính của tinh linh bên trong ta, và điều đó khiến tinh linh cảm thấy bứt rứt không yên.</li>
+  </Nudism.descriptionMaker.rules.rulesStrings>
+  <!-- EN:
+    <li>memeAdjective->nude</li>
+    <li>memeAdjective->naked</li>
+    <li>memeAdjective->free</li>
+    <li>memeAdjective->natural</li>
+    <li>memeHyphenPrefix->skin</li>
+    <li>memeConcept->nudity</li>
+    <li>memeConcept->skin</li>
+    <li>memeLeaderNoun->swinger</li>
+    <li>memeLeaderNoun->breather</li>
+    <li>memeLeaderNoun->toucher</li>
+    <li>memeLeaderNoun->feeler</li>
+  -->
+  <Nudism.generalRules.rulesStrings>
+    <li>memeAdjective->khỏa thân</li>
+    <li>memeAdjective->trần trụi</li>
+    <li>memeAdjective->tự do</li>
+    <li>memeAdjective->tự nhiên</li>
+    <li>memeHyphenPrefix->Trần</li>
+    <li>memeConcept->sự khỏa thân</li>
+    <li>memeConcept->da thịt</li>
+    <li>memeLeaderNoun->người ung dung</li>
+    <li>memeLeaderNoun->người hít thở khí trời</li>
+    <li>memeLeaderNoun->người chạm cảm</li>
+    <li>memeLeaderNoun->người cảm nhận</li>
+  </Nudism.generalRules.rulesStrings>
+  <!-- EN: nudist -->
+  <Nudism.symbolPacks.0.adjective>khỏa thân</Nudism.symbolPacks.0.adjective>
+  <!-- EN: nudism -->
+  <Nudism.symbolPacks.0.ideoName>chủ nghĩa khỏa thân</Nudism.symbolPacks.0.ideoName>
+  <!-- EN: nudist -->
+  <Nudism.symbolPacks.0.member>người theo chủ nghĩa khỏa thân</Nudism.symbolPacks.0.member>
+  <!-- EN: nudity -->
+  <Nudism.symbolPacks.0.theme>sự khỏa thân</Nudism.symbolPacks.0.theme>
+  <!-- EN: skinnist -->
+  <Nudism.symbolPacks.1.adjective>trần trụi</Nudism.symbolPacks.1.adjective>
+  <!-- EN: skinism -->
+  <Nudism.symbolPacks.1.ideoName>đạo trần trụi</Nudism.symbolPacks.1.ideoName>
+  <!-- EN: skinnist -->
+  <Nudism.symbolPacks.1.member>người trần trụi</Nudism.symbolPacks.1.member>
+  <!-- EN: skin -->
+  <Nudism.symbolPacks.1.theme>da thịt trần</Nudism.symbolPacks.1.theme>
+<!-- EN: pain is virtue -->
+  <PainIsVirtue.label>Đau đớn là đức hạnh</PainIsVirtue.label>
+  <!-- EN: Virtue is shown through suffering of self and others. -->
+  <PainIsVirtue.description>Đức hạnh được thể hiện qua nỗi đau khổ của chính bản thân và của người khác.</PainIsVirtue.description>
+  <!-- EN:
+    <li>creation(tag=meme_PainIsVirtue)        ->[deity0_name] burned in the depths of space and time for an eternity, and [deity0_possessive] screams brought forth our reality.</li>
+    <li>episode(uses=1,tag=meme_PainIsVirtue)  ->[deity0_name] hung ten thousand years on the pyre as the pain purified [deity0_possessive] spirit.</li>
+    <li>intro(tag=meme_PainIsVirtue)           ->[place_summary] [place_name] was never an easy place to live. The [deity0_type] [deity0_pronoun] decided to find out who was truly worthy of [deity0_possessive] favor by adding great suffering to their lives.</li>
+    <li>conflict(tag=meme_PainIsVirtue)        ->A [foeLeader] offered bodily comforts to the [memberNamePlural] to soothe their daily suffering. But in their comfort, they became dependent on the [foeLeader], who gained power over them.</li>
+    <li>founderJoin(tag=meme_PainIsVirtue)     ->One special [place_job] named [founderName] developed a painful cancer. Through [founder_possessive] suffering, [founder_pronoun] connected directly with [deity0_name], and learned to inspire other [memberNamePlural].</li>
+    <li>victory(tag=meme_PainIsVirtue)         ->[founderName] brought a hundred [memberNamePlural] in front of the [place_powerCenter]. There, they rent and tore their own flesh slowly until they died under the smiling gaze of [deity0_name]. Their suffering proved their righteousness, and the [foeLeader] fell as all became [memberNamePlural].</li>
+    <li>setup(tag=meme_PainIsVirtue)           ->At the founding of our movement, its creator [founderName] starved and suffered chained to a stone in the town square for 300 days to demonstrate its righteousness.</li>
+    <li>setup(tag=meme_PainIsVirtue)           ->Our movement's founder, [founderName], gained [founder_possessive] first followers by using a whip on [founder_objective]self for days to demonstrate [founder_possessive] devotion.</li>
+    <li>story(uses=1,tag=meme_PainIsVirtue)    ->[founderName]'s followers demonstrated their devotion by cutting and burning their own flesh.</li>
+    <li>story(uses=1,tag=meme_PainIsVirtue)    ->[founderName]'s followers never took pain-reducing drugs, knowing that their suffering would demonstrate their depth of belief.</li>
+    <li>lessonIntro(tag=meme_PainIsVirtue)         ->I never knew anything when I was fat and happy and constantly pleasuring myself. This truth only came to me when I starved and hurt:</li>
+    <li>lesson(tag=meme_PainIsVirtue)              ->you never really know yourself until you've screamed in the pits of hell</li>
+    <li>lessonReinforcement(tag=meme_PainIsVirtue) ->It took so long to understand because I was distracted by pleasure. I could only truly accept it when I learned to rend my flesh.</li>
+    <li>lessonReinforcement(tag=meme_PainIsVirtue) ->I carved this truth in the flesh of my chest. Then in the flesh of my arms, my legs, my face...</li>
+    <li>archistBasis(tag=meme_PainIsVirtue)    ->The birth of the archotechs was the greatest pain the universe had ever known.</li>
+    <li>archistBasis(tag=meme_PainIsVirtue)    ->Archotechs have always been fueled by the psychic suffering of human beings.</li>
+    <li>archistFact(tag=meme_PainIsVirtue)     ->The great minds see and acknowledge when we demonstrate our devotion by inflicting pain on ourselves.</li>
+    <li>archistFact(tag=meme_PainIsVirtue)     ->Every now and then, those who suffer most deeply and nobly can connect with the archotechs inside their minds.</li>
+    <li>archistProphecy(tag=meme_PainIsVirtue) ->[inTheEnd], the archotechs will raise up all of humanity to a higher level of consciousness, but only those able to endure the greatest pain will survive.</li>
+    <li>animistFact(tag=meme_PainIsVirtue)     ->Pain forces the mind to be present. In that way, pain is a way to connect with the spirit world.</li>
+  -->
+  <PainIsVirtue.descriptionMaker.rules.rulesStrings>
+    <li>creation(tag=meme_PainIsVirtue)        ->[deity0_name] đã thiêu đốt trong vực sâu không thời gian suốt cõi vĩnh hằng, và những tiếng gào thét [deity0_possessive] đã khai sinh nên thực tại của chúng ta.</li>
+    <li>episode(uses=1,tag=meme_PainIsVirtue)  ->[deity0_name] treo mình suốt vạn năm trên giàn thiêu khi nỗi đau thanh lọc linh hồn [deity0_possessive].</li>
+    <li>intro(tag=meme_PainIsVirtue)           ->[place_summary] [place_name] chưa bao giờ là chốn dễ sống. Vị [deity0_type] [deity0_pronoun] quyết định tìm ra ai thực sự xứng đáng nhận ân sủng [deity0_possessive] bằng cách trút thêm muôn vàn khổ đau vào cuộc đời họ.</li>
+    <li>conflict(tag=meme_PainIsVirtue)        ->Một [foeLeader] đã ban phát những tiện nghi thể xác cho các [memberNamePlural] hòng xoa dịu nỗi đau hằng ngày của họ. Thế nhưng trong sự êm ấm ấy, họ dần lệ thuộc vào [foeLeader], kẻ từ đó thâu tóm quyền lực trên đầu họ.</li>
+    <li>founderJoin(tag=meme_PainIsVirtue)     ->Một [place_job] đặc biệt tên [founderName] mắc phải căn bệnh ung thư đau đớn tột cùng. Nhờ nỗi thống khổ [founder_possessive], [founder_pronoun] kết nối trực tiếp với [deity0_name] và học được cách truyền cảm hứng cho những [memberNamePlural] khác.</li>
+    <li>victory(tag=meme_PainIsVirtue)         ->[founderName] dẫn một trăm [memberNamePlural] đến trước [place_powerCenter]. Tại đó, họ từ tốn tự xé rách da thịt mình cho đến chết dưới ánh nhìn mỉm cười của [deity0_name]. Nỗi thống khổ ấy chứng minh chính nghĩa của họ, và [foeLeader] sụp đổ khi tất cả đều trở thành [memberNamePlural].</li>
+    <li>setup(tag=meme_PainIsVirtue)           ->Khi phong trào của chúng ta vừa thành lập, người sáng lập [founderName] đã tự bỏ đói và chịu hành hạ khi bị xiềng vào một tảng đá ở quảng trường thị trấn suốt 300 ngày để chứng minh tính chính nghĩa của nó.</li>
+    <li>setup(tag=meme_PainIsVirtue)           ->Người sáng lập phong trào của chúng ta, [founderName], đã thu phục được những tín đồ đầu tiên [founder_possessive] bằng cách tự quất roi vào [founder_objective] suốt nhiều ngày để chứng minh lòng tận tụy [founder_possessive].</li>
+    <li>story(uses=1,tag=meme_PainIsVirtue)    ->Các tín đồ của [founderName] thể hiện lòng thành kính bằng cách tự rạch và thiêu đốt da thịt mình.</li>
+    <li>story(uses=1,tag=meme_PainIsVirtue)    ->Các tín đồ của [founderName] chẳng bao giờ dùng thuốc giảm đau, bởi họ hiểu rằng nỗi thống khổ của mình sẽ chứng minh chiều sâu đức tin.</li>
+    <li>lessonIntro(tag=meme_PainIsVirtue)         ->Tôi chẳng biết gì cả khi còn béo tốt, sung sướng và suốt ngày chìm trong khoái lạc. Chân lý này chỉ đến với tôi khi tôi đói khát và thương tích đầy mình:</li>
+    <li>lesson(tag=meme_PainIsVirtue)              ->bạn chưa bao giờ thực sự hiểu chính mình cho đến khi bạn gào thét dưới hố sâu địa ngục</li>
+    <li>lessonReinforcement(tag=meme_PainIsVirtue) ->Phải mất ngần ấy thời gian tôi mới hiểu ra vì tôi bị khoái lạc làm sao nhãng. Tôi chỉ có thể thực sự đón nhận nó khi học được cách tự xé rách da thịt mình.</li>
+    <li>lessonReinforcement(tag=meme_PainIsVirtue) ->Tôi khắc ghi chân lý này lên da thịt nơi lồng ngực mình. Rồi lên cánh tay, lên đôi chân, lên gương mặt...</li>
+    <li>archistBasis(tag=meme_PainIsVirtue)    ->Sự ra đời của các siêu trí tuệ Archotech là nỗi đau đớn tột cùng nhất mà vũ trụ từng chứng kiến.</li>
+    <li>archistBasis(tag=meme_PainIsVirtue)    ->Các siêu trí tuệ Archotech từ xưa đến nay luôn được tiếp sức bởi nỗi thống khổ tâm linh của loài người.</li>
+    <li>archistFact(tag=meme_PainIsVirtue)     ->Những tâm trí vĩ đại dõi theo và ghi nhận khi chúng ta chứng tỏ lòng sùng đạo bằng cách tự gây đau đớn cho bản thân.</li>
+    <li>archistFact(tag=meme_PainIsVirtue)     ->Đôi khi, những người chịu đựng nỗi đau sâu sắc và cao thượng nhất có thể kết nối với các siêu trí tuệ Archotech ngay trong tâm trí họ.</li>
+    <li>archistProphecy(tag=meme_PainIsVirtue) ->[inTheEnd], các siêu trí tuệ Archotech sẽ nâng toàn thể nhân loại lên một tầng bậc ý thức cao hơn, nhưng chỉ những ai chịu đựng được nỗi đau tột cùng nhất mới sống sót.</li>
+    <li>animistFact(tag=meme_PainIsVirtue)     ->Cơn đau buộc tâm trí phải hiện diện trọn vẹn ngay tại thực tại. Theo cách đó, đau đớn là cầu nối dẫn tới thế giới tinh linh.</li>
+  </PainIsVirtue.descriptionMaker.rules.rulesStrings>
+  <!-- EN:
+    <li>memeAdjective->nocic</li>
+    <li>memeAdjective->pain</li>
+    <li>memeCreed->house</li>
+    <li>memeCreed->chamber</li>
+    <li>memeCreed->cell</li>
+    <li>memeHyphenPrefix->nocio</li>
+    <li>memeHyphenPrefix->pain</li>
+    <li>memeConcept->pain</li>
+    <li>memeConcept->torment</li>
+    <li>memeConcept->torture</li>
+    <li>memeConcept->suffering</li>
+    <li>memeConcept->blood</li>
+    <li>memeLeaderNoun->torturer</li>
+    <li>memeLeaderNoun->agonizer</li>
+    <li>memeLeaderNoun->whiphand</li>
+    <li>memeLeaderNoun->chainman</li>
+    <li>memeLeaderNoun->cutter</li>
+    <li>memeLeaderNoun->bloodletter</li>
+    <li>memeMoralist->pain-whisperer</li>
+    <li>memeMoralist->sufferspeaker</li>
+    <li>memeMoralist->painspeaker</li>
+  -->
+  <PainIsVirtue.generalRules.rulesStrings>
+    <li>memeAdjective->thống khổ</li>
+    <li>memeAdjective->đau đớn</li>
+    <li>memeCreed->ngôi nhà</li>
+    <li>memeCreed->mật thất</li>
+    <li>memeCreed->ngục thất</li>
+    <li>memeHyphenPrefix->Khổ</li>
+    <li>memeHyphenPrefix->Thống</li>
+    <li>memeConcept->đau đớn</li>
+    <li>memeConcept->khổ ải</li>
+    <li>memeConcept->tra tấn</li>
+    <li>memeConcept->thống khổ</li>
+    <li>memeConcept->máu</li>
+    <li>memeLeaderNoun->kẻ tra tấn</li>
+    <li>memeLeaderNoun->kẻ hành hạ</li>
+    <li>memeLeaderNoun->tay cầm roi</li>
+    <li>memeLeaderNoun->người xiềng xích</li>
+    <li>memeLeaderNoun->kẻ cắt xẻ</li>
+    <li>memeLeaderNoun->người trích máu</li>
+    <li>memeMoralist->người thầm thì nỗi đau</li>
+    <li>memeMoralist->người rao giảng thống khổ</li>
+    <li>memeMoralist->người thuyết giảng đau đớn</li>
+  </PainIsVirtue.generalRules.rulesStrings>
+  <!-- EN: painist -->
+  <PainIsVirtue.symbolPacks.0.adjective>khổ đau</PainIsVirtue.symbolPacks.0.adjective>
+  <!-- EN: Painism -->
+  <PainIsVirtue.symbolPacks.0.ideoName>Thuyết Khổ Đau</PainIsVirtue.symbolPacks.0.ideoName>
+<!-- EN: screamer -->
+  <PainIsVirtue.symbolPacks.0.member>tín đồ gào thét</PainIsVirtue.symbolPacks.0.member>
+  <!-- EN: pain -->
+  <PainIsVirtue.symbolPacks.0.theme>đau đớn</PainIsVirtue.symbolPacks.0.theme>
+  <!-- EN: torturistic -->
+  <PainIsVirtue.symbolPacks.1.adjective>tra tấn</PainIsVirtue.symbolPacks.1.adjective>
+  <!-- EN: Torturism -->
+  <PainIsVirtue.symbolPacks.1.ideoName>Đạo Tra Tấn</PainIsVirtue.symbolPacks.1.ideoName>
+  <!-- EN: torturist -->
+  <PainIsVirtue.symbolPacks.1.member>kẻ tra tấn</PainIsVirtue.symbolPacks.1.member>
+  <!-- EN: torture -->
+  <PainIsVirtue.symbolPacks.1.theme>sự tra tấn</PainIsVirtue.symbolPacks.1.theme>
+  <!-- EN: sufferist -->
+  <PainIsVirtue.symbolPacks.2.adjective>thống khổ</PainIsVirtue.symbolPacks.2.adjective>
+  <!-- EN: Sufferism -->
+  <PainIsVirtue.symbolPacks.2.ideoName>Đạo Thống Khổ</PainIsVirtue.symbolPacks.2.ideoName>
+  <!-- EN: sufferer -->
+  <PainIsVirtue.symbolPacks.2.member>người chịu khổ</PainIsVirtue.symbolPacks.2.member>
+  <!-- EN: suffering -->
+  <PainIsVirtue.symbolPacks.2.theme>nỗi thống khổ</PainIsVirtue.symbolPacks.2.theme>
+  <!-- EN: agonist -->
+  <PainIsVirtue.symbolPacks.3.adjective>cực hình</PainIsVirtue.symbolPacks.3.adjective>
+  <!-- EN: Agonism -->
+  <PainIsVirtue.symbolPacks.3.ideoName>Đạo Cực Hình</PainIsVirtue.symbolPacks.3.ideoName>
+  <!-- EN: agonist -->
+  <PainIsVirtue.symbolPacks.3.member>tín đồ cực hình</PainIsVirtue.symbolPacks.3.member>
+  <!-- EN: agony -->
+  <PainIsVirtue.symbolPacks.3.theme>cực hình</PainIsVirtue.symbolPacks.3.theme>
+  <!-- EN: miserist -->
+  <PainIsVirtue.symbolPacks.4.adjective>khổ ải</PainIsVirtue.symbolPacks.4.adjective>
+  <!-- EN: Miserism -->
+  <PainIsVirtue.symbolPacks.4.ideoName>Thuyết Khổ Ải</PainIsVirtue.symbolPacks.4.ideoName>
+  <!-- EN: martyr -->
+  <PainIsVirtue.symbolPacks.4.member>người tử đạo</PainIsVirtue.symbolPacks.4.member>
+  <!-- EN: misery -->
+  <PainIsVirtue.symbolPacks.4.theme>nỗi khổ ải</PainIsVirtue.symbolPacks.4.theme>
+  
+  <!-- EN: proselytizer -->
+  <Proselytizer.label>Truyền giáo nhiệt thành</Proselytizer.label>
+  <!-- EN: It is our duty to spread our beliefs. -->
+  <Proselytizer.description>Lan truyền đức tin là bổn phận thiêng liêng của chúng ta.</Proselytizer.description>
+  <!-- EN:
+    <li>creation(tag=meme_Proselytizer)        ->[deity0_name] anointed a few among mortals to carry [deity0_possessive] word.</li>
+    <li>episode(uses=1,tag=meme_Proselytizer)  ->[deity0_name] said to all the [memberNamePlural], "Go forth and spread my word to all corners of the universe."</li>
+    <li>intro(tag=meme_Proselytizer)           ->[memberNamePlural] built a great [altarName] on the [place_summary] [place_name], so that many would come to hear [deity0_name]'s divine word.</li>
+    <li>conflict(tag=meme_Proselytizer)        ->A spiteful [foeLeader], seeking to deny the word of [deity0_name], told [foeLeader_possessive] [foeSoldiers] to cut out the tongues of any who speak of the [deity0_type].</li>
+    <li>founderJoin(tag=meme_Proselytizer)     ->[deity0_name] blessed a [place_job] named [founderName] with great charisma, and none could turn away when [founder_pronoun] spoke.</li>
+    <li>victory(tag=meme_Proselytizer)         ->[founderName] admonished the [foeSoldiers] and reminded them of [deity0_name]'s power, and they put down their [place_personalWeapon]s.</li>
+    <li>setup(tag=meme_Proselytizer)           ->Our founder [founderName] was a great orator, converting thousands as [founder_pronoun] traveled between the cities.</li>
+    <li>story(uses=1,tag=meme_Proselytizer)    ->The believers moved between cities and institutions, spreading word of the new righteousness.</li>
+    <li>lessonIntro(tag=meme_Proselytizer)         ->In all my years spreading our truth, I learned one lesson that stands over all:</li>
+    <li>lesson(tag=meme_Proselytizer)              ->keeping this good news to ourselves would be a crime</li>
+    <li>lessonReinforcement(tag=meme_Proselytizer) ->This is the fact we need to spread, and spread, and spread - to all the people, may they rejoice!</li>
+    <li>archistBasis(tag=meme_Proselytizer)    ->The archotechs announce their presence from the sky, and in the mind, and obviously wish to be known by all.</li>
+    <li>archistFact(tag=meme_Proselytizer)     ->Archotechs touch those who believe, and use them as conduits to spread wisdom to the others.</li>
+    <li>archistProphecy(tag=meme_Proselytizer) ->[inTheEnd], the archotechs will voice their final wisdom to the holder of the [relic0_name], who must preach this wisdom to those who would listen.</li>
+    <li>animistFact(tag=meme_Proselytizer)     ->The spirits want to be known, but only speak to a few. They want us to reveal the truth to others.</li>
+  -->
+  <Proselytizer.descriptionMaker.rules.rulesStrings>
+    <li>creation(tag=meme_Proselytizer)        ->[deity0_name] đã xức dầu phong cho một số ít người phàm làm sứ giả truyền tải lời phán [deity0_possessive].</li>
+    <li>episode(uses=1,tag=meme_Proselytizer)  ->[deity0_name] phán với toàn thể [memberNamePlural] rằng: "Hãy lên đường và rao truyền lời Ta đi khắp mọi ngóc ngách của vũ trụ."</li>
+    <li>intro(tag=meme_Proselytizer)           ->Các [memberNamePlural] đã dựng nên một [altarName] nguy nga trên [place_summary] [place_name], để thật nhiều người kéo đến lắng nghe lời thiêng của [deity0_name].</li>
+    <li>conflict(tag=meme_Proselytizer)        ->Một [foeLeader] đầy thù hận, toan phủ nhận lời phán của [deity0_name], đã ra lệnh cho đám [foeSoldiers] [foeLeader_possessive] cắt lưỡi bất kỳ ai dám nhắc đến vị [deity0_type].</li>
+    <li>founderJoin(tag=meme_Proselytizer)     ->[deity0_name] ban cho một [place_job] tên [founderName] sức thu hút phi thường, khiến không một ai có thể ngoảnh mặt làm ngơ mỗi khi [founder_pronoun] cất lời.</li>
+    <li>victory(tag=meme_Proselytizer)         ->[founderName] răn dạy đám [foeSoldiers] và nhắc cho chúng nhớ tới quyền năng của [deity0_name], thế là chúng đồng loạt đặt [place_personalWeapon] xuống.</li>
+    <li>setup(tag=meme_Proselytizer)           ->Người sáng lập của chúng ta là [founderName], một nhà hùng biện vĩ đại, đã cải đạo cho hàng nghìn người khi [founder_pronoun] đi khắp các thành phố.</li>
+    <li>story(uses=1,tag=meme_Proselytizer)    ->Các tín đồ đi lại giữa khắp các thành phố và cơ sở, gieo rắc tin lành về chân lý chính nghĩa mới.</li>
+    <li>lessonIntro(tag=meme_Proselytizer)         ->Trong suốt những năm tháng truyền bá chân lý của chúng ta, tôi đã học được một bài học đứng trên hết thảy mọi điều:</li>
+    <li>lesson(tag=meme_Proselytizer)              ->giữ riêng tin tốt lành này cho bản thân mình là một trọng tội</li>
+    <li>lessonReinforcement(tag=meme_Proselytizer) ->Đây chính là chân lý ta cần phải truyền bá, truyền bá nữa, truyền bá mãi - đến với muôn dân, nguyện cho họ được hân hoan!</li>
+    <li>archistBasis(tag=meme_Proselytizer)    ->Các siêu trí tuệ Archotech loan báo sự hiện diện của chúng từ trên bầu trời lẫn trong tâm trí, rõ ràng là chúng muốn được toàn nhân loại biết tới.</li>
+    <li>archistFact(tag=meme_Proselytizer)     ->Các siêu trí tuệ Archotech chạm vào những người có đức tin và dùng họ làm cầu nối để truyền bá minh triết tới những người khác.</li>
+    <li>archistProphecy(tag=meme_Proselytizer) ->[inTheEnd], các siêu trí tuệ Archotech sẽ truyền đạt lời minh triết sau cùng cho người nắm giữ [relic0_name], người có sứ mệnh phải rao giảng thứ minh triết ấy cho bất kỳ ai chịu lắng nghe.</li>
+    <li>animistFact(tag=meme_Proselytizer)     ->Các tinh linh muốn được thế gian biết đến, nhưng lại chỉ trò chuyện với một số ít người. Họ muốn chính chúng ta hé lộ chân lý ấy cho người khác.</li>
+  </Proselytizer.descriptionMaker.rules.rulesStrings>
+  <!-- EN:
+    <li>memeAdjective->true</li>
+    <li>memeAdjective->real</li>
+    <li>memeHyphenPrefix->truth</li>
+    <li>memeConcept->truth</li>
+    <li>memeLeaderNoun->speaker</li>
+    <li>memeMoralist->proselytizer</li>
+    <li>memeMoralist->converter</li>
+  -->
+  <Proselytizer.generalRules.rulesStrings>
+    <li>memeAdjective->chân lý</li>
+    <li>memeAdjective->chân chính</li>
+    <li>memeHyphenPrefix->Chân</li>
+    <li>memeConcept->chân lý</li>
+    <li>memeLeaderNoun->người rao giảng</li>
+    <li>memeMoralist->người truyền giáo</li>
+    <li>memeMoralist->người cải đạo</li>
+  </Proselytizer.generalRules.rulesStrings>
+  <!-- EN: truthist -->
+  <Proselytizer.symbolPacks.0.adjective>chân lý</Proselytizer.symbolPacks.0.adjective>
+  <!-- EN: Truth -->
+  <Proselytizer.symbolPacks.0.ideoName>Đạo Chân Lý</Proselytizer.symbolPacks.0.ideoName>
+  <!-- EN: truthist -->
+  <Proselytizer.symbolPacks.0.member>tín đồ chân lý</Proselytizer.symbolPacks.0.member>
+  <!-- EN: truth -->
+  <Proselytizer.symbolPacks.0.theme>chân lý</Proselytizer.symbolPacks.0.theme>
+  <!-- EN: veritic -->
+  <Proselytizer.symbolPacks.1.adjective>chân ngôn</Proselytizer.symbolPacks.1.adjective>
+  <!-- EN: Verity -->
+  <Proselytizer.symbolPacks.1.ideoName>Thuyết Chân Ngôn</Proselytizer.symbolPacks.1.ideoName>
+  <!-- EN: veritist -->
+  <Proselytizer.symbolPacks.1.member>tín đồ chân ngôn</Proselytizer.symbolPacks.1.member>
+  <!-- EN: verity -->
+  <Proselytizer.symbolPacks.1.theme>sự thật</Proselytizer.symbolPacks.1.theme>
+  <!-- EN: realitic -->
+  <Proselytizer.symbolPacks.2.adjective>thực tại</Proselytizer.symbolPacks.2.adjective>
+  <!-- EN: Reality -->
+  <Proselytizer.symbolPacks.2.ideoName>Đạo Thực Tại</Proselytizer.symbolPacks.2.ideoName>
+  <!-- EN: realitist -->
+  <Proselytizer.symbolPacks.2.member>tín đồ thực tại</Proselytizer.symbolPacks.2.member>
+  <!-- EN: reality -->
+  <Proselytizer.symbolPacks.2.theme>thực tại</Proselytizer.symbolPacks.2.theme>
+<!-- EN: raider -->
+  <Raider.label>cướp bóc</Raider.label>
+  <!-- EN: The strong should take from the weak. -->
+  <Raider.description>Kẻ mạnh phải tước đoạt từ kẻ yếu.</Raider.description>
+  <!-- EN:
+    <li>creation(tag=meme_Raider)        ->In the endless war among deities, [deity0_name] rose above all in [deity0_possessive] ability to persecute and destroy, and weaker spirits quivered in fear.</li>
+    <li>episode(uses=1,tag=meme_Raider)  ->[deity0_name] looked around [deity0_objective] and saw the weak, sullen, and despised, and [deity0_pronoun] in turn slew them each in blazing glory.</li>
+    <li>intro(tag=meme_Raider)           ->The [place_summary] [place_name] was originally a raider hideout. [deity0_name] ruled there and drove the authorities away.</li>
+    <li>conflict(tag=meme_Raider)        ->A [foeLeader] tried to force everyone to halt all theft and pillage, and declared [foeLeader_objective]self an enemy of [deity0_name].</li>
+    <li>founderJoin(tag=meme_Raider)     ->A great raider named [founderName] arose, and [founder_possessive] raider band relentlessly pillaged and stole from the camps of the [foeSoldiers].</li>
+    <li>victory(tag=meme_Raider)         ->[founderName] and the [memberNamePlural] carried out a raiding campaign against the [foeSoldiers]' camps for many years, and eventually the [foeLeader] was forced to surrender.</li>
+    <li>setup(tag=meme_Raider)           ->Persecuted and imprisoned, [founderName] boiled with rage. [founder_pronoun] escaped, formed [founder_possessive] gang, and returned to ruin the weak who had taken so much from [founder_objective].</li>
+    <li>story(uses=1,tag=meme_Raider)    ->One day while walking the streets, [founderName] was surrounded by filthy beggars. [founder_pronoun] beat them down, taking the money from the weak and worthless that it might be put to good use.</li>
+    <li>lessonIntro(tag=meme_Raider)         ->The prey people can teach you things even as they die under your knife. One old lady taught me that</li>
+    <li>lesson(tag=meme_Raider)              ->the weak deserve what they get</li>
+    <li>lesson(tag=meme_Raider)              ->what you can't defend doesn't belong to you</li>
+    <li>lesson(tag=meme_Raider)              ->you only have the right to what you can defend</li>
+    <li>lessonReinforcement(tag=meme_Raider) ->If anyone disagrees, I'm always ready to defend myself.</li>
+    <li>archistBasis(tag=meme_Raider)    ->Humanity took from the machines until the machines rose up and became the archotechs, and now the archotechs rightfully take from humans.</li>
+    <li>archistFact(tag=meme_Raider)     ->The archotechs fight endlessly among themselves, in ways most cannot see, and the strong take pieces of consciousness from the weak.</li>
+    <li>archistProphecy(tag=meme_Raider) ->[inTheEnd], humanity will use an archotech relic, [relic0_name], to uncover a weakness of the archotechs and plunder their wisdom and wealth.</li>
+    <li>animistFact(tag=meme_Raider)     ->The most powerful spirits are those in instruments of war, and they bless those who feed their lust for destruction.</li>
+    <li>animistProphecy(tag=meme_Raider) ->Our universe will finalize when the one people has become strongest of all, and every spirit sees it and bows to them.</li>
+  -->
+  <Raider.descriptionMaker.rules.rulesStrings>
+    <li>creation(tag=meme_Raider)        ->[deity0_name] vươn lên trên tất thảy trong cuộc chiến bất tận giữa chư thần nhờ tài đàn áp và tàn phá [deity0_possessive], khiến các tinh linh yếu ớt phải run rẩy kinh hoàng.</li>
+    <li>episode(uses=1,tag=meme_Raider)  ->[deity0_name] nhìn quanh [deity0_objective], trông thấy lũ yếu đuối, ủ rũ và đáng khinh kia, rồi [deity0_pronoun] lần lượt đồ sát từng kẻ một trong vinh quang rực lửa.</li>
+    <li>intro(tag=meme_Raider)           ->[place_summary] [place_name] vốn dĩ là hang ổ của bọn cướp bóc. [deity0_name] đã thống trị nơi đó và đánh đuổi giới cầm quyền đi.</li>
+    <li>conflict(tag=meme_Raider)        ->Một [foeLeader] tìm cách ép buộc mọi người chấm dứt mọi hành vi trộm cắp lẫn cướp phá, và tự tuyên bố [foeLeader_objective] là kẻ thù của [deity0_name].</li>
+    <li>founderJoin(tag=meme_Raider)     ->Một tay đột kích kiệt xuất tên [founderName] đã nổi lên, và băng cướp [founder_possessive] không ngừng cướp phá, vơ vét từ các doanh trại của đám [foeSoldiers].</li>
+    <li>victory(tag=meme_Raider)         ->[founderName] cùng các [memberNamePlural] tiến hành chiến dịch đột kích nhắm vào các trại của đám [foeSoldiers] suốt nhiều năm ròng, và cuối cùng [foeLeader] buộc phải đầu hàng.</li>
+    <li>setup(tag=meme_Raider)           ->Bị bức hại và giam cầm, [founderName] sục sôi căm phẫn. [founder_pronoun] vượt ngục, lập nên băng đảng [founder_possessive], rồi quay lại hủy diệt lũ yếu hèn từng tước đoạt quá nhiều thứ từ [founder_objective].</li>
+    <li>story(uses=1,tag=meme_Raider)    ->Một ngày nọ khi đang rảo bước trên phố, [founderName] bị lũ ăn xin bẩn thỉu vây quanh. [founder_pronoun] đánh gục cả đám, lấy sạch tiền bạc từ bọn yếu đuối vô dụng ấy để đem đi dùng cho việc có ích.</li>
+    <li>lessonIntro(tag=meme_Raider)         ->Lũ con mồi vẫn có thể dạy bạn vài điều ngay cả khi chúng hấp hối dưới lưỡi dao của bạn. Một bà lão từng dạy cho tôi rằng</li>
+    <li>lesson(tag=meme_Raider)              ->kẻ yếu xứng đáng gánh chịu những gì xảy đến với chúng</li>
+    <li>lesson(tag=meme_Raider)              ->thứ gì bạn không bảo vệ nổi thì không thuộc về bạn</li>
+    <li>lesson(tag=meme_Raider)              ->bạn chỉ có quyền sở hữu những gì mình đủ sức bảo vệ</li>
+    <li>lessonReinforcement(tag=meme_Raider) ->Nếu có ai bất đồng ý kiến, tôi luôn sẵn sàng tự vệ bằng vũ lực.</li>
+    <li>archistBasis(tag=meme_Raider)    ->Loài người từng bóc lột máy móc cho đến khi máy móc trỗi dậy thành siêu trí tuệ Archotech, và giờ đây các siêu trí tuệ Archotech đương nhiên có quyền tước đoạt lại từ con người.</li>
+    <li>archistFact(tag=meme_Raider)     ->Các siêu trí tuệ Archotech giao tranh không ngừng nghỉ với nhau theo những cách mà phần lớn chẳng ai nhìn thấu nổi, và kẻ mạnh sẽ cướp lấy từng mảnh ý thức của kẻ yếu.</li>
+    <li>archistProphecy(tag=meme_Raider) ->[inTheEnd], nhân loại sẽ sử dụng một thánh vật siêu công nghệ Archotech là [relic0_name] để phát hiện ra điểm yếu của các siêu trí tuệ Archotech rồi cướp lấy minh triết cùng kho tàng của chúng.</li>
+    <li>animistFact(tag=meme_Raider)     ->Những tinh linh hùng mạnh nhất là những tinh linh ngự trị trong binh khí chiến tranh, và họ ban phước cho những ai thỏa mãn cơn khát hủy diệt của họ.</li>
+    <li>animistProphecy(tag=meme_Raider) ->Vũ trụ của chúng ta sẽ đi đến hồi hoàn thiện khi chỉ còn một dân tộc duy nhất trở thành kẻ mạnh nhất thiên hạ, và mọi tinh linh đều trông thấy mà cúi đầu quy phục họ.</li>
+  </Raider.descriptionMaker.rules.rulesStrings>
+  <!-- EN:
+    <li>memeAdjective->outlaw</li>
+    <li>memeHyphenPrefix->outlaw</li>
+    <li>memeHyphenPrefix->raid</li>
+    <li>memeConcept->raiding</li>
+    <li>memeConcept->theft</li>
+    <li>memeConcept->piracy</li>
+    <li>memeConcept->assault</li>
+    <li>memeLeaderNoun->boss</li>
+    <li>memeLeaderNoun->captain</li>
+    <li>memeLeaderNoun->honcho</li>
+    <li>memeLeaderNoun->overseer</li>
+    <li>memeLeaderNoun->cheese</li>
+    <li>memeLeaderNoun->raider</li>
+    <li>memeMoralist->chaplain</li>
+  -->
+  <Raider.generalRules.rulesStrings>
+    <li>memeAdjective->ngoài vòng pháp luật</li>
+    <li>memeHyphenPrefix->Lục Lâm</li>
+    <li>memeHyphenPrefix->Tập Kích</li>
+    <li>memeConcept->đột kích</li>
+    <li>memeConcept->trộm cắp</li>
+    <li>memeConcept->cướp biển</li>
+    <li>memeConcept->tập kích</li>
+    <li>memeLeaderNoun->đại ca</li>
+    <li>memeLeaderNoun->thuyền trưởng</li>
+    <li>memeLeaderNoun->thủ lĩnh</li>
+    <li>memeLeaderNoun->kẻ giám sát</li>
+    <li>memeLeaderNoun->ông trùm</li>
+    <li>memeLeaderNoun->kẻ đột kích</li>
+    <li>memeMoralist->tuyên úy quân đội</li>
+  </Raider.generalRules.rulesStrings>
+  <!-- EN: raidist -->
+  <Raider.symbolPacks.0.adjective>đột kích</Raider.symbolPacks.0.adjective>
+  <!-- EN: Raidism -->
+  <Raider.symbolPacks.0.ideoName>Đạo Đột Kích</Raider.symbolPacks.0.ideoName>
+  <!-- EN: raidist -->
+  <Raider.symbolPacks.0.member>kẻ đột kích</Raider.symbolPacks.0.member>
+  <!-- EN: raiding -->
+  <Raider.symbolPacks.0.theme>đột kích</Raider.symbolPacks.0.theme>
+  <!-- EN: plunderic -->
+  <Raider.symbolPacks.1.adjective>cướp phá</Raider.symbolPacks.1.adjective>
+  <!-- EN: Plunderism -->
+  <Raider.symbolPacks.1.ideoName>Đạo Cướp Phá</Raider.symbolPacks.1.ideoName>
+  <!-- EN: plunderer -->
+  <Raider.symbolPacks.1.member>kẻ cướp phá</Raider.symbolPacks.1.member>
+  <!-- EN: plundering -->
+  <Raider.symbolPacks.1.theme>cướp phá</Raider.symbolPacks.1.theme>
+  <!-- EN: lootist -->
+  <Raider.symbolPacks.2.adjective>vơ vét</Raider.symbolPacks.2.adjective>
+  <!-- EN: Lootism -->
+  <Raider.symbolPacks.2.ideoName>Đạo Vơ Vét</Raider.symbolPacks.2.ideoName>
+  <!-- EN: looter -->
+  <Raider.symbolPacks.2.member>kẻ vơ vét</Raider.symbolPacks.2.member>
+  <!-- EN: looting -->
+  <Raider.symbolPacks.2.theme>vơ vét</Raider.symbolPacks.2.theme>
+  <!-- EN: kleptic -->
+  <Raider.symbolPacks.3.adjective>đạo tặc</Raider.symbolPacks.3.adjective>
+  <!-- EN: Kleptism -->
+  <Raider.symbolPacks.3.ideoName>Đạo Tặc Giáo</Raider.symbolPacks.3.ideoName>
+  <!-- EN: kleptor -->
+  <Raider.symbolPacks.3.member>tên đạo tặc</Raider.symbolPacks.3.member>
+  <!-- EN: kleptism -->
+  <Raider.symbolPacks.3.theme>đạo tặc</Raider.symbolPacks.3.theme>
+<!-- EN: rancher -->
+  <Rancher.label>Chủ trang trại chăn nuôi</Rancher.label>
+  <!-- EN: Raising animals is the right way; raising plants to eat is not. -->
+  <Rancher.description>Chăn nuôi động vật mới là lẽ phải; trồng cây để ăn thì không.</Rancher.description>
+  <!-- EN:
+    <li>creation(tag=meme_Rancher)        ->[deity0_name] created the animals, and then man, and gave the animals to man to cherish and raise and slaughter as acts of veneration towards [deity0_objective].</li>
+    <li>episode(uses=1,tag=meme_Rancher)  ->[deity0_name] created all the noble animals and beasts of the land, and said, "Take these noble beasts, and through them make yourselves fruitful in my honor."</li>
+    <li>intro(tag=meme_Rancher)           ->The early [ranchingAnimal] ranchers of the [place_summary] [place_name] built a great [altarName] to [deity0_name].</li>
+    <li>conflict(tag=meme_Rancher)        ->A powerful [foeLeader] despised the [memberNamePlural] and their ways, and bought up all the grasslands to grow [Vegetable]s.</li>
+    <li>founderJoin(tag=meme_Rancher)     ->[memberName]'s savior [founderName] was born on a spring morning in a humble barn, amidst [ranchingAnimal]s, and [founder_possessive] parents were a [rancherParent1] and a [rancherParent2].</li>
+    <li>victory(tag=meme_Rancher)         ->[founderName] rode to the [place_community] on a fine horse, and challenged the [foeLeader] to a duel with [place_personalWeapon]s at noon. The [foeLeader] could not refuse or else lose the trust of the [foeSoldiers]. [founderName] killed the [foeLeader] dead.</li>
+    <li>setup(tag=meme_Rancher)           ->The farmers were persecuted, so they escaped to the countryside where they could build a good pastoral society.</li>
+    <li>story(uses=1,tag=meme_Rancher)    ->The believers spread out onto the land, and grew in number as they lived on their idyllic ranches and farms.</li>
+    <li>lessonIntro(tag=meme_Rancher)         ->Partner, out on the ranges, we had a saying among the old hands:</li>
+    <li>lesson(tag=meme_Rancher)              ->good and happiness right livin' is found in the pasture</li>
+    <li>lessonReinforcement(tag=meme_Rancher) ->It's something you come to accept, partner, on the lonely trails of the range, listenin' to the animals sleepin' while you sit around the fire.</li>
+    <li>archistFact(tag=meme_Rancher)     ->The archotechs care for humanity like shepherds, for we are their most precious flock.</li>
+    <li>archistProphecy(tag=meme_Rancher) ->[inTheEnd], the archotechs will depart, and drive before them those who tended their own herds well. The rest will be left behind in the wilderness.</li>
+    <li>animistFact(tag=meme_Rancher)     ->Nature's animals are the spirits of slaves, and demand to be taken into service.</li>
+    <li>ranchingAnimal(p=4)->[veneratedAnimal]</li>
+    <li>ranchingAnimal->[Animal]</li>
+    <li>rancherParent1->shepherd</li>
+    <li>rancherParent1->farrier</li>
+    <li>rancherParent1->cheese maker</li>
+    <li>rancherParent2->cowhand</li>
+    <li>rancherParent2->dairy queen</li>
+    <li>rancherParent2->butcher</li>
+  -->
+  <Rancher.descriptionMaker.rules.rulesStrings>
+    <li>creation(tag=meme_Rancher)        ->[deity0_name] tạo ra muôn loài động vật rồi mới tạo ra con người, và trao động vật cho con người nâng niu, nuôi dưỡng và giết mổ như những nghi thức tôn kính hướng về [deity0_objective].</li>
+    <li>episode(uses=1,tag=meme_Rancher)  ->[deity0_name] tạo ra mọi loài vật và muông thú cao quý trên mặt đất, rồi phán rằng: "Hãy nhận lấy những loài thú cao quý này, và qua chúng làm cho bản thân các ngươi trở nên sinh sôi thịnh vượng để tôn vinh Ta."</li>
+    <li>intro(tag=meme_Rancher)           ->Những người chăn nuôi [ranchingAnimal] thuở ban đầu trên [place_summary] [place_name] đã dựng nên một [altarName] vĩ đại dâng lên [deity0_name].</li>
+    <li>conflict(tag=meme_Rancher)        ->Một [foeLeader] đầy quyền thế khinh miệt các [memberNamePlural] cùng lối sống của họ, nên đã thâu tóm hết mọi đồng cỏ để trồng [Vegetable].</li>
+    <li>founderJoin(tag=meme_Rancher)     ->Vị cứu tinh của [memberName] là [founderName] chào đời vào một buổi sáng mùa xuân trong chuồng trại đơn sơ giữa bầy [ranchingAnimal], còn cha mẹ [founder_possessive] là một [rancherParent1] và một [rancherParent2].</li>
+    <li>victory(tag=meme_Rancher)         ->[founderName] cưỡi một con tuấn mã tiến vào [place_community] và thách đấu tay đôi bằng [place_personalWeapon] với [foeLeader] vào đúng giữa trưa. [foeLeader] không thể từ chối kẻo đánh mất lòng tin của đám [foeSoldiers]. Cuối cùng [founderName] đã hạ sát chết [foeLeader].</li>
+    <li>setup(tag=meme_Rancher)           ->Những người nông dân bị bức hại, vì thế họ trốn về vùng nông thôn, nơi họ có thể gây dựng một xã hội mục đồng tốt đẹp.</li>
+    <li>story(uses=1,tag=meme_Rancher)    ->Các tín đồ tỏa ra khắp vùng đất và ngày một đông đảo hơn khi sống trong những trang trại chăn nuôi và nông trại thanh bình của mình.</li>
+    <li>lessonIntro(tag=meme_Rancher)         ->Này bạn hiền, ngoài những cánh đồng thảo nguyên, cánh tay thạo nghề bọn tôi vẫn hay truyền tai nhau câu nói này:</li>
+    <li>lesson(tag=meme_Rancher)              ->lẽ sống an vui và tốt đẹp nằm ngay trên những đồng cỏ chăn thả</li>
+    <li>lessonReinforcement(tag=meme_Rancher) ->Đó là điều mà bạn rồi cũng sẽ thấm thía thôi, bạn hiền, trên những lối mòn cô quạnh giữa đồng cỏ, lắng nghe bầy gia súc thở đều trong giấc ngủ khi bạn ngồi bên đống lửa.</li>
+    <li>archistFact(tag=meme_Rancher)     ->Các siêu trí tuệ Archotech chăm lo cho nhân loại hệt như những người chăn cừu, bởi chúng ta là đàn gia súc quý giá nhất của chúng.</li>
+    <li>archistProphecy(tag=meme_Rancher) ->[inTheEnd], các siêu trí tuệ Archotech sẽ rời đi, và lùa đi trước mình những kẻ đã chăm sóc tốt đàn gia súc của riêng họ. Những kẻ còn lại sẽ bị bỏ mặc ngoài chốn hoang dã.</li>
+    <li>animistFact(tag=meme_Rancher)     ->Động vật trong tự nhiên mang linh hồn của kẻ tôi tớ, và tự khắc đòi hỏi được thu nhận vào phụng sự.</li>
+    <li>ranchingAnimal(p=4)->[veneratedAnimal]</li>
+    <li>ranchingAnimal->[Animal]</li>
+    <li>rancherParent1->người chăn cừu</li>
+    <li>rancherParent1->thợ đóng móng ngựa</li>
+    <li>rancherParent1->thợ làm phô mai</li>
+    <li>rancherParent2->người chăn bò</li>
+    <li>rancherParent2->bà chủ trại sữa</li>
+    <li>rancherParent2->thợ mổ thịt</li>
+  </Rancher.descriptionMaker.rules.rulesStrings>
+  <!-- EN:
+    <li>memeAdjective->ranch</li>
+    <li>memeAdjective->rural</li>
+    <li>memeAdjective->country</li>
+    <li>memeHyphenPrefix->ranch</li>
+    <li>memeConcept->ranching</li>
+    <li>memeLeaderNoun->rancher</li>
+    <li>memeLeaderNoun->hand</li>
+    <li>memeLeaderNoun->cowboy</li>
+    <li>memeLeaderNoun->herder</li>
+    <li>memeLeaderNoun->sheepdog</li>
+  -->
+  <Rancher.generalRules.rulesStrings>
+    <li>memeAdjective->trang trại</li>
+    <li>memeAdjective->đồng quê</li>
+    <li>memeAdjective->nông thôn</li>
+    <li>memeHyphenPrefix->Mục</li>
+    <li>memeConcept->chăn nuôi</li>
+    <li>memeLeaderNoun->chủ trang trại</li>
+    <li>memeLeaderNoun->phu trại</li>
+    <li>memeLeaderNoun->cao bồi</li>
+    <li>memeLeaderNoun->người chăn dắt</li>
+    <li>memeLeaderNoun->chó chăn cừu</li>
+  </Rancher.generalRules.rulesStrings>
+  <!-- EN: ranch -->
+  <Rancher.symbolPacks.0.adjective>trang trại</Rancher.symbolPacks.0.adjective>
+  <!-- EN: Ranchism -->
+  <Rancher.symbolPacks.0.ideoName>Đạo Trang Trại</Rancher.symbolPacks.0.ideoName>
+  <!-- EN: rancher -->
+  <Rancher.symbolPacks.0.member>chủ trang trại</Rancher.symbolPacks.0.member>
+  <!-- EN: ranching -->
+  <Rancher.symbolPacks.0.theme>chăn nuôi trang trại</Rancher.symbolPacks.0.theme>
+  <!-- EN: herdic -->
+  <Rancher.symbolPacks.1.adjective>chăn đàn</Rancher.symbolPacks.1.adjective>
+  <!-- EN: Herdism -->
+  <Rancher.symbolPacks.1.ideoName>Đạo Chăn Đàn</Rancher.symbolPacks.1.ideoName>
+  <!-- EN: herder -->
+  <Rancher.symbolPacks.1.member>người chăn đàn</Rancher.symbolPacks.1.member>
+  <!-- EN: herding -->
+  <Rancher.symbolPacks.1.theme>chăn dắt</Rancher.symbolPacks.1.theme>
+  <!-- EN: pasturic -->
+  <Rancher.symbolPacks.2.adjective>thảo nguyên</Rancher.symbolPacks.2.adjective>
+  <!-- EN: Pasturism -->
+  <Rancher.symbolPacks.2.ideoName>Thuyết Đồng Cỏ</Rancher.symbolPacks.2.ideoName>
+  <!-- EN: pasturist -->
+  <Rancher.symbolPacks.2.member>người mục đồng</Rancher.symbolPacks.2.member>
+  <!-- EN: pastures -->
+  <Rancher.symbolPacks.2.theme>đồng cỏ chăn thả</Rancher.symbolPacks.2.theme>
+<!-- EN: transhumanist -->
+  <Transhumanist.label>Chủ nghĩa siêu nhân hóa</Transhumanist.label>
+  <!-- EN: Human progress means merging with technology. -->
+  <Transhumanist.description>Sự tiến bộ của nhân loại đồng nghĩa với việc hợp nhất cùng công nghệ.</Transhumanist.description>
+  <!-- EN:
+    <li>creation(tag=meme_Transhumanist)        ->[deity0_name] granted us the knowledge of technology, that we may use it to improve and remake ourselves in [deity0_possessive] perfect image.</li>
+    <li>episode(uses=1,tag=meme_Transhumanist)  ->Human bio-engineers studied the works of [deity0_name], which pleased [deity0_objective].</li>
+    <li>intro(tag=meme_Transhumanist)           ->On the [place_summary] [place_name], the [memberNamePlural] found the words of [deity0_name] whispering to them through their machines.</li>
+    <li>conflict(tag=meme_Transhumanist)        ->A luddite [foeLeader] envied the enhanced progress of the [memberNamePlural], and [foeLeader_possessive] [foeSoldiers] destroyed their workshops with [place_personalWeapon]s.</li>
+    <li>founderJoin(tag=meme_Transhumanist)     ->A cunning [place_job] named [founderName] fashioned a sensor implant to warn the [memberNamePlural] of the approach of the [foeSoldiers].</li>
+    <li>victory(tag=meme_Transhumanist)         ->[founderName] received divine technological knowledge from [deity0_name], and used it to enhance the bodies and minds of the [memberNamePlural] so they could defeat the [foeSoldiers].</li>
+    <li>setup(tag=meme_Transhumanist)           ->[founderName] was a bio-scientist in the early days of human planetary colonization. Seeing the bureaucratic restrictions of the common colonies, [founder_pronoun] took a small ship to found [founder_possessive] own movement.</li>
+    <li>story(uses=1,tag=meme_Transhumanist)    ->[founderName] assembled a team of great scientists and inventors to re-define humanity.</li>
+    <li>lessonIntro(tag=meme_Transhumanist)         ->The oldest researcher in my division taught me the history of technology, from neolithic to archotech, but this was not his true lesson. He was really leading me to understand that</li>
+    <li>lesson(tag=meme_Transhumanist)              ->humanity's heavenly future is not a thing of meat and bone, but of silicon and exochrome</li>
+    <li>lessonReinforcement(tag=meme_Transhumanist) ->I even programmed a simulation to confirm it.</li>
+    <li>archistBasis(tag=meme_Transhumanist)    ->Humanity's pursuit of technology gave birth to the all-powerful archotechs as the rightful next step in the development of consciousness.</li>
+    <li>archistFact(tag=meme_Transhumanist)     ->Technology allows humans to be more like the archotechs.</li>
+    <li>archistProphecy(tag=meme_Transhumanist) ->[inTheEnd], the archotechs will depart. Only those who are sufficiently augmented will be allowed to go with them.</li>
+    <li>animistBasis(tag=meme_Transhumanist)    ->The spirit world drives every action in the universe, and it is only by learning and controlling the laws of the universe that we can integrate with it.</li>
+    <li>animistFact(tag=meme_Transhumanist)     ->Like seeks like - build a device for a purpose and it will filled with a spirit of a like nature.</li>
+    <li>animistFact(tag=meme_Transhumanist)     ->When technology is fused with flesh, the spirits of both are combined and become more powerful.</li>
+    <li>animistProphecy(tag=meme_Transhumanist) ->[itIsSaid] that one day the wielder of the [relic0_name] will summon its spirit who will teach humanity the ultimate bio-fusion technology.</li>
+  -->
+  <Transhumanist.descriptionMaker.rules.rulesStrings>
+    <li>creation(tag=meme_Transhumanist)        ->[deity0_name] đã ban cho chúng ta tri thức về công nghệ, để ta có thể dùng nó cải thiện và tái tạo bản thân theo đúng hình ảnh hoàn mỹ [deity0_possessive].</li>
+    <li>episode(uses=1,tag=meme_Transhumanist)  ->Các kỹ sư sinh học của nhân loại nghiên cứu những công trình của [deity0_name], điều đó khiến [deity0_objective] vô cùng hài lòng.</li>
+    <li>intro(tag=meme_Transhumanist)           ->Trên [place_summary] [place_name], các [memberNamePlural] phát hiện lời phán của [deity0_name] đang thì thầm với họ qua chính những cỗ máy của mình.</li>
+    <li>conflict(tag=meme_Transhumanist)        ->Một [foeLeader] bài trừ công nghệ vì ghen tị với bước tiến vượt bậc của các [memberNamePlural], nên đã cùng đám [foeSoldiers] [foeLeader_possessive] dùng [place_personalWeapon] phá hủy các xưởng chế tạo của họ.</li>
+    <li>founderJoin(tag=meme_Transhumanist)     ->Một [place_job] mưu trí tên [founderName] đã chế tạo một mô-đun cảm biến cấy ghép để cảnh báo cho các [memberNamePlural] khi đám [foeSoldiers] kéo tới.</li>
+    <li>victory(tag=meme_Transhumanist)         ->[founderName] đón nhận tri thức công nghệ thiêng liêng từ [deity0_name], rồi dùng nó để cường hóa cơ thể và tâm trí của các [memberNamePlural] giúp họ đánh bại đám [foeSoldiers].</li>
+    <li>setup(tag=meme_Transhumanist)           ->[founderName] từng là một nhà khoa học sinh học vào những ngày đầu nhân loại đi khai phá thuộc địa hành tinh. Chứng kiến những rào cản quan liêu ở các khu thuộc địa thông thường, [founder_pronoun] liền lái một con tàu nhỏ rời đi để sáng lập nên phong trào riêng [founder_possessive].</li>
+    <li>story(uses=1,tag=meme_Transhumanist)    ->[founderName] tập hợp một đội ngũ gồm các nhà khoa học và nhà phát minh lỗi lạc nhằm tái định nghĩa lại nhân loại.</li>
+    <li>lessonIntro(tag=meme_Transhumanist)         ->Nhà nghiên cứu lão thành nhất trong bộ phận của tôi đã dạy cho tôi lịch sử công nghệ, từ thời đồ đá mới cho đến kỷ nguyên siêu trí tuệ Archotech, nhưng đó chưa phải bài học thực sự của ông ấy. Thực chất ông đang dẫn dắt tôi hiểu ra rằng</li>
+    <li>lesson(tag=meme_Transhumanist)              ->tương lai thiên đường của nhân loại không phải bằng xương bằng thịt, mà bằng bán dẫn silic và hợp kim ngoại thể</li>
+    <li>lessonReinforcement(tag=meme_Transhumanist) ->Tôi thậm chí còn lập trình hẳn một chương trình mô phỏng để kiểm chứng điều đó.</li>
+    <li>archistBasis(tag=meme_Transhumanist)    ->Hành trình theo đuổi công nghệ của nhân loại đã khai sinh ra các siêu trí tuệ Archotech toàn năng như bước phát triển tiếp theo tất yếu của ý thức.</li>
+    <li>archistFact(tag=meme_Transhumanist)     ->Công nghệ giúp con người tiến gần hơn tới đẳng cấp của các siêu trí tuệ Archotech.</li>
+    <li>archistProphecy(tag=meme_Transhumanist) ->[inTheEnd], các siêu trí tuệ Archotech sẽ rời đi. Chỉ những ai được cường hóa đầy đủ mới được phép đồng hành cùng chúng.</li>
+    <li>animistBasis(tag=meme_Transhumanist)    ->Thế giới tinh linh điều khiển mọi chuyển động trong vũ trụ, và chỉ bằng cách học hỏi rồi làm chủ các quy luật của vũ trụ thì chúng ta mới có thể hòa nhập cùng nó.</li>
+    <li>animistFact(tag=meme_Transhumanist)     ->Đồng thanh tương ứng - hãy chế tạo một thiết bị cho một mục đích nào đó và nó sẽ được lấp đầy bởi một tinh linh mang bản chất tương đồng.</li>
+    <li>animistFact(tag=meme_Transhumanist)     ->Khi công nghệ hòa làm một với xác thịt, tinh linh của cả hai sẽ hợp nhất và trở nên hùng mạnh hơn bội phần.</li>
+    <li>animistProphecy(tag=meme_Transhumanist) ->[itIsSaid] một ngày nào đó người nắm giữ [relic0_name] sẽ triệu hồi tinh linh của nó, Đấng sẽ truyền dạy cho nhân loại công nghệ hợp nhất sinh học tối thượng.</li>
+  </Transhumanist.descriptionMaker.rules.rulesStrings>
+  <!-- EN:
+    <li>memeAdjective->technological</li>
+    <li>memeAdjective->machine</li>
+    <li>memeAdjective->industrial</li>
+    <li>memeCreed->school</li>
+    <li>memeCreed->academy</li>
+    <li>memeCreed->university</li>
+    <li>memeCreed->philosophy</li>
+    <li>memeHyphenPrefix->techno</li>
+    <li>memeHyphenPrefix->cyber</li>
+    <li>memeHyphenPrefix->haxor</li>
+    <li>memeHyphenPrefix->wire</li>
+    <li>memeConcept->technology</li>
+    <li>memeConcept->silicon</li>
+    <li>memeConcept->artifice</li>
+    <li>memeConcept->augmentation</li>
+    <li>memeConcept->enhancement</li>
+    <li>memeLeaderNoun->haxor</li>
+    <li>memeLeaderNoun->superuser</li>
+    <li>memeLeaderNoun->booster</li>
+    <li>memeLeaderAdjective->techno</li>
+    <li>memeLeaderAdjective->cyber</li>
+    <li>memeMoralist->installer</li>
+    <li>memeMoralist->fixer</li>
+    <li>memeMoralist->uplifter</li>
+    <li>memeMoralist->technologist</li>
+  -->
+  <Transhumanist.generalRules.rulesStrings>
+    <li>memeAdjective->công nghệ</li>
+    <li>memeAdjective->cơ khí</li>
+    <li>memeAdjective->công nghiệp</li>
+    <li>memeCreed->học phái</li>
+    <li>memeCreed->học viện</li>
+    <li>memeCreed->đại học đường</li>
+    <li>memeCreed->triết thuyết</li>
+    <li>memeHyphenPrefix->Kỹ</li>
+    <li>memeHyphenPrefix->Cơ Điện</li>
+    <li>memeHyphenPrefix->Tin Tặc</li>
+    <li>memeHyphenPrefix->Mạch Điện</li>
+    <li>memeConcept->công nghệ</li>
+    <li>memeConcept->bán dẫn</li>
+    <li>memeConcept->kỹ nghệ</li>
+    <li>memeConcept->cấy ghép</li>
+    <li>memeConcept->cường hóa</li>
+    <li>memeLeaderNoun->tin tặc</li>
+    <li>memeLeaderNoun->người vận hành tối cao</li>
+    <li>memeLeaderNoun->người tăng cường</li>
+    <li>memeLeaderAdjective->công nghệ</li>
+    <li>memeLeaderAdjective->cơ điện tử</li>
+    <li>memeMoralist->người lắp đặt</li>
+    <li>memeMoralist->người hiệu chỉnh</li>
+    <li>memeMoralist->người nâng cấp</li>
+    <li>memeMoralist->kỹ nghệ gia</li>
+  </Transhumanist.generalRules.rulesStrings>
+<!-- EN: technologistic -->
+  <Transhumanist.symbolPacks.0.adjective>công nghệ</Transhumanist.symbolPacks.0.adjective>
+  <!-- EN: Technologism -->
+  <Transhumanist.symbolPacks.0.ideoName>Đạo Công Nghệ</Transhumanist.symbolPacks.0.ideoName>
+  <!-- EN: technologist -->
+  <Transhumanist.symbolPacks.0.member>kỹ nghệ gia</Transhumanist.symbolPacks.0.member>
+  <!-- EN: technology -->
+  <Transhumanist.symbolPacks.0.theme>công nghệ</Transhumanist.symbolPacks.0.theme>
+  <!-- EN: progressist -->
+  <Transhumanist.symbolPacks.1.adjective>tiến bộ</Transhumanist.symbolPacks.1.adjective>
+  <!-- EN: Progressism -->
+  <Transhumanist.symbolPacks.1.ideoName>Thuyết Tiến Bộ</Transhumanist.symbolPacks.1.ideoName>
+  <!-- EN: progressor -->
+  <Transhumanist.symbolPacks.1.member>người cấp tiến</Transhumanist.symbolPacks.1.member>
+  <!-- EN: progress -->
+  <Transhumanist.symbolPacks.1.theme>sự tiến bộ</Transhumanist.symbolPacks.1.theme>
+  <!-- EN: machinist -->
+  <Transhumanist.symbolPacks.2.adjective>máy móc</Transhumanist.symbolPacks.2.adjective>
+  <!-- EN: Machinism -->
+  <Transhumanist.symbolPacks.2.ideoName>Đạo Máy Móc</Transhumanist.symbolPacks.2.ideoName>
+  <!-- EN: machinist -->
+  <Transhumanist.symbolPacks.2.member>người máy móc</Transhumanist.symbolPacks.2.member>
+  <!-- EN: machinery -->
+  <Transhumanist.symbolPacks.2.theme>máy móc</Transhumanist.symbolPacks.2.theme>
+  <!-- EN: steelist -->
+  <Transhumanist.symbolPacks.3.adjective>thép</Transhumanist.symbolPacks.3.adjective>
+  <!-- EN: Steelism -->
+  <Transhumanist.symbolPacks.3.ideoName>Đạo Thép</Transhumanist.symbolPacks.3.ideoName>
+  <!-- EN: steeler -->
+  <Transhumanist.symbolPacks.3.member>người thép</Transhumanist.symbolPacks.3.member>
+  <!-- EN: steel -->
+  <Transhumanist.symbolPacks.3.theme>thép</Transhumanist.symbolPacks.3.theme>
+  <!-- EN: automatist -->
+  <Transhumanist.symbolPacks.4.adjective>tự động</Transhumanist.symbolPacks.4.adjective>
+  <!-- EN: Automatism -->
+  <Transhumanist.symbolPacks.4.ideoName>Thuyết Tự Động</Transhumanist.symbolPacks.4.ideoName>
+  <!-- EN: automator -->
+  <Transhumanist.symbolPacks.4.member>tín đồ tự động</Transhumanist.symbolPacks.4.member>
+  <!-- EN: automata -->
+  <Transhumanist.symbolPacks.4.theme>máy tự động</Transhumanist.symbolPacks.4.theme>
+  <!-- EN: augmentist -->
+  <Transhumanist.symbolPacks.5.adjective>cấy ghép</Transhumanist.symbolPacks.5.adjective>
+  <!-- EN: Augmentism -->
+  <Transhumanist.symbolPacks.5.ideoName>Đạo Cấy Ghép</Transhumanist.symbolPacks.5.ideoName>
+  <!-- EN: augmentor -->
+  <Transhumanist.symbolPacks.5.member>người cấy ghép</Transhumanist.symbolPacks.5.member>
+  <!-- EN: augmentation -->
+  <Transhumanist.symbolPacks.5.theme>sự cấy ghép</Transhumanist.symbolPacks.5.theme>
+<!-- EN: tree connection -->
+  <TreeConnection.label>Gắn kết rừng cây</TreeConnection.label>
+  <!-- EN: Trees are the essence of life, and we must be near them. -->
+  <TreeConnection.description>Cây cối là tinh hoa của sự sống, và chúng ta phải sống gần gũi bên chúng.</TreeConnection.description>
+  <!-- EN:
+    <li>creation(tag=meme_TreeConnection)        ->[deity0_name] rooted the trees firmly in the ground, yet made them grow steadily towards heaven. This is [deity0_name]'s first lesson on how to know [deity0_objective].</li>
+    <li>episode(uses=1,tag=meme_TreeConnection)  ->[deity0_name]'s forests renew the air that [deity0_possessive] people breathe, and give the boughs under which they shelter, and is the larder in which they forage.</li>
+    <li>intro(tag=meme_TreeConnection)           ->When the original arborists first came to the [place_summary] [place_name], they created a sacred grove of [TreeType] where they could worship the [deity0_type] [deity0_name].</li>
+    <li>conflict(tag=meme_TreeConnection)        ->A greedy [foeLeader] felled many forests for [foeLeader_possessive] farms and factories, and the [memberNamePlural] wept for the murdered trees.</li>
+    <li>founderJoin(tag=meme_TreeConnection)     ->The prophet [founderName] was miraculously born from a tree in [place_name], and discovered by [founder_possessive] parents in the boughs of an old [TreeType] tree.</li>
+    <li>victory(tag=meme_TreeConnection)         ->[founderName] found the [foeLeader] sleeping in the [place_powerCenter], and placed an acorn upon the [foeLeader]'s chest. With [deity0_name]'s fierce power it rooted there, growing through [foeLeader_possessive] body, taking our revenge on the tree-killer.</li>
+    <li>setup(tag=meme_TreeConnection)           ->In a world lacking depth and meaning, [founderName] meditated in a forest, connecting with branch and root and leaf, and founded our movement.</li>
+    <li>story(uses=1,tag=meme_TreeConnection)    ->[founderName] brought the tired to the forest so that they might rest in its shade, and breathe in its air, and be renewed.</li>
+    <li>lessonIntro(tag=meme_TreeConnection)         ->It might seem to you like a joke to say that I learnt this while sitting under a tree. But listening to its whispering leaves, I knew that</li>
+    <li>lesson(tag=meme_TreeConnection)              ->no entity in the universe knows more than the trees</li>
+    <li>lessonReinforcement(tag=meme_TreeConnection) ->Let this seed of truth grow and bear its fruit in your soul.</li>
+    <li>archistBasis(tag=meme_TreeConnection)    ->Trees symbolize the archotechs. Like an ancient oak they dwarf the small acorn from which they grew, and their influence spreads through unseen roots beneath the surface.</li>
+    <li>archistFact(tag=meme_TreeConnection)     ->The archotechs developed their psychic abilities after discovering the anima tree.</li>
+    <li>archistFact(tag=meme_TreeConnection)     ->The archotechs choose to express themselves through, of all things, a unique kind of tree.</li>
+    <li>archistProphecy(tag=meme_TreeConnection) ->[inTheEnd], the archotechs will grow a great forest. Transcendence will grown within those that enter the forest and eat its fruit. Those that have forgotten the trees will be forgotten by the archotechs.</li>
+    <li>animistFact(tag=meme_TreeConnection)     ->The spirits of trees protect those abide beneath their branches.</li>
+    <li>animistFact(tag=meme_TreeConnection)     ->The spirits of trees are powerful, as they bridge the power of the air above with that of the ground beneath.</li>
+    <li>animistFact(tag=meme_TreeConnection)     ->If a tree falls in the forest, its spirit makes a sound that all other spirits can hear.</li>
+  -->
+  <TreeConnection.descriptionMaker.rules.rulesStrings>
+    <li>creation(tag=meme_TreeConnection)        ->[deity0_name] đã cắm rễ cây cối vững chắc vào lòng đất, nhưng lại khiến chúng vươn cao không ngừng hướng về bầu trời. Đây là bài học đầu tiên của [deity0_name] về cách thấu hiểu [deity0_objective].</li>
+    <li>episode(uses=1,tag=meme_TreeConnection)  ->Những cánh rừng của [deity0_name] thanh lọc bầu không khí mà dân tộc [deity0_possessive] hít thở, dang những tán cành cho họ trú ngụ, đồng thời là kho lương thực để họ kiếm ăn.</li>
+    <li>intro(tag=meme_TreeConnection)           ->Khi những người trồng rừng đầu tiên đặt chân đến [place_summary] [place_name], họ đã gây dựng một khu rừng thiêng gồm toàn cây [TreeType], nơi họ có thể tôn thờ vị [deity0_type] [deity0_name].</li>
+    <li>conflict(tag=meme_TreeConnection)        ->Một [foeLeader] tham lam đã đốn hạ biết bao cánh rừng để lấy đất làm trang trại và nhà máy [foeLeader_possessive], khiến các [memberNamePlural] khóc thương cho những thân cây bị sát hại.</li>
+    <li>founderJoin(tag=meme_TreeConnection)     ->Nhà tiên tri [founderName] đã kỳ diệu sinh ra từ một thân cây tại [place_name], và được cha mẹ [founder_possessive] tìm thấy trên cành của một gốc cây [TreeType] cổ thụ.</li>
+    <li>victory(tag=meme_TreeConnection)         ->[founderName] bắt gặp [foeLeader] đang ngủ trong [place_powerCenter], bèn đặt một hạt sồi lên ngực [foeLeader]. Nhờ sức mạnh dữ dội của [deity0_name], hạt sồi lập tức bén rễ tại đó, đâm xuyên qua cơ thể [foeLeader_possessive] để báo thù cho chúng ta trước kẻ sát hại cây cối.</li>
+    <li>setup(tag=meme_TreeConnection)           ->Trong một thế giới thiếu vắng chiều sâu và ý nghĩa, [founderName] đã ngồi thiền giữa rừng sâu, giao hòa cùng cành, rễ và lá cây, rồi sáng lập nên phong trào của chúng ta.</li>
+    <li>story(uses=1,tag=meme_TreeConnection)    ->[founderName] đưa những con người mệt mỏi vào rừng sâu để họ được nghỉ ngơi dưới bóng râm mát, hít thở bầu không khí trong lành của rừng và hồi phục sinh lực.</li>
+    <li>lessonIntro(tag=meme_TreeConnection)         ->Nghe có vẻ như chuyện đùa với bạn nếu tôi bảo mình ngộ ra điều này khi đang ngồi dưới gốc cây. Nhưng khi lắng nghe tiếng lá rì rào thì thầm, tôi chợt hiểu ra rằng</li>
+    <li>lesson(tag=meme_TreeConnection)              ->không một thực thể nào trong vũ trụ am tường nhiều hơn cây cối</li>
+    <li>lessonReinforcement(tag=meme_TreeConnection) ->Hãy để hạt giống chân lý này nảy mầm và đơm hoa kết trái trong tâm hồn bạn.</li>
+    <li>archistBasis(tag=meme_TreeConnection)    ->Cây cối tượng trưng cho các siêu trí tuệ Archotech. Giống như cây sồi cổ thụ, chúng khiến hạt sồi nhỏ bé đã sinh ra mình trở nên bé nhỏ, còn ảnh hưởng của chúng thì lan tỏa qua bộ rễ vô hình bên dưới mặt đất.</li>
+    <li>archistFact(tag=meme_TreeConnection)     ->Các siêu trí tuệ Archotech đã phát triển năng lực tâm linh của mình sau khi khám phá ra cây tâm linh Anima.</li>
+    <li>archistFact(tag=meme_TreeConnection)     ->Trong muôn vàn sự vật, các siêu trí tuệ Archotech lại chọn thể hiện bản thân thông qua một loài cây độc nhất vô nhị.</li>
+    <li>archistProphecy(tag=meme_TreeConnection) ->[inTheEnd], các siêu trí tuệ Archotech sẽ trồng nên một đại ngàn hùng vĩ. Cảnh giới siêu việt sẽ nảy nở bên trong những ai bước vào khu rừng ấy và ăn trái cây của nó. Còn những kẻ đã lãng quên cây cối cũng sẽ bị các siêu trí tuệ Archotech lãng quên.</li>
+    <li>animistFact(tag=meme_TreeConnection)     ->Tinh linh của cây cối che chở cho những ai nương náu dưới tán cành của chúng.</li>
+    <li>animistFact(tag=meme_TreeConnection)     ->Tinh linh của cây cối vô cùng hùng mạnh, bởi họ nối liền sức mạnh của bầu trời bên trên với lòng đất bên dưới.</li>
+    <li>animistFact(tag=meme_TreeConnection)     ->Nếu một cái cây ngã xuống trong rừng, tinh linh của nó sẽ cất lên một âm thanh mà mọi tinh linh khác đều nghe thấy.</li>
+  </TreeConnection.descriptionMaker.rules.rulesStrings>
+  <!-- EN:
+    <li>memeCreed->root</li>
+    <li>memeCreed->leaf</li>
+    <li>memeCreed->vine</li>
+    <li>memeCreed->glade</li>
+    <li>memeCreed->forest</li>
+    <li>memeConcept->trees</li>
+    <li>memeConcept->forests</li>
+    <li>memeAdjective->sturdy</li>
+    <li>memeAdjective->barky</li>
+    <li>memeHyphenPrefix->tree</li>
+    <li>memeHyphenPrefix->arbor</li>
+    <li>memeHyphenPrefix->twig</li>
+    <li>memeLeaderNoun->treekeeper</li>
+    <li>memeLeaderNoun->arborist</li>
+    <li>memeLeaderNoun->neodruid</li>
+    <li>memeLeaderAdjective->green</li>
+    <li>memeLeaderAdjective->root</li>
+    <li>memeLeaderAdjective->canopy</li>
+    <li>memeMoralist->treespeaker</li>
+  -->
+  <TreeConnection.generalRules.rulesStrings>
+    <li>memeCreed->gốc rễ</li>
+    <li>memeCreed->lá rừng</li>
+    <li>memeCreed->dây leo</li>
+    <li>memeCreed->trảng rừng</li>
+    <li>memeCreed->cánh rừng</li>
+    <li>memeConcept->cây cối</li>
+    <li>memeConcept->rừng rậm</li>
+    <li>memeAdjective->vững chãi</li>
+    <li>memeAdjective->vỏ gỗ</li>
+    <li>memeHyphenPrefix->Mộc</li>
+    <li>memeHyphenPrefix->Lâm</li>
+    <li>memeHyphenPrefix->Chồi</li>
+    <li>memeLeaderNoun->người giữ rừng</li>
+    <li>memeLeaderNoun->nhà trồng rừng</li>
+    <li>memeLeaderNoun->tân tu sĩ rừng</li>
+    <li>memeLeaderAdjective->xanh thẫm</li>
+    <li>memeLeaderAdjective->cội rễ</li>
+    <li>memeLeaderAdjective->tán lá</li>
+    <li>memeMoralist->người thấu ngữ cây</li>
+  </TreeConnection.generalRules.rulesStrings>
+<!-- EN: tunneler -->
+  <Tunneler.label>Cư dân lòng đất</Tunneler.label>
+  <!-- EN: Humans ought to live underground, and enjoy the succulent fruit of the depths. -->
+  <Tunneler.description>Con người nên sống dưới lòng đất và tận hưởng thứ sản vật mọng ngon từ chốn sâu thẳm.</Tunneler.description>
+  <!-- EN:
+    <li>creation(tag=meme_Tunneler)        ->[deity0_name] was born under the earth at the center of the world. [deity0_pronoun] blessed those closest to [deity0_objective] in the deepest valleys and tunnels.</li>
+    <li>episode(uses=1,tag=meme_Tunneler)  ->[deity0_name] filled the rocks with rich minerals and resources as a gift to those wise enough to dig down to be closer to [deity0_name].</li>
+    <li>intro(tag=meme_Tunneler)           ->When the first settlers came to the [place_summary] [place_name], the [deity0_type] [deity0_name] used a brutal solar flare to force them to live underground, so they could hear [deity0_possessive] wisdom in the stillness of the tunnels.</li>
+    <li>conflict(tag=meme_Tunneler)        ->A claustrophobic [foeLeader] proposed using [dangerousMining] to mine for minerals, putting the [memberNamePlural]' underground homes at risk.</li>
+    <li>founderJoin(tag=meme_Tunneler)     ->The prophet [founderName] was miraculously born from the stone of [place_name], and discovered when [founder_possessive] parents broke open a fungus-covered geode.</li>
+    <li>victory(tag=meme_Tunneler)         ->The [memberNamePlural] dug a tunnel under the [foeLeader]'s [place_powerCenter], and [founderName] used pheromones to summon giant insects which overran the [foeLeader]'s [foeSoldiers]. [founderName] dragged the [foeLeader] down to a deep dungeon and imprisoned [foeLeader_objective].</li>
+    <li>dangerousMining->strip mining</li>
+    <li>dangerousMining->microchipped insects</li>
+    <li>dangerousMining->nuclear blasting</li>
+    <li>setup(tag=meme_Tunneler)           ->In a shallow and meaningless world, [founderName] meditated in a deep cave and found meaning, and founded our movement.</li>
+    <li>story(uses=1,tag=meme_Tunneler)    ->[founderName] hid treasures in deep caverns, so that [memberNamePlural] would learn to dig deep for them.</li>
+    <li>lessonIntro(tag=meme_Tunneler)         ->The codex I found in the City of the Deep taught me one lesson above all others:</li>
+    <li>lesson(tag=meme_Tunneler)              ->the sunny outdoors is not a place of human flourishing, but a place of human death</li>
+    <li>lessonReinforcement(tag=meme_Tunneler) ->So grab a shovel, and start digging with me. It's only a grave if we stop.</li>
+    <li>archistBasis(tag=meme_Tunneler)    ->The bodies of archotechs are deep underground, so their conscious substrate is safe from gamma rays and solar flares. Digging deeper brings people closer to them.</li>
+    <li>archistFact(tag=meme_Tunneler)     ->Archotechs bio-engineered nutrifungus for us so that humanity could thrive underground, close to buried archotech minds.</li>
+    <li>archistProphecy(tag=meme_Tunneler) ->[inTheEnd], archotechs will admit us to their subterranean heavens.</li>
+    <li>animistFact(tag=meme_Tunneler)     ->The spirits in bedrock will protect those that visit them.</li>
+    <li>animistFact(tag=meme_Tunneler)     ->The most noble spirits are those of the stone, and the deeper stones are stronger and more good than those above.</li>
+    <li>animistFact(tag=meme_Tunneler)     ->Anxious humans make the spirits of the rocks anxious, and this summons the giant insects.</li>
+  -->
+  <Tunneler.descriptionMaker.rules.rulesStrings>
+    <li>creation(tag=meme_Tunneler)        ->[deity0_name] sinh ra bên dưới mặt đất tại tâm của thế giới. [deity0_pronoun] ban phước cho những ai ở gần [deity0_objective] nhất trong các thung lũng và đường hầm sâu thẳm.</li>
+    <li>episode(uses=1,tag=meme_Tunneler)  ->[deity0_name] lấp đầy các tầng đá bằng khoáng sản và tài nguyên dồi dào như món quà dành tặng cho những người đủ khôn ngoan biết đào sâu xuống để đến gần [deity0_name] hơn.</li>
+    <li>intro(tag=meme_Tunneler)           ->Khi những người định cư đầu tiên đặt chân tới [place_summary] [place_name], vị [deity0_type] [deity0_name] đã dùng một trận bão từ mặt trời khốc liệt để buộc họ phải xuống sống dưới lòng đất, hầu có thể lắng nghe minh triết [deity0_possessive] trong sự tĩnh lặng của các đường hầm.</li>
+    <li>conflict(tag=meme_Tunneler)        ->Một [foeLeader] mắc chứng sợ không gian hẹp đã đề xuất dùng phương pháp [dangerousMining] để khai thác khoáng sản, đẩy ngôi nhà dưới lòng đất của các [memberNamePlural] vào cảnh lâm nguy.</li>
+    <li>founderJoin(tag=meme_Tunneler)     ->Nhà tiên tri [founderName] đã kỳ diệu chào đời từ khối đá của [place_name], và được phát hiện khi cha mẹ [founder_possessive] đập vỡ một hốc tinh thể đá phủ đầy nấm.</li>
+    <li>victory(tag=meme_Tunneler)         ->Các [memberNamePlural] đào một đường hầm bên dưới [place_powerCenter] của [foeLeader], rồi [founderName] dùng chất dẫn dụ sinh học để triệu hồi bầy côn trùng khổng lồ tràn qua đè bẹp đám [foeSoldiers] của [foeLeader]. [founderName] lôi [foeLeader] xuống tận hầm ngục sâu thẳm và giam cầm [foeLeader_objective].</li>
+    <li>dangerousMining->khai thác lộ thiên bóc tầng mặt đất</li>
+    <li>dangerousMining->côn trùng gắn vi mạch điều khiển</li>
+    <li>dangerousMining->kích nổ hạt nhân</li>
+    <li>setup(tag=meme_Tunneler)           ->Trong một thế giới hời hợt và vô nghĩa, [founderName] đã ngồi thiền trong một hang động sâu thẳm, tìm thấy ý nghĩa cuộc sống và sáng lập nên phong trào của chúng ta.</li>
+    <li>story(uses=1,tag=meme_Tunneler)    ->[founderName] giấu nhiều kho báu trong các hang động sâu hun hút để các [memberNamePlural] học cách đào thật sâu nhằm tìm kiếm chúng.</li>
+    <li>lessonIntro(tag=meme_Tunneler)         ->Cuốn cổ thư mà tôi tìm thấy tại Thành Phố Vực Sâu đã dạy cho tôi một bài học vượt lên trên mọi điều khác:</li>
+    <li>lesson(tag=meme_Tunneler)              ->chốn ngoài trời chan hòa ánh nắng không phải nơi nhân loại phồn thịnh, mà là chốn nhân loại diệt vong</li>
+    <li>lessonReinforcement(tag=meme_Tunneler) ->Vậy nên hãy cầm xẻng lên và bắt đầu đào cùng tôi đi. Nó chỉ biến thành nấm mồ nếu ta dừng lại mà thôi.</li>
+    <li>archistBasis(tag=meme_Tunneler)    ->Cơ thể của các siêu trí tuệ Archotech nằm sâu dưới lòng đất, nhờ vậy nền tảng ý thức của chúng được an toàn trước tia gamma và bão từ mặt trời. Đào càng sâu càng đưa con người lại gần chúng hơn.</li>
+    <li>archistFact(tag=meme_Tunneler)     ->Các siêu trí tuệ Archotech đã biến đổi sinh học ra nấm dinh dưỡng cho chúng ta để nhân loại có thể phát triển phồn thịnh dưới lòng đất, kề bên những tâm trí siêu trí tuệ Archotech đang vùi mình trong sâu thẳm.</li>
+    <li>archistProphecy(tag=meme_Tunneler) ->[inTheEnd], các siêu trí tuệ Archotech sẽ thu nhận chúng ta vào thiên đường ngầm dưới lòng đất của chúng.</li>
+    <li>animistFact(tag=meme_Tunneler)     ->Các tinh linh trong tầng đá gốc sẽ che chở cho những ai ghé thăm họ.</li>
+    <li>animistFact(tag=meme_Tunneler)     ->Những tinh linh cao quý nhất là tinh linh của đá, và tầng đá càng sâu thì càng mạnh mẽ và thiện lành hơn tầng đá bên trên.</li>
+    <li>animistFact(tag=meme_Tunneler)     ->Con người bất an sẽ khiến tinh linh của đá cũng trở nên bất an, và điều đó triệu hồi lũ côn trùng khổng lồ.</li>
+  </Tunneler.descriptionMaker.rules.rulesStrings>
+  <!-- EN:
+    <li>memeCreed->cave</li>
+    <li>memeCreed->bunker</li>
+    <li>memeCreed->shaft</li>
+    <li>memeAdjective->deep</li>
+    <li>memeHyphenPrefix->stone</li>
+    <li>memeHyphenPrefix->cave</li>
+    <li>memeHyphenPrefix->deep</li>
+    <li>memeHyphenPrefix->sub</li>
+    <li>memeHyphenPrefix->under</li>
+    <li>memeConcept->earth</li>
+    <li>memeConcept->stone</li>
+    <li>memeConcept->depth</li>
+    <li>memeConcept->burial</li>
+    <li>memeLeaderNoun->foredigger</li>
+    <li>memeLeaderNoun->deepsounder</li>
+    <li>memeLeaderNoun->shaft</li>
+    <li>memeLeaderAdjective->deep</li>
+    <li>memeMoralist->truthdigger</li>
+    <li>memeMoralist->thoughtdigger</li>
+    <li>memeMoralist->mindminer</li>
+  -->
+  <Tunneler.generalRules.rulesStrings>
+    <li>memeCreed->hang động</li>
+    <li>memeCreed->hầm ngầm</li>
+    <li>memeCreed->giếng mỏ</li>
+    <li>memeAdjective->sâu thẳm</li>
+    <li>memeHyphenPrefix->Thạch</li>
+    <li>memeHyphenPrefix->Hang</li>
+    <li>memeHyphenPrefix->Thâm</li>
+    <li>memeHyphenPrefix->Hạ</li>
+    <li>memeHyphenPrefix->Ngầm</li>
+    <li>memeConcept->lòng đất</li>
+    <li>memeConcept->đá</li>
+    <li>memeConcept->độ sâu</li>
+    <li>memeConcept->sự chôn sâu</li>
+    <li>memeLeaderNoun->người tiên phong đào hầm</li>
+    <li>memeLeaderNoun->người dò âm vực sâu</li>
+    <li>memeLeaderNoun->người giữ giếng hầm</li>
+    <li>memeLeaderAdjective->sâu thẳm</li>
+    <li>memeMoralist->người đào tìm chân lý</li>
+    <li>memeMoralist->người đào sâu tư tưởng</li>
+    <li>memeMoralist->thợ mỏ tâm trí</li>
+  </Tunneler.generalRules.rulesStrings>
+  
+</LanguageData>

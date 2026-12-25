@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+<!-- EN: ancient cryptosleep pod -->
+  <AncientCryptosleepPod.label>khoang ngủ đông cổ đại</AncientCryptosleepPod.label>
+  <!-- EN: A single-use pod for preserving one person in a state of suspended animation. Unlike cryptosleep caskets, cryptosleep pods can only be used once. -->
+  <AncientCryptosleepPod.description>Một khoang dùng một lần để bảo quản một người trong trạng thái đình chỉ sự sống. Khác với kén ngủ đông, khoang ngủ đông chỉ có thể sử dụng một lần.</AncientCryptosleepPod.description>
+  
+  <!-- EN: ancient unstable fuel node -->
+  <AncientFuelNode.label>trạm nhiên liệu bất ổn cổ đại</AncientFuelNode.label>
+  <!-- EN: An ancient, unstable fuel node once used to charge machines with fuel. It has become unstable over the years due to lack of maintenance. -->
+  <AncientFuelNode.description>Một trạm tiếp nhiên liệu cổ đại bất ổn, từng được dùng để nạp nhiên liệu cho máy móc. Nó đã trở nên mất ổn định qua năm tháng do thiếu bảo trì.</AncientFuelNode.description>
+  
+  <!-- EN: hermetic crate -->
+  <AncientHermeticCrate.label>hòm kín khí</AncientHermeticCrate.label>
+  <!-- EN: A self-powered hermetically-sealed crate for preserving valuable items. These can preserve their contents for a long time. -->
+  <AncientHermeticCrate.description>Một chiếc hòm tự cấp điện được niêm phong kín khí để bảo quản các vật phẩm giá trị. Chúng có thể bảo quản vật phẩm bên trong suốt một thời gian dài.</AncientHermeticCrate.description>
+  
+</LanguageData>

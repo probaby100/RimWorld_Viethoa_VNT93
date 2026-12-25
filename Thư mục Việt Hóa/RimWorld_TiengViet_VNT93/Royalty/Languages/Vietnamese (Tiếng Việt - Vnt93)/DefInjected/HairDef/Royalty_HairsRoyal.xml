@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+<!-- EN: anne -->
+  <Anne.label>kiểu tóc Anne</Anne.label>
+
+  <!-- EN: artist -->
+  <Artist.label>kiểu tóc nghệ sĩ</Artist.label>
+
+  <!-- EN: elisabeth -->
+  <Elisabeth.label>kiểu tóc Elisabeth</Elisabeth.label>
+
+  <!-- EN: henry -->
+  <Henry.label>kiểu tóc Henry</Henry.label>
+
+  <!-- EN: jane -->
+  <Jane.label>kiểu tóc Jane</Jane.label>
+
+  <!-- EN: lisa -->
+  <Lisa.label>kiểu tóc Lisa</Lisa.label>
+
+  <!-- EN: mary -->
+  <Mary.label>kiểu tóc Mary</Mary.label>
+
+  <!-- EN: richard -->
+  <Richard.label>kiểu tóc Richard</Richard.label>
+
+  <!-- EN: stephen -->
+  <Stephen.label>kiểu tóc Stephen</Stephen.label>
+
+  <!-- EN: victoria -->
+  <Victoria.label>kiểu tóc Victoria</Victoria.label>
+
+  <!-- EN: william -->
+  <William.label>kiểu tóc William</William.label>
+  
+</LanguageData>

@@ -1,0 +1,154 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+<!-- EN:
+    <li>damaged_past(p=2)->blasted</li>
+    <li>damaged_past(p=2)->exploded</li>
+    <li>damaged_past->injured</li>
+    <li>damaged_past->damaged</li>
+    <li>damaged_past->wounded</li>
+    <li>damaged_past->hurt</li>
+    <li>destroyed_past->shattered</li>
+    <li>destroyed_past->crushed</li>
+    <li>destroyed_past->obliterated</li>
+    <li>destroyed_past->annihilated</li>
+    <li>destroyed_past->detonated</li>
+  -->
+  <Damage_Bomb.rulePack.rulesStrings>
+    <li>damaged_past(p=2)->đã thổi tung</li>
+    <li>damaged_past(p=2)->đã làm nổ tung</li>
+    <li>damaged_past->đã làm tổn thương</li>
+    <li>damaged_past->đã làm hư hại</li>
+    <li>damaged_past->đã làm bị thương</li>
+    <li>damaged_past->đã làm tổn hại</li>
+    <li>destroyed_past->đã đánh vỡ tan</li>
+    <li>destroyed_past->đã phá nát</li>
+    <li>destroyed_past->đã thổi bay</li>
+    <li>destroyed_past->đã hủy diệt hoàn toàn</li>
+    <li>destroyed_past->đã kích nổ tan tành</li>
+  </Damage_Bomb.rulePack.rulesStrings>
+  
+  <!-- EN:
+    <li>damaged_past->electrified</li>
+    <li>damaged_past->shocked</li>
+    <li>damaged_past->zapped</li>
+    <li>destroyed_past->damaged_past</li>
+  -->
+  <Damage_EMP.rulePack.rulesStrings>
+    <li>damaged_past->đã giật điện</li>
+    <li>damaged_past->đã gây sốc điện</li>
+    <li>damaged_past->đã phóng tia điện trúng</li>
+    <li>destroyed_past->đã phóng điện phá hỏng</li>
+  </Damage_EMP.rulePack.rulesStrings>
+  
+  <!-- EN:
+    <li>damaged_past->extinguished</li>
+    <li>damaged_past->swamped</li>
+    <li>damaged_past->foamed</li>
+    <li>damaged_past->quenched</li>
+    <li>destroyed_past->damaged_past</li>
+  -->
+  <Damage_Extinguish.rulePack.rulesStrings>
+    <li>damaged_past->đã dập tắt</li>
+    <li>damaged_past->đã nhấn chìm</li>
+    <li>damaged_past->đã phủ bọt chữa cháy lên</li>
+    <li>damaged_past->đã làm nguội tắt</li>
+    <li>destroyed_past->đã dập tắt hoàn toàn</li>
+  </Damage_Extinguish.rulePack.rulesStrings>
+  
+  <!-- EN:
+    <li>damaged_past(p=2)->blasted</li>
+    <li>damaged_past(p=2)->scorched</li>
+    <li>damaged_past(p=2)->burned</li>
+    <li>damaged_past(p=2)->blistered</li>
+    <li>damaged_past(p=2)->ignited</li>
+    <li>damaged_past(p=2)->seared</li>
+    <li>damaged_past->injured</li>
+    <li>damaged_past->damaged</li>
+    <li>damaged_past->wounded</li>
+    <li>damaged_past->hurt</li>
+    <li>damaged_present(p=2)->blasting</li>
+    <li>damaged_present(p=2)->scorching</li>
+    <li>damaged_present(p=2)->burning</li>
+    <li>damaged_present(p=2)->blistering</li>
+    <li>damaged_present(p=2)->igniting</li>
+    <li>damaged_present(p=2)->searing</li>
+    <li>damaged_present->injuring</li>
+    <li>damaged_present->damaging</li>
+    <li>damaged_present->wounding</li>
+    <li>damaged_present->hurting</li>
+    <li>destroyed_past->cremated</li>
+    <li>destroyed_past->incinerated</li>
+    <li>destroyed_past->charred</li>
+    <li>destroyed_past->obliterated</li>
+    <li>destroyed_past->annihilated</li>
+    <li>destroyed_past->detonated</li>
+    <li>destroyed_present->cremating</li>
+    <li>destroyed_present->incinerating</li>
+    <li>destroyed_present->charring</li>
+    <li>destroyed_present->obliterating</li>
+    <li>destroyed_present->annihilating</li>
+    <li>destroyed_present->detonating</li>
+  -->
+  <Damage_Flame.rulePack.rulesStrings>
+    <li>damaged_past(p=2)->đã thổi bùng thiêu đốt</li>
+    <li>damaged_past(p=2)->đã làm cháy sém</li>
+    <li>damaged_past(p=2)->đã làm bỏng cháy</li>
+    <li>damaged_past(p=2)->đã làm phồng rộp vì nóng</li>
+    <li>damaged_past(p=2)->đã châm lửa đốt</li>
+    <li>damaged_past(p=2)->đã làm cháy xém</li>
+    <li>damaged_past->đã làm tổn thương</li>
+    <li>damaged_past->đã làm hư hại</li>
+    <li>damaged_past->đã làm bị thương</li>
+    <li>damaged_past->đã làm tổn hại</li>
+    <li>damaged_present(p=2)->thổi bùng thiêu đốt</li>
+    <li>damaged_present(p=2)->làm cháy sém</li>
+    <li>damaged_present(p=2)->làm bỏng cháy</li>
+    <li>damaged_present(p=2)->làm phồng rộp</li>
+    <li>damaged_present(p=2)->châm lửa đốt</li>
+    <li>damaged_present(p=2)->làm cháy xém</li>
+    <li>damaged_present->làm tổn thương</li>
+    <li>damaged_present->làm hư hại</li>
+    <li>damaged_present->làm bị thương</li>
+    <li>damaged_present->làm tổn hại</li>
+    <li>destroyed_past->đã đốt cháy rụi</li>
+    <li>destroyed_past->đã thiêu rụi hoàn toàn</li>
+    <li>destroyed_past->đã thiêu cháy đen</li>
+    <li>destroyed_past->đã thiêu hủy hoàn toàn</li>
+    <li>destroyed_past->đã hủy diệt trong biển lửa</li>
+    <li>destroyed_past->đã kích nổ bùng cháy</li>
+    <li>destroyed_present->đốt cháy rụi</li>
+    <li>destroyed_present->thiêu rụi hoàn toàn</li>
+    <li>destroyed_present->thiêu cháy đen</li>
+    <li>destroyed_present->thiêu hủy hoàn toàn</li>
+    <li>destroyed_present->hủy diệt trong biển lửa</li>
+    <li>destroyed_present->kích nổ bùng cháy</li>
+  </Damage_Flame.rulePack.rulesStrings>
+<!-- EN:
+    <li>damaged_past->smoked</li>
+    <li>damaged_past->fogged</li>
+    <li>damaged_past->clouded</li>
+    <li>destroyed_past->damaged_past</li>
+  -->
+  <Damage_Smoke.rulePack.rulesStrings>
+    <li>damaged_past->đã phả khói mù mịt lên</li>
+    <li>damaged_past->đã bao phủ sương khói lên</li>
+    <li>damaged_past->đã phủ mây khói mù lên</li>
+    <li>destroyed_past->đã nhấn chìm trong màn khói mù mịt</li>
+  </Damage_Smoke.rulePack.rulesStrings>
+  
+  <!-- EN:
+    <li>damaged_past->stunned</li>
+    <li>damaged_past->confused</li>
+    <li>damaged_past->stopped</li>
+    <li>damaged_past->dizzied</li>
+    <li>destroyed_past->damaged_past</li>
+  -->
+  <Damage_Stun.rulePack.rulesStrings>
+    <li>damaged_past->đã làm choáng</li>
+    <li>damaged_past->đã làm rối loạn</li>
+    <li>damaged_past->đã chặn đứng</li>
+    <li>damaged_past->đã làm xây xẩm choáng váng</li>
+    <li>destroyed_past->đã làm tê liệt hoàn toàn</li>
+  </Damage_Stun.rulePack.rulesStrings>
+  
+</LanguageData>

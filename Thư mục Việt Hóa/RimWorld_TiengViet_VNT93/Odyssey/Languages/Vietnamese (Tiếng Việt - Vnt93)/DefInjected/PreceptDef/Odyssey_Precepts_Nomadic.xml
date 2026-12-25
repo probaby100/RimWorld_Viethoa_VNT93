@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+<!-- EN: desired -->
+  <Nomadic_Preferred.label>mong muốn</Nomadic_Preferred.label>
+  <!-- EN: Staying in one place makes us weak. Travel makes us strong. -->
+  <Nomadic_Preferred.description>Ở yên một chỗ khiến chúng ta yếu đi. Hành trình di chuyển khiến chúng ta mạnh mẽ hơn.</Nomadic_Preferred.description>
+  <!-- EN: Last resettled {DURATION} ago -->
+  <Nomadic_Preferred.comps.0.description>Lần di dời gần nhất cách đây {DURATION}</Nomadic_Preferred.comps.0.description>
+  <!-- EN: Just resettled -->
+  <Nomadic_Preferred.comps.0.thoughtStageDescriptions.0>Vừa mới di dời</Nomadic_Preferred.comps.0.thoughtStageDescriptions.0>
+  <!-- EN: Resettled recently -->
+  <Nomadic_Preferred.comps.0.thoughtStageDescriptions.1>Mới di dời gần đây</Nomadic_Preferred.comps.0.thoughtStageDescriptions.1>
+  <!-- EN: Need to move soon -->
+  <Nomadic_Preferred.comps.0.thoughtStageDescriptions.2>Cần sớm di chuyển</Nomadic_Preferred.comps.0.thoughtStageDescriptions.2>
+  <!-- EN: Must move soon -->
+  <Nomadic_Preferred.comps.0.thoughtStageDescriptions.3>Phải sớm di chuyển</Nomadic_Preferred.comps.0.thoughtStageDescriptions.3>
+  
+</LanguageData>

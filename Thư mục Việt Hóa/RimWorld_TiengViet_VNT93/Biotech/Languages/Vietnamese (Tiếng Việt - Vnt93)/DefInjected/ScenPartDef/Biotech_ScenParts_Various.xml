@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+<!-- EN: starting people -->
+  <ConfigurePawnsKindDefs.label>người khởi đầu</ConfigurePawnsKindDefs.label>
+  
+  <!-- EN: starting people -->
+  <ConfigurePawnsXenotypes.label>người khởi đầu</ConfigurePawnsXenotypes.label>
+  
+  <!-- EN: disable exostrider remains -->
+  <DisableExostriderRemains.label>tắt xác chiến cơ viễn hành</DisableExostriderRemains.label>
+  
+  <!-- EN: start with mechanoid -->
+  <StartingMech.label>khởi đầu với robot cơ giới</StartingMech.label>
+  
+</LanguageData>

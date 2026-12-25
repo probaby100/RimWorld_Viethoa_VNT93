@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+<!-- EN: gravship launch -->
+  <GravshipLaunch.label>phóng tàu phản trọng lực</GravshipLaunch.label>
+  <!-- EN: Travel to a remote destination using your gravship. Unless you build a grav anchor, your current map and anything not on gravship substructure will be permanently lost. You won't be able to return. -->
+  <GravshipLaunch.description>Di chuyển đến một điểm đến xa xôi bằng tàu phản trọng lực của bạn. Trừ khi bạn xây dựng mỏ neo phản trọng lực, bản đồ hiện tại cùng mọi thứ không nằm trên cấu trúc nền tàu phản trọng lực sẽ bị mất vĩnh viễn. Bạn sẽ không thể quay trở lại.</GravshipLaunch.description>
+  
+</LanguageData>

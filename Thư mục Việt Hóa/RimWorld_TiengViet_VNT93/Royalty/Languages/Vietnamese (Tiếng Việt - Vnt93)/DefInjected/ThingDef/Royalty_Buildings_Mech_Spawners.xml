@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+<!-- EN: mech birther -->
+  <MechAssembler.label>bồn sản sinh cơ giới</MechAssembler.label>
+  <!-- EN: An automated fast-acting mechanoid gestator. It periodically births and deploys fresh mechanoids. -->
+  <MechAssembler.description>Một bồn nuôi cấy cơ giới tự động tác động nhanh. Nó định kỳ sản sinh và triển khai các cơ giới mới.</MechAssembler.description>
+  
+  <!-- EN: mech capsule -->
+  <MechCapsule.label>kén chứa cơ giới</MechCapsule.label>
+  <!-- EN: A mechanoid storage and deployment capsule. It can contain a number of mechanoids, ready to emerge and fight upon being awakened. -->
+  <MechCapsule.description>Một kén lưu trữ và triển khai cơ giới. Nó có thể chứa nhiều cơ giới bên trong, sẵn sàng bước ra chiến đấu ngay khi được đánh thức.</MechCapsule.description>
+  
+  <!-- EN: mech drop beacon -->
+  <MechDropBeacon.label>cột tín hiệu thả cơ giới</MechDropBeacon.label>
+  <!-- EN: A mechanoid reinforcement drop beacon. When activated, it calls in a group of mechs to land in drop pods nearby. -->
+  <MechDropBeacon.description>Một cột tín hiệu thả quân tiếp viện cơ giới. Khi được kích hoạt, nó sẽ gọi một nhóm cơ giới hạ cánh bằng khoang đổ bộ xuống gần đó.</MechDropBeacon.description>
+  
+</LanguageData>

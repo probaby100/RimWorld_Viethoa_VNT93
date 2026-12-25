@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+<!-- EN: abhorrent -->
+  <MeatEating_Abhorrent.label>ghê tởm</MeatEating_Abhorrent.label>
+  <!-- EN: Eating meat of any kind is deeply evil. -->
+  <MeatEating_Abhorrent.description>Ăn bất kỳ loại thịt nào đều là tội ác sâu nặng.</MeatEating_Abhorrent.description>
+
+  <!-- EN: disapproved -->
+  <MeatEating_Disapproved.label>không tán thành</MeatEating_Disapproved.label>
+  <!-- EN: Eating meat of any kind should be avoided. -->
+  <MeatEating_Disapproved.description>Nên tránh ăn bất kỳ loại thịt nào.</MeatEating_Disapproved.description>
+
+  <!-- EN: horrible -->
+  <MeatEating_Horrible.label>kinh khủng</MeatEating_Horrible.label>
+  <!-- EN: Eating meat of any kind is a horrible act. -->
+  <MeatEating_Horrible.description>Ăn bất kỳ loại thịt nào đều là hành động kinh khủng.</MeatEating_Horrible.description>
+
+  <!-- EN: vegetarian abhorrent -->
+  <MeatEating_NonMeat_Abhorrent.label>ghê tởm ăn chay</MeatEating_NonMeat_Abhorrent.label>
+  <!-- EN: Anyone who is a vegetarian is deeply morally deficient. Every meal should have some meat, eggs, milk, or other animal product. -->
+  <MeatEating_NonMeat_Abhorrent.description>Bất kỳ ai ăn chay đều có sự khiếm khuyết đạo đức nghiêm trọng. Mỗi bữa ăn đều phải có một ít thịt, trứng, sữa hoặc chế phẩm động vật khác.</MeatEating_NonMeat_Abhorrent.description>
+
+  <!-- EN: vegetarian disliked -->
+  <MeatEating_NonMeat_Disapproved.label>không thích ăn chay</MeatEating_NonMeat_Disapproved.label>
+  <!-- EN: Eating vegetarian food is distasteful. Every meal should have some meat, eggs, milk, or other animal product. -->
+  <MeatEating_NonMeat_Disapproved.description>Ăn đồ chay là điều khó ưa. Mỗi bữa ăn đều phải có một ít thịt, trứng, sữa hoặc chế phẩm động vật khác.</MeatEating_NonMeat_Disapproved.description>
+
+  <!-- EN: vegetarian hated -->
+  <MeatEating_NonMeat_Horrible.label>căm ghét ăn chay</MeatEating_NonMeat_Horrible.label>
+  <!-- EN: Eating vegetarian food is awful. Every meal should have some meat, eggs, milk, or other animal product. -->
+  <MeatEating_NonMeat_Horrible.description>Ăn đồ chay thật tồi tệ. Mỗi bữa ăn đều phải có một ít thịt, trứng, sữa hoặc chế phẩm động vật khác.</MeatEating_NonMeat_Horrible.description>
+  
+</LanguageData>

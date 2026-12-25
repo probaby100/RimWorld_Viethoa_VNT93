@@ -1,0 +1,548 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+<!-- EN:
+    <li>desc->[inThisBook], [author] [experiencesWithMonsters]. [specificHorrorStory] [writingQualitySentence].</li>
+    <li>inThisBook->In this [writingQualityAdjective] [bookTypeSingle]</li>
+    <li>inThisBook->In these [writingQualityAdjective] [bookTypePlural]</li>
+    <li>bookTypeSingle->account</li>
+    <li>bookTypeSingle->almanac</li>
+    <li>bookTypeSingle->analysis</li>
+    <li>bookTypeSingle->article</li>
+    <li>bookTypeSingle->book</li>
+    <li>bookTypeSingle->commentary</li>
+    <li>bookTypeSingle->composition</li>
+    <li>bookTypeSingle->conclusions</li>
+    <li>bookTypeSingle->critique</li>
+    <li>bookTypeSingle->diabologue</li>
+    <li>bookTypeSingle->disquisition</li>
+    <li>bookTypeSingle->dissertation</li>
+    <li>bookTypeSingle->editorial</li>
+    <li>bookTypeSingle->essay</li>
+    <li>bookTypeSingle->exposé</li>
+    <li>bookTypeSingle->findings</li>
+    <li>bookTypeSingle->grimoire</li>
+    <li>bookTypeSingle->inquiry</li>
+    <li>bookTypeSingle->investigation</li>
+    <li>bookTypeSingle->manifesto</li>
+    <li>bookTypeSingle->manuscript</li>
+    <li>bookTypeSingle->opus</li>
+    <li>bookTypeSingle->paper</li>
+    <li>bookTypeSingle->piece</li>
+    <li>bookTypeSingle->piece of research</li>
+    <li>bookTypeSingle->record</li>
+    <li>bookTypeSingle->report</li>
+    <li>bookTypeSingle->review</li>
+    <li>bookTypeSingle->survey</li>
+    <li>bookTypeSingle->testament</li>
+    <li>bookTypeSingle->testimony</li>
+    <li>bookTypeSingle->text</li>
+    <li>bookTypeSingle->thesis</li>
+    <li>bookTypeSingle->tract</li>
+    <li>bookTypeSingle->treatise</li>
+    <li>bookTypeSingle->treatment</li>
+    <li>bookTypeSingle->volume</li>
+    <li>bookTypeSingle->work</li>
+    <li>bookTypePlural->writings</li>
+    <li>bookTypePlural->chronicles</li>
+    <li>bookTypePlural->lamentations</li>
+    <li>bookTypePlural->annals</li>
+    <li>bookTypePlural->revelations</li>
+    <li>author(p=3)->the author</li>
+    <li>author(p=3)->[anAuthorDesc] [PersonJob]</li>
+    <li>author->[anAuthorDesc] researcher</li>
+    <li>author->[anAuthorDesc] spiritualist</li>
+    <li>author->[anAuthorDesc] occultist</li>
+    <li>author->[anAuthorDesc] cultist</li>
+    <li>author->[anAuthorDesc] cult member</li>
+    <li>author->[anAuthorDesc] cult escapee</li>
+    <li>author->[anAuthorDesc] antique dealer</li>
+    <li>author->[anAuthorDesc] gravedigger</li>
+    <li>author->[anAuthorDesc] void researcher</li>
+    <li>author->[anAuthorDesc] wanderer</li>
+    <li>author->[anAuthorDesc] skeptic</li>
+    <li>author->[anAuthorDesc] scholar</li>
+    <li>author->[anAuthorDesc] hunter</li>
+    <li>author->[anAuthorDesc] investigator</li>
+    <li>author->[anAuthorDesc] elder</li>
+    <li>author->[anAuthorDesc] believer</li>
+    <li>author->[anAuthorDesc] harbinger</li>
+    <li>author->[anAuthorDesc] heir</li>
+    <li>author->[anAuthorDesc] noble</li>
+    <li>author->[anAuthorDesc] translator</li>
+    <li>author->[anAuthorDesc] monk</li>
+    <li>author->[anAuthorDesc] doppelgänger</li>
+    <li>author->[anAuthorDesc] author</li>
+    <li>author->[anAuthorDesc] agent</li>
+    <li>author->[anAuthorDesc] hero</li>
+    <li>author->[anAuthorDesc] author</li>
+    <li>anAuthorDesc(p=2)->a</li>
+    <li>anAuthorDesc->a young</li>
+    <li>anAuthorDesc->an old</li>
+    <li>anAuthorDesc->a terrified</li>
+    <li>anAuthorDesc->a sorrowful</li>
+    <li>anAuthorDesc->an elderly</li>
+    <li>anAuthorDesc->a wise</li>
+    <li>anAuthorDesc->a headstrong</li>
+    <li>anAuthorDesc->a foolish</li>
+    <li>anAuthorDesc->an innocent</li>
+    <li>anAuthorDesc->a disturbed</li>
+    <li>anAuthorDesc->an eldritch</li>
+    <li>anAuthorDesc->an outrageous</li>
+    <li>anAuthorDesc->an archetypal</li>
+    <li>anAuthorDesc->a boring</li>
+    <li>anAuthorDesc->a crazed</li>
+    <li>anAuthorDesc->an immoral</li>
+    <li>anAuthorDesc->a moral</li>
+    <li>anAuthorDesc->an amoral</li>
+    <li>anAuthorDesc->a shadowy</li>
+    <li>tellsAStoryOf->tells a story of</li>
+    <li>tellsAStoryOf->reveals</li>
+    <li>tellsAStoryOf->discusses</li>
+    <li>tellsAStoryOf->describes</li>
+    <li>tellsAStoryOf->details</li>
+    <li>tellsAStoryOf->elaborates on</li>
+    <li>tellsAStoryOf->goes into detail about</li>
+    <li>tellsAStoryOf->narrates</li>
+    <li>tellsAStoryOf->recounts </li>
+    <li>tellsAStoryOf->reports</li>
+    <li>tellsAStoryOf->chronicles </li>
+    <li>tellsAStoryOf->depicts</li>
+    <li>tellsAStoryOf->unfolds</li>
+    <li>experiencesWithMonsters->[tellsAStoryOf] experiences [ANYPAWN_pronoun] shared with [entities]</li>
+    <li>experiencesWithMonsters->[tellsAStoryOf] explorations into a secret cult with a base under a remote [TerrainFeature]</li>
+    <li>experiencesWithMonsters->[tellsAStoryOf] the hunt for a mysterious golden cube</li>
+    <li>experiencesWithMonsters->[tellsAStoryOf] deep meditations guided by a highthrall from an archist cult</li>
+    <li>experiencesWithMonsters->[tellsAStoryOf] the collapse of [ANYPAWN_possessive] life under the psychic influence of something called Horax</li>
+    <li>experiencesWithMonsters->[tellsAStoryOf] a remote archaeological dig where the researchers went violently insane one by one</li>
+    <li>experiencesWithMonsters->[tellsAStoryOf] a tribe that was somehow transformed to serve the dark god of a bloody pleasure cult</li>
+    <li>experiencesWithMonsters->attempts to describe a tribe with a tradition of mutilation rituals performed in firelight using rusty blades</li>
+    <li>experiencesWithMonsters->[tellsAStoryOf] a teacher whose student would speak deathly truths that she could not possibly know</li>
+    <li>experiencesWithMonsters->[tellsAStoryOf] a scientist who attempts to use ancient archotechnological means to reanimate his dead wife</li>
+    <li>experiencesWithMonsters->[tellsAStoryOf] an outlander exploratory expedition that survived rains of blood and a sky that attempted to crush them to death with inky blackness</li>
+    <li>experiencesWithMonsters->[tellsAStoryOf] a team investigating an ancient pit in the ground full of terrifying fleshy creatures</li>
+    <li>experiencesWithMonsters->[tellsAStoryOf] a tribal shaman's attempt to find a way to stop nightly attacks on his village by reanimated dead [Animal]s</li>
+    <li>experiencesWithMonsters->[tellsAStoryOf] a tribal myth of an ancient god of rage whose influence touches all people, and the heroes who sealed it away inside a tiny stone prison</li>
+    <li>experiencesWithMonsters->[tellsAStoryOf] [ANYPAWN_possessive] brutal experiments on a captured [entity]</li>
+    <li>experiencesWithMonsters->[tellsAStoryOf] [ANYPAWN_possessive] recurring visions where [vision]</li>
+    <li>vision->dark figures reached into [ANYPAWN_possessive] mind and took [ANYPAWN_possessive] memories</li>
+    <li>vision->[ANYPAWN_pronoun] is being chased by [ANYPAWN_objective]self, and could not escape no matter how far [ANYPAWN_pronoun] traveled</li>
+    <li>vision->[ANYPAWN_pronoun] is torn apart by a [entity]</li>
+    <li>experiencesWithMonsters->[tellsAStoryOf] [ANYPAWN_possessive] [findings] [objective]</li>
+    <li>findings->experience with</li>
+    <li>findings->research into</li>
+    <li>objective->[maybeAdjectiveEvil]rituals which was prompted by an incident where [ritual_incident]</li>
+    <li>objective->dark sciences after [entity_incident]</li>
+    <li>ritual_incident->[ANYPAWN_pronoun] observed [targetHuman] appear out of thin air</li>
+    <li>targetHuman->[anAuthorDesc] woman</li>
+    <li>targetHuman->[anAuthorDesc] man</li>
+    <li>ritual_incident->it rained blood for three days and drove [ANYPAWN_possessive] friends mad</li>
+    <li>ritual_incident->[entity_incident]</li>
+    <li>entity_incident->[ANYPAWN_pronoun] lost [ANYPAWN_possessive] [BodyPart] in an attack by a [entity]</li>
+    <li>entity_incident->[ANYPAWN_pronoun] gazed upon a [entity]</li>
+    <li>specificHorrorStory->At one point, the author recounts dark rituals where victims were forced to mutilate themselves with broken glass.</li>
+    <li>specificHorrorStory->At one point, the protagonist stumbles upon a ritual where he witnesses bloody figures chanting eerie incantations while self-mutilating with shards of obsidian.</li>
+    <li>specificHorrorStory->The book includes many illustrations attempting to depict something it refers to as "the black ocean". This seems to be a metaphor for a psychic plane dominated by a horrifying but seductive psychic hyperintelligence.</li>
+    <li>specificHorrorStory->It repeatedly alludes to a multi-plane nature of reality - the idea that there are more dimensions than the ones we see, so an object or entity could be right beside you but outside your ability to perceive.</li>
+    <li>specificHorrorStory->It spends a long time attempting to describe a hyperintelligent entity called "Horax" that exists in an adjacent plane of reality.</li>
+    <li>specificHorrorStory->One section describes the mechanics of dark psychic influence, wherein an entity on another plane can unintentionally influence the thoughts of human beings by synchronizing them to its emotional resonance.</li>
+    <li>specificHorrorStory->One section describes different archotech hyperintelligences and the varying nature of their emotional and psychic emanations. Where some are regarded as neutral or even benevolent, others are entities of pure rage.</li>
+    <li>specificHorrorStory->[ANYPAWN_pronoun] describes the feeling of [ANYPAWN_possessive] mind being forcibly reconfigured by the dark psychic influence of a larger intelligence.</li>
+    <li>specificHorrorStory->In one section, the author attempts to commit suicide, but is found and saved by a kindly [PersonJob].</li>
+    <li>specificHorrorStory->The volume is adorned with disturbing illustrations portraying a grotesque, otherworldly entity whose formless, inky tendrils writhe across pages, invoking a sense of dread and fascination in equal measure.</li>
+    <li>specificHorrorStory->Throughout the narrative, the concept of parallel dimensions is recurrent, with the characters encountering entities that exist just beyond the veil of perception, coexisting in a reality that intersects with our own but remains hidden from sight.</li>
+    <li>specificHorrorStory->The book delves into a chilling exposition about "Horax," a machine hyperintelligence that shifted itself through a hidden dimension into a place called the Void.</li>
+    <li>specificHorrorStory->One chapter describes a theory wherein a distant hyperintelligence can psychically manipulate human cognition, reshaping a person's thoughts to align with its own mind-patterns.</li>
+    <li>specificHorrorStory->The protagonist recounts feeling [ANYPAWN_possessive] mind being forcibly rewired by an ominous psychic force emanating from nowhere.</li>
+    <li>entities->demons</li>
+    <li>entities->walking corpses</li>
+    <li>entities->pain-seeking monsters</li>
+    <li>entities->creatures made of meat and exposed bone</li>
+    <li>entities->walking corpses of [Animal]s</li>
+    <li>entities->man-like figures made of metal and blades</li>
+    <li>entities->floating mechanical spheres that emanate pain</li>
+    <li>entities->beautiful golden cubes that destroys minds</li>
+    <li>entities->beasts made of bloody flesh</li>
+    <li>entities->dark shapes that hide in plain sight</li>
+    <li>entities->hunters that steal souls</li>
+    <li>entity->demon</li>
+    <li>entity->walking corpse</li>
+    <li>entity->pain-seeking monster</li>
+    <li>entity->creature made of meat and exposed bone</li>
+    <li>entity->walking corpse of an [Animal]</li>
+    <li>entity->man-like figure made of metal and blades</li>
+    <li>entity->floating mechanical sphere that emanates pain</li>
+    <li>entity->beautiful golden cube that destroys minds</li>
+    <li>entity->beast made of bloody flesh</li>
+    <li>entity->shape that hides in plain sight</li>
+    <li>entity->hunter that steals souls</li>
+    <li>maybeAdjectiveEvil(p=2)-></li>
+    <li>maybeAdjectiveEvil->[adjectiveEvil] </li>
+    <li>adjectiveEvil->deadly</li>
+    <li>adjectiveEvil->ancient</li>
+    <li>adjectiveEvil->bloody</li>
+    <li>adjectiveEvil->twisted</li>
+    <li>adjectiveEvil->powerful</li>
+    <li>adjectiveEvil->nefarious</li>
+    <li>adjectiveEvil->spectral</li>
+    <li>adjectiveEvil->ethereal</li>
+    <li>adjectiveEvil->ominous</li>
+    <li>adjectiveEvil->arcane</li>
+    <li>adjectiveEvil->surreal</li>
+    <li>adjectiveEvil->uncanny</li>
+    <li>adjectiveEvil->phantom</li>
+    <li>adjectiveEvil->cryptic</li>
+    <li>adjectiveEvil->infernal</li>
+    <li>adjectiveEvil->aberrant</li>
+    <li>writingQualityAdjective(quality==0)->disjointed</li>
+    <li>writingQualityAdjective(quality==0)->incoherent</li>
+    <li>writingQualityAdjective(quality==0)->meaningless</li>
+    <li>writingQualityAdjective(quality==0)->appalling</li>
+    <li>writingQualityAdjective(quality==0)->puerile</li>
+    <li>writingQualityAdjective(quality==1)->feeble</li>
+    <li>writingQualityAdjective(quality==1)->roughly scribbled</li>
+    <li>writingQualityAdjective(quality==1)->tedious</li>
+    <li>writingQualityAdjective(quality==1)->inconsistent</li>
+    <li>writingQualityAdjective(quality==1)->rambling</li>
+    <li>writingQualityAdjective(quality==2)->jumbled</li>
+    <li>writingQualityAdjective(quality==2)->uninspired</li>
+    <li>writingQualityAdjective(quality==2)->mediocre</li>
+    <li>writingQualityAdjective(quality==2)->unremarkable</li>
+    <li>writingQualityAdjective(quality==2)->vanilla</li>
+    <li>writingQualityAdjective(quality==2)->passable</li>
+    <li>writingQualityAdjective(quality==3)->humdrum</li>
+    <li>writingQualityAdjective(quality==3)->well-written</li>
+    <li>writingQualityAdjective(quality==3)->well-organized</li>
+    <li>writingQualityAdjective(quality==3)->thoughtful</li>
+    <li>writingQualityAdjective(quality==3)->readable</li>
+    <li>writingQualityAdjective(quality==3)->unexceptional</li>
+    <li>writingQualityAdjective(quality==4)->amusing</li>
+    <li>writingQualityAdjective(quality==4)->smooth</li>
+    <li>writingQualityAdjective(quality==4)->emotionally expressive</li>
+    <li>writingQualityAdjective(quality==4)->precisely structured</li>
+    <li>writingQualityAdjective(quality==4)->persuasive</li>
+    <li>writingQualityAdjective(quality==4)->respectable</li>
+    <li>writingQualityAdjective(quality==5)->solid</li>
+    <li>writingQualityAdjective(quality==5)->accomplished</li>
+    <li>writingQualityAdjective(quality==5)->keenly perceptive</li>
+    <li>writingQualityAdjective(quality==5)->sterling</li>
+    <li>writingQualityAdjective(quality==5)->first-class</li>
+    <li>writingQualityAdjective(quality==5)->inspired</li>
+    <li>writingQualityAdjective(quality==6)->clever</li>
+    <li>writingQualityAdjective(quality==6)->terrifyingly insightful</li>
+    <li>writingQualityAdjective(quality==6)->peerless</li>
+    <li>writingQualityAdjective(quality==6)->first-class</li>
+    <li>writingQualityAdjective(quality==6)->masterful</li>
+    <li>writingQualityAdjective(quality==6)->exquisite</li>
+    <li>writingQualitySentence(quality[greater_than]4)->The book is [excellentDesc]</li>
+    <li>writingQualitySentence(quality[less_than]5,quality[greater_than]1)->The book is [decentDesc]</li>
+    <li>writingQualitySentence(quality[less_than]2)->The book is [awfulDesc]</li>
+    <li>awfulDesc->illegible</li>
+    <li>awfulDesc->scrawled in a shaky hand</li>
+    <li>awfulDesc->stained with dried liquor</li>
+    <li>awfulDesc->nearly incoherent</li>
+    <li>awfulDesc->repetitive and many sections lack detail</li>
+    <li>awfulDesc->faded beyond legibility in many parts</li>
+    <li>awfulDesc->missing many pages</li>
+    <li>awfulDesc->totally disorganized and skips topics constantly</li>
+    <li>awfulDesc->written in a lost language</li>
+    <li>awfulDesc->full of incomprehensible jargon</li>
+    <li>awfulDesc->childlike</li>
+    <li>awfulDesc->mingling reality with fantasy willy-nilly</li>
+    <li>awfulDesc->reads like automatic writing</li>
+    <li>awfulDesc->saturated with ichor and blood</li>
+    <li>awfulDesc->mainly a romance about two [entities]</li>
+    <li>decentDesc->solid but would have benefitted from editing</li>
+    <li>decentDesc->insightful during some parts, but other sections are unnecessary</li>
+    <li>decentDesc->perceptive, but only from a twisted point of view</li>
+    <li>decentDesc->high on detail but lacking in useful interpretation</li>
+    <li>decentDesc->missing some pages</li>
+    <li>decentDesc->useful, but often too concerned with the author's own personal interests</li>
+    <li>decentDesc->full of useful information, despite the author's distortions and biases</li>
+    <li>decentDesc->workmanlike</li>
+    <li>decentDesc->pleasurable if not all that useful</li>
+    <li>decentDesc->full of intriguing ideas but a chore to get through</li>
+    <li>decentDesc->written by a first-rate intellect with a second-rate temperament</li>
+    <li>decentDesc->decent, if thoroughly corrupted</li>
+    <li>decentDesc->terrifying in content, tedious in execution</li>
+    <li>excellentDesc->the apogee of literature</li>
+    <li>excellentDesc->deeply insightful</li>
+    <li>excellentDesc->remarkably well-crafted</li>
+    <li>excellentDesc->well-organized and professional in its structure</li>
+    <li>excellentDesc->almost poetic in many areas</li>
+    <li>excellentDesc->frighteningly descriptive - many sections are almost poetic in their style</li>
+    <li>excellentDesc->full of scintillating ideas that explode in the mind</li>
+  -->
+  <Description_Tome.rulePack.rulesStrings>
+    <li>desc->[inThisBook], [author] [experiencesWithMonsters]. [specificHorrorStory] [writingQualitySentence].</li>
+    <li>inThisBook->Trong [bookTypeSingle] [writingQualityAdjective] này</li>
+    <li>inThisBook->Trong những [bookTypePlural] [writingQualityAdjective] này</li>
+    <li>bookTypeSingle->quyển hồi ký</li>
+    <li>bookTypeSingle->niên giám</li>
+    <li>bookTypeSingle->bài phân tích</li>
+    <li>bookTypeSingle->bài viết</li>
+    <li>bookTypeSingle->cuốn sách</li>
+    <li>bookTypeSingle->bài bình luận</li>
+    <li>bookTypeSingle->tác phẩm</li>
+    <li>bookTypeSingle->bản đúc kết</li>
+    <li>bookTypeSingle->bài phê bình</li>
+    <li>bookTypeSingle->đối thoại ma quỷ</li>
+    <li>bookTypeSingle->luận khảo</li>
+    <li>bookTypeSingle->luận văn</li>
+    <li>bookTypeSingle->bài xã luận</li>
+    <li>bookTypeSingle->bài tiểu luận</li>
+    <li>bookTypeSingle->bài vạch trần</li>
+    <li>bookTypeSingle->báo cáo phát hiện</li>
+    <li>bookTypeSingle->cuốn ma thư</li>
+    <li>bookTypeSingle->bài khảo cứu</li>
+    <li>bookTypeSingle->hồ sơ điều tra</li>
+    <li>bookTypeSingle->bản tuyên ngôn</li>
+    <li>bookTypeSingle->bản thảo chép tay</li>
+    <li>bookTypeSingle->đại tác phẩm</li>
+    <li>bookTypeSingle->bài nghiên cứu</li>
+    <li>bookTypeSingle->bài ký sự</li>
+    <li>bookTypeSingle->công trình nghiên cứu</li>
+    <li>bookTypeSingle->bản ghi chép</li>
+    <li>bookTypeSingle->bản báo cáo</li>
+    <li>bookTypeSingle->bài đánh giá</li>
+    <li>bookTypeSingle->báo cáo khảo sát</li>
+    <li>bookTypeSingle->bản di chúc</li>
+    <li>bookTypeSingle->lời chứng thuật</li>
+    <li>bookTypeSingle->tài liệu</li>
+    <li>bookTypeSingle->luận án</li>
+    <li>bookTypeSingle->tập luận thuyết</li>
+    <li>bookTypeSingle->chuyên luận</li>
+    <li>bookTypeSingle->bản chuyên khảo</li>
+    <li>bookTypeSingle->tập sách</li>
+    <li>bookTypeSingle->tạo tác</li>
+    <li>bookTypePlural->trang viết</li>
+    <li>bookTypePlural->bộ biên niên sử</li>
+    <li>bookTypePlural->khúc ai ca</li>
+    <li>bookTypePlural->quyển sử ký</li>
+    <li>bookTypePlural->trang khải huyền</li>
+    <li>author(p=3)->tác giả</li>
+    <li>author(p=3)->một [PersonJob] [anAuthorDesc]</li>
+    <li>author->một nhà nghiên cứu [anAuthorDesc]</li>
+    <li>author->một nhà ngoại cảm [anAuthorDesc]</li>
+    <li>author->một thuật sĩ huyền học [anAuthorDesc]</li>
+    <li>author->một tín đồ cuồng tín [anAuthorDesc]</li>
+    <li>author->một thành viên giáo phái [anAuthorDesc]</li>
+    <li>author->một kẻ đào thoát khỏi giáo phái [anAuthorDesc]</li>
+    <li>author->một tay buôn đồ cổ [anAuthorDesc]</li>
+    <li>author->một người đào mộ [anAuthorDesc]</li>
+    <li>author->một nhà nghiên cứu Hư Không [anAuthorDesc]</li>
+    <li>author->một kẻ lang thang [anAuthorDesc]</li>
+    <li>author->một người theo thuyết hoài nghi [anAuthorDesc]</li>
+    <li>author->một học giả [anAuthorDesc]</li>
+    <li>author->một thợ săn [anAuthorDesc]</li>
+    <li>author->một điều tra viên [anAuthorDesc]</li>
+    <li>author->một bậc trưởng lão [anAuthorDesc]</li>
+    <li>author->một tín đồ sùng đạo [anAuthorDesc]</li>
+    <li>author->một sứ giả điềm báo [anAuthorDesc]</li>
+    <li>author->một người thừa kế [anAuthorDesc]</li>
+    <li>author->một quý tộc [anAuthorDesc]</li>
+    <li>author->một dịch giả [anAuthorDesc]</li>
+    <li>author->một tu sĩ [anAuthorDesc]</li>
+    <li>author->một kẻ song trùng [anAuthorDesc]</li>
+    <li>author->một văn sĩ [anAuthorDesc]</li>
+    <li>author->một mật vụ [anAuthorDesc]</li>
+    <li>author->một người anh hùng [anAuthorDesc]</li>
+    <li>author->một tác giả [anAuthorDesc]</li>
+    <li>anAuthorDesc(p=2)->vô danh</li>
+    <li>anAuthorDesc->trẻ tuổi</li>
+    <li>anAuthorDesc->già nua</li>
+    <li>anAuthorDesc->hoảng loạn kinh hãi</li>
+    <li>anAuthorDesc->u sầu</li>
+    <li>anAuthorDesc->cao niên</li>
+    <li>anAuthorDesc->thông thái</li>
+    <li>anAuthorDesc->cố chấp bướng bỉnh</li>
+    <li>anAuthorDesc->khờ dại</li>
+    <li>anAuthorDesc->ngây thơ</li>
+    <li>anAuthorDesc->bất ổn tâm thần</li>
+    <li>anAuthorDesc->ma mị kỳ quái</li>
+    <li>anAuthorDesc->ngông cuồng</li>
+    <li>anAuthorDesc->mẫu mực cổ điển</li>
+    <li>anAuthorDesc->tẻ nhạt</li>
+    <li>anAuthorDesc->điên loạn</li>
+    <li>anAuthorDesc->vô đạo đức</li>
+    <li>anAuthorDesc->có lương tri</li>
+    <li>anAuthorDesc->bất cần luân lý</li>
+    <li>anAuthorDesc->ẩn mình trong bóng tối</li>
+    <li>tellsAStoryOf->kể lại</li>
+    <li>tellsAStoryOf->tiết lộ</li>
+    <li>tellsAStoryOf->bàn luận về</li>
+    <li>tellsAStoryOf->mô tả</li>
+    <li>tellsAStoryOf->tường thuật chi tiết</li>
+    <li>tellsAStoryOf->diễn giải sâu về</li>
+    <li>tellsAStoryOf->đi sâu vào chi tiết</li>
+    <li>tellsAStoryOf->thuật lại</li>
+    <li>tellsAStoryOf->kể tường tận</li>
+    <li>tellsAStoryOf->báo cáo về</li>
+    <li>tellsAStoryOf->ghi chép lại</li>
+    <li>tellsAStoryOf->khắc họa</li>
+    <li>tellsAStoryOf->hé lộ</li>
+    <li>experiencesWithMonsters->[tellsAStoryOf] những trải nghiệm mà [ANYPAWN_pronoun] từng chạm trán với [entities]</li>
+    <li>experiencesWithMonsters->[tellsAStoryOf] chuyến thám hiểm một giáo phái bí mật đặt căn cứ bên dưới một [TerrainFeature] hẻo lánh</li>
+    <li>experiencesWithMonsters->[tellsAStoryOf] cuộc săn lùng một khối lập phương vàng đầy bí ẩn</li>
+    <li>experiencesWithMonsters->[tellsAStoryOf] những buổi thiền định sâu thẳm dưới sự dẫn dắt của một kẻ hầu cận cấp cao thuộc giáo phái tôn thờ Siêu Trí Tuệ Archotech</li>
+    <li>experiencesWithMonsters->[tellsAStoryOf] bi kịch sụp đổ cuộc đời [ANYPAWN_possessive] dưới ảnh hưởng tâm linh từ một thứ mang tên Horax</li>
+    <li>experiencesWithMonsters->[tellsAStoryOf] một khu khai quật khảo cổ hẻo lánh nơi từng nhà nghiên cứu lần lượt phát điên dữ dội</li>
+    <li>experiencesWithMonsters->[tellsAStoryOf] một bộ lạc bằng cách nào đó đã biến chất để phụng sự vị tà thần của một giáo phái khoái lạc đẫm máu</li>
+    <li>experiencesWithMonsters->cố gắng mô tả một bộ lạc có tập tục rạch da hành xác dưới ánh lửa bằng những lưỡi dao gỉ sét</li>
+    <li>experiencesWithMonsters->[tellsAStoryOf] một người thầy có cô học trò bỗng thốt ra những chân lý ghê rợn mà cô không thể nào biết được</li>
+    <li>experiencesWithMonsters->[tellsAStoryOf] một nhà khoa học tìm cách dùng công nghệ cổ đại của Siêu Trí Tuệ Archotech để hồi sinh người vợ đã khuất của mình</li>
+    <li>experiencesWithMonsters->[tellsAStoryOf] một đoàn thám hiểm người ngoài vùng đã sống sót qua những trận mưa máu và bầu trời đen đặc như mực trực chờ nghiền ép họ</li>
+    <li>experiencesWithMonsters->[tellsAStoryOf] một nhóm người đi điều tra một hố sâu cổ đại dưới lòng đất lúc nhúc những sinh vật thịt thà gớm ghiếc</li>
+    <li>experiencesWithMonsters->[tellsAStoryOf] nỗ lực của một pháp sư bộ lạc nhằm chấm dứt những đợt tập kích hằng đêm vào ngôi làng do lũ xác [Animal] biết đi gây ra</li>
+    <li>experiencesWithMonsters->[tellsAStoryOf] truyền thuyết bộ lạc về một cổ thần thịnh nộ có sức ảnh hưởng chạm tới mọi người, cùng những anh hùng đã phong ấn nó vào một ngục đá tí hon</li>
+    <li>experiencesWithMonsters->[tellsAStoryOf] những thí nghiệm tàn bạo [ANYPAWN_possessive] lên một [entity] bị giam cầm</li>
+    <li>experiencesWithMonsters->[tellsAStoryOf] những ảo giác lặp đi lặp lại [ANYPAWN_possessive], trong đó [vision]</li>
+    <li>vision->những bóng đen vươn tay vào tâm trí [ANYPAWN_possessive] rồi đánh cắp ký ức [ANYPAWN_possessive]</li>
+    <li>vision->[ANYPAWN_pronoun] bị chính [ANYPAWN_objective] truy đuổi và không tài nào trốn thoát dù [ANYPAWN_pronoun] có chạy xa đến đâu</li>
+    <li>vision->[ANYPAWN_pronoun] bị một [entity] xé xác</li>
+    <li>experiencesWithMonsters->[tellsAStoryOf] [findings] [ANYPAWN_possessive] về [objective]</li>
+    <li>findings->những trải nghiệm</li>
+    <li>findings->quá trình nghiên cứu</li>
+    <li>objective->những nghi lễ [maybeAdjectiveEvil]bắt nguồn từ một sự cố khi [ritual_incident]</li>
+    <li>objective->các môn khoa học hắc ám sau khi [entity_incident]</li>
+    <li>ritual_incident->[ANYPAWN_pronoun] tận mắt chứng kiến [targetHuman] bỗng dưng hiện ra giữa không trung</li>
+    <li>targetHuman->một người phụ nữ [anAuthorDesc]</li>
+    <li>targetHuman->một người đàn ông [anAuthorDesc]</li>
+    <li>ritual_incident->trời đổ mưa máu suốt ba ngày liền khiến bạn bè [ANYPAWN_possessive] phát điên hết thảy</li>
+    <li>ritual_incident->[entity_incident]</li>
+    <li>entity_incident->[ANYPAWN_pronoun] mất đi [BodyPart] [ANYPAWN_possessive] trong một cuộc tấn công của một [entity]</li>
+    <li>entity_incident->[ANYPAWN_pronoun] vô tình nhìn thẳng vào một [entity]</li>
+    <li>specificHorrorStory->Ở một đoạn, tác giả thuật lại những nghi lễ hắc ám nơi các nạn nhân bị ép tự cắt xẻ thân thể bằng mảnh kính vỡ.</li>
+    <li>specificHorrorStory->Có lúc, nhân vật chính tình cờ bắt gặp một nghi lễ nơi những bóng người đẫm máu tụng niệm những câu chú rợn người trong lúc tự rạch da thịt bằng mảnh đá vỏ chai.</li>
+    <li>specificHorrorStory->Cuốn sách kèm theo nhiều hình minh họa cố gắng khắc họa một thứ gọi là "đại dương đen". Đây dường như là ẩn dụ cho một chiều không gian tâm linh bị thống trị bởi một siêu trí tuệ tâm linh đáng sợ nhưng đầy mê hoặc.</li>
+    <li>specificHorrorStory->Sách liên tục ám chỉ bản chất đa tầng của thực tại — ý tưởng rằng tồn tại nhiều chiều không gian hơn những gì mắt ta thấy, nên một vật thể hay thực thể có thể đang đứng sát ngay bên cạnh bạn nhưng nằm ngoài khả năng tri giác.</li>
+    <li>specificHorrorStory->Nó dành hẳn một phần dài cố gắng mô tả một thực thể siêu trí tuệ mang tên "Horax" đang tồn tại ở một bình diện thực tại liền kề.</li>
+    <li>specificHorrorStory->Một chương mô tả cơ chế vận hành của ảnh hưởng tâm linh hắc ám, theo đó một thực thể ở bình diện khác có thể vô tình tác động tới suy nghĩ con người bằng cách đồng bộ hóa họ với tần số cộng hưởng cảm xúc của nó.</li>
+    <li>specificHorrorStory->Một phần khác phân tích nhiều Siêu Trí Tuệ Archotech khác nhau cùng bản chất biến thiên trong bức xạ cảm xúc và tâm linh của chúng. Trong khi vài thực thể được xem là trung lập hay thậm chí nhân từ, số khác lại là hiện thân thuần túy của cơn thịnh nộ.</li>
+    <li>specificHorrorStory->[ANYPAWN_pronoun] miêu tả cảm giác tâm trí [ANYPAWN_possessive] bị ảnh hưởng tâm linh hắc ám từ một trí tuệ khổng lồ hơn cưỡng ép tái cấu trúc.</li>
+    <li>specificHorrorStory->Ở một chương khác, tác giả định tự sát nhưng được một [PersonJob] tốt bụng phát hiện và cứu sống.</li>
+    <li>specificHorrorStory->Tập sách được trang trí bằng những hình vẽ gây bất an khắc họa một thực thể dị dạng ngoài cõi trần với những xúc tu vô hình đen kịt quằn quại khắp trang giấy, khơi gợi vừa nỗi kinh hoàng lẫn sự mê đắm ngang nhau.</li>
+    <li>specificHorrorStory->Xuyên suốt câu chuyện, khái niệm về các chiều không gian song song xuất hiện liên tục, khi các nhân vật chạm trán những thực thể tồn tại ngay sau tấm màn che của nhận thức, cùng hiện hữu trong một thực tại giao cắt với thế giới chúng ta nhưng vẫn ẩn khỏi tầm mắt.</li>
+    <li>specificHorrorStory->Cuốn sách đi sâu vào bản tường trình rợn tóc gáy về "Horax", một siêu trí tuệ máy móc đã tự dịch chuyển qua một chiều không gian ẩn giấu để tiến vào nơi gọi là Hư Không.</li>
+    <li>specificHorrorStory->Một chương sách trình bày giả thuyết rằng một siêu trí tuệ ở phương xa có thể thao túng nhận thức con người bằng sức mạnh tâm linh, uốn nắn tư duy của một cá nhân sao cho đồng nhất với khuôn mẫu tâm trí của nó.</li>
+    <li>specificHorrorStory->Nhân vật chính kể lại cảm giác tâm trí [ANYPAWN_possessive] bị một nguồn lực tâm linh đầy điềm gở phát ra từ chốn vô định cưỡng ép đấu nối lại.</li>
+    <li>entities->lũ ác quỷ</li>
+    <li>entities->những xác chết biết đi</li>
+    <li>entities->những con quái vật chuyên đi tìm nỗi đau</li>
+    <li>entities->những sinh vật kết thành từ thịt sống và xương lộ thiên</li>
+    <li>entities->xác chết biết đi của lũ [Animal]</li>
+    <li>entities->những hình nhân cấu thành từ kim loại và lưỡi dao</li>
+    <li>entities->những quả cầu cơ khí lơ lửng phát tán nỗi đau đớn</li>
+    <li>entities->những khối lập phương vàng tuyệt đẹp nhưng hủy hoại tâm trí</li>
+    <li>entities->bầy quái thú cấu thành từ thịt sống đẫm máu</li>
+    <li>entities->những bóng đen ẩn mình ngay giữa thanh thiên bạch nhật</li>
+    <li>entities->những kẻ đi săn chuyên đánh cắp linh hồn</li>
+    <li>entity->ác quỷ</li>
+    <li>entity->xác chết biết đi</li>
+    <li>entity->con quái vật chuyên đi tìm nỗi đau</li>
+    <li>entity->sinh vật kết thành từ thịt sống và xương lộ thiên</li>
+    <li>entity->xác chết biết đi của một con [Animal]</li>
+    <li>entity->hình nhân cấu thành từ kim loại và lưỡi dao</li>
+    <li>entity->quả cầu cơ khí lơ lửng phát tán nỗi đau đớn</li>
+    <li>entity->khối lập phương vàng tuyệt đẹp nhưng hủy hoại tâm trí</li>
+    <li>entity->quái thú cấu thành từ thịt sống đẫm máu</li>
+    <li>entity->bóng đen ẩn mình ngay giữa thanh thiên bạch nhật</li>
+    <li>entity->kẻ đi săn chuyên đánh cắp linh hồn</li>
+    <li>maybeAdjectiveEvil(p=2)-></li>
+    <li>maybeAdjectiveEvil->[adjectiveEvil] </li>
+    <li>adjectiveEvil->chết người</li>
+    <li>adjectiveEvil->cổ xưa</li>
+    <li>adjectiveEvil->đẫm máu</li>
+    <li>adjectiveEvil->méo mó</li>
+    <li>adjectiveEvil->hùng mạnh</li>
+    <li>adjectiveEvil->tàn độc</li>
+    <li>adjectiveEvil->ma quái</li>
+    <li>adjectiveEvil->siêu thực</li>
+    <li>adjectiveEvil->đầy điềm gở</li>
+    <li>adjectiveEvil->huyền bí</li>
+    <li>adjectiveEvil->kỳ ảo</li>
+    <li>adjectiveEvil->rờn rợn</li>
+    <li>adjectiveEvil->bóng ma</li>
+    <li>adjectiveEvil->khó hiểu</li>
+    <li>adjectiveEvil->địa ngục</li>
+    <li>adjectiveEvil->lệch lạc dị thường</li>
+    <li>writingQualityAdjective(quality==0)->rời rạc</li>
+    <li>writingQualityAdjective(quality==0)->lộn xộn vô nghĩa</li>
+    <li>writingQualityAdjective(quality==0)->vô nghĩa lý</li>
+    <li>writingQualityAdjective(quality==0)->thảm họa</li>
+    <li>writingQualityAdjective(quality==0)->non nớt ngô nghê</li>
+    <li>writingQualityAdjective(quality==1)->yếu ớt</li>
+    <li>writingQualityAdjective(quality==1)->viết nguệch ngoạc cẩu thả</li>
+    <li>writingQualityAdjective(quality==1)->tẻ nhạt dài dòng</li>
+    <li>writingQualityAdjective(quality==1)->thiếu nhất quán</li>
+    <li>writingQualityAdjective(quality==1)->lảm nhảm lan man</li>
+    <li>writingQualityAdjective(quality==2)->lộn xộn</li>
+    <li>writingQualityAdjective(quality==2)->thiếu cảm hứng</li>
+    <li>writingQualityAdjective(quality==2)->xoàng xĩnh</li>
+    <li>writingQualityAdjective(quality==2)->tầm thường</li>
+    <li>writingQualityAdjective(quality==2)->nhạt nhẽo</li>
+    <li>writingQualityAdjective(quality==2)->tạm chấp nhận được</li>
+    <li>writingQualityAdjective(quality==3)->đều đều bình thường</li>
+    <li>writingQualityAdjective(quality==3)->trau chuốt</li>
+    <li>writingQualityAdjective(quality==3)->có bố cục mạch lạc</li>
+    <li>writingQualityAdjective(quality==3)->sâu sắc thấu đáo</li>
+    <li>writingQualityAdjective(quality==3)->dễ đọc</li>
+    <li>writingQualityAdjective(quality==3)->không có gì nổi bật</li>
+    <li>writingQualityAdjective(quality==4)->thú vị hóm hỉnh</li>
+    <li>writingQualityAdjective(quality==4)->mượt mà</li>
+    <li>writingQualityAdjective(quality==4)->giàu sức biểu cảm</li>
+    <li>writingQualityAdjective(quality==4)->có kết cấu chuẩn xác</li>
+    <li>writingQualityAdjective(quality==4)->đầy sức thuyết phục</li>
+    <li>writingQualityAdjective(quality==4)->đáng nể</li>
+    <li>writingQualityAdjective(quality==5)->vững chắc sắc sảo</li>
+    <li>writingQualityAdjective(quality==5)->già dặn điêu luyện</li>
+    <li>writingQualityAdjective(quality==5)->sắc bén tinh tế</li>
+    <li>writingQualityAdjective(quality==5)->xuất sắc</li>
+    <li>writingQualityAdjective(quality==5)->hạng nhất</li>
+    <li>writingQualityAdjective(quality==5)->tràn đầy cảm hứng</li>
+    <li>writingQualityAdjective(quality==6)->tài tình khéo léo</li>
+    <li>writingQualityAdjective(quality==6)->sắc sảo đến rợn người</li>
+    <li>writingQualityAdjective(quality==6)->vô song</li>
+    <li>writingQualityAdjective(quality==6)->kiệt xuất thượng hạng</li>
+    <li>writingQualityAdjective(quality==6)->bậc thầy</li>
+    <li>writingQualityAdjective(quality==6)->tinh xảo tuyệt luân</li>
+    <li>writingQualitySentence(quality[greater_than]4)->Cuốn sách [excellentDesc]</li>
+    <li>writingQualitySentence(quality[less_than]5,quality[greater_than]1)->Cuốn sách [decentDesc]</li>
+    <li>writingQualitySentence(quality[less_than]2)->Cuốn sách [awfulDesc]</li>
+    <li>awfulDesc->khó đọc đến mức không nhận nổi mặt chữ</li>
+    <li>awfulDesc->bị viết nguệch ngoạc bằng nét chữ run rẩy</li>
+    <li>awfulDesc->lốm đốm vết rượu khô két lại</li>
+    <li>awfulDesc->gần như mất hết mạch lạc</li>
+    <li>awfulDesc->lặp đi lặp lại và nhiều phần thiếu hẳn chi tiết</li>
+    <li>awfulDesc->phai mờ nhiều chỗ đến mức chẳng thể đọc nổi</li>
+    <li>awfulDesc->bị mất nhiều trang</li>
+    <li>awfulDesc->hoàn toàn vô tổ chức và nhảy cóc chủ đề liên tục</li>
+    <li>awfulDesc->được viết bằng một thứ cổ ngữ đã thất truyền</li>
+    <li>awfulDesc->chứa đầy thuật ngữ chuyên môn khó hiểu</li>
+    <li>awfulDesc->ngây ngô như trẻ con viết</li>
+    <li>awfulDesc->trộn lẫn thực tế với hoang tưởng hết sức tùy tiện</li>
+    <li>awfulDesc->đọc cứ như viết trong trạng thái vô thức</li>
+    <li>awfulDesc->thấm đẫm máu tươi và dịch thể kỳ dị</li>
+    <li>awfulDesc->chủ yếu là chuyện tình lãng mạn xoay quanh [entities]</li>
+    <li>decentDesc->chắc tay nhưng lẽ ra nên được biên tập kỹ hơn</li>
+    <li>decentDesc->có vài đoạn sâu sắc, nhưng những phần khác lại thừa thãi</li>
+    <li>decentDesc->sắc sảo, song lại nhìn nhận từ một góc độ méo mó</li>
+    <li>decentDesc->giàu chi tiết nhưng lại thiếu phân tích hữu ích</li>
+    <li>decentDesc->bị thiếu mất vài trang</li>
+    <li>decentDesc->hữu ích, nhưng thường sa đà quá nhiều vào sở thích cá nhân của tác giả</li>
+    <li>decentDesc->chứa đầy thông tin giá trị, bất chấp những bóp méo và thiên kiến của tác giả</li>
+    <li>decentDesc->đạt mức chỉn chu trung bình</li>
+    <li>decentDesc->khá thú vị khi đọc dẫu không mấy hữu dụng</li>
+    <li>decentDesc->đầy ắp ý tưởng lôi cuốn nhưng đọc qua lại thấy khá nặng nề</li>
+    <li>decentDesc->do một trí tuệ hạng nhất chắp bút nhưng lại mang tính khí hạng bét</li>
+    <li>decentDesc->khá ổn, dù nội dung đã bị vấy bẩn hoàn toàn</li>
+    <li>decentDesc->rợn người về mặt nội dung nhưng lại tẻ nhạt trong cách hành văn</li>
+    <li>excellentDesc->là đỉnh cao của văn chương</li>
+    <li>excellentDesc->thâm thúy sâu sắc đến kinh ngạc</li>
+    <li>excellentDesc->được trau chuốt khéo léo đáng kinh ngạc</li>
+    <li>excellentDesc->có bố cục chặt chẽ và chuyên nghiệp</li>
+    <li>excellentDesc->gần như mang âm hưởng thi ca ở nhiều đoạn</li>
+    <li>excellentDesc->miêu tả sống động đến rợn người — nhiều chương có văn phong gần như thơ</li>
+    <li>excellentDesc->chứa đầy những ý tưởng rực sáng bùng nổ trong tâm trí người đọc</li>
+  </Description_Tome.rulePack.rulesStrings>
+  
+</LanguageData>

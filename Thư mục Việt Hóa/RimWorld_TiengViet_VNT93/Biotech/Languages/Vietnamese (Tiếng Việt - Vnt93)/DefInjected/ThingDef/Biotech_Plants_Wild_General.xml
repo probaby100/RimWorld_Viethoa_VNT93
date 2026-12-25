@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+<!-- EN: chopped stump -->
+  <ChoppedStump_Polluted.label>gốc cây bị chặt</ChoppedStump_Polluted.label>
+  <!-- EN: A stump left behind after a polluted tree has been felled. The stump can be extracted but yields very little usable wood. Left outdoors, the stump will deteriorate in time. -->
+  <ChoppedStump_Polluted.description>Một gốc cây sót lại sau khi một cây bị ô nhiễm đã bị đốn hạ. Có thể nhổ bỏ gốc cây nhưng nó cho rất ít gỗ dùng được. Nếu để ngoài trời, gốc cây sẽ dần mục nát theo thời gian.</ChoppedStump_Polluted.description>
+
+  <!-- EN: gray grass -->
+  <Plant_GrayGrass.label>cỏ xám</Plant_GrayGrass.label>
+  <!-- EN: Gray grass refers to a variety of species of wild toxin-adapted grass. It grows anywhere there is minimally-fertile polluted ground and the climate isn't overwhelming hostile. -->
+  <Plant_GrayGrass.description>Cỏ xám là tên gọi chung của nhiều loài cỏ dại đã thích nghi với độc tố. Nó mọc ở bất kỳ đâu có nền đất bị ô nhiễm đạt độ màu mỡ tối thiểu và khí hậu không quá khắc nghiệt.</Plant_GrayGrass.description>
+
+  <!-- EN: pebble cactus -->
+  <Plant_PebbleCactus.label>xương rồng sỏi</Plant_PebbleCactus.label>
+  <!-- EN: A small cactus that resembles a cluster of pebbles. It can only grow on polluted terrain. It yields a meager amount of woody fiber when harvested. -->
+  <Plant_PebbleCactus.description>Một loài xương rồng nhỏ trông giống một cụm sỏi. Nó chỉ có thể mọc trên địa hình bị ô nhiễm. Khi thu hoạch, nó cho ra một lượng ít ỏi xơ gỗ.</Plant_PebbleCactus.description>
+
+  <!-- EN: rat palm tree -->
+  <Plant_RatPalm.label>cây cọ chuột</Plant_RatPalm.label>
+  <!-- EN: A tree similar to a palm tree with dense surface roots. It can only grow on polluted terrain. When harvested, it yields a meager amount of wood. -->
+  <Plant_RatPalm.description>Một loài cây giống cây cọ với chùm rễ mọc dày đặc trên mặt đất. Nó chỉ có thể mọc trên địa hình bị ô nhiễm. Khi thu hoạch, nó cho ra một lượng gỗ ít ỏi.</Plant_RatPalm.description>
+
+  <!-- EN: ripthorn -->
+  <Plant_Ripthorn.label>bụi gai xé</Plant_Ripthorn.label>
+  <!-- EN: A short toxin-adapted shrub that looks like a dense, tough tangle of thorny branches. Difficult to move through, it slows down anyone moving over it. It can only grow in polluted areas. -->
+  <Plant_Ripthorn.description>Một loài cây bụi thấp đã thích nghi với độc tố, trông như một đám cành đầy gai đan xen dày đặc và cứng cáp. Rất khó để đi xuyên qua, nó làm chậm bất kỳ ai di chuyển qua bên trên. Nó chỉ có thể mọc ở những khu vực bị ô nhiễm.</Plant_Ripthorn.description>
+
+  <!-- EN: gray pine tree -->
+  <Plant_TreeGrayPine.label>cây thông xám</Plant_TreeGrayPine.label>
+  <!-- EN: A small toxin-adapted tree with twisted branches. It can only grow on polluted terrain, and yields a meager amount of wood when harvested. -->
+  <Plant_TreeGrayPine.description>Một loài cây nhỏ đã thích nghi với độc tố với những cành cây xoắn vặn. Nó chỉ có thể mọc trên địa hình bị ô nhiễm và cho ra một lượng gỗ ít ỏi khi thu hoạch.</Plant_TreeGrayPine.description>
+
+  <!-- EN: witchwood tree -->
+  <Plant_Witchwood.label>cây gỗ phù thủy</Plant_Witchwood.label>
+  <!-- EN: A small toxin-adapted tree with a twisted trunk. It can only grow on polluted terrain. When harvested, it yields a meager amount of wood. -->
+  <Plant_Witchwood.description>Một loài cây nhỏ đã thích nghi với độc tố có thân cây xoắn vặn. Nó chỉ có thể mọc trên địa hình bị ô nhiễm. Khi thu hoạch, nó cho ra một lượng gỗ ít ỏi.</Plant_Witchwood.description>
+
+  <!-- EN: smashed stump -->
+  <SmashedStump_Polluted.label>gốc cây bị phá nát</SmashedStump_Polluted.label>
+  <!-- EN: The remnants of a polluted tree destroyed by damage. It's ugly. The stump can be extracted but yields very little usable wood. Left outdoors, the stump will deteriorate in time. -->
+  <SmashedStump_Polluted.description>Phần còn sót lại của một cây bị ô nhiễm đã bị phá hủy do sát thương. Nó trông rất xấu xí. Có thể nhổ bỏ gốc cây nhưng nó cho rất ít gỗ dùng được. Nếu để ngoài trời, gốc cây sẽ dần mục nát theo thời gian.</SmashedStump_Polluted.description>
+  
+</LanguageData>

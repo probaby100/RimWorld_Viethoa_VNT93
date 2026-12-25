@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+<!-- EN: bulk goods trader -->
+  <Orbital_BulkGoods.label>thương nhân hàng thông dụng</Orbital_BulkGoods.label>
+
+  <!-- EN: combat supplier -->
+  <Orbital_CombatSupplier.label>thương nhân trang bị chiến đấu</Orbital_CombatSupplier.label>
+
+  <!-- EN: exotic goods trader -->
+  <Orbital_Exotic.label>thương nhân hàng quý hiếm</Orbital_Exotic.label>
+
+  <!-- EN: slave ship -->
+  <Orbital_PirateMerchant.label>tàu buôn nô lệ</Orbital_PirateMerchant.label>
+  
+</LanguageData>

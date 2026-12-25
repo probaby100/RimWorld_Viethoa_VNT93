@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+<!-- EN: abhorrent -->
+  <KillingInnocentAnimals_Abhorrent.label>ghê tởm</KillingInnocentAnimals_Abhorrent.label>
+  <!-- EN: To kill an innocent animal is a horrifically inhuman act. Innocent animals are those who are not attacking, or who were only driven to attack by human provocation. -->
+  <KillingInnocentAnimals_Abhorrent.description>Giết hại một con vật vô tội là hành động vô nhân đạo một cách khủng khiếp. Động vật vô tội là những con không tấn công, hoặc chỉ bị ép phải tấn công do sự khiêu khích của con người.</KillingInnocentAnimals_Abhorrent.description>
+  <!-- EN: Kill innocent animal -->
+  <KillingInnocentAnimals_Abhorrent.comps.2.description>Giết động vật vô tội</KillingInnocentAnimals_Abhorrent.comps.2.description>
+
+  <!-- EN: disapproved -->
+  <KillingInnocentAnimals_Disapproved.label>không tán thành</KillingInnocentAnimals_Disapproved.label>
+  <!-- EN: To kill an innocent animal is an ugly act. Innocent animals are those who are not attacking, or who were only driven to attack by human provocation. -->
+  <KillingInnocentAnimals_Disapproved.description>Giết hại một con vật vô tội là hành động xấu xa. Động vật vô tội là những con không tấn công, hoặc chỉ bị ép phải tấn công do sự khiêu khích của con người.</KillingInnocentAnimals_Disapproved.description>
+  <!-- EN: Killed innocent animal -->
+  <KillingInnocentAnimals_Disapproved.comps.0.description>Đã giết động vật vô tội</KillingInnocentAnimals_Disapproved.comps.0.description>
+  <!-- EN: Someone killed an innocent animal -->
+  <KillingInnocentAnimals_Disapproved.comps.2.description>Có người đã giết một con vật vô tội</KillingInnocentAnimals_Disapproved.comps.2.description>
+
+  <!-- EN: horrible -->
+  <KillingInnocentAnimals_Horrible.label>kinh khủng</KillingInnocentAnimals_Horrible.label>
+  <!-- EN: To kill an innocent animal is a horrible act. Innocent animals are those who are not attacking, or who were only driven to attack by human provocation. -->
+  <KillingInnocentAnimals_Horrible.description>Giết hại một con vật vô tội là hành động kinh khủng. Động vật vô tội là những con không tấn công, hoặc chỉ bị ép phải tấn công do sự khiêu khích của con người.</KillingInnocentAnimals_Horrible.description>
+  <!-- EN: Killed innocent animal -->
+  <KillingInnocentAnimals_Horrible.comps.0.description>Đã giết động vật vô tội</KillingInnocentAnimals_Horrible.comps.0.description>
+  <!-- EN: Someone killed an innocent animal -->
+  <KillingInnocentAnimals_Horrible.comps.2.description>Có người đã giết một con vật vô tội</KillingInnocentAnimals_Horrible.comps.2.description>
+  
+</LanguageData>

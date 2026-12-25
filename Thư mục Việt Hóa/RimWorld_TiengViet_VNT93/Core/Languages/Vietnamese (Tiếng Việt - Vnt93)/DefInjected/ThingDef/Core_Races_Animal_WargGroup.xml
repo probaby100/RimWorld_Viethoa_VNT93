@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+<!-- EN: warg -->
+  <Warg.label>sói Warg</Warg.label>
+  <!-- EN: Heavily-muscled wolf-like creatures with vicious unnatural claws and an absurdly powerful bite. They will only eat meat or corpses. If disturbed in the wild, they are very likely to attack.\n\nScientists say wargs are the descendants of weaponized military animals created for population suppression. The superstitious see them as the tools of an angry god. -->
+  <Warg.description>Những sinh vật giống sói cơ bắp cuồn cuộn với bộ vuốt quái dị tàn bạo và cú cắn mạnh mẽ đến phi lý. Chúng chỉ ăn thịt hoặc xác chết. Nếu bị quấy rầy ngoài tự nhiên, chúng rất dễ lao vào tấn công.\n\nCác nhà khoa học cho rằng sói Warg là hậu duệ của loài thú quân sự được vũ khí hóa nhằm đàn áp dân số. Những kẻ mê tín lại coi chúng là công cụ của một vị thần đang thịnh nộ.</Warg.description>
+  <!-- EN: left claw -->
+  <Warg.tools.left_claw.label>vuốt trái</Warg.tools.left_claw.label>
+  <!-- EN: claw -->
+  <Warg.tools.left_claw.labelNoLocation>vuốt</Warg.tools.left_claw.labelNoLocation>
+  <!-- EN: right claw -->
+  <Warg.tools.right_claw.label>vuốt phải</Warg.tools.right_claw.label>
+  <!-- EN: claw -->
+  <Warg.tools.right_claw.labelNoLocation>vuốt</Warg.tools.right_claw.labelNoLocation>
+  <!-- EN: razorfangs -->
+  <Warg.tools.razorfangs.label>nanh sắc</Warg.tools.razorfangs.label>
+  <!-- EN: head -->
+  <Warg.tools.head.label>đầu</Warg.tools.head.label>
+  
+</LanguageData>

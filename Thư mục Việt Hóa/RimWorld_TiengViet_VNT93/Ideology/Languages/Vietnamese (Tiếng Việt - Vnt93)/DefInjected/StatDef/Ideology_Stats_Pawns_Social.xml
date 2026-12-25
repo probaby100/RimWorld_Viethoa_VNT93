@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+<!-- EN: animal products price improvement -->
+  <AnimalProductsSellImprovement.label>cải thiện giá sản phẩm động vật</AnimalProductsSellImprovement.label>
+  <!-- EN: When this person sells meat, leather, or wool, prices are improved by this percentage. -->
+  <AnimalProductsSellImprovement.description>Khi người này bán thịt, da hoặc lông thú, giá bán sẽ được cải thiện thêm theo tỉ lệ phần trăm này.</AnimalProductsSellImprovement.description>
+  
+  <!-- EN: slave suppression fall rate -->
+  <SlaveSuppressionFallRate.label>tốc độ giảm mức đàn áp nô lệ</SlaveSuppressionFallRate.label>
+  <!-- EN: The rate at which slave suppression falls. -->
+  <SlaveSuppressionFallRate.description>Tốc độ suy giảm mức đàn áp nô lệ.</SlaveSuppressionFallRate.description>
+  <!-- EN: {0} per day -->
+  <SlaveSuppressionFallRate.formatString>{0} mỗi ngày</SlaveSuppressionFallRate.formatString>
+  <!-- EN: {0} per day -->
+  <SlaveSuppressionFallRate.formatStringUnfinalized>{0} mỗi ngày</SlaveSuppressionFallRate.formatStringUnfinalized>
+  
+</LanguageData>

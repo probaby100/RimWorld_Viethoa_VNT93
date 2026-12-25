@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+<!-- EN: mechanitor -->
+  <Mechanitor.label>người điều khiển robot cơ giới</Mechanitor.label>
+  
+  <!-- EN: mechanitor -->
+  <Mechanitor_Basic.label>người điều khiển robot cơ giới</Mechanitor_Basic.label>
+  
+  <!-- EN: sanguophage -->
+  <Sanguophage.label>huyết tộc Sanguophage</Sanguophage.label>
+  
+  <!-- EN: sanguophage -->
+  <Sanguophage_Player.label>huyết tộc Sanguophage</Sanguophage_Player.label>
+  
+  <!-- EN: thrall -->
+  <SanguophageThrall.label>kẻ hầu cận</SanguophageThrall.label>
+  
+  <!-- EN: villager -->
+  <Tribal_Child.label>dân làng</Tribal_Child.label>
+  
+  <!-- EN: villager -->
+  <Villager_Child.label>dân làng</Villager_Child.label>
+  
+</LanguageData>

@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+<!-- EN: cougar -->
+  <Cougar.label>báo sư tử</Cougar.label>
+  <!-- EN: One of the most dangerous big cats, cougars are solitary hunters with long, sharp teeth and claws. They stalk prey from hidden positions before pouncing.\n\nWhile humans are not their normal diet, they won't turn down a meal of vulnerable human meat. -->
+  <Cougar.description>Một trong những loài mèo lớn nguy hiểm nhất, báo sư tử là những kẻ săn mồi đơn độc với hàm răng và móng vuốt dài sắc bén. Chúng rình rập con mồi từ chỗ ẩn nấp trước khi vồ tới.\n\nDù con người không phải thức ăn thường ngày của chúng, chúng sẽ không từ chối một bữa thịt người đang ở thế yếu đâu.</Cougar.description>
+  <!-- EN: left claw -->
+  <Cougar.tools.left_claw.label>vuốt trái</Cougar.tools.left_claw.label>
+  <!-- EN: claw -->
+  <Cougar.tools.left_claw.labelNoLocation>vuốt</Cougar.tools.left_claw.labelNoLocation>
+  <!-- EN: right claw -->
+  <Cougar.tools.right_claw.label>vuốt phải</Cougar.tools.right_claw.label>
+  <!-- EN: claw -->
+  <Cougar.tools.right_claw.labelNoLocation>vuốt</Cougar.tools.right_claw.labelNoLocation>
+  <!-- EN: head -->
+  <Cougar.tools.head.label>đầu</Cougar.tools.head.label>
+  
+  <!-- EN: lynx -->
+  <Lynx.label>linh miêu</Lynx.label>
+  <!-- EN: A wildcat larger than a housecat, but smaller than a cougar. Lynxes survive on a diet of small birds and animals. Their very warm fur keeps them safe from the brutally cold temperatures of their frozen territories. -->
+  <Lynx.description>Một loài mèo hoang lớn hơn mèo nhà nhưng nhỏ hơn báo sư tử. Linh miêu sinh tồn bằng chế độ ăn gồm các loài chim và thú nhỏ. Bộ lông rất ấm của chúng giúp chúng an toàn trước nhiệt độ lạnh giá khắc nghiệt ở những vùng lãnh thổ đóng băng của mình.</Lynx.description>
+  <!-- EN: left claw -->
+  <Lynx.tools.left_claw.label>vuốt trái</Lynx.tools.left_claw.label>
+  <!-- EN: claw -->
+  <Lynx.tools.left_claw.labelNoLocation>vuốt</Lynx.tools.left_claw.labelNoLocation>
+  <!-- EN: right claw -->
+  <Lynx.tools.right_claw.label>vuốt phải</Lynx.tools.right_claw.label>
+  <!-- EN: claw -->
+  <Lynx.tools.right_claw.labelNoLocation>vuốt</Lynx.tools.right_claw.labelNoLocation>
+  <!-- EN: head -->
+  <Lynx.tools.head.label>đầu</Lynx.tools.head.label>
+  
+  <!-- EN: panther -->
+  <Panther.label>báo đen</Panther.label>
+  <!-- EN: An agile and powerful big cat native to the jungles of old Earth. As solitary ambush predators, panthers are masters of taking down both large and small prey. Onlookers tend to focus on their graceful movements, while those in closer contact usually notice their skull-crushing strength. -->
+  <Panther.description>Một loài mèo lớn nhanh nhẹn và đầy sức mạnh có nguồn gốc từ những khu rừng rậm trên Trái Đất cổ đại. Là loài thú săn mồi phục kích đơn độc, báo đen là bậc thầy hạ gục cả con mồi lớn lẫn nhỏ. Người đứng xem thường chú ý đến những chuyển động uyển chuyển của nó, trong khi những kẻ tiếp xúc ở cự ly gần hơn thường nhận ra sức mạnh đủ để làm vỡ vụn hộp sọ của chúng.</Panther.description>
+  <!-- EN: left claw -->
+  <Panther.tools.left_claw.label>vuốt trái</Panther.tools.left_claw.label>
+  <!-- EN: claw -->
+  <Panther.tools.left_claw.labelNoLocation>vuốt</Panther.tools.left_claw.labelNoLocation>
+  <!-- EN: right claw -->
+  <Panther.tools.right_claw.label>vuốt phải</Panther.tools.right_claw.label>
+  <!-- EN: claw -->
+  <Panther.tools.right_claw.labelNoLocation>vuốt</Panther.tools.right_claw.labelNoLocation>
+  <!-- EN: head -->
+  <Panther.tools.head.label>đầu</Panther.tools.head.label>
+  
+</LanguageData>

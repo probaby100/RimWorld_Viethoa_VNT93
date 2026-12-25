@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+<!-- EN: drone -->
+  <Drone.label>drone tự hành</Drone.label>
+  
+  <!-- EN: drone -->
+  <DroneWithThreeLegs.label>drone tự hành</DroneWithThreeLegs.label>
+  <!-- EN: center leg -->
+  <DroneWithThreeLegs.corePart.parts.center_leg.customLabel>chân giữa</DroneWithThreeLegs.corePart.parts.center_leg.customLabel>
+  <!-- EN: rear left leg -->
+  <DroneWithThreeLegs.corePart.parts.rear_left_leg.customLabel>chân sau trái</DroneWithThreeLegs.corePart.parts.rear_left_leg.customLabel>
+  <!-- EN: rear right leg -->
+  <DroneWithThreeLegs.corePart.parts.rear_right_leg.customLabel>chân sau phải</DroneWithThreeLegs.corePart.parts.rear_right_leg.customLabel>
+  
+  <!-- EN: drone -->
+  <DroneWithTreads.label>drone tự hành</DroneWithTreads.label>
+  <!-- EN: front left tread -->
+  <DroneWithTreads.corePart.parts.front_left_tread.customLabel>bánh xích trước trái</DroneWithTreads.corePart.parts.front_left_tread.customLabel>
+  <!-- EN: back left tread -->
+  <DroneWithTreads.corePart.parts.back_left_tread.customLabel>bánh xích sau trái</DroneWithTreads.corePart.parts.back_left_tread.customLabel>
+  <!-- EN: front right tread -->
+  <DroneWithTreads.corePart.parts.front_right_tread.customLabel>bánh xích trước phải</DroneWithTreads.corePart.parts.front_right_tread.customLabel>
+  <!-- EN: back right tread -->
+  <DroneWithTreads.corePart.parts.back_right_tread.customLabel>bánh xích sau phải</DroneWithTreads.corePart.parts.back_right_tread.customLabel>
+  
+</LanguageData>

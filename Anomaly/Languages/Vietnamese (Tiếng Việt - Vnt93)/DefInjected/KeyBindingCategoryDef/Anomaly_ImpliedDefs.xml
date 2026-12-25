@@ -1,7 +1,0 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<LanguageData>
-  <!-- EN: anomaly tab -->
-  <Architect_Anomaly.label>thẻ dị thường</Architect_Anomaly.label>
-  <!-- EN: Key bindings for the "Anomaly" section of the Architect menu -->
-  <Architect_Anomaly.description>Phím tắt cho mục "Dị thường" trong menu Kiến trúc</Architect_Anomaly.description>
-</LanguageData>

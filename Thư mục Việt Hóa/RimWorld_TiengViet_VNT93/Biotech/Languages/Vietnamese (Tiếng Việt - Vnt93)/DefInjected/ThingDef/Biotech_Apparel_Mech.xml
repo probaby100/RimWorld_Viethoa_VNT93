@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+<!-- EN: heavy shield unit -->
+  <Apparel_HeavyShield.label>thiết bị khiên hạng nặng</Apparel_HeavyShield.label>
+  <!-- EN: A mechanoid-built projectile-repulsion device. The user can shoot out, but the shield will block shots coming in. This shield only protects the user, not those around them. It does nothing against melee attacks or heat. The shield will break instantly if hit by EMP. -->
+  <Apparel_HeavyShield.description>Một thiết bị đẩy lùi đạn bắn do thực thể cơ giới chế tạo. Người dùng có thể bắn ra ngoài, nhưng tấm khiên sẽ chặn mọi phát bắn hướng vào trong. Tấm khiên này chỉ bảo vệ bản thân người dùng chứ không bảo vệ những người xung quanh. Nó hoàn toàn vô hiệu trước các đòn tấn công cận chiến hoặc nhiệt lượng. Tấm khiên sẽ vỡ ngay lập tức nếu trúng đòn EMP.</Apparel_HeavyShield.description>
+  
+</LanguageData>

@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+<!-- EN: agrihand -->
+  <Mech_Agrihand.label>robot nông nghiệp</Mech_Agrihand.label>
+  <!-- EN: A small mechanoid designed to sow and harvest crops. While it is better suited to labor than combat, it can fight with built-in cutting blades if necessary. -->
+  <Mech_Agrihand.description>Một đơn vị cơ giới nhỏ được thiết kế để gieo trồng và thu hoạch cây trồng. Dù phù hợp với việc lao động hơn là chiến đấu, nó vẫn có thể chiến đấu bằng các lưỡi dao cắt tích hợp sẵn khi cần thiết.</Mech_Agrihand.description>
+  <!-- EN: head -->
+  <Mech_Agrihand.tools.head.label>đầu</Mech_Agrihand.tools.head.label>
+  <!-- EN: right blade -->
+  <Mech_Agrihand.tools.right_blade.label>lưỡi dao phải</Mech_Agrihand.tools.right_blade.label>
+  <!-- EN: blade -->
+  <Mech_Agrihand.tools.right_blade.labelNoLocation>lưỡi dao</Mech_Agrihand.tools.right_blade.labelNoLocation>
+
+  <!-- EN: cleansweeper -->
+  <Mech_Cleansweeper.label>robot quét dọn</Mech_Cleansweeper.label>
+  <!-- EN: A light mechanoid designed for cleaning. Lacking a ranged weapon, it can make only weak melee attacks. -->
+  <Mech_Cleansweeper.description>Một đơn vị cơ giới hạng nhẹ được thiết kế để dọn dẹp. Do không có vũ khí tầm xa, nó chỉ có thể thực hiện các đòn cận chiến yếu ớt.</Mech_Cleansweeper.description>
+  <!-- EN: head -->
+  <Mech_Cleansweeper.tools.head.label>đầu</Mech_Cleansweeper.tools.head.label>
+
+  <!-- EN: constructoid -->
+  <Mech_Constructoid.label>robot xây dựng</Mech_Constructoid.label>
+  <!-- EN: A small mechanoid designed to perform construction tasks. It can perform blunt melee attacks if necessary. -->
+  <Mech_Constructoid.description>Một đơn vị cơ giới nhỏ được thiết kế để thực hiện các công việc xây dựng. Nó có thể tung ra các đòn cận chiến gây va đập khi cần thiết.</Mech_Constructoid.description>
+  <!-- EN: head -->
+  <Mech_Constructoid.tools.head.label>đầu</Mech_Constructoid.tools.head.label>
+  <!-- EN: torso -->
+  <Mech_Constructoid.tools.torso.label>thân mình</Mech_Constructoid.tools.torso.label>
+
+  <!-- EN: fabricor -->
+  <Mech_Fabricor.label>robot chế tác</Mech_Fabricor.label>
+  <!-- EN: A small work mechanoid designed to craft all manner of manufactured objects. -->
+  <Mech_Fabricor.description>Một đơn vị cơ giới lao động cỡ nhỏ được thiết kế để chế tạo đủ mọi loại vật phẩm gia công.</Mech_Fabricor.description>
+  <!-- EN: head -->
+  <Mech_Fabricor.tools.head.label>đầu</Mech_Fabricor.tools.head.label>
+
+  <!-- EN: lifter -->
+  <Mech_Lifter.label>robot khuân vác</Mech_Lifter.label>
+  <!-- EN: A small mechanoid designed for hauling. Lacking a ranged weapon, it can make only weak melee attacks. -->
+  <Mech_Lifter.description>Một đơn vị cơ giới nhỏ được thiết kế để khuân vác. Do không có vũ khí tầm xa, nó chỉ có thể thực hiện các đòn cận chiến yếu ớt.</Mech_Lifter.description>
+  <!-- EN: head -->
+  <Mech_Lifter.tools.head.label>đầu</Mech_Lifter.tools.head.label>
+
+  <!-- EN: militor -->
+  <Mech_Militor.label>cơ giới binh nhì</Mech_Militor.label>
+  <!-- EN: A small combat mechanoid armed with a low-power mini-shotgun. Roughly four feet tall, militors lack the power, range, and toughness of more senior combat mechs. However, it is cheap to gestate and maintain, and so is often used as a rear guard or swarm attacker.\n\nIn war, mech armies are known to send militors into urban ruins to hunt down survivors after breaking the human defenses. For this reason, they are considered by some to be the most cruel of all mechanoid patterns. -->
+  <Mech_Militor.description>Một đơn vị cơ giới chiến đấu cỡ nhỏ được trang bị súng hoa cải mini công suất thấp. Cao khoảng bốn feet, cơ giới binh nhì thiếu sức mạnh, tầm bắn và độ lì đòn của các đơn vị cơ giới chiến đấu cấp cao hơn. Tuy nhiên, chúng có chi phí nuôi cấy và bảo trì thấp, nên thường được dùng làm lực lượng bọc hậu hoặc tấn công theo bầy.\n\nTrong chiến tranh, các đội quân cơ giới nổi tiếng với việc thả cơ giới binh nhì vào các khu đô thị đổ nát để săn lùng những người sống sót sau khi đã phá vỡ tuyến phòng thủ của con người. Vì lý do này, một số người coi chúng là mẫu cơ giới tàn nhẫn nhất trong tất cả các loại.</Mech_Militor.description>
+  <!-- EN: head -->
+  <Mech_Militor.tools.head.label>đầu</Mech_Militor.tools.head.label>
+
+  <!-- EN: paramedic -->
+  <Mech_Paramedic.label>robot cứu thương</Mech_Paramedic.label>
+  <!-- EN: A small mechanoid designed for non-violent emergency situation management and medical care. The paramedic can rescue the wounded, fight fires, treat the sick, and even perform surgery when a more-qualified human is not available. Its built-in jump launcher allows it to jump into, and out of, emergency situations, and its built-in firefoam popper can quickly extinguish fires. -->
+  <Mech_Paramedic.description>Một đơn vị cơ giới nhỏ được thiết kế để xử lý các tình huống khẩn cấp phi bạo lực và chăm sóc y tế. Robot cứu thương có thể giải cứu người bị thương, chữa cháy, điều trị cho người bệnh, và thậm chí thực hiện phẫu thuật khi không có con người đủ trình độ chuyên môn hơn túc trực. Máy phóng bật nhảy tích hợp cho phép nó bật nhảy vào và thoát ra khỏi các tình huống khẩn cấp, còn thiết bị phun bọt chữa cháy tích hợp có thể dập tắt hỏa hoạn một cách nhanh chóng.</Mech_Paramedic.description>
+  <!-- EN: head -->
+  <Mech_Paramedic.tools.head.label>đầu</Mech_Paramedic.tools.head.label>
+
+  <!-- EN: war urchin -->
+  <Mech_WarUrchin.label>cơ giới nhím chiến đấu</Mech_WarUrchin.label>
+  <!-- EN: A small, deployable combat mechanoid usually manufactured inside an ultra-heavy war queen mech. War urchins are expendable fighters designed to swarm-attack enemies. They are mounted with short-ranged spiner guns and have a non-rechargeable power source. -->
+  <Mech_WarUrchin.description>Một đơn vị cơ giới chiến đấu cỡ nhỏ có thể triển khai nhanh, thường được chế tạo bên trong thân của một siêu cơ giới nữ chúa hạng siêu nặng. Cơ giới nhím chiến đấu là những đơn vị tác chiến dùng một lần được thiết kế để tấn công kẻ địch theo bầy. Chúng được gắn súng bắn gai tầm ngắn và sử dụng nguồn năng lượng không thể sạc lại.</Mech_WarUrchin.description>
+  <!-- EN: head -->
+  <Mech_WarUrchin.tools.head.label>đầu</Mech_WarUrchin.tools.head.label>
+  
+</LanguageData>

@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+<!-- EN: high on smokeleaf -->
+  <SmokeleafHigh.stages.high_on_smokeleaf.label>phê lá khói</SmokeleafHigh.stages.high_on_smokeleaf.label>
+  <!-- EN: I'm, like, stoned, man. -->
+  <SmokeleafHigh.stages.high_on_smokeleaf.description>Tôi... kiểu như đang phê lắm rồi đấy, bạn hiền à.</SmokeleafHigh.stages.high_on_smokeleaf.description>
+  
+  <!-- EN: smokeleaf withdrawal -->
+  <SmokeleafWithdrawal.stages.smokeleaf_withdrawal.label>hội chứng cai lá khói</SmokeleafWithdrawal.stages.smokeleaf_withdrawal.label>
+  <!-- EN: I really wish I could smoke. I feel jittery, and my gut has that anxious sensation all the time. -->
+  <SmokeleafWithdrawal.stages.smokeleaf_withdrawal.description>Tôi thèm được hút một điếu quá đi mất. Người tôi cứ bồn chồn run rẩy, còn trong bụng lúc nào cũng cồn cào lo âu.</SmokeleafWithdrawal.stages.smokeleaf_withdrawal.description>
+  
+</LanguageData>

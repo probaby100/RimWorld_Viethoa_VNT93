@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+<!-- EN: beauty -->
+  <Beauty.label>Độ đẹp</Beauty.label>
+  <!-- EN: Beauty reflects how visually pleasing a person has found their surroundings recently. Beautiful things like art improve beauty when viewed, while ugly things like filth and rough stone surfaces reduce it. -->
+  <Beauty.description>Độ đẹp phản ánh mức độ hài lòng về mặt thị giác của một người đối với môi trường xung quanh gần đây. Những thứ đẹp đẽ như tác phẩm nghệ thuật sẽ cải thiện độ đẹp khi được ngắm nhìn, trong khi những thứ xấu xí như vết bẩn hay bề mặt đá thô ráp lại làm giảm chỉ số này.</Beauty.description>
+  
+  <!-- EN: comfort -->
+  <Comfort.label>thoải mái</Comfort.label>
+  <!-- EN: Comfort is gained by sitting in or sleeping on comfortable furniture. It is acquired while laying in bed, sitting in a chair while working, or other times. -->
+  <Comfort.description>Sự thoải mái có được nhờ ngồi hoặc ngủ trên đồ nội thất êm ái. Chỉ số này tăng lên khi nằm trên giường, ngồi trên ghế lúc làm việc hoặc vào những lúc khác.</Comfort.description>
+  
+  <!-- EN: chemical -->
+  <DrugDesire.label>chất kích thích</DrugDesire.label>
+  <!-- EN: Chemical expresses the desire to ingest drugs. When above a certain level it will create good mood, but when below a certain level it will create increasingly bad mood. -->
+  <DrugDesire.description>Nhu cầu chất kích thích thể hiện ham muốn sử dụng các loại thuốc kích thích. Khi ở trên một ngưỡng nhất định, nó sẽ tạo ra tâm trạng tốt, nhưng khi xuống dưới một ngưỡng nhất định, nó sẽ khiến tâm trạng ngày càng tồi tệ hơn.</DrugDesire.description>
+  
+  <!-- EN: food -->
+  <Food.label>thức ăn</Food.label>
+  <!-- EN: Food is the amount of nutrition a creature has consumed recently. If it is at zero, a creature will become increasingly malnourished and eventually die. -->
+  <Food.description>Nhu cầu thức ăn thể hiện lượng dinh dưỡng mà một sinh vật đã tiêu thụ gần đây. Nếu chỉ số này xuống mức không, sinh vật sẽ ngày càng suy dinh dưỡng và cuối cùng sẽ chết.</Food.description>
+  
+  <!-- EN: indoors -->
+  <Indoors.label>trong nhà</Indoors.label>
+  <!-- EN: Indoors expresses the need to feel safe within walls and under a roof. It improves when someone spends time inside. -->
+  <Indoors.description>Nhu cầu ở trong nhà thể hiện mong muốn được cảm thấy an toàn bên trong những bức tường và dưới mái nhà. Chỉ số này cải thiện khi một người dành thời gian ở trong nhà.</Indoors.description>
+  
+  <!-- EN: recreation -->
+  <Joy.label>Giải trí</Joy.label>
+  <!-- EN: Recreation is the need to have fun. Repeating the same kind of activity makes it less fun, so variety is necessary. -->
+  <Joy.description>Giải trí là nhu cầu được vui chơi. Việc lặp đi lặp lại cùng một loại hoạt động sẽ khiến nó kém vui đi, vì vậy sự đa dạng là rất cần thiết.</Joy.description>
+  
+  <!-- EN: mood -->
+  <Mood.label>Tâm trạng</Mood.label>
+  <!-- EN: Mood represents how happy or stressed someone is. If mood gets too low, the person may suffer a mental break. Depending on how low their mood is, someone who has a mental break may have a minor breaks like hiding in their room for a day, or a major break like going on a murder spree. -->
+  <Mood.description>Tâm trạng thể hiện mức độ vui vẻ hoặc căng thẳng của một người. Nếu tâm trạng xuống quá thấp, người đó có thể bị suy sụp tinh thần. Tùy vào mức độ tồi tệ của tâm trạng, một người bị suy sụp tinh thần có thể có biểu hiện nhẹ như trốn trong phòng cả ngày, hoặc suy sụp nặng như lên cơn cuồng sát.</Mood.description>
+  
+  <!-- EN: outdoors -->
+  <Outdoors.label>ngoài trời</Outdoors.label>
+  <!-- EN: Outdoors expresses the need not to be cooped up inside. It is harmed by long periods inside, especially underground. It improves when someone spends time under the sky, especially outdoors. It's not about the size of the rooms, but the need to be outside from time to time. Lack of outdoors time is a significant challenge for people who dwell in underground bases. -->
+  <Outdoors.description>Nhu cầu ngoài trời thể hiện mong muốn không bị giam hãm suốt trong nhà. Chỉ số này bị suy giảm khi ở trong nhà quá lâu, đặc biệt là dưới lòng đất. Chỉ số cải thiện khi ai đó dành thời gian dưới bầu trời, nhất là ở ngoài trời. Vấn đề không nằm ở kích thước căn phòng, mà là nhu cầu thỉnh thoảng được ra ngoài. Thiếu thời gian ở ngoài trời là thách thức lớn đối với những người sống trong các căn cứ ngầm.</Outdoors.description>
+  
+  <!-- EN: sleep -->
+  <Rest.label>giấc ngủ</Rest.label>
+  <!-- EN: Sleep is how much time a creature has spent sleeping recently. If it is at zero, a creature will eventually fall asleep on the spot. -->
+  <Rest.description>Giấc ngủ là lượng thời gian mà một sinh vật đã dành để ngủ gần đây. Nếu chỉ số này xuống mức không, sinh vật cuối cùng sẽ ngủ gục ngay tại chỗ.</Rest.description>
+  
+  <!-- EN: room size -->
+  <RoomSize.label>kích thước phòng</RoomSize.label>
+  
+</LanguageData>

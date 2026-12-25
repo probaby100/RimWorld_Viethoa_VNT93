@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+<!-- EN: son-in-law -->
+  <ChildInLaw.label>con rể</ChildInLaw.label>
+  <!-- EN: daughter-in-law -->
+  <ChildInLaw.labelFemale>con dâu</ChildInLaw.labelFemale>
+  
+  <!-- EN: ex-lover -->
+  <ExLover.label>người yêu cũ</ExLover.label>
+  <ExLover.labelFemale>người yêu cũ</ExLover.labelFemale>
+  
+  <!-- EN: ex-husband -->
+  <ExSpouse.label>chồng cũ</ExSpouse.label>
+  <!-- EN: ex-wife -->
+  <ExSpouse.labelFemale>vợ cũ</ExSpouse.labelFemale>
+  
+  <!-- EN: fiance -->
+  <Fiance.label>chồng sắp cưới</Fiance.label>
+  <!-- EN: fiancée -->
+  <Fiance.labelFemale>vợ sắp cưới</Fiance.labelFemale>
+  
+  <!-- EN: lover -->
+  <Lover.label>người yêu</Lover.label>
+  <Lover.labelFemale>người yêu</Lover.labelFemale>
+  
+  <!-- EN: father-in-law -->
+  <ParentInLaw.label>bố vợ hoặc bố chồng</ParentInLaw.label>
+  <!-- EN: mother-in-law -->
+  <ParentInLaw.labelFemale>mẹ vợ hoặc mẹ chồng</ParentInLaw.labelFemale>
+  
+  <!-- EN: husband -->
+  <Spouse.label>chồng</Spouse.label>
+  <!-- EN: wife -->
+  <Spouse.labelFemale>vợ</Spouse.labelFemale>
+  
+  <!-- EN: stepson -->
+  <Stepchild.label>con trai riêng</Stepchild.label>
+  <!-- EN: stepdaughter -->
+  <Stepchild.labelFemale>con gái riêng</Stepchild.labelFemale>
+  
+  <!-- EN: stepfather -->
+  <Stepparent.label>cha dượng</Stepparent.label>
+  <!-- EN: stepmother -->
+  <Stepparent.labelFemale>mẹ kế</Stepparent.labelFemale>
+  
+</LanguageData>

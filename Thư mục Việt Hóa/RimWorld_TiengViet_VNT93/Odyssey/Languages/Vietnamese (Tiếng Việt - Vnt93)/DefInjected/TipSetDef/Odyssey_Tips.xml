@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+<!-- EN: Use the magnifying glass button in the bottom-right of the world map screen to search for landmarks or quest locations. -->
+  <OdysseyTips.WorldSearch>Sử dụng nút kính lúp ở góc dưới bên phải màn hình bản đồ thế giới để tìm kiếm các địa danh hoặc địa điểm nhiệm vụ.</OdysseyTips.WorldSearch>
+  <!-- EN: In addition to vacsuits, marine and recon armor can also keep people alive in space. -->
+  <OdysseyTips.Vacsuits>Ngoài bộ đồ chân không, giáp thủy quân lục chiến và giáp trinh sát cũng có thể giúp con người sống sót ngoài vũ trụ.</OdysseyTips.Vacsuits>
+  <!-- EN: Fish in larger bodies of water. Larger ponds yield more fish per catch. -->
+  <OdysseyTips.FishPopulation>Hãy câu cá ở những vùng nước lớn hơn. Ao hồ càng rộng thì mỗi mẻ câu càng thu được nhiều cá.</OdysseyTips.FishPopulation>
+  <!-- EN: The larger a body of water is, the higher the chance that it will have uncommon fish. -->
+  <OdysseyTips.UncommonFish>Vùng nước càng lớn thì cơ hội xuất hiện các loài cá hiếm gặp càng cao.</OdysseyTips.UncommonFish>
+  <!-- EN: Gasses like smoke or rot stink will dissipate faster in the vacuum of space. -->
+  <OdysseyTips.GasInVacuum>Các loại khí như khói hoặc khí xác thối sẽ tan biến nhanh hơn trong môi trường chân không ngoài vũ trụ.</OdysseyTips.GasInVacuum>
+  <!-- EN: Insect sludge terrain slows most creatures - but not insects. -->
+  <OdysseyTips.InsectSludge>Địa hình bùn côn trùng làm chậm hầu hết các sinh vật — ngoại trừ côn trùng.</OdysseyTips.InsectSludge>
+  
+</LanguageData>

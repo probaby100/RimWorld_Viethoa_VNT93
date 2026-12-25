@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+<!-- EN: orbital mech cluster targeter -->
+  <OrbitalTargeterMechCluster.label>máy chỉ thị cụm robot cơ giới quỹ đạo</OrbitalTargeterMechCluster.label>
+  <!-- EN: An ancient military targeting device. It signals an orbital platform to drop a mechanoid combat cluster at the targeted point. The cluster may include any mixture of mechanoids and mech defense structures.\n\nThough they may have once had some allegiance to the ancient army that created this unit, any mechs dropped now will indiscriminately attack any human they see - including the one that summoned them.\n\nThe unit only contains one usage code, so it can only be used once. -->
+  <OrbitalTargeterMechCluster.description>Một thiết bị chỉ thị mục tiêu quân sự cổ đại. Nó phát tín hiệu tới một trạm quỹ đạo để thả một cụm chiến đấu cơ giới xuống điểm được nhắm. Cụm này có thể bao gồm đủ mọi tổ hợp cơ giới và công trình phòng thủ cơ giới.\n\nDù trước đây chúng có thể từng trung thành với đội quân cổ đại đã chế tạo thiết bị này, mọi cơ giới được thả xuống bây giờ sẽ tấn công bừa bãi bất kỳ con người nào chúng nhìn thấy - kể cả người đã triệu hồi chúng.\n\nThiết bị này chỉ chứa duy nhất một mã kích hoạt, nên chỉ có thể sử dụng một lần.</OrbitalTargeterMechCluster.description>
+  <!-- EN: charge -->
+  <OrbitalTargeterMechCluster.comps.CompApparelReloadable.chargeNoun>lượt nạp</OrbitalTargeterMechCluster.comps.CompApparelReloadable.chargeNoun>
+  <!-- EN: on cooldown -->
+  <OrbitalTargeterMechCluster.comps.CompApparelReloadable.cooldownGerund>đang hồi chiêu</OrbitalTargeterMechCluster.comps.CompApparelReloadable.cooldownGerund>
+  <!-- EN: orbital mech cluster targeter -->
+  <OrbitalTargeterMechCluster.verbs.Verb_MechCluster.label>máy chỉ thị cụm robot cơ giới quỹ đạo</OrbitalTargeterMechCluster.verbs.Verb_MechCluster.label>
+  
+</LanguageData>

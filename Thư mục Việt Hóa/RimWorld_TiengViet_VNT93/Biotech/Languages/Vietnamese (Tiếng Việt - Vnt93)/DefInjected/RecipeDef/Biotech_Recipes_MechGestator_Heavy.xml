@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+<!-- EN: gestate centipede burner -->
+  <CentipedeBurner.label>nuôi cấy cơ giới rết hỏa ngục</CentipedeBurner.label>
+  <!-- EN: Gestate a centipede mechanoid armed with an inferno cannon. -->
+  <CentipedeBurner.description>Nuôi cấy một đơn vị cơ giới rết được trang bị pháo hỏa ngục.</CentipedeBurner.description>
+  <!-- EN: Gestating mech. -->
+  <CentipedeBurner.jobString>Đang nuôi cấy cơ giới.</CentipedeBurner.jobString>
+
+  <!-- EN: gestate centipede gunner -->
+  <CentipedeGunner.label>nuôi cấy cơ giới rết súng máy</CentipedeGunner.label>
+  <!-- EN: Gestate a centipede mechanoid armed with a minigun. -->
+  <CentipedeGunner.description>Nuôi cấy một đơn vị cơ giới rết được trang bị súng máy nòng xoay.</CentipedeGunner.description>
+  <!-- EN: Gestating mech. -->
+  <CentipedeGunner.jobString>Đang nuôi cấy cơ giới.</CentipedeGunner.jobString>
+
+  <!-- EN: gestate diabolus -->
+  <Diabolus.label>nuôi cấy siêu cơ giới Diabolus</Diabolus.label>
+  <!-- EN: Gestate a diabolus mech. -->
+  <Diabolus.description>Nuôi cấy một siêu cơ giới Diabolus.</Diabolus.description>
+  <!-- EN: Gestating mech. -->
+  <Diabolus.jobString>Đang nuôi cấy cơ giới.</Diabolus.jobString>
+
+  <!-- EN: gestate tunneler -->
+  <Tunneler.label>nuôi cấy cơ giới đào hầm</Tunneler.label>
+  <!-- EN: Gestate a tunneler mechanoid. -->
+  <Tunneler.description>Nuôi cấy một đơn vị cơ giới đào hầm.</Tunneler.description>
+  <!-- EN: Gestating mech. -->
+  <Tunneler.jobString>Đang nuôi cấy cơ giới.</Tunneler.jobString>
+  
+</LanguageData>

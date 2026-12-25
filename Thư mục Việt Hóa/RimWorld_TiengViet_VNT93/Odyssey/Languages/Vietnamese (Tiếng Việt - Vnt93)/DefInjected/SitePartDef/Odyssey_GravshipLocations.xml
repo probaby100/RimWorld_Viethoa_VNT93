@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+<!-- EN: gravship wreckage -->
+  <GravshipWreckage.label>xác tàu phản trọng lực</GravshipWreckage.label>
+  <!-- EN: The crash site of a gravship. -->
+  <GravshipWreckage.description>Hiện trường vụ rơi của một chiếc tàu phản trọng lực.</GravshipWreckage.description>
+  <!-- EN: Contains: Grav engine -->
+  <GravshipWreckage.mainPartAllThreatsLabel>Chứa: Động cơ phản trọng lực</GravshipWreckage.mainPartAllThreatsLabel>
+  
+</LanguageData>

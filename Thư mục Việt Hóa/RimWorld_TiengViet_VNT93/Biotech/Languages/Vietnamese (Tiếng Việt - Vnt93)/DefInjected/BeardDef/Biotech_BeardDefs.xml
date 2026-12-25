@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+<!-- EN: knots -->
+  <BeardFurskinKnots.label>râu thắt nút</BeardFurskinKnots.label>
+
+  <!-- EN: megabraid -->
+  <BeardFurskinMegabraid.label>râu tết bím lớn</BeardFurskinMegabraid.label>
+
+  <!-- EN: monkey -->
+  <BeardFurskinMonkey.label>râu khỉ</BeardFurskinMonkey.label>
+
+  <!-- EN: long stache -->
+  <BeardFurskinMoustache.label>ria mép dài</BeardFurskinMoustache.label>
+
+  <!-- EN: scruffy -->
+  <BeardFurskinScruffy.label>râu bù xù</BeardFurskinScruffy.label>
+
+  <!-- EN: senile -->
+  <BeardFurskinSenile.label>râu cụ già</BeardFurskinSenile.label>
+
+  <!-- EN: thick chops -->
+  <BeardFurskinSideChops.label>râu mai dày</BeardFurskinSideChops.label>
+
+  <!-- EN: tufts -->
+  <BeardFurskinSideTufts.label>râu từng chỏm</BeardFurskinSideTufts.label>
+
+  <!-- EN: strong chops -->
+  <BeardFurskinStrongChops.label>râu mai đậm nét</BeardFurskinStrongChops.label>
+
+  <!-- EN: curly moustache -->
+  <FurskinCurlyMoustache.label>ria mép vểnh xoăn</FurskinCurlyMoustache.label>
+  
+</LanguageData>

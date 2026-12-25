@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+<!-- EN: party -->
+  <PartyCloseWander.label>tiệc tùng</PartyCloseWander.label>
+  
+  <!-- EN: dance party -->
+  <PartyDance.label>tiệc khiêu vũ</PartyDance.label>
+  
+  <!-- EN: playing music -->
+  <PlayTargetInstrument.label>chơi nhạc</PlayTargetInstrument.label>
+  
+</LanguageData>

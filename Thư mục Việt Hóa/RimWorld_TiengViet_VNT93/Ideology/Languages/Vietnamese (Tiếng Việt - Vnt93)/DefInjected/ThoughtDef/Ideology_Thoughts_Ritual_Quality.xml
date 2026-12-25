@@ -1,0 +1,187 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+<!-- EN: awkward execution -->
+  <AwkwardExecution.stages.awkward_execution.label>buổi hành quyết gượng gạo</AwkwardExecution.stages.awkward_execution.label>
+  <!-- EN: That execution was awkward. The incompetence on display made the whole thing feel unjustified. -->
+  <AwkwardExecution.stages.awkward_execution.description>Buổi hành quyết đó thật gượng gạo. Sự yếu kém phô bày ra khiến toàn bộ chuyện đó chẳng có vẻ gì là chính đáng cả.</AwkwardExecution.stages.awkward_execution.description>
+  
+  <!-- EN: beautiful skylantern festival -->
+  <BeautifulSkyLanterns.stages.beautiful_skylantern_festival.label>lễ hội đèn trời tuyệt đẹp</BeautifulSkyLanterns.stages.beautiful_skylantern_festival.label>
+  <!-- EN: I felt at peace as the lanterns drifted off. -->
+  <BeautifulSkyLanterns.stages.beautiful_skylantern_festival.description>Tôi cảm thấy bình yên trong lòng khi ngắm nhìn những chiếc đèn trời trôi xa dần.</BeautifulSkyLanterns.stages.beautiful_skylantern_festival.description>
+  
+  <!-- EN: boring blinding -->
+  <BoringBlinding.stages.boring_blinding.label>nghi lễ làm mù tẻ nhạt</BoringBlinding.stages.boring_blinding.label>
+  <!-- EN: That blinding lacked passion and the technique wasn't great. -->
+  <BoringBlinding.stages.boring_blinding.description>Nghi lễ làm mù đó thiếu đi nhiệt huyết và kỹ thuật thực hiện cũng chẳng ra sao.</BoringBlinding.stages.boring_blinding.description>
+  
+  <!-- EN: boring duel -->
+  <BoringDuel.stages.boring_duel.label>trận quyết đấu tẻ nhạt</BoringDuel.stages.boring_duel.label>
+  <!-- EN: That duel was awkward. No aggressive energy, just attempts to survive. -->
+  <BoringDuel.stages.boring_duel.description>Trận quyết đấu đó thật gượng gạo. Chẳng có chút khí thế hăng máu nào, chỉ toàn cố gắng cầm cự cho qua.</BoringDuel.stages.boring_duel.description>
+  
+  <!-- EN: boring festival -->
+  <BoringFestival.stages.boring_festival.label>lễ hội tẻ nhạt</BoringFestival.stages.boring_festival.label>
+  <!-- EN: That festival was awkward. I wish I could have left. -->
+  <BoringFestival.stages.boring_festival.description>Lễ hội đó thật gượng gạo. Ước gì lúc đó tôi đã có thể bỏ về.</BoringFestival.stages.boring_festival.description>
+  
+  <!-- EN: boring party -->
+  <BoringParty.stages.boring_party.label>bữa tiệc tẻ nhạt</BoringParty.stages.boring_party.label>
+  <!-- EN: That party was not good. Uninteresting music, poor dancing. Wish I never went. -->
+  <BoringParty.stages.boring_party.description>Bữa tiệc đó chẳng ra làm sao. Âm nhạc nhạt nhẽo, nhảy múa vụng về. Ước gì tôi đã chẳng tham dự.</BoringParty.stages.boring_party.description>
+  
+  <!-- EN: boring sacrifice -->
+  <BoringSacrifice.stages.boring_sacrifice.label>nghi lễ hiến tế tẻ nhạt</BoringSacrifice.stages.boring_sacrifice.label>
+  <!-- EN: That sacrifice lacked passion and the technique wasn't great. -->
+  <BoringSacrifice.stages.boring_sacrifice.description>Nghi lễ hiến tế đó thiếu đi nhiệt huyết và kỹ thuật thực hiện cũng chẳng ra sao.</BoringSacrifice.stages.boring_sacrifice.description>
+  
+  <!-- EN: boring scarification -->
+  <BoringScarification.stages.boring_scarification.label>nghi lễ khắc sẹo tẻ nhạt</BoringScarification.stages.boring_scarification.label>
+  <!-- EN: That scarification lacked passion and the technique wasn't great. -->
+  <BoringScarification.stages.boring_scarification.description>Nghi lễ khắc sẹo đó thiếu đi nhiệt huyết và kỹ thuật thực hiện cũng chẳng ra sao.</BoringScarification.stages.boring_scarification.description>
+  
+  <!-- EN: effective conversion -->
+  <EffectiveConversion.stages.effective_conversion.label>cải đạo hiệu quả</EffectiveConversion.stages.effective_conversion.label>
+  <!-- EN: That conversion ritual went well. The speech was stirring and enjoyable to listen to. -->
+  <EffectiveConversion.stages.effective_conversion.description>Nghi lễ cải đạo đó diễn ra rất suôn sẻ. Bài diễn thuyết thật lay động lòng người và rất dễ nghe.</EffectiveConversion.stages.effective_conversion.description>
+  
+  <!-- EN: fun festival -->
+  <FunFestival.stages.fun_festival.label>lễ hội vui nhộn</FunFestival.stages.fun_festival.label>
+  <!-- EN: I had fun! We got to hang out and relax. -->
+  <FunFestival.stages.fun_festival.description>Tôi đã rất vui! Chúng tôi được tụ tập trò chuyện và thư giãn cùng nhau.</FunFestival.stages.fun_festival.description>
+  
+  <!-- EN: fun party -->
+  <FunParty.stages.fun_party.label>bữa tiệc vui nhộn</FunParty.stages.fun_party.label>
+  <!-- EN: That was a fun party. A good break from daily life. -->
+  <FunParty.stages.fun_party.description>Đó quả là một bữa tiệc vui nhộn. Một quãng nghỉ tuyệt vời khỏi nhịp sống thường ngày.</FunParty.stages.fun_party.description>
+  
+  <!-- EN: good duel -->
+  <GoodDuel.stages.good_duel.label>trận quyết đấu hay</GoodDuel.stages.good_duel.label>
+  <!-- EN: That duel was good. The fighters really showed heart. -->
+  <GoodDuel.stages.good_duel.description>Trận quyết đấu đó rất hay. Các đấu sĩ thực sự đã chiến đấu hết mình.</GoodDuel.stages.good_duel.description>
+  
+  <!-- EN: good funeral -->
+  <GoodFuneral.stages.good_funeral.label>lễ tang trang trọng</GoodFuneral.stages.good_funeral.label>
+  <!-- EN: That funeral went well - a good way to say goodbye. -->
+  <GoodFuneral.stages.good_funeral.description>Lễ tang đó đã diễn ra chu toàn - một cách trọn vẹn để nói lời vĩnh biệt.</GoodFuneral.stages.good_funeral.description>
+  
+  <!-- EN: heartwarming funeral -->
+  <HeartwarmingFuneral.stages.heartwarming_funeral.label>lễ tang ấm lòng</HeartwarmingFuneral.stages.heartwarming_funeral.label>
+  <!-- EN: That funeral went perfectly - it brought up a lot of good memories and showed us a path forward. -->
+  <HeartwarmingFuneral.stages.heartwarming_funeral.description>Lễ tang đó diễn ra thật mỹ mãn - nó gợi lại biết bao kỷ niệm đẹp và soi đường cho chúng tôi bước tiếp.</HeartwarmingFuneral.stages.heartwarming_funeral.description>
+  
+  <!-- EN: lackluster funeral -->
+  <LacklusterFuneral.stages.lackluster_funeral.label>lễ tang nhạt nhẽo</LacklusterFuneral.stages.lackluster_funeral.label>
+  <!-- EN: That funeral was really uninspired and didn't resolve anything. -->
+  <LacklusterFuneral.stages.lackluster_funeral.description>Lễ tang đó thực sự thiếu cảm xúc và chẳng giải tỏa được nỗi lòng gì cả.</LacklusterFuneral.stages.lackluster_funeral.description>
+  
+  <!-- EN: masterful conversion -->
+  <MasterfulConversion.stages.masterful_conversion.label>cải đạo bậc thầy</MasterfulConversion.stages.masterful_conversion.label>
+  <!-- EN: Masterful! Old beliefs were left in tatters, and our true knowledge was accepted without a shadow of a doubt. -->
+  <MasterfulConversion.stages.masterful_conversion.description>Thật bậc thầy! Những niềm tin cũ kỹ đã bị đánh tan tác, và chân lý đích thực của chúng ta được đón nhận không chút mảy may nghi ngờ.</MasterfulConversion.stages.masterful_conversion.description>
+  
+  <!-- EN: satisfying blinding -->
+  <SatisfyingBlinding.stages.satisfying_blinding.label>nghi lễ làm mù thỏa mãn</SatisfyingBlinding.stages.satisfying_blinding.label>
+  <!-- EN: That blinding was satisfying. The cut was deep and made a satisfying wet-sucking noise. -->
+  <SatisfyingBlinding.stages.satisfying_blinding.description>Nghi lễ làm mù đó thật thỏa mãn. Vết cắt sâu hoắm và phát ra âm thanh rít ướt đầy khoái trá.</SatisfyingBlinding.stages.satisfying_blinding.description>
+  
+  <!-- EN: satisfying execution -->
+  <SatisfyingExecution.stages.satisfying_execution.label>buổi hành quyết thỏa mãn</SatisfyingExecution.stages.satisfying_execution.label>
+  <!-- EN: That execution was satisfying. It felt like justice was served. -->
+  <SatisfyingExecution.stages.satisfying_execution.description>Buổi hành quyết đó thật thỏa mãn. Cảm giác như công lý đã được thực thi vậy.</SatisfyingExecution.stages.satisfying_execution.description>
+  
+  <!-- EN: satisfying sacrifice -->
+  <SatisfyingSacrifice.stages.satisfying_sacrifice.label>nghi lễ hiến tế thỏa mãn</SatisfyingSacrifice.stages.satisfying_sacrifice.label>
+  <!-- EN: That sacrifice was satisfying - well-executed and appropriately bloody. -->
+  <SatisfyingSacrifice.stages.satisfying_sacrifice.description>Nghi lễ hiến tế đó thật thỏa mãn - được thực hiện thuần thục và đẫm máu vừa vặn.</SatisfyingSacrifice.stages.satisfying_sacrifice.description>
+  
+  <!-- EN: satisfying scarification -->
+  <SatisfyingScarification.stages.satisfying_scarification.label>nghi lễ khắc sẹo thỏa mãn</SatisfyingScarification.stages.satisfying_scarification.label>
+  <!-- EN: That scarification was satisfying - cleanly-traced and appropriately painful-looking. -->
+  <SatisfyingScarification.stages.satisfying_scarification.description>Nghi lễ khắc sẹo đó thật thỏa mãn - đường rạch sắc gọn và trông đau đớn vừa đúng mực.</SatisfyingScarification.stages.satisfying_scarification.description>
+<!-- EN: spectacular blinding -->
+  <SpectacularBlinding.stages.spectacular_blinding.label>nghi lễ làm mù ngoạn mục</SpectacularBlinding.stages.spectacular_blinding.label>
+  <!-- EN: The intoned voices, the terrible and amazing blade, the painful shivering and cutting - That blinding ceremony was sublime! -->
+  <SpectacularBlinding.stages.spectacular_blinding.description>Những giọng tụng ngân vang, lưỡi dao uy nghiêm đầy mê hoặc, những cơn run rẩy đau đớn và nhát cắt ấy - Nghi lễ làm mù đó thật thăng hoa tột bậc!</SpectacularBlinding.stages.spectacular_blinding.description>
+  
+  <!-- EN: spectacular execution -->
+  <SpectacularExecution.stages.spectacular_execution.label>buổi hành quyết ngoạn mục</SpectacularExecution.stages.spectacular_execution.label>
+  <!-- EN: That execution was electrifying! Never have I felt such a sensation of justice being served. -->
+  <SpectacularExecution.stages.spectacular_execution.description>Buổi hành quyết đó thật phấn khích tột độ! Chưa bao giờ tôi cảm nhận rõ rệt như thế khoảnh khắc công lý được thực thi.</SpectacularExecution.stages.spectacular_execution.description>
+  
+  <!-- EN: spectacular sacrifice -->
+  <SpectacularSacrifice.stages.spectacular_sacrifice.label>nghi lễ hiến tế ngoạn mục</SpectacularSacrifice.stages.spectacular_sacrifice.label>
+  <!-- EN: The blood! The release! That sacrifice made me feel like we were connecting with another world. -->
+  <SpectacularSacrifice.stages.spectacular_sacrifice.description>Máu! Sự giải thoát! Nghi lễ hiến tế đó khiến tôi có cảm giác như chúng ta đang kết nối với một thế giới khác.</SpectacularSacrifice.stages.spectacular_sacrifice.description>
+  
+  <!-- EN: spectacular scarification -->
+  <SpectacularScarification.stages.spectacular_scarification.label>nghi lễ khắc sẹo ngoạn mục</SpectacularScarification.stages.spectacular_scarification.label>
+  <!-- EN: The flesh curled and shaped like magic under the knife. It was a true transformation through suffering! -->
+  <SpectacularScarification.stages.spectacular_scarification.description>Da thịt cuộn lại và thành hình như phép màu dưới lưỡi dao. Đó thực sự là một cuộc chuyển hóa qua nỗi đau đớn!</SpectacularScarification.stages.spectacular_scarification.description>
+  
+  <!-- EN: terrible blinding -->
+  <TerribleBlinding.stages.terrible_blinding.label>nghi lễ làm mù tồi tệ</TerribleBlinding.stages.terrible_blinding.label>
+  <!-- EN: That blinding was botched and the mood was way off. What an awkward ceremony. -->
+  <TerribleBlinding.stages.terrible_blinding.description>Nghi lễ làm mù đó thật hỏng bét và không khí thì hoàn toàn lệch lạc. Thật là một buổi lễ gượng gạo.</TerribleBlinding.stages.terrible_blinding.description>
+  
+  <!-- EN: terrible duel -->
+  <TerribleDuel.stages.terrible_duel.label>trận quyết đấu tồi tệ</TerribleDuel.stages.terrible_duel.label>
+  <!-- EN: That duel was horrible. I'm still cringing thinking about the bumbling cowardice. -->
+  <TerribleDuel.stages.terrible_duel.description>Trận quyết đấu đó thật khủng khiếp. Nghĩ lại sự hèn nhát lóng ngóng lúc đó tôi vẫn còn rùng mình xấu hổ.</TerribleDuel.stages.terrible_duel.description>
+  
+  <!-- EN: terrible festival -->
+  <TerribleFestival.stages.terrible_festival.label>lễ hội tồi tệ</TerribleFestival.stages.terrible_festival.label>
+  <!-- EN: That festival was horrible. I'm still cringing from the awkwardness flashbacks. -->
+  <TerribleFestival.stages.terrible_festival.description>Lễ hội đó thật khủng khiếp. Ký ức về sự gượng gạo khi ấy vẫn khiến tôi thấy rợn người ngại ngùng.</TerribleFestival.stages.terrible_festival.description>
+  
+  <!-- EN: disgraceful funeral -->
+  <TerribleFuneral.stages.disgraceful_funeral.label>lễ tang đáng hổ thẹn</TerribleFuneral.stages.disgraceful_funeral.label>
+  <!-- EN: That funeral was borderline insulting to everyone involved. -->
+  <TerribleFuneral.stages.disgraceful_funeral.description>Lễ tang đó gần như là một sự sỉ nhục đối với tất cả những người có mặt.</TerribleFuneral.stages.disgraceful_funeral.description>
+  
+  <!-- EN: terrible party -->
+  <TerribleParty.stages.terrible_party.label>bữa tiệc tồi tệ</TerribleParty.stages.terrible_party.label>
+  <!-- EN: That party was terrible. Bad music, awkward dancing... ugh. -->
+  <TerribleParty.stages.terrible_party.description>Bữa tiệc đó thật tồi tệ. Nhạc dở ẹc, nhảy nhót vụng về... ôi trời ơi.</TerribleParty.stages.terrible_party.description>
+  
+  <!-- EN: terrible sacrifice -->
+  <TerribleSacrifice.stages.terrible_sacrifice.label>nghi lễ hiến tế tồi tệ</TerribleSacrifice.stages.terrible_sacrifice.label>
+  <!-- EN: That sacrifice was botched and the mood was way off. What an awful, awkward death. -->
+  <TerribleSacrifice.stages.terrible_sacrifice.description>Nghi lễ hiến tế đó đã hỏng bét và bầu không khí thật lạc lõng. Thật là một cái chết tồi tệ và gượng gạo.</TerribleSacrifice.stages.terrible_sacrifice.description>
+  
+  <!-- EN: terrible scarification -->
+  <TerribleScarification.stages.terrible_scarification.label>nghi lễ khắc sẹo tồi tệ</TerribleScarification.stages.terrible_scarification.label>
+  <!-- EN: The scarification was botched and the mood was way off. What an awkward ceremony. -->
+  <TerribleScarification.stages.terrible_scarification.description>Nghi lễ khắc sẹo đã hỏng bét và bầu không khí thật lạc lõng. Thật là một buổi lễ gượng gạo.</TerribleScarification.stages.terrible_scarification.description>
+  
+  <!-- EN: terrible skylantern festival -->
+  <TerribleSkyLanterns.stages.terrible_skylantern_festival.label>lễ hội đèn trời tồi tệ</TerribleSkyLanterns.stages.terrible_skylantern_festival.label>
+  <!-- EN: I hated having to make that skylantern, and they looked like garbage anyway. -->
+  <TerribleSkyLanterns.stages.terrible_skylantern_festival.description>Tôi ghét phải làm chiếc đèn trời đó, đằng nào thì trông chúng cũng chẳng khác gì đống rác.</TerribleSkyLanterns.stages.terrible_skylantern_festival.description>
+  
+  <!-- EN: unforgettable duel -->
+  <UnforgettableDuel.stages.unforgettable_duel.label>trận quyết đấu khó quên</UnforgettableDuel.stages.unforgettable_duel.label>
+  <!-- EN: The courage... the blood... the death... I could never forget that. -->
+  <UnforgettableDuel.stages.unforgettable_duel.description>Lòng dũng cảm... máu me... cái chết... Tôi sẽ chẳng bao giờ có thể quên được cảnh tượng đó.</UnforgettableDuel.stages.unforgettable_duel.description>
+  
+  <!-- EN: unforgettable festival -->
+  <UnforgettableFestival.stages.unforgettable_festival.label>lễ hội khó quên</UnforgettableFestival.stages.unforgettable_festival.label>
+  <!-- EN: That festival was something I'll never forget. -->
+  <UnforgettableFestival.stages.unforgettable_festival.description>Lễ hội đó là một điều tôi sẽ không bao giờ quên.</UnforgettableFestival.stages.unforgettable_festival.description>
+  
+  <!-- EN: unforgettable party -->
+  <UnforgettableParty.stages.unforgettable_party.label>bữa tiệc khó quên</UnforgettableParty.stages.unforgettable_party.label>
+  <!-- EN: That party was awesome! The music, the mood... Everything was perfect. -->
+  <UnforgettableParty.stages.unforgettable_party.description>Bữa tiệc đó thật tuyệt vời! Âm nhạc, không khí... Mọi thứ đều hoàn hảo.</UnforgettableParty.stages.unforgettable_party.description>
+  
+  <!-- EN: unforgettable skylantern festival -->
+  <UnforgettableSkyLanterns.stages.unforgettable_skylantern_festival.label>lễ hội đèn trời khó quên</UnforgettableSkyLanterns.stages.unforgettable_skylantern_festival.label>
+  <!-- EN: The sense of togetherness during construction, the moment of release - it was like my troubles drifted away with those skylanterns. -->
+  <UnforgettableSkyLanterns.stages.unforgettable_skylantern_festival.description>Cảm giác gắn kết khi cùng nhau làm đèn, khoảnh khắc thả đèn lên trời - dường như mọi muộn phiền của tôi đều trôi dạt theo những chiếc đèn trời ấy.</UnforgettableSkyLanterns.stages.unforgettable_skylantern_festival.description>
+  
+  <!-- EN: boring skylanterns -->
+  <UnimpressiveSkyLanterns.stages.boring_skylanterns.label>những chiếc đèn trời tẻ nhạt</UnimpressiveSkyLanterns.stages.boring_skylanterns.label>
+  <!-- EN: Those skylanterns didn't impress me. Just a waste of time and resources. -->
+  <UnimpressiveSkyLanterns.stages.boring_skylanterns.description>Mấy chiếc đèn trời đó chẳng gây ấn tượng gì cho tôi cả. Chỉ tổ lãng phí thời gian và tài nguyên.</UnimpressiveSkyLanterns.stages.boring_skylanterns.description>
+  
+</LanguageData>

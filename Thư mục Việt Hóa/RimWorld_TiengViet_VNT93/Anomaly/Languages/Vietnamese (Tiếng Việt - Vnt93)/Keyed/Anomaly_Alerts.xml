@@ -1,0 +1,102 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+<!-- EN: Dangerous activity levels -->
+  <ActivityMultipleDangerous>Mức độ hoạt động nguy hiểm</ActivityMultipleDangerous>
+  <!-- EN: These entities are at dangerously high activity levels -->
+  <ActivityDangerousDesc>Những thực thể này đang ở mức độ hoạt động cao đầy nguy hiểm</ActivityDangerousDesc>
+  <!-- EN: When an entity reaches 100% activity, it will become dangerous.\n\nSend your warden to suppress these entities, or enable automatic suppression using the entity's activity panel. -->
+  <ActivityDangerousDescAppended>Khi một thực thể đạt 100% mức độ hoạt động, nó sẽ trở nên nguy hiểm.\n\nHãy cử Cai Ngục đi chế ngự những thực thể này, hoặc bật chế độ tự động chế ngự trong bảng trạng thái hoạt động của thực thể.</ActivityDangerousDescAppended>
+
+  <!-- EN: Need anomaly project -->
+  <NeedAnomalyProject>Cần chọn dự án dị thường</NeedAnomalyProject>
+  <!-- EN: You have an entity marked for study but don't have a matching anomaly research project selected: -->
+  <NeedAnomalyProjectDesc>Bạn có một thực thể đã được đánh dấu để nghiên cứu nhưng lại chưa chọn dự án nghiên cứu dị thường tương ứng:</NeedAnomalyProjectDesc>
+  <!-- EN: Need {NAME} anomaly research project -->
+  <NeedAnomalyProjectDescLine>Cần dự án nghiên cứu dị thường hạng mục {NAME}</NeedAnomalyProjectDescLine>
+  <!-- EN: Open the research menu and select a project on the anomaly tab.\n\nYou can have a basic and an advanced research project selected at the same time.\n\n(Click to open the research menu.) -->
+  <NeedAnomalyProjectDescAppended>Hãy mở bảng nghiên cứu và chọn một dự án trong thẻ dị thường.\n\nBạn có thể chọn đồng thời một dự án nghiên cứu cơ bản và một dự án nghiên cứu nâng cao.\n\n(Nhấp vào để mở bảng nghiên cứu.)</NeedAnomalyProjectDescAppended>
+
+  <!-- EN: Visitor ignored -->
+  <CreepJoinerTimeout>Khách lạ bị phớt lờ</CreepJoinerTimeout>
+  <!-- EN: The following visitors feel ignored and are becoming increasingly upset -->
+  <CreepJoinerTimeoutDesc>Những vị khách sau cảm thấy bị phớt lờ và đang ngày càng tỏ ra khó chịu</CreepJoinerTimeoutDesc>
+  <!-- EN: Select a colonist and right-click on the visitor.\n\nAct quickly... they don't like being ignored. -->
+  <CreepJoinerTimeoutDescAppended>Hãy chọn một dân thuộc địa rồi nhấp chuột phải vào vị khách đó.\n\nHành động nhanh lên... họ không thích bị phớt lờ đâu.</CreepJoinerTimeoutDescAppended>
+
+  <!-- EN: Undercave unstable -->
+  <Alert_UndercaveUnstable>Hang sâu lòng đất bất ổn</Alert_UndercaveUnstable>
+  <!-- EN: The undercave has become unstable and will collapse soon.\n\nGet your colonists out before it's too late. -->
+  <Alert_UndercaveUnstableDesc>Hang sâu lòng đất đã trở nên bất ổn và sẽ sớm sụp đổ.\n\nHãy đưa toàn bộ dân thuộc địa ra ngoài trước khi quá muộn.</Alert_UndercaveUnstableDesc>
+
+  <!-- EN: Cultist psychic ritual -->
+  <Alert_CultistPsychicRitual>Tín đồ tà giáo làm nghi lễ tâm linh hắc ám</Alert_CultistPsychicRitual>
+  <!-- EN: {INVOKER_kindDef} {INVOKER_nameDef} has started to perform {RITUAL_definite} ritual. If you don't interrupt {INVOKER_objective}, the consequences could be dire. -->
+  <Alert_CultistPsychicRitualDesc>{INVOKER_kindDef} {INVOKER_nameDef} đã bắt đầu thực hiện nghi lễ {RITUAL_definite}. Nếu bạn không ngăn chặn {INVOKER_objective}, hậu quả có thể vô cùng thảm khốc.</Alert_CultistPsychicRitualDesc>
+
+  <!-- EN: Ghoul starvation -->
+  <AlertMeatHunger>Quái nhân Ghoul đói thịt</AlertMeatHunger>
+  <!-- EN: These ghouls hunger for raw meat -->
+  <AlertMeatHungerDesc>Những quái nhân Ghoul này đang thèm khát thịt sống</AlertMeatHungerDesc>
+  <!-- EN: They may attack if they're not fed soon. Get them some meat. -->
+  <AlertMeatHungerDescAppended>Chúng có thể tấn công nếu không sớm được cho ăn. Hãy kiếm cho chúng ít thịt.</AlertMeatHungerDescAppended>
+
+  <!-- EN: Pit gate opening -->
+  <AlertEmergingPitGate>Cổng vực sâu đang mở ra</AlertEmergingPitGate>
+  <!-- EN: The ground is collapsing in on itself. A pit gate will soon form. -->
+  <AlertEmergingPitGateDesc>Mặt đất đang sụp lún vào bên trong. Một cổng vực sâu sẽ sớm hình thành.</AlertEmergingPitGateDesc>
+
+  <!-- EN: Insufficient containment -->
+  <Alert_InsufficientContainment>Độ kiên cố giam giữ không đủ</Alert_InsufficientContainment>
+  <!-- EN: The following entities are being held in rooms that do not meet their minimum containment strength -->
+  <Alert_InsufficientContainmentDesc>Những thực thể sau đang bị giữ trong các căn phòng không đáp ứng đủ độ kiên cố giam giữ tối thiểu của chúng</Alert_InsufficientContainmentDesc>
+  <!-- EN: They will escape soon. Build stronger walls, doors, or other containment devices to hold them. -->
+  <Alert_InsufficientContainmentDescAppended>Chúng sẽ sớm trốn thoát. Hãy xây tường và cửa vững chắc hơn hoặc lắp đặt thêm thiết bị giam giữ để giữ chân chúng.</Alert_InsufficientContainmentDescAppended>
+
+  <!-- EN: Need holding platforms -->
+  <AlertHoldingPlatform>Cần bệ giam giữ thực thể</AlertHoldingPlatform>
+  <!-- EN: Build holding platforms or place holding spots to contain and study captured entities. -->
+  <AlertHoldingPlatformDesc>Hãy xây bệ giam giữ thực thể hoặc đặt điểm giam giữ tạm để giam giữ và nghiên cứu các thực thể đã bắt được.</AlertHoldingPlatformDesc>
+
+  <!-- EN: Cube withdrawal -->
+  <AlertCubeWithdrawal>Hội chứng cai khối lập phương</AlertCubeWithdrawal>
+  <!-- EN: The following people are suffering from cube withdrawal -->
+  <AlertCubeWithdrawalDesc>Những người sau đây đang chịu hội chứng cai khối lập phương</AlertCubeWithdrawalDesc>
+  <!-- EN: Their skin itches and their mind races, craving closeness to the golden cube. Their symptoms will worsen until they can play with the cube.\n\nEnsure that they have free time and can reach the golden cube. -->
+  <AlertCubeWithdrawalDescAppended>Da dẻ họ ngứa ngáy và tâm trí rối bời, khao khát được ở gần khối lập phương vàng. Các triệu chứng sẽ ngày càng nặng hơn cho đến khi họ được chơi với khối lập phương đó.\n\nHãy đảm bảo họ có thời gian rảnh rỗi và có thể tiếp cận khối lập phương vàng.</AlertCubeWithdrawalDescAppended>
+
+  <!-- EN: Devourer digestion -->
+  <AlertDigestion>Bị quái thú nuốt chửng tiêu hóa</AlertDigestion>
+  <!-- EN: The following people or creatures are being digested by a devourer -->
+  <AlertDigestionDesc>Những người hoặc sinh vật sau đây đang bị một con quái thú nuốt chửng tiêu hóa</AlertDigestionDesc>
+  <!-- EN: Kill the devourer to release them before it's too late. -->
+  <AlertDigestionDescAppended>Hãy tiêu diệt con quái thú nuốt chửng để giải thoát cho họ trước khi quá muộn.</AlertDigestionDescAppended>
+
+  <!-- EN: Inhibitor blocked -->
+  <AlertInhibitorBlocked>Bộ ức chế bị chắn</AlertInhibitorBlocked>
+  <!-- EN: One of your electric inhibitors is not functional because it's blocked by another building.\n\nClear the space in front of the electric inhibitor. -->
+  <AlertInhibitorBlockedDesc>Một trong các bộ ức chế điện của bạn không hoạt động vì bị một công trình khác chắn mất.\n\nHãy dọn trống khoảng không phía trước bộ ức chế điện.</AlertInhibitorBlockedDesc>
+
+  <!-- EN: Entity treatment needed -->
+  <EntityNeedsTreatment>Thực thể cần điều trị</EntityNeedsTreatment>
+  <!-- EN: These entities need medical treatment. Without it, they may die in captivity.\n{0}\n\nSend a doctor to treat them. -->
+  <EntityNeedsTreatmentDesc>Những thực thể này cần được điều trị y tế. Nếu không được chữa trị, chúng có thể chết khi bị giam giữ.\n{0}\n\nHãy cử một bác sĩ đến điều trị cho chúng.</EntityNeedsTreatmentDesc>
+
+  <!-- EN: Ghoul hypothermia -->
+  <AlertGhoulHypothermia>Quái nhân Ghoul bị hạ thân nhiệt</AlertGhoulHypothermia>
+  <!-- EN: These ghouls are suffering from hypothermia:\n{0}\n\nGet them to warmer temperatures. -->
+  <AlertGhoulHypothermiaDesc>Những quái nhân Ghoul này đang bị hạ thân nhiệt:\n{0}\n\nHãy đưa chúng tới nơi ấm áp hơn.</AlertGhoulHypothermiaDesc>
+
+  <!-- EN: Gray flesh -->
+  <AlertGrayFleshSample>Mẫu thịt xám</AlertGrayFleshSample>
+  <!-- EN: You've discovered a strip of fleshy tissue. Analyze it to learn more about the biosignature. -->
+  <AlertGrayFleshSampleDesc>Bạn đã phát hiện một mảnh mô thịt xám. Hãy phân tích nó để tìm hiểu thêm về dấu hiệu sinh học.</AlertGrayFleshSampleDesc>
+  <!-- EN: Neural lump -->
+  <AlertNeuralLump>Khối mô thần kinh</AlertNeuralLump>
+  <!-- EN: A fleshmass nerve bundle has dropped a neural lump. Analyze it to learn how to kill the fleshmass heart. -->
+  <AlertNeuralLumpDesc>Một bó dây thần kinh khối thịt đã rơi ra một khối mô thần kinh. Hãy phân tích nó để tìm ra cách tiêu diệt trái tim khối thịt.</AlertNeuralLumpDesc>
+  <!-- EN: Revenant flesh -->
+  <AlertRevenantFlesh>Mẩu thịt bóng ma thôi miên</AlertRevenantFlesh>
+  <!-- EN: The wounded revenant left behind a piece of itself. Analyze it to learn how to track the revenant. -->
+  <AlertRevenantFleshDesc>Con bóng ma thôi miên bị thương đã để lại một phần cơ thể của nó. Hãy phân tích nó để học cách lần theo dấu vết của bóng ma thôi miên.</AlertRevenantFleshDesc>
+
+</LanguageData>

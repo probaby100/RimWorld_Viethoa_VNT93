@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+<!-- EN: ate venerated animal meat -->
+  <AteVeneratedAnimalMeat.stages.ate_venerated_animal_meat.label>đã ăn thịt động vật tôn kính</AteVeneratedAnimalMeat.stages.ate_venerated_animal_meat.label>
+  <!-- EN: I ate the flesh of a venerated animal. I've violated a most basic moral rule. -->
+  <AteVeneratedAnimalMeat.stages.ate_venerated_animal_meat.description>Tôi đã ăn thịt của một loài động vật được tôn kính. Tôi đã vi phạm một quy tắc đạo đức cơ bản nhất.</AteVeneratedAnimalMeat.stages.ate_venerated_animal_meat.description>
+  
+  <!-- EN: venerated {ANIMALKIND} died -->
+  <TameVeneratedAnimalDied.stages.venerated_died.label>{ANIMALKIND} tôn kính đã chết</TameVeneratedAnimalDied.stages.venerated_died.label>
+  <!-- EN: A tame {ANIMALKIND} passed away. The death of such a noble beast is cause for sadness. -->
+  <TameVeneratedAnimalDied.stages.venerated_died.description>Một con {ANIMALKIND} đã thuần hóa vừa chết đi. Sự ra đi của một sinh linh cao quý như vậy thật đáng buồn.</TameVeneratedAnimalDied.stages.venerated_died.description>
+  
+  <!-- EN: venerated {ANIMAL_label} -->
+  <VeneratedAnimalsOnMapOrCaravan.stages.venerated-0.label>{ANIMAL_label} tôn kính</VeneratedAnimalsOnMapOrCaravan.stages.venerated-0.label>
+  <!-- EN: There are venerated animals around me. -->
+  <VeneratedAnimalsOnMapOrCaravan.stages.venerated-0.description>Có những loài động vật tôn kính ở xung quanh tôi.</VeneratedAnimalsOnMapOrCaravan.stages.venerated-0.description>
+  <!-- EN: venerated {ANIMAL_label} -->
+  <VeneratedAnimalsOnMapOrCaravan.stages.venerated-1.label>{ANIMAL_label} tôn kính</VeneratedAnimalsOnMapOrCaravan.stages.venerated-1.label>
+  <!-- EN: I have some venerated animals around me. -->
+  <VeneratedAnimalsOnMapOrCaravan.stages.venerated-1.description>Tôi có một vài loài động vật tôn kính ở xung quanh mình.</VeneratedAnimalsOnMapOrCaravan.stages.venerated-1.description>
+  <!-- EN: venerated {ANIMAL_label} -->
+  <VeneratedAnimalsOnMapOrCaravan.stages.venerated-2.label>{ANIMAL_label} tôn kính</VeneratedAnimalsOnMapOrCaravan.stages.venerated-2.label>
+  <!-- EN: I have many venerated animals around me. -->
+  <VeneratedAnimalsOnMapOrCaravan.stages.venerated-2.description>Tôi có nhiều loài động vật tôn kính ở xung quanh mình.</VeneratedAnimalsOnMapOrCaravan.stages.venerated-2.description>
+  <!-- EN: venerated {ANIMAL_label} -->
+  <VeneratedAnimalsOnMapOrCaravan.stages.venerated-3.label>{ANIMAL_label} tôn kính</VeneratedAnimalsOnMapOrCaravan.stages.venerated-3.label>
+  <!-- EN: I have a large number of venerated animals around me! -->
+  <VeneratedAnimalsOnMapOrCaravan.stages.venerated-3.description>Tôi có rất nhiều loài động vật tôn kính ở xung quanh mình!</VeneratedAnimalsOnMapOrCaravan.stages.venerated-3.description>
+  <!-- EN: venerated {ANIMAL_label} -->
+  <VeneratedAnimalsOnMapOrCaravan.stages.venerated-4.label>{ANIMAL_label} tôn kính</VeneratedAnimalsOnMapOrCaravan.stages.venerated-4.label>
+  <!-- EN: I have a huge number of venerated animals around me! -->
+  <VeneratedAnimalsOnMapOrCaravan.stages.venerated-4.description>Tôi có vô số loài động vật tôn kính ở xung quanh mình!</VeneratedAnimalsOnMapOrCaravan.stages.venerated-4.description>
+  
+</LanguageData>

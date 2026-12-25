@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+<!-- EN: Change heir of {HOLDER_labelShort}'s {TITLE} title from {HEIR_labelShort} -->
+  <RequestChangeRoyalHeir>Thay đổi người thừa kế tước vị {TITLE} của {HOLDER_labelShort} từ {HEIR_labelShort}</RequestChangeRoyalHeir>
+  <!-- EN: Designate heir of {HOLDER_labelShort}'s {TITLE} title -->
+  <RequestSetRoyalHeir>Chỉ định người thừa kế tước vị {TITLE} của {HOLDER_labelShort}</RequestSetRoyalHeir>
+  <!-- EN: already in progress for {PAWN_labelShort} -->
+  <RequestChangeRoyalHeirAlreadyInProgress>đang được tiến hành cho {PAWN_labelShort}</RequestChangeRoyalHeirAlreadyInProgress>
+  
+</LanguageData>

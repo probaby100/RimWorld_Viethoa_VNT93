@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+<!-- EN: caves -->
+  <Caves.label>hang động</Caves.label>
+  <!-- EN: Small cave networks can be found within the rocks. -->
+  <Caves.description>Có thể tìm thấy các mạng lưới hang động nhỏ bên trong các vách đá.</Caves.description>
+
+  <!-- EN: coast -->
+  <Coast.label>bờ biển</Coast.label>
+  <!-- EN: This tile borders the coast. -->
+  <Coast.description>Ô bản đồ này nằm giáp bờ biển.</Coast.description>
+
+  <!-- EN: mountain -->
+  <Mountain.label>núi</Mountain.label>
+  <!-- EN: A mountain fills one side of this tile. -->
+  <Mountain.description>Một ngọn núi choán hết một phía của ô bản đồ này.</Mountain.description>
+
+  <!-- EN: river -->
+  <River.label>sông</River.label>
+  <!-- EN: A stream of fresh water flows through here. -->
+  <River.description>Một dòng nước ngọt chảy xuyên qua đây.</River.description>
+
+  <!-- EN: underground cave -->
+  <UndergroundCave.label>hang động ngầm</UndergroundCave.label>
+  
+</LanguageData>

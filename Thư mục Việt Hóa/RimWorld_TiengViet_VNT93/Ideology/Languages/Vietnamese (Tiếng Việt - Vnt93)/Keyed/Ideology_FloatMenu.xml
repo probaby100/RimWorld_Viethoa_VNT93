@@ -1,0 +1,163 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+<!-- EN: Ideoligion forbids -->
+  <IdeoligionForbids>Hệ tư tưởng tín ngưỡng cấm</IdeoligionForbids>
+  <!-- EN: Only {0}s can build -->
+  <OnlyMembersCanBuild>Chỉ {0} mới có thể xây</OnlyMembersCanBuild>
+  <!-- EN: {0} is already in progress. -->
+  <CantStartRitualAlreadyInProgress>{0} đang được tiến hành rồi.</CantStartRitualAlreadyInProgress>
+  <!-- EN: {RITUAL} cannot be performed {GERUND} {LAYER}. -->
+  <CantStartRitualLayer>{RITUAL} không thể thực hiện {GERUND} {LAYER}.</CantStartRitualLayer>
+  <!-- EN: One or more participants can't join due to extreme temperature. -->
+  <CantJoinRitualInExtremeWeather>Một hoặc nhiều người tham gia không thể góp mặt do nhiệt độ khắc nghiệt.</CantJoinRitualInExtremeWeather>
+  <!-- EN: {0} is already participating in a ritual. -->
+  <CantStartRitualTargetIsAlreadyInRitual>{0} hiện đang tham gia một nghi lễ rồi.</CantStartRitualTargetIsAlreadyInRitual>
+  <!-- EN: You must assign the role of {0} in order to start this ritual. -->
+  <CantStartRitualRoleNotAssigned>Bạn phải giao vai trò {0} để bắt đầu nghi lễ này.</CantStartRitualRoleNotAssigned>
+  <!-- EN: There is nobody to convert to {0}. You need a colonist, prisoner, or slave of a different ideoligion. -->
+  <CantStartRitualNoConvertee>Không có ai để cải đạo sang {0}. Bạn cần một dân thuộc địa, tù nhân hoặc nô lệ theo hệ tư tưởng tín ngưỡng khác.</CantStartRitualNoConvertee>
+  <!-- EN: {PAWN_nameDef} cannot be {ROLE}. -->
+  <CantStartRitualSelectedPawnCannotBeRole>{PAWN_nameDef} không thể đảm nhận {ROLE}.</CantStartRitualSelectedPawnCannotBeRole>
+  <!-- EN: {PAWN_nameDef} must be a {IDEO_memberName}. -->
+  <CantStartRitualSelectedPawnMustBeMember>{PAWN_nameDef} phải là một {IDEO_memberName}.</CantStartRitualSelectedPawnMustBeMember>
+  <!-- EN: {PAWN_nameDef} is psychically deaf. -->
+  <CantStartRitualSelectedPawnPsychicallyDeaf>{PAWN_nameDef} bị điếc tâm linh.</CantStartRitualSelectedPawnPsychicallyDeaf>
+  <!-- EN: Not enough space for spectators. There must be a clear circle of radius {MINRADIUS}. At least {1} standable spots in that radius required. -->
+  <CantStartNotEnoughSpaceDuelSpectators>Không đủ chỗ cho khán giả. Phải có một vòng tròn thông thoáng bán kính {MINRADIUS}. Cần tối thiểu {1} vị trí đứng được trong bán kính đó.</CantStartNotEnoughSpaceDuelSpectators>
+  <!-- EN: Not enough space for duelists. There must be a clear circle of radius {MINRADIUS}. At least {1} standable spots in that radius required. -->
+  <CantStartNotEnoughSpaceDuelDuelists>Không đủ chỗ cho các đấu sĩ. Phải có một vòng tròn thông thoáng bán kính {MINRADIUS}. Cần tối thiểu {1} vị trí đứng được trong bán kính đó.</CantStartNotEnoughSpaceDuelDuelists>
+  <!-- EN: Not enough space for speaker. There must be a clear circle of radius {MINRADIUS}. -->
+  <CantStartNotEnoughSpaceDuelSpeaker>Không đủ chỗ cho người phát biểu. Phải có một vòng tròn thông thoáng bán kính {MINRADIUS}.</CantStartNotEnoughSpaceDuelSpeaker>
+  <!-- EN: {0_labelShort} is a slave. Slaves don't get funerals. -->
+  <CantStartFuneralForSlave>{0_labelShort} là nô lệ. Nô lệ không được tổ chức tang lễ.</CantStartFuneralForSlave>
+  <!-- EN: Need a slave bed that is reachable, not reserved, and in safe temperature. -->
+  <NoSlaveBed>Cần có một giường nô lệ có thể đi tới được, chưa được đặt trước và nằm ở nhiệt độ an toàn.</NoSlaveBed>
+  <!-- EN: Return to slave bed -->
+  <ReturnToSlaveBed>Đưa về giường nô lệ</ReturnToSlaveBed>
+  <!-- EN: not allowed for faction -->
+  <NotAllowedForFaction>không cho phép đối với phe này</NotAllowedForFaction>
+
+  <!-- EN: Remove precept -->
+  <RemovePrecept>Gỡ quy định tín ngưỡng</RemovePrecept>
+  <!-- EN: Regenerate -->
+  <Regenerate>Tạo lại</Regenerate>
+  <!-- EN: Cannot edit -->
+  <CannotEdit>Không thể chỉnh sửa</CannotEdit>
+  <!-- EN: No choices available -->
+  <NoChoicesAvailable>Không có lựa chọn nào khả dụng</NoChoicesAvailable>
+  <!-- EN: Required by meme {0} -->
+  <RequiredByMeme>Do hạt nhân tư tưởng {0} yêu cầu</RequiredByMeme>
+  <!-- EN: Required -->
+  <Required>Bắt buộc</Required>
+  <!-- EN: Style category -->
+  <StyleCategory>Nhóm phong cách</StyleCategory>
+  <!-- EN: Add style category -->
+  <AddStyleCategory>Thêm nhóm phong cách</AddStyleCategory>
+  <!-- EN: Can't add more than {0} rituals. -->
+  <MaxRitualCount>Không thể thêm quá {0} nghi lễ.</MaxRitualCount>
+  <!-- EN: Can't add more than {0} relics. -->
+  <MaxRelicCount>Không thể thêm quá {0} thánh vật.</MaxRelicCount>
+  <!-- EN: can't have more than {0} specialists. -->
+  <MaxMultiRolesCount>không thể có quá {0} chuyên gia.</MaxMultiRolesCount>
+  <!-- EN: max {0} -->
+  <MaxPreceptCount>tối đa {0}</MaxPreceptCount>
+  <!-- EN: Set gender -->
+  <SetTargetGender>Đặt giới tính</SetTargetGender>
+  <!-- EN: must be {0} faction -->
+  <RoleApparelRequirementIncompatibleFaction>phải là phe {0}</RoleApparelRequirementIncompatibleFaction>
+  <!-- EN: tribal -->
+  <RoleApparelRequirementIncompatibleFaction_Allowed_Tribal>bộ lạc</RoleApparelRequirementIncompatibleFaction_Allowed_Tribal>
+  <!-- EN: non-tribal -->
+  <RoleApparelRequirementIncompatibleFaction_Disallowed_Tribal>phi bộ lạc</RoleApparelRequirementIncompatibleFaction_Disallowed_Tribal>
+  <!-- EN: requires any of these memes -->
+  <RoleApparelRequirementIncompatibleAnyMemeRequired>yêu cầu bất kỳ hạt nhân tư tưởng nào trong số này</RoleApparelRequirementIncompatibleAnyMemeRequired>
+  <!-- EN: cannot be worn with assigned apparel -->
+  <BodyPartAlreadyCovered>không thể mặc cùng trang phục đã chỉ định</BodyPartAlreadyCovered>
+  <!-- EN: People are pleased when their apparel requirements are fulfilled, and unhappy when they are violated. -->
+  <NoteRoleApparelRequirementEffects>Mọi người sẽ hài lòng khi yêu cầu trang phục của họ được đáp ứng, và bất mãn khi chúng bị vi phạm.</NoteRoleApparelRequirementEffects>
+  <!-- EN: supercharge not ready -->
+  <NeuralSuperchargeNotReady>siêu nạp thần kinh chưa sẵn sàng</NeuralSuperchargeNotReady>
+  <!-- EN: already getting -->
+  <NeuralSuperchargeAlreadyGetting>đang tiếp nhận rồi</NeuralSuperchargeAlreadyGetting>
+  <!-- EN: Set type -->
+  <SetApparelType>Đặt loại trang phục</SetApparelType>
+
+  <!-- EN: change style -->
+  <ChangeStyle>đổi phong cách</ChangeStyle>
+  <!-- EN: {0} {DEITYNOUN} required -->
+  <DeitiesRequired>cần {0} {DEITYNOUN}</DeitiesRequired>
+  <!-- EN: deity -->
+  <Deity>vị thần</Deity>
+  <!-- EN: requires meme -->
+  <RequiresMeme>yêu cầu hạt nhân tư tưởng</RequiresMeme>
+  <!-- EN: requires one of -->
+  <RequiresOneOfMemes>yêu cầu một trong các mục sau</RequiresOneOfMemes>
+  <!-- EN: conflicts with meme -->
+  <ConflictsWithMeme>xung đột với hạt nhân tư tưởng</ConflictsWithMeme>
+  <!-- EN: conflicts with memes -->
+  <ConflictsWithMemes>xung đột với các hạt nhân tư tưởng</ConflictsWithMemes>
+  <!-- EN: can only have one altar/ideogram -->
+  <IdeoAlreadyHasAltar>chỉ có thể có một bàn thờ/biểu tượng tư tưởng</IdeoAlreadyHasAltar>
+<!-- EN: recolor apparel -->
+  <RecolorApparel>nhuộm lại trang phục</RecolorApparel>
+
+  <!-- EN: Install {0} -->
+  <InstallRelic>Đặt {0}</InstallRelic>
+  <!-- EN: Extract {0} -->
+  <ExtractRelic>Lấy {0} ra</ExtractRelic>
+  <!-- EN: Extract {0} to inventory ({1}) -->
+  <ExtractRelicToInventory>Lấy {0} vào hành trang ({1})</ExtractRelicToInventory>
+  <!-- EN: No relic to install -->
+  <NoRelicToInstall>Không có thánh vật nào để đặt</NoRelicToInstall>
+  <!-- EN: Install in reliquary -->
+  <InstallInReliquary>Đặt vào bệ trưng bày thánh vật</InstallInReliquary>
+  <!-- EN: no empty accessible reliquary -->
+  <NoEmptyReliquary>không có bệ trưng bày thánh vật trống nào đi tới được</NoEmptyReliquary>
+
+  <!-- EN: No {MEMBERNAME} warden -->
+  <NoWardenOfIdeo>Không có cai ngục là {MEMBERNAME}</NoWardenOfIdeo>
+
+  <!-- EN: Remove current role -->
+  <RemoveCurrentRole>Gỡ vai trò hiện tại</RemoveCurrentRole>
+
+  <!-- EN: Enter biosculpter pod for {0} cycle ({1}) -->
+  <EnterBiosculpterPod>Vào buồng tái tạo sinh học cho chu trình {0} ({1})</EnterBiosculpterPod>
+  <!-- EN: Biotuned to someone else. -->
+  <BiosculpterBiotunedToAnother>Đã đồng điệu sinh học với người khác.</BiosculpterBiotunedToAnother>
+  <!-- EN: Must be {0} years old for age reversal. -->
+  <UnderMinBiosculpterAgeReversalAge>Phải đủ {0} tuổi để đảo ngược tuổi già.</UnderMinBiosculpterAgeReversalAge>
+  <!-- EN: Carry {PAWN_labelShort} to biosculpter ({CYCLE} cycle) -->
+  <CarryToBiosculpterPod>Đưa {PAWN_labelShort} vào buồng tái tạo (chu trình {CYCLE})</CarryToBiosculpterPod>
+  <!-- EN: Cannot carry to biosculpter pod -->
+  <CannotCarryToBiosculpterPod>Không thể đưa vào buồng tái tạo sinh học</CannotCarryToBiosculpterPod>
+  <!-- EN: No available biosculpter pod. -->
+  <NoBiosculpterPod>Không có buồng tái tạo sinh học nào khả dụng.</NoBiosculpterPod>
+  <!-- EN: Nutrition not loaded -->
+  <BiosculpterNutritionNotLoaded>Chưa nạp dinh dưỡng</BiosculpterNutritionNotLoaded>
+  <!-- EN: Occupied -->
+  <BiosculpterOccupied>Đang có người sử dụng</BiosculpterOccupied>
+  <!-- EN: Cannot enter -->
+  <CannotEnter>Không thể vào</CannotEnter>
+  <!-- EN: Cannot start {0} cycle -->
+  <BiosculpterCannotStartCycle>Không thể bắt đầu chu trình {0}</BiosculpterCannotStartCycle>
+  <!-- EN: Cannot find cycle ingredients ({INGREDIENTS}) -->
+  <BiosculpterMissingIngredients>Không tìm thấy nguyên liệu cho chu trình ({INGREDIENTS})</BiosculpterMissingIngredients>
+  <!-- EN: Nobody around can use this -->
+  <BiosculpterNoEligiblePawns>Không có ai xung quanh có thể dùng vật này</BiosculpterNoEligiblePawns>
+  <!-- EN: Biotuned to {PAWN_labelShort} and {PAWN_pronoun} isn't around -->
+  <BiosculpterNoEligiblePawnsBiotuned>Đã đồng điệu sinh học với {PAWN_labelShort} nhưng {PAWN_pronoun} không ở gần đây</BiosculpterNoEligiblePawnsBiotuned>
+  <!-- EN: Auto load nutrition -->
+  <BiosculpterAutoLoadNutritionLabel>Tự động nạp dinh dưỡng</BiosculpterAutoLoadNutritionLabel>
+  <!-- EN: Automatically load the nutrition required to run a cycle -->
+  <BiosculpterAutoLoadNutritionDescription>Tự động nạp lượng dinh dưỡng cần thiết để vận hành một chu trình</BiosculpterAutoLoadNutritionDescription>
+  <!-- EN: Auto age reversal for {PAWN_labelShort} -->
+  <BiosculpterAutoAgeReversalLabel>Tự động đảo ngược tuổi già cho {PAWN_labelShort}</BiosculpterAutoAgeReversalLabel>
+  <!-- EN: Automatically satisfy {PAWN_labelShort}'s desire to run a yearly age reversal treatment in this pod, in accordance with {PAWN_possessive} beliefs. {NEXTTREATMENT} -->
+  <BiosculpterAutoAgeReversalDescription>Tự động đáp ứng mong muốn thực hiện liệu trình đảo ngược tuổi già hằng năm của {PAWN_labelShort} trong buồng này, phù hợp với đức tin {PAWN_possessive}. {NEXTTREATMENT}</BiosculpterAutoAgeReversalDescription>
+  <!-- EN: If enabled, {PAWN_labelShort} will automatically take {PAWN_possessive} next treatment in {TIME} if the pod is ready. -->
+  <BiosculpterAutoAgeReversalDescriptionFuture>Nếu được bật, {PAWN_labelShort} sẽ tự động tiến hành liệu trình tiếp theo {PAWN_possessive} sau {TIME} nếu buồng đã sẵn sàng.</BiosculpterAutoAgeReversalDescriptionFuture>
+  <!-- EN: {PAWN_labelShort} already wants {PAWN_possessive} next treatment and will automatically begin one if this is enabled. -->
+  <BiosculpterAutoAgeReversalDescriptionNow>{PAWN_labelShort} hiện đã muốn thực hiện liệu trình tiếp theo {PAWN_possessive} và sẽ tự động bắt đầu một chu trình nếu tùy chọn này được bật.</BiosculpterAutoAgeReversalDescriptionNow>
+  <!-- EN: Collecting ingredients for biosculpter cycle -->
+  <BiosculpterJobReportCollectIngredients>Đang thu thập nguyên liệu cho chu trình tái tạo sinh học</BiosculpterJobReportCollectIngredients>
+</LanguageData>

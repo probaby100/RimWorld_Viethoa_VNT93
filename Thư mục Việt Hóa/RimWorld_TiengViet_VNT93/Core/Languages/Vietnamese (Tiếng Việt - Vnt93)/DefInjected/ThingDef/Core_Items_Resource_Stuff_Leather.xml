@@ -1,0 +1,122 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+<!-- EN: bearskin -->
+  <Leather_Bear.label>da gấu</Leather_Bear.label>
+  <!-- EN: The strong furry leather of a bear. Compared to most leather, it is quite a bit tougher and a bit better at all kinds of temperature regulation. -->
+  <Leather_Bear.description>Bộ da lông chắc khỏe của loài gấu. So với hầu hết các loại da khác, nó bền dai hơn hẳn và điều hòa nhiệt độ tốt hơn một chút trong mọi điều kiện.</Leather_Bear.description>
+  <Leather_Bear.stuffProps.stuffAdjective>da gấu</Leather_Bear.stuffProps.stuffAdjective>
+
+  <!-- EN: birdskin -->
+  <Leather_Bird.label>da chim</Leather_Bird.label>
+  <!-- EN: Tanned, dried, scraped bird skin. It is quite delicate. Without its feathers, it provides little protection from heat or cold. -->
+  <Leather_Bird.description>Da chim đã thuộc, phơi khô và cạo sạch. Nó khá mỏng manh. Không còn lông vũ, nó hầu như không giúp chống nóng hay chống lạnh.</Leather_Bird.description>
+  <Leather_Bird.stuffProps.stuffAdjective>da chim</Leather_Bird.stuffProps.stuffAdjective>
+
+  <!-- EN: bluefur -->
+  <Leather_Bluefur.label>da lông xanh</Leather_Bluefur.label>
+  <!-- EN: The furry pelt of muffalo. Recognizable by its distinctive blue tint. Good at temperature regulation in cold climates. -->
+  <Leather_Bluefur.description>Bộ da lông rậm của bò Muffalo. Dễ nhận ra nhờ sắc xanh lam đặc trưng. Điều hòa nhiệt độ tốt ở vùng khí hậu lạnh.</Leather_Bluefur.description>
+  <Leather_Bluefur.stuffProps.stuffAdjective>da lông xanh</Leather_Bluefur.stuffProps.stuffAdjective>
+
+  <!-- EN: camelhide -->
+  <Leather_Camel.label>da lạc đà</Leather_Camel.label>
+  <!-- EN: Tanned, dried, scraped camel skin. Good at temperature regulation in hot climates. -->
+  <Leather_Camel.description>Da lạc đà đã thuộc, phơi khô và cạo sạch. Điều hòa nhiệt độ tốt ở vùng khí hậu nóng.</Leather_Camel.description>
+  <Leather_Camel.stuffProps.stuffAdjective>da lạc đà</Leather_Camel.stuffProps.stuffAdjective>
+
+  <!-- EN: chinchilla fur -->
+  <Leather_Chinchilla.label>da lông chinchilla</Leather_Chinchilla.label>
+  <!-- EN: Tanned, dried, scraped chinchilla skin. Known as an extremely luxurious and insulating fur, it is exceptionally valuable. -->
+  <Leather_Chinchilla.description>Da chinchilla đã thuộc, phơi khô và cạo sạch. Nổi tiếng là loại lông thú cực kỳ xa xỉ và giữ nhiệt tốt, có giá trị đặc biệt cao.</Leather_Chinchilla.description>
+  <Leather_Chinchilla.stuffProps.stuffAdjective>da lông chinchilla</Leather_Chinchilla.stuffProps.stuffAdjective>
+
+  <!-- EN: dog leather -->
+  <Leather_Dog.label>da chó</Leather_Dog.label>
+  <!-- EN: Tanned, dried, scraped skin. A good traditional material for making clothes and bags. -->
+  <Leather_Dog.description>Da đã thuộc, phơi khô và cạo sạch. Một vật liệu truyền thống tốt để may quần áo và túi.</Leather_Dog.description>
+  <Leather_Dog.stuffProps.stuffAdjective>da chó</Leather_Dog.stuffProps.stuffAdjective>
+
+  <!-- EN: elephant leather -->
+  <Leather_Elephant.label>da voi</Leather_Elephant.label>
+  <!-- EN: Tanned, dried, scraped elephant skin. While quite tough, it is a poor insulator. -->
+  <Leather_Elephant.description>Da voi đã thuộc, phơi khô và cạo sạch. Tuy khá bền dai nhưng khả năng cách nhiệt lại kém.</Leather_Elephant.description>
+  <Leather_Elephant.stuffProps.stuffAdjective>da voi</Leather_Elephant.stuffProps.stuffAdjective>
+
+  <!-- EN: foxfur -->
+  <Leather_Fox.label>da lông cáo</Leather_Fox.label>
+  <!-- EN: The pelt of a fox. It protects well from the cold and is quite luxurious, fetching a high price. -->
+  <Leather_Fox.description>Bộ da lông của loài cáo. Nó chống lạnh rất tốt và khá xa xỉ, bán được giá cao.</Leather_Fox.description>
+  <Leather_Fox.stuffProps.stuffAdjective>da lông cáo</Leather_Fox.stuffProps.stuffAdjective>
+
+  <!-- EN: guinea pig fur -->
+  <Leather_GuineaPig.label>da lông chuột lang</Leather_GuineaPig.label>
+  <!-- EN: Sheets of guinea pig fur. It is delicate, but luxurious. -->
+  <Leather_GuineaPig.description>Những tấm lông của chuột lang. Nó mỏng manh nhưng sang trọng.</Leather_GuineaPig.description>
+
+  <!-- EN: heavy fur -->
+  <Leather_Heavy.label>da lông dày</Leather_Heavy.label>
+  <!-- EN: Thick leather covered in a long, rugged mat of fur. Harvested from a large, hardy animal. This thick skin insulates and protects very well. -->
+  <Leather_Heavy.description>Lớp da dày phủ một thảm lông dài và thô ráp. Thu được từ một loài thú to lớn, dẻo dai. Lớp da dày này cách nhiệt và bảo vệ rất tốt.</Leather_Heavy.description>
+  <Leather_Heavy.stuffProps.stuffAdjective>da lông dày</Leather_Heavy.stuffProps.stuffAdjective>
+
+  <!-- EN: human leather -->
+  <Leather_Human.label>da người</Leather_Human.label>
+  <!-- EN: Tanned, dried, scraped human skin. Most people find this material horrifying. Some find it fascinating. While a decent leather, it neither protects nor insulates particularly well. -->
+  <Leather_Human.description>Da người đã thuộc, phơi khô và cạo sạch. Hầu hết mọi người thấy vật liệu này thật kinh hoàng. Một số lại thấy nó đầy mê hoặc. Tuy là một loại da dùng được, nó không bảo vệ hay cách nhiệt tốt lắm.</Leather_Human.description>
+  <Leather_Human.stuffProps.stuffAdjective>da người</Leather_Human.stuffProps.stuffAdjective>
+
+  <!-- EN: lightleather -->
+  <Leather_Light.label>da mỏng</Leather_Light.label>
+  <!-- EN: Lightweight, thin leather. Probably harvested from a small animal. Not as protective as thicker leathers. -->
+  <Leather_Light.description>Loại da mỏng và nhẹ. Có lẽ được thu từ một loài thú nhỏ. Không bảo vệ tốt bằng các loại da dày hơn.</Leather_Light.description>
+  <Leather_Light.stuffProps.stuffAdjective>da mỏng</Leather_Light.stuffProps.stuffAdjective>
+
+  <!-- EN: lizardskin -->
+  <Leather_Lizard.label>da thằn lằn</Leather_Lizard.label>
+  <!-- EN: The tanned skin of a cold-blooded reptile. Lizardskin is reasonably tough, but does not insulate well at all. -->
+  <Leather_Lizard.description>Lớp da đã thuộc của một loài bò sát máu lạnh. Da thằn lằn tương đối bền dai, nhưng cách nhiệt rất kém.</Leather_Lizard.description>
+  <Leather_Lizard.stuffProps.stuffAdjective>da thằn lằn</Leather_Lizard.stuffProps.stuffAdjective>
+
+  <!-- EN: panthera fur -->
+  <Leather_Panthera.label>da lông báo</Leather_Panthera.label>
+  <!-- EN: A soft furry pelt harvested from a big cat. It is difficult to pierce and insulates well against heat. -->
+  <Leather_Panthera.description>Một bộ da lông mềm mại thu được từ một loài mèo lớn. Nó khó bị đâm xuyên và cách nhiệt tốt trước sức nóng.</Leather_Panthera.description>
+  <Leather_Panthera.stuffProps.stuffAdjective>da lông báo</Leather_Panthera.stuffProps.stuffAdjective>
+
+  <!-- EN: patchleather -->
+  <Leather_Patch.label>da chắp vá</Leather_Patch.label>
+  <!-- EN: A weak textile created by cutting up and sewing together various types of leathers. Regardless of what kind of leather is used to create it, patchleather's irregular seams make it less tough and less insulating than any intact leather. -->
+  <Leather_Patch.description>Một loại vật liệu dệt yếu được tạo ra bằng cách cắt nhỏ và khâu ghép nhiều loại da lại với nhau. Bất kể dùng loại da nào để tạo ra nó, các đường nối không đều của da chắp vá khiến nó kém bền và kém cách nhiệt hơn bất kỳ loại da nguyên vẹn nào.</Leather_Patch.description>
+  <Leather_Patch.stuffProps.stuffAdjective>da chắp vá</Leather_Patch.stuffProps.stuffAdjective>
+
+  <!-- EN: pigskin -->
+  <Leather_Pig.label>da lợn</Leather_Pig.label>
+  <!-- EN: Tanned, dried, scraped pig skin. While a decent leather, it neither protects nor insulates particularly well. -->
+  <Leather_Pig.description>Da lợn đã thuộc, phơi khô và cạo sạch. Tuy là một loại da dùng được, nó không bảo vệ hay cách nhiệt tốt lắm.</Leather_Pig.description>
+  <Leather_Pig.stuffProps.stuffAdjective>da lợn</Leather_Pig.stuffProps.stuffAdjective>
+
+  <!-- EN: plainleather -->
+  <Leather_Plain.label>da thường</Leather_Plain.label>
+  <!-- EN: Tanned, dried, scraped skin. A good traditional material for making clothes and bags. -->
+  <Leather_Plain.description>Da đã thuộc, phơi khô và cạo sạch. Một vật liệu truyền thống tốt để may quần áo và túi.</Leather_Plain.description>
+  <Leather_Plain.stuffProps.stuffAdjective>da thường</Leather_Plain.stuffProps.stuffAdjective>
+
+  <!-- EN: rhinoceros leather -->
+  <Leather_Rhinoceros.label>da tê giác</Leather_Rhinoceros.label>
+  <!-- EN: Tanned, dried, scraped rhinoceros skin. It is exceptionally durable in combat, but provides little protection from weather. -->
+  <Leather_Rhinoceros.description>Da tê giác đã thuộc, phơi khô và cạo sạch. Nó bền bỉ vượt trội trong chiến đấu, nhưng ít bảo vệ khỏi thời tiết.</Leather_Rhinoceros.description>
+  <Leather_Rhinoceros.stuffProps.stuffAdjective>da tê giác</Leather_Rhinoceros.stuffProps.stuffAdjective>
+
+  <!-- EN: thrumbofur -->
+  <Leather_Thrumbo.label>lông Thrumbo</Leather_Thrumbo.label>
+  <!-- EN: Furry pelt of a thrumbo. Luxurious and extraordinarily durable. Used for the highest-quality crafts for its insulation and strength. -->
+  <Leather_Thrumbo.description>Bộ lông của thú Thrumbo. Xa xỉ và bền bỉ phi thường. Được dùng cho những món đồ thủ công thượng hạng nhất nhờ khả năng cách nhiệt và độ bền của nó.</Leather_Thrumbo.description>
+  <Leather_Thrumbo.stuffProps.stuffAdjective>lông Thrumbo</Leather_Thrumbo.stuffProps.stuffAdjective>
+
+  <!-- EN: wolfskin -->
+  <Leather_Wolf.label>da sói</Leather_Wolf.label>
+  <!-- EN: A soft furry pelt harvested from a wolf-like creature. It is difficult to pierce and insulates well against cold. -->
+  <Leather_Wolf.description>Một bộ da lông mềm mại thu được từ một sinh vật giống chó sói. Nó khó bị đâm xuyên và cách nhiệt tốt trước cái lạnh.</Leather_Wolf.description>
+  <Leather_Wolf.stuffProps.stuffAdjective>da sói</Leather_Wolf.stuffProps.stuffAdjective>
+  
+</LanguageData>

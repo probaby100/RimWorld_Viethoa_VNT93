@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+<!-- Grav engine/substructrues -->
+  <!-- EN: Are you sure you want to launch?\n\nYour current map, as well as anything not on gravship substructure, will be permanently lost. The launch process is destructive, meaning you won't be able to return. Build a grav anchor to prevent this map from being destroyed. -->
+  <ConfirmGravEngineLaunch>Bạn có chắc chắn muốn phóng tàu không?\n\nBản đồ hiện tại của bạn, cũng như bất kỳ thứ gì không nằm trên cấu trúc nền tàu phản trọng lực, sẽ bị mất vĩnh viễn. Quá trình phóng mang tính hủy diệt, nghĩa là bạn sẽ không thể quay lại được. Hãy xây dựng một mỏ neo phản trọng lực để ngăn bản đồ này bị phá hủy.</ConfirmGravEngineLaunch>
+  <!-- EN: Warning -->
+  <GravEngineWarning>Cảnh báo</GravEngineWarning>
+  <!-- EN: The following people will be left behind -->
+  <PeopleWillBeLeftBehind>Những người sau đây sẽ bị bỏ lại</PeopleWillBeLeftBehind>
+  <!-- EN: The following will be left behind -->
+  <AnimalsWillBeLeftBehind>Những đối tượng sau đây sẽ bị bỏ lại</AnimalsWillBeLeftBehind>
+  <!-- EN: The following people and animals from another faction will be taken with you. This will upset their faction, potentially turning them hostile -->
+  <PawnsKidnappedOnGravship>Những người và động vật sau đây thuộc một phe khác sẽ bị đưa đi cùng bạn. Điều này sẽ làm phật ý phe của họ, có khả năng khiến họ trở nên thù địch</PawnsKidnappedOnGravship>
+  <!-- EN: The following buildings are not fully on the gravship and will be left behind -->
+  <BuildingsWillBeLeftBehind>Những công trình sau đây không nằm hoàn toàn trên tàu phản trọng lực và sẽ bị bỏ lại</BuildingsWillBeLeftBehind>
+  <!-- EN: Some substructure has invalid placement and will be left behind -->
+  <SubstructureWillBeLeftBehind>Một số phần cấu trúc nền đặt không hợp lệ và sẽ bị bỏ lại</SubstructureWillBeLeftBehind>
+  <!-- EN: Disconnected from grav engine -->
+  <DisconnectedSubstructure>Đã ngắt kết nối với động cơ phản trọng lực</DisconnectedSubstructure>
+  <!-- EN: Under rock roof -->
+  <SubstructureUnderRockRoof>Nằm dưới trần đá</SubstructureUnderRockRoof>
+  <!-- EN: Out of range -->
+  <SubstructureOutsideFootprint>Nằm ngoài phạm vi</SubstructureOutsideFootprint>
+
+  <!-- EN: {0} has high hopes for your new gravship and wants to christen it with a good name. What should your gravship be called? -->
+  <NamePlayerGravshipMessage>{0} đặt rất nhiều kỳ vọng vào con tàu phản trọng lực mới của bạn và muốn đặt cho nó một cái tên thật hay. Con tàu phản trọng lực của bạn nên được đặt tên là gì?</NamePlayerGravshipMessage>
+  <!-- EN: The gravship is now known as {0}. -->
+  <PlayerGravshipGainsName>Con tàu phản trọng lực giờ được gọi là {0}.</PlayerGravshipGainsName>
+  <!-- EN: That name isn't valid. -->
+  <PlayerGravshipNameIsInvalid>Tên đó không hợp lệ.</PlayerGravshipNameIsInvalid>
+
+  <!-- EN: Force visitors to leave -->
+  <GravshipForceVisitorsToLeaveLabel>Buộc khách rời khỏi tàu</GravshipForceVisitorsToLeaveLabel>
+  <!-- EN: Wait for all visitors to leave the gravship before launching. This won’t affect enemies, prisoners, or downed visitors. -->
+  <GravshipForceVisitorsToLeaveTooltip>Chờ tất cả khách rời khỏi tàu phản trọng lực trước khi phóng. Điều này sẽ không ảnh hưởng đến kẻ địch, tù nhân hoặc những vị khách đang bị gục.</GravshipForceVisitorsToLeaveTooltip>
+  <!-- EN: Board colony animals -->
+  <GravshipBoardColonyAnimalsLabel>Đưa động vật thuộc địa lên tàu</GravshipBoardColonyAnimalsLabel>
+  <!-- EN: Order all colony animals to board the gravship. The gravship won’t launch until they are aboard. -->
+  <GravshipBoardColonyAnimalsTooltip>Ra lệnh cho toàn bộ động vật của khu thuộc địa lên tàu phản trọng lực. Tàu phản trọng lực sẽ không phóng cho đến khi chúng lên tàu đầy đủ.</GravshipBoardColonyAnimalsTooltip>
+  <!-- EN: Board colony mechanoids -->
+  <GravshipBoardColonyMechsLabel>Đưa cơ giới thuộc địa lên tàu</GravshipBoardColonyMechsLabel>
+  <!-- EN: Order all colony mechanoids to board the gravship. The gravship won’t launch until they are aboard. -->
+  <GravshipBoardColonyMechsTooltip>Ra lệnh cho toàn bộ cơ giới của khu thuộc địa lên tàu phản trọng lực. Tàu phản trọng lực sẽ không phóng cho đến khi chúng lên tàu đầy đủ.</GravshipBoardColonyMechsTooltip>
+
+  <!-- EN: {0} are hostile. If you land here they will attack you. -->
+  <ConfirmLandOnHostileFactionBase>{0} đang thù địch. Nếu bạn hạ cánh tại đây, họ sẽ tấn công bạn.</ConfirmLandOnHostileFactionBase>
+  <!-- EN: Landing here will be seen as an aggressive act by {0}. They will become hostile and attack. -->
+  <ConfirmLandOnNeutralFactionBase>Việc hạ cánh tại đây sẽ bị {0} xem là hành động gây hấn. Họ sẽ trở nên thù địch và tấn công.</ConfirmLandOnNeutralFactionBase>
+
+  <!-- EN: Land here anyway? -->
+  <ConfirmLand>Vẫn hạ cánh tại đây chứ?</ConfirmLand>
+
+  <!-- EN: Orbital locations are dangerous. Make sure you're prepared:\n - Equip your colonists with vacsuits or other advanced armors.\n - Plan your return trip. Living in orbit for extended periods is extremely challenging. -->
+  <OrbitalWarning>Các khu vực trên quỹ đạo rất nguy hiểm. Hãy đảm bảo bạn đã chuẩn bị kỹ lưỡng:\n - Trang bị cho dân thuộc địa bộ đồ chân không hoặc các bộ giáp tiên tiến khác.\n - Lên kế hoạch cho chuyến trở về. Sinh tồn dài ngày trên quỹ đạo vô cùng khắc nghiệt.</OrbitalWarning>
+  <!-- EN: Prepare your gravship for orbit:\n- Use airtight walls and doors.\n- Ensure rooms are well heated and fully roofed.\n- Construct oxygen pumps. -->
+  <OrbitalWarning_Gravship>Chuẩn bị tàu phản trọng lực của bạn để lên quỹ đạo:\n- Sử dụng tường và cửa kín khí.\n- Đảm bảo các phòng được sưởi ấm đầy đủ và lợp mái kín hoàn toàn.\n- Xây dựng máy bơm oxy.</OrbitalWarning_Gravship>
+  <!-- EN: Warning -->
+  <OrbitalWarning_Warning>Cảnh báo</OrbitalWarning_Warning>
+  <!-- EN: Some exterior walls or doors are not airtight. -->
+  <OrbitalWarning_Vacuum>Một số tường ngoài hoặc cửa không kín khí.</OrbitalWarning_Vacuum>
+  <!-- EN: No functional heat sources. -->
+  <OrbitalWarning_NoHeatSources>Không có nguồn sưởi nào đang hoạt động.</OrbitalWarning_NoHeatSources>
+  <!-- EN: Few functional heat sources -->
+  <OrbitalWarning_FewHeatSources>Quá ít nguồn sưởi đang hoạt động</OrbitalWarning_FewHeatSources>
+  <!-- EN: No functional oxygen pumps. -->
+  <OrbitalWarning_NoOxygenPumps>Không có máy bơm oxy nào đang hoạt động.</OrbitalWarning_NoOxygenPumps>
+  <!-- EN: Few functional oxygen pumps -->
+  <OrbitalWarning_FewOxygenPumps>Quá ít máy bơm oxy đang hoạt động</OrbitalWarning_FewOxygenPumps>
+
+  <!-- EN: The shuttle does not have enough fuel to return from this destination. It may be stranded.\n\nYou currently have {0} fuel but need {1} fuel for a return flight.\n\nAre you sure you want to continue? -->
+  <ConfirmShuttleNotEnoughFuelToReturn>Tàu con thoi không có đủ nhiên liệu để bay trở về từ điểm đến này. Nó có thể bị mắc kẹt lại đó.\n\nBạn hiện có {0} nhiên liệu nhưng cần {1} nhiên liệu cho chuyến bay khứ hồi.\n\nBạn có chắc chắn muốn tiếp tục không?</ConfirmShuttleNotEnoughFuelToReturn>
+  <!-- EN: Caravan is immobile due to shuttle -->
+  <CaravanMovementSpeedShuttle>Đoàn lữ hành không thể di chuyển do có tàu con thoi</CaravanMovementSpeedShuttle>
+  <!-- EN: Refuel {0}x chemfuel -->
+  <RefuelShuttleCount>Nạp lại {0}x nhiên liệu hóa học</RefuelShuttleCount>
+  <!-- EN: Zoom range (gravship) {0} -->
+  <ZoomRangeGravshipCutscene>Phạm vi thu phóng (tàu phản trọng lực) {0}</ZoomRangeGravshipCutscene>
+
+</LanguageData>

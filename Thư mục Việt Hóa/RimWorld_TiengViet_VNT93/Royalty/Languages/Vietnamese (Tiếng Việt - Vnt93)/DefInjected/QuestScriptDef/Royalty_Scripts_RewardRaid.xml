@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+<!-- EN:
+    <li>questDescription(asker_factionLeader==True)->[asker_nameFull], [asker_faction_leaderTitle] of [asker_faction_name], wants you to help save one of [asker_possessive] caravans. The caravan is being hunted near [map_definite] by (*Threat)[numGroupsOf] [enemyFaction_pawnsPlural](/Threat) from [enemyFaction_name]. [asker_nameDef] wants you to signal the [enemyFaction_pawnsPlural] to draw them away from the caravan - and towards you.[endingCommon]</li>
+    <li>questDescription(asker_royalInCurrentFaction==True)->[asker_nameFull], a [asker_royalTitleInCurrentFaction] of [asker_faction_name], is making a request of you.\n\n(*Threat)[groupsOf](/Threat) from [enemyFaction_name] have been harassing [asker_possessive] caravans in the area. [asker_nameDef] asks that you send them a challenge message, attracting them to attack and eliminating the threat yourself.[endingCommon]</li>
+    <li>groupsOf(raidCount==1,priority=1)->[enemyFaction_pawnsPlural]</li>
+    <li>groupsOf->[numGroupsOf] [enemyFaction_pawnsPlural]</li>
+    <li>endingCommon(helpersCount==0)->\n\n[pawnKindsParagraph]\n\nIf you accept, the [enemyFaction_pawnsPlural] will arrive in [firstRaidDelayTicks_duration].</li>
+    <li>endingCommon(helpersCount>=1)->\n\n[pawnKindsParagraph][helpersParagraph]If you accept, the [enemyFaction_pawnsPlural] will arrive in [firstRaidDelayTicks_duration].</li>
+  -->
+  <ThreatReward_Raid_MiscReward.questDescriptionRules.rulesStrings>
+    <li>questDescription(asker_factionLeader==True)->[asker_nameFull], [asker_faction_leaderTitle] của [asker_faction_name], muốn bạn giúp giải cứu một trong các đoàn lữ hành [asker_possessive]. Đoàn lữ hành này đang bị (*Threat)[numGroupsOf] [enemyFaction_pawnsPlural](/Threat) từ phe [enemyFaction_name] truy đuổi gần [map_definite]. [asker_nameDef] muốn bạn phát tín hiệu cho đám [enemyFaction_pawnsPlural] để dụ chúng rời khỏi đoàn lữ hành - và kéo về phía bạn.[endingCommon]</li>
+    <li>questDescription(asker_royalInCurrentFaction==True)->[asker_nameFull], một [asker_royalTitleInCurrentFaction] của [asker_faction_name], đang đưa ra một yêu cầu cho bạn.\n\n(*Threat)[groupsOf](/Threat) từ phe [enemyFaction_name] liên tục quấy rối các đoàn lữ hành [asker_possessive] trong khu vực. [asker_nameDef] đề nghị bạn gửi cho chúng một thông điệp khiêu chiến, dụ chúng tấn công và tự tay bạn loại bỏ mối đe dọa này.[endingCommon]</li>
+    <li>groupsOf(raidCount==1,priority=1)->[enemyFaction_pawnsPlural]</li>
+    <li>groupsOf->[numGroupsOf] [enemyFaction_pawnsPlural]</li>
+    <li>endingCommon(helpersCount==0)->\n\n[pawnKindsParagraph]\n\nNếu bạn đồng ý, [enemyFaction_pawnsPlural] sẽ đến sau [firstRaidDelayTicks_duration].</li>
+    <li>endingCommon(helpersCount>=1)->\n\n[pawnKindsParagraph][helpersParagraph]Nếu bạn đồng ý, [enemyFaction_pawnsPlural] sẽ đến sau [firstRaidDelayTicks_duration].</li>
+  </ThreatReward_Raid_MiscReward.questDescriptionRules.rulesStrings>
+  <!-- EN:
+    <li>questName->[enemyFaction_pawnsPlural] of Fortune</li>
+    <li>questName->[violence] of Fortune</li>
+    <li>questName->[violence] for Hire</li>
+    <li>questName->[violence] for Profit</li>
+    <li>questName->Rewarded [violence]</li>
+    <li>questName->Paid [violence]</li>
+    <li>questName->Compensated [violence]</li>
+    <li>questName(reward==royalFavor)->[enemyFaction_pawnsPlural] for Favor</li>
+    <li>questName(reward==royalFavor)->[violence] for Favor</li>
+    <li>violence->Violence</li>
+    <li>violence->Battle</li>
+    <li>violence->Combat</li>
+    <li>violence->War</li>
+    <li>violence->Fighting</li>
+    <li>violence->Bloodshed</li>
+    <li>violence->Attack</li>
+    <li>violence->Defense</li>
+    <li>violence->Conflict</li>
+    <li>violence->Hostility</li>
+    <li>violence->Warfare</li>
+  -->
+  <ThreatReward_Raid_MiscReward.questNameRules.rulesStrings>
+    <li>questName->Cơ may từ [enemyFaction_pawnsPlural]</li>
+    <li>questName->[violence] hái ra tiền</li>
+    <li>questName->[violence] đánh thuê</li>
+    <li>questName->[violence] kiếm lời</li>
+    <li>questName->[violence] có thưởng</li>
+    <li>questName->[violence] có thù lao</li>
+    <li>questName->[violence] có đền đáp</li>
+    <li>questName(reward==royalFavor)->[enemyFaction_pawnsPlural] đổi danh dự</li>
+    <li>questName(reward==royalFavor)->[violence] vì danh dự</li>
+    <li>violence->Bạo lực</li>
+    <li>violence->Giao tranh</li>
+    <li>violence->Chiến đấu</li>
+    <li>violence->Chiến tranh</li>
+    <li>violence->Đụng độ</li>
+    <li>violence->Đổ máu</li>
+    <li>violence->Tấn công</li>
+    <li>violence->Phòng thủ</li>
+    <li>violence->Xung đột</li>
+    <li>violence->Thù địch</li>
+    <li>violence->Chiến sự</li>
+  </ThreatReward_Raid_MiscReward.questNameRules.rulesStrings>
+  
+</LanguageData>

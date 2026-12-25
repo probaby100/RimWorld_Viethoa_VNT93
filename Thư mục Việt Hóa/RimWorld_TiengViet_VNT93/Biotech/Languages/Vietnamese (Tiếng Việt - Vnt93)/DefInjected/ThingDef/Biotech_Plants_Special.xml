@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+<!-- EN: chopped polux stump -->
+  <ChoppedStump_Polux.label>gốc cây hút độc Polux bị chặt</ChoppedStump_Polux.label>
+  <!-- EN: A stump left behind after a polux tree has been felled. The stump can be extracted but yields very little usable wood. Left outdoors, the stump will deteriorate in time. -->
+  <ChoppedStump_Polux.description>Một gốc cây sót lại sau khi một cây hút độc Polux bị đốn hạ. Có thể nhổ bỏ gốc cây nhưng nó cho rất ít gỗ dùng được. Nếu để ngoài trời, gốc cây sẽ dần mục nát theo thời gian.</ChoppedStump_Polux.description>
+
+  <!-- EN: polux tree -->
+  <Plant_TreePolux.label>cây hút độc Polux</Plant_TreePolux.label>
+  <!-- EN: After generations of exposure, these trees have evolved to metabolize pollutants. By drawing pollutants from the ground through wide root networks, they slowly clean polluted terrain in their vicinity. However, they cannot do this if buildings are constructed over their roots.\n\nUnlike most methods of cleaning polluted terrain, polux trees do not create toxic wastepacks. -->
+  <Plant_TreePolux.description>Sau nhiều thế hệ tiếp xúc với độc tố, loài cây này đã tiến hóa để chuyển hóa các chất ô nhiễm. Bằng cách hút các chất ô nhiễm từ mặt đất thông qua mạng lưới rễ rộng lớn, chúng dần làm sạch địa hình bị ô nhiễm xung quanh. Tuy nhiên, chúng không thể làm điều này nếu có công trình được xây dựng đè lên phần rễ của chúng.\n\nKhông giống như hầu hết các phương pháp làm sạch địa hình bị ô nhiễm khác, cây hút độc Polux không tạo ra túi chất thải độc.</Plant_TreePolux.description>
+
+  <!-- EN: polux seed -->
+  <PoluxSeed.label>hạt giống Polux</PoluxSeed.label>
+  <!-- EN: The seed of a polux tree. It can be planted to create a new polux tree which will absorb pollution from nearby terrain. -->
+  <PoluxSeed.description>Hạt giống của một cây hút độc Polux. Có thể đem trồng để tạo ra một cây hút độc Polux mới giúp hấp thụ ô nhiễm từ địa hình gần đó.</PoluxSeed.description>
+
+  <!-- EN: smashed polux stump -->
+  <SmashedStump_Polux.label>gốc cây hút độc Polux bị phá nát</SmashedStump_Polux.label>
+  <!-- EN: The remnants of a polux tree destroyed by damage. It's ugly. The stump can be extracted but yields very little usable wood. Left outdoors, the stump will deteriorate in time. -->
+  <SmashedStump_Polux.description>Phần còn sót lại của một cây hút độc Polux bị phá hủy do sát thương. Nó trông rất xấu xí. Có thể nhổ bỏ gốc cây nhưng nó cho rất ít gỗ dùng được. Nếu để ngoài trời, gốc cây sẽ dần mục nát theo thời gian.</SmashedStump_Polux.description>
+  
+</LanguageData>

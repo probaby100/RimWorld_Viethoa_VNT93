@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+<!-- EN: bliss lobotomy -->
+  <BlissLobotomy.label>cắt thùy não an lạc</BlissLobotomy.label>
+  <!-- EN: Remove part of a person's brain, placing them in a state of bliss while rendering them incapable of intellectual and skilled labor. They will also learn more slowly, and be less likely to rebel or attempt a prison break. -->
+  <BlissLobotomy.description>Loại bỏ một phần não bộ của một người, đưa họ vào trạng thái an lạc nhưng đồng thời khiến họ mất khả năng thực hiện các công việc trí óc và chuyên môn. Họ cũng sẽ học hỏi chậm hơn, và ít có khả năng nổi loạn hay tìm cách vượt ngục hơn.</BlissLobotomy.description>
+  <!-- EN: Lobotomizing TargetA. -->
+  <BlissLobotomy.jobString>Đang phẫu thuật cắt thùy não TargetA.</BlissLobotomy.jobString>
+
+  <!-- EN: ghoul infusion -->
+  <GhoulInfusion.label>cấy ghép hóa quái nhân Ghoul</GhoulInfusion.label>
+  <!-- EN: Infuse a living person with an archotech shard to create a terrifying creature known as a ghoul. Ghouls are ferocious melee fighters and are incapable of work. They eat raw meat to survive but never sleep. Hungry ghouls are dangerous.\n\nGhouls created by this operation will be a part of your colony. -->
+  <GhoulInfusion.description>Cấy một mảnh vỡ hắc ám Archotech vào người sống để tạo ra một sinh vật đáng sợ gọi là quái nhân Ghoul. Quái nhân Ghoul là những chiến binh cận chiến hung dữ và không thể làm bất kỳ công việc nào. Chúng ăn thịt sống để sinh tồn nhưng không bao giờ ngủ. Quái nhân Ghoul khi bị đói sẽ rất nguy hiểm.\n\nQuái nhân Ghoul được tạo ra từ ca phẫu thuật này sẽ trở thành một thành viên của khu thuộc địa.</GhoulInfusion.description>
+  <!-- EN: Ghoulizing TargetA. -->
+  <GhoulInfusion.jobString>Đang biến đổi TargetA thành quái nhân Ghoul.</GhoulInfusion.jobString>
+
+  <!-- EN: surgical inspection -->
+  <SurgicalInspection.label>kiểm tra phẫu thuật</SurgicalInspection.label>
+  <!-- EN: An invasive surgery to find any hidden abnormalities within a patient. -->
+  <SurgicalInspection.description>Một ca phẫu thuật xâm lấn nhằm tìm kiếm mọi bất thường tiềm ẩn bên trong cơ thể bệnh nhân.</SurgicalInspection.description>
+  <!-- EN: Surgically inspecting TargetA. -->
+  <SurgicalInspection.jobString>Đang kiểm tra phẫu thuật cho TargetA.</SurgicalInspection.jobString>
+  
+</LanguageData>

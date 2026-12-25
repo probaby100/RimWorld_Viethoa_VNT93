@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+<!-- EN: ambrosia addiction -->
+  <AmbrosiaAddiction.label>nghiện quả Ambrosia</AmbrosiaAddiction.label>
+  <!-- EN: A chemical addiction to ambrosia. Long-term presence of ambrosia has caused neurological adaptations at the cellular level, so the brain can no longer function properly without the drug.\n\nWithout regular doses of ambrosia, withdrawal symptoms will begin. However, extended abstinence will force the brain to adapt back to its normal state, resolving the addiction. -->
+  <AmbrosiaAddiction.description>Chứng nghiện quả Ambrosia về mặt hóa học. Sự hiện diện lâu dài của quả Ambrosia đã gây ra những biến đổi thích nghi thần kinh ở cấp độ tế bào, khiến não bộ không còn hoạt động bình thường được nữa nếu thiếu chất này.\n\nNếu không tiếp tục nạp quả Ambrosia đều đặn, các triệu chứng cai sẽ bắt đầu xuất hiện. Tuy nhiên, việc kiêng khem kéo dài sẽ buộc não bộ phải thích nghi trở lại trạng thái bình thường, giúp dứt hẳn cơn nghiện.</AmbrosiaAddiction.description>
+  <!-- EN: withdrawal -->
+  <AmbrosiaAddiction.stages.withdrawal.label>hội chứng cai</AmbrosiaAddiction.stages.withdrawal.label>
+  
+  <!-- EN: ambrosia warmth -->
+  <AmbrosiaHigh.label>hơi ấm quả Ambrosia</AmbrosiaHigh.label>
+  <!-- EN: Ambrosia chemicals in the bloodstream. It lifts the mood. -->
+  <AmbrosiaHigh.description>Các hoạt chất của quả Ambrosia đang lưu thông trong máu, giúp cải thiện tâm trạng.</AmbrosiaHigh.description>
+  
+  <!-- EN: ambrosia tolerance -->
+  <AmbrosiaTolerance.label>dung nạp quả Ambrosia</AmbrosiaTolerance.label>
+  <!-- EN: A built-up tolerance to ambrosia. The more severe this tolerance is, the more ambrosia it takes to get the same effect. -->
+  <AmbrosiaTolerance.description>Khả năng dung nạp quả Ambrosia được tích tụ theo thời gian. Mức dung nạp này càng cao thì càng cần nhiều quả Ambrosia hơn để đạt được cùng một hiệu quả.</AmbrosiaTolerance.description>
+  <!-- EN: small -->
+  <AmbrosiaTolerance.stages.small.label>ít</AmbrosiaTolerance.stages.small.label>
+  <!-- EN: large -->
+  <AmbrosiaTolerance.stages.large.label>nhiều</AmbrosiaTolerance.stages.large.label>
+  <!-- EN: massive -->
+  <AmbrosiaTolerance.stages.massive.label>cực lớn</AmbrosiaTolerance.stages.massive.label>
+  
+</LanguageData>

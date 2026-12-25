@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+<!-- EN: climate adjustment -->
+  <ClimateAdjustment.label>điều chỉnh khí hậu</ClimateAdjustment.label>
+  <!-- EN: A nearby climate adjuster is shifting the temperature. -->
+  <ClimateAdjustment.description>Một máy điều chỉnh khí hậu gần đó đang làm thay đổi nhiệt độ.</ClimateAdjustment.description>
+  <!-- EN: A climate adjuster machine has begun shifting the temperature. -->
+  <ClimateAdjustment.letterText>Một cỗ máy điều chỉnh khí hậu đã bắt đầu làm thay đổi nhiệt độ.</ClimateAdjustment.letterText>
+
+  <!-- EN: EMI field -->
+  <EMIField.label>trường nhiễu điện từ EMI</EMIField.label>
+  <!-- EN: An electromagnetic interference dynamo is projecting an EM interference field, disabling electrical devices. -->
+  <EMIField.description>Một máy phát nhiễu điện từ EMI đang phóng ra một trường nhiễu điện từ, làm tê liệt các thiết bị điện.</EMIField.description>
+  <!-- EN: a distant EMI dynamo will blast [map_definite] with an EMI field, shutting down electrical devices for [gameConditionDuration_duration] -->
+  <EMIField.descriptionFuture>một máy phát nhiễu điện từ EMI ở xa sẽ phóng trường EMI vào [map_definite], làm ngừng hoạt động các thiết bị điện trong [gameConditionDuration_duration]</EMIField.descriptionFuture>
+  <!-- EN: The EMI field has disappeared. -->
+  <EMIField.endMessage>Trường EMI đã biến mất.</EMIField.endMessage>
+  <!-- EN: An EMI field has been generated. It is disabling electrical devices. -->
+  <EMIField.letterText>Một trường EMI đã được tạo ra. Nó đang làm tê liệt các thiết bị điện.</EMIField.letterText>
+
+  <!-- EN: giant smoke cloud -->
+  <GiantSmokeCloud.label>đám mây khói khổng lồ</GiantSmokeCloud.label>
+  <!-- EN: A nearby smoke spewer is reducing sunlight in this region. -->
+  <GiantSmokeCloud.description>Một máy phun khói gần đó đang làm giảm ánh sáng mặt trời trong khu vực này.</GiantSmokeCloud.description>
+  <!-- EN: A smoke spewer machine has begun obscuring the sun. -->
+  <GiantSmokeCloud.letterText>Một cỗ máy phun khói đã bắt đầu che khuất mặt trời.</GiantSmokeCloud.letterText>
+
+  <!-- EN: psychic suppression -->
+  <PsychicSuppression.label>chế ngự tâm linh</PsychicSuppression.label>
+  <!-- EN: A psychic suppression field is affecting {0}s and reducing their consciousness. The effect is modulated by an individual's psychic sensitivity. -->
+  <PsychicSuppression.description>Một trường chế ngự tâm linh đang tác động lên những cá thể giới {0} và làm giảm ý thức của họ. Hiệu ứng này bị điều chỉnh bởi độ nhạy tâm linh của từng cá nhân.</PsychicSuppression.description>
+  <!-- EN: a psychic suppression wave will reduce the consciousness of all [psychicSuppressorGender]s around [map_definite] for [gameConditionDuration_duration] -->
+  <PsychicSuppression.descriptionFuture>một làn sóng chế ngự tâm linh sẽ làm giảm ý thức của tất cả những cá thể giới [psychicSuppressorGender] quanh [map_definite] trong [gameConditionDuration_duration]</PsychicSuppression.descriptionFuture>
+  <!-- EN: The psychic suppressor field has dissipated. -->
+  <PsychicSuppression.endMessage>Trường chế ngự tâm linh đã tan biến.</PsychicSuppression.endMessage>
+  <!-- EN: A psychic suppressor field has begun reducing the consciousness of {0}s across the whole region. The effect is modulated by an individual's psychic sensitivity. -->
+  <PsychicSuppression.letterText>Một trường chế ngự tâm linh đã bắt đầu làm giảm ý thức của những cá thể giới {0} trên toàn khu vực. Hiệu ứng này bị điều chỉnh bởi độ nhạy tâm linh của từng cá nhân.</PsychicSuppression.letterText>
+
+  <!-- EN: sun blocked -->
+  <SunBlocker.label>mặt trời bị che khuất</SunBlocker.label>
+  <!-- EN: A nearby sun blocker machine is turning the upper atmosphere opaque, blocking the sun. -->
+  <SunBlocker.description>Một cỗ máy che mặt trời gần đó đang làm tầng khí quyển trên cao trở nên mờ đục, chắn hết ánh nắng mặt trời.</SunBlocker.description>
+  <!-- EN: A sun blocker machine has begun blocking the sun. -->
+  <SunBlocker.letterText>Một cỗ máy che mặt trời đã bắt đầu chắn ánh nắng mặt trời.</SunBlocker.letterText>
+
+  <!-- EN: toxic spewer -->
+  <ToxicSpewer.label>máy phun độc</ToxicSpewer.label>
+  <!-- EN: A nearby toxic spewer is blanketing this whole region with poison. -->
+  <ToxicSpewer.description>Một máy phun độc gần đó đang bao phủ toàn bộ khu vực này bằng chất độc.</ToxicSpewer.description>
+  <!-- EN: A toxic spewer machine has begun blanketing the whole region with poison. -->
+  <ToxicSpewer.letterText>Một cỗ máy phun độc đã bắt đầu bao phủ toàn bộ khu vực này bằng chất độc.</ToxicSpewer.letterText>
+
+  <!-- EN: forced weather -->
+  <WeatherController.label>thời tiết cưỡng bức</WeatherController.label>
+  <!-- EN: A nearby weather controller is forcing the weather into this configuration. -->
+  <WeatherController.description>Một bộ điều khiển thời tiết gần đó đang cưỡng bức thời tiết theo thiết lập này.</WeatherController.description>
+  <!-- EN: a weather-control system will force the weather around [map_definite] to be [forcedWeather_indefinite] for [gameConditionDuration_duration] -->
+  <WeatherController.descriptionFuture>một hệ thống điều khiển thời tiết sẽ cưỡng bức thời tiết quanh [map_definite] trở thành [forcedWeather_indefinite] trong [gameConditionDuration_duration]</WeatherController.descriptionFuture>
+  <!-- EN: The weather controller is no longer changing the weather. -->
+  <WeatherController.endMessage>Bộ điều khiển thời tiết không còn làm thay đổi thời tiết nữa.</WeatherController.endMessage>
+  <!-- EN: A weather controller machine has begun affecting the weather. -->
+  <WeatherController.letterText>Một cỗ máy điều khiển thời tiết đã bắt đầu tác động lên thời tiết.</WeatherController.letterText>
+  
+</LanguageData>

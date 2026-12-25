@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+<!-- EN: defoliator -->
+  <Defoliator.label>máy diệt thực vật</Defoliator.label>
+  <!-- EN: An area-denial device which annihilates nearby plants without affecting animals.\n\nIn planetary wars, these weapons are scattered across farmlands or jungles to deny the enemy food or cover. They're usually associated with orbital-drop mechanoid swarms. -->
+  <Defoliator.description>Một thiết bị phong tỏa khu vực chuyên hủy diệt thực vật xung quanh mà không làm hại đến động vật.\n\nTrong các cuộc chiến hành tinh, những vũ khí này được rải khắp các vùng đất nông nghiệp hoặc rừng rậm nhằm tước đoạt nguồn lương thực và chỗ ẩn nấp của kẻ địch. Chúng thường đi kèm với các bầy cơ giới đổ bộ từ quỹ đạo.</Defoliator.description>
+  
+  <!-- EN: unstable power cell -->
+  <UnstablePowerCell.label>pin năng lượng bất ổn</UnstablePowerCell.label>
+  <!-- EN: A mechanoid power generation unit. The vanometric power core will run forever, extracting energy from quantum foam fluctuations.\n\nAn internal amplifier system makes it unstable. If damaged, the unit will generate a massive explosion.\n\nSome brave humans steal these from mechanoids for their own use as power plants or defensive bombs. However, an unintentional detonation can be devastating. -->
+  <UnstablePowerCell.description>Một khối phát điện của cơ giới. Lõi phát điện lượng tử vĩnh cửu bên trong sẽ vận hành mãi mãi, trích xuất năng lượng từ những thăng giáng trong bọt lượng tử.\n\nMột hệ thống khuếch đại bên trong khiến nó trở nên bất ổn. Nếu bị hư hại, khối thiết bị này sẽ tạo ra một vụ nổ lớn.\n\nMột số con người táo bạo đánh cắp những thiết bị này từ phe cơ giới để tự sử dụng làm nguồn phát điện hoặc bom phòng thủ. Tuy nhiên, một vụ kích nổ ngoài ý muốn có thể gây ra hậu quả thảm khốc.</UnstablePowerCell.description>
+  
+</LanguageData>

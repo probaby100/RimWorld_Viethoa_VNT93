@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+<!-- EN: scarification -->
+  <Scarification.label>sẹo khắc</Scarification.label>
+  <!-- EN: An artistic scar carefully carved into the flesh for ritual or artistic purposes. -->
+  <Scarification.description>Một vết sẹo nghệ thuật được cẩn thận khắc vào da thịt vì mục đích nghi lễ hoặc thẩm mỹ.</Scarification.description>
+  <!-- EN: scarification -->
+  <Scarification.comps.HediffComp_GetsPermanent.permanentLabel>sẹo khắc</Scarification.comps.HediffComp_GetsPermanent.permanentLabel>
+  <!-- EN: a scarification -->
+  <Scarification.labelNoun>một vết sẹo khắc</Scarification.labelNoun>
+  <!-- EN: {0} in the {1} -->
+  <Scarification.labelNounPretty>{0} ở {1}</Scarification.labelNounPretty>
+  
+</LanguageData>

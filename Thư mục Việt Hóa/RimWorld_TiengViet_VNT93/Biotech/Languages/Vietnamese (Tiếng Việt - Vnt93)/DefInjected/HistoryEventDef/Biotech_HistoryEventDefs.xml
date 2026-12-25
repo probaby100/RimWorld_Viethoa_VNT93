@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+<!-- EN: absorbed xenogerm -->
+  <AbsorbedXenogerm.label>đã hấp thụ phôi gen cấy ghép</AbsorbedXenogerm.label>
+  
+  <!-- EN: extracted hemogen from member -->
+  <ExtractedHemogenPack.label>đã trích xuất tinh chất máu từ thành viên</ExtractedHemogenPack.label>
+  
+  <!-- EN: polluted base -->
+  <PollutedBase.label>làm ô nhiễm căn cứ</PollutedBase.label>
+  
+  <!-- EN: polluted nearby site -->
+  <PollutedNearbySite.label>làm ô nhiễm khu vực lân cận</PollutedNearbySite.label>
+  
+  <!-- EN: toxic waste dumping -->
+  <ToxicWasteDumping.label>xả chất thải độc</ToxicWasteDumping.label>
+  
+</LanguageData>

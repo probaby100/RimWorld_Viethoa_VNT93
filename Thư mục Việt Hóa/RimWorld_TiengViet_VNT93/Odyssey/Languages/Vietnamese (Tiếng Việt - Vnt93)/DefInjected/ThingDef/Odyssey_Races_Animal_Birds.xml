@@ -1,0 +1,124 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+<!-- EN: bluebird -->
+  <Bluebird.label>chim thanh điểu</Bluebird.label>
+  <!-- EN: A small songbird with vibrant blue plumage. -->
+  <Bluebird.description>Một loài chim biết hót nhỏ bé với bộ lông màu xanh lam rực rỡ.</Bluebird.description>
+  <!-- EN: claws -->
+  <Bluebird.tools.claws.label>vuốt</Bluebird.tools.claws.label>
+  <!-- EN: beak -->
+  <Bluebird.tools.beak.label>mỏ</Bluebird.tools.beak.label>
+  <!-- EN: head -->
+  <Bluebird.tools.head.label>đầu</Bluebird.tools.head.label>
+
+  <!-- EN: crow -->
+  <Crow.label>quạ</Crow.label>
+  <!-- EN: Intelligent black birds with complex social structures. With a little patience, crows can be trained to perform a number of fairly complex tasks. -->
+  <Crow.description>Loài chim lông đen thông minh với cấu trúc xã hội phức tạp. Chỉ cần một chút kiên nhẫn, loài quạ có thể được huấn luyện để thực hiện một số nhiệm vụ khá phức tạp.</Crow.description>
+  <!-- EN: claws -->
+  <Crow.tools.claws.label>vuốt</Crow.tools.claws.label>
+  <!-- EN: beak -->
+  <Crow.tools.beak.label>mỏ</Crow.tools.beak.label>
+  <!-- EN: head -->
+  <Crow.tools.head.label>đầu</Crow.tools.head.label>
+
+  <!-- EN: flamingo -->
+  <Flamingo.label>hồng hạc</Flamingo.label>
+  <!-- EN: A wading bird known for their vibrant pink plumage. Their long legs are well adapted to shallow waters. -->
+  <Flamingo.description>Một loài chim lội nước nổi tiếng với bộ lông màu hồng rực rỡ. Đôi chân dài của chúng thích nghi rất tốt với vùng nước nông.</Flamingo.description>
+  <!-- EN: claws -->
+  <Flamingo.tools.claws.label>vuốt</Flamingo.tools.claws.label>
+  <!-- EN: beak -->
+  <Flamingo.tools.beak.label>mỏ</Flamingo.tools.beak.label>
+  <!-- EN: head -->
+  <Flamingo.tools.head.label>đầu</Flamingo.tools.head.label>
+
+  <!-- EN: heron -->
+  <Heron.label>chim diệc</Heron.label>
+  <!-- EN: Long-legged and long-necked birds. They tend to live in marshy habitats. -->
+  <Heron.description>Loài chim chân dài và cổ dài. Chúng có xu hướng sinh sống ở những môi trường đầm lầy.</Heron.description>
+  <!-- EN: claws -->
+  <Heron.tools.claws.label>vuốt</Heron.tools.claws.label>
+  <!-- EN: beak -->
+  <Heron.tools.beak.label>mỏ</Heron.tools.beak.label>
+  <!-- EN: head -->
+  <Heron.tools.head.label>đầu</Heron.tools.head.label>
+
+  <!-- EN: macaw -->
+  <Macaw.label>vẹt đuôi dài</Macaw.label>
+  <!-- EN: A parrot known for its intelligence and its brilliant plumage. -->
+  <Macaw.description>Một loài vẹt nổi tiếng nhờ trí thông minh và bộ lông rực rỡ sắc màu.</Macaw.description>
+  <!-- EN: claws -->
+  <Macaw.tools.claws.label>vuốt</Macaw.tools.claws.label>
+  <!-- EN: beak -->
+  <Macaw.tools.beak.label>mỏ</Macaw.tools.beak.label>
+  <!-- EN: head -->
+  <Macaw.tools.head.label>đầu</Macaw.tools.head.label>
+
+  <!-- EN: peafowl -->
+  <Peacock.label>chim công</Peacock.label>
+  <!-- EN: Large birds with extravagant plumage. Male peacocks use their tail feathers in elaborate courtship displays. -->
+  <Peacock.description>Loài chim lớn với bộ lông lộng lẫy. Chim công trống sử dụng lông đuôi của mình trong những màn phô diễn ve vãn cầu kỳ.</Peacock.description>
+  <!-- EN: claws -->
+  <Peacock.tools.claws.label>vuốt</Peacock.tools.claws.label>
+  <!-- EN: beak -->
+  <Peacock.tools.beak.label>mỏ</Peacock.tools.beak.label>
+  <!-- EN: head -->
+  <Peacock.tools.head.label>đầu</Peacock.tools.head.label>
+
+  <!-- EN: penguin -->
+  <Penguin.label>chim cánh cụt</Penguin.label>
+  <!-- EN: A flightless bird adept at surviving in cold regions. Their black and white plumage and waddling gait make them unmistakable. They are deadly hunters in the water, but slow and vulnerable on land. -->
+  <Penguin.description>Một loài chim không biết bay rất giỏi sinh tồn ở những vùng lạnh giá. Bộ lông đen trắng cùng dáng đi lạch bạch khiến chúng không thể lẫn vào đâu được. Chúng là những thợ săn chết chóc dưới nước, nhưng lại chậm chạp và dễ tổn thương trên cạn.</Penguin.description>
+  <!-- EN: claws -->
+  <Penguin.tools.claws.label>vuốt</Penguin.tools.claws.label>
+  <!-- EN: beak -->
+  <Penguin.tools.beak.label>mỏ</Penguin.tools.beak.label>
+  <!-- EN: head -->
+  <Penguin.tools.head.label>đầu</Penguin.tools.head.label>
+
+  <!-- EN: quail -->
+  <Quail.label>chim cút</Quail.label>
+  <!-- EN: Small plump ground-dwelling birds with a distinctive plume. -->
+  <Quail.description>Loài chim sống trên mặt đất nhỏ nhắn, mũm mĩm với chỏm lông đặc trưng trên đầu.</Quail.description>
+  <!-- EN: claws -->
+  <Quail.tools.claws.label>vuốt</Quail.tools.claws.label>
+  <!-- EN: beak -->
+  <Quail.tools.beak.label>mỏ</Quail.tools.beak.label>
+  <!-- EN: head -->
+  <Quail.tools.head.label>đầu</Quail.tools.head.label>
+
+  <!-- EN: sparrow -->
+  <Sparrow.label>chim sẻ</Sparrow.label>
+  <!-- EN: Small birds that often travel in flocks. They can thrive in a variety of environments. -->
+  <Sparrow.description>Loài chim nhỏ thường di chuyển theo đàn. Chúng có thể sinh sôi phát triển trong nhiều môi trường khác nhau.</Sparrow.description>
+  <!-- EN: claws -->
+  <Sparrow.tools.claws.label>vuốt</Sparrow.tools.claws.label>
+  <!-- EN: beak -->
+  <Sparrow.tools.beak.label>mỏ</Sparrow.tools.beak.label>
+  <!-- EN: head -->
+  <Sparrow.tools.head.label>đầu</Sparrow.tools.head.label>
+
+  <!-- EN: swan -->
+  <Swan.label>thiên nga</Swan.label>
+  <!-- EN: Large graceful waterfowl known for their beauty, and their surprising ferocity. -->
+  <Swan.description>Loài thủy cầm lớn, duyên dáng, nổi tiếng với vẻ đẹp của mình và sự hung dữ đến bất ngờ.</Swan.description>
+  <!-- EN: claws -->
+  <Swan.tools.claws.label>vuốt</Swan.tools.claws.label>
+  <!-- EN: beak -->
+  <Swan.tools.beak.label>mỏ</Swan.tools.beak.label>
+  <!-- EN: head -->
+  <Swan.tools.head.label>đầu</Swan.tools.head.label>
+
+  <!-- EN: vulture -->
+  <Vulture.label>kền kền</Vulture.label>
+  <!-- EN: Scavengers with strong beaks and broad wings. Their strong stomach acid allows them to eat rotting corpses. -->
+  <Vulture.description>Loài chim ăn xác thối với chiếc mỏ khỏe mạnh và đôi cánh rộng. Axit dạ dày cực mạnh cho phép chúng ăn được cả những xác chết đang phân hủy.</Vulture.description>
+  <!-- EN: claws -->
+  <Vulture.tools.claws.label>vuốt</Vulture.tools.claws.label>
+  <!-- EN: beak -->
+  <Vulture.tools.beak.label>mỏ</Vulture.tools.beak.label>
+  <!-- EN: head -->
+  <Vulture.tools.head.label>đầu</Vulture.tools.head.label>
+  
+</LanguageData>

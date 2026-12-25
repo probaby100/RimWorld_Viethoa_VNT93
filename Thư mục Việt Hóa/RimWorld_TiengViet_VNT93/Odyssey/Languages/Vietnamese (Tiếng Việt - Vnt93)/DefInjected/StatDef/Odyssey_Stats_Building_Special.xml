@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+<!-- EN: gravship range -->
+  <GravshipRange.label>tầm bay tàu phản trọng lực</GravshipRange.label>
+  <!-- EN: The maximum distance this gravship can travel with its connected substructure. -->
+  <GravshipRange.description>Khoảng cách tối đa mà chiếc tàu phản trọng lực này có thể di chuyển cùng phần cấu trúc nền kết nối với nó.</GravshipRange.description>
+  
+  <!-- EN: substructure support -->
+  <SubstructureSupport.label>hỗ trợ cấu trúc nền</SubstructureSupport.label>
+  <!-- EN: The maximum amount of substructure supported by this gravship. -->
+  <SubstructureSupport.description>Lượng cấu trúc nền tối đa được chiếc tàu phản trọng lực này nâng đỡ.</SubstructureSupport.description>
+  
+</LanguageData>

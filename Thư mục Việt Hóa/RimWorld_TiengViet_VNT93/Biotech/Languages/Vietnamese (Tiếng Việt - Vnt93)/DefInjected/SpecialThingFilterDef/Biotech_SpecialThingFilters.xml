@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+<!-- EN: allow enemy mech corpses -->
+  <AllowCorpsesMechEnemy.label>cho phép xác cơ giới thù địch</AllowCorpsesMechEnemy.label>
+  <!-- EN: Allow the dead bodies of enemy mechanoids. -->
+  <AllowCorpsesMechEnemy.description>Cho phép xác của các cỗ máy cơ giới thù địch.</AllowCorpsesMechEnemy.description>
+  
+  <!-- EN: allow friendly mech corpses -->
+  <AllowCorpsesMechFriendly.label>cho phép xác cơ giới thân thiện</AllowCorpsesMechFriendly.label>
+  <!-- EN: Allow the dead bodies of friendly mechanoids. -->
+  <AllowCorpsesMechFriendly.description>Cho phép xác của các cỗ máy cơ giới thân thiện.</AllowCorpsesMechFriendly.description>
+  
+</LanguageData>

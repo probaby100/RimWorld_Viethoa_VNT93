@@ -1,9 +1,0 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<LanguageData>
-<!-- EN: shuttle (incoming) -->
-  <ShuttleIncoming.label>tàu con thoi (đang đáp xuống)</ShuttleIncoming.label>
-  
-  <!-- EN: shuttle (leaving) -->
-  <ShuttleLeaving.label>tàu con thoi (đang rời đi)</ShuttleLeaving.label>
-  
-</LanguageData>

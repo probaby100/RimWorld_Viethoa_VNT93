@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+<!-- EN: target -->
+  <BrainwipeTarget.label>mục tiêu</BrainwipeTarget.label>
+  
+  <!-- EN: chanter -->
+  <Chanter.label>người tụng niệm</Chanter.label>
+  <!-- EN: Chanters add psychic power to the ritual. -->
+  <Chanter.description>Người tụng niệm truyền thêm sức mạnh tâm linh cho nghi lễ.</Chanter.description>
+  
+  <!-- EN: chanter -->
+  <ChanterAdvanced.label>người tụng niệm</ChanterAdvanced.label>
+  <!-- EN: Chanters add psychic power to the ritual. -->
+  <ChanterAdvanced.description>Người tụng niệm truyền thêm sức mạnh tâm linh cho nghi lễ.</ChanterAdvanced.description>
+  
+  <!-- EN: target -->
+  <ChronophagyTarget.label>mục tiêu</ChronophagyTarget.label>
+  
+  <!-- EN: target -->
+  <DeathRefusalTarget.label>mục tiêu</DeathRefusalTarget.label>
+  <!-- EN: {PAWN_labelShort} cannot have any more death refusals stacked -->
+  <DeathRefusalTarget.psychicRitualLeaveReason_MaxDeathRefusal>{PAWN_labelShort} không thể tích lũy thêm lượt chống chết nào nữa</DeathRefusalTarget.psychicRitualLeaveReason_MaxDeathRefusal>
+  
+  <!-- EN: defenders -->
+  <Defender.label>người bảo vệ</Defender.label>
+  <!-- EN: Defenders protect the ritual participants from harm. -->
+  <Defender.description>Người bảo vệ che chở cho những người tham gia nghi lễ khỏi bị tổn hại.</Defender.description>
+  
+  <!-- EN: invoker -->
+  <Invoker.label>người chủ trì</Invoker.label>
+  
+  <!-- EN: target -->
+  <PhilophagyTarget.label>mục tiêu</PhilophagyTarget.label>
+  
+  <!-- EN: target -->
+  <PsychophagyTarget.label>mục tiêu</PsychophagyTarget.label>
+  
+</LanguageData>

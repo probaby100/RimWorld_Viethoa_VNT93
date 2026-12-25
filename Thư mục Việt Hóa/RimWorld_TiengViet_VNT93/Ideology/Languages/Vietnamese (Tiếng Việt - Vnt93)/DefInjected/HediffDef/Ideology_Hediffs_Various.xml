@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+<!-- EN: Biosculpting sickness -->
+  <BiosculptingSickness.label>cơn choáng tái tạo sinh học</BiosculptingSickness.label>
+  <!-- EN: The after-effects of an incomplete biosculpting cycle. It causes nausea, dizziness, and fuzzy thinking. -->
+  <BiosculptingSickness.description>Hậu quả từ một chu trình tái tạo sinh học chưa hoàn tất. Tình trạng này gây buồn nôn, chóng mặt và đầu óc mụ mị.</BiosculptingSickness.description>
+  
+  <!-- EN: blindfolded -->
+  <Blindfold.label>bịt mắt</Blindfold.label>
+  <!-- EN: A blindfold is blocking this person's vision. -->
+  <Blindfold.description>Một dải băng bịt mắt đang che khuất tầm nhìn của người này.</Blindfold.description>
+  
+  <!-- EN: neural supercharge -->
+  <NeuralSupercharge.label>siêu nạp thần kinh</NeuralSupercharge.label>
+  <!-- EN: An externally-induced increase in sensitivity and synchronicity of neurons. This boosts consciousness and learning rate at the cost of increased hunger. -->
+  <NeuralSupercharge.description>Sự gia tăng độ nhạy và tính đồng bộ của các nơ-ron thần kinh do kích thích từ bên ngoài. Điều này giúp tăng cường nhận thức và tốc độ học hỏi, nhưng đổi lại làm tăng cơn đói.</NeuralSupercharge.description>
+  
+  <!-- EN: torture crown -->
+  <TortureCrown.label>vương miện tra tấn</TortureCrown.label>
+  <!-- EN: A crown-like headpiece with stubby spikes that poke the head uncomfortably. It is used to put the wearer in pain. -->
+  <TortureCrown.description>Một chiếc mũ đội đầu dạng vương miện có những gai tù chọc vào đầu gây khó chịu. Nó được dùng để gây đau đớn cho người đội.</TortureCrown.description>
+  
+  <!-- EN: work focus -->
+  <WorkFocus.label>tập trung làm việc</WorkFocus.label>
+  <!-- EN: This person was energized by a ritual or event they participated in. The energy means they can now work harder. -->
+  <WorkFocus.description>Người này đã được tiếp thêm sinh lực nhờ một nghi lễ hoặc sự kiện mà họ tham gia. Nguồn năng lượng này giúp họ làm việc chăm chỉ hơn.</WorkFocus.description>
+  
+</LanguageData>

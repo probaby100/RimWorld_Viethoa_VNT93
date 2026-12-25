@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+<!-- EN: fishing speed -->
+  <FishingSpeed.label>tốc độ câu cá</FishingSpeed.label>
+  <!-- EN: The speed at which this person catches fish. -->
+  <FishingSpeed.description>Tốc độ người này bắt cá.</FishingSpeed.description>
+  
+  <!-- EN: fishing yield -->
+  <FishingYield.label>sản lượng câu cá</FishingYield.label>
+  <!-- EN: The percentage yield this person receives when they fish. -->
+  <FishingYield.description>Tỉ lệ phần trăm sản lượng người này thu được khi câu cá.</FishingYield.description>
+  
+  <!-- EN: piloting ability -->
+  <PilotingAbility.label>khả năng lái phương tiện</PilotingAbility.label>
+  <!-- EN: How well this person can pilot a vehicle. -->
+  <PilotingAbility.description>Khả năng điều khiển phương tiện thành thạo của người này.</PilotingAbility.description>
+  
+  <!-- EN: vacuum resistance -->
+  <VacuumResistance.label>kháng chân không</VacuumResistance.label>
+  <!-- EN: How resistant this creature is to the negative effects of the vacuum of space. -->
+  <VacuumResistance.description>Khả năng sinh vật này chống chịu các tác động tiêu cực của môi trường chân không ngoài vũ trụ.</VacuumResistance.description>
+  
+</LanguageData>

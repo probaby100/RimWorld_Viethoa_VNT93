@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+<!-- EN: harp -->
+  <Harp.label>đàn hạc</Harp.label>
+  <!-- EN: A simple stationary musical instrument. A row of strings are stretched over a frame and plucked directly by a musician's fingers.\n\nIt can be crafted at a crafting spot or smithy. -->
+  <Harp.description>Một nhạc cụ cố định đơn giản. Một hàng dây đàn được căng trên khung và do ngón tay của nhạc công gảy trực tiếp.\n\nCó thể chế tác tại điểm gia công hoặc lò rèn.</Harp.description>
+  
+  <!-- EN: harpsichord -->
+  <Harpsichord.label>đàn harpsichord</Harpsichord.label>
+  <!-- EN: A complex stationary musical instrument crafted at a smithy. A musician touches a row of keys on the front of the instrument. Each key is attached to an internal mechanism which plucks one of a row of strings stretched over a wooden frame. While it permits more complex composition than the harp, its wooden construction and plucking mechanism limit its output volume and expressiveness. -->
+  <Harpsichord.description>Một nhạc cụ cố định phức tạp được chế tác tại lò rèn. Nhạc công chạm vào một hàng phím ở mặt trước nhạc cụ. Mỗi phím được nối với một cơ cấu bên trong để gảy một trong các dây đàn căng trên khung gỗ. Dù cho phép diễn tấu những tác phẩm phức tạp hơn đàn hạc, kết cấu bằng gỗ và cơ chế gảy dây lại giới hạn âm lượng đầu ra và khả năng biểu cảm của nó.</Harpsichord.description>
+  
+  <!-- EN: piano -->
+  <Piano.label>đàn piano</Piano.label>
+  <!-- EN: An advanced stationary musical instrument. It is played by pressing a row of keys, which causes hammers to strike internal strings stretched over a steel frame. The hammer mechanism and high-tension strings allow the musician to play both very soft and very loud, making the piano a very expressive instrument.\n\nIt can be crafted at a smithy. -->
+  <Piano.description>Một nhạc cụ cố định tân tiến. Người chơi nhấn vào một hàng phím, khiến các búa gõ đập vào những sợi dây đàn bên trong được căng trên khung thép. Cơ chế búa gõ cùng các dây đàn căng lực lớn cho phép nhạc công chơi được cả âm sắc rất nhẹ nhàng lẫn rất vang dội, biến đàn piano trở thành một nhạc cụ giàu sức biểu cảm.\n\nCó thể chế tác tại lò rèn.</Piano.description>
+  
+  <!-- EN: unfinished piano -->
+  <UnfinishedPiano.label>đàn piano chưa hoàn thiện</UnfinishedPiano.label>
+  <!-- EN: An unfinished piano. -->
+  <UnfinishedPiano.description>Một cây đàn piano chưa hoàn thiện.</UnfinishedPiano.description>
+  
+</LanguageData>

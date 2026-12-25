@@ -1,8 +1,0 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<LanguageData>
-<!-- EN: terror sculpture -->
-  <SculptureTerror.label>tượng điêu khắc kinh sợ</SculptureTerror.label>
-  <!-- EN: A person-sized piece of material sculpted into a threatening form. Slaves who spend time around it will feel terror, which makes them stay suppressed for longer and thus reduces slave rebellions. -->
-  <SculptureTerror.description>Một khối vật liệu cỡ bằng một người được điêu khắc thành hình thù đầy đe dọa. Nô lệ dành thời gian ở gần nó sẽ cảm thấy kinh sợ, khiến họ bị đàn áp lâu hơn và nhờ đó làm giảm nguy cơ nô lệ nổi dậy.</SculptureTerror.description>
-  
-</LanguageData>

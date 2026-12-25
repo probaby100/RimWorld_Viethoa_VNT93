@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+<!-- EN: double tuft -->
+  <DoubleTuft.label>tóc chỏm đôi</DoubleTuft.label>
+
+  <!-- EN: large tuft -->
+  <LargeTuft.label>tóc chỏm lớn</LargeTuft.label>
+
+  <!-- EN: long mess -->
+  <LongMess.label>tóc dài rối bời</LongMess.label>
+
+  <!-- EN: long oily -->
+  <LongOily.label>tóc dài bết dầu</LongOily.label>
+
+  <!-- EN: parted -->
+  <Parted.label>tóc rẽ ngôi</Parted.label>
+
+  <!-- EN: patchy shave -->
+  <PatchyShave.label>tóc cạo nham nhở</PatchyShave.label>
+
+  <!-- EN: rough shave -->
+  <RoughShave.label>tóc cạo thô</RoughShave.label>
+
+  <!-- EN: shaved mohawk -->
+  <ShavedMohawk.label>tóc mào gà cạo sát</ShavedMohawk.label>
+
+  <!-- EN: short cut -->
+  <ShortCut.label>tóc cắt ngắn</ShortCut.label>
+
+  <!-- EN: side cut -->
+  <SideCut.label>tóc tỉa một bên</SideCut.label>
+
+  <!-- EN: side spikes -->
+  <SideSpikes.label>tóc chĩa hai bên</SideSpikes.label>
+  
+</LanguageData>

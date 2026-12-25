@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+<!-- EN:
+    <li>wastepacksLetterLabel->Wastepacks arrived</li>
+    <li>wastepacksLetterText->The toxic wastepacks have been delivered.</li>
+  -->
+  <PollutionDump.questContentRules.rulesStrings>
+    <li>wastepacksLetterLabel->Túi chất thải độc đã đến</li>
+    <li>wastepacksLetterText->Các túi chất thải độc đã được chuyển đến.</li>
+  </PollutionDump.questContentRules.rulesStrings>
+  <!-- EN:
+    <li>questDescription(askerIsNull==True)->A machine persona in an orbiting ship has a special request. She wishes to offload an excess of toxic wastepacks and hopes that you will store them responsibly.\n\nIf you accept, she will deliver [wastepackCount] toxic wastepacks by transport pod.\n\nIf not kept frozen, toxic wastepacks will dissolve over time, polluting nearby terrain.</li>
+    <li>questDescription(asker_royalInCurrentFaction==True)->[asker_nameFull], a [asker_royalTitleInCurrentFaction] of [asker_faction_name] has a special request. [asker_pronoun] has produced an abundance of toxic wastepacks that [asker_pronoun] does not wish to store.\n\nIf you accept, [asker_nameDef] will deliver [wastepackCount] toxic wastepacks by transport pod.\n\nIf not kept frozen, toxic wastepacks will dissolve over time, polluting nearby terrain.</li>
+    <li>questDescription(asker_factionLeader==True)->[asker_faction_leaderTitle] [asker_nameFull] of [asker_faction_name] has a special request. Someone has dumped an abundance of toxic wastepacks near one of [asker_possessive] settlements and [asker_pronoun] is unable to safely store them.\n\nIf you accept, [asker_nameDef] will deliver [wastepackCount] toxic wastepacks by transport pod.\n\nIf not kept frozen, toxic wastepacks will dissolve over time, polluting nearby terrain.</li>
+  -->
+  <PollutionDump.questDescriptionRules.rulesStrings>
+    <li>questDescription(askerIsNull==True)->Một nhân cách máy móc trên con tàu quỹ đạo có một yêu cầu đặc biệt. Cô ta muốn tống khứ lượng lớn túi chất thải độc dư thừa và hy vọng bạn sẽ cất giữ chúng một cách có trách nhiệm.\n\nNếu bạn đồng ý, cô ta sẽ chuyển [wastepackCount] túi chất thải độc bằng kén vận tải.\n\nNếu không được giữ đông lạnh, các túi chất thải độc sẽ phân hủy theo thời gian, làm ô nhiễm địa hình xung quanh.</li>
+    <li>questDescription(asker_royalInCurrentFaction==True)->[asker_nameFull], một [asker_royalTitleInCurrentFaction] của [asker_faction_name], có một yêu cầu đặc biệt. [asker_pronoun] đã tạo ra quá nhiều túi chất thải độc mà [asker_pronoun] không muốn cất giữ chúng.\n\nNếu bạn đồng ý, [asker_nameDef] sẽ chuyển [wastepackCount] túi chất thải độc bằng kén vận tải.\n\nNếu không được giữ đông lạnh, các túi chất thải độc sẽ phân hủy theo thời gian, làm ô nhiễm địa hình xung quanh.</li>
+    <li>questDescription(asker_factionLeader==True)->[asker_faction_leaderTitle] [asker_nameFull] của [asker_faction_name] có một yêu cầu đặc biệt. Có kẻ đã đổ một lượng lớn túi chất thải độc gần một trong những khu định cư [asker_possessive] và [asker_pronoun] không thể cất giữ chúng an toàn.\n\nNếu bạn đồng ý, [asker_nameDef] sẽ chuyển [wastepackCount] túi chất thải độc bằng kén vận tải.\n\nNếu không được giữ đông lạnh, các túi chất thải độc sẽ phân hủy theo thời gian, làm ô nhiễm địa hình xung quanh.</li>
+  </PollutionDump.questDescriptionRules.rulesStrings>
+  <!-- EN:
+    <li>questName->[waste] [dump]</li>
+    <li>questName(askerIsNull==False)->[asker_faction_pawnSingular] [waste] [dump]</li>
+    <li>questName(askerIsNull==False,asker_royalInCurrentFaction==False)->[asker_nameDef]'s [waste] [dump]</li>
+    <li>waste->waste</li>
+    <li>waste->pollution</li>
+    <li>waste->toxin</li>
+    <li>waste->wastepack</li>
+    <li>dump->dump</li>
+    <li>dump->drop</li>
+    <li>dump->clearance</li>
+    <li>dump->problem</li>
+  -->
+  <PollutionDump.questNameRules.rulesStrings>
+    <li>questName->[dump] [waste]</li>
+    <li>questName(askerIsNull==False)->[dump] [waste] của [asker_faction_pawnSingular]</li>
+    <li>questName(askerIsNull==False,asker_royalInCurrentFaction==False)->[dump] [waste] của [asker_nameDef]</li>
+    <li>waste->chất thải</li>
+    <li>waste->ô nhiễm</li>
+    <li>waste->độc tố</li>
+    <li>waste->túi chất thải</li>
+    <li>dump->Xả bỏ</li>
+    <li>dump->Thả rơi</li>
+    <li>dump->Dọn sạch</li>
+    <li>dump->Vấn đề</li>
+  </PollutionDump.questNameRules.rulesStrings>
+  
+</LanguageData>

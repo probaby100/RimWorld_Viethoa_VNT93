@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+<!-- EN: animalist slab (broad) -->
+  <AnimalistSlab_Broad.label>tấm phù điêu linh thú (rộng)</AnimalistSlab_Broad.label>
+  <!-- EN: A wooden bas relief of animalist imagery for decorating a floor. -->
+  <AnimalistSlab_Broad.description>Một bức phù điêu bằng gỗ chạm hình ảnh theo phong cách linh thú để trang trí sàn nhà.</AnimalistSlab_Broad.description>
+  
+  <!-- EN: animalist slab (medium) -->
+  <AnimalistSlab_Medium.label>tấm phù điêu linh thú (vừa)</AnimalistSlab_Medium.label>
+  <!-- EN: A wooden bas relief of animalist imagery for decorating a floor. -->
+  <AnimalistSlab_Medium.description>Một bức phù điêu bằng gỗ chạm hình ảnh theo phong cách linh thú để trang trí sàn nhà.</AnimalistSlab_Medium.description>
+  
+  <!-- EN: morbid slab (broad) -->
+  <MorbidSlab_Broad.label>tấm phù điêu u ám (rộng)</MorbidSlab_Broad.label>
+  <!-- EN: A stone bas relief of morbid imagery for decorating a floor. -->
+  <MorbidSlab_Broad.description>Một bức phù điêu bằng đá chạm hình ảnh theo phong cách u ám để trang trí sàn nhà.</MorbidSlab_Broad.description>
+  
+  <!-- EN: morbid slab (medium) -->
+  <MorbidSlab_Medium.label>tấm phù điêu u ám (vừa)</MorbidSlab_Medium.label>
+  <!-- EN: A stone bas relief of morbid imagery for decorating a floor. -->
+  <MorbidSlab_Medium.description>Một bức phù điêu bằng đá chạm hình ảnh theo phong cách u ám để trang trí sàn nhà.</MorbidSlab_Medium.description>
+  
+  <!-- EN: rustic rug (broad) -->
+  <RusticRug_Broad.label>thảm mộc mạc (rộng)</RusticRug_Broad.label>
+  <!-- EN: A homey rug with a rustic-style pattern, for decorating a floor. -->
+  <RusticRug_Broad.description>Một tấm thảm ấm cúng với hoa văn mang phong cách mộc mạc để trang trí sàn nhà.</RusticRug_Broad.description>
+  
+  <!-- EN: rustic rug (medium) -->
+  <RusticRug_Medium.label>thảm mộc mạc (vừa)</RusticRug_Medium.label>
+  <!-- EN: A homey rug with a rustic-style pattern, for decorating a floor. -->
+  <RusticRug_Medium.description>Một tấm thảm ấm cúng với hoa văn mang phong cách mộc mạc để trang trí sàn nhà.</RusticRug_Medium.description>
+  
+  <!-- EN: spikecore floor-star (broad) -->
+  <SpikecoreFloorStar_Broad.label>ngôi sao lát sàn gai nhọn (rộng)</SpikecoreFloorStar_Broad.label>
+  <!-- EN: A radial arrangement of metal pieces in a spikecore style, for decorating a floor. -->
+  <SpikecoreFloorStar_Broad.description>Một bố cục hình tia gồm các mảnh kim loại mang phong cách gai nhọn để trang trí sàn nhà.</SpikecoreFloorStar_Broad.description>
+  
+  <!-- EN: spikecore floor-star (medium) -->
+  <SpikecoreFloorStar_Medium.label>ngôi sao lát sàn gai nhọn (vừa)</SpikecoreFloorStar_Medium.label>
+  <!-- EN: A radial arrangement of metal pieces in a spikecore style, for decorating a floor. -->
+  <SpikecoreFloorStar_Medium.description>Một bố cục hình tia gồm các mảnh kim loại mang phong cách gai nhọn để trang trí sàn nhà.</SpikecoreFloorStar_Medium.description>
+  
+  <!-- EN: totemic slab (broad) -->
+  <TotemicSlab_Broad.label>tấm phù điêu vật tổ (rộng)</TotemicSlab_Broad.label>
+  <!-- EN: A wooden bas relief of totemic imagery for decorating a floor. -->
+  <TotemicSlab_Broad.description>Một bức phù điêu bằng gỗ chạm hình ảnh theo phong cách vật tổ để trang trí sàn nhà.</TotemicSlab_Broad.description>
+  
+  <!-- EN: totemic slab (medium) -->
+  <TotemicSlab_Medium.label>tấm phù điêu vật tổ (vừa)</TotemicSlab_Medium.label>
+  <!-- EN: A wooden bas relief of totemic imagery for decorating a floor. -->
+  <TotemicSlab_Medium.description>Một bức phù điêu bằng gỗ chạm hình ảnh theo phong cách vật tổ để trang trí sàn nhà.</TotemicSlab_Medium.description>
+  
+</LanguageData>

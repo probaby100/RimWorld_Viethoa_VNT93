@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+<!-- EN: autobong -->
+  <Autobong.label>máy đốt lá khói tự động</Autobong.label>
+  <!-- EN: An automatic smokeleaf-burning device which generates a smoke cloud around itself. Anyone in the cloud will become high on smokeleaf over time. -->
+  <Autobong.description>Một thiết bị đốt lá khói tự động tạo ra một đám khói xung quanh nó. Bất kỳ ai ở trong đám khói đều sẽ dần bị phê lá khói theo thời gian.</Autobong.description>
+  
+  <!-- EN: drum -->
+  <Drum.label>trống</Drum.label>
+  <!-- EN: A large wooden drum used as a music source for tribal rituals and parties. -->
+  <Drum.description>Một chiếc trống gỗ lớn được dùng làm nguồn nhạc cho các nghi lễ và tiệc tùng của bộ lạc.</Drum.description>
+  
+  <!-- EN: dryad cocoon -->
+  <DryadCocoon.label>kén Dryad</DryadCocoon.label>
+  <!-- EN: A sphere of fibrous plant matter. A dryad inside is slowly morphing into a new form. Gauranlen trees grow these spheres to help protect the dryads as they morph. -->
+  <DryadCocoon.description>Một khối cầu bằng chất thực vật dạng sợi. Bên trong, một Dryad đang từ từ biến đổi sang hình thái mới. Cây cộng sinh Gauranlen mọc ra những khối cầu này để bảo vệ các Dryad trong lúc chúng biến hình.</DryadCocoon.description>
+  
+  <!-- EN: dryad healing pod -->
+  <DryadHealingPod.label>kén hồi phục Dryad</DryadHealingPod.label>
+  <!-- EN: A sphere of fibrous plant matter. A dryad inside is slowly healing its wounds. -->
+  <DryadHealingPod.description>Một khối cầu bằng chất thực vật dạng sợi. Bên trong, một Dryad đang từ từ chữa lành các vết thương của nó.</DryadHealingPod.description>
+  
+  <!-- EN: gaumaker pod -->
+  <GaumakerCocoon.label>kén hạt giống</GaumakerCocoon.label>
+  <!-- EN: The result of the merging of several Gaumaker dryads, this symbiotic plant/animal pod is an essential part of the Gauranlen life cycle. After some time, it will flower into a mature Gauranlen pod which can be harvested to plant a new Gauranlen tree. -->
+  <GaumakerCocoon.description>Là kết quả hợp thể của nhiều Dryad hạt giống, lớp kén cộng sinh nửa thực vật nửa động vật này là một phần thiết yếu trong vòng đời của loài Gauranlen. Sau một khoảng thời gian, nó sẽ trổ thành một kén cây Gauranlen trưởng thành có thể thu hoạch để trồng một cây cộng sinh Gauranlen mới.</GaumakerCocoon.description>
+  
+  <!-- EN: gibbet cage -->
+  <GibbetCage.label>lồng treo xác</GibbetCage.label>
+  <!-- EN: A metal cage for holding and displaying corpses. This horrifying sight inspires terror and disgust in observers. It is an especially brutal and effective way to terrorize slaves. -->
+  <GibbetCage.description>Một chiếc lồng kim loại dùng để giam giữ và trưng bày thi thể. Cảnh tượng rùng rợn này gieo rắc nỗi kinh sợ và ghê tởm cho người chứng kiến. Đây là một cách đặc biệt tàn bạo và hiệu quả để khiến nô lệ khiếp sợ.</GibbetCage.description>
+  
+  <!-- EN: kneel pillow -->
+  <KneelPillow.label>gối quỳ</KneelPillow.label>
+  <!-- EN: A pillow on which believers kneel while observing rituals, praying, or discussing. -->
+  <KneelPillow.description>Một chiếc gối để các tín đồ quỳ lên khi tham dự nghi lễ, cầu nguyện hoặc thảo luận.</KneelPillow.description>
+  
+  <!-- EN: kneel sheet -->
+  <KneelSheet.label>tấm trải quỳ</KneelSheet.label>
+  <!-- EN: A sheet on which believers kneel while observing rituals, praying, or discussing. -->
+  <KneelSheet.description>Một tấm trải để các tín đồ quỳ lên khi tham dự nghi lễ, cầu nguyện hoặc thảo luận.</KneelSheet.description>
+  
+  <!-- EN: lectern -->
+  <Lectern.label>bục giảng</Lectern.label>
+  <!-- EN: A slanted platform that holds a text in front of a speaker. Place it near the focus of rituals and speeches to extend the duration of their positive effects. -->
+  <Lectern.description>Một bục nghiêng dùng để đặt văn bản trước mặt người thuyết giảng. Hãy đặt nó gần tâm điểm của các nghi lễ và bài diễn thuyết để kéo dài thời gian duy trì các tác động tích cực của chúng.</Lectern.description>
+  
+  <!-- EN: lightball -->
+  <LightBall.label>quả cầu đèn</LightBall.label>
+  <!-- EN: A decorative light that rotates and changes colors. Used as a focus for dance parties. -->
+  <LightBall.description>Một ngọn đèn trang trí có thể xoay và đổi màu. Được dùng làm tâm điểm cho các buổi tiệc khiêu vũ.</LightBall.description>
+  
+  <!-- EN: loudspeaker -->
+  <Loudspeaker.label>loa phóng thanh</Loudspeaker.label>
+  <!-- EN: A large loudspeaker for playing music. At least one is necessary to hold a dance party, and more loudspeakers will enhance the effect. -->
+  <Loudspeaker.description>Một chiếc loa phóng thanh lớn dùng để phát nhạc. Cần ít nhất một chiếc để tổ chức tiệc khiêu vũ, và càng nhiều loa thì hiệu ứng càng tăng cường.</Loudspeaker.description>
+  
+  <!-- EN: pew -->
+  <Pew.label>băng ghế dài</Pew.label>
+  <!-- EN: A long bench where ritual participants can sit while listening to a speaker. Place it facing rituals and speeches to extend the duration of their positive effects. -->
+  <Pew.description>Một băng ghế dài nơi những người tham gia nghi lễ có thể ngồi nghe người thuyết giảng. Hãy đặt nó hướng về phía các nghi lễ và bài diễn thuyết để kéo dài thời gian duy trì các tác động tích cực của chúng.</Pew.description>
+  
+  <!-- EN: bonsai pot -->
+  <PlantPot_Bonsai.label>chậu cây cảnh bonsai</PlantPot_Bonsai.label>
+  <!-- EN: This special pot is suitable for planting bonsai trees, which can improve the mood of people nearby and satisfy ideoligious requirements. -->
+  <PlantPot_Bonsai.description>Chiếc chậu đặc biệt này thích hợp để trồng cây cảnh bonsai, thứ có thể cải thiện tâm trạng của những người xung quanh và đáp ứng các yêu cầu của hệ tư tưởng tín ngưỡng.</PlantPot_Bonsai.description>
+  
+  <!-- EN: reliquary -->
+  <Reliquary.label>bệ trưng bày thánh vật</Reliquary.label>
+  <!-- EN: A ceremonial building that protects and displays a relic. Relics are ancient objects venerated by some cultures, belief systems, or religions. -->
+  <Reliquary.description>Một công trình nghi lễ dùng để bảo vệ và trưng bày một thánh vật. Thánh vật là những cổ vật được một số nền văn hóa, hệ thống niềm tin hoặc tôn giáo tôn kính.</Reliquary.description>
+  
+  <!-- EN: skullspike -->
+  <Skullspike.label>cọc đầu lâu</Skullspike.label>
+  <!-- EN: A spike mounted upright for the purpose of piercing and displaying a human skull. To some, displayed skulls are a symbol of power. To others, they represent barbaric evil. Skullspikes are an especially brutal and effective way to terrorize slaves. -->
+  <Skullspike.description>Một chiếc cọc được dựng thẳng đứng nhằm mục đích xiên và trưng bày hộp sọ người. Với một số người, những hộp sọ được trưng bày là biểu tượng của sức mạnh. Với những người khác, chúng tượng trưng cho sự tà ác man rợ. Cọc đầu lâu là một cách đặc biệt tàn bạo và hiệu quả để khiến nô lệ khiếp sợ.</Skullspike.description>
+  <!-- EN: skull of -->
+  <Skullspike.comps.CompHasSources.inspectStringLabel>hộp sọ của</Skullspike.comps.CompHasSources.inspectStringLabel>
+  
+  <!-- EN: slab bed -->
+  <SlabBed.label>giường phiến cứng</SlabBed.label>
+  <!-- EN: A slab of hard material made to sleep on. Slab beds are uncomfortable, but some see their use as a demonstration of moral good. -->
+  <SlabBed.description>Một phiến vật liệu cứng được chế tác để nằm ngủ. Giường phiến cứng không hề êm ái, nhưng một số người xem việc sử dụng nó như một biểu hiện của đức hạnh.</SlabBed.description>
+  
+  <!-- EN: slab double bed -->
+  <SlabDoubleBed.label>giường đôi phiến cứng</SlabDoubleBed.label>
+  <!-- EN: A slab of hard material made to sleep on. Slab beds are uncomfortable, but some see their use as a demonstration of moral good. This one is wide enough to fit two people. -->
+  <SlabDoubleBed.description>Một phiến vật liệu cứng được chế tác để nằm ngủ. Giường phiến cứng không hề êm ái, nhưng một số người xem việc sử dụng nó như một biểu hiện của đức hạnh. Chiếc này đủ rộng cho hai người nằm.</SlabDoubleBed.description>
+  
+  <!-- EN: styling station -->
+  <StylingStation.label>bàn tạo kiểu</StylingStation.label>
+  <!-- EN: A table with a mirror and styling tools. People can use this to change their look. -->
+  <StylingStation.description>Một chiếc bàn có gương và các dụng cụ tạo kiểu. Mọi người có thể dùng nó để thay đổi diện mạo của mình.</StylingStation.description>
+  
+</LanguageData>

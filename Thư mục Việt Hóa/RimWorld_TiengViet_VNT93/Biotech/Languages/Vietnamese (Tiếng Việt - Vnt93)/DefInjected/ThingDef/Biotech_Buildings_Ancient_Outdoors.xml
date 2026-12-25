@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+<!-- EN: ancient exostrider cannon -->
+  <AncientExostriderCannon.label>pháo chiến cơ viễn hành cổ đại</AncientExostriderCannon.label>
+  <!-- EN: The remains of the back-mounted energy cannon of a massive, ancient exostrider mechanoid. -->
+  <AncientExostriderCannon.description>Xác của khẩu pháo năng lượng gắn lưng thuộc về một chiến cơ viễn hành cổ đại khổng lồ.</AncientExostriderCannon.description>
+  
+  <!-- EN: ancient exostrider head -->
+  <AncientExostriderHead.label>đầu chiến cơ viễn hành cổ đại</AncientExostriderHead.label>
+  <!-- EN: The remains of the head of a massive, ancient exostrider mechanoid. It was blasted by some kind of high-energy weapon. -->
+  <AncientExostriderHead.description>Xác phần đầu của một chiến cơ viễn hành cổ đại khổng lồ. Nó đã bị phá hủy bởi một loại vũ khí năng lượng cao nào đó.</AncientExostriderHead.description>
+  
+  <!-- EN: ancient exostrider leg -->
+  <AncientExostriderLeg.label>chân chiến cơ viễn hành cổ đại</AncientExostriderLeg.label>
+  <!-- EN: The remains of the leg of a massive, ancient exostrider mechanoid. -->
+  <AncientExostriderLeg.description>Xác phần chân của một chiến cơ viễn hành cổ đại khổng lồ.</AncientExostriderLeg.description>
+  
+  <!-- EN: ancient exostrider midsection -->
+  <AncientExostriderRemains.label>thân giữa chiến cơ viễn hành cổ đại</AncientExostriderRemains.label>
+  <!-- EN: The remains of a massive, ancient exostrider war mechanoid. Long ago, some high-energy weapon shattered the body and fused the parts into an almost-solid mass.\n\nIn its guts, it looks like there is a still-functional transponder. If you could extract the transponder, you could decrypt it to gather valuable information.\n\nThe mech's incendiary weapon cells are intact but unstable, and will likely detonate after you do some damage. -->
+  <AncientExostriderRemains.description>Xác của một chiến cơ viễn hành cổ đại khổng lồ chuyên dùng cho chiến tranh. Từ rất lâu về trước, một loại vũ khí năng lượng cao nào đó đã phá tan cơ thể nó và nung chảy các bộ phận thành một khối gần như đặc cứng.\n\nBên trong ruột máy, có vẻ vẫn còn một bộ phát đáp còn hoạt động. Nếu có thể lấy ra bộ phát đáp đó, bạn có thể giải mã nó để thu thập những thông tin giá trị.\n\nCác lõi vũ khí gây cháy của robot cơ giới vẫn còn nguyên vẹn nhưng bất ổn định, và nhiều khả năng sẽ phát nổ sau khi bạn gây ra một lượng sát thương nhất định.</AncientExostriderRemains.description>
+  <!-- EN: Ancient mech -->
+  <AncientExostriderRemains.comps.CompProximityLetter.letterLabel>Cơ giới cổ đại</AncientExostriderRemains.comps.CompProximityLetter.letterLabel>
+  <!-- EN: Passing near the remains of an ancient exostrider mechanoid, {PAWN_nameDef} noticed an (*Reward)intact transponder(/Reward) inside.\n\nIf you could get the transponder, you could read valuable information from it. The massive mech is smashed and fused into a solid piece. You must destroy it to retrieve the transponder.\n\nBe careful - the incendiary weapon cells look (*Threat)unstable(/Threat) and will likely detonate after you do some damage. -->
+  <AncientExostriderRemains.comps.CompProximityLetter.letterText>Khi đi ngang qua xác của một chiến cơ viễn hành cổ đại, {PAWN_nameDef} phát hiện thấy một (*Reward)bộ phát đáp còn nguyên vẹn(/Reward) bên trong.\n\nNếu lấy được bộ phát đáp đó, bạn có thể đọc được nhiều thông tin giá trị từ nó. Cỗ máy khổng lồ đã bị đập nát và nóng chảy thành một khối đặc cứng. Bạn phải phá hủy nó để thu hồi bộ phát đáp.\n\nHãy cẩn thận - các lõi vũ khí gây cháy trông có vẻ (*Threat)bất ổn định(/Threat) và nhiều khả năng sẽ phát nổ sau khi bạn gây ra một lượng sát thương nhất định.</AncientExostriderRemains.comps.CompProximityLetter.letterText>
+  <!-- EN: Available: {LEAVINGS1_label} -->
+  <AncientExostriderRemains.comps.CompLeavingsLetter.letterLabel>Hiện có: {LEAVINGS1_label}</AncientExostriderRemains.comps.CompLeavingsLetter.letterLabel>
+  <!-- EN: A {LEAVINGS1_label} has been left behind after an explosion. It can be decrypted at a research bench.\n\nSelect a colonist and right-click it to decrypt it. -->
+  <AncientExostriderRemains.comps.CompLeavingsLetter.letterText>Một {LEAVINGS1_label} đã bị bỏ lại sau vụ nổ. Có thể giải mã nó tại bàn nghiên cứu.\n\nHãy chọn một dân thuộc địa rồi nhấp chuột phải vào nó để giải mã.</AncientExostriderRemains.comps.CompLeavingsLetter.letterText>
+  <!-- EN: Contains an ancient mechanoid transponder. -->
+  <AncientExostriderRemains.comps.CompInspectString.inspectString>Chứa một bộ phát đáp cơ giới cổ đại.</AncientExostriderRemains.comps.CompInspectString.inspectString>
+  
+</LanguageData>

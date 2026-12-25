@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+<!-- EN: gladius -->
+  <MeleeWeapon_Gladius.label>kiếm ngắn Gladius</MeleeWeapon_Gladius.label>
+  <!-- EN: A short sword of ancient design. Good for stabbing or slashing. It's light and nimble, which sometimes lets it beat bigger, heavier weapons. -->
+  <MeleeWeapon_Gladius.description>Một thanh kiếm ngắn có thiết kế cổ xưa. Tốt cho cả đâm lẫn chém. Nó nhẹ và linh hoạt, đôi khi giúp nó đánh bại cả những thứ vũ khí to lớn và nặng nề hơn.</MeleeWeapon_Gladius.description>
+  <!-- EN: handle -->
+  <MeleeWeapon_Gladius.tools.handle.label>chuôi kiếm</MeleeWeapon_Gladius.tools.handle.label>
+  <!-- EN: point -->
+  <MeleeWeapon_Gladius.tools.point.label>mũi kiếm</MeleeWeapon_Gladius.tools.point.label>
+  <!-- EN: edge -->
+  <MeleeWeapon_Gladius.tools.edge.label>lưỡi kiếm</MeleeWeapon_Gladius.tools.edge.label>
+
+  <!-- EN: longsword -->
+  <MeleeWeapon_LongSword.label>kiếm dài</MeleeWeapon_LongSword.label>
+  <!-- EN: The ancient weapon of kings, the longsword can be used for slashing or stabbing. -->
+  <MeleeWeapon_LongSword.description>Vũ khí cổ xưa của các bậc quân vương, kiếm dài có thể dùng để chém hoặc đâm.</MeleeWeapon_LongSword.description>
+  <!-- EN: handle -->
+  <MeleeWeapon_LongSword.tools.handle.label>chuôi kiếm</MeleeWeapon_LongSword.tools.handle.label>
+  <!-- EN: point -->
+  <MeleeWeapon_LongSword.tools.point.label>mũi kiếm</MeleeWeapon_LongSword.tools.point.label>
+  <!-- EN: edge -->
+  <MeleeWeapon_LongSword.tools.edge.label>lưỡi kiếm</MeleeWeapon_LongSword.tools.edge.label>
+
+  <!-- EN: mace -->
+  <MeleeWeapon_Mace.label>chùy gai</MeleeWeapon_Mace.label>
+  <!-- EN: A refined club, engineered for efficient swinging and deadly impacts. -->
+  <MeleeWeapon_Mace.description>Một chiếc chùy được cải tiến tinh xảo, chế tạo để vung đánh hiệu quả và tạo ra những cú va đập chết người.</MeleeWeapon_Mace.description>
+  <!-- EN: handle -->
+  <MeleeWeapon_Mace.tools.handle.label>cán chùy</MeleeWeapon_Mace.tools.handle.label>
+  <!-- EN: head -->
+  <MeleeWeapon_Mace.tools.head.label>đầu chùy</MeleeWeapon_Mace.tools.head.label>
+  
+</LanguageData>

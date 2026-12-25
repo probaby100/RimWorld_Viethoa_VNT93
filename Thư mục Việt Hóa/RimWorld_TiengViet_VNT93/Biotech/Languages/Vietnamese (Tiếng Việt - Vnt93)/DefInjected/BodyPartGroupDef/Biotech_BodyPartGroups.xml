@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+<!-- EN: bulb turret -->
+  <BulbTurret.label>tháp pháo hình cầu</BulbTurret.label>
+  
+  <!-- EN: left power claw -->
+  <LeftPowerClaw.label>vuốt trợ lực trái</LeftPowerClaw.label>
+  <!-- EN: power claw -->
+  <LeftPowerClaw.labelShort>vuốt trợ lực</LeftPowerClaw.labelShort>
+  
+  <!-- EN: right power claw -->
+  <RightPowerClaw.label>vuốt trợ lực phải</RightPowerClaw.label>
+  <!-- EN: power claw -->
+  <RightPowerClaw.labelShort>vuốt trợ lực</RightPowerClaw.labelShort>
+  
+</LanguageData>

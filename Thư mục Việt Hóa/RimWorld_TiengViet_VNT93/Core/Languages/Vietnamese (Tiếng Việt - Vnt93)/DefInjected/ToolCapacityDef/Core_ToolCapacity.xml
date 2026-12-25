@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+<!-- EN: bite -->
+  <Bite.label>cắn</Bite.label>
+  
+  <!-- EN: blunt -->
+  <Blunt.label>đập</Blunt.label>
+  
+  <!-- EN: cut -->
+  <Cut.label>chém</Cut.label>
+  
+  <!-- EN: demolish -->
+  <Demolish.label>phá dỡ</Demolish.label>
+  
+  <!-- EN: kick material in eyes -->
+  <KickMaterialInEyes.label>hất cát bụi vào mắt</KickMaterialInEyes.label>
+  
+  <!-- EN: poke -->
+  <Poke.label>chọc</Poke.label>
+  
+  <!-- EN: scratch -->
+  <Scratch.label>cào</Scratch.label>
+  
+  <!-- EN: toxic scratch -->
+  <ScratchToxic.label>cào độc</ScratchToxic.label>
+  
+  <!-- EN: stab -->
+  <Stab.label>đâm</Stab.label>
+  
+  <!-- EN: toxic bite -->
+  <ToxicBite.label>cắn độc</ToxicBite.label>
+  
+</LanguageData>

@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+<!-- EN: age reversal -->
+  <AgeReversal.label>đảo ngược tuổi già</AgeReversal.label>
+  
+  <!-- EN: biosculpting -->
+  <Biosculpting.label>tái tạo sinh học</Biosculpting.label>
+  
+  <!-- EN: neural supercharge -->
+  <NeuralSupercharge.label>siêu nạp thần kinh</NeuralSupercharge.label>
+  
+  <!-- EN: sleep accelerator -->
+  <SleepAccelerator.label>máy tăng tốc giấc ngủ</SleepAccelerator.label>
+  
+</LanguageData>

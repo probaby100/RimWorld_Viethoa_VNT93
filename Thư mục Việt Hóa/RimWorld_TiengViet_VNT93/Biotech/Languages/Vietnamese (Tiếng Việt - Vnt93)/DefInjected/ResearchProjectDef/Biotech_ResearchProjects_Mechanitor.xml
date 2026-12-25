@@ -1,0 +1,108 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+<!-- EN: basic mechtech -->
+  <BasicMechtech.label>công nghệ cơ giới cơ bản</BasicMechtech.label>
+  <!-- EN: The technology needed for your mechanitor to create and control basic-tier mechanoids. -->
+  <BasicMechtech.description>Công nghệ cần thiết để người điều khiển robot cơ giới của bạn chế tạo và điều khiển các cỗ máy cơ giới bậc cơ bản.</BasicMechtech.description>
+  <!-- EN:
+    <li>subject->mechanoids</li>
+    <li>subject_story->authored a children's book covering the basic types of mechanoid</li>
+    <li>subject_story->was implanted with a prototype mechlink</li>
+    <li>subject_story->replicated basic biomech techniques independently</li>
+    <li>subject_story->was mining an ancient exostrider wreck and found a mechlink preserved in the wreckage</li>
+    <li>subject_gerund->creating basic mechanoids</li>
+  -->
+  <BasicMechtech.generalRules.rulesStrings>
+    <li>subject->cơ giới</li>
+    <li>subject_story->đã viết một cuốn sách thiếu nhi giới thiệu các chủng loại cơ giới cơ bản</li>
+    <li>subject_story->đã được cấy ghép một chip liên kết cơ giới mẫu thử</li>
+    <li>subject_story->đã tự mình tái tạo lại các kỹ thuật sinh-cơ giới cơ bản một cách độc lập</li>
+    <li>subject_story->đang khai quật xác một cỗ máy Exostrider cổ xưa thì tìm thấy một chip liên kết cơ giới còn nguyên vẹn bên trong đống đổ nát</li>
+    <li>subject_gerund->tạo ra các cỗ máy cơ giới cơ bản</li>
+  </BasicMechtech.generalRules.rulesStrings>
+
+  <!-- EN: high mechtech -->
+  <HighMechtech.label>công nghệ cơ giới cao cấp</HighMechtech.label>
+  <!-- EN: The technology needed for your mechanitor to create and control high-tier mechanoids.\n\nYou can get powerfocus chips by using a mechanitor to summon a war queen threat. -->
+  <HighMechtech.description>Công nghệ cần thiết để người điều khiển robot cơ giới của bạn chế tạo và điều khiển các cỗ máy cơ giới bậc cao cấp.\n\nBạn có thể thu thập chip hội tụ năng lượng bằng cách cho người điều khiển robot cơ giới triệu hồi mối đe dọa siêu cơ giới nữ chúa.</HighMechtech.description>
+  <!-- EN:
+    <li>subject->high tier mechanoids</li>
+    <li>subject_story->survived a War Queen assault on an Imperial world</li>
+    <li>subject_story->bought a Powerfocus chip from a trader who didn't understand its worth</li>
+    <li>subject_story->interrogated mechanitors captured in planetary raids</li>
+    <li>subject_story->built prototype mechanoid micro-organs for an offworld client</li>
+    <li>subject_gerund->creating high-tier mechanoids</li>
+  -->
+  <HighMechtech.generalRules.rulesStrings>
+    <li>subject->cơ giới bậc cao cấp</li>
+    <li>subject_story->đã sống sót sau một cuộc tập kích của siêu cơ giới nữ chúa trên một thế giới thuộc Đế Chế</li>
+    <li>subject_story->đã mua được một chip hội tụ năng lượng từ một thương nhân không hề biết giá trị thực của nó</li>
+    <li>subject_story->đã thẩm vấn những người điều khiển robot cơ giới bị bắt giữ trong các cuộc đột kích quy mô hành tinh</li>
+    <li>subject_story->đã chế tạo các vi cơ quan cơ giới mẫu thử cho một khách hàng ngoài hành tinh</li>
+    <li>subject_gerund->tạo ra các cỗ máy cơ giới bậc cao cấp</li>
+  </HighMechtech.generalRules.rulesStrings>
+
+  <!-- EN: standard mechtech -->
+  <StandardMechtech.label>công nghệ cơ giới tiêu chuẩn</StandardMechtech.label>
+  <!-- EN: The technology needed for your mechanitor to create and control standard-tier mechanoids.\n\nYou can get signal chips by using a mechanitor to summon a diabolus threat. -->
+  <StandardMechtech.description>Công nghệ cần thiết để người điều khiển robot cơ giới của bạn chế tạo và điều khiển các cỗ máy cơ giới bậc tiêu chuẩn.\n\nBạn có thể thu thập chip tín hiệu bằng cách cho người điều khiển robot cơ giới triệu hồi mối đe dọa siêu cơ giới Diabolus.</StandardMechtech.description>
+  <!-- EN:
+    <li>subject->mechanoids</li>
+    <li>subject_story->acquired a signal chip in shady circumstances</li>
+    <li>subject_story->found an intact signal chip in a diabolus wreck</li>
+    <li>subject_story->survived a mechanoid hive assault</li>
+    <li>subject_story->collated reports of mechanoid attacks, looking for commonalities</li>
+    <li>subject_gerund->creating standard mechanoids</li>
+  -->
+  <StandardMechtech.generalRules.rulesStrings>
+    <li>subject->cơ giới</li>
+    <li>subject_story->đã sở hữu được một chip tín hiệu trong những hoàn cảnh mờ ám</li>
+    <li>subject_story->đã tìm thấy một chip tín hiệu còn nguyên vẹn trong xác của một siêu cơ giới Diabolus</li>
+    <li>subject_story->đã sống sót sau một đợt tấn công từ một tổ cơ giới</li>
+    <li>subject_story->đã đối chiếu các báo cáo về những vụ tấn công của phe cơ giới để tìm ra điểm chung</li>
+    <li>subject_gerund->tạo ra các cỗ máy cơ giới bậc tiêu chuẩn</li>
+  </StandardMechtech.generalRules.rulesStrings>
+
+  <!-- EN: ultra mechtech -->
+  <UltraMechtech.label>công nghệ cơ giới siêu tân tiến</UltraMechtech.label>
+  <!-- EN: The advanced technology needed for your mechanitor to create and control ultra-tier mechanoids, including large mechs and ultra-tier mechanitor gear.\n\nYou can get nano structuring chips by using a mechanitor to summon an apocriton threat. -->
+  <UltraMechtech.description>Công nghệ tiên tiến cần thiết để người điều khiển robot cơ giới của bạn chế tạo và điều khiển các cỗ máy cơ giới bậc siêu tân tiến, bao gồm cả các cơ giới cỡ lớn lẫn trang bị bậc siêu tân tiến cho người điều khiển robot cơ giới.\n\nBạn có thể thu thập chip cấu trúc nano bằng cách cho người điều khiển robot cơ giới triệu hồi mối đe dọa siêu cơ giới Apocriton.</UltraMechtech.description>
+  <!-- EN:
+    <li>subject->ultra-tier mechanoids</li>
+    <li>subject_story->found a powered-down apocriton in the wreckage of a deadworld</li>
+    <li>subject_story->observed an apocriton resurrecting mechs from a safe distance</li>
+    <li>subject_story->tapped into the deep psychic hatred that the apocritons feel towards humanity</li>
+    <li>subject_story->found an ascension diary next to an inert archonexus</li>
+    <li>subject_gerund->creating ultra-tier mechanoids</li>
+  -->
+  <UltraMechtech.generalRules.rulesStrings>
+    <li>subject->cơ giới bậc siêu tân tiến</li>
+    <li>subject_story->đã tìm thấy một siêu cơ giới Apocriton đã tắt nguồn giữa đống tàn tích của một thế giới chết</li>
+    <li>subject_story->đã quan sát một siêu cơ giới Apocriton hồi sinh các đơn vị cơ giới từ khoảng cách an toàn</li>
+    <li>subject_story->đã chạm tới nỗi căm thù tâm linh sâu thẳm mà lũ siêu cơ giới Apocriton dành cho nhân loại</li>
+    <li>subject_story->đã tìm thấy một cuốn nhật ký thăng hoa ngay cạnh một Trung Tâm Siêu Trí Tuệ đã ngừng hoạt động</li>
+    <li>subject_gerund->tạo ra các cỗ máy cơ giới bậc siêu tân tiến</li>
+  </UltraMechtech.generalRules.rulesStrings>
+
+  <!-- EN: wastepack atomizer -->
+  <WastepackAtomizer.label>máy phân rã chất thải</WastepackAtomizer.label>
+  <!-- EN: Build wastepack atomizers which can safely dispose of toxic wastepacks by decomposing them at the molecular level. -->
+  <WastepackAtomizer.description>Xây dựng máy phân rã chất thải có thể tiêu hủy an toàn các túi chất thải độc bằng cách phân hủy chúng ở cấp độ phân tử.</WastepackAtomizer.description>
+  <!-- EN:
+    <li>subject->toxic waste atomization</li>
+    <li>subject_story->studied safe atomic waste disposal</li>
+    <li>subject_story->recruited disposable teams for solar waste disposal missions</li>
+    <li>subject_story->devised the theory for atomic destabilization from first principles</li>
+    <li>subject_story->observed a toxicworld from orbit</li>
+    <li>subject_gerund->constructing wastepack atomizers</li>
+  -->
+  <WastepackAtomizer.generalRules.rulesStrings>
+    <li>subject->phân rã chất thải độc</li>
+    <li>subject_story->đã nghiên cứu phương pháp tiêu hủy chất thải nguyên tử an toàn</li>
+    <li>subject_story->đã tuyển mộ những đội ngũ dùng một lần cho các nhiệm vụ phóng chất thải độc về phía mặt trời</li>
+    <li>subject_story->đã xây dựng học thuyết về làm mất ổn định nguyên tử ngay từ những nguyên lý cơ bản</li>
+    <li>subject_story->đã quan sát một thế giới nhiễm độc từ trên quỹ đạo</li>
+    <li>subject_gerund->xây dựng máy phân rã chất thải</li>
+  </WastepackAtomizer.generalRules.rulesStrings>
+  
+</LanguageData>

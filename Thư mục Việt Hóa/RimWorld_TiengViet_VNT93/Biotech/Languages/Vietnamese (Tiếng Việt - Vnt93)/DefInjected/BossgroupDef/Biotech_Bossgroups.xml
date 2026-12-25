@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+<!-- EN: The {LEADERKIND_label} is a psychically-present mechanoid commander who can resurrect recently-killed mechs and jump long distances. It carries a long-range toxic needle gun. -->
+  <Apocriton.leaderDescription>Đơn vị {LEADERKIND_label} là một chỉ huy cơ giới có năng lực tâm linh, có thể hồi sinh các cơ giới vừa bị tiêu diệt và nhảy vượt quãng đường dài. Nó mang theo một khẩu súng bắn kim độc tầm xa.</Apocriton.leaderDescription>
+  
+  <!-- EN: The {LEADERKIND_label} is equipped with a concrete-melting hellsphere cannon. It is slow to charge, but when it fires it will annihilate anything in the blast circle. -->
+  <Diabolus.leaderDescription>Đơn vị {LEADERKIND_label} được trang bị một khẩu pháo cầu địa ngục có thể làm tan chảy bê tông. Pháo nạp năng lượng khá chậm, nhưng một khi khai hỏa sẽ hủy diệt mọi thứ trong vòng nổ.</Diabolus.leaderDescription>
+  
+  <!-- EN: The {LEADERKIND_label} has a built-in mech gestator and is capable of deploying war urchin combat mechs. -->
+  <Warqueen.leaderDescription>Đơn vị {LEADERKIND_label} được tích hợp sẵn một bồn nuôi cấy cơ giới và có khả năng triển khai các cơ giới nhím chiến đấu.</Warqueen.leaderDescription>
+  
+</LanguageData>

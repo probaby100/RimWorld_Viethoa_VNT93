@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+<!-- EN: blind healer -->
+  <Blindhealer.label>thầy thuốc mù</Blindhealer.label>
+  <!-- EN: A blind healer is approaching the colony. -->
+  <Blindhealer.letterLabel>Một thầy thuốc mù đang tiến lại gần thuộc địa.</Blindhealer.letterLabel>
+  <!-- EN: A small, withered {PAWN_genderNoun} stands in front of you. Where {PAWN_possessive} eyes should be, there are only scar-crusted holes in {PAWN_possessive} flesh. Yet, even without eyes, {PAWN_pronoun} somehow looks at you with kindness. {PAWN_pronoun} says that {PAWN_pronoun} knows that {PAWN_possessive} skills are needed here and wants to stay for a while. -->
+  <Blindhealer.letterPrompt>Một {PAWN_genderNoun} nhỏ bé, tiều tụy đang đứng trước mặt bạn. Ở nơi đáng lẽ là đôi mắt {PAWN_possessive} chỉ có những hốc sâu đóng vảy sẹo trên da thịt {PAWN_possessive}. Ấy vậy mà dù không có mắt, bằng cách nào đó {PAWN_pronoun} vẫn nhìn bạn đầy thiện cảm. {PAWN_pronoun} nói rằng {PAWN_pronoun} biết tài năng {PAWN_possessive} đang được cần đến tại đây và muốn ở lại một thời gian.</Blindhealer.letterPrompt>
+  
+  <!-- EN: drifter -->
+  <CreepDrifter.label>kẻ lang thang</CreepDrifter.label>
+  <!-- EN: A visitor is approaching the colony. -->
+  <CreepDrifter.letterLabel>Một vị khách đang tiến lại gần thuộc địa.</CreepDrifter.letterLabel>
+  <!-- EN: The weary-looking drifter stretches {PAWN_possessive} legs. {PAWN_pronoun} seems very tired.\n\n{PAWN_pronoun} asks to stay in your colony for a while - at least until {PAWN_pronoun} has recovered {PAWN_possessive} strength. -->
+  <CreepDrifter.letterPrompt>Kẻ lang thang có vẻ ngoài mệt mỏi vươn duỗi đôi chân {PAWN_possessive}. {PAWN_pronoun} trông có vẻ vô cùng kiệt sức.\n\n{PAWN_pronoun} xin được ở lại thuộc địa của bạn một thời gian - ít nhất là cho tới khi {PAWN_pronoun} hồi phục lại sức lực {PAWN_possessive}.</CreepDrifter.letterPrompt>
+  
+  <!-- EN: cult escapee -->
+  <CultEscapee.label>người trốn khỏi giáo phái</CultEscapee.label>
+  <!-- EN: A mangled figure is approaching the colony. -->
+  <CultEscapee.letterLabel>Một bóng người thân thể tàn tạ đang tiến lại gần thuộc địa.</CultEscapee.letterLabel>
+  <!-- EN: The mangled stranger stares at you with empty eyes and speaks in a broken voice. {PAWN_pronoun} claims to have escaped from a terrible cult and begs to join your colony. -->
+  <CultEscapee.letterPrompt>Kẻ lạ mặt thân thể tàn tạ nhìn bạn chằm chằm bằng đôi mắt vô hồn và cất lên giọng nói đứt quãng. {PAWN_pronoun} khẳng định mình vừa trốn thoát khỏi một giáo phái khủng khiếp và cầu xin được gia nhập thuộc địa của bạn.</CultEscapee.letterPrompt>
+  
+  <!-- EN: dark scholar -->
+  <DarkScholar.label>học giả hắc ám</DarkScholar.label>
+  <!-- EN: A dark scholar covered with twisted scars is approaching the colony. -->
+  <DarkScholar.letterLabel>Một học giả hắc ám với đầy những vết sẹo vặn vẹo đang tiến lại gần thuộc địa.</DarkScholar.letterLabel>
+  <!-- EN: The dark scholar slouches in place, lifeless and silent. Only {PAWN_possessive} eyes seem alive, as if {PAWN_pronoun} could look inside you.\n\n{PAWN_pronoun} says that this is where {PAWN_pronoun} belongs and asks to stay for a while. {PAWN_possessive} tone indicates that {PAWN_pronoun} will not take 'no' for an answer. -->
+  <DarkScholar.letterPrompt>Vị học giả hắc ám đứng khom lưng tại chỗ, im lìm không chút sức sống. Chỉ có đôi mắt {PAWN_possessive} là dường như còn sống động, cứ như thể {PAWN_pronoun} có thể nhìn thấu vào tận bên trong bạn.\n\n{PAWN_pronoun} nói rằng đây mới là nơi {PAWN_pronoun} thuộc về và xin được ở lại một thời gian. Giọng điệu {PAWN_possessive} cho thấy {PAWN_pronoun} sẽ không chấp nhận lời 'từ chối'.</DarkScholar.letterPrompt>
+  
+  <!-- EN: deal maker -->
+  <DealMaker.label>người lập giao kèo</DealMaker.label>
+  <!-- EN: A stunningly good-looking stranger is approaching the colony. -->
+  <DealMaker.letterLabel>Một người lạ có dung mạo đẹp đến ngỡ ngàng đang tiến lại gần thuộc địa.</DealMaker.letterLabel>
+  <!-- EN: A stunningly good-looking stranger stands in front of you. {PAWN_possessive} face beams with confidence as {PAWN_pronoun} opens {PAWN_possessive} hands in a gesture of fellowship.\n\n{PAWN_pronoun} says {PAWN_pronoun} is here to make a deal and will help you in exchange for simple hospitality. This is {PAWN_possessive} purpose and {PAWN_pronoun} always fulfills {PAWN_possessive} purpose. -->
+  <DealMaker.letterPrompt>Một người lạ có dung mạo đẹp đến ngỡ ngàng đang đứng trước mặt bạn. Khuôn mặt {PAWN_possessive} rạng ngời tự tin khi {PAWN_pronoun} dang rộng đôi tay {PAWN_possessive} ra với cử chỉ thân thiện.\n\n{PAWN_pronoun} nói rằng {PAWN_pronoun} tới đây để thực hiện một giao kèo và sẽ giúp đỡ bạn để đổi lấy sự hiếu khách giản đơn. Đây là mục đích {PAWN_possessive} và {PAWN_pronoun} luôn hoàn thành mục đích {PAWN_possessive}.</DealMaker.letterPrompt>
+  
+  <!-- EN: leathery stranger -->
+  <LeatheryStranger.label>kẻ lạ da sần</LeatheryStranger.label>
+  <!-- EN: A ragged stranger with leathery skin is approaching your colony. -->
+  <LeatheryStranger.letterLabel>Một kẻ lạ mặt rách rưới với làn da khô sần đang tiến lại gần thuộc địa của bạn.</LeatheryStranger.letterLabel>
+  <!-- EN: The leathery stranger stares into space and speaks in a monotone, as though {PAWN_pronoun} hardly sees anyone or anything. {PAWN_pronoun} refuses to leave, insisting {PAWN_pronoun} is only interested in your colony. {PAWN_pronoun} says that {PAWN_pronoun} can help. -->
+  <LeatheryStranger.letterPrompt>Kẻ lạ da sần nhìn trân trân vào khoảng không và nói bằng giọng đều đều vô cảm, như thể {PAWN_pronoun} hầu như chẳng nhìn thấy bất kỳ ai hay thứ gì. {PAWN_pronoun} từ chối rời đi, khăng khăng rằng {PAWN_pronoun} chỉ hứng thú với thuộc địa của bạn. {PAWN_pronoun} nói rằng {PAWN_pronoun} có thể giúp ích.</LeatheryStranger.letterPrompt>
+  
+  <!-- EN: lone genius -->
+  <LoneGenius.label>thiên tài cô độc</LoneGenius.label>
+  <!-- EN: A lone figure is approaching the colony. -->
+  <LoneGenius.letterLabel>Một bóng người đơn độc đang tiến lại gần thuộc địa.</LoneGenius.letterLabel>
+  <!-- EN: The strange figure keeps muttering about some scientific breakthrough. All {PAWN_pronoun} needs is a laboratory. If you let {PAWN_objective} stay, {PAWN_pronoun} will share {PAWN_possessive} vast knowledge with you. It's hard to tell whether {PAWN_pronoun}'s insane or a genius - or both. -->
+  <LoneGenius.letterPrompt>Nhân vật kỳ lạ ấy cứ lẩm bẩm không ngừng về một bước đột phá khoa học nào đó. Tất cả những gì {PAWN_pronoun} cần là một phòng thí nghiệm. Nếu bạn cho phép {PAWN_objective} ở lại, {PAWN_pronoun} sẽ chia sẻ kho tri thức uyên bác {PAWN_possessive} với bạn. Thật khó phân biệt {PAWN_pronoun} đang phát điên hay là một thiên tài - hoặc cả hai.</LoneGenius.letterPrompt>
+  
+  <!-- EN: timeless one -->
+  <TimelessOne.label>kẻ vượt thời gian</TimelessOne.label>
+  <!-- EN: A teenager is approaching the colony. {PAWN_pronoun} has a strange air of confidence around {PAWN_objective}. -->
+  <TimelessOne.letterLabel>Một thiếu niên đang tiến lại gần thuộc địa. {PAWN_pronoun} toát ra quanh {PAWN_objective} một phong thái tự tin kỳ lạ.</TimelessOne.letterLabel>
+  <!-- EN: {PAWN_nameDef} is barely more than a child but in {PAWN_possessive} thoughtful eyes you sense an ancient wisdom. When {PAWN_pronoun} speaks, the words seem to come from an unnatural knowledge of endless time. {PAWN_pronoun} says that the stars brought {PAWN_objective} here to fulfill {PAWN_possessive} destiny. {PAWN_pronoun} wants to stay with you and help. -->
+  <TimelessOne.letterPrompt>{PAWN_nameDef} chỉ vừa lớn hơn một đứa trẻ một chút nhưng trong đôi mắt trầm tư {PAWN_possessive} bạn cảm nhận được một trí tuệ cổ xưa. Khi {PAWN_pronoun} cất lời, từng câu chữ dường như tuôn ra từ một vốn hiểu biết phi tự nhiên về dòng thời gian vô tận. {PAWN_pronoun} nói rằng các vì sao đã đưa {PAWN_objective} tới đây để hoàn thành định mệnh {PAWN_possessive}. {PAWN_pronoun} muốn ở lại với bạn và giúp đỡ.</TimelessOne.letterPrompt>
+  
+</LanguageData>

@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+<!-- EN: make beam graser -->
+  <Make_BeamGraser.label>chế tạo súng tia quét gamma</Make_BeamGraser.label>
+  <!-- EN: Make a beam graser. -->
+  <Make_BeamGraser.description>Chế tạo một khẩu súng tia quét gamma.</Make_BeamGraser.description>
+  <!-- EN: Making beam graser. -->
+  <Make_BeamGraser.jobString>Đang chế tạo súng tia quét gamma.</Make_BeamGraser.jobString>
+  
+</LanguageData>

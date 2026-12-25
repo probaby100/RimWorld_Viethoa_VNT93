@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+<!-- EN: blinding light -->
+  <Darklight_Preferred_BlindingLight.stages.blinding_light.label>ánh sáng chói lòa</Darklight_Preferred_BlindingLight.stages.blinding_light.label>
+  <!-- EN: I cannot stand this terrible light. My senses are overwhelmed! -->
+  <Darklight_Preferred_BlindingLight.stages.blinding_light.description>Tôi không thể chịu nổi thứ ánh sáng tồi tệ này. Các giác quan của tôi bị choáng ngợp mất rồi!</Darklight_Preferred_BlindingLight.stages.blinding_light.description>
+  
+  <!-- EN: darklight -->
+  <Darklight_Preferred_Darklight.stages.darklight.label>ánh sáng u tối</Darklight_Preferred_Darklight.stages.darklight.label>
+  <!-- EN: This dim light is perfect. I feel focused and energized. -->
+  <Darklight_Preferred_Darklight.stages.darklight.description>Thứ ánh sáng lờ mờ này thật hoàn hảo. Tôi cảm thấy tập trung và tràn đầy năng lượng.</Darklight_Preferred_Darklight.stages.darklight.description>
+  
+  <!-- EN: indoor light -->
+  <Darklight_Preferred_IndoorLight.stages.indoor_light.label>ánh sáng trong nhà</Darklight_Preferred_IndoorLight.stages.indoor_light.label>
+  <!-- EN: This indoor light is too bright. I would prefer something dimmer. -->
+  <Darklight_Preferred_IndoorLight.stages.indoor_light.description>Ánh sáng trong nhà này quá chói. Tôi thích thứ gì đó dịu tối hơn cơ.</Darklight_Preferred_IndoorLight.stages.indoor_light.description>
+  
+  <!-- EN: beautiful eclipse -->
+  <Eclipse_Beautiful.stages.beautiful_eclipse.label>nhật thực tuyệt đẹp</Eclipse_Beautiful.stages.beautiful_eclipse.label>
+  <!-- EN: I have a moment's respite from the blinding sunlight. -->
+  <Eclipse_Beautiful.stages.beautiful_eclipse.description>Tôi có được một khoảnh khắc nghỉ ngơi thoát khỏi ánh nắng chói lòa.</Eclipse_Beautiful.stages.beautiful_eclipse.description>
+  
+</LanguageData>

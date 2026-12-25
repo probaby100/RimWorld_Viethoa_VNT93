@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+<!-- EN: aggressive -->
+  <AggressiveRejection.label>hung hãn</AggressiveRejection.label>
+  <!-- EN: Upon being rejected, {PAWN_nameDef} flew into a murderous rage and began to attack! -->
+  <AggressiveRejection.letterDesc>Sau khi bị từ chối, {PAWN_nameDef} nổi cơn cuồng sát và bắt đầu lao vào tấn công!</AggressiveRejection.letterDesc>
+  <!-- EN: {PAWN_nameDef} hostile -->
+  <AggressiveRejection.letterLabel>{PAWN_nameDef} trở nên thù địch</AggressiveRejection.letterLabel>
+  
+  <!-- EN: departure -->
+  <Departure.label>rời đi</Departure.label>
+  <!-- EN: {PAWN_nameDef} is disappointed by the way that you have treated {PAWN_objective}. {PAWN_pronoun} has decided to leave. -->
+  <Departure.letterDesc>{PAWN_nameDef} cảm thấy thất vọng trước cách bạn đối xử với {PAWN_objective}. {PAWN_pronoun} đã quyết định rời đi.</Departure.letterDesc>
+  <!-- EN: {PAWN_nameDef} departure -->
+  <Departure.letterLabel>{PAWN_nameDef} rời đi</Departure.letterLabel>
+  
+</LanguageData>

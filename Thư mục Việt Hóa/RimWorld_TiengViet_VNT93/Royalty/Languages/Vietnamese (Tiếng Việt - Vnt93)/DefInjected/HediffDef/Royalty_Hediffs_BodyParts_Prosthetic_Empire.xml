@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+<!-- EN: drill arm -->
+  <DrillArm.label>cánh tay mũi khoan</DrillArm.label>
+  <!-- EN: An installed drill arm. Allows the miner to rapidly find and exploit weak lines in the rock. It also has a general-purpose manipulator. It is somewhat ungainly, which slows down movement slightly. -->
+  <DrillArm.description>Một cánh tay mũi khoan đã được lắp đặt. Cho phép thợ mỏ nhanh chóng tìm ra và khai thác các mạch nứt yếu trong đá. Nó cũng có một bộ kẹp thao tác đa năng. Thiết bị này hơi cồng kềnh, làm chậm nhẹ tốc độ di chuyển.</DrillArm.description>
+  <!-- EN: drill -->
+  <DrillArm.comps.HediffComp_VerbGiver.tools.drill.label>mũi khoan</DrillArm.comps.HediffComp_VerbGiver.tools.drill.label>
+  <!-- EN: a drill arm -->
+  <DrillArm.labelNoun>một cánh tay mũi khoan</DrillArm.labelNoun>
+  
+  <!-- EN: elbow blade -->
+  <ElbowBlade.label>lưỡi dao khuỷu tay</ElbowBlade.label>
+  <!-- EN: An installed elbow blade. Extends at will from a hidden opening at the end of the ulna. Appearing without warning, it can be used for devastating slice attacks. -->
+  <ElbowBlade.description>Một lưỡi dao khuỷu tay đã được cấy ghép. Vươn ra theo ý muốn từ một khe ẩn ở đầu xương trụ. Xuất hiện bất ngờ không báo trước, nó có thể dùng để tung ra những đòn chém tàn khốc.</ElbowBlade.description>
+  <!-- EN: blade -->
+  <ElbowBlade.comps.HediffComp_VerbGiver.tools.blade.label>lưỡi dao</ElbowBlade.comps.HediffComp_VerbGiver.tools.blade.label>
+  <!-- EN: an elbow blade -->
+  <ElbowBlade.labelNoun>một lưỡi dao khuỷu tay</ElbowBlade.labelNoun>
+  
+  <!-- EN: field hand -->
+  <FieldHand.label>bàn tay nông nghiệp</FieldHand.label>
+  <!-- EN: An installed field hand. Made to speed up the sowing and harvesting tasks of a farmer. Multiple telescoping finger-like protrusions can simultaneously harvest from several points on the same plant, or precisely sow several holes at once. It also has a general-purpose manipulator. It is somewhat ungainly, which slows down movement slightly. -->
+  <FieldHand.description>Một bàn tay nông nghiệp đã được lắp đặt. Được chế tạo để đẩy nhanh công việc gieo hạt và thu hoạch của nông dân. Nhiều phần nhô dạng ngón tay thu phóng được có thể đồng thời thu hoạch tại nhiều điểm trên cùng một cây trồng, hoặc gieo chính xác nhiều hốc hạt cùng lúc. Nó cũng có một bộ kẹp thao tác đa năng. Thiết bị này hơi cồng kềnh, làm chậm nhẹ tốc độ di chuyển.</FieldHand.description>
+  <!-- EN: knuckle -->
+  <FieldHand.comps.HediffComp_VerbGiver.tools.knuckle.label>khớp ngón tay</FieldHand.comps.HediffComp_VerbGiver.tools.knuckle.label>
+  <!-- EN: a field hand -->
+  <FieldHand.labelNoun>một bàn tay nông nghiệp</FieldHand.labelNoun>
+  
+  <!-- EN: hand talon -->
+  <HandTalon.label>móng vuốt tay</HandTalon.label>
+  <!-- EN: An installed hand talon. Extends from a hidden opening between the middle and ring fingers. The talon is longer than the palm, but it becomes flexible upon retracting, allowing the user to curl it up and conceal it inside the hand. It can perform rapid slashing attacks, but is poor at penetrating armor. -->
+  <HandTalon.description>Một móng vuốt tay đã được cấy ghép. Vươn ra từ một khe ẩn giữa ngón giữa và ngón áp út. Chiếc vuốt dài hơn cả lòng bàn tay, nhưng trở nên mềm dẻo khi thu lại, cho phép người dùng cuộn tròn và giấu kín bên trong bàn tay. Nó có thể tung ra những đòn chém nhanh, nhưng khả năng xuyên giáp kém.</HandTalon.description>
+  <!-- EN: talon -->
+  <HandTalon.comps.HediffComp_VerbGiver.tools.talon.label>móng vuốt</HandTalon.comps.HediffComp_VerbGiver.tools.talon.label>
+  <!-- EN: a hand talon -->
+  <HandTalon.labelNoun>một móng vuốt tay</HandTalon.labelNoun>
+  
+  <!-- EN: knee spike -->
+  <KneeSpike.label>gai nhọn đầu gối</KneeSpike.label>
+  <!-- EN: An installed knee spike. Extends at will from a hidden opening on the front of the knee. Appearing without warning, it can be used for devastating stabbing attacks which penetrate even thick armor. -->
+  <KneeSpike.description>Một gai nhọn đầu gối đã được cấy ghép. Vươn ra theo ý muốn từ một khe ẩn ở mặt trước đầu gối. Xuất hiện bất ngờ không báo trước, nó có thể dùng để tung ra những đòn đâm tàn khốc xuyên thủng cả những lớp giáp dày.</KneeSpike.description>
+  <!-- EN: spike -->
+  <KneeSpike.comps.HediffComp_VerbGiver.tools.spike.label>gai nhọn</KneeSpike.comps.HediffComp_VerbGiver.tools.spike.label>
+  <!-- EN: a knee spike -->
+  <KneeSpike.labelNoun>một gai nhọn đầu gối</KneeSpike.labelNoun>
+  
+  <!-- EN: mindscrew -->
+  <Mindscrew.label>đinh xoắn thần kinh</Mindscrew.label>
+  <!-- EN: An installed mindscrew. Inflicts continuous pain on the user. Mindscrews are used by some authorities as a long-term punishment. Some even install them voluntarily as a demonstration of ideological or religious devotion. -->
+  <Mindscrew.description>Một đinh xoắn thần kinh đã được cấy ghép. Gây ra cơn đau liên tục cho người dùng. Đinh xoắn thần kinh được một số chính quyền sử dụng như một hình phạt dài hạn. Một số người thậm chí tự nguyện cấy ghép nó để thể hiện sự tận hiến về mặt tư tưởng hoặc tôn giáo.</Mindscrew.description>
+  <!-- EN: a mindscrew -->
+  <Mindscrew.labelNoun>một đinh xoắn thần kinh</Mindscrew.labelNoun>
+  
+  <!-- EN: venom fangs -->
+  <VenomFangs.label>răng nanh độc</VenomFangs.label>
+  <!-- EN: An installed set of venom fangs. The user can bite an enemy, extend the injectors, and pump venom into the target. -->
+  <VenomFangs.description>Một bộ răng nanh độc đã được cấy ghép. Người dùng có thể cắn kẻ địch, đẩy ống tiêm nọc ra và bơm chất độc vào mục tiêu.</VenomFangs.description>
+  <!-- EN: venom fangs -->
+  <VenomFangs.comps.HediffComp_VerbGiver.tools.venom_fangs.label>răng nanh độc</VenomFangs.comps.HediffComp_VerbGiver.tools.venom_fangs.label>
+  <!-- EN: a set of venom fangs -->
+  <VenomFangs.labelNoun>một bộ răng nanh độc</VenomFangs.labelNoun>
+  
+  <!-- EN: venom talon -->
+  <VenomTalon.label>móng vuốt độc</VenomTalon.label>
+  <!-- EN: An installed venom talon. The user can scratch an enemy while squirting venom into the wound. The talon is designed to be installed in the middle finger. It's fast, but poor at penetrating armor. -->
+  <VenomTalon.description>Một móng vuốt độc đã được cấy ghép. Người dùng có thể cào rách kẻ địch đồng thời phun chất độc vào vết thương. Chiếc vuốt này được thiết kế để lắp vào ngón giữa. Đòn đánh rất nhanh, nhưng khả năng xuyên giáp kém.</VenomTalon.description>
+  <!-- EN: venom talon -->
+  <VenomTalon.comps.HediffComp_VerbGiver.tools.venom_talon.label>móng vuốt độc</VenomTalon.comps.HediffComp_VerbGiver.tools.venom_talon.label>
+  <!-- EN: a venom talon -->
+  <VenomTalon.labelNoun>một móng vuốt độc</VenomTalon.labelNoun>
+  
+</LanguageData>

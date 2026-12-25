@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+<!-- EN: bandit camp -->
+  <BanditCamp.label>khu trại thổ phỉ</BanditCamp.label>
+  <!-- EN: A bandit camp. -->
+  <BanditCamp.description>Một khu trại thổ phỉ.</BanditCamp.description>
+  <!-- EN: Attacking {0}. -->
+  <BanditCamp.approachingReportString>Đang tấn công {0}.</BanditCamp.approachingReportString>
+  <!-- EN: Attack {0} -->
+  <BanditCamp.approachOrderString>Tấn công {0}</BanditCamp.approachOrderString>
+  <!-- EN: There is an enemy outpost in this area. -->
+  <BanditCamp.arrivedLetter>Có một tiền đồn của kẻ địch trong khu vực này.</BanditCamp.arrivedLetter>
+  
+</LanguageData>

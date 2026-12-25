@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+<!-- EN: floor drawing -->
+  <Floordrawing.label>vẽ phấn trên sàn</Floordrawing.label>
+  <!-- EN: Draw designs on the ground using chalk. A cleaner will eventually remove the drawings. -->
+  <Floordrawing.description>Vẽ các hình thù lên mặt đất bằng phấn. Sau đó người dọn dẹp sẽ lau sạch những hình vẽ này.</Floordrawing.description>
+
+  <!-- EN: lesson taking -->
+  <Lessontaking.label>học bài</Lessontaking.label>
+  <!-- EN: An adult assigned to childcare will teach about various topics. This gives experience in skills. Requires a school desk. -->
+  <Lessontaking.description>Một người lớn được phân công việc chăm trẻ sẽ giảng dạy về nhiều chủ đề khác nhau. Việc này mang lại kinh nghiệm cho các kỹ năng. Cần có một bàn học.</Lessontaking.description>
+
+  <!-- EN: nature running -->
+  <NatureRunning.label>chạy chơi ngoài thiên nhiên</NatureRunning.label>
+  <!-- EN: Explore the local outdoors. Requires access to the outdoors. -->
+  <NatureRunning.description>Khám phá không gian ngoài trời ở khu vực xung quanh. Cần có lối ra ngoài trời.</NatureRunning.description>
+
+  <!-- EN: radio talking -->
+  <Radiotalking.label>trò chuyện qua vô tuyến</Radiotalking.label>
+  <!-- EN: Chat with people over the radio. Requires a powered comms console. -->
+  <Radiotalking.description>Trò chuyện với mọi người qua vô tuyến. Cần có một bàn liên lạc viễn thông đang có điện.</Radiotalking.description>
+
+  <!-- EN: reading -->
+  <Reading.label>đọc sách</Reading.label>
+  <!-- EN: Find a book and practice reading. -->
+  <Reading.description>Tìm một cuốn sách và luyện đọc.</Reading.description>
+
+  <!-- EN: sky dreaming -->
+  <Skydreaming.label>ngắm trời mơ mộng</Skydreaming.label>
+  <!-- EN: Find a spot outside and watch the sky. Requires access to the outdoors. -->
+  <Skydreaming.description>Tìm một chỗ bên ngoài và ngắm nhìn bầu trời. Cần có lối ra ngoài trời.</Skydreaming.description>
+
+  <!-- EN: work watching -->
+  <Workwatching.label>quan sát công việc</Workwatching.label>
+  <!-- EN: Follow an adult and watch them as they work. This gives experience in skills. -->
+  <Workwatching.description>Đi theo một người lớn và quan sát họ khi họ làm việc. Việc này mang lại kinh nghiệm cho các kỹ năng.</Workwatching.description>
+  
+</LanguageData>

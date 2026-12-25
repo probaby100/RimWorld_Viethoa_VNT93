@@ -1,0 +1,104 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+<!-- EN: beautiful aurora -->
+  <Aurora.stages.beautiful_aurora.label>cực quang tuyệt đẹp</Aurora.stages.beautiful_aurora.label>
+  <!-- EN: The view is amazing. -->
+  <Aurora.stages.beautiful_aurora.description>Khung cảnh thật ngoạn mục.</Aurora.stages.beautiful_aurora.description>
+  
+  <!-- EN: colonist left unburied -->
+  <ColonistLeftUnburied.stages.colonist_left_unburied.label>dân thuộc địa chưa được chôn cất</ColonistLeftUnburied.stages.colonist_left_unburied.label>
+  <!-- EN: One of us died and we're just leaving them lying in the open. Nobody should be left like that. People deserve a decent burial. -->
+  <ColonistLeftUnburied.stages.colonist_left_unburied.description>Một người trong số chúng ta đã chết mà chúng ta lại để mặc họ nằm phơi thây ngoài trời. Không ai đáng phải chịu cảnh như vậy cả. Mọi người đều xứng đáng có một lễ an táng đàng hoàng.</ColonistLeftUnburied.stages.colonist_left_unburied.description>
+  
+  <!-- EN: minor passion for my work -->
+  <DoingPassionateWork.stages.minor_passion_for_my_work.label>hứng thú với công việc</DoingPassionateWork.stages.minor_passion_for_my_work.label>
+  <!-- EN: I enjoy my work. -->
+  <DoingPassionateWork.stages.minor_passion_for_my_work.description>Tôi thích công việc của mình.</DoingPassionateWork.stages.minor_passion_for_my_work.description>
+  <!-- EN: burning passion for my work -->
+  <DoingPassionateWork.stages.burning_passion_for_my_work.label>đam mê cháy bỏng với công việc</DoingPassionateWork.stages.burning_passion_for_my_work.label>
+  <!-- EN: I love my work. I could do this all day, every day. -->
+  <DoingPassionateWork.stages.burning_passion_for_my_work.description>Tôi yêu công việc của mình. Tôi có thể làm việc này suốt cả ngày, ngày nào cũng vậy.</DoingPassionateWork.stages.burning_passion_for_my_work.description>
+  
+  <!-- EN: joywire -->
+  <Joywire.stages.joywire.label>chip khoái cảm</Joywire.stages.joywire.label>
+  <!-- EN: It feels amazing. -->
+  <Joywire.stages.joywire.description>Cảm giác thật tuyệt vời.</Joywire.stages.joywire.description>
+  
+  <!-- EN: missing tongue -->
+  <MissingTongue.stages.missing_tongue.label>mất lưỡi</MissingTongue.stages.missing_tongue.label>
+  <!-- EN: I am missing my tongue. It is so frustrating not being able to speak! -->
+  <MissingTongue.stages.missing_tongue.description>Tôi bị mất lưỡi rồi. Không thể nói chuyện thật sự rất bực bội!</MissingTongue.stages.missing_tongue.description>
+  
+  <!-- EN: naked -->
+  <Naked.stages.naked.label>khỏa thân</Naked.stages.naked.label>
+  <!-- EN: I'm naked. This is humiliating. -->
+  <Naked.stages.naked.description>Tôi đang khỏa thân. Thật là nhục nhã.</Naked.stages.naked.description>
+  
+  <!-- EN: minor pain -->
+  <Pain.stages.minor_pain.label>đau nhẹ</Pain.stages.minor_pain.label>
+  <!-- EN: Ow... That hurts. -->
+  <Pain.stages.minor_pain.description>Ái... Đau đấy.</Pain.stages.minor_pain.description>
+  <!-- EN: serious pain -->
+  <Pain.stages.serious_pain.label>đau nặng</Pain.stages.serious_pain.label>
+  <!-- EN: Ughhh... When will it end? -->
+  <Pain.stages.serious_pain.description>Ư... Bao giờ cơn đau mới dứt đây?</Pain.stages.serious_pain.description>
+  <!-- EN: intense pain -->
+  <Pain.stages.intense_pain.label>đau dữ dội</Pain.stages.intense_pain.label>
+  <!-- EN: Make it stop... make it stop... make it stop... -->
+  <Pain.stages.intense_pain.description>Dừng lại đi... làm ơn dừng lại đi... dừng lại đi...</Pain.stages.intense_pain.description>
+  <!-- EN: mind-shattering pain -->
+  <Pain.stages.mindshattering_pain.label>đau đớn tột cùng</Pain.stages.mindshattering_pain.label>
+  <!-- EN: AAAAAHHH! -->
+  <Pain.stages.mindshattering_pain.description>ÁÁÁÁÁÁ!</Pain.stages.mindshattering_pain.description>
+  
+  <!-- EN: psychic soothe -->
+  <PsychicDrone.stages.psychic_soothe.label>sóng xoa dịu tâm linh</PsychicDrone.stages.psychic_soothe.label>
+  <!-- EN: It's like a calming voice at the back of my mind, soothing me, settling my nerves. -->
+  <PsychicDrone.stages.psychic_soothe.description>Cứ như có một giọng nói êm dịu vang vọng sâu trong tâm trí tôi, xoa dịu và giúp tinh thần tôi lắng lại.</PsychicDrone.stages.psychic_soothe.description>
+  <!-- EN: low psychic drone -->
+  <PsychicDrone.stages.low_psychic_drone.label>nhiễu sóng tâm linh nhẹ</PsychicDrone.stages.low_psychic_drone.label>
+  <!-- EN: It's like a scratching at the back of my mind. A voice, whispering. I can only make out a few words, and I don't like them. -->
+  <PsychicDrone.stages.low_psychic_drone.description>Cứ như có thứ gì đó cào cấu sâu trong tâm trí tôi. Một giọng nói đang thì thầm. Tôi chỉ nghe loáng thoáng được vài từ, và tôi chẳng thích chúng chút nào.</PsychicDrone.stages.low_psychic_drone.description>
+  <!-- EN: moderate psychic drone -->
+  <PsychicDrone.stages.moderate_psychic_drone.label>nhiễu sóng tâm linh vừa</PsychicDrone.stages.moderate_psychic_drone.label>
+  <!-- EN: I feel like someone is always just out of sight, speaking to me. The voice changes but the message doesn't. I'm supposed to hurt people. Make it go away! -->
+  <PsychicDrone.stages.moderate_psychic_drone.description>Tôi cảm giác như luôn có ai đó ẩn nấp ngay ngoài tầm mắt, nói chuyện với tôi. Giọng nói đổi khác liên tục nhưng thông điệp thì không đổi. Tôi bị bảo phải đi làm hại người khác. Làm ơn khiến nó biến đi!</PsychicDrone.stages.moderate_psychic_drone.description>
+  <!-- EN: high psychic drone -->
+  <PsychicDrone.stages.high_psychic_drone.label>nhiễu sóng tâm linh mạnh</PsychicDrone.stages.high_psychic_drone.label>
+  <!-- EN: The voice is unbearably loud. It's hard to concentrate. I find myself talking back to it, yelling at it. But it just keeps shouting! -->
+  <PsychicDrone.stages.high_psychic_drone.description>Giọng nói đó vang lên to đến mức không thể chịu nổi. Tôi khó mà tập trung được. Tôi thấy bản thân mình nói đáp trả lại nó, gào thét vào nó. Nhưng nó cứ tiếp tục gào ầm lên!</PsychicDrone.stages.high_psychic_drone.description>
+  <!-- EN: extreme psychic drone -->
+  <PsychicDrone.stages.extreme_psychic_drone.label>nhiễu sóng tâm linh cực độ</PsychicDrone.stages.extreme_psychic_drone.label>
+  <!-- EN: My heart pounds and I'm sweating. All I can think of is hurting and suffering and all these enemies around me. They're my nightmare, my nightmare, my nightmare... -->
+  <PsychicDrone.stages.extreme_psychic_drone.description>Tim tôi đập thình thịch và mồ hôi vã ra. Tất cả những gì tôi có thể nghĩ tới là sự đau đớn, khổ sở và toàn bộ lũ kẻ thù xung quanh tôi. Chúng là cơn ác mộng của tôi, cơn ác mộng của tôi, cơn ác mộng của tôi...</PsychicDrone.stages.extreme_psychic_drone.description>
+  
+  <!-- EN: psychic emanator soothe -->
+  <PsychicEmanatorSoothe.stages.psychic_emanator_soothe.label>máy phát trường tâm linh xoa dịu</PsychicEmanatorSoothe.stages.psychic_emanator_soothe.label>
+  <!-- EN: The psychic emanator makes me feel strange, but also very relaxed. -->
+  <PsychicEmanatorSoothe.stages.psychic_emanator_soothe.description>Máy phát trường tâm linh khiến tôi cảm thấy kỳ lạ, nhưng đồng thời cũng rất thư thái.</PsychicEmanatorSoothe.stages.psychic_emanator_soothe.description>
+  
+  <!-- EN: rot stink -->
+  <RotStink.stages.rot_stink.label>khí xác thối</RotStink.stages.rot_stink.label>
+  <!-- EN: A rotten stink invades my nostrils and sticks to my skin. It makes me sick. -->
+  <RotStink.stages.rot_stink.description>Một mùi hôi thối rữa xộc thẳng vào mũi và bám riết lấy da tôi. Thật buồn nôn.</RotStink.stages.rot_stink.description>
+  <!-- EN: awful rot stink -->
+  <RotStink.stages.awful_rot_stink.label>khí xác thối nồng nặc</RotStink.stages.awful_rot_stink.label>
+  <!-- EN: The stench of rot is so thick I almost feel like I'm swimming in it. I can hardly breathe in this filth! -->
+  <RotStink.stages.awful_rot_stink.description>Mùi khí xác thối đặc quánh đến nỗi tôi gần như có cảm giác mình đang bơi trong đó. Tôi khó mà thở nổi giữa thứ ô uế này!</RotStink.stages.awful_rot_stink.description>
+  
+  <!-- EN: rot stink lingering -->
+  <RotStinkLingering.stages.rot_stink_lingering.label>dư âm khí xác thối</RotStinkLingering.stages.rot_stink_lingering.label>
+  <!-- EN: That rot stink was horrible - and it feels like it's still stuck to me. -->
+  <RotStinkLingering.stages.rot_stink_lingering.description>Thứ khí xác thối đó thật kinh khủng - và tôi vẫn có cảm giác nó còn bám chặt lấy người mình.</RotStinkLingering.stages.rot_stink_lingering.description>
+  
+  <!-- EN: sharing bed -->
+  <SharedBed.stages.sharing_bed.label>phải ngủ chung giường</SharedBed.stages.sharing_bed.label>
+  <!-- EN: I have to share a bed with someone who I don't particularly want to. -->
+  <SharedBed.stages.sharing_bed.description>Tôi phải nằm chung giường với một người mà tôi chẳng mấy muốn ngủ cùng.</SharedBed.stages.sharing_bed.description>
+  
+  <!-- EN: toxic fallout -->
+  <ToxicFallout.stages.toxic_fallout.label>bụi phóng xạ độc</ToxicFallout.stages.toxic_fallout.label>
+  <!-- EN: Sickly yellow toxic flakes drift around me like snow. The air burns my skin, throat, and lungs everywhere it touches. -->
+  <ToxicFallout.stages.toxic_fallout.description>Những mảng bụi độc màu vàng vọt bệnh hoạn bay lả tả xung quanh tôi như tuyết. Không khí chạm tới đâu đều làm bỏng rát da, cổ họng và phổi của tôi tới đó.</ToxicFallout.stages.toxic_fallout.description>
+  
+</LanguageData>

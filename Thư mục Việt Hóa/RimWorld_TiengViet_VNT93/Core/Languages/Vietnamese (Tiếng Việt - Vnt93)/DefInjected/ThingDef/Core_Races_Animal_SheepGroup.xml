@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+<!-- EN: alpaca -->
+  <Alpaca.label>lạc đà alpaca</Alpaca.label>
+  <!-- EN: A medium-sized ungulate closely related to the llama, the alpaca is usually raised for its remarkably soft and insulating wool. Alpacas have also been used as pack animals since they hauled cargo on the rugged mountain trails of ancient South America. -->
+  <Alpaca.description>Một loài thú móng guốc cỡ trung có họ hàng gần với lạc đà không bướu llama, lạc đà alpaca thường được nuôi để lấy bộ lông giữ nhiệt và mềm mại đáng kinh ngạc. Lạc đà alpaca cũng được dùng làm thú thồ từ khi chúng chuyên chở hàng hóa trên những con đường mòn hiểm trở ở vùng núi Nam Mỹ cổ đại.</Alpaca.description>
+  <!-- EN: left hoof -->
+  <Alpaca.tools.left_hoof.label>guốc trái</Alpaca.tools.left_hoof.label>
+  <!-- EN: hoof -->
+  <Alpaca.tools.left_hoof.labelNoLocation>guốc</Alpaca.tools.left_hoof.labelNoLocation>
+  <!-- EN: right hoof -->
+  <Alpaca.tools.right_hoof.label>guốc phải</Alpaca.tools.right_hoof.label>
+  <!-- EN: hoof -->
+  <Alpaca.tools.right_hoof.labelNoLocation>guốc</Alpaca.tools.right_hoof.labelNoLocation>
+  <!-- EN: head -->
+  <Alpaca.tools.head.label>đầu</Alpaca.tools.head.label>
+  
+  <!-- EN: capybara -->
+  <Capybara.label>chuột lang nước</Capybara.label>
+  <!-- EN: The largest natural rodent, the capybara is well-adapted for steaming jungle environments. -->
+  <Capybara.description>Là loài gặm nhấm tự nhiên lớn nhất, chuột lang nước thích nghi rất tốt với môi trường rừng rậm nóng ẩm.</Capybara.description>
+  <!-- EN: left claw -->
+  <Capybara.tools.left_claw.label>vuốt trái</Capybara.tools.left_claw.label>
+  <!-- EN: claw -->
+  <Capybara.tools.left_claw.labelNoLocation>vuốt</Capybara.tools.left_claw.labelNoLocation>
+  <!-- EN: right claw -->
+  <Capybara.tools.right_claw.label>vuốt phải</Capybara.tools.right_claw.label>
+  <!-- EN: claw -->
+  <Capybara.tools.right_claw.labelNoLocation>vuốt</Capybara.tools.right_claw.labelNoLocation>
+  <!-- EN: head -->
+  <Capybara.tools.head.label>đầu</Capybara.tools.head.label>
+  
+  <!-- EN: megasloth -->
+  <Megasloth.label>lười khổng lồ</Megasloth.label>
+  <!-- EN: A giant, solitary herbivore with two giant claws for warding off threats. Long extinct after being wiped out by the natives of Earth's American continent, the megasloth was later brought back using advanced cloning and artificial gestators. Its thick hide is exceptionally strong and insulating, and makes a great leather for cold-weather clothing. It is peaceful if left alone, but will shred anyone who disturbs it with its giant claws. -->
+  <Megasloth.description>Một loài thú ăn cỏ đơn độc khổng lồ với đôi vuốt đồ sộ dùng để xua đuổi mối đe dọa. Từng tuyệt chủng từ lâu sau khi bị thổ dân châu Mỹ trên Trái Đất săn đuổi đến tận diệt, loài lười khổng lồ sau này đã được hồi sinh nhờ công nghệ nhân bản tiên tiến và bồn nuôi cấy nhân tạo. Bộ da dày của nó đặc biệt bền chắc và cách nhiệt tốt, tạo thành loại da tuyệt hảo để may quần áo chống rét. Nó rất ôn hòa nếu không bị làm phiền, nhưng sẽ xé xác bất kỳ ai quấy rầy mình bằng đôi vuốt khổng lồ.</Megasloth.description>
+  <!-- EN: left claw -->
+  <Megasloth.tools.left_claw.label>vuốt trái</Megasloth.tools.left_claw.label>
+  <!-- EN: claw -->
+  <Megasloth.tools.left_claw.labelNoLocation>vuốt</Megasloth.tools.left_claw.labelNoLocation>
+  <!-- EN: right claw -->
+  <Megasloth.tools.right_claw.label>vuốt phải</Megasloth.tools.right_claw.label>
+  <!-- EN: claw -->
+  <Megasloth.tools.right_claw.labelNoLocation>vuốt</Megasloth.tools.right_claw.labelNoLocation>
+  <!-- EN: head -->
+  <Megasloth.tools.head.label>đầu</Megasloth.tools.head.label>
+  
+  <!-- EN: sheep -->
+  <Sheep.label>cừu</Sheep.label>
+  <!-- EN: Sheep husbandry is practiced throughout the majority of the inhabited worlds, however only recently it has been introduced to the rimworlds. Domestic sheep are relatively small herbivores, usually with yellowish wool and medium sized horns. -->
+  <Sheep.description>Nghề chăn nuôi cừu phổ biến ở hầu hết các thế giới có người sinh sống, tuy nhiên mãi gần đây mới được đưa tới các hành tinh vùng rìa. Cừu nhà là loài thú ăn cỏ có kích thước tương đối nhỏ, thường có bộ lông hơi ngả vàng và cặp sừng cỡ trung.</Sheep.description>
+  <!-- EN: head -->
+  <Sheep.tools.head.label>đầu</Sheep.tools.head.label>
+  <!-- EN: left hoof -->
+  <Sheep.tools.left_hoof.label>guốc trái</Sheep.tools.left_hoof.label>
+  <!-- EN: hoof -->
+  <Sheep.tools.left_hoof.labelNoLocation>guốc</Sheep.tools.left_hoof.labelNoLocation>
+  <!-- EN: right hoof -->
+  <Sheep.tools.right_hoof.label>guốc phải</Sheep.tools.right_hoof.label>
+  <!-- EN: hoof -->
+  <Sheep.tools.right_hoof.labelNoLocation>guốc</Sheep.tools.right_hoof.labelNoLocation>
+  
+</LanguageData>
