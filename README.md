@@ -5,7 +5,7 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Phi%C3%AAn%20b%E1%BA%A3n-v1.7.5028.1-2ea44f?style=flat-square" alt="Phiên bản: v1.7.5028.1">
+  <img src="https://img.shields.io/badge/Phi%C3%AAn%20b%E1%BA%A3n-v1.7.5028.2-2ea44f?style=flat-square" alt="Phiên bản: v1.7.5028.2">
   <img src="https://img.shields.io/badge/T%C6%B0%C6%A1ng%20th%C3%ADch-RimWorld%201.5%20%2F%201.6%20%2F%201.7-0969da?style=flat-square" alt="Tương thích: RimWorld 1.5 / 1.6 / 1.7">
   <img src="https://img.shields.io/badge/%C4%90%E1%BB%99%20ph%E1%BB%A7-100%25%20Core%20%2B%205%20DLC-8250df?style=flat-square" alt="Độ phủ: 100% Core + 5 DLC">
   <img src="https://img.shields.io/badge/An%20to%C3%A0n-100%25%20XML%2FTXT%20thu%E1%BA%A7n%20t%C3%BAy-1f883d?style=flat-square" alt="An toàn: 100% XML/TXT thuần túy">
@@ -24,7 +24,7 @@
 | :--- | :--- |
 | **Tựa game & DLC hỗ trợ** | ***RimWorld*** `1.5` / `1.6` / `1.7` *(đã kiểm định `1.7.5028 rev893`)* — **Core** + đủ **5 DLC**: *Royalty*, *Ideology*, *Biotech*, *Anomaly*, *Odyssey* |
 | **Quy mô gói ngôn ngữ** | **`1.622` tệp** gồm **`1.615` tệp ngôn ngữ XML/TXT chuẩn hóa** + 7 tệp cấu hình/tài nguyên (`packageId: vnt93.rimworld.tiengviet`) |
-| **Kiểm định chất lượng** | Vượt **12/12 chốt chặn kỹ thuật (`G01`–`G12`)** với `0` lỗi / `0` cảnh báo, `25/25` kịch bản hồi quy, khớp 1:1 `73` tệp `Strings/**/*.txt` (`45` kho từ `Words/*.txt`) |
+| **Kiểm định chất lượng** | Vượt **12/12 chốt chặn kỹ thuật (`G01`–`G12`)** & **16 lăng kính xưng hô** (`0` lỗi / `0` cảnh báo), `25/25` kịch bản hồi quy, khớp 1:1 `73` tệp `Strings/**/*.txt` (`45` kho từ `Words/*.txt`) |
 | **Tương thích DLC & Mod** | Tự nhận diện DLC qua `LoadFolders.xml` (`IfModActive`, 0 Red Error khi thiếu DLC) • Chạy song song mượt với các Mod Việt hóa cộng đồng khác |
 | **Cơ chế cài đặt** | **Mod ngôn ngữ XML/TXT thuần túy** • **0 tệp `.exe`**, **0 tệp `.dll`** • Không sửa đổi bất kỳ tệp gốc nào của game |
 
@@ -92,6 +92,20 @@
 ## 📝 Lịch sử phát hành
 
 <details open>
+<summary><b>v1.7.5028.2 (29/12/2026)</b> — Rà soát 16 lăng kính xưng hô & đồng bộ bảng tra cứu Excel</summary>
+
+- **Vá 25 lỗi đại từ, xưng hô, giới tính & vai vế họ hàng trên 13 tệp XML** (qua bộ kiểm toán 16 lăng kính đối chiếu `Data/*/Defs`, `SolidBio` và các gói ngôn ngữ đối chiếu `DE/RU/JP/ZH`):
+  - Sửa lỗi vỡ cụm biến sở hữu `[PAWN_possessive]` sau động từ bị động ở tiểu sử `Castaway57`.
+  - Thống nhất ngôi tự sự `tôi / của tôi` trong các `ThoughtDef` (`GoJuiceHigh`, `ReignedInThroneroom`, `DryadDied`, `Expectations`, `HumanLeatherApparelHappy`, `PyroUsed`).
+  - Chuẩn hóa ngôi thứ 2 số nhiều (`các bạn`) cho kịch bản 5 người `LostTribe` khớp lời thoại mở đầu.
+  - Gỡ nam hóa cứng (`hắn`) trên mục tiêu đa giới tính tại `DefeatedHostileFactionLeader`, `NeuralComputation` và `SkipAbduction`.
+  - Chuẩn hóa vai vế & độ tuổi cho 9 suy nghĩ họ hàng mất tích (`Core_Thoughts_Memory_Lost.xml`) và gọt tự nhiên cụm `chính bản thân [*_objective]` trong 2 `TaleDef`.
+- **Đồng bộ bảng tra cứu người chơi:** Cập nhật khớp `38` ô mô tả trong `Hướng dẫn/Tra cứu thuật ngữ Rimworld.xlsx` (`8` tab, `4.917` dòng, bảo toàn công thức tra cứu nhanh với `0` lỗi).
+- **Kiểm định toàn diện:** `1.545/1.545` tệp XML hợp lệ UTF-8 NFC, `0` lỗi biến/thẻ/từ cấm và `0` lỗi tồn đọng khi quét lại toàn bộ 16 lăng kính.
+
+</details>
+
+<details>
 <summary><b>v1.7.5028.1 (14/12/2026)</b> — Chuẩn hóa tương thích 1.7.5028 rev893 & bố cục kho GitHub</summary>
 
 - Cập nhật toàn diện bộ ngôn ngữ tương thích **`1.7.5028 rev893`** (`1.622` tệp / `1.615` tệp XML/TXT chuẩn hóa, vượt 12/12 chốt chặn kỹ thuật `G01`–`G12` với `0` lỗi / `0` cảnh báo).

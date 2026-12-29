@@ -41,7 +41,7 @@
   <!-- EN: defeated hostile leader {0} -->
   <DefeatedHostileFactionLeader.stages.defeated_hostile_leader.label>đã đánh bại thủ lĩnh thù địch {0}</DefeatedHostileFactionLeader.stages.defeated_hostile_leader.label>
   <!-- EN: They were leading efforts to destroy us, and I took them down! -->
-  <DefeatedHostileFactionLeader.stages.defeated_hostile_leader.description>Kẻ đó đã dẫn dắt nỗ lực tiêu diệt chúng ta, và chính tôi đã hạ gục hắn!</DefeatedHostileFactionLeader.stages.defeated_hostile_leader.description>
+  <DefeatedHostileFactionLeader.stages.defeated_hostile_leader.description>Thủ lĩnh đó đã dẫn dắt nỗ lực tiêu diệt chúng ta, và chính tôi đã hạ gục kẻ đó!</DefeatedHostileFactionLeader.stages.defeated_hostile_leader.description>
   
   <!-- EN: defeated hostile leader -->
   <DefeatedHostileFactionLeaderOpinion.stages.defeated_hostile_leader.label>đã đánh bại thủ lĩnh thù địch</DefeatedHostileFactionLeaderOpinion.stages.defeated_hostile_leader.label>
@@ -152,7 +152,7 @@
   <!-- EN: used flame weapon -->
   <PyroUsed.stages.used_flame_weapon.label>đã dùng vũ khí lửa</PyroUsed.stages.used_flame_weapon.label>
   <!-- EN: The searing heat will make my foes beautiful! -->
-  <PyroUsed.stages.used_flame_weapon.description>Sức nóng thiêu đốt sẽ khiến kẻ thù của ta trở nên thật rực rỡ!</PyroUsed.stages.used_flame_weapon.description>
+  <PyroUsed.stages.used_flame_weapon.description>Sức nóng thiêu đốt sẽ khiến kẻ thù của tôi trở nên thật rực rỡ!</PyroUsed.stages.used_flame_weapon.description>
   
   <!-- EN: prisoner released -->
   <ReleasedHealthyPrisoner.stages.prisoner_released.label>tù nhân được phóng thích</ReleasedHealthyPrisoner.stages.prisoner_released.label>

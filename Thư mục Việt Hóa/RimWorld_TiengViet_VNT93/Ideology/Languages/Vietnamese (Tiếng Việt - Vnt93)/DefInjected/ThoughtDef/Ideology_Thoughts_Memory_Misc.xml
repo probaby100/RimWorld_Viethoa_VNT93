@@ -13,7 +13,7 @@
   <!-- EN: dryad died -->
   <DryadDied.stages.dryad_died.label>cá thể Dryad đã chết</DryadDied.stages.dryad_died.label>
   <!-- EN: My tree's dryad is gone forever. You shall be missed, little one. -->
-  <DryadDied.stages.dryad_died.description>Cá thể Dryad của cây tôi đã biến mất mãi mãi. Ta sẽ nhớ ngươi lắm, sinh linh bé nhỏ.</DryadDied.stages.dryad_died.description>
+  <DryadDied.stages.dryad_died.description>Cá thể Dryad của cây tôi đã biến mất mãi mãi. Tôi sẽ nhớ cậu lắm, sinh linh bé nhỏ.</DryadDied.stages.dryad_died.description>
   
   <!-- EN: all relics collected -->
   <RelicsCollected.stages.all_relics_collected.label>đã thu thập đủ thánh vật</RelicsCollected.stages.all_relics_collected.label>

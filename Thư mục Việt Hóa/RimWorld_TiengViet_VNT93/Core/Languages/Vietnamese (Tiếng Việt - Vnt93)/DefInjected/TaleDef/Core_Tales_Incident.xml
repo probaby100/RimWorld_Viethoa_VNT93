@@ -75,7 +75,7 @@
     <li>image->[PAWN_nameFull] gào lớn, [circumstance_group]</li>
     <li>image->[PAWN_nameFull] hối hả chạy, [circumstance_group]</li>
     <li>image->[PAWN_nameFull] vật lộn giằng co với một đối thủ, [circumstance_group]</li>
-    <li>image->[PAWN_nameFull] dốc sức bảo vệ chính bản thân [PAWN_objective], [circumstance_group]</li>
+    <li>image->[PAWN_nameFull] dốc sức bảo vệ bản thân [PAWN_objective], [circumstance_group]</li>
     <li>circumstance_phrase->với nét mặt [AdjectiveBadass]</li>
     <li>circumstance_phrase->với nét mặt [AdjectiveBadass]</li>
     <li>circumstance_phrase->trong lúc vung món vũ khí [PAWN_possessive] lên</li>

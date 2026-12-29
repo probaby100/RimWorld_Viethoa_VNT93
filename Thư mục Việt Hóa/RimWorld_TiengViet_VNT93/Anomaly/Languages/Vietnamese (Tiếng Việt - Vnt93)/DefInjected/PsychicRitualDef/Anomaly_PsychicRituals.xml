@@ -59,7 +59,7 @@
   <!-- EN: skip abduction -->
   <SkipAbduction.label>bắt cóc dịch chuyển</SkipAbduction.label>
   <!-- EN: Teleport a random hostile person to the ritual location and place them in a coma. -->
-  <SkipAbduction.description>Dịch chuyển một kẻ thù ngẫu nhiên tới địa điểm làm nghi lễ và khiến hắn rơi vào trạng thái hôn mê.</SkipAbduction.description>
+  <SkipAbduction.description>Dịch chuyển một kẻ thù ngẫu nhiên tới địa điểm làm nghi lễ và khiến mục tiêu rơi vào trạng thái hôn mê.</SkipAbduction.description>
   <!-- EN: They intend to use a psychic ritual to abduct a colonist via teleportation. -->
   <SkipAbduction.letterAIArrivedText>Chúng dự định sử dụng nghi lễ tâm linh hắc ám để bắt cóc một dân thuộc địa thông qua dịch chuyển tức thời.</SkipAbduction.letterAIArrivedText>
   <!-- EN: Skip abduction -->

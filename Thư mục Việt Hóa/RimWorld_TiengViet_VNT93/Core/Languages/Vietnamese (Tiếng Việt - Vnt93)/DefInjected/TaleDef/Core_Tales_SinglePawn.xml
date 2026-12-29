@@ -553,7 +553,7 @@
     <li>desc_sentence->Ngọn lửa sắp sửa nuốt chửng phần đầu [PAWN_possessive].</li>
     <li>desc_sentence->Một vòng hào quang bằng lửa đầy tính biểu tượng bao quanh khuôn mặt [PAWN_possessive].</li>
     <li>desc_sentence->[PAWN_pronoun] đang cười phá lên như kẻ điên dại.</li>
-    <li>desc_sentence->[PAWN_pronoun] dường như đang đánh mất chính bản thân [PAWN_objective].</li>
+    <li>desc_sentence->[PAWN_pronoun] dường như không còn là chính [PAWN_objective] nữa.</li>
     <li>desc_sentence->Một cột khói bốc lên nghi ngút từ người [PAWN_objective].</li>
     <li>desc_sentence->[PAWN_pronoun] được khắc họa đầy tính nghệ thuật theo dáng vẻ chẳng khác nào một cái xác chết.</li>
   </WasOnFire.rulePack.rulesStrings>

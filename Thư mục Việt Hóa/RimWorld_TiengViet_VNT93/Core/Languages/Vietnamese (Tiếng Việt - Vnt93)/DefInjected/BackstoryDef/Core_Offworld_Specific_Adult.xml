@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <LanguageData>
 <!-- EN: [PAWN_nameDef] was the only survivor of a ship crash on an unhabited animal world. For many years until [PAWN_possessive] rescue [PAWN_pronoun] scrounged an existence out of whatever [PAWN_pronoun] could find.\n\n[PAWN_possessive] survival skills became razor-sharp, but spending so long alone severely dampened [PAWN_possessive] conversational abilities. -->
-  <Castaway57.description>[PAWN_nameDef] là người sống sót duy nhất sau một vụ rơi phi thuyền xuống một thế giới hoang dã chỉ toàn muông thú. Suốt nhiều năm ròng cho đến ngày được giải cứu [PAWN_possessive], [PAWN_pronoun] phải bòn mót từng thứ mà [PAWN_pronoun] kiếm được để cầm cự qua ngày.\n\nKỹ năng sinh tồn [PAWN_possessive] trở nên sắc bén tột bậc, nhưng quãng thời gian cô độc quá lâu đã làm thui chột nghiêm trọng khả năng giao tiếp [PAWN_possessive].</Castaway57.description>
+  <Castaway57.description>[PAWN_nameDef] là người sống sót duy nhất sau một vụ rơi phi thuyền xuống một thế giới hoang dã chỉ toàn muông thú. Suốt nhiều năm ròng cho đến khi được giải cứu, [PAWN_pronoun] phải bòn mót từng thứ [PAWN_pronoun] kiếm được để duy trì sinh mạng [PAWN_possessive].\n\nKỹ năng sinh tồn [PAWN_possessive] trở nên sắc bén tột bậc, nhưng quãng thời gian cô độc quá lâu đã làm thui chột nghiêm trọng khả năng giao tiếp [PAWN_possessive].</Castaway57.description>
   <!-- EN: castaway -->
   <Castaway57.title>người lưu lạc</Castaway57.title>
   <!-- EN: castaway -->

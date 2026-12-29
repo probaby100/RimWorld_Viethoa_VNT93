@@ -18,12 +18,12 @@
   <!-- EN: my aunt {0} lost -->
   <MyAuntLost.stages.my_aunt_lost.label>cô dì {0} của tôi mất tích</MyAuntLost.stages.my_aunt_lost.label>
   <!-- EN: My aunt has gone lost. I hope she will get back to us someday. -->
-  <MyAuntLost.stages.my_aunt_lost.description>Cô dì của tôi đã mất tích rồi. Tôi hy vọng một ngày nào đó bà ấy sẽ trở về bên chúng ta.</MyAuntLost.stages.my_aunt_lost.description>
+  <MyAuntLost.stages.my_aunt_lost.description>Cô dì của tôi đã mất tích rồi. Tôi hy vọng một ngày nào đó cô dì sẽ trở về bên chúng ta.</MyAuntLost.stages.my_aunt_lost.description>
   
   <!-- EN: my brother {0} lost -->
   <MyBrotherLost.stages.my_brother_lost.label>anh em trai {0} của tôi mất tích</MyBrotherLost.stages.my_brother_lost.label>
   <!-- EN: My brother has gone lost. I hope he will get back to us someday. -->
-  <MyBrotherLost.stages.my_brother_lost.description>Anh em trai của tôi đã mất tích rồi. Tôi hy vọng một ngày nào đó anh ấy sẽ trở về bên chúng ta.</MyBrotherLost.stages.my_brother_lost.description>
+  <MyBrotherLost.stages.my_brother_lost.description>Anh em trai của tôi đã mất tích rồi. Tôi hy vọng một ngày nào đó người thân của mình sẽ trở về bên chúng ta.</MyBrotherLost.stages.my_brother_lost.description>
   
   <!-- EN: my cousin {0} lost -->
   <MyCousinLost.stages.my_cousin_lost.label>anh chị em họ {0} của tôi mất tích</MyCousinLost.stages.my_cousin_lost.label>
@@ -33,7 +33,7 @@
   <!-- EN: my daughter {0} lost -->
   <MyDaughterLost.stages.my_daughter_lost.label>con gái {0} của tôi mất tích</MyDaughterLost.stages.my_daughter_lost.label>
   <!-- EN: My daughter has gone lost. I hope she will get back to us someday. -->
-  <MyDaughterLost.stages.my_daughter_lost.description>Con gái tôi đã mất tích rồi. Tôi hy vọng một ngày nào đó con bé sẽ trở về bên chúng ta.</MyDaughterLost.stages.my_daughter_lost.description>
+  <MyDaughterLost.stages.my_daughter_lost.description>Con gái tôi đã mất tích rồi. Tôi hy vọng một ngày nào đó con sẽ trở về bên chúng ta.</MyDaughterLost.stages.my_daughter_lost.description>
   
   <!-- EN: my father {0} lost -->
   <MyFatherLost.stages.my_father_lost.label>cha {0} của tôi mất tích</MyFatherLost.stages.my_father_lost.label>
@@ -53,7 +53,7 @@
   <!-- EN: my grandchild {0} lost -->
   <MyGrandchildLost.stages.my_grandchild_lost.label>đứa cháu {0} của tôi mất tích</MyGrandchildLost.stages.my_grandchild_lost.label>
   <!-- EN: My grandchild has gone lost. I hope they will get back to us someday. -->
-  <MyGrandchildLost.stages.my_grandchild_lost.description>Đứa cháu của tôi đã mất tích rồi. Tôi hy vọng một ngày nào đó nó sẽ trở về bên chúng ta.</MyGrandchildLost.stages.my_grandchild_lost.description>
+  <MyGrandchildLost.stages.my_grandchild_lost.description>Đứa cháu của tôi đã mất tích rồi. Tôi hy vọng một ngày nào đó cháu sẽ trở về bên chúng ta.</MyGrandchildLost.stages.my_grandchild_lost.description>
   
   <!-- EN: my grandparent {0} lost -->
   <MyGrandparentLost.stages.my_grandparent_lost.label>ông bà {0} của tôi mất tích</MyGrandparentLost.stages.my_grandparent_lost.label>
@@ -88,27 +88,27 @@
   <!-- EN: my nephew {0} lost -->
   <MyNephewLost.stages.my_nephew_lost.label>cháu trai {0} của tôi mất tích</MyNephewLost.stages.my_nephew_lost.label>
   <!-- EN: My nephew has gone lost. I hope he will get back to us someday. -->
-  <MyNephewLost.stages.my_nephew_lost.description>Cháu trai của tôi đã mất tích rồi. Tôi hy vọng một ngày nào đó thằng bé sẽ trở về bên chúng ta.</MyNephewLost.stages.my_nephew_lost.description>
+  <MyNephewLost.stages.my_nephew_lost.description>Cháu trai của tôi đã mất tích rồi. Tôi hy vọng một ngày nào đó cháu sẽ trở về bên chúng ta.</MyNephewLost.stages.my_nephew_lost.description>
   
   <!-- EN: my niece {0} lost -->
   <MyNieceLost.stages.my_niece_lost.label>cháu gái {0} của tôi mất tích</MyNieceLost.stages.my_niece_lost.label>
   <!-- EN: My niece has gone lost. I hope she will get back to us someday. -->
-  <MyNieceLost.stages.my_niece_lost.description>Cháu gái của tôi đã mất tích rồi. Tôi hy vọng một ngày nào đó con bé sẽ trở về bên chúng ta.</MyNieceLost.stages.my_niece_lost.description>
+  <MyNieceLost.stages.my_niece_lost.description>Cháu gái của tôi đã mất tích rồi. Tôi hy vọng một ngày nào đó cháu sẽ trở về bên chúng ta.</MyNieceLost.stages.my_niece_lost.description>
   
   <!-- EN: my sister {0} lost -->
   <MySisterLost.stages.my_sister_lost.label>chị em gái {0} của tôi mất tích</MySisterLost.stages.my_sister_lost.label>
   <!-- EN: My sister has gone lost. I hope she will get back to us someday. -->
-  <MySisterLost.stages.my_sister_lost.description>Chị em gái của tôi đã mất tích rồi. Tôi hy vọng một ngày nào đó cô ấy sẽ trở về bên chúng ta.</MySisterLost.stages.my_sister_lost.description>
+  <MySisterLost.stages.my_sister_lost.description>Chị em gái của tôi đã mất tích rồi. Tôi hy vọng một ngày nào đó người thân của mình sẽ trở về bên chúng ta.</MySisterLost.stages.my_sister_lost.description>
   
   <!-- EN: my son {0} lost -->
   <MySonLost.stages.my_son_lost.label>con trai {0} của tôi mất tích</MySonLost.stages.my_son_lost.label>
   <!-- EN: My son has gone lost. I hope he will get back to us someday. -->
-  <MySonLost.stages.my_son_lost.description>Con trai tôi đã mất tích rồi. Tôi hy vọng một ngày nào đó thằng bé sẽ trở về bên chúng ta.</MySonLost.stages.my_son_lost.description>
+  <MySonLost.stages.my_son_lost.description>Con trai tôi đã mất tích rồi. Tôi hy vọng một ngày nào đó con sẽ trở về bên chúng ta.</MySonLost.stages.my_son_lost.description>
   
   <!-- EN: my uncle {0} lost -->
   <MyUncleLost.stages.my_uncle_lost.label>chú bác {0} của tôi mất tích</MyUncleLost.stages.my_uncle_lost.label>
   <!-- EN: My uncle has gone lost. I hope he will get back to us someday. -->
-  <MyUncleLost.stages.my_uncle_lost.description>Chú bác của tôi đã mất tích rồi. Tôi hy vọng một ngày nào đó ông ấy sẽ trở về bên chúng ta.</MyUncleLost.stages.my_uncle_lost.description>
+  <MyUncleLost.stages.my_uncle_lost.description>Chú bác của tôi đã mất tích rồi. Tôi hy vọng một ngày nào đó chú bác sẽ trở về bên chúng ta.</MyUncleLost.stages.my_uncle_lost.description>
   
   <!-- EN: my wife {0} lost -->
   <MyWifeLost.stages.my_wife_lost.label>vợ {0} của tôi mất tích</MyWifeLost.stages.my_wife_lost.label>
